@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "FDM 3D プリンティングで使用される主な素材は何ですか?",
+      "options": [
+        {
+          "option": "金属粉"
+        },
+        {
+          "option": "液状樹脂"
+        },
+        {
+          "option": "セラミックペースト"
+        },
+        {
+          "option": "熱可塑性フィラメント",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FDM プリンタのフィラメントを溶かす原因となるのはどのコンポーネントですか?",
+      "options": [
+        {
+          "option": "冷却ファン"
+        },
+        {
+          "option": "ビルドプレート"
+        },
+        {
+          "option": "ホットエンドノズル",
+          "is_answer": true
+        },
+        {
+          "option": "ステッピングモーター"
+        }
+      ]
+    },
+    {
+      "question": "加熱ビルドベッドの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "フィラメントを早く溶かすには"
+        },
+        {
+          "option": "ノズルの高さを校正するには"
+        },
+        {
+          "option": "ステッピングモーターの速度を上げるには"
+        },
+        {
+          "option": "ベッドの密着性向上と反り防止",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FDM プリンタの精密な動作にはどのタイプのモータが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "DCモーター"
+        },
+        {
+          "option": "ACモーター"
+        },
+        {
+          "option": "ステッピングモーター",
+          "is_answer": true
+        },
+        {
+          "option": "サーボモーター"
+        }
+      ]
+    },
+    {
+      "question": "CoreXY 運動学とデカルト運動学の違いは何ですか?",
+      "options": [
+        {
+          "option": "固定ビルドプレートのみ"
+        },
+        {
+          "option": "全軸単一モーター"
+        },
+        {
+          "option": "ベルトの使用禁止"
+        },
+        {
+          "option": "固定モーターとベルト駆動の X/Y 移動",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FDM プリンターの押出機の機能は何ですか?",
+      "options": [
+        {
+          "option": "印刷部分を冷却するには"
+        },
+        {
+          "option": "Gコードを処理するには"
+        },
+        {
+          "option": "ビルドベッドを水平にするには"
+        },
+        {
+          "option": "フィラメントをホットエンドに押し込むには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリント スライシング ソフトウェアの標準のファイル形式はどれですか?",
+      "options": [
+        {
+          "option": "PDF"
+        },
+        {
+          "option": "ドキュメント"
+        },
+        {
+          "option": "STL",
+          "is_answer": true
+        },
+        {
+          "option": "エグゼ"
+        }
+      ]
+    },
+    {
+      "question": "FDM 印刷における「インフィル」とは何を表しますか?",
+      "options": [
+        {
+          "option": "外面仕上げ"
+        },
+        {
+          "option": "ノズルの温度"
+        },
+        {
+          "option": "物体の内部構造密度",
+          "is_answer": true
+        },
+        {
+          "option": "印刷の速度"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントにおける「いかだ」の目的は何ですか?",
+      "options": [
+        {
+          "option": "プリントの安定したベースを提供するため",
+          "is_answer": true
+        },
+        {
+          "option": "フィラメントを節約するには"
+        },
+        {
+          "option": "印刷速度を上げるには"
+        },
+        {
+          "option": "プリントに色を付けるには"
+        }
+      ]
+    },
+    {
+      "question": "FDM で使用される一般的な熱可塑性プラスチックは次のうちどれですか?",
+      "options": [
+        {
+          "option": "砂"
+        },
+        {
+          "option": "コンクリート"
+        },
+        {
+          "option": "人民解放軍",
+          "is_answer": true
+        },
+        {
+          "option": "水"
+        }
+      ]
+    },
+    {
+      "question": "FDM印刷における「層の高さ」とは何ですか?",
+      "options": [
+        {
+          "option": "Z軸の速度"
+        },
+        {
+          "option": "プリンターの全高"
+        },
+        {
+          "option": "フィラメントの直径"
+        },
+        {
+          "option": "各蒸着層の厚さ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FDM 印刷における冷却ファンの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "ビルドプレートを加熱するには"
+        },
+        {
+          "option": "ノズルを掃除するには"
+        },
+        {
+          "option": "ステッピングモーターを冷却するには"
+        },
+        {
+          "option": "押し出されたプラスチックを早く固めるには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「Bowden」押出機のセットアップとは何ですか?",
+      "options": [
+        {
+          "option": "フィラメントは下から供給されます"
+        },
+        {
+          "option": "モーターはホットエンドに直接あります"
+        },
+        {
+          "option": "モーターは、ホットエンドから離れたプリンターのフレームに取り付けられています。",
+          "is_answer": true
+        },
+        {
+          "option": "プリンターにはモーターがありません"
+        }
+      ]
+    },
+    {
+      "question": "FDM印刷における「糸引き」とは何ですか?",
+      "options": [
+        {
+          "option": "インフィルパターンの一種"
+        },
+        {
+          "option": "プリントヘッドの速度"
+        },
+        {
+          "option": "フィラメントを装填するプロセス"
+        },
+        {
+          "option": "部品間の不要な薄いプラスチックの束",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "標準的なデカルト プリンタで垂直方向の動きを制御するのは通常どの軸ですか?",
+      "options": [
+        {
+          "option": "Z軸",
+          "is_answer": true
+        },
+        {
+          "option": "X軸"
+        },
+        {
+          "option": "W軸"
+        },
+        {
+          "option": "Y軸"
+        }
+      ]
+    },
+    {
+      "question": "「スライサー」ソフトウェアの目的は何ですか?",
+      "options": [
+        {
+          "option": "室温を監視するには"
+        },
+        {
+          "option": "3D モデルを G コード命令に変換するには",
+          "is_answer": true
+        },
+        {
+          "option": "壊れたハードウェアを修理するには"
+        },
+        {
+          "option": "3Dモデルをデザインするには"
+        }
+      ]
+    },
+    {
+      "question": "生分解性があり、印刷が容易であることで知られている素材はどれですか?",
+      "options": [
+        {
+          "option": "ABS"
+        },
+        {
+          "option": "ナイロン"
+        },
+        {
+          "option": "PETG"
+        },
+        {
+          "option": "人民解放軍",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「Gコード」には何が含まれていますか?",
+      "options": [
+        {
+          "option": "3D設計形状データ"
+        },
+        {
+          "option": "プリンターの保証情報"
+        },
+        {
+          "option": "プリンターの動作と温度のコマンド",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーマニュアルのテキスト"
+        }
+      ]
+    },
+    {
+      "question": "ダイレクトドライブ押出機の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "より簡単な組み立て"
+        },
+        {
+          "option": "低コスト"
+        },
+        {
+          "option": "プリントヘッドの軽量化"
+        },
+        {
+          "option": "フィラメントの収縮をより適切に制御",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "光造形 (SLA) 3D プリンティングで使用される主な素材は何ですか?",
+      "options": [
+        {
+          "option": "フォトポリマー液状レジン",
+          "is_answer": true
+        },
+        {
+          "option": "熱可塑性フィラメント"
+        },
+        {
+          "option": "金属粉"
+        },
+        {
+          "option": "セラミックペースト"
+        }
+      ]
+    },
+    {
+      "question": "標準的な SLA プリンタではどの光源が通常使用されますか?",
+      "options": [
+        {
+          "option": "UVレーザー",
+          "is_answer": true
+        },
+        {
+          "option": "可視LED"
+        },
+        {
+          "option": "X線ビーム"
+        },
+        {
+          "option": "赤外線ランプ"
+        }
+      ]
+    },
+    {
+      "question": "樹脂 3D プリンティングの文脈における MSLA は何を表しますか?",
+      "options": [
+        {
+          "option": "マスク光造形",
+          "is_answer": true
+        },
+        {
+          "option": "機械的光造形"
+        },
+        {
+          "option": "マイクロSLA"
+        },
+        {
+          "option": "多段レーザーアセンブリ"
+        }
+      ]
+    },
+    {
+      "question": "樹脂を硬化するためにデジタル プロジェクター スクリーンを使用する技術はどれですか?",
+      "options": [
+        {
+          "option": "FDM"
+        },
+        {
+          "option": "バインダージェッティング"
+        },
+        {
+          "option": "SLS"
+        },
+        {
+          "option": "DLP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "液体の樹脂を固めて固体にする工程を何というでしょう?",
+      "options": [
+        {
+          "option": "焼結"
+        },
+        {
+          "option": "溶ける"
+        },
+        {
+          "option": "光重合",
+          "is_answer": true
+        },
+        {
+          "option": "押出成形"
+        }
+      ]
+    },
+    {
+      "question": "SLA プリンタの「ビルド プレート」の目的は何ですか?",
+      "options": [
+        {
+          "option": "紫外線をフィルタリングするには"
+        },
+        {
+          "option": "物体が付着する表面を提供する",
+          "is_answer": true
+        },
+        {
+          "option": "樹脂を加熱するには"
+        },
+        {
+          "option": "余った樹脂を保管するには"
+        }
+      ]
+    },
+    {
+      "question": "SLA プリントの一般的な後処理ステップは何ですか?",
+      "options": [
+        {
+          "option": "サンドペーパーで研磨する"
+        },
+        {
+          "option": "オーブンで加熱する"
+        },
+        {
+          "option": "IPA洗浄とUV硬化",
+          "is_answer": true
+        },
+        {
+          "option": "アクリル絵の具で絵を描く"
+        }
+      ]
+    },
+    {
+      "question": "MSLA プリンタのどのコンポーネントがマスクとして機能しますか?",
+      "options": [
+        {
+          "option": "ビルドプレート"
+        },
+        {
+          "option": "検流計"
+        },
+        {
+          "option": "UVレーザー"
+        },
+        {
+          "option": "液晶画面",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FDM 印刷に対する SLA の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "材料費の削減"
+        },
+        {
+          "option": "シンプルな後処理"
+        },
+        {
+          "option": "より高い解像度と表面の詳細",
+          "is_answer": true
+        },
+        {
+          "option": "大きなオブジェクトの印刷速度が向上"
+        }
+      ]
+    },
+    {
+      "question": "樹脂プリンターの「バット」とは何ですか?",
+      "options": [
+        {
+          "option": "制御基板"
+        },
+        {
+          "option": "冷却ファン"
+        },
+        {
+          "option": "液状の樹脂を入れる容器です。",
+          "is_answer": true
+        },
+        {
+          "option": "電源ユニット"
+        }
+      ]
+    },
+    {
+      "question": "樹脂印刷に UV 光が使用されるのはなぜですか?",
+      "options": [
+        {
+          "option": "樹脂の重合を開始するには",
+          "is_answer": true
+        },
+        {
+          "option": "ビルドエリアを照らすには"
+        },
+        {
+          "option": "樹脂を保温するため"
+        },
+        {
+          "option": "ビルドプレートをクリーニングするには"
+        }
+      ]
+    },
+    {
+      "question": "樹脂プリンターにおけるFEPフィルムの役割は何ですか?",
+      "options": [
+        {
+          "option": "ビルドプレートを水平にするには"
+        },
+        {
+          "option": "樹脂バットの透明な底として機能します。",
+          "is_answer": true
+        },
+        {
+          "option": "完成したプリントを保管するには"
+        },
+        {
+          "option": "使用者を紫外線から守るため"
+        }
+      ]
+    },
+    {
+      "question": "樹脂プリンターを使用する際の安全上の懸念は次のうちどれですか?",
+      "options": [
+        {
+          "option": "液体樹脂の毒性",
+          "is_answer": true
+        },
+        {
+          "option": "極度の発熱"
+        },
+        {
+          "option": "レーザーによる感電の危険性"
+        },
+        {
+          "option": "高い騒音レベル"
+        }
+      ]
+    },
+    {
+      "question": "SLA の文脈における「修復」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "UVライトで樹脂を硬化させる",
+          "is_answer": true
+        },
+        {
+          "option": "サポート構造の除去"
+        },
+        {
+          "option": "3Dモデルをスライスする"
+        },
+        {
+          "option": "プリンターの校正"
+        }
+      ]
+    },
+    {
+      "question": "SLA と MSLA の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "SLA は熱を使用し、MSLA は冷気を使用します。"
+        },
+        {
+          "option": "違いはありません"
+        },
+        {
+          "option": "SLA はレーザーを使用し、MSLA は LCD スクリーンを使用します",
+          "is_answer": true
+        },
+        {
+          "option": "SLA は金属用、MSLA はプラスチック用"
+        }
+      ]
+    },
+    {
+      "question": "樹脂印刷における「サポート構造」とは何ですか?",
+      "options": [
+        {
+          "option": "プリンターのベース部分"
+        },
+        {
+          "option": "樹脂貯蔵タンク"
+        },
+        {
+          "option": "張り出し部分を保持する仮設足場",
+          "is_answer": true
+        },
+        {
+          "option": "紫外線フィルター"
+        }
+      ]
+    },
+    {
+      "question": "樹脂印刷におけるIPA（イソプロピルアルコール）の目的は何ですか?",
+      "options": [
+        {
+          "option": "プリンター各部の潤滑"
+        },
+        {
+          "option": "樹脂を冷却する"
+        },
+        {
+          "option": "樹脂を硬化させる"
+        },
+        {
+          "option": "プリントから未硬化樹脂をクリーニングする",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリント モデルにはどのファイル形式が一般的に使用されますか?",
+      "options": [
+        {
+          "option": "DOCX"
+        },
+        {
+          "option": "STL",
+          "is_answer": true
+        },
+        {
+          "option": "MP3"
+        },
+        {
+          "option": "JPG"
+        }
+      ]
+    },
+    {
+      "question": "印刷前に樹脂が周囲の太陽光にさらされるとどうなりますか?",
+      "options": [
+        {
+          "option": "バット内で早期に硬化する可能性があります",
+          "is_answer": true
+        },
+        {
+          "option": "色が変わります"
+        },
+        {
+          "option": "より液体になります"
+        },
+        {
+          "option": "蒸発する"
+        }
+      ]
+    },
+    {
+      "question": "樹脂印刷における「層の高さ」とは何ですか?",
+      "options": [
+        {
+          "option": "プリンターの全高"
+        },
+        {
+          "option": "各硬化層の厚さ",
+          "is_answer": true
+        },
+        {
+          "option": "樹脂の使用量"
+        },
+        {
+          "option": "レーザーの速度"
+        }
+      ]
+    },
+    {
+      "question": "1986 年に光造形を発明したのは誰ですか?",
+      "options": [
+        {
+          "option": "ニコラ・テスラ"
+        },
+        {
+          "option": "スティーブ・ジョブズ"
+        },
+        {
+          "option": "イーロン・マスク"
+        },
+        {
+          "option": "チャック・ハル",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "アディティブ マニュファクチャリングとサブトラクティブ マニュファクチャリングの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "金属とプラスチックの使用"
+        },
+        {
+          "option": "生産速度"
+        },
+        {
+          "option": "マテリアルの追加とマテリアルの削除",
+          "is_answer": true
+        },
+        {
+          "option": "電気代"
+        }
+      ]
+    },
+    {
+      "question": "オブジェクトをレイヤーごとに構築するプロセスを表す用語はどれですか?",
+      "options": [
+        {
+          "option": "CNC加工"
+        },
+        {
+          "option": "射出成形"
+        },
+        {
+          "option": "積層造形",
+          "is_answer": true
+        },
+        {
+          "option": "鍛造"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントに使用される標準のファイル形式は何ですか?",
+      "options": [
+        {
+          "option": "JPEG"
+        },
+        {
+          "option": "DOCX"
+        },
+        {
+          "option": "MP3"
+        },
+        {
+          "option": "STL",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FDM 3D プリンティングで使用される一般的な材料は次のうちどれですか?",
+      "options": [
+        {
+          "option": "液体水銀"
+        },
+        {
+          "option": "人民解放軍",
+          "is_answer": true
+        },
+        {
+          "option": "木材パルプ"
+        },
+        {
+          "option": "コンクリート"
+        }
+      ]
+    },
+    {
+      "question": "FDM は 3D プリンティングの何を表しますか?",
+      "options": [
+        {
+          "option": "高速デジタル製造"
+        },
+        {
+          "option": "溶融堆積モデリング",
+          "is_answer": true
+        },
+        {
+          "option": "ファイバーデータ素材"
+        },
+        {
+          "option": "柔軟な設計手法"
+        }
+      ]
+    },
+    {
+      "question": "液体樹脂を固体プラスチックに硬化させるためにレーザーを使用する技術はどれですか?",
+      "options": [
+        {
+          "option": "選択的レーザー焼結"
+        },
+        {
+          "option": "光造形 (SLA)",
+          "is_answer": true
+        },
+        {
+          "option": "積層造形物の製造"
+        },
+        {
+          "option": "溶融堆積モデリング"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントにおける「スライス」ソフトウェアの目的は何ですか?",
+      "options": [
+        {
+          "option": "プリンターベッドを加熱する"
+        },
+        {
+          "option": "3Dモデルの設計"
+        },
+        {
+          "option": "印刷部分のクリーニング"
+        },
+        {
+          "option": "3DモデルをGコードに変換する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サブトラクティブ製造プロセスは次のうちどれですか?",
+      "options": [
+        {
+          "option": "3D プリント"
+        },
+        {
+          "option": "射出成形"
+        },
+        {
+          "option": "CNCフライス加工",
+          "is_answer": true
+        },
+        {
+          "option": "真空鋳造"
+        }
+      ]
+    },
+    {
+      "question": "3D プリンティングで使用されるサポート構造を指す用語は何ですか?",
+      "options": [
+        {
+          "option": "中括弧"
+        },
+        {
+          "option": "サポート",
+          "is_answer": true
+        },
+        {
+          "option": "アンカー"
+        },
+        {
+          "option": "柱"
+        }
+      ]
+    },
+    {
+      "question": "粉末材料とレーザーを使用する 3D プリント技術はどれですか?",
+      "options": [
+        {
+          "option": "溶融堆積モデリング"
+        },
+        {
+          "option": "光造形"
+        },
+        {
+          "option": "インクジェット印刷"
+        },
+        {
+          "option": "選択的レーザー焼結 (SLS)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "従来の方法と比べた積層造形の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "シンプルな設計プロセス"
+        },
+        {
+          "option": "量産スピード"
+        },
+        {
+          "option": "材料費の削減"
+        },
+        {
+          "option": "複雑な形状の作成",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリントの「インフィル」とは何ですか?",
+      "options": [
+        {
+          "option": "外面仕上げ"
+        },
+        {
+          "option": "ベッドの温度"
+        },
+        {
+          "option": "ノズルの速度"
+        },
+        {
+          "option": "オブジェクトの内部構造",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "光造形の発明に関連する年は何年ですか?",
+      "options": [
+        {
+          "option": "1986年",
+          "is_answer": true
+        },
+        {
+          "option": "2005年"
+        },
+        {
+          "option": "1970年"
+        },
+        {
+          "option": "1995年"
+        }
+      ]
+    },
+    {
+      "question": "FDM 3D プリンターにおける「ノズル」の役割は何ですか?",
+      "options": [
+        {
+          "option": "溶けた材料を押し出すには",
+          "is_answer": true
+        },
+        {
+          "option": "オブジェクトをスキャンするには"
+        },
+        {
+          "option": "フィラメントのスプールを保持するには"
+        },
+        {
+          "option": "プラスチックを冷やすには"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントにおける一般的な課題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "電力使用量が少ない"
+        },
+        {
+          "option": "反り",
+          "is_answer": true
+        },
+        {
+          "option": "過度の光"
+        },
+        {
+          "option": "スピードが速すぎる"
+        }
+      ]
+    },
+    {
+      "question": "加熱プリントベッドの目的は何ですか?",
+      "options": [
+        {
+          "option": "部品の歪みを防ぐため",
+          "is_answer": true
+        },
+        {
+          "option": "ノズルを掃除するには"
+        },
+        {
+          "option": "プリンターをかっこよく見せるには"
+        },
+        {
+          "option": "印刷プロセスを高速化するには"
+        }
+      ]
+    },
+    {
+      "question": "FDM 3D プリンティングの原材料は何と呼ばれますか?",
+      "options": [
+        {
+          "option": "フィラメント",
+          "is_answer": true
+        },
+        {
+          "option": "樹脂"
+        },
+        {
+          "option": "粉末"
+        },
+        {
+          "option": "インク"
+        }
+      ]
+    },
+    {
+      "question": "医療における 3D プリントの利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "より迅速な手術"
+        },
+        {
+          "option": "安価な病院用ベッド"
+        },
+        {
+          "option": "照明の改善"
+        },
+        {
+          "option": "カスタマイズされた補綴物",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ソフトウェアを使用して3Dモデルを作成するプロセスは何と呼ばれますか?",
+      "options": [
+        {
+          "option": "CAE (コンピュータ支援エンジニアリング)"
+        },
+        {
+          "option": "CNC (コンピュータ数値制御)"
+        },
+        {
+          "option": "CAM (コンピューター支援製造)"
+        },
+        {
+          "option": "CAD (コンピュータ支援設計)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "選択的レーザー焼結 (SLS) で一般的に使用される主な材料は何ですか?",
+      "options": [
+        {
+          "option": "金属線"
+        },
+        {
+          "option": "ナイロン PA12",
+          "is_answer": true
+        },
+        {
+          "option": "液状樹脂"
+        },
+        {
+          "option": "ABSプラスチック"
+        }
+      ]
+    },
+    {
+      "question": "SLS テクノロジーにはサポート構造が必要ないのはなぜですか?",
+      "options": [
+        {
+          "option": "レーザーがパーツの周囲の空気を硬化させます"
+        },
+        {
+          "option": "素材は自己粘着性です"
+        },
+        {
+          "option": "ビルドチャンバーは真空密閉されています"
+        },
+        {
+          "option": "周囲の粉体層がサポートとして機能します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLS のパウダー ベッドの機能は何ですか?",
+      "options": [
+        {
+          "option": "排気ガスを濾過するには"
+        },
+        {
+          "option": "レーザーの潤滑剤として機能する"
+        },
+        {
+          "option": "断熱と機械的サポートを提供するため",
+          "is_answer": true
+        },
+        {
+          "option": "レーザービームを冷却するには"
+        }
+      ]
+    },
+    {
+      "question": "SLS で粉末粒子を融合するためにどのエネルギー源が使用されますか?",
+      "options": [
+        {
+          "option": "紫外線"
+        },
+        {
+          "option": "加熱ノズル"
+        },
+        {
+          "option": "CO2レーザー",
+          "is_answer": true
+        },
+        {
+          "option": "電子ビーム"
+        }
+      ]
+    },
+    {
+      "question": "SLS 構築後、未使用のパウダーはどうなりますか?",
+      "options": [
+        {
+          "option": "リサイクルして再利用することができます",
+          "is_answer": true
+        },
+        {
+          "option": "有毒廃棄物として廃棄される"
+        },
+        {
+          "option": "途中で蒸発してしまうので"
+        },
+        {
+          "option": "液状レジンになります"
+        }
+      ]
+    },
+    {
+      "question": "工業用プロトタイピングにおける SLS の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "フルカラーでの印刷が可能"
+        },
+        {
+          "option": "サポート構造のない複雑な形状",
+          "is_answer": true
+        },
+        {
+          "option": "材料費が最も安い"
+        },
+        {
+          "option": "Fastest printing speed of all technologies"
+        }
+      ]
+    },
+    {
+      "question": "What is the state of the material in the powder bed before sintering?",
+      "options": [
+        {
+          "option": "Molten plastic"
+        },
+        {
+          "option": "Liquid slurry"
+        },
+        {
+          "option": "Solid powder",
+          "is_answer": true
+        },
+        {
+          "option": "気相"
+        }
+      ]
+    },
+    {
+      "question": "Which term describes the process of joining powder particles using heat?",
+      "options": [
+        {
+          "option": "押出成形"
+        },
+        {
+          "option": "硬化"
+        },
+        {
+          "option": "焼結",
+          "is_answer": true
+        },
+        {
+          "option": "堆積"
+        }
+      ]
+    },
+    {
+      "question": "What is the role of the recoater blade in an SLS machine?",
+      "options": [
+        {
+          "option": "To heat the build chamber"
+        },
+        {
+          "option": "To cut the finished part"
+        },
+        {
+          "option": "To clean the laser lens"
+        },
+        {
+          "option": "To spread a thin, even layer of powder",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Why is the build chamber in SLS heated?",
+      "options": [
+        {
+          "option": "To keep the powder near its melting point",
+          "is_answer": true
+        },
+        {
+          "option": "To remove moisture from the air"
+        },
+        {
+          "option": "To prevent the laser from overheating"
+        },
+        {
+          "option": "To speed up the cooling process"
+        }
+      ]
+    },
+    {
+      "question": "What is the typical layer thickness in SLS printing?",
+      "options": [
+        {
+          "option": "5 millimeters"
+        },
+        {
+          "option": "100 microns",
+          "is_answer": true
+        },
+        {
+          "option": "1 centimeter"
+        },
+        {
+          "option": "500 microns"
+        }
+      ]
+    },
+    {
+      "question": "SLS パーツの重要な特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "非常に低い耐熱性"
+        },
+        {
+          "option": "高い透明性"
+        },
+        {
+          "option": "壊れやすく脆い構造"
+        },
+        {
+          "option": "高い機械的強度と耐久性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "プリントが終了した後、パウダーベッドはどうなりますか?",
+      "options": [
+        {
+          "option": "部品はすぐに削除されます"
+        },
+        {
+          "option": "チャンバー内が水浸しになっている"
+        },
+        {
+          "option": "部品を取り外す前に冷却する必要があります",
+          "is_answer": true
+        },
+        {
+          "option": "粉末は即座に真空で除去されます"
+        }
+      ]
+    },
+    {
+      "question": "パウダーベッドがサポートとして機能する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "マシンの製造コストが安くなる"
+        },
+        {
+          "option": "レーザー出力を増加します"
+        },
+        {
+          "option": "複雑な連動ジオメトリを可能にします",
+          "is_answer": true
+        },
+        {
+          "option": "機械の重量を軽減します"
+        }
+      ]
+    },
+    {
+      "question": "SLS チャンバー内の不活性ガス (窒素など) の目的は何ですか?",
+      "options": [
+        {
+          "option": "粉を冷ますには"
+        },
+        {
+          "option": "酸化や発火を防ぐため",
+          "is_answer": true
+        },
+        {
+          "option": "パーツを透明にするには"
+        },
+        {
+          "option": "レーザー速度を上げるには"
+        }
+      ]
+    },
+    {
+      "question": "最終用途部品に SLS を一般的に使用しているのはどの業界ですか?",
+      "options": [
+        {
+          "option": "農業"
+        },
+        {
+          "option": "航空宇宙および自動車",
+          "is_answer": true
+        },
+        {
+          "option": "食品包装"
+        },
+        {
+          "option": "繊維製造"
+        }
+      ]
+    },
+    {
+      "question": "SLS 部品の一般的な表面仕上げは何ですか?",
+      "options": [
+        {
+          "option": "粗くて多孔質"
+        },
+        {
+          "option": "透明で滑らか"
+        },
+        {
+          "option": "完璧な鏡面研磨"
+        },
+        {
+          "option": "ややザラザラまたはマット",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLS でレーザー出力が低すぎる場合はどうなりますか?",
+      "options": [
+        {
+          "option": "粉が燃えるよ"
+        },
+        {
+          "option": "レーザーが壊れる"
+        },
+        {
+          "option": "その部分は難しすぎるだろう"
+        },
+        {
+          "option": "焼結が不完全で弱い部分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLS が FDM (溶融堆積モデリング) より優れている利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "機械コストの削減"
+        },
+        {
+          "option": "マテリアルハンドリングの簡素化"
+        },
+        {
+          "option": "冷却時間の短縮"
+        },
+        {
+          "option": "サポート構造は必要ありません",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLS テクノロジーの主な制限は何ですか?",
+      "options": [
+        {
+          "option": "初期設備費が高い",
+          "is_answer": true
+        },
+        {
+          "option": "1色のみで印刷します"
+        },
+        {
+          "option": "プラスチックには印刷できません"
+        },
+        {
+          "option": "印刷速度が非常に遅い"
+        }
+      ]
+    },
+    {
+      "question": "コーンスターチなどの再生可能資源から作られたフィラメントはどれですか?",
+      "options": [
+        {
+          "option": "PETG"
+        },
+        {
+          "option": "人民解放軍",
+          "is_answer": true
+        },
+        {
+          "option": "ナイロン"
+        },
+        {
+          "option": "ABS"
+        }
+      ]
+    },
+    {
+      "question": "印刷プロセス中に有毒ガスを発生することで知られている素材はどれですか?",
+      "options": [
+        {
+          "option": "PETG"
+        },
+        {
+          "option": "ABS",
+          "is_answer": true
+        },
+        {
+          "option": "TPU"
+        },
+        {
+          "option": "人民解放軍"
+        }
+      ]
+    },
+    {
+      "question": "高い耐衝撃性と耐久性で最もよく知られているフィラメントはどれですか?",
+      "options": [
+        {
+          "option": "ABS",
+          "is_answer": true
+        },
+        {
+          "option": "PETG"
+        },
+        {
+          "option": "人民解放軍"
+        },
+        {
+          "option": "PVA"
+        }
+      ]
+    },
+    {
+      "question": "耐薬品性と印刷のしやすさでよく評価される素材はどれですか?",
+      "options": [
+        {
+          "option": "PETG",
+          "is_answer": true
+        },
+        {
+          "option": "ヒップ"
+        },
+        {
+          "option": "人民解放軍"
+        },
+        {
+          "option": "ABS"
+        }
+      ]
+    },
+    {
+      "question": "ABS を使用して印刷するときに発生する一般的な問題は何ですか?",
+      "options": [
+        {
+          "option": "低融点"
+        },
+        {
+          "option": "甘い香り"
+        },
+        {
+          "option": "反り",
+          "is_answer": true
+        },
+        {
+          "option": "生分解性"
+        }
+      ]
+    },
+    {
+      "question": "どのフィラメントが最も環境に優しいと考えられていますか?",
+      "options": [
+        {
+          "option": "ポリカーボネート"
+        },
+        {
+          "option": "PETG"
+        },
+        {
+          "option": "人民解放軍",
+          "is_answer": true
+        },
+        {
+          "option": "ABS"
+        }
+      ]
+    },
+    {
+      "question": "PETG はどの一般的なプラスチックの改良版ですか?",
+      "options": [
+        {
+          "option": "人民解放軍"
+        },
+        {
+          "option": "PVC"
+        },
+        {
+          "option": "ペット",
+          "is_answer": true
+        },
+        {
+          "option": "ABS"
+        }
+      ]
+    },
+    {
+      "question": "反りを防ぐために加熱ベッドが必要なフィラメントはどれですか?",
+      "options": [
+        {
+          "option": "人民解放軍"
+        },
+        {
+          "option": "ABS",
+          "is_answer": true
+        },
+        {
+          "option": "PETG"
+        },
+        {
+          "option": "ウッドフィル"
+        }
+      ]
+    },
+    {
+      "question": "PETGと比較して脆いことで知られているフィラメントはどれですか?",
+      "options": [
+        {
+          "option": "PETG"
+        },
+        {
+          "option": "ナイロン"
+        },
+        {
+          "option": "ABS"
+        },
+        {
+          "option": "人民解放軍",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PETGの「G」は何の略ですか?",
+      "options": [
+        {
+          "option": "ガラス"
+        },
+        {
+          "option": "ゼラチン"
+        },
+        {
+          "option": "グリコール",
+          "is_answer": true
+        },
+        {
+          "option": "グラファイト"
+        }
+      ]
+    },
+    {
+      "question": "使いやすさの点で初心者に最適なフィラメントはどれですか?",
+      "options": [
+        {
+          "option": "PETG"
+        },
+        {
+          "option": "人民解放軍",
+          "is_answer": true
+        },
+        {
+          "option": "カーボンファイバー"
+        },
+        {
+          "option": "ABS"
+        }
+      ]
+    },
+    {
+      "question": "ABS はどの有名なおもちゃの製造に一般的に使用されていますか?",
+      "options": [
+        {
+          "option": "ボードゲーム"
+        },
+        {
+          "option": "レゴブロック",
+          "is_answer": true
+        },
+        {
+          "option": "人形"
+        },
+        {
+          "option": "アクションフィギュア"
+        }
+      ]
+    },
+    {
+      "question": "PLA より融点が高いことで知られているフィラメントはどれですか?",
+      "options": [
+        {
+          "option": "ワックス"
+        },
+        {
+          "option": "PVA"
+        },
+        {
+          "option": "人民解放軍"
+        },
+        {
+          "option": "ABS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "耐久性があるため、屋外用途によく使用されるフィラメントはどれですか?",
+      "options": [
+        {
+          "option": "ヒップ"
+        },
+        {
+          "option": "人民解放軍"
+        },
+        {
+          "option": "PETG",
+          "is_answer": true
+        },
+        {
+          "option": "ABS"
+        }
+      ]
+    },
+    {
+      "question": "ABS を使用して印刷する場合の安全上の主な懸念事項は何ですか?",
+      "options": [
+        {
+          "option": "換気",
+          "is_answer": true
+        },
+        {
+          "option": "騒音"
+        },
+        {
+          "option": "放射線"
+        },
+        {
+          "option": "感電"
+        }
+      ]
+    },
+    {
+      "question": "PLA と比較してわずかに柔軟性があることで知られているフィラメントはどれですか?",
+      "options": [
+        {
+          "option": "PETG",
+          "is_answer": true
+        },
+        {
+          "option": "ウッドフィル"
+        },
+        {
+          "option": "ABS"
+        },
+        {
+          "option": "人民解放軍"
+        }
+      ]
+    },
+    {
+      "question": "石油由来のフィラメントはどれですか?",
+      "options": [
+        {
+          "option": "ウッドフィル"
+        },
+        {
+          "option": "ABS",
+          "is_answer": true
+        },
+        {
+          "option": "人民解放軍"
+        },
+        {
+          "option": "銅フィル"
+        }
+      ]
+    },
+    {
+      "question": "PLA の完全な形は何ですか?",
+      "options": [
+        {
+          "option": "プラスチック層のアセンブリ"
+        },
+        {
+          "option": "ポリ乳酸アセンブリ"
+        },
+        {
+          "option": "ポリマー液体酸"
+        },
+        {
+          "option": "ポリ乳酸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "高い耐薬品性が必要な部品にはどのフィラメントが最適ですか?",
+      "options": [
+        {
+          "option": "人民解放軍"
+        },
+        {
+          "option": "PVA"
+        },
+        {
+          "option": "ABS"
+        },
+        {
+          "option": "PETG",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "加熱すると甘い香りがすることで知られるフィラメントはどれですか?",
+      "options": [
+        {
+          "option": "ナイロン"
+        },
+        {
+          "option": "ABS"
+        },
+        {
+          "option": "人民解放軍",
+          "is_answer": true
+        },
+        {
+          "option": "PETG"
+        }
+      ]
+    },
+    {
+      "question": "DMLS プロセスで金属粉末を溶融するために使用される主なエネルギー源は何ですか?",
+      "options": [
+        {
+          "option": "赤外線加熱ランプ"
+        },
+        {
+          "option": "電子線"
+        },
+        {
+          "option": "超音波振動"
+        },
+        {
+          "option": "高出力レーザー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "タービンブレードなどの高温航空宇宙用途の DMLS で一般的に使用される材料はどれですか?",
+      "options": [
+        {
+          "option": "マグネシウム"
+        },
+        {
+          "option": "アルミニウム6061"
+        },
+        {
+          "option": "インコネル",
+          "is_answer": true
+        },
+        {
+          "option": "銅"
+        }
+      ]
+    },
+    {
+      "question": "DMLS マシンの「リコータ ブレード」の目的は何ですか?",
+      "options": [
+        {
+          "option": "チャンバーから余分な熱を取り除くには"
+        },
+        {
+          "option": "金属粉末の均一な層を広げるには",
+          "is_answer": true
+        },
+        {
+          "option": "レーザー光線をスキャンするには"
+        },
+        {
+          "option": "完成した部品を磨きます"
+        }
+      ]
+    },
+    {
+      "question": "DMLS 印刷にサポート構造が必要なのはなぜですか?",
+      "options": [
+        {
+          "option": "印刷速度を上げるには"
+        },
+        {
+          "option": "熱を放散し、部品の変形を防ぐため",
+          "is_answer": true
+        },
+        {
+          "option": "原材料のコストを下げるため"
+        },
+        {
+          "option": "金属の化学組成を変えるには"
+        }
+      ]
+    },
+    {
+      "question": "DMLS ビルド チャンバー内に不活性雰囲気を作成するために通常どのガスが使用されますか?",
+      "options": [
+        {
+          "option": "水素"
+        },
+        {
+          "option": "アルゴン",
+          "is_answer": true
+        },
+        {
+          "option": "二酸化炭素"
+        },
+        {
+          "option": "酸素"
+        }
+      ]
+    },
+    {
+      "question": "ロケット ノズルに対する DMLS の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "材料密度が低い"
+        },
+        {
+          "option": "電気伝導率の向上"
+        },
+        {
+          "option": "より速い冷却速度"
+        },
+        {
+          "option": "複雑な内部冷却チャネルを作成する機能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DMLS プロセスで未使用の金属粉末はどうなりますか?",
+      "options": [
+        {
+          "option": "途中で蒸発してしまうので"
+        },
+        {
+          "option": "リサイクルして再利用することができます",
+          "is_answer": true
+        },
+        {
+          "option": "有害廃棄物として廃棄される"
+        },
+        {
+          "option": "しっかりとしたブロックになります"
+        }
+      ]
+    },
+    {
+      "question": "DMLS パーツの一般的な後処理ステップは次のうちどれですか?",
+      "options": [
+        {
+          "option": "電気めっき"
+        },
+        {
+          "option": "絵画"
+        },
+        {
+          "option": "熱処理（応力除去）",
+          "is_answer": true
+        },
+        {
+          "option": "射出成形"
+        }
+      ]
+    },
+    {
+      "question": "DMLS 印刷における単層の一般的な厚さはどれくらいですか?",
+      "options": [
+        {
+          "option": "10～50センチメートル"
+        },
+        {
+          "option": "20～100ミクロン",
+          "is_answer": true
+        },
+        {
+          "option": "1～5ミリ"
+        },
+        {
+          "option": "0.1～0.5ナノメートル"
+        }
+      ]
+    },
+    {
+      "question": "生体適合性があるため、DMLS で医療用インプラントに広く使用されている金属はどれですか?",
+      "options": [
+        {
+          "option": "カドミウム"
+        },
+        {
+          "option": "リード"
+        },
+        {
+          "option": "水星"
+        },
+        {
+          "option": "チタン合金",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DMLS と SLM の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "DMLSはプラスチックを使用しますが、SLMは金属を使用します"
+        },
+        {
+          "option": "SLMはセラミックス専用です"
+        },
+        {
+          "option": "DMLS は焼結を使用しますが、SLM は完全溶融を使用します。",
+          "is_answer": true
+        },
+        {
+          "option": "違いはありません"
+        }
+      ]
+    },
+    {
+      "question": "DMLS マシンのビルド プレートの機能は何ですか?",
+      "options": [
+        {
+          "option": "不活性ガスを濾過するには"
+        },
+        {
+          "option": "レーザーを冷却するには"
+        },
+        {
+          "option": "パーツを構築するためのベースを提供するため",
+          "is_answer": true
+        },
+        {
+          "option": "金属粉を保管するには"
+        }
+      ]
+    },
+    {
+      "question": "DMLS 部品の表面仕上げに最も影響を与える要因はどれですか?",
+      "options": [
+        {
+          "option": "粉末の粒径",
+          "is_answer": true
+        },
+        {
+          "option": "ビルドチャンバー形状"
+        },
+        {
+          "option": "室温"
+        },
+        {
+          "option": "レーザーカラー"
+        }
+      ]
+    },
+    {
+      "question": "DMLS パーツの文脈における「異方性」とは何ですか?",
+      "options": [
+        {
+          "option": "全方向に均一な強度"
+        },
+        {
+          "option": "方向に依存する材料特性",
+          "is_answer": true
+        },
+        {
+          "option": "金属の色"
+        },
+        {
+          "option": "部品の重量"
+        }
+      ]
+    },
+    {
+      "question": "DMLS ビルドを開始する前に真空または不活性ガスのパージが必要なのはなぜですか?",
+      "options": [
+        {
+          "option": "レーザーを明るくするには"
+        },
+        {
+          "option": "粉体の密度を上げるには"
+        },
+        {
+          "option": "機械を冷却するには"
+        },
+        {
+          "option": "金属粉の酸化を防ぐため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "航空宇宙製造における DMLS の主な利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "生産時間が遅くなる"
+        },
+        {
+          "option": "幾何学的複雑性が制限されている"
+        },
+        {
+          "option": "原材料費の高騰"
+        },
+        {
+          "option": "部品集約（組立部品削減）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DMLS システムにおけるレーザー スキャナの役割は何ですか?",
+      "options": [
+        {
+          "option": "部品の寸法を測定するには"
+        },
+        {
+          "option": "金属粉を混ぜるには"
+        },
+        {
+          "option": "レーザービームを特定の座標に向けるには",
+          "is_answer": true
+        },
+        {
+          "option": "ビルドプレートをクリーニングするには"
+        }
+      ]
+    },
+    {
+      "question": "高強度部品の DMLS で一般的に使用されるステンレス鋼グレードはどれですか?",
+      "options": [
+        {
+          "option": "440℃"
+        },
+        {
+          "option": "17-4PH",
+          "is_answer": true
+        },
+        {
+          "option": "304"
+        },
+        {
+          "option": "316L"
+        }
+      ]
+    },
+    {
+      "question": "DMLS における「ボーリング」欠陥の主な原因は何ですか?",
+      "options": [
+        {
+          "option": "酸素が多すぎる"
+        },
+        {
+          "option": "機械の振動"
+        },
+        {
+          "option": "不十分なレーザーエネルギーまたは不十分な濡れ",
+          "is_answer": true
+        },
+        {
+          "option": "過度の冷却"
+        }
+      ]
+    },
+    {
+      "question": "DMLS 焼結プロセス中に金属粉末はどうなりますか?",
+      "options": [
+        {
+          "option": "プラスチックと化学的に結合しています"
+        },
+        {
+          "option": "完全に蒸発してる"
+        },
+        {
+          "option": "液体になってるよ"
+        },
+        {
+          "option": "融合して固体の塊となる",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリントにおいて、その高弾性とゴムのような特性で最もよく知られている材料はどれですか?",
+      "options": [
+        {
+          "option": "人民解放軍"
+        },
+        {
+          "option": "覗く"
+        },
+        {
+          "option": "TPU",
+          "is_answer": true
+        },
+        {
+          "option": "ナイロン"
+        }
+      ]
+    },
+    {
+      "question": "極めて高い耐熱性と機械的強度を備えているため、航空宇宙分野で広く使用されているポリマーはどれですか?",
+      "options": [
+        {
+          "option": "ABS"
+        },
+        {
+          "option": "覗く",
+          "is_answer": true
+        },
+        {
+          "option": "PETG"
+        },
+        {
+          "option": "TPU"
+        }
+      ]
+    },
+    {
+      "question": "ナイロンは主に工学用途でどのような特性を求めて選択されますか?",
+      "options": [
+        {
+          "option": "高い耐摩耗性",
+          "is_answer": true
+        },
+        {
+          "option": "低融点"
+        },
+        {
+          "option": "導電率"
+        },
+        {
+          "option": "極めて透明度の高い"
+        }
+      ]
+    },
+    {
+      "question": "柔軟な TPU フィラメントを使用して印刷する際の一般的な課題は何ですか?",
+      "options": [
+        {
+          "option": "低層密着性"
+        },
+        {
+          "option": "押出機の詰まり",
+          "is_answer": true
+        },
+        {
+          "option": "過度の脆さ"
+        },
+        {
+          "option": "高い毒性"
+        }
+      ]
+    },
+    {
+      "question": "PEEK では、反りを防ぐためにどの特定のプリンター条件が必要ですか?",
+      "options": [
+        {
+          "option": "水冷"
+        },
+        {
+          "option": "紫外線への曝露"
+        },
+        {
+          "option": "加熱チャンバー",
+          "is_answer": true
+        },
+        {
+          "option": "高湿度"
+        }
+      ]
+    },
+    {
+      "question": "吸湿性、つまり空気中の湿気を吸収することが知られている素材はどれですか?",
+      "options": [
+        {
+          "option": "TPU"
+        },
+        {
+          "option": "覗く"
+        },
+        {
+          "option": "ナイロン",
+          "is_answer": true
+        },
+        {
+          "option": "人民解放軍"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントで PEI (ポリエーテルイミド) を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "低コスト"
+        },
+        {
+          "option": "印刷のしやすさ"
+        },
+        {
+          "option": "高い熱安定性",
+          "is_answer": true
+        },
+        {
+          "option": "極めて高い柔軟性"
+        }
+      ]
+    },
+    {
+      "question": "フレキシブル TPU の印刷にはどのタイプの押出機が一般的に推奨されますか?",
+      "options": [
+        {
+          "option": "ペレット"
+        },
+        {
+          "option": "ダイレクトドライブ",
+          "is_answer": true
+        },
+        {
+          "option": "ボーデン"
+        },
+        {
+          "option": "デュアルノズル"
+        }
+      ]
+    },
+    {
+      "question": "ナイロンは次のような優れた特性を備えているため、機能部品によく使用されます。",
+      "options": [
+        {
+          "option": "脆さ"
+        },
+        {
+          "option": "電気絶縁"
+        },
+        {
+          "option": "耐衝撃性",
+          "is_answer": true
+        },
+        {
+          "option": "透明性"
+        }
+      ]
+    },
+    {
+      "question": "PEEK のおおよその融点範囲はどれくらいですか?",
+      "options": [
+        {
+          "option": "340℃～380℃",
+          "is_answer": true
+        },
+        {
+          "option": "230℃～260℃"
+        },
+        {
+          "option": "180℃～220℃"
+        },
+        {
+          "option": "400℃～450℃"
+        }
+      ]
+    },
+    {
+      "question": "TPU の重要な特性は次のうちどれですか?",
+      "options": [
+        {
+          "option": "透明性"
+        },
+        {
+          "option": "低融点"
+        },
+        {
+          "option": "高剛性"
+        },
+        {
+          "option": "耐摩耗性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ナイロンを標準の 3D プリンタで印刷するのが難しいのはなぜですか?",
+      "options": [
+        {
+          "option": "高い反り傾向",
+          "is_answer": true
+        },
+        {
+          "option": "強度が低い"
+        },
+        {
+          "option": "極度の毒性"
+        },
+        {
+          "option": "ノズルとの互換性がない"
+        }
+      ]
+    },
+    {
+      "question": "PEEK は次の理由から高性能ポリマーとみなされます。",
+      "options": [
+        {
+          "option": "高導電性"
+        },
+        {
+          "option": "生分解性"
+        },
+        {
+          "option": "とても柔らかい"
+        },
+        {
+          "option": "耐薬品性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ガスケットとシールに TPU を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "柔軟性と密閉性",
+          "is_answer": true
+        },
+        {
+          "option": "透明性"
+        },
+        {
+          "option": "剛性"
+        },
+        {
+          "option": "高い耐熱性"
+        }
+      ]
+    },
+    {
+      "question": "強度を向上させるために PEEK によく添加される添加剤はどれですか?",
+      "options": [
+        {
+          "option": "水"
+        },
+        {
+          "option": "ゴム"
+        },
+        {
+          "option": "砂糖"
+        },
+        {
+          "option": "炭素繊維",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "印刷前にナイロンフィラメントを乾燥させる主な理由は何ですか?",
+      "options": [
+        {
+          "option": "泡立ちを防ぐには",
+          "is_answer": true
+        },
+        {
+          "option": "色を増やすには"
+        },
+        {
+          "option": "体重を減らすには"
+        },
+        {
+          "option": "柔軟にするには"
+        }
+      ]
+    },
+    {
+      "question": "PEEK コンポーネントを最も多く使用しているのはどの業界ですか?",
+      "options": [
+        {
+          "option": "繊維"
+        },
+        {
+          "option": "航空宇宙",
+          "is_answer": true
+        },
+        {
+          "option": "食品包装"
+        },
+        {
+          "option": "おもちゃの製造"
+        }
+      ]
+    },
+    {
+      "question": "TPUはどの素材に分類されますか?",
+      "options": [
+        {
+          "option": "セラミック"
+        },
+        {
+          "option": "エラストマー",
+          "is_answer": true
+        },
+        {
+          "option": "金属"
+        },
+        {
+          "option": "熱硬化性樹脂"
+        }
+      ]
+    },
+    {
+      "question": "PEEK の主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "低融点"
+        },
+        {
+          "option": "強度が低い"
+        },
+        {
+          "option": "高コスト",
+          "is_answer": true
+        },
+        {
+          "option": "高い柔軟性"
+        }
+      ]
+    },
+    {
+      "question": "ナイロン部品は次のような特徴があるため、機械アセンブリでよく使用されます。",
+      "options": [
+        {
+          "option": "高い導電性"
+        },
+        {
+          "option": "低融点"
+        },
+        {
+          "option": "極めて透明度の高い"
+        },
+        {
+          "option": "低摩擦",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリントで層の高さを減らすことの主な影響は何ですか?",
+      "options": [
+        {
+          "option": "材料使用量の削減"
+        },
+        {
+          "option": "表面のディテールと滑らかさの向上",
+          "is_answer": true
+        },
+        {
+          "option": "印刷速度の向上"
+        },
+        {
+          "option": "より強力な内部充填材"
+        }
+      ]
+    },
+    {
+      "question": "等方性強度 (全方向に等しい強度) を提供することで知られている充填パターンはどれですか?",
+      "options": [
+        {
+          "option": "ジャイロイド",
+          "is_answer": true
+        },
+        {
+          "option": "グリッド"
+        },
+        {
+          "option": "同心円状"
+        },
+        {
+          "option": "ライン"
+        }
+      ]
+    },
+    {
+      "question": "「境界」または「シェル」の数を増やすと主に何が改善されますか?",
+      "options": [
+        {
+          "option": "ベッドの接着"
+        },
+        {
+          "option": "印刷速度"
+        },
+        {
+          "option": "最上層の表面仕上げ"
+        },
+        {
+          "option": "構造強度と肉厚",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "モデルをより速く印刷したい場合、どの設定を調整する必要がありますか?",
+      "options": [
+        {
+          "option": "レイヤーの高さを増やす",
+          "is_answer": true
+        },
+        {
+          "option": "充填率を増やす"
+        },
+        {
+          "option": "ノズル温度を下げる"
+        },
+        {
+          "option": "砲弾の数を増やす"
+        }
+      ]
+    },
+    {
+      "question": "スライス ソフトウェアでレイヤーの高さを測定するために使用される標準単位は何ですか?",
+      "options": [
+        {
+          "option": "ミクロン (mm)",
+          "is_answer": true
+        },
+        {
+          "option": "ピクセル"
+        },
+        {
+          "option": "インチ"
+        },
+        {
+          "option": "センチメートル"
+        }
+      ]
+    },
+    {
+      "question": "一般に印刷が最も速いが、構造的なサポートが最も少ないのはどの充填パターンですか?",
+      "options": [
+        {
+          "option": "ハニカム"
+        },
+        {
+          "option": "立方体"
+        },
+        {
+          "option": "ライン",
+          "is_answer": true
+        },
+        {
+          "option": "ジャイロイド"
+        }
+      ]
+    },
+    {
+      "question": "充填率を 100% に設定するとどうなりますか?",
+      "options": [
+        {
+          "option": "部分が空洞になってしまう"
+        },
+        {
+          "option": "パーツは固体プラスチックになります",
+          "is_answer": true
+        },
+        {
+          "option": "印刷速度が大幅に向上します"
+        },
+        {
+          "option": "レイヤーの高さが自動的に減少します"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントの外壁の厚さはどのスライサー設定で決まりますか?",
+      "options": [
+        {
+          "option": "サポート密度"
+        },
+        {
+          "option": "壁の線数 / 周長",
+          "is_answer": true
+        },
+        {
+          "option": "充填密度"
+        },
+        {
+          "option": "レイヤーの高さ"
+        }
+      ]
+    },
+    {
+      "question": "非常に低い層の高さを使用する主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "材料廃棄物の増加"
+        },
+        {
+          "option": "印刷時間の増加",
+          "is_answer": true
+        },
+        {
+          "option": "表面仕上げが悪い"
+        },
+        {
+          "option": "構造的完全性が弱い"
+        }
+      ]
+    },
+    {
+      "question": "全方向に高い強度が必要な部品にはどの充填パターンが最適ですか?",
+      "options": [
+        {
+          "option": "ジャイロイド",
+          "is_answer": true
+        },
+        {
+          "option": "グリッド"
+        },
+        {
+          "option": "ライン"
+        },
+        {
+          "option": "ジグザグ"
+        }
+      ]
+    },
+    {
+      "question": "スライス ソフトウェアにおける「インフィル密度」とは何を指しますか?",
+      "options": [
+        {
+          "option": "材料が充填されている内部容積の割合",
+          "is_answer": true
+        },
+        {
+          "option": "外殻の厚さ"
+        },
+        {
+          "option": "プリントヘッドの速度"
+        },
+        {
+          "option": "ノズルの温度"
+        }
+      ]
+    },
+    {
+      "question": "グリッド パターンではなくハニカム充填パターンを選択する理由は何ですか?",
+      "options": [
+        {
+          "option": "優れた強度対重量比",
+          "is_answer": true
+        },
+        {
+          "option": "材料の使用量が少なくなる"
+        },
+        {
+          "option": "ベッドからの取り外しも楽になりました"
+        },
+        {
+          "option": "印刷速度の向上"
+        }
+      ]
+    },
+    {
+      "question": "プリントの最上層の数を増やすとどのような影響がありますか?",
+      "options": [
+        {
+          "option": "軽量化"
+        },
+        {
+          "option": "上面の品質が向上し、隙間が少なくなります",
+          "is_answer": true
+        },
+        {
+          "option": "柔軟性の向上"
+        },
+        {
+          "option": "印刷の高速化"
+        }
+      ]
+    },
+    {
+      "question": "個々のレイヤーの厚さを制御するスライサー パラメーターはどれですか?",
+      "options": [
+        {
+          "option": "レイヤーの高さ",
+          "is_answer": true
+        },
+        {
+          "option": "充填密度"
+        },
+        {
+          "option": "初期レイヤー速度"
+        },
+        {
+          "option": "壁線数"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントにおけるインフィルの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "印刷速度を上げるには"
+        },
+        {
+          "option": "プリントを光沢のあるものにするには"
+        },
+        {
+          "option": "ノズル温度を下げるには"
+        },
+        {
+          "option": "最上位層に内部サポートを提供するため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Cura と PrusaSlicer で見られる一般的なインフィル パターンは次のうちどれですか?",
+      "options": [
+        {
+          "option": "ソリッドブロック"
+        },
+        {
+          "option": "円の塗りつぶし"
+        },
+        {
+          "option": "ジャイロイド",
+          "is_answer": true
+        },
+        {
+          "option": "三角波"
+        }
+      ]
+    },
+    {
+      "question": "壁が弱いために印刷が失敗する場合、何を増やせばよいでしょうか?",
+      "options": [
+        {
+          "option": "レイヤーの高さ"
+        },
+        {
+          "option": "充填速度"
+        },
+        {
+          "option": "ノズルサイズ"
+        },
+        {
+          "option": "壁の線数 / 周長",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "レイヤーの高さと印刷解像度の関係は何ですか?",
+      "options": [
+        {
+          "option": "レイヤーの高さが高いほど解像度が高くなります"
+        },
+        {
+          "option": "レイヤーの高さが低いほど解像度が高くなります",
+          "is_answer": true
+        },
+        {
+          "option": "レイヤーの高さは解像度に影響しません"
+        },
+        {
+          "option": "レイヤーの高さは速度にのみ影響します"
+        }
+      ]
+    },
+    {
+      "question": "「Gyroid」インフィル パターンを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "プラスチックの使用量は最小限に抑えられています"
+        },
+        {
+          "option": "全方向に優れた強度",
+          "is_answer": true
+        },
+        {
+          "option": "最速の印刷時間"
+        },
+        {
+          "option": "ビルドプレートからの取り外しが最も簡単"
+        }
+      ]
+    },
+    {
+      "question": "スライサーのどの設定が上面に穴が開くのを防ぐのに役立ちますか?",
+      "options": [
+        {
+          "option": "トップ層 / トップシェルの厚さ",
+          "is_answer": true
+        },
+        {
+          "option": "レイヤーの高さ"
+        },
+        {
+          "option": "充填密度"
+        },
+        {
+          "option": "サポート構造"
+        }
+      ]
+    },
+    {
+      "question": "高速直線移動にはどの G コード コマンドが使用されますか?",
+      "options": [
+        {
+          "option": "M104"
+        },
+        {
+          "option": "G28"
+        },
+        {
+          "option": "G0",
+          "is_answer": true
+        },
+        {
+          "option": "G1"
+        }
+      ]
+    },
+    {
+      "question": "通常、切断や印刷など、制御された直線移動に使用されるコマンドはどれですか?",
+      "options": [
+        {
+          "option": "G28"
+        },
+        {
+          "option": "M109"
+        },
+        {
+          "option": "G0"
+        },
+        {
+          "option": "G1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "G28 コマンドの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "すべての軸をホームにします",
+          "is_answer": true
+        },
+        {
+          "option": "機械を停止します"
+        },
+        {
+          "option": "フィラメントを押し出す"
+        },
+        {
+          "option": "設定温度"
+        }
+      ]
+    },
+    {
+      "question": "ノズル温度を設定し、すぐに実行を継続するコマンドはどれですか?",
+      "options": [
+        {
+          "option": "M109"
+        },
+        {
+          "option": "G0"
+        },
+        {
+          "option": "G1"
+        },
+        {
+          "option": "M104",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ノズル温度を設定し、その温度が目標に達するのを待ってから次に進むコマンドはどれですか?",
+      "options": [
+        {
+          "option": "G28"
+        },
+        {
+          "option": "G1"
+        },
+        {
+          "option": "M104"
+        },
+        {
+          "option": "M109",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "G コードでは、「E」パラメータは何を表しますか?",
+      "options": [
+        {
+          "option": "押し出し量",
+          "is_answer": true
+        },
+        {
+          "option": "終了位置"
+        },
+        {
+          "option": "エラーコード"
+        },
+        {
+          "option": "エネルギーレベル"
+        }
+      ]
+    },
+    {
+      "question": "ほとんどの 3D プリンターで垂直軸を表す座標はどれですか?",
+      "options": [
+        {
+          "option": "Z",
+          "is_answer": true
+        },
+        {
+          "option": "×"
+        },
+        {
+          "option": "Y"
+        },
+        {
+          "option": "E"
+        }
+      ]
+    },
+    {
+      "question": "CNC マシンでは通常、「X」座標は何を制御しますか?",
+      "options": [
+        {
+          "option": "奥行きの移動"
+        },
+        {
+          "option": "垂直方向の動き"
+        },
+        {
+          "option": "水平移動",
+          "is_answer": true
+        },
+        {
+          "option": "回転"
+        }
+      ]
+    },
+    {
+      "question": "標準的なデカルト マシンの「Y」座標に通常関連付けられているのはどの軸ですか?",
+      "options": [
+        {
+          "option": "押出成形"
+        },
+        {
+          "option": "奥行き/幅",
+          "is_answer": true
+        },
+        {
+          "option": "高さ"
+        },
+        {
+          "option": "速度"
+        }
+      ]
+    },
+    {
+      "question": "G コードのセミコロン (;) の目的は何ですか?",
+      "options": [
+        {
+          "option": "コメント",
+          "is_answer": true
+        },
+        {
+          "option": "行末"
+        },
+        {
+          "option": "変数宣言"
+        },
+        {
+          "option": "プログラムの開始"
+        }
+      ]
+    },
+    {
+      "question": "G コードで送り速度を設定するにはどのコマンドを使用しますか?",
+      "options": [
+        {
+          "option": "F",
+          "is_answer": true
+        },
+        {
+          "option": "T"
+        },
+        {
+          "option": "M"
+        },
+        {
+          "option": "S"
+        }
+      ]
+    },
+    {
+      "question": "通常、「S」パラメータは M コード コマンドで何を定義しますか?",
+      "options": [
+        {
+          "option": "セグメント"
+        },
+        {
+          "option": "サイズ"
+        },
+        {
+          "option": "ステップ"
+        },
+        {
+          "option": "速度または温度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "絶対位置決めにはどの G コード モードが使用されますか?",
+      "options": [
+        {
+          "option": "G90",
+          "is_answer": true
+        },
+        {
+          "option": "G0"
+        },
+        {
+          "option": "G1"
+        },
+        {
+          "option": "G91"
+        }
+      ]
+    },
+    {
+      "question": "相対 (増分) 位置決めにはどの G コード モードが使用されますか?",
+      "options": [
+        {
+          "option": "G90"
+        },
+        {
+          "option": "G91",
+          "is_answer": true
+        },
+        {
+          "option": "G0"
+        },
+        {
+          "option": "G28"
+        }
+      ]
+    },
+    {
+      "question": "M0コマンドの機能は何ですか?",
+      "options": [
+        {
+          "option": "クーラントオフ"
+        },
+        {
+          "option": "クーラントオン"
+        },
+        {
+          "option": "プログラム停止",
+          "is_answer": true
+        },
+        {
+          "option": "プログラムの開始"
+        }
+      ]
+    },
+    {
+      "question": "スピンドルまたは押出機モーターをオンにするために通常どのコマンドが使用されますか?",
+      "options": [
+        {
+          "option": "M0"
+        },
+        {
+          "option": "M3",
+          "is_answer": true
+        },
+        {
+          "option": "G0"
+        },
+        {
+          "option": "G28"
+        }
+      ]
+    },
+    {
+      "question": "G コードの「G」は何を表しますか?",
+      "options": [
+        {
+          "option": "世代"
+        },
+        {
+          "option": "グローバル"
+        },
+        {
+          "option": "ジオメトリ",
+          "is_answer": true
+        },
+        {
+          "option": "一般"
+        }
+      ]
+    },
+    {
+      "question": "スピンドルまたはエクストルーダーモーターをオフにするために使用されるコマンドはどれですか?",
+      "options": [
+        {
+          "option": "M5",
+          "is_answer": true
+        },
+        {
+          "option": "G0"
+        },
+        {
+          "option": "M3"
+        },
+        {
+          "option": "G1"
+        }
+      ]
+    },
+    {
+      "question": "G1 コマンドの「F」パラメータは何を定義しますか?",
+      "options": [
+        {
+          "option": "周波数"
+        },
+        {
+          "option": "力"
+        },
+        {
+          "option": "送り速度",
+          "is_answer": true
+        },
+        {
+          "option": "流れ"
+        }
+      ]
+    },
+    {
+      "question": "座標系をリセットするにはどのコマンドを使用しますか?",
+      "options": [
+        {
+          "option": "G91"
+        },
+        {
+          "option": "G92",
+          "is_answer": true
+        },
+        {
+          "option": "G90"
+        },
+        {
+          "option": "G28"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントにおけるレイヤーシフトの主な原因は何ですか?",
+      "options": [
+        {
+          "option": "ノズル温度が低い"
+        },
+        {
+          "option": "ベルトの張りが緩い",
+          "is_answer": true
+        },
+        {
+          "option": "高い印刷速度"
+        },
+        {
+          "option": "過度の冷却"
+        }
+      ]
+    },
+    {
+      "question": "弦鳴りを軽減するにはどの設定を調整する必要がありますか?",
+      "options": [
+        {
+          "option": "後退距離",
+          "is_answer": true
+        },
+        {
+          "option": "充填密度"
+        },
+        {
+          "option": "ベッド温度"
+        },
+        {
+          "option": "レイヤーの高さ"
+        }
+      ]
+    },
+    {
+      "question": "つばを使用する主な目的は何ですか?",
+      "options": [
+        {
+          "option": "印刷速度を上げるには"
+        },
+        {
+          "option": "ベッドの密着性を向上させるには",
+          "is_answer": true
+        },
+        {
+          "option": "糸引きを軽減するには"
+        },
+        {
+          "option": "フィラメントを節約するには"
+        }
+      ]
+    },
+    {
+      "question": "反りは主にどのような要因によって発生しますか?",
+      "options": [
+        {
+          "option": "ベルトが緩んでいる"
+        },
+        {
+          "option": "後退しすぎ"
+        },
+        {
+          "option": "プラスチックの冷却が不均一になる",
+          "is_answer": true
+        },
+        {
+          "option": "高い印刷速度"
+        }
+      ]
+    },
+    {
+      "question": "プリントがベッドに貼りつかない場合、まず何を確認する必要がありますか?",
+      "options": [
+        {
+          "option": "冷却ファンの速度"
+        },
+        {
+          "option": "ベッドレベリング",
+          "is_answer": true
+        },
+        {
+          "option": "後退速度"
+        },
+        {
+          "option": "レイヤーの高さ"
+        }
+      ]
+    },
+    {
+      "question": "ベースを暖かく保ち、反りを防ぐのに役立つコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "ヒーテッドベッド",
+          "is_answer": true
+        },
+        {
+          "option": "押出機モーター"
+        },
+        {
+          "option": "冷却ファン"
+        },
+        {
+          "option": "Z軸ロッド"
+        }
+      ]
+    },
+    {
+      "question": "後退速度が遅すぎるとどうなりますか?",
+      "options": [
+        {
+          "option": "ベッドの接着不良"
+        },
+        {
+          "option": "ストリングの増加",
+          "is_answer": true
+        },
+        {
+          "option": "ノズルの詰まり"
+        },
+        {
+          "option": "レイヤーシフト"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントで使用される「いかだ」とは何ですか?",
+      "options": [
+        {
+          "option": "レイヤーシフトを防ぐには"
+        },
+        {
+          "option": "印刷速度を上げるには"
+        },
+        {
+          "option": "プリントをより早く冷却するには"
+        },
+        {
+          "option": "プリントの安定したベースを提供するため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "フィラメントをどれだけ引き戻すかを制御する設定はどれですか?",
+      "options": [
+        {
+          "option": "ファン速度"
+        },
+        {
+          "option": "流量"
+        },
+        {
+          "option": "印刷速度"
+        },
+        {
+          "option": "後退距離",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ベルトの張力が緩む一般的な兆候は何ですか?",
+      "options": [
+        {
+          "option": "反り"
+        },
+        {
+          "option": "レイヤーシフト",
+          "is_answer": true
+        },
+        {
+          "option": "ノズル詰まり"
+        },
+        {
+          "option": "ストリングを張る"
+        }
+      ]
+    },
+    {
+      "question": "小型部品にとって冷却ファンが重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "ノズルを加熱するには"
+        },
+        {
+          "option": "ストリングを増やすには"
+        },
+        {
+          "option": "ベッドの癒着を防ぐために"
+        },
+        {
+          "option": "プラスチックを早く固めるには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "反りを防ぐのに役立つのはどれですか?",
+      "options": [
+        {
+          "option": "床温度が低い"
+        },
+        {
+          "option": "高速"
+        },
+        {
+          "option": "エンクロージャ",
+          "is_answer": true
+        },
+        {
+          "option": "ベルトが緩んでいる"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントでは「糸引き」はどのように見えるのでしょうか?",
+      "options": [
+        {
+          "option": "パーツ間の細いプラスチックの毛",
+          "is_answer": true
+        },
+        {
+          "option": "粗い表面"
+        },
+        {
+          "option": "欠落しているレイヤー"
+        },
+        {
+          "option": "シフトされたレイヤー"
+        }
+      ]
+    },
+    {
+      "question": "ノズルがベッドから遠すぎるとどうなりますか?",
+      "options": [
+        {
+          "option": "ベッドの密着性が悪い",
+          "is_answer": true
+        },
+        {
+          "option": "ノズル詰まり"
+        },
+        {
+          "option": "ストリングを張る"
+        },
+        {
+          "option": "レイヤーシフト"
+        }
+      ]
+    },
+    {
+      "question": "印刷が速すぎるとレイヤーの位置合わせにどのような影響がありますか?",
+      "options": [
+        {
+          "option": "糸引きの軽減"
+        },
+        {
+          "option": "密着性の向上"
+        },
+        {
+          "option": "より良い表面仕上げ"
+        },
+        {
+          "option": "レイヤーシフトのリスク増加",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "移動中の糸引きを防ぐのに役立つ設定はどれですか?",
+      "options": [
+        {
+          "option": "つば"
+        },
+        {
+          "option": "いかだ"
+        },
+        {
+          "option": "インフィル"
+        },
+        {
+          "option": "撤回",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ベッドの接着不良の一般的な原因は何ですか?",
+      "options": [
+        {
+          "option": "高いリトラクション"
+        },
+        {
+          "option": "印刷速度が遅い"
+        },
+        {
+          "option": "急速冷却"
+        },
+        {
+          "option": "印刷面が汚れている",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "すきま風のある部屋は 3D プリントにどのような影響を与えますか?",
+      "options": [
+        {
+          "option": "糸引きを軽減します"
+        },
+        {
+          "option": "密着性の向上"
+        },
+        {
+          "option": "レイヤーシフトを修正"
+        },
+        {
+          "option": "反りの原因となります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "レイヤーの移動に気付いた場合はどうすればよいでしょうか?",
+      "options": [
+        {
+          "option": "ファン速度を上げる"
+        },
+        {
+          "option": "床温度を下げる"
+        },
+        {
+          "option": "フィラメントを交換する"
+        },
+        {
+          "option": "ベルトの張りを確認する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "文字列の解決策は次のうちどれですか?",
+      "options": [
+        {
+          "option": "ファンの取り外し"
+        },
+        {
+          "option": "ベルトを緩める"
+        },
+        {
+          "option": "ノズル温度を下げる",
+          "is_answer": true
+        },
+        {
+          "option": "印刷速度の向上"
+        }
+      ]
+    },
+    {
+      "question": "生きた細胞をカプセル化するためにバイオプリンティングで使用される主な材料は何ですか?",
+      "options": [
+        {
+          "option": "ポリ乳酸"
+        },
+        {
+          "option": "炭素繊維"
+        },
+        {
+          "option": "ステンレス鋼"
+        },
+        {
+          "option": "ハイドロゲル",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリントしたティッシュで複製するのが最も難しいコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "血管網",
+          "is_answer": true
+        },
+        {
+          "option": "外皮層"
+        },
+        {
+          "option": "軟骨の構造"
+        },
+        {
+          "option": "脂肪組織"
+        }
+      ]
+    },
+    {
+      "question": "「オルガン・オン・チップ」技術の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "臓器の大量生産"
+        },
+        {
+          "option": "医療記録の保管"
+        },
+        {
+          "option": "薬物検査と疾患モデリング",
+          "is_answer": true
+        },
+        {
+          "option": "手術器具の交換"
+        }
+      ]
+    },
+    {
+      "question": "組織適合性を確保するためにバイオプリンティングでよく使用される細胞の種類はどれですか?",
+      "options": [
+        {
+          "option": "真菌細胞"
+        },
+        {
+          "option": "幹細胞",
+          "is_answer": true
+        },
+        {
+          "option": "死んだ細胞"
+        },
+        {
+          "option": "細菌細胞"
+        }
+      ]
+    },
+    {
+      "question": "3D バイオプリンティングにおける足場の役割は何ですか?",
+      "options": [
+        {
+          "option": "プリンターを冷却する"
+        },
+        {
+          "option": "ティッシュに色を加える"
+        },
+        {
+          "option": "電気を通す"
+        },
+        {
+          "option": "構造的なサポートを提供する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "医療における 3D バイオプリンティングの一般的な用途は次のうちどれですか?",
+      "options": [
+        {
+          "option": "人工骨の作成"
+        },
+        {
+          "option": "火傷患者への皮膚移植",
+          "is_answer": true
+        },
+        {
+          "option": "手術用ロボットの印刷"
+        },
+        {
+          "option": "病院用ベッドの製造"
+        }
+      ]
+    },
+    {
+      "question": "「バイオインク」は主に何で構成されていますか?",
+      "options": [
+        {
+          "option": "プラスチックと金属"
+        },
+        {
+          "option": "シリコンとゴム"
+        },
+        {
+          "option": "インクジェットインクと水"
+        },
+        {
+          "option": "生きた細胞とハイドロゲル",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "バイオプリント臓器において血管新生が重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "細菌の増殖を防ぐため"
+        },
+        {
+          "option": "臓器を本物のように見せるには"
+        },
+        {
+          "option": "体重を増やすには"
+        },
+        {
+          "option": "酸素や栄養を補給するため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "バイオプリンティングに最も一般的に使用される印刷方法はどれですか?",
+      "options": [
+        {
+          "option": "レーザー切断"
+        },
+        {
+          "option": "砂型鋳造"
+        },
+        {
+          "option": "射出成形"
+        },
+        {
+          "option": "押し出しベースの印刷",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "大規模な臓器を印刷する際の主な課題は何ですか?",
+      "options": [
+        {
+          "option": "細胞生存率の維持",
+          "is_answer": true
+        },
+        {
+          "option": "電気代"
+        },
+        {
+          "option": "インクの色"
+        },
+        {
+          "option": "プリンターのサイズ"
+        }
+      ]
+    },
+    {
+      "question": "臨床使用のためにバイオプリントに成功したのはどの組織タイプですか?",
+      "options": [
+        {
+          "option": "肝臓組織"
+        },
+        {
+          "option": "脳組織"
+        },
+        {
+          "option": "軟骨",
+          "is_answer": true
+        },
+        {
+          "option": "心臓弁"
+        }
+      ]
+    },
+    {
+      "question": "バイオプリンティングにおける架橋剤の機能は何ですか?",
+      "options": [
+        {
+          "option": "ノズルに注油するには"
+        },
+        {
+          "option": "色を変更するには"
+        },
+        {
+          "option": "細胞を殺すには"
+        },
+        {
+          "option": "ハイドロゲルを固めるには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "従来の臓器移植と比較したバイオプリンティングの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "医者はいらない"
+        },
+        {
+          "option": "手術よりも安い"
+        },
+        {
+          "option": "印刷速度の向上"
+        },
+        {
+          "option": "臓器拒絶反応のリスクの軽減",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "バイオプリンティングにとって重要な環境要因は次のうちどれですか?",
+      "options": [
+        {
+          "option": "高湿度"
+        },
+        {
+          "option": "無菌性",
+          "is_answer": true
+        },
+        {
+          "option": "明るい日差し"
+        },
+        {
+          "option": "大きな騒音"
+        }
+      ]
+    },
+    {
+      "question": "バイオプリンティング後にバイオリアクターを使用する目的は何ですか?",
+      "options": [
+        {
+          "option": "臓器の梱包"
+        },
+        {
+          "option": "プリンターの掃除"
+        },
+        {
+          "option": "組織の成熟",
+          "is_answer": true
+        },
+        {
+          "option": "ソフトウェアのテスト"
+        }
+      ]
+    },
+    {
+      "question": "血管構造を作成するために一般的に使用される細胞の種類はどれですか?",
+      "options": [
+        {
+          "option": "内皮細胞",
+          "is_answer": true
+        },
+        {
+          "option": "骨細胞"
+        },
+        {
+          "option": "赤血球"
+        },
+        {
+          "option": "皮膚細胞"
+        }
+      ]
+    },
+    {
+      "question": "現在のバイオプリンティング技術の主な制限は何ですか?",
+      "options": [
+        {
+          "option": "プラスチックのコストが高い"
+        },
+        {
+          "option": "解像度とスケールが制限されている",
+          "is_answer": true
+        },
+        {
+          "option": "電力不足"
+        },
+        {
+          "option": "プリンターが多すぎる"
+        }
+      ]
+    },
+    {
+      "question": "バイオプリンティングにおけるヒドロゲルの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "構造フレームとして機能する"
+        },
+        {
+          "option": "冷却剤として機能する"
+        },
+        {
+          "option": "電力の供給"
+        },
+        {
+          "option": "細胞外マトリックスの模倣",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "バイオプリンティングにおける重要な倫理的懸念は次のうちどれですか?",
+      "options": [
+        {
+          "option": "アクセスと公平性",
+          "is_answer": true
+        },
+        {
+          "option": "インク色の選択"
+        },
+        {
+          "option": "ソフトウェアのアップデート"
+        },
+        {
+          "option": "プリンターの騒音"
+        }
+      ]
+    },
+    {
+      "question": "3D バイオプリンティング スキンの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ロボットの構築"
+        },
+        {
+          "option": "ファッションデザイン"
+        },
+        {
+          "option": "創傷治癒と検査",
+          "is_answer": true
+        },
+        {
+          "option": "防水面の作成"
+        }
+      ]
+    },
+    {
+      "question": "オーバーハングに関する 3D プリントの標準「45 度ルール」とは何ですか?",
+      "options": [
+        {
+          "option": "45 度ルールはノズル温度を指します。"
+        },
+        {
+          "option": "オーバーハングは常に 45 度である必要があります。"
+        },
+        {
+          "option": "通常、最大 45 度のオーバーハングはサポートなしで印刷できます。",
+          "is_answer": true
+        },
+        {
+          "option": "10 度を超えるすべての角度にサポートが必要です。"
+        }
+      ]
+    },
+    {
+      "question": "二重押出印刷で水溶性支持体として一般的に使用される材料はどれですか?",
+      "options": [
+        {
+          "option": "PVA",
+          "is_answer": true
+        },
+        {
+          "option": "ABS"
+        },
+        {
+          "option": "PETG"
+        },
+        {
+          "option": "人民解放軍"
+        }
+      ]
+    },
+    {
+      "question": "標準のリニア サポートに対するツリー サポートの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "使用する材料が少なくなり、モデルの表面に残る跡も少なくなります。",
+          "is_answer": true
+        },
+        {
+          "option": "ビルドプレートから簡単に取り外すことができます。"
+        },
+        {
+          "option": "常に印刷が速くなります。"
+        },
+        {
+          "option": "重量部品の構造的安定性が向上します。"
+        }
+      ]
+    },
+    {
+      "question": "45 度のしきい値を超えるオーバーハングにサポートが必要なのはなぜですか?",
+      "options": [
+        {
+          "option": "印刷速度を上げるため。"
+        },
+        {
+          "option": "物体の総重量を軽減するため。"
+        },
+        {
+          "option": "印刷の色の品質を向上させるため。"
+        },
+        {
+          "option": "重力によるフィラメントの垂れ下がりを防止します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サポート密度の設定が低すぎるとどうなりますか?",
+      "options": [
+        {
+          "option": "サポートを取り外すことはできなくなります。"
+        },
+        {
+          "option": "印刷がより早く完了します。"
+        },
+        {
+          "option": "表面の仕上がりも完璧になります。"
+        },
+        {
+          "option": "サポートされている部分が崩れたり、正常に印刷されない場合があります。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PVA サポートを使用するときによくある課題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "硬すぎて水に溶けません。"
+        },
+        {
+          "option": "湿気に非常に弱いので、乾燥した状態に保つ必要があります。",
+          "is_answer": true
+        },
+        {
+          "option": "あらゆる素材との接着力が強すぎます。"
+        },
+        {
+          "option": "取り扱うと有毒です。"
+        }
+      ]
+    },
+    {
+      "question": "「サポート Z 距離」設定は何に使用されますか?",
+      "options": [
+        {
+          "option": "サポートとモデルの間のギャップを制御して、取り外しを容易にします。",
+          "is_answer": true
+        },
+        {
+          "option": "プリント全体の高さを決定します。"
+        },
+        {
+          "option": "支持壁の厚さを設定します。"
+        },
+        {
+          "option": "ベッドからのノズルの高さを調整します。"
+        }
+      ]
+    },
+    {
+      "question": "複雑で有機的な形状にはどのタイプの支持構造が最適ですか?",
+      "options": [
+        {
+          "option": "リニアグリッドサポート"
+        },
+        {
+          "option": "ソリッドブロックサポート"
+        },
+        {
+          "option": "ツリーサポート",
+          "is_answer": true
+        },
+        {
+          "option": "ジグザグサポート"
+        }
+      ]
+    },
+    {
+      "question": "「サポート インターフェイス」レイヤーの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "サポートの印刷時間を短縮します。"
+        },
+        {
+          "option": "サポート構造をより強固にするため。"
+        },
+        {
+          "option": "サポートの上にモデルを印刷するための滑らかな表面を提供します。",
+          "is_answer": true
+        },
+        {
+          "option": "サポートの色を変更します。"
+        }
+      ]
+    },
+    {
+      "question": "プリントに大きな平らなオーバーハングがある場合、どのサポート パターンが最も効率的ですか?",
+      "options": [
+        {
+          "option": "線またはジグザグ",
+          "is_answer": true
+        },
+        {
+          "option": "同心円状"
+        },
+        {
+          "option": "なし、サポートは必要ありません"
+        },
+        {
+          "option": "木"
+        }
+      ]
+    },
+    {
+      "question": "サポートを多用しすぎることの主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "後処理時間と材料の無駄が増加します。",
+          "is_answer": true
+        },
+        {
+          "option": "印刷物が重くなりすぎます。"
+        },
+        {
+          "option": "プリンターが過熱します。"
+        },
+        {
+          "option": "プリントの色が落ちてしまいます。"
+        }
+      ]
+    },
+    {
+      "question": "モデルのどの程度をサポートでカバーする必要があるかを決定するのはどの設定ですか?",
+      "options": [
+        {
+          "option": "サポートオーバーハング角度",
+          "is_answer": true
+        },
+        {
+          "option": "サポート密度"
+        },
+        {
+          "option": "サポートパターン"
+        },
+        {
+          "option": "Z距離をサポート"
+        }
+      ]
+    },
+    {
+      "question": "「サポートルーフ」を使用するメリットは何ですか?",
+      "options": [
+        {
+          "option": "モデルが置かれる密度の高い層が作成され、表面の品質が向上します。",
+          "is_answer": true
+        },
+        {
+          "option": "サポート構造の高さが高くなります。"
+        },
+        {
+          "option": "サポートがベッドにくっつくのを防ぎます。"
+        },
+        {
+          "option": "これにより、サポートをより速く印刷できるようになります。"
+        }
+      ]
+    },
+    {
+      "question": "モデルとは異なる素材でサポートを印刷できますか?",
+      "options": [
+        {
+          "option": "はい、プリンターに二重押し出し機能がある場合は可能です。",
+          "is_answer": true
+        },
+        {
+          "option": "プリンターが樹脂プリンターの場合のみ。"
+        },
+        {
+          "option": "いいえ、それは不可能です。"
+        },
+        {
+          "option": "素材が同色の場合に限ります。"
+        }
+      ]
+    },
+    {
+      "question": "「サポート密度」は何で測定されますか?",
+      "options": [
+        {
+          "option": "グラム(g)"
+        },
+        {
+          "option": "度 (°)"
+        },
+        {
+          "option": "パーセンテージ (%)",
+          "is_answer": true
+        },
+        {
+          "option": "ミリメートル (mm)"
+        }
+      ]
+    },
+    {
+      "question": "一般的なサポート パターンは次のうちどれですか?",
+      "options": [
+        {
+          "option": "固体"
+        },
+        {
+          "option": "透明"
+        },
+        {
+          "option": "グリッド",
+          "is_answer": true
+        },
+        {
+          "option": "液体"
+        }
+      ]
+    },
+    {
+      "question": "「サポート オーバーハング角度」が 0 度に設定されている場合はどうなりますか?",
+      "options": [
+        {
+          "option": "垂直の壁のみにサポートがあります。"
+        },
+        {
+          "option": "プリンターが動作しなくなります。"
+        },
+        {
+          "option": "モデルのすべての部分にサポートが付いています。",
+          "is_answer": true
+        },
+        {
+          "option": "サポートは生成されません。"
+        }
+      ]
+    },
+    {
+      "question": "「どこでも」サポートではなく「タッチ ビルドプレート」サポートを選択するのはなぜですか?",
+      "options": [
+        {
+          "option": "モデル内部のサポートが除去しにくくなるのを避けるため。",
+          "is_answer": true
+        },
+        {
+          "option": "プリントをより芸術的に見せるため。"
+        },
+        {
+          "option": "より多くのフィラメントを使用するため。"
+        },
+        {
+          "option": "総印刷時間を長くするには。"
+        }
+      ]
+    },
+    {
+      "question": "サポート材としての PVA の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "構造をサポートするための最も強力な材料です。"
+        },
+        {
+          "option": "入手可能な最も安価な材料です。"
+        },
+        {
+          "option": "何度も再利用できます。"
+        },
+        {
+          "option": "水に溶けるので表面がきれいになります。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「横展開支援」の目的は何ですか？",
+      "options": [
+        {
+          "option": "サポートを高くするため。"
+        },
+        {
+          "option": "サポートエリアを水平方向に拡張し、安定性を向上させます。",
+          "is_answer": true
+        },
+        {
+          "option": "サポート密度を減らすため。"
+        },
+        {
+          "option": "サポートの色を変更します。"
+        }
+      ]
+    },
+    {
+      "question": "ほとんどの大規模建築用 3D プリンターで使用される主な材料は何ですか?",
+      "options": [
+        {
+          "option": "溶融プラスチック"
+        },
+        {
+          "option": "圧縮粘土"
+        },
+        {
+          "option": "特殊コンクリートモルタル",
+          "is_answer": true
+        },
+        {
+          "option": "鉄筋"
+        }
+      ]
+    },
+    {
+      "question": "フレーム構造を使用してプリント ヘッドを構築現場全体で移動させるプリンタ システムのタイプはどれですか?",
+      "options": [
+        {
+          "option": "デルタアームシステム"
+        },
+        {
+          "option": "ベルトコンベアシステム"
+        },
+        {
+          "option": "ガントリーシステム",
+          "is_answer": true
+        },
+        {
+          "option": "ドローン群システム"
+        }
+      ]
+    },
+    {
+      "question": "災害が発生しやすい地域における 3D プリント住宅の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "飛行能力"
+        },
+        {
+          "option": "素早い施工スピード",
+          "is_answer": true
+        },
+        {
+          "option": "電気は必要ありません"
+        },
+        {
+          "option": "土地代ゼロ"
+        }
+      ]
+    },
+    {
+      "question": "なぜ「速乾性」モルタルが建築 3D プリントに不可欠なのでしょうか?",
+      "options": [
+        {
+          "option": "プリンターの過熱を防ぐには"
+        },
+        {
+          "option": "家の重量を軽くするには"
+        },
+        {
+          "option": "後続のレイヤーをすぐにサポートするには",
+          "is_answer": true
+        },
+        {
+          "option": "壁の色を変えるには"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントを使用して火星に生息地を構築する際の主な課題は何ですか?",
+      "options": [
+        {
+          "option": "資材や設備の輸送",
+          "is_answer": true
+        },
+        {
+          "option": "酸素過剰"
+        },
+        {
+          "option": "日光不足"
+        },
+        {
+          "option": "高重力"
+        }
+      ]
+    },
+    {
+      "question": "3D プリンターのどのコンポーネントが建築材料の流れを制御しますか?",
+      "options": [
+        {
+          "option": "電源"
+        },
+        {
+          "option": "押出機のノズル",
+          "is_answer": true
+        },
+        {
+          "option": "冷却ファン"
+        },
+        {
+          "option": "Wi-Fiアンテナ"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントは従来の方法と比べて建設廃棄物をどのように削減しますか?",
+      "options": [
+        {
+          "option": "建築家の必要性をなくすことで、"
+        },
+        {
+          "option": "真空中で印刷することで"
+        },
+        {
+          "option": "再生紙を使用することで"
+        },
+        {
+          "option": "必要な場所にのみ材料を堆積することにより",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "建設 3D プリンティングにおける CAD ソフトウェアの役割は何ですか?",
+      "options": [
+        {
+          "option": "クレーンの操作"
+        },
+        {
+          "option": "コンクリートを混ぜる"
+        },
+        {
+          "option": "現場の掃除"
+        },
+        {
+          "option": "デジタルで構造を設計する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリントハウジングの共通の利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "エネルギー消費量の増加"
+        },
+        {
+          "option": "限られた建築形状"
+        },
+        {
+          "option": "人件費の削減",
+          "is_answer": true
+        },
+        {
+          "option": "建設時間が長くなる"
+        }
+      ]
+    },
+    {
+      "question": "3D 建築でロボット アームを使用する主な目的は何ですか?",
+      "options": [
+        {
+          "option": "壁を塗るには"
+        },
+        {
+          "option": "敷地内に電気を供給するため"
+        },
+        {
+          "option": "動きの正確さと柔軟性",
+          "is_answer": true
+        },
+        {
+          "option": "人間の警備員に代わるには"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントにおける「スライサー」とは何ですか?",
+      "options": [
+        {
+          "option": "コンクリートブロックを切断するための工具です。"
+        },
+        {
+          "option": "モルタルを混ぜる機械です"
+        },
+        {
+          "option": "作業者のための安全装置"
+        },
+        {
+          "option": "3Dモデルをプリンターの指示に変換するソフトウェア",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリント中に監視することが最も重要な環境要因はどれですか?",
+      "options": [
+        {
+          "option": "Wind speed only"
+        },
+        {
+          "option": "温度と湿度",
+          "is_answer": true
+        },
+        {
+          "option": "Soil pH level"
+        },
+        {
+          "option": "Number of birds nearby"
+        }
+      ]
+    },
+    {
+      "question": "手頃な価格の住宅における 3D プリントの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "材料費と人件費の削減",
+          "is_answer": true
+        },
+        {
+          "option": "高価な専用ツールが必要"
+        },
+        {
+          "option": "豪華な機能が増えました"
+        },
+        {
+          "option": "超高層ビルでのみ機能します"
+        }
+      ]
+    },
+    {
+      "question": "3D プリンターは壁の補強をどのように処理するのでしょうか?",
+      "options": [
+        {
+          "option": "スチールバーまたは繊維をプリントに挿入することにより、",
+          "is_answer": true
+        },
+        {
+          "option": "By using only water"
+        },
+        {
+          "option": "By using wood panels"
+        },
+        {
+          "option": "中空の壁のみを印刷することで"
+        }
+      ]
+    },
+    {
+      "question": "火星の 3D プリントに地元の土壌を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "It is cheaper to buy"
+        },
+        {
+          "option": "重い物質を地球から輸送する必要性を軽減します",
+          "is_answer": true
+        },
+        {
+          "option": "家の見た目が良くなります"
+        },
+        {
+          "option": "It is easier to clean"
+        }
+      ]
+    },
+    {
+      "question": "現在の建設 3D プリンティングの制限は次のうちどれですか?",
+      "options": [
+        {
+          "option": "Too fast to be safe"
+        },
+        {
+          "option": "必要な労働者が多すぎる"
+        },
+        {
+          "option": "平らな場所では印刷できない"
+        },
+        {
+          "option": "印刷可能な素材の範囲が限られている",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3Dプリンターの「ノズル」とは何ですか?",
+      "options": [
+        {
+          "option": "プリンターのベース部分"
+        },
+        {
+          "option": "材料が押し出される先端部分",
+          "is_answer": true
+        },
+        {
+          "option": "電源ケーブル"
+        },
+        {
+          "option": "コンピューターの画面"
+        }
+      ]
+    },
+    {
+      "question": "災害救援に 3D プリントを使用する主な目的は何ですか?",
+      "options": [
+        {
+          "option": "食料品の保管に"
+        },
+        {
+          "option": "アートインスタレーションを作成するには"
+        },
+        {
+          "option": "素早く耐久性のあるシェルターを提供するために",
+          "is_answer": true
+        },
+        {
+          "option": "高級ホテルを建てるには"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントは建築家の設計の自由にどのような影響を与えるのでしょうか?",
+      "options": [
+        {
+          "option": "デザインを正方形のみに制限します"
+        },
+        {
+          "option": "デザインを強制的に小さくする"
+        },
+        {
+          "option": "曲線の使用を防止します"
+        },
+        {
+          "option": "複雑で有機的な形状を実現",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ほとんどの移動式建設 3D プリンターの主なエネルギー源は何ですか?",
+      "options": [
+        {
+          "option": "電気（バッテリーまたは発電機）",
+          "is_answer": true
+        },
+        {
+          "option": "蒸気力"
+        },
+        {
+          "option": "石炭の燃焼"
+        },
+        {
+          "option": "肉体労働"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントと 4D プリントの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "プラスチックの代わりに金属を使用する"
+        },
+        {
+          "option": "印刷されるオブジェクトのサイズ"
+        },
+        {
+          "option": "形状変化の次元として時間を追加",
+          "is_answer": true
+        },
+        {
+          "option": "印刷プロセスの速度"
+        }
+      ]
+    },
+    {
+      "question": "形状記憶効果を可能にするために 4D プリントで一般的に使用される材料はどれですか?",
+      "options": [
+        {
+          "option": "スマートな形状記憶ポリマー",
+          "is_answer": true
+        },
+        {
+          "option": "標準的な PLA プラスチック"
+        },
+        {
+          "option": "頑丈なコンクリートブロック"
+        },
+        {
+          "option": "純粋な液体の水"
+        }
+      ]
+    },
+    {
+      "question": "4D 形状の変換を引き起こすために使用される一般的な環境刺激は次のうちどれですか?",
+      "options": [
+        {
+          "option": "音波"
+        },
+        {
+          "option": "無線信号"
+        },
+        {
+          "option": "熱",
+          "is_answer": true
+        },
+        {
+          "option": "真空圧力"
+        }
+      ]
+    },
+    {
+      "question": "4D プリントされたオブジェクトが元の形状に戻ることを可能にする特性は何ですか?",
+      "options": [
+        {
+          "option": "伸縮性のみ"
+        },
+        {
+          "option": "形状記憶効果",
+          "is_answer": true
+        },
+        {
+          "option": "磁気共鳴"
+        },
+        {
+          "option": "熱伝導率"
+        }
+      ]
+    },
+    {
+      "question": "自己組織化構造の 4D プリンティングから最も恩恵を受けるのはどの業界でしょうか?",
+      "options": [
+        {
+          "option": "食品加工"
+        },
+        {
+          "option": "織物織り"
+        },
+        {
+          "option": "航空宇宙および建設",
+          "is_answer": true
+        },
+        {
+          "option": "製紙"
+        }
+      ]
+    },
+    {
+      "question": "特定の 4D プリント ハイドロゲルにおける水分の役割は何ですか?",
+      "options": [
+        {
+          "option": "素材の破損を防ぎます"
+        },
+        {
+          "option": "腫れや収縮を引き起こす刺激として作用します。",
+          "is_answer": true
+        },
+        {
+          "option": "材料に導電性を与えます"
+        },
+        {
+          "option": "冷却剤として機能します"
+        }
+      ]
+    },
+    {
+      "question": "4D プリンティングの概念の先駆者としてよく評価されるのは誰ですか?",
+      "options": [
+        {
+          "option": "イーロン・マスク"
+        },
+        {
+          "option": "スティーブ・ジョブズ"
+        },
+        {
+          "option": "ビル・ゲイツ"
+        },
+        {
+          "option": "スカイラー・ティビッツ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "医療における 4D プリンティングの応用可能性があるのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "自動調整医療用ステント",
+          "is_answer": true
+        },
+        {
+          "option": "3Dプリントされた食品"
+        },
+        {
+          "option": "重機部品"
+        },
+        {
+          "option": "標準的なプラスチック製のおもちゃ"
+        }
+      ]
+    },
+    {
+      "question": "4D プリンティングにおける形状記憶ポリマーの主なエネルギー源は何ですか?",
+      "options": [
+        {
+          "option": "風力エネルギー"
+        },
+        {
+          "option": "原子力エネルギー"
+        },
+        {
+          "option": "熱エネルギー",
+          "is_answer": true
+        },
+        {
+          "option": "重力エネルギー"
+        }
+      ]
+    },
+    {
+      "question": "4D プリントにおいて光はどのように刺激として作用するのでしょうか?",
+      "options": [
+        {
+          "option": "光応答性化学反応を引き起こすことにより",
+          "is_answer": true
+        },
+        {
+          "option": "素材表面を加熱することで"
+        },
+        {
+          "option": "空気圧を変えることで"
+        },
+        {
+          "option": "物体を振動させることで"
+        }
+      ]
+    },
+    {
+      "question": "従来の製造と比較した 4D プリンティングの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "複雑で適応性のある構造を作成する能力",
+          "is_answer": true
+        },
+        {
+          "option": "原材料コストの削減"
+        },
+        {
+          "option": "コンピューターによるデザインは不要"
+        },
+        {
+          "option": "すべてのオブジェクトの印刷速度が高速化"
+        }
+      ]
+    },
+    {
+      "question": "材料が元の形状を記憶する能力を表す用語はどれですか?",
+      "options": [
+        {
+          "option": "塑性変形"
+        },
+        {
+          "option": "熱膨張"
+        },
+        {
+          "option": "形状記憶効果",
+          "is_answer": true
+        },
+        {
+          "option": "分子結合"
+        }
+      ]
+    },
+    {
+      "question": "今日の 4D プリンティング技術における主な課題は何ですか?",
+      "options": [
+        {
+          "option": "変換プロセスの予測と制御",
+          "is_answer": true
+        },
+        {
+          "option": "3Dプリンターが不足している"
+        },
+        {
+          "option": "電気代が高い"
+        },
+        {
+          "option": "プラスチックを見つけるのが難しい"
+        }
+      ]
+    },
+    {
+      "question": "4D プリンティングの刺激応答構造に使用される一般的な材料は次のうちどれですか?",
+      "options": [
+        {
+          "option": "標準ガラス"
+        },
+        {
+          "option": "純銅"
+        },
+        {
+          "option": "ヒドロゲル",
+          "is_answer": true
+        },
+        {
+          "option": "無垢材"
+        }
+      ]
+    },
+    {
+      "question": "4D プリンティングにおける「4 次元」とは何ですか?",
+      "options": [
+        {
+          "option": "重量"
+        },
+        {
+          "option": "時間",
+          "is_answer": true
+        },
+        {
+          "option": "色"
+        },
+        {
+          "option": "奥行き"
+        }
+      ]
+    },
+    {
+      "question": "4D プリンティング ソフトウェアの重要なコンポーネントは次のうちどれですか?",
+      "options": [
+        {
+          "option": "基本的なワードプロセッサ"
+        },
+        {
+          "option": "形状変形シミュレーション",
+          "is_answer": true
+        },
+        {
+          "option": "画像フィルタリング"
+        },
+        {
+          "option": "音声録音"
+        }
+      ]
+    },
+    {
+      "question": "刺激を取り除くと、4D プリントされたオブジェクトはどうなりますか?",
+      "options": [
+        {
+          "option": "元の状態に戻る場合もあれば、新しい状態に留まる場合もあります。",
+          "is_answer": true
+        },
+        {
+          "option": "液体になります"
+        },
+        {
+          "option": "消えてしまう"
+        },
+        {
+          "option": "すぐに爆発してしまう"
+        }
+      ]
+    },
+    {
+      "question": "なぜ 4D プリンティングは持続可能な技術だと考えられているのでしょうか?",
+      "options": [
+        {
+          "option": "オブジェクトを小さくします"
+        },
+        {
+          "option": "リサイクルされた空気のみを使用します"
+        },
+        {
+          "option": "適応性のある多機能部品を作成することで無駄を削減できます",
+          "is_answer": true
+        },
+        {
+          "option": "動作にエネルギーを必要としません"
+        }
+      ]
+    },
+    {
+      "question": "4D プリンティングの研究の主な目標は何ですか?",
+      "options": [
+        {
+          "option": "空間内のオブジェクトを印刷するには"
+        },
+        {
+          "option": "家庭用プリンターを安くするには"
+        },
+        {
+          "option": "刺激に対して予測通りに反応する材料を作成するには",
+          "is_answer": true
+        },
+        {
+          "option": "すべての 3D プリントを置き換えるには"
+        }
+      ]
+    },
+    {
+      "question": "CLIP が継続的に印刷できるようにする主なメカニズムは何ですか?",
+      "options": [
+        {
+          "option": "酸素透過窓",
+          "is_answer": true
+        },
+        {
+          "option": "機械的振動"
+        },
+        {
+          "option": "高圧レーザー"
+        },
+        {
+          "option": "加熱された樹脂タンク"
+        }
+      ]
+    },
+    {
+      "question": "CLIP テクノロジーにおける「デッド ゾーン」の役割は何ですか?",
+      "options": [
+        {
+          "option": "印刷速度の向上"
+        },
+        {
+          "option": "窓部分での樹脂の硬化を防ぎます。",
+          "is_answer": true
+        },
+        {
+          "option": "レジンを瞬時に硬化します"
+        },
+        {
+          "option": "印刷部分を冷却します"
+        }
+      ]
+    },
+    {
+      "question": "CLIP テクノロジーを開発した会社はどこですか?",
+      "options": [
+        {
+          "option": "カーボン3D",
+          "is_answer": true
+        },
+        {
+          "option": "3D システム"
+        },
+        {
+          "option": "フォームラボ"
+        },
+        {
+          "option": "ストラタシス"
+        }
+      ]
+    },
+    {
+      "question": "CLIP は従来の SLA 3D プリントとどう違うのですか?",
+      "options": [
+        {
+          "option": "レイヤーごとではなく連続的です",
+          "is_answer": true
+        },
+        {
+          "option": "光源は必要ありません"
+        },
+        {
+          "option": "金属粉を使用しております"
+        },
+        {
+          "option": "SLAより遅い"
+        }
+      ]
+    },
+    {
+      "question": "CLIP で阻害層を作成するために使用されるガスは何ですか?",
+      "options": [
+        {
+          "option": "アルゴン"
+        },
+        {
+          "option": "二酸化炭素"
+        },
+        {
+          "option": "窒素"
+        },
+        {
+          "option": "酸素",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "表面仕上げに関するCLIPの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "目に見える層のない滑らかな表面",
+          "is_answer": true
+        },
+        {
+          "option": "メタリック仕上げ"
+        },
+        {
+          "option": "高い気孔率"
+        },
+        {
+          "option": "ザラザラした質感"
+        }
+      ]
+    },
+    {
+      "question": "CLIPでは通常どのような種類の光源が使用されますか?",
+      "options": [
+        {
+          "option": "可視レーザー"
+        },
+        {
+          "option": "X線"
+        },
+        {
+          "option": "赤外線"
+        },
+        {
+          "option": "紫外線",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CLIP印刷で使用される主な素材は何ですか?",
+      "options": [
+        {
+          "option": "金属合金"
+        },
+        {
+          "option": "フォトポリマー樹脂",
+          "is_answer": true
+        },
+        {
+          "option": "熱可塑性フィラメント"
+        },
+        {
+          "option": "セラミックパウダー"
+        }
+      ]
+    },
+    {
+      "question": "CLIP が従来の 3D プリントよりも大幅に速いのはなぜですか?",
+      "options": [
+        {
+          "option": "レイヤーを停止することなく継続的に成長",
+          "is_answer": true
+        },
+        {
+          "option": "自動材料供給"
+        },
+        {
+          "option": "より速い冷却"
+        },
+        {
+          "option": "より高い熱強度"
+        }
+      ]
+    },
+    {
+      "question": "CLIPの酸素透過窓の機能は何ですか?",
+      "options": [
+        {
+          "option": "酸素が界面での重合を阻害できるようにする",
+          "is_answer": true
+        },
+        {
+          "option": "光をフィルターします"
+        },
+        {
+          "option": "印刷物をサポートします"
+        },
+        {
+          "option": "樹脂を冷却します"
+        }
+      ]
+    },
+    {
+      "question": "CLIP の「デッド ゾーン」を表す用語はどれですか?",
+      "options": [
+        {
+          "option": "ビルドプレート"
+        },
+        {
+          "option": "硬化ゾーン"
+        },
+        {
+          "option": "樹脂溜まり"
+        },
+        {
+          "option": "阻害層",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「硬化ゾーン」の樹脂はどうなるのでしょうか?",
+      "options": [
+        {
+          "option": "光が当たると固まる",
+          "is_answer": true
+        },
+        {
+          "option": "蒸発する"
+        },
+        {
+          "option": "ガスになってしまう"
+        },
+        {
+          "option": "液体のままです"
+        }
+      ]
+    },
+    {
+      "question": "CLIP テクノロジーは、どの 3D プリンティング カテゴリのサブセットですか?",
+      "options": [
+        {
+          "option": "溶融堆積モデリング"
+        },
+        {
+          "option": "選択的レーザー焼結"
+        },
+        {
+          "option": "バット光重合",
+          "is_answer": true
+        },
+        {
+          "option": "バインダージェッティング"
+        }
+      ]
+    },
+    {
+      "question": "CLIP にレイヤーラインがないことの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "色精度の向上"
+        },
+        {
+          "option": "等方性の機械的性質",
+          "is_answer": true
+        },
+        {
+          "option": "材料費の削減"
+        },
+        {
+          "option": "印刷速度の向上"
+        }
+      ]
+    },
+    {
+      "question": "CLIPシステムにおけるプロジェクターの役割は何ですか?",
+      "options": [
+        {
+          "option": "ビルドプラットフォームを移動します"
+        },
+        {
+          "option": "光のパターンを投影して樹脂を硬化させます",
+          "is_answer": true
+        },
+        {
+          "option": "酸素レベルを監視します"
+        },
+        {
+          "option": "樹脂を混ぜ合わせます"
+        }
+      ]
+    },
+    {
+      "question": "工業製造における CLIP の主な利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "試作専用"
+        },
+        {
+          "option": "材料の選択が限られている"
+        },
+        {
+          "option": "最終用途部品の高速生産",
+          "is_answer": true
+        },
+        {
+          "option": "高いエネルギー消費量"
+        }
+      ]
+    },
+    {
+      "question": "酸素阻害層が厚すぎるとどうなるでしょうか?",
+      "options": [
+        {
+          "option": "機械がオーバーヒートしてしまいます"
+        },
+        {
+          "option": "レジンはすぐに固まります"
+        },
+        {
+          "option": "プリントが硬くなりすぎる"
+        },
+        {
+          "option": "パーツがビルドプレートに接着しない可能性があります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CLIP プリンターの「ビルド プレート」とは何ですか?",
+      "options": [
+        {
+          "option": "部品が形成される表面",
+          "is_answer": true
+        },
+        {
+          "option": "光源"
+        },
+        {
+          "option": "冷却ファン"
+        },
+        {
+          "option": "樹脂容器は"
+        }
+      ]
+    },
+    {
+      "question": "CLIP プリント中にビルド プレートはどのように移動しますか?",
+      "options": [
+        {
+          "option": "連続的に上に移動します",
+          "is_answer": true
+        },
+        {
+          "option": "高速で回転します"
+        },
+        {
+          "option": "段階的に下に移動します"
+        },
+        {
+          "option": "静止したままです"
+        }
+      ]
+    },
+    {
+      "question": "CLIP の継続的プロセスの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "カラー印刷が可能"
+        },
+        {
+          "option": "電力使用量の削減"
+        },
+        {
+          "option": "メカニカルレイヤーアーティファクトの除去",
+          "is_answer": true
+        },
+        {
+          "option": "樹脂廃棄物の削減"
+        }
+      ]
+    },
+    {
+      "question": "ほとんどの食品 3D プリンターで材料を堆積するために使用される主なメカニズムは何ですか?",
+      "options": [
+        {
+          "option": "バインダージェッティング"
+        },
+        {
+          "option": "押出成形",
+          "is_answer": true
+        },
+        {
+          "option": "光造形"
+        },
+        {
+          "option": "レーザー焼結"
+        }
+      ]
+    },
+    {
+      "question": "室温で固化する性質があるため、食品 3D プリンティングで最もよく使用される材料はどれですか?",
+      "options": [
+        {
+          "option": "パン生地"
+        },
+        {
+          "option": "米"
+        },
+        {
+          "option": "チョコレート",
+          "is_answer": true
+        },
+        {
+          "option": "レタス"
+        }
+      ]
+    },
+    {
+      "question": "3D 食品プリンティングは、嚥下障害のある高齢患者にどのようなメリットをもたらしますか?",
+      "options": [
+        {
+          "option": "柔らかく、栄養価が高く、見た目も美しいピューレ食品を作成することにより、",
+          "is_answer": true
+        },
+        {
+          "option": "塩分濃度を高めることで"
+        },
+        {
+          "option": "ハードキャンディーを印刷することで"
+        },
+        {
+          "option": "たんぱく質の摂取量を減らすことで"
+        }
+      ]
+    },
+    {
+      "question": "細胞培養肉を 3D プリントする際の主な課題は何ですか?",
+      "options": [
+        {
+          "option": "調理ができないこと"
+        },
+        {
+          "option": "水の値段が高い"
+        },
+        {
+          "option": "風味の欠如"
+        },
+        {
+          "option": "複雑な構造幾何学形状と質感の実現",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "押し出しベースの 3D プリントに最適な食品の粘稠度のタイプはどれですか?",
+      "options": [
+        {
+          "option": "気体状"
+        },
+        {
+          "option": "固体ブロック"
+        },
+        {
+          "option": "ピューレ状またはペースト状",
+          "is_answer": true
+        },
+        {
+          "option": "結晶質"
+        }
+      ]
+    },
+    {
+      "question": "個別の栄養を実現するための 3D プリント食品の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "ビタミンとミネラルの含有量を個人に合わせてカスタマイズする",
+          "is_answer": true
+        },
+        {
+          "option": "食べ物をプラスチックのような味にする"
+        },
+        {
+          "option": "電子レンジよりも速く食品を印刷する"
+        },
+        {
+          "option": "食べ物からすべてのカロリーを取り除く"
+        }
+      ]
+    },
+    {
+      "question": "印刷適性を高めるためにピューレ状の食品によく添加される物質はどれですか?",
+      "options": [
+        {
+          "option": "ハイドロコロイドまたは増粘剤",
+          "is_answer": true
+        },
+        {
+          "option": "プラスチックビーズ"
+        },
+        {
+          "option": "砂"
+        },
+        {
+          "option": "純アルコール"
+        }
+      ]
+    },
+    {
+      "question": "チョコレートの 3D プリンティングにおいて温度制御はどのような役割を果たしますか?",
+      "options": [
+        {
+          "option": "チョコレートの色が変わります"
+        },
+        {
+          "option": "チョコレートが押出成形に適切な粘度を維持できるようにします。",
+          "is_answer": true
+        },
+        {
+          "option": "チョコレートが溶けるのを防ぎます"
+        },
+        {
+          "option": "チョコレートの甘さが引き立ちますよ"
+        }
+      ]
+    },
+    {
+      "question": "3D 食品プリンティングで植物ベースのタンパク質を使用する主な目的は何ですか?",
+      "options": [
+        {
+          "option": "食事の重量を増やすには"
+        },
+        {
+          "option": "暗闇で食べ物を光らせるには"
+        },
+        {
+          "option": "特定の食感を備えた持続可能な肉の代替品を作成する",
+          "is_answer": true
+        },
+        {
+          "option": "食べ物を食べられなくなるようにするには"
+        }
+      ]
+    },
+    {
+      "question": "3D プリント食品の一般的な後処理ステップは次のうちどれですか?",
+      "options": [
+        {
+          "option": "サンドペーパーで磨く"
+        },
+        {
+          "option": "1ヶ月間冷凍"
+        },
+        {
+          "option": "油絵の具で絵を描く"
+        },
+        {
+          "option": "焼いたり脱水したりする",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリントが「廃棄物ゼロ」の料理技術とみなされるのはなぜですか?",
+      "options": [
+        {
+          "option": "電気を使わないので"
+        },
+        {
+          "option": "必要な量の成分だけを使用しているため、",
+          "is_answer": true
+        },
+        {
+          "option": "プラスチック板を再利用しているので"
+        },
+        {
+          "option": "食べ物がなくなるから"
+        }
+      ]
+    },
+    {
+      "question": "宇宙旅行の食品における 3D プリントの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "月の石から食べ物を印刷する"
+        },
+        {
+          "option": "食べ物を地球の味にする"
+        },
+        {
+          "option": "宇宙飛行士向けの効率的な保管とカスタマイズされた栄養補給",
+          "is_answer": true
+        },
+        {
+          "option": "宇宙船の軽量化"
+        }
+      ]
+    },
+    {
+      "question": "3D フード プリンターのどのコンポーネントが食用材料を保持しますか?",
+      "options": [
+        {
+          "option": "ビルドプレート"
+        },
+        {
+          "option": "レーザーヘッド"
+        },
+        {
+          "option": "シリンジまたはカートリッジ",
+          "is_answer": true
+        },
+        {
+          "option": "冷却ファン"
+        }
+      ]
+    },
+    {
+      "question": "複雑な食品形状を 3D プリントする主な利点は何ですか?",
+      "options": [
+        {
+          "option": "栄養価が下がってしまう"
+        },
+        {
+          "option": "食べ物が噛みにくくなる"
+        },
+        {
+          "option": "調理時間を増やす"
+        },
+        {
+          "option": "強化された美的魅力と独特の口当たり",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリントによるカスタマイズされた栄養補給に最も関心を持っているのはどの業界部門ですか?",
+      "options": [
+        {
+          "option": "建設"
+        },
+        {
+          "option": "繊維"
+        },
+        {
+          "option": "自動車"
+        },
+        {
+          "option": "ヘルスケアと老人医療",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "食品における「バイオプリンティング」とは何ですか?",
+      "options": [
+        {
+          "option": "プラスチックだけを使って食品を印刷"
+        },
+        {
+          "option": "培養肉などの生体細胞を使った食品の印刷",
+          "is_answer": true
+        },
+        {
+          "option": "ロボットを使った食品の印刷"
+        },
+        {
+          "option": "太陽光を利用した食品の印刷"
+        }
+      ]
+    },
+    {
+      "question": "3D 食品印刷を大量生産にスケールアップする際の共通の課題は何ですか?",
+      "options": [
+        {
+          "option": "食べ物が健康的すぎる"
+        },
+        {
+          "option": "食べ物が高すぎる"
+        },
+        {
+          "option": "成分の不足"
+        },
+        {
+          "option": "従来の製造に比べて印刷速度が遅い",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリントはピューレ状の食品の食感にどのような影響を与えるのでしょうか?",
+      "options": [
+        {
+          "option": "内部構造と密度を正確に制御できます。",
+          "is_answer": true
+        },
+        {
+          "option": "食べ物を液体にしてくれます"
+        },
+        {
+          "option": "全ての風味を消してしまいます"
+        },
+        {
+          "option": "食べ物が焦げてしまいます"
+        }
+      ]
+    },
+    {
+      "question": "食品 3D プリンターのノズルの重要な要件は次のうちどれですか?",
+      "options": [
+        {
+          "option": "1000度まで加熱する必要がある"
+        },
+        {
+          "option": "非常に大きいはずです"
+        },
+        {
+          "option": "金で作られている必要があります"
+        },
+        {
+          "option": "食品グレードの素材を使用しており、お手入れが簡単です",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D 食品印刷における「スライサー」ソフトウェアの役割は何ですか?",
+      "options": [
+        {
+          "option": "3D モデルをプリンターの命令に変換するには",
+          "is_answer": true
+        },
+        {
+          "option": "食べ物を調理するには"
+        },
+        {
+          "option": "材料を買うには"
+        },
+        {
+          "option": "食べ物を味わうために"
+        }
+      ]
+    },
+    {
+      "question": "2005 年に RepRap プロジェクトを設立したのは誰ですか?",
+      "options": [
+        {
+          "option": "ジョセフ・プルーサ"
+        },
+        {
+          "option": "スコット・クランプ"
+        },
+        {
+          "option": "チャック・ハル"
+        },
+        {
+          "option": "エイドリアン・ボウヤー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RepRap プロジェクトの主な目標は何でしたか?",
+      "options": [
+        {
+          "option": "自己複製 3D プリンターを作成するには",
+          "is_answer": true
+        },
+        {
+          "option": "従来の射出成形を完全に置き換えるには"
+        },
+        {
+          "option": "産業用金属自動車の製造"
+        },
+        {
+          "option": "新しいレーザー切断技術の特許を取得する"
+        }
+      ]
+    },
+    {
+      "question": "RepRap プロジェクトが大きな影響を与えたオープンソース運動はどれですか?",
+      "options": [
+        {
+          "option": "閉鎖的なテレビ業界"
+        },
+        {
+          "option": "デスクトップ 3D プリンティングの動き",
+          "is_answer": true
+        },
+        {
+          "option": "独自のクラウド コンピューティング インフラストラクチャ"
+        },
+        {
+          "option": "商用クローズドソーススマートフォン市場"
+        }
+      ]
+    },
+    {
+      "question": "RepRap コミュニティから生まれた大手企業 Prusa Research の創設者は誰ですか?",
+      "options": [
+        {
+          "option": "エイドリアン・ボウヤー"
+        },
+        {
+          "option": "ビル・ヒューレット"
+        },
+        {
+          "option": "ジョセフ・プルーサ",
+          "is_answer": true
+        },
+        {
+          "option": "スティーブ・ウォズニアック"
+        }
+      ]
+    },
+    {
+      "question": "エイドリアン・ボウヤーがRepRapプロジェクトを開始したとき、彼はどの機関に所属していましたか?",
+      "options": [
+        {
+          "option": "スタンフォード大学"
+        },
+        {
+          "option": "マサチューセッツ工科大学"
+        },
+        {
+          "option": "バース大学",
+          "is_answer": true
+        },
+        {
+          "option": "ケンブリッジ大学"
+        }
+      ]
+    },
+    {
+      "question": "「RepRap」とは何の略ですか？",
+      "options": [
+        {
+          "option": "反復高速プロセッサ"
+        },
+        {
+          "option": "迅速修理機"
+        },
+        {
+          "option": "複製された迅速な生産"
+        },
+        {
+          "option": "ラピッドプロトタイパーの複製",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RepRap プロジェクトがデザインを共有するために基本的に使用するライセンス形式はどれですか?",
+      "options": [
+        {
+          "option": "クローズドエンタープライズライセンス"
+        },
+        {
+          "option": "厳格な著作権全著作権所有"
+        },
+        {
+          "option": "独自の商用ライセンス"
+        },
+        {
+          "option": "GNU 一般公衆利用許諾書 (オープンソース)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "初期の RepRap プリンタのほとんどは、どの材料で部品を印刷していましたか?",
+      "options": [
+        {
+          "option": "焼結チタン粉末"
+        },
+        {
+          "option": "ABS や PLA などの熱可塑性フィラメント",
+          "is_answer": true
+        },
+        {
+          "option": "アルミニウム合金粉末"
+        },
+        {
+          "option": "液状感光性樹脂"
+        }
+      ]
+    },
+    {
+      "question": "自己複製マシンの主な重要性は何ですか?",
+      "options": [
+        {
+          "option": "自身のコピーを製造できるため、製造コストが大幅に削減されます。",
+          "is_answer": true
+        },
+        {
+          "option": "真空の宇宙空間でのみ使用可能"
+        },
+        {
+          "option": "人間によるソフトウェア更新を行わずに機械的なバグを修正できる"
+        },
+        {
+          "option": "永久に機能するには電力は必要ありません"
+        }
+      ]
+    },
+    {
+      "question": "初期のほぼすべての RepRap およびオープンソース 3D プリンターの標準頭脳となったのはどの電子プラットフォームですか?",
+      "options": [
+        {
+          "option": "アップル M1 シリコン"
+        },
+        {
+          "option": "インテル ペンティアム コア"
+        },
+        {
+          "option": "Arduino",
+          "is_answer": true
+        },
+        {
+          "option": "ラズベリーパイOS"
+        }
+      ]
+    },
+    {
+      "question": "Adrian Bowyer のチームがリリースした最初の完全自己複製プリンター モデルの名前は何ですか?",
+      "options": [
+        {
+          "option": "プルーサ i3"
+        },
+        {
+          "option": "メンデル"
+        },
+        {
+          "option": "ハクスリー"
+        },
+        {
+          "option": "ダーウィン",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "有名な植物学者で遺伝学者のグレゴール・メンデルにちなんで名付けられた、その後の RepRap マシンのモデルはどれですか?",
+      "options": [
+        {
+          "option": "アインシュタイン"
+        },
+        {
+          "option": "メンデル",
+          "is_answer": true
+        },
+        {
+          "option": "ニュートン"
+        },
+        {
+          "option": "ダーウィン"
+        }
+      ]
+    },
+    {
+      "question": "RepRap のオープンソースの性質は、世界的な製造業へのアクセスにどのような影響を与えましたか?",
+      "options": [
+        {
+          "option": "誰でも手頃な価格でプリンターを構築または改造できるようにすることで、製造業を民主化しました。",
+          "is_answer": true
+        },
+        {
+          "option": "発展途上国による3Dプリントコンポーネントの使用を禁止した"
+        },
+        {
+          "option": "すべての生産を単一の独占工場に集中させた"
+        },
+        {
+          "option": "プリンターの設計を認定企業メーカーのみに限定しました"
+        }
+      ]
+    },
+    {
+      "question": "RepRap プリンタで利用される主要な技術である FDM (溶融堆積モデリング) は、一般的に何と呼ばれていますか?",
+      "options": [
+        {
+          "option": "SLS (選択的レーザー焼結)"
+        },
+        {
+          "option": "FFF (溶融フィラメント製造)",
+          "is_answer": true
+        },
+        {
+          "option": "SLA (光造形)"
+        },
+        {
+          "option": "DMLS (直接金属レーザー焼結)"
+        }
+      ]
+    },
+    {
+      "question": "RepRap STL ファイルの共有とモデルの印刷において大きな役割を果たしたコミュニティ主導のプラットフォームは何ですか?",
+      "options": [
+        {
+          "option": "Adobe Behance ネットワーク"
+        },
+        {
+          "option": "シンギバース",
+          "is_answer": true
+        },
+        {
+          "option": "GitHub コード リポジトリ"
+        },
+        {
+          "option": "LinkedIn プロフェッショナル ポータル"
+        }
+      ]
+    },
+    {
+      "question": "RepRap マシンには、完全に金属製のフレームではなく、印刷されたプラスチック構造コンポーネントが使用されたのはなぜですか?",
+      "options": [
+        {
+          "option": "金属はWi-Fi信号を伝導しすぎるため"
+        },
+        {
+          "option": "プラスチック部品によりプリンターが水に浮くため"
+        },
+        {
+          "option": "当時イギリスではメタルは全面禁止だったので"
+        },
+        {
+          "option": "プリンターは独自の交換部品やアップグレード部品を印刷できるため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリンターを制御するための RepRap オープンソース運動にそのルーツが深く組み込まれているとして広く認識されているファームウェアはどれですか?",
+      "options": [
+        {
+          "option": "カジキ",
+          "is_answer": true
+        },
+        {
+          "option": "Windows IoT"
+        },
+        {
+          "option": "macOS カタリナ"
+        },
+        {
+          "option": "iOS 組み込み"
+        }
+      ]
+    },
+    {
+      "question": "RepRap プロジェクトの進化は、ハードウェアの知的財産に関して主に何を証明しましたか?",
+      "options": [
+        {
+          "option": "オープンソースの共同ハードウェア開発は、クローズドな独自のイノベーションと同等かそれを超えることができます",
+          "is_answer": true
+        },
+        {
+          "option": "設計の共有により、将来のすべての技術的改善が阻止される"
+        },
+        {
+          "option": "数百万ドル規模の厳格な企業特許がなければハードウェアを革新することはできません"
+        },
+        {
+          "option": "オープンソース モデルは機械工学では完全に失敗します"
+        }
+      ]
+    },
+    {
+      "question": "RepRap の出現後、ラピッド プロトタイピングの参入障壁はどのように変化しましたか?",
+      "options": [
+        {
+          "option": "産業用機械の数万ドルから数百ドルに下がりました。",
+          "is_answer": true
+        },
+        {
+          "option": "何十年経っても全く変わらないままでした"
+        },
+        {
+          "option": "物理ハードウェアから仮想のみのシミュレーションに完全に移行しました"
+        },
+        {
+          "option": "大幅に増加し、プリンターを政府機関のみが利用できるようになった"
+        }
+      ]
+    },
+    {
+      "question": "RepRap 運動全体のグローバルな共有へのアプローチを支える哲学は何ですか?",
+      "options": [
+        {
+          "option": "エリート科学者のみが製造ツールの権利を保持すべきである"
+        },
+        {
+          "option": "利益を保護するために、すべての発明は安全な企業秘密で保護されなければなりません"
+        },
+        {
+          "option": "オープンソースは創造性を破壊し、エンジニアリングの進歩を止める"
+        },
+        {
+          "option": "人間の能力を加速するために、情報とテクノロジーは自由に共有されるべきです",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "バインダージェッティング 3D プリンティングにおける材料固化の主なメカニズムは何ですか?",
+      "options": [
+        {
+          "option": "粉体層上への液体結合剤の選択的堆積",
+          "is_answer": true
+        },
+        {
+          "option": "金属粉末を層ごとにレーザー溶解"
+        },
+        {
+          "option": "バット内での液体フォトポリマー樹脂の UV 光硬化"
+        },
+        {
+          "option": "ノズルからの溶融熱可塑性フィラメントの押し出し"
+        }
+      ]
+    },
+    {
+      "question": "バインダージェッティングにおけるフルカラーの建築モデルに最も一般的に使用される材料の組み合わせはどれですか?",
+      "options": [
+        {
+          "option": "フォトポリマー樹脂とセラミックパウダー"
+        },
+        {
+          "option": "チタン粉末と化学接着剤"
+        },
+        {
+          "option": "石膏粉末と水性着色バインダー",
+          "is_answer": true
+        },
+        {
+          "option": "ABS プラスチックと昇華型インク"
+        }
+      ]
+    },
+    {
+      "question": "レーザーパウダーベッドフュージョン（LPBF）と比較したバインダージェッティングの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "印刷された金属部品は、後処理なしで印刷直後に完全に緻密になります。"
+        },
+        {
+          "option": "すべての層に非常に高出力のレーザーが必要です"
+        },
+        {
+          "option": "ルースパウダーがパーツをサポートするため、サポート構造は必要ありません。",
+          "is_answer": true
+        },
+        {
+          "option": "高温超合金のみ加工可能"
+        }
+      ]
+    },
+    {
+      "question": "金属バインダーの噴射によって製造されたグリーンパーツはどのようにして最終的な構造強度を達成するのでしょうか?",
+      "options": [
+        {
+          "option": "液体窒素槽で急速に冷却することにより、"
+        },
+        {
+          "option": "脱脂および高温焼結または溶浸による",
+          "is_answer": true
+        },
+        {
+          "option": "UV硬化チャンバーに24時間置くことにより、"
+        },
+        {
+          "option": "電気メッキにより表面に厚いニッケル層を形成"
+        }
+      ]
+    },
+    {
+      "question": "フルカラーのバインダー ジェッティング 3D プリンターでは、通常、印刷中に色はどのように混合されますか?",
+      "options": [
+        {
+          "option": "別々のバットに充填された別々の色の粉末を使用することにより"
+        },
+        {
+          "option": "RGB レーザーを化学反応性粉末に照射することにより"
+        },
+        {
+          "option": "プリントヘッドを通じて CMYK (シアン、マゼンタ、イエロー、キー/ブラック) カラーのインクを組み合わせることで",
+          "is_answer": true
+        },
+        {
+          "option": "熱ランプを当てて白い石膏粉末を染色する"
+        }
+      ]
+    },
+    {
+      "question": "焼結前に金属バインダーを噴射して新たに印刷した壊れやすい物体を指す用語は何ですか?",
+      "options": [
+        {
+          "option": "生のプロトタイプ"
+        },
+        {
+          "option": "緑色の部分",
+          "is_answer": true
+        },
+        {
+          "option": "ソフトマトリックス"
+        },
+        {
+          "option": "素焼きモデル"
+        }
+      ]
+    },
+    {
+      "question": "フルカラー石膏バインダー噴射モデルの主な制限は次のうちどれですか?",
+      "options": [
+        {
+          "option": "非常に高い導電率を持っています"
+        },
+        {
+          "option": "各層の後に重度の CNC フライス加工が必要です"
+        },
+        {
+          "option": "ソリッドブラックカラーでのみ生産可能です"
+        },
+        {
+          "option": "浸透剤で後処理しない限り、脆くて湿気に敏感です。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "バインダージェット印刷ジョブが完了した後、結合していない余分な粉末はどのように除去されますか?",
+      "options": [
+        {
+          "option": "ビルドプレートを熱湯で洗うと"
+        },
+        {
+          "option": "粉末除去ステーションでの掘削、ブラッシング、真空引き/エアブラストによる",
+          "is_answer": true
+        },
+        {
+          "option": "ビルドボックス全体を酸浴で溶解することにより"
+        },
+        {
+          "option": "高強度UVランプを使用してルースパウダーを溶かすことにより、"
+        }
+      ]
+    },
+    {
+      "question": "金属バインダーのジェッティングによって製造された青銅溶浸鋼部品には、どのような後処理ステップがよく使用されますか?",
+      "options": [
+        {
+          "option": "冷水に浸して結晶粒組織を硬化させる"
+        },
+        {
+          "option": "溶融青銅の毛細管が多孔質鋼母材に浸透する炉加熱",
+          "is_answer": true
+        },
+        {
+          "option": "サンドブラスト後の手動スプレー塗装"
+        },
+        {
+          "option": "防水のために部品をエポキシ樹脂の厚い層でコーティングします。"
+        }
+      ]
+    },
+    {
+      "question": "物理的なレンダリングにフルカラー バインダー ジェッティングを最も広範囲に使用しているのはどの業界ですか?",
+      "options": [
+        {
+          "option": "家電製品のマイクロチップパッケージング"
+        },
+        {
+          "option": "自動車の頑丈なシャーシの製造"
+        },
+        {
+          "option": "航空宇宙用タービンブレードの製造"
+        },
+        {
+          "option": "アーキテクチャ、GIS マッピング、医療解剖学的視覚化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "レーザーベースのパウダーベッドシステムと比較して、印刷速度の点でバインダージェッティングの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "粉体散布機構が不要になります。"
+        },
+        {
+          "option": "高速回転レーザーで粉体を瞬時に溶かす"
+        },
+        {
+          "option": "プリントヘッドは 1 回のパスで粉体層の幅全体にバインダーを噴射できるため、作業が大幅に高速化されます。",
+          "is_answer": true
+        },
+        {
+          "option": "レイヤーを一時停止せずに、複数のパーツを 1 つずつ順番に印刷します。"
+        }
+      ]
+    },
+    {
+      "question": "フルカラーバインダーの噴射では、色の鮮やかさと強度を高めるために、完成したモデルに通常どのような物質が適用されますか?",
+      "options": [
+        {
+          "option": "シアノアクリレート、ワックス、またはエポキシ浸透剤",
+          "is_answer": true
+        },
+        {
+          "option": "金属亜鉛電気めっき層"
+        },
+        {
+          "option": "液状シリコーンゴムコーティング"
+        },
+        {
+          "option": "濃硫酸"
+        }
+      ]
+    },
+    {
+      "question": "金属バインダーの噴射の焼結段階では、どのような種類のエネルギー源が通常使用されますか?",
+      "options": [
+        {
+          "option": "超音波音響キャビテーショントランスデューサ"
+        },
+        {
+          "option": "高輝度集束紫外線硬化ランプ"
+        },
+        {
+          "option": "高温大気焼結炉または真空焼結炉",
+          "is_answer": true
+        },
+        {
+          "option": "マイクロ波電磁場誘導コイル"
+        }
+      ]
+    },
+    {
+      "question": "バインダーの噴射における表面仕上げと解像度に大きな影響を与える粉体層のパラメータはどれですか?",
+      "options": [
+        {
+          "option": "粉末の平均粒径と分布",
+          "is_answer": true
+        },
+        {
+          "option": "ビルドプラットフォームの熱膨張係数"
+        },
+        {
+          "option": "粉末粒子の磁化率"
+        },
+        {
+          "option": "ルースパウダーベッドの電気抵抗"
+        }
+      ]
+    },
+    {
+      "question": "バインダージェッティング技術における「粉末散布」とは何ですか?",
+      "options": [
+        {
+          "option": "円筒型内での液体スラリーの重力沈降"
+        },
+        {
+          "option": "ポリマー樹脂を遠心紡糸して均一なシートを形成"
+        },
+        {
+          "option": "高圧ノズルによる金属液滴の空気圧スプレー"
+        },
+        {
+          "option": "ローラーまたは逆回転ブレードにより、ビルドエリア全体に薄く均一なパウダー層を堆積させます。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "バインダージェッティングが環境的に興味深い金属用 3D プリンティング技術と考えられるのはなぜですか?",
+      "options": [
+        {
+          "option": "廃棄物を一切出さない"
+        },
+        {
+          "option": "炉を使用せず、室温のみで動作します。"
+        },
+        {
+          "option": "結合していない粉末は広範囲にリサイクルされ、その後の印刷ジョブに再利用できます。",
+          "is_answer": true
+        },
+        {
+          "option": "印刷プロセス全体で電力を必要としません。"
+        }
+      ]
+    },
+    {
+      "question": "バインダー噴射システムにおけるプリントヘッドの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "ビルドチャンバー全体を焼結温度まで加熱するには"
+        },
+        {
+          "option": "高出力のレーザー光線を照射して金属粉末粒子を溶かす"
+        },
+        {
+          "option": "液体結合剤の微細な液滴を粉体層の特定の座標に選択的に噴出する",
+          "is_answer": true
+        },
+        {
+          "option": "各粉末層を機械的に最大密度まで圧縮する"
+        }
+      ]
+    },
+    {
+      "question": "金属バインダーのジェッティングの脱結合段階で一般的に管理される後処理欠陥はどれですか?",
+      "options": [
+        {
+          "option": "外装鏡面仕上げをダイヤモンドペーストで研磨"
+        },
+        {
+          "option": "部品を液体状態から固体状態に冷却する"
+        },
+        {
+          "option": "過度の表面色のにじみの除去"
+        },
+        {
+          "option": "グリーンパーツに亀裂や歪みを生じさせることなく有機結合剤を除去",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "フルカラーバインダージェット 3D プリンターの色解像度 (dpi) はどのような要素によって決まりますか?",
+      "options": [
+        {
+          "option": "カラー プリントヘッドのノズル オリフィス間隔と液滴吐出周波数",
+          "is_answer": true
+        },
+        {
+          "option": "石膏粉体層の熱伝導率"
+        },
+        {
+          "option": "ポストキュア UV ランプの強度と波長"
+        },
+        {
+          "option": "粉体散布ローラーの回転速度"
+        }
+      ]
+    },
+    {
+      "question": "自動車産業における金属バインダーの噴射の主要な用途について説明しているものは次のうちどれですか?",
+      "options": [
+        {
+          "option": "軽量で複雑な内部流体チャネルと機能的なプロトタイプコンポーネントの製造",
+          "is_answer": true
+        },
+        {
+          "option": "自動車用鋼製車体外装パネルを一体で製造"
+        },
+        {
+          "option": "統合された電熱線を備えた透明ガラスフロントガラスへの印刷"
+        },
+        {
+          "option": "厚いゴムタイヤをパウダーホッパーから直接押し出す"
+        }
+      ]
+    },
+    {
+      "question": "Bambu Lab AMS の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "印刷速度を 500% 高速化"
+        },
+        {
+          "option": "高速印刷時のノズル冷却"
+        },
+        {
+          "option": "プリントベッドの自動水平調整"
+        },
+        {
+          "option": "マルチカラー/マテリアル印刷用の自動フィラメント切り替え",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリンティングにおける IDEX とは何の略ですか?",
+      "options": [
+        {
+          "option": "内部デュアル押出"
+        },
+        {
+          "option": "統合されたデュアル押出 X 軸"
+        },
+        {
+          "option": "独立したデュアル押出機",
+          "is_answer": true
+        },
+        {
+          "option": "インテリジェントデュアルエクストルーダー"
+        }
+      ]
+    },
+    {
+      "question": "単一のノズルとバッファーを使用してフィラメントを切り替えるシステムはどれですか?",
+      "options": [
+        {
+          "option": "デュアルノズルシステム"
+        },
+        {
+          "option": "バンブーラボAMS",
+          "is_answer": true
+        },
+        {
+          "option": "ツールチェンジャー"
+        },
+        {
+          "option": "IDEXシステム"
+        }
+      ]
+    },
+    {
+      "question": "ツールチェンジャーシステムの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "ホットエンド全体を異なる材質に切り替える機能",
+          "is_answer": true
+        },
+        {
+          "option": "AMSと比較して低コスト"
+        },
+        {
+          "option": "物理的な設置面積が小さい"
+        },
+        {
+          "option": "ベッドの水平調整が不要"
+        }
+      ]
+    },
+    {
+      "question": "マルチマテリアル印刷における「パージ」または「うんち」とは何ですか?",
+      "options": [
+        {
+          "option": "冷却ファンの一種"
+        },
+        {
+          "option": "ソフトウェアエラー"
+        },
+        {
+          "option": "フィラメント交換時に排出される廃棄物",
+          "is_answer": true
+        },
+        {
+          "option": "プリントベッドのクリーニングプロセス"
+        }
+      ]
+    },
+    {
+      "question": "2 つの同一パーツを同時に印刷できるシステムはどれですか?",
+      "options": [
+        {
+          "option": "MMU"
+        },
+        {
+          "option": "AMS"
+        },
+        {
+          "option": "ツールチェンジャー"
+        },
+        {
+          "option": "アイデックス",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Prusa MMU の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ビルドボリュームを増やす"
+        },
+        {
+          "option": "電力消費量の削減"
+        },
+        {
+          "option": "Prusa プリンタでのマルチマテリアル印刷の有効化",
+          "is_answer": true
+        },
+        {
+          "option": "レーザー彫刻機能の追加"
+        }
+      ]
+    },
+    {
+      "question": "単一ノズルの複数材料システムに共通する課題は何ですか?",
+      "options": [
+        {
+          "option": "高い騒音レベル"
+        },
+        {
+          "option": "パージによる廃棄物の発生",
+          "is_answer": true
+        },
+        {
+          "option": "印刷速度が遅い"
+        },
+        {
+          "option": "カラーで印刷できない"
+        }
+      ]
+    },
+    {
+      "question": "ツールチェンジャーが機能するために不可欠なコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "ツールヘッド用ドッキングステーション",
+          "is_answer": true
+        },
+        {
+          "option": "二次電源"
+        },
+        {
+          "option": "加熱されたチャンバー"
+        },
+        {
+          "option": "特殊な冷却システム"
+        }
+      ]
+    },
+    {
+      "question": "IDEX プリンターの「ミラー モード」とは何ですか?",
+      "options": [
+        {
+          "option": "プリントベッドのスキャン"
+        },
+        {
+          "option": "パーツのミラーリングされたバージョンを同時に印刷する",
+          "is_answer": true
+        },
+        {
+          "option": "印刷物を画面に反映する"
+        },
+        {
+          "option": "2 つのノズルを使用して同じ色を印刷する"
+        }
+      ]
+    },
+    {
+      "question": "材料の相互汚染が最も起こりやすいシステムはどれですか?",
+      "options": [
+        {
+          "option": "ツールチェンジャーシステム"
+        },
+        {
+          "option": "シングルノズルシステム",
+          "is_answer": true
+        },
+        {
+          "option": "IDEXシステム"
+        },
+        {
+          "option": "マルチノズルシステム"
+        }
+      ]
+    },
+    {
+      "question": "IDEX で 2 つの別々のノズルを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "材料間の相互汚染がない",
+          "is_answer": true
+        },
+        {
+          "option": "単色パーツの印刷が高速化"
+        },
+        {
+          "option": "プリンターの軽量化"
+        },
+        {
+          "option": "簡素化されたソフトウェアセットアップ"
+        }
+      ]
+    },
+    {
+      "question": "AMS システムで使用される「フィラメント バッファ」とは何ですか?",
+      "options": [
+        {
+          "option": "フィラメントの保管"
+        },
+        {
+          "option": "フィラメントの加熱"
+        },
+        {
+          "option": "フィラメントのたるみと張力の管理",
+          "is_answer": true
+        },
+        {
+          "option": "フィラメントの切断"
+        }
+      ]
+    },
+    {
+      "question": "2 つの異なるマテリアルを 1 つのオブジェクトに印刷できる印刷モードはどれですか?",
+      "options": [
+        {
+          "option": "マルチマテリアル印刷",
+          "is_answer": true
+        },
+        {
+          "option": "花瓶モード"
+        },
+        {
+          "option": "ドラフトモード"
+        },
+        {
+          "option": "単一素材の印刷"
+        }
+      ]
+    },
+    {
+      "question": "AMS と比較したツールチェンジャーの主な制限は何ですか?",
+      "options": [
+        {
+          "option": "異なる素材を使用できない"
+        },
+        {
+          "option": "機械の複雑さとコストの増加",
+          "is_answer": true
+        },
+        {
+          "option": "より小さな構築面積"
+        },
+        {
+          "option": "印刷速度が遅い"
+        }
+      ]
+    },
+    {
+      "question": "マルチマテリアルプリントにおける「プライムタワー」の目的は何ですか?",
+      "options": [
+        {
+          "option": "フィラメント交換後のノズルの清掃",
+          "is_answer": true
+        },
+        {
+          "option": "オブジェクトをサポートする"
+        },
+        {
+          "option": "フィラメント直径の測定"
+        },
+        {
+          "option": "印刷速度の向上"
+        }
+      ]
+    },
+    {
+      "question": "単一ノズル システムに対する IDEX の利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "より簡単な校正"
+        },
+        {
+          "option": "必要なスペースが少なくなる"
+        },
+        {
+          "option": "低コスト"
+        },
+        {
+          "option": "パージせずにさまざまなマテリアルを使用できる",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AMS システムでフィラメントが適切に格納されていない場合はどうなりますか?",
+      "options": [
+        {
+          "option": "印刷の高速化"
+        },
+        {
+          "option": "効果なし"
+        },
+        {
+          "option": "フィラメント詰まり",
+          "is_answer": true
+        },
+        {
+          "option": "印刷品質の向上"
+        }
+      ]
+    },
+    {
+      "question": "非常に互換性のない材料の印刷に最適なシステムはどれですか?",
+      "options": [
+        {
+          "option": "AMS"
+        },
+        {
+          "option": "シングルノズルIDEX"
+        },
+        {
+          "option": "MMU"
+        },
+        {
+          "option": "ツールチェンジャー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "生体適合性と強度により、頭蓋プレートに最も一般的に使用される金属はどれですか?",
+      "options": [
+        {
+          "option": "銅"
+        },
+        {
+          "option": "アルミニウム"
+        },
+        {
+          "option": "リード"
+        },
+        {
+          "option": "チタン",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "e-NABLE 義手に 3D プリントを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "重機の要件"
+        },
+        {
+          "option": "有毒物質の使用"
+        },
+        {
+          "option": "手頃な価格とカスタマイズ性",
+          "is_answer": true
+        },
+        {
+          "option": "体重の増加"
+        }
+      ]
+    },
+    {
+      "question": "カスタム股関節は通常、完璧なフィット感を保証するためにどのテクノロジーを使用して設計されていますか?",
+      "options": [
+        {
+          "option": "ハンドスケッチ"
+        },
+        {
+          "option": "標準量産"
+        },
+        {
+          "option": "手作業による粘土成形"
+        },
+        {
+          "option": "CTスキャンとCADソフトウェア",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "パーソナライズされた整形外科用インソールの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "装飾模様を追加する"
+        },
+        {
+          "option": "靴を防水にする"
+        },
+        {
+          "option": "足のアライメントと圧力分散を修正する",
+          "is_answer": true
+        },
+        {
+          "option": "靴のサイズを大きくする"
+        }
+      ]
+    },
+    {
+      "question": "医療用インプラントが身体による拒絶反応を避けるために不可欠な材料特性はどれですか?",
+      "options": [
+        {
+          "option": "高い熱膨張"
+        },
+        {
+          "option": "生体適合性",
+          "is_answer": true
+        },
+        {
+          "option": "磁気反応性"
+        },
+        {
+          "option": "高い導電性"
+        }
+      ]
+    },
+    {
+      "question": "カスタム補綴物の作成における CAD の役割は何ですか?",
+      "options": [
+        {
+          "option": "最終製品の塗装"
+        },
+        {
+          "option": "患者の血液を検査する"
+        },
+        {
+          "option": "デジタルモデリングと精密設計",
+          "is_answer": true
+        },
+        {
+          "option": "インプラントの滅菌"
+        }
+      ]
+    },
+    {
+      "question": "チタンが骨インプラントに好まれるのはなぜですか?",
+      "options": [
+        {
+          "option": "入手可能な金属の中で最も安価です"
+        },
+        {
+          "option": "室温で溶けます"
+        },
+        {
+          "option": "骨組織とよく統合します（オッセオインテグレーション）",
+          "is_answer": true
+        },
+        {
+          "option": "磁力が強いです"
+        }
+      ]
+    },
+    {
+      "question": "e-NABLE が低コストの義手を製造できるのはどのような技術ですか?",
+      "options": [
+        {
+          "option": "射出成形"
+        },
+        {
+          "option": "鍛造"
+        },
+        {
+          "option": "手彫り"
+        },
+        {
+          "option": "熱溶解積層モデリング (3D プリンティング)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "カスタム整形外科用インソールの一般的な用途は次のうちどれですか?",
+      "options": [
+        {
+          "option": "視力の改善"
+        },
+        {
+          "option": "身長が伸びる"
+        },
+        {
+          "option": "足底筋膜炎の痛みを和らげる",
+          "is_answer": true
+        },
+        {
+          "option": "肌の色の変化"
+        }
+      ]
+    },
+    {
+      "question": "標準的な股関節と比べてカスタムフィット股関節の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "重いです"
+        },
+        {
+          "option": "木製です"
+        },
+        {
+          "option": "より頻繁な手術が必要になる"
+        },
+        {
+          "option": "可動範囲が向上し、摩耗が軽減されます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "頭蓋プレートの目的は何ですか?",
+      "options": [
+        {
+          "option": "記憶を保存するには"
+        },
+        {
+          "option": "聴力を改善するには"
+        },
+        {
+          "option": "髪の生え方を変えるには"
+        },
+        {
+          "option": "頭蓋骨損傷後の脳を保護するために",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "補綴物の 3D デザインをプリンターに送信するために一般的に使用されるファイル形式はどれですか?",
+      "options": [
+        {
+          "option": "MP3"
+        },
+        {
+          "option": "JPG"
+        },
+        {
+          "option": "DOCX"
+        },
+        {
+          "option": "STL",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "一部の補綴コンポーネントにポリマーを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "軽量かつ柔軟",
+          "is_answer": true
+        },
+        {
+          "option": "非常に重い"
+        },
+        {
+          "option": "高い熱伝導率"
+        },
+        {
+          "option": "電気を通す"
+        }
+      ]
+    },
+    {
+      "question": "3D スキャナーはカスタム補綴物の作成にどのように役立ちますか?",
+      "options": [
+        {
+          "option": "麻酔をかける"
+        },
+        {
+          "option": "手術を行う"
+        },
+        {
+          "option": "患者の皮膚の洗浄"
+        },
+        {
+          "option": "正確な身体測定値の取得",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "オッセオインテグレーションの主な目標は何ですか?",
+      "options": [
+        {
+          "option": "金属の上に新しい皮膚を成長させる"
+        },
+        {
+          "option": "神経をワイヤーに接続する"
+        },
+        {
+          "option": "血液をプラスチックに置き換える"
+        },
+        {
+          "option": "骨とインプラント間の直接的な構造的接続",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリント義手によく使用される材料は次のうちどれですか?",
+      "options": [
+        {
+          "option": "純金"
+        },
+        {
+          "option": "PLAまたはABSプラスチック",
+          "is_answer": true
+        },
+        {
+          "option": "コンクリート"
+        },
+        {
+          "option": "ガラス"
+        }
+      ]
+    },
+    {
+      "question": "カスタムインソールが一般的なインソールよりも優れているのはなぜですか?",
+      "options": [
+        {
+          "option": "いつもネオンカラーです"
+        },
+        {
+          "option": "金属製です"
+        },
+        {
+          "option": "製造コストが安くなります"
+        },
+        {
+          "option": "ユーザーの足の独特の解剖学的構造に適合します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "義手の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "ファッションセンスの向上"
+        },
+        {
+          "option": "機能的なグリップと動きを回復する",
+          "is_answer": true
+        },
+        {
+          "option": "デジタルデータの保存"
+        },
+        {
+          "option": "体温の測定"
+        }
+      ]
+    },
+    {
+      "question": "義肢の設計に重点を置いている医療分野はどれですか?",
+      "options": [
+        {
+          "option": "補綴物",
+          "is_answer": true
+        },
+        {
+          "option": "心臓病学"
+        },
+        {
+          "option": "皮膚科"
+        },
+        {
+          "option": "小児科"
+        }
+      ]
+    },
+    {
+      "question": "股関節にチタンを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "錆びやすい"
+        },
+        {
+          "option": "とても柔らかいです"
+        },
+        {
+          "option": "引火性が高いです"
+        },
+        {
+          "option": "高い強度重量比",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ABS 3D プリント部品の蒸気平滑化に一般的に使用される化学物質はどれですか?",
+      "options": [
+        {
+          "option": "エタノール"
+        },
+        {
+          "option": "水"
+        },
+        {
+          "option": "アセトン",
+          "is_answer": true
+        },
+        {
+          "option": "イソプロピルアルコール"
+        }
+      ]
+    },
+    {
+      "question": "ポリマー 3D プリンティングにおける熱アニーリングの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ポリマーの結晶強度を高め、内部応力を緩和するため",
+          "is_answer": true
+        },
+        {
+          "option": "印刷部分の色を変更するには"
+        },
+        {
+          "option": "サポート構造を簡単に取り外すには"
+        },
+        {
+          "option": "表面に光沢のあるコーティングを追加するには"
+        }
+      ]
+    },
+    {
+      "question": "未硬化樹脂プリントの洗浄には通常どの溶剤が使用されますか?",
+      "options": [
+        {
+          "option": "イソプロピルアルコール(IPA)",
+          "is_answer": true
+        },
+        {
+          "option": "アセトン"
+        },
+        {
+          "option": "ミネラルオイル"
+        },
+        {
+          "option": "過酸化水素"
+        }
+      ]
+    },
+    {
+      "question": "SLA/MSLA 3D プリント樹脂オブジェクトに UV 硬化が必要なのはなぜですか?",
+      "options": [
+        {
+          "option": "残りの液体樹脂を重合させ、最終的な材料特性を達成するため",
+          "is_answer": true
+        },
+        {
+          "option": "プラスチックを溶かして滑らかに仕上げるには"
+        },
+        {
+          "option": "余分な水分を蒸発させるため"
+        },
+        {
+          "option": "樹脂をさまざまな色に染めるには"
+        }
+      ]
+    },
+    {
+      "question": "ABS プラスチックはアセトン蒸気にさらされるとどうなりますか?",
+      "options": [
+        {
+          "option": "液体に完全に溶けます"
+        },
+        {
+          "option": "化学組成を永久的にナイロンに変化させます。"
+        },
+        {
+          "option": "非常に脆くなり、砕け散ってしまいます"
+        },
+        {
+          "option": "外面がわずかに液化し、層のラインを埋めるように流れます。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "熱アニーリングプロセス中、部品は一般的にどのように冷却されるべきですか?",
+      "options": [
+        {
+          "option": "反りや内部応力を防ぐためにゆっくりと徐々に冷却します",
+          "is_answer": true
+        },
+        {
+          "option": "すぐに高圧冷風を吹き付ける"
+        },
+        {
+          "option": "直射日光下に放置"
+        },
+        {
+          "option": "氷冷水中で急冷"
+        }
+      ]
+    },
+    {
+      "question": "アセトン蒸気による平滑化を行う際に重要な安全装置は何ですか?",
+      "options": [
+        {
+          "option": "有機蒸気フィルターを備えた通気性に優れたマスク",
+          "is_answer": true
+        },
+        {
+          "option": "熱溶着手袋とフェイスシールド"
+        },
+        {
+          "option": "耳の保護とスチールトゥブーツ"
+        },
+        {
+          "option": "基本的な布製防塵マスクです"
+        }
+      ]
+    },
+    {
+      "question": "UV 硬化前に樹脂プリントを適切に洗浄しない場合、大きなリスクは何ですか?",
+      "options": [
+        {
+          "option": "粘着性の残留物が表面で硬化し、細部と仕上げが台無しになります",
+          "is_answer": true
+        },
+        {
+          "option": "色が完全に透明になります"
+        },
+        {
+          "option": "プリントは硬化チャンバー内で爆発します"
+        },
+        {
+          "option": "物質が金属に変化する"
+        }
+      ]
+    },
+    {
+      "question": "次のフィラメントのうち、耐熱性を向上させるための熱アニーリングから最も恩恵を受けるのはどれですか?",
+      "options": [
+        {
+          "option": "PETG"
+        },
+        {
+          "option": "TPU"
+        },
+        {
+          "option": "ABS"
+        },
+        {
+          "option": "人民解放軍",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "レジンプリントを UV 硬化チャンバーに入れる前に、IPA から完全に乾燥させる必要があるのはなぜですか?",
+      "options": [
+        {
+          "option": "IPAが残留すると、硬化中に白い粉状の傷や表面のひび割れが発生する可能性があります。",
+          "is_answer": true
+        },
+        {
+          "option": "IPAは紫外線により爆発的に反応します"
+        },
+        {
+          "option": "プラスチックを瞬時に溶かしてしまう"
+        },
+        {
+          "option": "UV チャンバーがオンになるのを防ぎます"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントされたオブジェクトの空隙率に対する蒸気平滑化の主な影響は何ですか?",
+      "options": [
+        {
+          "option": "通気のために微細な穴を作ります。"
+        },
+        {
+          "option": "部品の内部気孔率が増加します"
+        },
+        {
+          "option": "表面の細孔を密閉し、部品の防水性と気密性を高めます。",
+          "is_answer": true
+        },
+        {
+          "option": "気孔率には影響しません"
+        }
+      ]
+    },
+    {
+      "question": "PLA プリントを熱アニールするために使用される一般的な方法は何ですか?",
+      "options": [
+        {
+          "option": "コンロの上で水から茹でる"
+        },
+        {
+          "option": "電子レンジに5分間入れます"
+        },
+        {
+          "option": "開いたプロパントーチにさらす"
+        },
+        {
+          "option": "ガラス転移点のすぐ上の温度で制御されたオーブンに入れます。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ポリマー鎖の整列と結晶化を促進することにより主に機械的強度を向上させる後処理技術はどれですか?",
+      "options": [
+        {
+          "option": "IPA洗浄"
+        },
+        {
+          "option": "UV硬化"
+        },
+        {
+          "option": "蒸気平滑化"
+        },
+        {
+          "option": "熱アニール",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FDM 3D プリント部品に対する蒸気スムージングの主な視覚的利点は何ですか?",
+      "options": [
+        {
+          "option": "マットな質感のキャンバス仕上げの作成"
+        },
+        {
+          "option": "メタリックフレーク反射の追加"
+        },
+        {
+          "option": "目に見える層のラインを排除し、光沢のある射出成形の外観を実現",
+          "is_answer": true
+        },
+        {
+          "option": "フィラメント内のネオン色素を明るくする"
+        }
+      ]
+    },
+    {
+      "question": "樹脂の後処理中にイソプロピルアルコール (IPA) を使用する場合、適切な換気が重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "IPAは空気と反応して純金を生成します"
+        },
+        {
+          "option": "IPA の蒸気は引火性があり、高濃度では呼吸器への刺激を引き起こす可能性があります。",
+          "is_answer": true
+        },
+        {
+          "option": "IPAの蒸気は樹脂をガラスに変える可能性があります"
+        },
+        {
+          "option": "換気によりIPAの乾燥が遅くなります"
+        }
+      ]
+    },
+    {
+      "question": "プラスチック部品の熱アニールの温度設定が高すぎる場合によく見られる副作用は何ですか?",
+      "options": [
+        {
+          "option": "ひどい反り、たるみ、または寸法形状の完全な喪失",
+          "is_answer": true
+        },
+        {
+          "option": "その部分は完全に磁性になります"
+        },
+        {
+          "option": "パーツが瞬時に液体ゲルに変化"
+        },
+        {
+          "option": "まったく変化が起こらない"
+        }
+      ]
+    },
+    {
+      "question": "標準の後処理ステップとして IPA 洗浄と UV 硬化を使用するテクノロジー クラスはどれですか?",
+      "options": [
+        {
+          "option": "指向性エネルギー堆積 (DED)"
+        },
+        {
+          "option": "選択的レーザー焼結 (SLS)"
+        },
+        {
+          "option": "溶融堆積モデリング (FDM)"
+        },
+        {
+          "option": "バット重合 (SLA、MSLA、DLP)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "後処理中に UV 光はどのようにして液体樹脂を硬化させますか?",
+      "options": [
+        {
+          "option": "余分な液体を高熱で焼き尽くします"
+        },
+        {
+          "option": "紫外線冷エネルギーを利用して液体樹脂を凍結させます。"
+        },
+        {
+          "option": "光開始剤を活性化し、モノマーを架橋させて固体ポリマーネットワークを形成します。",
+          "is_answer": true
+        },
+        {
+          "option": "樹脂内部に混入した溶剤を蒸発させます。"
+        }
+      ]
+    },
+    {
+      "question": "アセトン蒸気による平滑化を使用する場合の主な制限は何ですか?",
+      "options": [
+        {
+          "option": "通常、ABS、ASA、HIPS などの特定のフィラメントに限定されており、PLA などの他のプラスチックを損傷する可能性があります。",
+          "is_answer": true
+        },
+        {
+          "option": "3D プリントされたオブジェクトを永久磁化します。"
+        },
+        {
+          "option": "摂氏1000度を超える温度が必要です"
+        },
+        {
+          "option": "既存のすべてのプラスチックおよび金属材料に普遍的に作用します。"
+        }
+      ]
+    },
+    {
+      "question": "熱アニーリングは 3D プリント部品の寸法にどのような影響を与えますか?",
+      "options": [
+        {
+          "option": "パーツが Z 軸に沿ってのみ伸びて長くなります。"
+        },
+        {
+          "option": "全体の寸法には影響しません。"
+        },
+        {
+          "option": "ポリマー鎖がより密に固まるため、わずかな収縮が発生する可能性があります",
+          "is_answer": true
+        },
+        {
+          "option": "パーツがあらゆる方向に大幅に膨張します"
+        }
+      ]
+    },
+    {
+      "question": "LPBF 部品における熱間静水圧プレス (HIP) の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "冷却速度を速めるには"
+        },
+        {
+          "option": "面粗度を上げるには"
+        },
+        {
+          "option": "内部の気孔や空隙を除去するには",
+          "is_answer": true
+        },
+        {
+          "option": "化学組成を変えるには"
+        }
+      ]
+    },
+    {
+      "question": "メルトプールの温度変動をリアルタイムで検出するにはどの監視手法が使用されますか?",
+      "options": [
+        {
+          "option": "磁粉検査"
+        },
+        {
+          "option": "その場熱画像処理",
+          "is_answer": true
+        },
+        {
+          "option": "染料浸透試験"
+        },
+        {
+          "option": "超音波検査"
+        }
+      ]
+    },
+    {
+      "question": "X 線コンピュータ断層撮影 (CT) は、LPBF コンポーネントで主に何を識別しますか?",
+      "options": [
+        {
+          "option": "表面の色の変化"
+        },
+        {
+          "option": "結晶方位"
+        },
+        {
+          "option": "内部欠陥と隠れた空隙",
+          "is_answer": true
+        },
+        {
+          "option": "熱伝導率"
+        }
+      ]
+    },
+    {
+      "question": "溶融プールの安定性を維持するために最も重要なパラメータはどれですか?",
+      "options": [
+        {
+          "option": "レーザー出力とスキャン速度",
+          "is_answer": true
+        },
+        {
+          "option": "周囲湿度"
+        },
+        {
+          "option": "ビルドプレートの色"
+        },
+        {
+          "option": "部品重量"
+        }
+      ]
+    },
+    {
+      "question": "LPBF 中にその場モニタリングを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "CAD ファイルの必要性を排除"
+        },
+        {
+          "option": "プロセス異常の早期検出",
+          "is_answer": true
+        },
+        {
+          "option": "電力の必要性を減らす"
+        },
+        {
+          "option": "レーザー波長を長くする"
+        }
+      ]
+    },
+    {
+      "question": "酸化を防ぐためにLPBFチャンバーで一般的に使用されるガスはどれですか?",
+      "options": [
+        {
+          "option": "二酸化炭素"
+        },
+        {
+          "option": "水素"
+        },
+        {
+          "option": "アルゴン",
+          "is_answer": true
+        },
+        {
+          "option": "酸素"
+        }
+      ]
+    },
+    {
+      "question": "LPBF の「融合不足」欠陥とは何ですか?",
+      "options": [
+        {
+          "option": "過度の冷却"
+        },
+        {
+          "option": "高い表面仕上げ"
+        },
+        {
+          "option": "均一な密度"
+        },
+        {
+          "option": "層間の融解が不完全",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "粉末床密度が LPBF で重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "粉を安くするために"
+        },
+        {
+          "option": "ビルドプレートのサイズを大きくするには"
+        },
+        {
+          "option": "レーザーの色を変更するには"
+        },
+        {
+          "option": "均一な溶解と部品密度を確保するため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HIP 処理は金属部品の微細構造にどのような影響を与えますか?",
+      "options": [
+        {
+          "option": "内部の細孔を閉じて疲労寿命を改善します",
+          "is_answer": true
+        },
+        {
+          "option": "表面粗さの増加"
+        },
+        {
+          "option": "部品が脆くなる"
+        },
+        {
+          "option": "化学元素を変える"
+        }
+      ]
+    },
+    {
+      "question": "現場の溶融プール監視にはどのセンサーが通常使用されますか?",
+      "options": [
+        {
+          "option": "体重計"
+        },
+        {
+          "option": "圧力計"
+        },
+        {
+          "option": "フォトダイオードまたは赤外線カメラ",
+          "is_answer": true
+        },
+        {
+          "option": "湿度センサー"
+        }
+      ]
+    },
+    {
+      "question": "LPBF における「ボール化」欠陥の主な原因は何ですか?",
+      "options": [
+        {
+          "option": "溶融プールの不安定性",
+          "is_answer": true
+        },
+        {
+          "option": "高い酸素レベル"
+        },
+        {
+          "option": "過度の冷却"
+        },
+        {
+          "option": "レーザー出力が低い"
+        }
+      ]
+    },
+    {
+      "question": "CT スキャンは品質管理にどのように役立ちますか?",
+      "options": [
+        {
+          "option": "表面を塗装することで"
+        },
+        {
+          "option": "重さを測ることで"
+        },
+        {
+          "option": "レーザーパワーを確認することで"
+        },
+        {
+          "option": "内部欠陥を非破壊で可視化することで",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LPBFにおけるリコータブレードの役割は何ですか?",
+      "options": [
+        {
+          "option": "パーツをスキャンするには"
+        },
+        {
+          "option": "パウダーを均一に広げるには",
+          "is_answer": true
+        },
+        {
+          "option": "温度を測定するには"
+        },
+        {
+          "option": "ビルドプレートを冷却するには"
+        }
+      ]
+    },
+    {
+      "question": "LPBF 部品の表面仕上げに最も影響を与える要因はどれですか?",
+      "options": [
+        {
+          "option": "ソフトウェアのバージョン"
+        },
+        {
+          "option": "室温"
+        },
+        {
+          "option": "マシンの色"
+        },
+        {
+          "option": "粉末の粒子サイズと層の厚さ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ビルドプレートヒーターの目的は何ですか?",
+      "options": [
+        {
+          "option": "熱勾配と残留応力を軽減するには",
+          "is_answer": true
+        },
+        {
+          "option": "印刷プロセスを高速化するには"
+        },
+        {
+          "option": "パーツをピカピカにするには"
+        },
+        {
+          "option": "粉をきれいにするには"
+        }
+      ]
+    },
+    {
+      "question": "LPBF 部品の「残留応力」は何につながりますか?",
+      "options": [
+        {
+          "option": "より良い導電性"
+        },
+        {
+          "option": "歪みやひび割れ",
+          "is_answer": true
+        },
+        {
+          "option": "体重の増加"
+        },
+        {
+          "option": "改善された色"
+        }
+      ]
+    },
+    {
+      "question": "HIPによって改善される材料特性はどれですか?",
+      "options": [
+        {
+          "option": "透磁率"
+        },
+        {
+          "option": "透明性"
+        },
+        {
+          "option": "電気抵抗"
+        },
+        {
+          "option": "疲労強度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LPBF におけるレーザーの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "余分な粉を取り除くには"
+        },
+        {
+          "option": "チャンバーを冷却するには"
+        },
+        {
+          "option": "CAD ファイルをスキャンするには"
+        },
+        {
+          "option": "金属粉を溶かすには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LPBF の「キーホール」欠陥とは何ですか?",
+      "options": [
+        {
+          "option": "表面の傷"
+        },
+        {
+          "option": "過剰な粉"
+        },
+        {
+          "option": "深くて狭い蒸気キャビティ",
+          "is_answer": true
+        },
+        {
+          "option": "カラーバリエーション"
+        }
+      ]
+    },
+    {
+      "question": "LPBF において不活性ガスの流れが重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "パーツを重くするには"
+        },
+        {
+          "option": "レーザー経路から煙やスパッタを除去するには",
+          "is_answer": true
+        },
+        {
+          "option": "レーザー周波数を変更するには"
+        },
+        {
+          "option": "ビルド速度を上げるには"
+        }
+      ]
+    },
+    {
+      "question": "融点が低く、押し出しが容易なため、3D プリンティング用フィラメントにリサイクルされるのが最も一般的なプラスチックの種類はどれですか?",
+      "options": [
+        {
+          "option": "PETG"
+        },
+        {
+          "option": "ABS"
+        },
+        {
+          "option": "ナイロン"
+        },
+        {
+          "option": "人民解放軍",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ダイレクト インク ライティング (DIW) は、エレクトロニクス 3D プリンティングの分野で主に何に使用されますか?",
+      "options": [
+        {
+          "option": "UV光照射によるフォトポリマー樹脂の硬化"
+        },
+        {
+          "option": "高温炉によるセラミックシートの焼結"
+        },
+        {
+          "option": "導電性インクの連続線を押し出して回路パターンを形成する",
+          "is_answer": true
+        },
+        {
+          "option": "高出力のレーザー光線を使用して金属粉末を溶かす"
+        }
+      ]
+    },
+    {
+      "question": "導電性が高いため、プリンテッドエレクトロニクス用の導電性インクに最も一般的に利用されているナノマテリアルはどれですか?",
+      "options": [
+        {
+          "option": "二酸化ケイ素ナノワイヤー"
+        },
+        {
+          "option": "銀ナノ粒子",
+          "is_answer": true
+        },
+        {
+          "option": "銅マイクロフレーク"
+        },
+        {
+          "option": "酸化鉄量子ドット"
+        }
+      ]
+    },
+    {
+      "question": "銀ナノ粒子インク印刷における後処理焼結ステップの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "印刷されたトレースを溶解して液体の状態に戻し、リサイクルします。"
+        },
+        {
+          "option": "基板全体の厚みと重量を増やすため"
+        },
+        {
+          "option": "プリント回路上に保護用のカラーコーティングを追加するには"
+        },
+        {
+          "option": "有機安定剤を除去し、ナノ粒子を連続的な導電性トレースに融合します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "回路基板 (PCB) を 3D プリントする場合、従来のエッチングと比較してコンフォーマル プリントを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "摂氏5000度を超える温度でも回路を動作させることができる"
+        },
+        {
+          "option": "製造速度が 100 倍に向上"
+        },
+        {
+          "option": "3D、非平面、複雑な筐体表面に回路を直接印刷する機能",
+          "is_answer": true
+        },
+        {
+          "option": "基板材料の必要性を完全に排除します。"
+        }
+      ]
+    },
+    {
+      "question": "DIW の微細ノズルからの押し出しを成功させるために最も重要な導電性インクのパラメータはどれですか?",
+      "options": [
+        {
+          "option": "粘度やずり減粘挙動などのレオロジー特性",
+          "is_answer": true
+        },
+        {
+          "option": "極低温条件下での熱膨張係数"
+        },
+        {
+          "option": "色の彩度とpHバランス"
+        },
+        {
+          "option": "磁化率と屈折率"
+        }
+      ]
+    },
+    {
+      "question": "3D プリンテッド エレクトロニクスは埋め込みアンテナの製造にどのようなメリットをもたらしますか?",
+      "options": [
+        {
+          "option": "無線周波数トランシーバーの必要性を完全に置き換えます。"
+        },
+        {
+          "option": "埋め込みアンテナは生分解性木材フィラメントを使用してのみ印刷可能"
+        },
+        {
+          "option": "これにより、アンテナが減衰することなく固体鉛シールドを介してデータを送信できるようになります。"
+        },
+        {
+          "option": "アンテナはドローン、ヘルメット、IoT デバイスの構造壁にシームレスに統合可能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "熱に弱いプラスチック基板上で銀ナノ粒子インクを低温焼結する一般的な方法は何ですか?",
+      "options": [
+        {
+          "option": "真空チャンバー内でのマイクロ波プラズマエッチング"
+        },
+        {
+          "option": "1200℃でのフレーム溶射"
+        },
+        {
+          "option": "強力なパルス光（IPL）を使用した光焼結",
+          "is_answer": true
+        },
+        {
+          "option": "原子炉を通したガンマ線照射"
+        }
+      ]
+    },
+    {
+      "question": "3D プリント用の導電性インクを配合する際に溶媒の選択が重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "溶媒は、乾燥したトレース内で永久に液体状態を維持する必要があります。"
+        },
+        {
+          "option": "溶媒は最終回路の主要な構造半導体として機能します。"
+        },
+        {
+          "option": "溶剤はインクに心地よい香りを与えるためにのみ添加されます。"
+        },
+        {
+          "option": "溶媒は蒸発速度を制御してノズルの詰まりを防ぎ、適切な液滴形成を保証します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マルチマテリアル 3D プリンティングの文脈では、堅牢なエレクトロニクスを形成するために、通常、導電性銀インクと並行して何が共印刷されますか?",
+      "options": [
+        {
+          "option": "誘電性または絶縁性の熱可塑性ポリマー (ABS、PLA、TPU など)",
+          "is_answer": true
+        },
+        {
+          "option": "未精製原油および生アスファルト"
+        },
+        {
+          "option": "ポーラスコンクリートと湿ったモルタル"
+        },
+        {
+          "option": "重量構造用炭素鋼梁"
+        }
+      ]
+    },
+    {
+      "question": "導電性トラックを印刷する際の液滴拡散 (コーヒーリング効果) の主な課題は何ですか?",
+      "options": [
+        {
+          "option": "プリント回路が瞬時に蒸発してガスになります。"
+        },
+        {
+          "option": "インクを導電性ではなく完全に磁性化します。"
+        },
+        {
+          "option": "粒子の堆積が不均一になり、線幅が不均一になり、電気経路が切断されます。",
+          "is_answer": true
+        },
+        {
+          "option": "プリント ノズルをビルド プラットフォームに永久的に溶接します。"
+        }
+      ]
+    },
+    {
+      "question": "UV レーザーを利用して導電性フォトポリマーを選択的に硬化させる 3D プリント技術はどれですか?",
+      "options": [
+        {
+          "option": "バルクチタンの選択的レーザー溶解 (SLM)"
+        },
+        {
+          "option": "ロール紙を使用した積層造形物製造 (LOM)"
+        },
+        {
+          "option": "固体銅線を使用した溶融堆積モデリング (FDM)"
+        },
+        {
+          "option": "機能性樹脂を搭載した光造形 (SLA)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "銀ナノ粒子インクを適切に焼結した後に達成される電気抵抗率の一般的な範囲はどれくらいですか?",
+      "options": [
+        {
+          "option": "バルク銀に近い (約 2 ～ 10 マイクロオーム cm)",
+          "is_answer": true
+        },
+        {
+          "option": "標準セラミック絶縁体と同様に高い (10^12 ohm-cm)"
+        },
+        {
+          "option": "室温では半導体シリコンと同等"
+        },
+        {
+          "option": "完全に非導電性で短絡を防止"
+        }
+      ]
+    },
+    {
+      "question": "埋め込みセンサーは、機械構造に直接 3D プリントすることでどのようなメリットが得られるのでしょうか?",
+      "options": [
+        {
+          "option": "レーダーシステムから構造物が完全に見えなくなります"
+        },
+        {
+          "option": "機械的な重量を食用の有機栄養素に変換します。"
+        },
+        {
+          "option": "これらにより、機械構造による原子力発電が可能になります。"
+        },
+        {
+          "option": "かさばる外部アタッチメントを追加することなく、内部構造の健全性、ひずみ、温度を監視します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "粘度調整剤は、直接インク書き込み用の導電性インクの配合においてどのような役割を果たしますか?",
+      "options": [
+        {
+          "option": "完全に硬化または焼結する前に、印刷されたフィーチャーのたるみを防ぎます。",
+          "is_answer": true
+        },
+        {
+          "option": "水の沸点を摂氏500度以上に上昇させます"
+        },
+        {
+          "option": "インクの色がシルバーからネオングリーンに変わります"
+        },
+        {
+          "option": "銀フレークの磁気極性を変える"
+        }
+      ]
+    },
+    {
+      "question": "現在、3D プリンテッド エレクトロニクスとカスタム アンテナの急速なイノベーションを推進しているのはどの産業分野ですか?",
+      "options": [
+        {
+          "option": "重工業用アスファルト舗装および道路建設"
+        },
+        {
+          "option": "根菜の大規模農業栽培"
+        },
+        {
+          "option": "従来の紙の本の商業的大量生産"
+        },
+        {
+          "option": "航空宇宙、防衛、モノのインターネット (IoT) ハードウェア",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "エレクトロニクス向けの標準的な押出ベースの DIW と比較した、エアロゾル ジェット印刷の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "放射性同位体を使用して金属を直接融合します"
+        },
+        {
+          "option": "いかなる形態のインクや液体懸濁液も必要としません。"
+        },
+        {
+          "option": "非平面性の高い表面上に、より微細なフィーチャ (最小 10 マイクロメートル) を印刷できます。",
+          "is_answer": true
+        },
+        {
+          "option": "高圧の水中でのみ作動します"
+        }
+      ]
+    },
+    {
+      "question": "多層プリント基板は通常、3D プリンティング技術を使用してどのように製造されますか?",
+      "options": [
+        {
+          "option": "普通紙を液体水銀に繰り返し浸すことにより"
+        },
+        {
+          "option": "銅線をミシンを使って生地に縫い付ける"
+        },
+        {
+          "option": "導電性インクトレースとビアホールを備えた絶縁誘電体層を交互に堆積することにより",
+          "is_answer": true
+        },
+        {
+          "option": "銅の固体ブロックを薪の火で溶かすことによって"
+        }
+      ]
+    },
+    {
+      "question": "銀ナノ粒子導電性インクにおけるキャッピング剤または界面活性剤の機能は何ですか?",
+      "options": [
+        {
+          "option": "懸濁液中でのナノ粒子の凝集や凝集を防ぎます。",
+          "is_answer": true
+        },
+        {
+          "option": "暗闇の中で紫外線を当てるとインクが明るく光ります。"
+        },
+        {
+          "option": "室温でインクを瞬時に凍結させて固い氷の塊にします。"
+        },
+        {
+          "option": "プリンターを机に接着するための強力な接着剤として機能します。"
+        }
+      ]
+    },
+    {
+      "question": "導電性インクを印刷する際に基材の表面エネルギーが重要な要素となるのはなぜですか?",
+      "options": [
+        {
+          "option": "印刷物の最終的な重量をキログラム単位で決定します。"
+        },
+        {
+          "option": "3D プリンター押出機内の発熱体に電力を供給します。"
+        },
+        {
+          "option": "インク滴が均一に濡れるか、球状になって滴になるかが決まります。",
+          "is_answer": true
+        },
+        {
+          "option": "印刷されたマイクロチップの磁気メモリ容量を決定します。"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントされたアンテナをスマート ウェアラブル デバイスに直接統合する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "汗を電気エネルギーに変換して画面に電力を供給します"
+        },
+        {
+          "option": "空間効率を最大化し、アンテナを身体の湾曲した輪郭や人間工学に基づいた輪郭にフィットさせます。",
+          "is_answer": true
+        },
+        {
+          "option": "無線通信プロトコルの必要性を完全に排除します。"
+        },
+        {
+          "option": "ウェアラブルデバイスがバッテリーなしで完全に機能することを可能にします"
+        }
+      ]
+    },
+    {
+      "question": "2014 年に最初の 3D プリンターを国際宇宙ステーション (ISS) に送った企業はどこですか?",
+      "options": [
+        {
+          "option": "ボーイング"
+        },
+        {
+          "option": "メイド・イン・スペース",
+          "is_answer": true
+        },
+        {
+          "option": "ブルーオリジン"
+        },
+        {
+          "option": "スペースX"
+        }
+      ]
+    },
+    {
+      "question": "地元の資源を使用して月で 3D プリントに使用される主な素材は何ですか?",
+      "options": [
+        {
+          "option": "炭素繊維"
+        },
+        {
+          "option": "液体窒素"
+        },
+        {
+          "option": "チタン合金"
+        },
+        {
+          "option": "月のレゴリス",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "無重力環境での 3D プリントが宇宙ミッションの変革をもたらすと考えられるのはなぜですか?",
+      "options": [
+        {
+          "option": "スペアパーツのオンデマンド製造",
+          "is_answer": true
+        },
+        {
+          "option": "ロケットの重量を軽減します"
+        },
+        {
+          "option": "酸素を生成してくれる"
+        },
+        {
+          "option": "放射能を防いでくれる"
+        }
+      ]
+    },
+    {
+      "question": "微小重力下での 3D プリンティングの主な課題は何ですか?",
+      "options": [
+        {
+          "option": "材料の流れと冷却挙動",
+          "is_answer": true
+        },
+        {
+          "option": "電力不足"
+        },
+        {
+          "option": "極寒"
+        },
+        {
+          "option": "酸素が多すぎる"
+        }
+      ]
+    },
+    {
+      "question": "宇宙で最も一般的に使用されている 3D プリント技術はどれですか?",
+      "options": [
+        {
+          "option": "選択的レーザー焼結 (SLS)"
+        },
+        {
+          "option": "溶融堆積モデリング (FDM)",
+          "is_answer": true
+        },
+        {
+          "option": "インクジェット印刷"
+        },
+        {
+          "option": "光造形 (SLA)"
+        }
+      ]
+    },
+    {
+      "question": "印刷ツールを地球から打ち上げるのではなく、ISS で印刷するメリットは何ですか?",
+      "options": [
+        {
+          "option": "打ち上げ質量と物流コストを削減",
+          "is_answer": true
+        },
+        {
+          "option": "ソーラーパネルの効率を向上させます"
+        },
+        {
+          "option": "ロケットの速度が増加します"
+        },
+        {
+          "option": "小惑星から身を守る"
+        }
+      ]
+    },
+    {
+      "question": "宇宙 3D プリンティングにおける「現場資源利用」(ISRU) とは何ですか?",
+      "options": [
+        {
+          "option": "古い宇宙服をリサイクルする"
+        },
+        {
+          "option": "地元の材料を使って建物を建てる",
+          "is_answer": true
+        },
+        {
+          "option": "水から燃料を生成する"
+        },
+        {
+          "option": "宇宙飛行士向けの食品を印刷する"
+        }
+      ]
+    },
+    {
+      "question": "ISS 3D プリンターでツールを作成するために一般的に使用されるポリマーはどれですか?",
+      "options": [
+        {
+          "option": "ポリエステル"
+        },
+        {
+          "option": "ABS樹脂",
+          "is_answer": true
+        },
+        {
+          "option": "ゴム"
+        },
+        {
+          "option": "綿繊維"
+        }
+      ]
+    },
+    {
+      "question": "宇宙での従来の製造と比較した 3D プリンティングの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "オンデマンドでカスタム部品を作成できる柔軟性",
+          "is_answer": true
+        },
+        {
+          "option": "原材料は必要ありません"
+        },
+        {
+          "option": "印刷速度の向上"
+        },
+        {
+          "option": "エネルギー消費量の削減"
+        }
+      ]
+    },
+    {
+      "question": "生息地の建設のために月のレゴリスを使った 3D プリントをテストしている機関はどこですか?",
+      "options": [
+        {
+          "option": "ロスコスモス"
+        },
+        {
+          "option": "イスロ"
+        },
+        {
+          "option": "CNSA"
+        },
+        {
+          "option": "NASA",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "加圧された宇宙ステーションで 3D プリントを行う際の安全上の主な懸念事項は何ですか?",
+      "options": [
+        {
+          "option": "過度の騒音"
+        },
+        {
+          "option": "高い放射線レベル"
+        },
+        {
+          "option": "有毒ガスの発生",
+          "is_answer": true
+        },
+        {
+          "option": "磁気干渉"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントは火星探査のような長期にわたる宇宙ミッションにどのように役立ちますか?",
+      "options": [
+        {
+          "option": "宇宙船を冷却することで"
+        },
+        {
+          "option": "修理の自給自足を可能にすることで",
+          "is_answer": true
+        },
+        {
+          "option": "エンターテイメントを提供することで"
+        },
+        {
+          "option": "盾の役割を果たすことで、"
+        }
+      ]
+    },
+    {
+      "question": "空間内に直接構造を 3D プリントすることを指す用語は何ですか?",
+      "options": [
+        {
+          "option": "オービタル溶接"
+        },
+        {
+          "option": "宇宙での製造",
+          "is_answer": true
+        },
+        {
+          "option": "宇宙鋳造"
+        },
+        {
+          "option": "真空成形"
+        }
+      ]
+    },
+    {
+      "question": "宇宙ベースの 3D プリンターの重要なコンポーネントは次のうちどれですか?",
+      "options": [
+        {
+          "option": "押出機",
+          "is_answer": true
+        },
+        {
+          "option": "油圧プレス"
+        },
+        {
+          "option": "燃焼室"
+        },
+        {
+          "option": "蒸気機関"
+        }
+      ]
+    },
+    {
+      "question": "宇宙 3D プリンティングにおいて冷却が重要な段階なのはなぜですか?",
+      "options": [
+        {
+          "option": "プリンターの浮きを防ぐには"
+        },
+        {
+          "option": "オブジェクトの色を変更するには"
+        },
+        {
+          "option": "部品の構造的完全性を確保するため",
+          "is_answer": true
+        },
+        {
+          "option": "節電するには"
+        }
+      ]
+    },
+    {
+      "question": "「Archinaut」プロジェクトの主な目標は何ですか?",
+      "options": [
+        {
+          "option": "小惑星の採掘"
+        },
+        {
+          "option": "観光客を月に送る"
+        },
+        {
+          "option": "スペースデブリの掃除"
+        },
+        {
+          "option": "宇宙内での自律的な製造",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "無重力状態では印刷物の重量はどうなるでしょうか?",
+      "options": [
+        {
+          "option": "すべての原子を失う"
+        },
+        {
+          "option": "軽くなる"
+        },
+        {
+          "option": "質量は同じですが重さはありません",
+          "is_answer": true
+        },
+        {
+          "option": "重くなります"
+        }
+      ]
+    },
+    {
+      "question": "月レゴリス 3D プリンティングのバインダーとしてよく使用される素材はどれですか?",
+      "options": [
+        {
+          "option": "砂"
+        },
+        {
+          "option": "高分子樹脂",
+          "is_answer": true
+        },
+        {
+          "option": "水"
+        },
+        {
+          "option": "接着剤"
+        }
+      ]
+    },
+    {
+      "question": "衛星コンポーネントに 3D プリントを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "機械加工が不可能な複雑な形状",
+          "is_answer": true
+        },
+        {
+          "option": "より良い信号受信"
+        },
+        {
+          "option": "金属のコストが低い"
+        },
+        {
+          "option": "組み立て時間の短縮"
+        }
+      ]
+    },
+    {
+      "question": "宇宙での 3D プリンティングの将来のビジョンは何ですか?",
+      "options": [
+        {
+          "option": "軌道上に宇宙ステーション全体を建設する",
+          "is_answer": true
+        },
+        {
+          "option": "人工重力の作成"
+        },
+        {
+          "option": "惑星の印刷"
+        },
+        {
+          "option": "星の燃料を印刷する"
+        }
+      ]
+    },
+    {
+      "question": "熱溶解積層法 (FDM) 3D プリンターで使用される最も一般的な材料は何ですか?",
+      "options": [
+        {
+          "option": "ナイロン"
+        },
+        {
+          "option": "ABS"
+        },
+        {
+          "option": "PETG"
+        },
+        {
+          "option": "人民解放軍",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "液体樹脂を硬化するためにレーザーを使用する 3D プリント技術はどれですか?",
+      "options": [
+        {
+          "option": "SLS"
+        },
+        {
+          "option": "DLP"
+        },
+        {
+          "option": "FDM"
+        },
+        {
+          "option": "SLA",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリンティングの文脈において、STL という頭字語は何を表しますか?",
+      "options": [
+        {
+          "option": "標準テッセレーション言語",
+          "is_answer": true
+        },
+        {
+          "option": "シンプルな技術レイアウト"
+        },
+        {
+          "option": "標準転送層"
+        },
+        {
+          "option": "システムテクノロジーロジック"
+        }
+      ]
+    },
+    {
+      "question": "FDM プリンタのどのコンポーネントがフィラメントを溶かしますか?",
+      "options": [
+        {
+          "option": "ビルドプレート"
+        },
+        {
+          "option": "ホットエンド",
+          "is_answer": true
+        },
+        {
+          "option": "ステッピングモーター"
+        },
+        {
+          "option": "押出機"
+        }
+      ]
+    },
+    {
+      "question": "物理オブジェクトから 3D モデルを作成するプロセスを何と呼びますか?",
+      "options": [
+        {
+          "option": "3Dスキャン",
+          "is_answer": true
+        },
+        {
+          "option": "3Dモデリング"
+        },
+        {
+          "option": "3D レンダリング"
+        },
+        {
+          "option": "3D プリント"
+        }
+      ]
+    },
+    {
+      "question": "高出力レーザーを使用して粉末材料を溶融する技術はどれですか?",
+      "options": [
+        {
+          "option": "FDM"
+        },
+        {
+          "option": "SLA"
+        },
+        {
+          "option": "SLS",
+          "is_answer": true
+        },
+        {
+          "option": "MJF"
+        }
+      ]
+    },
+    {
+      "question": "印刷用に 3D モデルをエクスポートするにはどのファイル形式が一般的に使用されますか?",
+      "options": [
+        {
+          "option": ".STL",
+          "is_answer": true
+        },
+        {
+          "option": ".DOC"
+        },
+        {
+          "option": ".MP3"
+        },
+        {
+          "option": ".JPG"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントの「いかだ」とは何ですか?",
+      "options": [
+        {
+          "option": "プラスチックの一種"
+        },
+        {
+          "option": "ソフトウェアエラー"
+        },
+        {
+          "option": "密着性を高めるベース層",
+          "is_answer": true
+        },
+        {
+          "option": "冷却ファン"
+        }
+      ]
+    },
+    {
+      "question": "従来の製造と比較した 3D プリントの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "複雑な形状の作成",
+          "is_answer": true
+        },
+        {
+          "option": "量産スピード"
+        },
+        {
+          "option": "材料費の削減"
+        },
+        {
+          "option": "より高い労働力要件"
+        }
+      ]
+    },
+    {
+      "question": "一般的な 3D プリンティング サポート構造は次のうちどれですか?",
+      "options": [
+        {
+          "option": "輪ゴム"
+        },
+        {
+          "option": "スティックのり"
+        },
+        {
+          "option": "金属梁"
+        },
+        {
+          "option": "ツリーサポート",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FDM プリンターのビルド プレートの機能は何ですか?",
+      "options": [
+        {
+          "option": "電源ユニット"
+        },
+        {
+          "option": "コントロールパネル"
+        },
+        {
+          "option": "オブジェクトが印刷される表面",
+          "is_answer": true
+        },
+        {
+          "option": "フィラメントの保管場所"
+        }
+      ]
+    },
+    {
+      "question": "柔軟でゴムのような素材として知られる素材はどれですか?",
+      "options": [
+        {
+          "option": "人民解放軍"
+        },
+        {
+          "option": "ABS"
+        },
+        {
+          "option": "TPU",
+          "is_answer": true
+        },
+        {
+          "option": "PETG"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントにおける「ワープ」とは何ですか?",
+      "options": [
+        {
+          "option": "ソフトウェアがクラッシュする"
+        },
+        {
+          "option": "フィラメントが切れる"
+        },
+        {
+          "option": "プリントの端がベッドから浮き上がる",
+          "is_answer": true
+        },
+        {
+          "option": "プリントヘッドの動きが速すぎる"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントにおける加熱ベッドの目的は何ですか?",
+      "options": [
+        {
+          "option": "フィラメントを溶かすには"
+        },
+        {
+          "option": "プラスチックに色を付けるには"
+        },
+        {
+          "option": "反りを防ぐには",
+          "is_answer": true
+        },
+        {
+          "option": "対象物を冷やすには"
+        }
+      ]
+    },
+    {
+      "question": "後処理技術は次のうちどれですか?",
+      "options": [
+        {
+          "option": "スライス"
+        },
+        {
+          "option": "サンディング",
+          "is_answer": true
+        },
+        {
+          "option": "押し出し加工"
+        },
+        {
+          "option": "モデリング"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントにおける「層の高さ」とは何ですか?",
+      "options": [
+        {
+          "option": "プリンターの全高"
+        },
+        {
+          "option": "印刷の速度"
+        },
+        {
+          "option": "各印刷層の厚さ",
+          "is_answer": true
+        },
+        {
+          "option": "ノズルの直径"
+        }
+      ]
+    },
+    {
+      "question": "パウダーベッドと結合剤を使用する 3D プリント方法はどれですか?",
+      "options": [
+        {
+          "option": "SLS"
+        },
+        {
+          "option": "バインダージェッティング",
+          "is_answer": true
+        },
+        {
+          "option": "SLA"
+        },
+        {
+          "option": "FDM"
+        }
+      ]
+    },
+    {
+      "question": "3D プリンターのノズルの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "プリントを冷却するには"
+        },
+        {
+          "option": "オブジェクトをスキャンするには"
+        },
+        {
+          "option": "溶けたフィラメントを堆積するには",
+          "is_answer": true
+        },
+        {
+          "option": "フィラメントのスプールを保持するには"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントでよくある問題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "過熱"
+        },
+        {
+          "option": "ストリングを張る",
+          "is_answer": true
+        },
+        {
+          "option": "過剰照明"
+        },
+        {
+          "option": "不足電圧"
+        }
+      ]
+    },
+    {
+      "question": "FDM プリンタの冷却ファンの目的は何ですか?",
+      "options": [
+        {
+          "option": "フィラメントを早く固めるには",
+          "is_answer": true
+        },
+        {
+          "option": "ベッドを掃除するには"
+        },
+        {
+          "option": "印刷を高速化するには"
+        },
+        {
+          "option": "騒音を軽減するには"
+        }
+      ]
+    },
+    {
+      "question": "3D プリンターの「ビルド ボリューム」とは何ですか?",
+      "options": [
+        {
+          "option": "プリンターの速度"
+        },
+        {
+          "option": "プリンターの重量"
+        },
+        {
+          "option": "印刷できるオブジェクトの最大サイズ",
+          "is_answer": true
+        },
+        {
+          "option": "保持するフィラメントの量"
+        }
+      ]
+    },
+    {
+      "question": "3D プリンターの移動システムの一種は次のうちどれですか?",
+      "options": [
+        {
+          "option": "上記のすべて"
+        },
+        {
+          "option": "デカルト座標",
+          "is_answer": true
+        },
+        {
+          "option": "ポーラー"
+        },
+        {
+          "option": "デルタ"
+        }
+      ]
+    }
+  ]
+}

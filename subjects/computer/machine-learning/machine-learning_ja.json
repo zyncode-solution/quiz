@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "混同マトリックスにおいて、False Positive (FP) は何を表しますか?",
+      "options": [
+        {
+          "option": "モデルはポジティブと予測し、実際のクラスはポジティブです"
+        },
+        {
+          "option": "モデルはネガティブと予測しましたが、実際のクラスはポジティブです"
+        },
+        {
+          "option": "モデルはマイナスと予測しましたが、実際のクラスはマイナスです"
+        },
+        {
+          "option": "モデルはポジティブと予測しましたが、実際のクラスはネガティブです",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "正しく予測された観測値と観測値全体の比率として定義される指標はどれですか?",
+      "options": [
+        {
+          "option": "F1 スコア"
+        },
+        {
+          "option": "リコール"
+        },
+        {
+          "option": "精度",
+          "is_answer": true
+        },
+        {
+          "option": "精度"
+        }
+      ]
+    },
+    {
+      "question": "精度の計算式は何ですか?",
+      "options": [
+        {
+          "option": "TP / (TP + FN)"
+        },
+        {
+          "option": "(TP + TN) / 合計"
+        },
+        {
+          "option": "TP / (FP + FN)"
+        },
+        {
+          "option": "TP / (TP + FP)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "リコールは次のどれとも呼ばれますか?",
+      "options": [
+        {
+          "option": "特異性"
+        },
+        {
+          "option": "精度"
+        },
+        {
+          "option": "感度",
+          "is_answer": true
+        },
+        {
+          "option": "精度"
+        }
+      ]
+    },
+    {
+      "question": "F1 スコアは、どの 2 つの指標の調和平均ですか?",
+      "options": [
+        {
+          "option": "精度と精度"
+        },
+        {
+          "option": "再現率と特異性"
+        },
+        {
+          "option": "精度と感度"
+        },
+        {
+          "option": "精度と再現率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ROC 曲線は何をプロットしますか?",
+      "options": [
+        {
+          "option": "精度と再現率"
+        },
+        {
+          "option": "真陽性率と精度"
+        },
+        {
+          "option": "精度とエラー率"
+        },
+        {
+          "option": "真陽性率と偽陽性率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分類評価の文脈における AUC は何を表しますか?",
+      "options": [
+        {
+          "option": "分類中の領域"
+        },
+        {
+          "option": "平均アンダーカーブ"
+        },
+        {
+          "option": "曲線下の面積",
+          "is_answer": true
+        },
+        {
+          "option": "曲線下の精度"
+        }
+      ]
+    },
+    {
+      "question": "精度が分類の指標として不適切なのはどのような場合ですか?",
+      "options": [
+        {
+          "option": "データセットのバランスが取れている場合"
+        },
+        {
+          "option": "モデルがアンダーフィッティングの場合"
+        },
+        {
+          "option": "データセットが著しく不均衡な場合",
+          "is_answer": true
+        },
+        {
+          "option": "モデルが過学習している場合"
+        }
+      ]
+    },
+    {
+      "question": "二値分類では、真陽性と偽陰性の合計はいくらになりますか?",
+      "options": [
+        {
+          "option": "実際の陽性者数の合計",
+          "is_answer": true
+        },
+        {
+          "option": "予測陽性者数の合計"
+        },
+        {
+          "option": "実際の陰性ケースの合計"
+        },
+        {
+          "option": "予測された陰性症例の合計"
+        }
+      ]
+    },
+    {
+      "question": "誤検知を最小限に抑えることに重点を置いている指標はどれですか?",
+      "options": [
+        {
+          "option": "精度"
+        },
+        {
+          "option": "F1 スコア"
+        },
+        {
+          "option": "精度",
+          "is_answer": true
+        },
+        {
+          "option": "リコール"
+        }
+      ]
+    },
+    {
+      "question": "AUC スコアの範囲はどれくらいですか?",
+      "options": [
+        {
+          "option": "0～100"
+        },
+        {
+          "option": "-1対1"
+        },
+        {
+          "option": "0から無限大まで"
+        },
+        {
+          "option": "0から1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "誤検知のコストが非常に高い場合、どの指標が最も重要ですか?",
+      "options": [
+        {
+          "option": "特異性"
+        },
+        {
+          "option": "精度"
+        },
+        {
+          "option": "精度"
+        },
+        {
+          "option": "リコール",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "真陰性 (TN) は何を表しますか?",
+      "options": [
+        {
+          "option": "モデルが陽性クラスを誤って予測した"
+        },
+        {
+          "option": "モデルがネガティブ クラスを誤って予測した"
+        },
+        {
+          "option": "モデルはネガティブ クラスを正しく予測しました",
+          "is_answer": true
+        },
+        {
+          "option": "モデルは陽性クラスを正しく予測しました"
+        }
+      ]
+    },
+    {
+      "question": "ランダム分類子の AUC スコアの値はいくらですか?",
+      "options": [
+        {
+          "option": "1.0"
+        },
+        {
+          "option": "0.75"
+        },
+        {
+          "option": "0.0"
+        },
+        {
+          "option": "0.5",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "すべての肯定的なインスタンスを識別するモデルの能力の尺度は次のうちどれですか?",
+      "options": [
+        {
+          "option": "リコール",
+          "is_answer": true
+        },
+        {
+          "option": "精度"
+        },
+        {
+          "option": "特異性"
+        },
+        {
+          "option": "精度"
+        }
+      ]
+    },
+    {
+      "question": "混同行列では、正しい予測はどこにあるのでしょうか?",
+      "options": [
+        {
+          "option": "一番下の列"
+        },
+        {
+          "option": "主対角線",
+          "is_answer": true
+        },
+        {
+          "option": "上段"
+        },
+        {
+          "option": "斜めでない"
+        }
+      ]
+    },
+    {
+      "question": "特異性の計算式は何ですか?",
+      "options": [
+        {
+          "option": "TN / (TN + FN)"
+        },
+        {
+          "option": "TP / (TP + FN)"
+        },
+        {
+          "option": "FP / (TN + FP)"
+        },
+        {
+          "option": "TN / (TN + FP)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "精度と再現率の両方が重要な場合、モデルを評価するのに最適な指標はどれですか?",
+      "options": [
+        {
+          "option": "精度"
+        },
+        {
+          "option": "エラー率"
+        },
+        {
+          "option": "F1 スコア",
+          "is_answer": true
+        },
+        {
+          "option": "特異性"
+        }
+      ]
+    },
+    {
+      "question": "高い AUC スコアは何を示していますか?",
+      "options": [
+        {
+          "option": "モデルは過学習です"
+        },
+        {
+          "option": "モデルに偏りがある"
+        },
+        {
+          "option": "モデルのパフォーマンスが悪化する"
+        },
+        {
+          "option": "クラスを区別する際のモデルのパフォーマンスの向上",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "モデルがすべてを肯定的であると予測した場合、再現率はどうなるでしょうか?",
+      "options": [
+        {
+          "option": "1.0",
+          "is_answer": true
+        },
+        {
+          "option": "0.0"
+        },
+        {
+          "option": "0.5"
+        },
+        {
+          "option": "未定義"
+        }
+      ]
+    },
+    {
+      "question": "単純線形回帰の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "単一の独立変数と従属変数の間の関係をモデル化するには",
+          "is_answer": true
+        },
+        {
+          "option": "データセットの次元を削減するには"
+        },
+        {
+          "option": "類似性に基づいてデータ ポイントをクラスタリングするには"
+        },
+        {
+          "option": "データを個別のカテゴリに分類するには"
+        }
+      ]
+    },
+    {
+      "question": "線形回帰における平均二乗誤差 (MSE) は何を測定しますか?",
+      "options": [
+        {
+          "option": "予測値と実際の値の間の誤差の二乗の平均",
+          "is_answer": true
+        },
+        {
+          "option": "特徴間の相関係数"
+        },
+        {
+          "option": "独立変数の分散"
+        },
+        {
+          "option": "予測値と実際の値の間の絶対差"
+        }
+      ]
+    },
+    {
+      "question": "Ordinary Least Squares (OLS) 法は何に使用されますか?",
+      "options": [
+        {
+          "option": "トレーニングデータの可能性を最大化するには"
+        },
+        {
+          "option": "コスト関数の勾配を計算するには"
+        },
+        {
+          "option": "入力データに対して特徴スケーリングを実行するには"
+        },
+        {
+          "option": "残差二乗和を最小化して線形回帰モデルのパラメータを推定するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "多項式回帰では、変数間の関係はどのようにモデル化されますか?",
+      "options": [
+        {
+          "option": "対数関数として"
+        },
+        {
+          "option": "定数値として"
+        },
+        {
+          "option": "独立変数の n 次多項式として",
+          "is_answer": true
+        },
+        {
+          "option": "直線のみとして"
+        }
+      ]
+    },
+    {
+      "question": "単純線形回帰と重線形回帰の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "単回帰は分類のみを目的としています"
+        },
+        {
+          "option": "重回帰では複数の独立変数を使用します",
+          "is_answer": true
+        },
+        {
+          "option": "重回帰では非線形方程式が使用されます"
+        },
+        {
+          "option": "重回帰は MSE を使用しません"
+        }
+      ]
+    },
+    {
+      "question": "モデルが改善されるとコスト関数値はどうなるでしょうか?",
+      "options": [
+        {
+          "option": "増えます"
+        },
+        {
+          "option": "ランダムに変動します"
+        },
+        {
+          "option": "減少します",
+          "is_answer": true
+        },
+        {
+          "option": "一定のままです"
+        }
+      ]
+    },
+    {
+      "question": "重線形回帰で潜在的な問題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "数値以外の入力データ"
+        },
+        {
+          "option": "データポイントの不足"
+        },
+        {
+          "option": "単一の特徴への過剰適合"
+        },
+        {
+          "option": "多重共線性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "線形回帰式の「バイアス」項の目的は何ですか?",
+      "options": [
+        {
+          "option": "線の傾きを変更するには"
+        },
+        {
+          "option": "変数の数を減らすには"
+        },
+        {
+          "option": "ラインを上下にシフトできるようにするには",
+          "is_answer": true
+        },
+        {
+          "option": "入力特徴を正規化するには"
+        }
+      ]
+    },
+    {
+      "question": "OLS のコンテキストでは、残差とは何ですか?",
+      "options": [
+        {
+          "option": "独立変数の測定誤差"
+        },
+        {
+          "option": "入力特徴量の二乗"
+        },
+        {
+          "option": "観測値と予測値の差",
+          "is_answer": true
+        },
+        {
+          "option": "特徴に割り当てられた重み"
+        }
+      ]
+    },
+    {
+      "question": "多項式回帰が線形回帰の一種とみなされているのはなぜですか?",
+      "options": [
+        {
+          "option": "係数に関しては線形であるため、",
+          "is_answer": true
+        },
+        {
+          "option": "直線が出るから"
+        },
+        {
+          "option": "使用する変数は 1 つだけなので、"
+        },
+        {
+          "option": "線形回帰よりも単純なので"
+        }
+      ]
+    },
+    {
+      "question": "回帰の勾配降下における高い学習率の影響は何ですか?",
+      "options": [
+        {
+          "option": "モデルがより正確になります"
+        },
+        {
+          "option": "アルゴリズムが最小値をオーバーシュートする可能性があります",
+          "is_answer": true
+        },
+        {
+          "option": "過学習を防ぎます"
+        },
+        {
+          "option": "より高速なコンバージェンスを保証します"
+        }
+      ]
+    },
+    {
+      "question": "回帰の残差を視覚化するために一般的に使用されるプロットはどれですか?",
+      "options": [
+        {
+          "option": "残余プロット",
+          "is_answer": true
+        },
+        {
+          "option": "ヒートマップ"
+        },
+        {
+          "option": "円グラフ"
+        },
+        {
+          "option": "棒グラフ"
+        }
+      ]
+    },
+    {
+      "question": "R 二乗は回帰モデルで何を表しますか?",
+      "options": [
+        {
+          "option": "モデルによって説明される従属変数の分散の割合",
+          "is_answer": true
+        },
+        {
+          "option": "回帰直線の傾き"
+        },
+        {
+          "option": "モデルのエラー率"
+        },
+        {
+          "option": "使用される機能の数"
+        }
+      ]
+    },
+    {
+      "question": "コスト関数を最小化する主な目標は何ですか?",
+      "options": [
+        {
+          "option": "モデルの複雑さを増すには"
+        },
+        {
+          "option": "反復回数を最大化するには"
+        },
+        {
+          "option": "予測誤差を最小限に抑える最適な重みを見つけるには",
+          "is_answer": true
+        },
+        {
+          "option": "トレーニング時間を短縮するには"
+        }
+      ]
+    },
+    {
+      "question": "重線形回帰では、係数は何を表しますか?",
+      "options": [
+        {
+          "option": "モデルの合計誤差"
+        },
+        {
+          "option": "回帰直線の切片"
+        },
+        {
+          "option": "対応する独立変数の単位変化に対する従属変数の変化",
+          "is_answer": true
+        },
+        {
+          "option": "2 つの独立変数間の相関関係"
+        }
+      ]
+    },
+    {
+      "question": "重線形回帰で無関係な特徴を追加するとどのような影響がありますか?",
+      "options": [
+        {
+          "option": "モデルの精度が常に向上します"
+        },
+        {
+          "option": "トレーニング時間の短縮になります"
+        },
+        {
+          "option": "モデルには影響ありません"
+        },
+        {
+          "option": "過剰適合やモデルの複雑さの増加につながる可能性があります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "線形回帰の重みを最適化するために一般的に使用されるアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "K 平均法"
+        },
+        {
+          "option": "勾配降下法",
+          "is_answer": true
+        },
+        {
+          "option": "デシジョンツリー"
+        },
+        {
+          "option": "サポートベクターマシン"
+        }
+      ]
+    },
+    {
+      "question": "単純な線形回帰方程式 y = mx + c の「切片」は何ですか?",
+      "options": [
+        {
+          "option": "x がゼロの場合の y の値",
+          "is_answer": true
+        },
+        {
+          "option": "エラー用語"
+        },
+        {
+          "option": "線の傾き"
+        },
+        {
+          "option": "独立変数"
+        }
+      ]
+    },
+    {
+      "question": "線形回帰よりも多項式回帰を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "計算的には速いです"
+        },
+        {
+          "option": "変数間の非線形関係を捉えることができます",
+          "is_answer": true
+        },
+        {
+          "option": "必要なデータ量が少なくて済みます"
+        },
+        {
+          "option": "過学習が起こりにくい"
+        }
+      ]
+    },
+    {
+      "question": "回帰における「等分散性」という用語は何を指しますか?",
+      "options": [
+        {
+          "option": "モデルの非線形性"
+        },
+        {
+          "option": "データ内の外れ値の存在"
+        },
+        {
+          "option": "特徴間の相関関係"
+        },
+        {
+          "option": "独立変数のすべてのレベルにわたる誤差の一定の分散",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "1959 年に「機械学習」という用語を作ったのは誰ですか?",
+      "options": [
+        {
+          "option": "ジェフリー・ヒントン"
+        },
+        {
+          "option": "トム・ミッチェル"
+        },
+        {
+          "option": "アーサー・サミュエル",
+          "is_answer": true
+        },
+        {
+          "option": "アラン・チューリング"
+        }
+      ]
+    },
+    {
+      "question": "Tom Mitchell によると、コンピュータ プログラムは、T のタスクでのパフォーマンスが次のように向上する場合、あるクラスのタスク T およびパフォーマンス測定値 P に関する経験 E から学習するといわれています。",
+      "options": [
+        {
+          "option": "CPU速度"
+        },
+        {
+          "option": "データ量"
+        },
+        {
+          "option": "体験E",
+          "is_answer": true
+        },
+        {
+          "option": "メモリサイズ"
+        }
+      ]
+    },
+    {
+      "question": "どの分野が人工知能のサブセットとみなされますか?",
+      "options": [
+        {
+          "option": "データベース管理"
+        },
+        {
+          "option": "ハードウェアエンジニアリング"
+        },
+        {
+          "option": "ネットワークセキュリティ"
+        },
+        {
+          "option": "機械学習",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ディープラーニングはどのドメインの専門的なサブフィールドですか?",
+      "options": [
+        {
+          "option": "コンピュータグラフィックス"
+        },
+        {
+          "option": "機械学習",
+          "is_answer": true
+        },
+        {
+          "option": "オペレーティング システム"
+        },
+        {
+          "option": "クラウドコンピューティング"
+        }
+      ]
+    },
+    {
+      "question": "教師あり学習では、トレーニング データの主な要件は何ですか?",
+      "options": [
+        {
+          "option": "ラベルのないデータ"
+        },
+        {
+          "option": "ラベル付きデータ",
+          "is_answer": true
+        },
+        {
+          "option": "データなし"
+        },
+        {
+          "option": "ランダムノイズ"
+        }
+      ]
+    },
+    {
+      "question": "報酬を最大化するためにエージェントが環境と対話する学習はどのタイプですか?",
+      "options": [
+        {
+          "option": "教師なし学習"
+        },
+        {
+          "option": "強化学習",
+          "is_answer": true
+        },
+        {
+          "option": "クラスタリング"
+        },
+        {
+          "option": "教師あり学習"
+        }
+      ]
+    },
+    {
+      "question": "教師なし学習の主な目標は何ですか?",
+      "options": [
+        {
+          "option": "分類"
+        },
+        {
+          "option": "ラベルの予測"
+        },
+        {
+          "option": "報酬の最大化"
+        },
+        {
+          "option": "隠れたパターンを見つける",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "教師あり学習タスクの例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "顧客のセグメンテーション"
+        },
+        {
+          "option": "ロボットナビゲーション"
+        },
+        {
+          "option": "スパム検出",
+          "is_answer": true
+        },
+        {
+          "option": "次元削減"
+        }
+      ]
+    },
+    {
+      "question": "深層学習モデルは主に以下からインスピレーションを得ています。",
+      "options": [
+        {
+          "option": "古典論理"
+        },
+        {
+          "option": "生物学的ニューラルネットワーク",
+          "is_answer": true
+        },
+        {
+          "option": "統計物理学"
+        },
+        {
+          "option": "量子力学"
+        }
+      ]
+    },
+    {
+      "question": "強化学習では、アクションがどれほど優れていたかをエージェントに伝える信号は何ですか?",
+      "options": [
+        {
+          "option": "ラベル"
+        },
+        {
+          "option": "入力"
+        },
+        {
+          "option": "特徴"
+        },
+        {
+          "option": "報酬",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ターゲット変数を必要としない学習アプローチはどれですか?",
+      "options": [
+        {
+          "option": "ディープラーニング"
+        },
+        {
+          "option": "教師あり学習"
+        },
+        {
+          "option": "強化学習"
+        },
+        {
+          "option": "教師なし学習",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ディープラーニングと従来の機械学習の違いは何ですか?",
+      "options": [
+        {
+          "option": "データサイズ"
+        },
+        {
+          "option": "ハードウェアの使用状況"
+        },
+        {
+          "option": "アルゴリズムの種類"
+        },
+        {
+          "option": "ニューラルネットワークの深さ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "クラスタリングは、以下の分野で使用される一般的な手法です。",
+      "options": [
+        {
+          "option": "教師なし学習",
+          "is_answer": true
+        },
+        {
+          "option": "回帰"
+        },
+        {
+          "option": "強化学習"
+        },
+        {
+          "option": "教師あり学習"
+        }
+      ]
+    },
+    {
+      "question": "強化学習の典型的な例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "チェスをする",
+          "is_answer": true
+        },
+        {
+          "option": "顧客のグループ化"
+        },
+        {
+          "option": "画像分類"
+        },
+        {
+          "option": "住宅価格の予測"
+        }
+      ]
+    },
+    {
+      "question": "機械学習におけるアルゴリズムの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "メモリの管理"
+        },
+        {
+          "option": "データから学ぶ",
+          "is_answer": true
+        },
+        {
+          "option": "グラフィックの表示"
+        },
+        {
+          "option": "データの保存"
+        }
+      ]
+    },
+    {
+      "question": "データセット上でモデルをトレーニングするプロセスを表す用語はどれですか?",
+      "options": [
+        {
+          "option": "学習",
+          "is_answer": true
+        },
+        {
+          "option": "リンクする"
+        },
+        {
+          "option": "デバッグ"
+        },
+        {
+          "option": "コンパイル中"
+        }
+      ]
+    },
+    {
+      "question": "AI における「エージェント」とは何を指しますか?",
+      "options": [
+        {
+          "option": "認識して行動する存在",
+          "is_answer": true
+        },
+        {
+          "option": "人間のプログラマー"
+        },
+        {
+          "option": "ストレージデバイス"
+        },
+        {
+          "option": "ネットワークケーブル"
+        }
+      ]
+    },
+    {
+      "question": "教師あり学習アルゴリズムは次のうちどれですか?",
+      "options": [
+        {
+          "option": "K 平均法クラスタリング"
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "アプリオリアルゴリズム"
+        },
+        {
+          "option": "線形回帰",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "トム・ミッチェルの定義における「パフォーマンス測定値 P」の役割は何ですか?",
+      "options": [
+        {
+          "option": "CPUの速度を上げるには"
+        },
+        {
+          "option": "アルゴリズムを定義するには"
+        },
+        {
+          "option": "データを保存するには"
+        },
+        {
+          "option": "タスクの成功を評価するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "人工知能の中核となるコンポーネントは次のうちどれですか?",
+      "options": [
+        {
+          "option": "アナログ信号処理"
+        },
+        {
+          "option": "機械学習",
+          "is_answer": true
+        },
+        {
+          "option": "手動データ入力"
+        },
+        {
+          "option": "機械組立て"
+        }
+      ]
+    },
+    {
+      "question": "ロジスティック回帰におけるシグモイド活性化関数の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "入力特徴を -1 ～ 1 の範囲に正規化するには"
+        },
+        {
+          "option": "ディープ ニューラル ネットワークに非線形性を導入するには"
+        },
+        {
+          "option": "損失関数の勾配を計算するには"
+        },
+        {
+          "option": "入力値を 0 ～ 1 の確率範囲にマッピングするには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ロジスティック回帰の二値分類に標準的な損失関数はどれですか?",
+      "options": [
+        {
+          "option": "平均絶対誤差"
+        },
+        {
+          "option": "ヒンジの損失"
+        },
+        {
+          "option": "バイナリクロスエントロピー",
+          "is_answer": true
+        },
+        {
+          "option": "平均二乗誤差"
+        }
+      ]
+    },
+    {
+      "question": "ロジスティック回帰モデルの決定境界は何によって定義されますか?",
+      "options": [
+        {
+          "option": "重みがゼロになる点"
+        },
+        {
+          "option": "すべての入力フィーチャの交差部分"
+        },
+        {
+          "option": "確率が 0.5 に等しいしきい値",
+          "is_answer": true
+        },
+        {
+          "option": "シグモイド関数の最大値"
+        }
+      ]
+    },
+    {
+      "question": "One-vs-Rest (OvR) マルチクラス分類では、N クラスに対していくつのモデルがトレーニングされますか?",
+      "options": [
+        {
+          "option": "Nモデル",
+          "is_answer": true
+        },
+        {
+          "option": "N-1モデル"
+        },
+        {
+          "option": "N/2 モデル"
+        },
+        {
+          "option": "N+1 モデル"
+        }
+      ]
+    },
+    {
+      "question": "入力 z が正の無限大に近づくと、シグモイド関数はどうなるでしょうか?",
+      "options": [
+        {
+          "option": "不定になります"
+        },
+        {
+          "option": "1に近づく",
+          "is_answer": true
+        },
+        {
+          "option": "0.5に近づく"
+        },
+        {
+          "option": "0に近づく"
+        }
+      ]
+    },
+    {
+      "question": "ロジスティック回帰は分類に使用されているにもかかわらず、なぜ「回帰」アルゴリズムと呼ばれるのでしょうか?",
+      "options": [
+        {
+          "option": "連続した数値を予測するため"
+        },
+        {
+          "option": "二乗誤差損失を使用するため"
+        },
+        {
+          "option": "線形関数を使用してカテゴリカルな結果の確率をモデル化するため",
+          "is_answer": true
+        },
+        {
+          "option": "線形回帰原理に基づいているため、"
+        }
+      ]
+    },
+    {
+      "question": "ロジスティック回帰の重要な前提は次のうちどれですか?",
+      "options": [
+        {
+          "option": "入力特徴は正規分布する必要があります"
+        },
+        {
+          "option": "ターゲット変数は連続変数である必要があります"
+        },
+        {
+          "option": "結果の対数オッズは、入力特徴の線形結合です。",
+          "is_answer": true
+        },
+        {
+          "option": "モデルにはバイアスがゼロでなければなりません"
+        }
+      ]
+    },
+    {
+      "question": "バイナリクロスエントロピーでは、予測確率が 0 で実際のラベルが 1 の場合、ペナルティは何ですか?",
+      "options": [
+        {
+          "option": "マイナスペナルティ"
+        },
+        {
+          "option": "ペナルティゼロ"
+        },
+        {
+          "option": "ペナルティ1回"
+        },
+        {
+          "option": "無限ペナルティ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "シグモイド関数の出力範囲はどのくらいですか?",
+      "options": [
+        {
+          "option": "(0, 1)",
+          "is_answer": true
+        },
+        {
+          "option": "(-無限大、無限大)"
+        },
+        {
+          "option": "(-1, 1)"
+        },
+        {
+          "option": "(0、無限大)"
+        }
+      ]
+    },
+    {
+      "question": "ロジスティック回帰のコスト関数を最小化するために一般的に使用される最適化アルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "K 平均法"
+        },
+        {
+          "option": "勾配降下法",
+          "is_answer": true
+        },
+        {
+          "option": "ランダムフォレスト"
+        },
+        {
+          "option": "バックプロパゲーション"
+        }
+      ]
+    },
+    {
+      "question": "One-vs-Rest 分類では、最終的なクラス予測はどのように決定されますか?",
+      "options": [
+        {
+          "option": "すべての確率スコアを平均することにより"
+        },
+        {
+          "option": "確率スコアが最も低いクラスを選択することにより"
+        },
+        {
+          "option": "1 を出力する最初のクラスを選択する"
+        },
+        {
+          "option": "最も高い確率スコアを持つクラスを選択することにより",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "シグモイド関数 σ(z) = 1 / (1 + e^-z) の「z」は何を表しますか?",
+      "options": [
+        {
+          "option": "最終的な確率出力"
+        },
+        {
+          "option": "クラス数"
+        },
+        {
+          "option": "入力と重みの線形結合",
+          "is_answer": true
+        },
+        {
+          "option": "学習率"
+        }
+      ]
+    },
+    {
+      "question": "ロジスティック回帰で正則化パラメータ (ラムダ) を増やすとどのような影響がありますか?",
+      "options": [
+        {
+          "option": "モデルがトレーニング データに完全に適合するように強制します。"
+        },
+        {
+          "option": "学習率が上がります"
+        },
+        {
+          "option": "大きな重みにペナルティを課すことでオーバーフィッティングを軽減します",
+          "is_answer": true
+        },
+        {
+          "option": "モデルの複雑さが増す"
+        }
+      ]
+    },
+    {
+      "question": "One-vs-Rest アプローチの欠点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "バイナリ分類は処理できません"
+        },
+        {
+          "option": "個々の分類器のデータセットが不均衡になる可能性があります",
+          "is_answer": true
+        },
+        {
+          "option": "ニューラルネットワークよりも多くのメモリが必要です"
+        },
+        {
+          "option": "Softmax よりも計算コストが高くなります"
+        }
+      ]
+    },
+    {
+      "question": "ロジスティック回帰では、2D 特徴空間の決定境界は何ですか?",
+      "options": [
+        {
+          "option": "曲線"
+        },
+        {
+          "option": "一行",
+          "is_answer": true
+        },
+        {
+          "option": "ポイント"
+        },
+        {
+          "option": "飛行機"
+        }
+      ]
+    },
+    {
+      "question": "バイナリクロスエントロピー損失関数の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "モデルの重みを増やすには"
+        },
+        {
+          "option": "トレーニングプロセスをスピードアップするには"
+        },
+        {
+          "option": "モデルの精度を最大化するには"
+        },
+        {
+          "option": "予測確率と実際のラベルの差を最小限に抑えるには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "シグモイド出力が 0.7 の場合、予測されるクラスは何ですか (しきい値を 0.5 と仮定)。",
+      "options": [
+        {
+          "option": "クラス0"
+        },
+        {
+          "option": "クラス0.5"
+        },
+        {
+          "option": "クラス0.7"
+        },
+        {
+          "option": "クラス1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "線形回帰からロジスティック回帰モデルを導出するために使用される数学関数はどれですか?",
+      "options": [
+        {
+          "option": "ソフトマックス関数"
+        },
+        {
+          "option": "ReLU関数"
+        },
+        {
+          "option": "タン関数"
+        },
+        {
+          "option": "シグモイド関数",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「One-vs-Rest」という用語は、マルチクラス分類において何を意味しますか?",
+      "options": [
+        {
+          "option": "クラスごとに 1 つの分類子。他のすべてのクラスと区別されます。",
+          "is_answer": true
+        },
+        {
+          "option": "すべてのクラスを一度に予測する 1 つの分類器"
+        },
+        {
+          "option": "すべてのクラスを組み合わせた 1 つの分類子"
+        },
+        {
+          "option": "1 つのクラスを除くすべてのクラスを無視する 1 つの分類子"
+        }
+      ]
+    },
+    {
+      "question": "シグモイド関数 σ(z) の導関数は何ですか?",
+      "options": [
+        {
+          "option": "1 - σ(z)"
+        },
+        {
+          "option": "σ(z) * (1 - σ(z))",
+          "is_answer": true
+        },
+        {
+          "option": "σ(z) / (1 + σ(z))"
+        },
+        {
+          "option": "σ(z) * σ(z)"
+        }
+      ]
+    },
+    {
+      "question": "平均二乗誤差 (MSE) よりも平均絶対誤差 (MAE) を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "大規模なデータセットの場合、MAE の計算が容易になります"
+        },
+        {
+          "option": "MAE は外れ値に対してより堅牢です",
+          "is_answer": true
+        },
+        {
+          "option": "MAE はパーセント誤差を提供します"
+        },
+        {
+          "option": "MAE は常に MSE より小さい"
+        }
+      ]
+    },
+    {
+      "question": "予測値と実際の値の間の二乗差の平均の平方根を取ることによって計算されるメトリックはどれですか?",
+      "options": [
+        {
+          "option": "二乗平均平方根誤差 (RMSE)",
+          "is_answer": true
+        },
+        {
+          "option": "R二乗スコア"
+        },
+        {
+          "option": "平均絶対誤差 (MAE)"
+        },
+        {
+          "option": "平均二乗誤差 (MSE)"
+        }
+      ]
+    },
+    {
+      "question": "R 二乗スコア 1.0 は何を示していますか?",
+      "options": [
+        {
+          "option": "完璧な予測",
+          "is_answer": true
+        },
+        {
+          "option": "モデルが過剰適合している"
+        },
+        {
+          "option": "相関関係なし"
+        },
+        {
+          "option": "負の相関"
+        }
+      ]
+    },
+    {
+      "question": "平均二乗誤差 (MSE) が外れ値の影響を受けやすいのはなぜですか?",
+      "options": [
+        {
+          "option": "間違いは絶対的なものだから"
+        },
+        {
+          "option": "誤差は平方根なので"
+        },
+        {
+          "option": "誤差は二乗されるので",
+          "is_answer": true
+        },
+        {
+          "option": "誤差は平均化されるため"
+        }
+      ]
+    },
+    {
+      "question": "ターゲット変数と同じ単位を持つメトリックはどれですか?",
+      "options": [
+        {
+          "option": "MSEとRMSE"
+        },
+        {
+          "option": "R二乗とMAE"
+        },
+        {
+          "option": "MAE と RMSE",
+          "is_answer": true
+        },
+        {
+          "option": "MSE と R 二乗"
+        }
+      ]
+    },
+    {
+      "question": "すべてのエラーが 2 倍になった場合、MSE はどうなりますか?",
+      "options": [
+        {
+          "option": "MSEダブルス"
+        },
+        {
+          "option": "MSE は 2 倍に増加します"
+        },
+        {
+          "option": "MSE は 4 倍に増加します",
+          "is_answer": true
+        },
+        {
+          "option": "MSEはそのまま"
+        }
+      ]
+    },
+    {
+      "question": "R 二乗は次のようにも知られています。",
+      "options": [
+        {
+          "option": "平均絶対偏差"
+        },
+        {
+          "option": "決定係数",
+          "is_answer": true
+        },
+        {
+          "option": "標準誤差"
+        },
+        {
+          "option": "分散比"
+        }
+      ]
+    },
+    {
+      "question": "大きなエラーにさらに重くペナルティを課したい場合、どのメトリックが最も適切ですか?",
+      "options": [
+        {
+          "option": "前"
+        },
+        {
+          "option": "中央値絶対誤差"
+        },
+        {
+          "option": "R二乗"
+        },
+        {
+          "option": "MSE",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "R 二乗が負の場合、それは何を意味しますか?",
+      "options": [
+        {
+          "option": "データは線形ではありません"
+        },
+        {
+          "option": "モデルは過学習です"
+        },
+        {
+          "option": "このモデルは平均を表す水平線よりも悪いです",
+          "is_answer": true
+        },
+        {
+          "option": "モデルは完璧です"
+        }
+      ]
+    },
+    {
+      "question": "R二乗の範囲はどれくらいですか?",
+      "options": [
+        {
+          "option": "-1対1"
+        },
+        {
+          "option": "負の無限大から 1",
+          "is_answer": true
+        },
+        {
+          "option": "0から無限大まで"
+        },
+        {
+          "option": "0から1"
+        }
+      ]
+    },
+    {
+      "question": "誤差の平均的な大きさの尺度となるのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "分散"
+        },
+        {
+          "option": "前",
+          "is_answer": true
+        },
+        {
+          "option": "R二乗"
+        },
+        {
+          "option": "MSE"
+        }
+      ]
+    },
+    {
+      "question": "MSE と RMSE の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "RMSEは外れ値の影響を受けません"
+        },
+        {
+          "option": "MSE は RMSE よりも解釈しやすい"
+        },
+        {
+          "option": "RMSE は常に MSE より大きくなります"
+        },
+        {
+          "option": "RMSE は MSE の平方根です",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "回帰では、「残差」は何を表しますか?",
+      "options": [
+        {
+          "option": "入力データの分散"
+        },
+        {
+          "option": "線の傾き"
+        },
+        {
+          "option": "実際の値と予測値の差",
+          "is_answer": true
+        },
+        {
+          "option": "モデルの切片"
+        }
+      ]
+    },
+    {
+      "question": "スケールに依存しない指標はどれですか?",
+      "options": [
+        {
+          "option": "R二乗",
+          "is_answer": true
+        },
+        {
+          "option": "MSE"
+        },
+        {
+          "option": "RMSE"
+        },
+        {
+          "option": "前"
+        }
+      ]
+    },
+    {
+      "question": "MAE が 5 のモデルと MAE が 10 のモデルがある場合、どちらの方が優れていますか?",
+      "options": [
+        {
+          "option": "MAE5搭載モデル",
+          "is_answer": true
+        },
+        {
+          "option": "特定できない"
+        },
+        {
+          "option": "どちらも同じくらい良いです"
+        },
+        {
+          "option": "MAE10搭載モデル"
+        }
+      ]
+    },
+    {
+      "question": "MSE の数学的定義は何ですか?",
+      "options": [
+        {
+          "option": "平均残差の平方根"
+        },
+        {
+          "option": "二乗残差の平均",
+          "is_answer": true
+        },
+        {
+          "option": "絶対残差の合計"
+        },
+        {
+          "option": "絶対残差の平均"
+        }
+      ]
+    },
+    {
+      "question": "外れ値の影響を最も受けやすいメトリックはどれですか?",
+      "options": [
+        {
+          "option": "中央値絶対誤差"
+        },
+        {
+          "option": "R二乗"
+        },
+        {
+          "option": "前"
+        },
+        {
+          "option": "MSE",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "R-2乗の主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "いつもマイナスです"
+        },
+        {
+          "option": "それは標準的な指標ではありません"
+        },
+        {
+          "option": "計算するのは難しい"
+        },
+        {
+          "option": "無関係な機能の追加により増加する可能性があります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "If a model predicts the mean of the target variable for all inputs, what is the R-squared score?",
+      "options": [
+        {
+          "option": "0.5"
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "0",
+          "is_answer": true
+        },
+        {
+          "option": "-1"
+        }
+      ]
+    },
+    {
+      "question": "Which metric is calculated by taking the average of the absolute differences between predicted and actual values?",
+      "options": [
+        {
+          "option": "二乗平均平方根誤差 (RMSE)"
+        },
+        {
+          "option": "平均二乗誤差 (MSE)"
+        },
+        {
+          "option": "R二乗"
+        },
+        {
+          "option": "平均絶対誤差 (MAE)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "What is the primary goal of regularization in machine learning?",
+      "options": [
+        {
+          "option": "偏見を完全に排除するには"
+        },
+        {
+          "option": "トレーニング誤差を増やすには"
+        },
+        {
+          "option": "To prevent overfitting by penalizing model complexity",
+          "is_answer": true
+        },
+        {
+          "option": "特徴量の数をゼロに減らすには"
+        }
+      ]
+    },
+    {
+      "question": "係数の絶対値をペナルティ項として追加する正則化のタイプはどれですか?",
+      "options": [
+        {
+          "option": "L2（尾根）"
+        },
+        {
+          "option": "L1 (なげなわ)",
+          "is_answer": true
+        },
+        {
+          "option": "ドロップアウト"
+        },
+        {
+          "option": "弾性ネット"
+        }
+      ]
+    },
+    {
+      "question": "モデル内の大きな分散は通常、どの現象に関連していますか?",
+      "options": [
+        {
+          "option": "アンダーフィッティング"
+        },
+        {
+          "option": "過学習",
+          "is_answer": true
+        },
+        {
+          "option": "複雑さが低い"
+        },
+        {
+          "option": "高バイアス"
+        }
+      ]
+    },
+    {
+      "question": "What is the main characteristic of L2 (Ridge) regularization?",
+      "options": [
+        {
+          "option": "モデルの分散が増加します"
+        },
+        {
+          "option": "係数をゼロに向かって縮小しますが、正確にゼロになることはほとんどありません",
+          "is_answer": true
+        },
+        {
+          "option": "バイアスと分散のトレードオフを無視します"
+        },
+        {
+          "option": "係数を正確にゼロにすることを強制します"
+        }
+      ]
+    },
+    {
+      "question": "Elastic Net regularization is a combination of which two techniques?",
+      "options": [
+        {
+          "option": "L1 とドロップアウト"
+        },
+        {
+          "option": "バイアスと分散"
+        },
+        {
+          "option": "L2と早期停止"
+        },
+        {
+          "option": "L1 および L2 の正則化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "モデルに次の条件がある場合、アンダーフィッティングが発生します。",
+      "options": [
+        {
+          "option": "低いバイアスと低い分散"
+        },
+        {
+          "option": "高いバイアスと低い分散",
+          "is_answer": true
+        },
+        {
+          "option": "低いバイアスと高い分散"
+        },
+        {
+          "option": "高いバイアスと高い分散"
+        }
+      ]
+    },
+    {
+      "question": "What happens to the bias as model complexity increases?",
+      "options": [
+        {
+          "option": "バイアスがゼロになる"
+        },
+        {
+          "option": "バイアスが増加する"
+        },
+        {
+          "option": "バイアスが減少する",
+          "is_answer": true
+        },
+        {
+          "option": "バイアスは一定のまま"
+        }
+      ]
+    },
+    {
+      "question": "特徴の選択に役立つ正則化手法はどれですか?",
+      "options": [
+        {
+          "option": "弾性ネット"
+        },
+        {
+          "option": "L1 (なげなわ)",
+          "is_answer": true
+        },
+        {
+          "option": "L2（尾根）"
+        },
+        {
+          "option": "データ拡張"
+        }
+      ]
+    },
+    {
+      "question": "バイアスと分散のトレードオフの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "テストエラーを無視するには"
+        },
+        {
+          "option": "偏見を完全になくすために"
+        },
+        {
+          "option": "トレーニングの精度を最大化するには"
+        },
+        {
+          "option": "バイアスと分散のバランスをとることで合計誤差を最小限に抑える",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "L2 正則化では、ペナルティ項は何に比例しますか?",
+      "options": [
+        {
+          "option": "係数の絶対値"
+        },
+        {
+          "option": "学習率の逆数"
+        },
+        {
+          "option": "係数の大きさの二乗",
+          "is_answer": true
+        },
+        {
+          "option": "特徴の数"
+        }
+      ]
+    },
+    {
+      "question": "正則化パラメータ (ラムダ) を増やすとどのような影響がありますか?",
+      "options": [
+        {
+          "option": "バイアスと分散の両方を減少させます"
+        },
+        {
+          "option": "バイアスを減少させ、分散を増加させます"
+        },
+        {
+          "option": "バイアスを増加させ、分散を減少させます",
+          "is_answer": true
+        },
+        {
+          "option": "バイアスと分散の両方が増加します"
+        }
+      ]
+    },
+    {
+      "question": "高分散の症状は次のうちどれですか?",
+      "options": [
+        {
+          "option": "モデルはトレーニング データでは良好に動作しますが、テスト データでは不十分です",
+          "is_answer": true
+        },
+        {
+          "option": "モデルのバイアスが高い"
+        },
+        {
+          "option": "モデルが単純すぎる"
+        },
+        {
+          "option": "モデルはトレーニング データとテスト データの両方でパフォーマンスが低い"
+        }
+      ]
+    },
+    {
+      "question": "Elastic Net が Lasso よりも好まれるのはなぜですか?",
+      "options": [
+        {
+          "option": "計算的には速いです"
+        },
+        {
+          "option": "相関のある特徴をより適切に処理します",
+          "is_answer": true
+        },
+        {
+          "option": "係数をゼロに設定することはありません"
+        },
+        {
+          "option": "L2 正則化を無視します"
+        }
+      ]
+    },
+    {
+      "question": "機械学習におけるバイアスとは何ですか?",
+      "options": [
+        {
+          "option": "トレーニングセットの小さな変動に対するモデルの感度"
+        },
+        {
+          "option": "モデル内のパラメータの数"
+        },
+        {
+          "option": "適用される正則化の量"
+        },
+        {
+          "option": "現実世界の問題を単純化したモデルで近似することによって生じる誤差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Weight Decayとも呼ばれる正則化方法はどれですか?",
+      "options": [
+        {
+          "option": "弾性ネット"
+        },
+        {
+          "option": "ドロップアウト"
+        },
+        {
+          "option": "L1 (なげなわ)"
+        },
+        {
+          "option": "L2（尾根）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "高バイアスの主な原因は何ですか?",
+      "options": [
+        {
+          "option": "モデルが複雑すぎる"
+        },
+        {
+          "option": "トレーニングデータが小さすぎます"
+        },
+        {
+          "option": "モデルが単純すぎるため、根底にあるパターンを捉えることができません",
+          "is_answer": true
+        },
+        {
+          "option": "正則化パラメータが低すぎます"
+        }
+      ]
+    },
+    {
+      "question": "L1 正則化を使用すると、それほど重要ではない特徴の係数はどうなりますか?",
+      "options": [
+        {
+          "option": "それらはアルゴリズムによって無視されます"
+        },
+        {
+          "option": "それらは正確にゼロに追い込まれます",
+          "is_answer": true
+        },
+        {
+          "option": "それらは減少しますが、ゼロではないままです"
+        },
+        {
+          "option": "増加しています"
+        }
+      ]
+    },
+    {
+      "question": "分散を減らす手法は次のうちどれですか?",
+      "options": [
+        {
+          "option": "モデルの複雑さの増加"
+        },
+        {
+          "option": "トレーニングデータの削減"
+        },
+        {
+          "option": "正則化の増加",
+          "is_answer": true
+        },
+        {
+          "option": "さらに多くの機能を使用する"
+        }
+      ]
+    },
+    {
+      "question": "L1 正則化がモデルのスパース性に与える影響は何ですか?",
+      "options": [
+        {
+          "option": "モデルが緻密になります"
+        },
+        {
+          "option": "疎性には影響しない"
+        },
+        {
+          "option": "まばらさを軽減します"
+        },
+        {
+          "option": "まばらさが増す",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "バイアスと分散のトレードオフの文脈では、「合計誤差」は何で構成されていますか?",
+      "options": [
+        {
+          "option": "バイアス + 分散^2 + 誤差"
+        },
+        {
+          "option": "バイアス^2 + 分散^2 + ノイズ"
+        },
+        {
+          "option": "バイアス^2 + 分散 + 既約誤差",
+          "is_answer": true
+        },
+        {
+          "option": "バイアス + 分散 + トレーニング誤差"
+        }
+      ]
+    },
+    {
+      "question": "重大な外れ値を含む数値データセットの欠損値を代入するのに最適な方法はどれですか?",
+      "options": [
+        {
+          "option": "モード代入"
+        },
+        {
+          "option": "中央値の補完",
+          "is_answer": true
+        },
+        {
+          "option": "ゼロインピューテーション"
+        },
+        {
+          "option": "平均代入"
+        }
+      ]
+    },
+    {
+      "question": "Min-Max スケーリングを適用した後の値の範囲はどれくらいですか?",
+      "options": [
+        {
+          "option": "0から1",
+          "is_answer": true
+        },
+        {
+          "option": "平均値から標準偏差まで"
+        },
+        {
+          "option": "0から無限大まで"
+        },
+        {
+          "option": "-1対1"
+        }
+      ]
+    },
+    {
+      "question": "Z スコアの標準化ではどの統計的尺度が使用されますか?",
+      "options": [
+        {
+          "option": "中央値と四分位範囲"
+        },
+        {
+          "option": "平均と標準偏差",
+          "is_answer": true
+        },
+        {
+          "option": "最小値と最大値"
+        },
+        {
+          "option": "最頻値と分散"
+        }
+      ]
+    },
+    {
+      "question": "外れ値に最も敏感な手法はどれですか?",
+      "options": [
+        {
+          "option": "中央値の補完"
+        },
+        {
+          "option": "定数値の代入"
+        },
+        {
+          "option": "平均代入",
+          "is_answer": true
+        },
+        {
+          "option": "K 最近傍の代入"
+        }
+      ]
+    },
+    {
+      "question": "データ正規化の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "機能の数を増やすには"
+        },
+        {
+          "option": "欠損値を削除するには"
+        },
+        {
+          "option": "機能を共通のスケールに合わせるには",
+          "is_answer": true
+        },
+        {
+          "option": "行数を減らすには"
+        }
+      ]
+    },
+    {
+      "question": "外れ値検出の一般的な方法は次のうちどれですか?",
+      "options": [
+        {
+          "option": "平均代入"
+        },
+        {
+          "option": "ワンホットエンコーディング"
+        },
+        {
+          "option": "Zスコア法",
+          "is_answer": true
+        },
+        {
+          "option": "最小-最大スケーリング"
+        }
+      ]
+    },
+    {
+      "question": "Z スコアの標準化後、データセットの平均はどうなりますか?",
+      "options": [
+        {
+          "option": "標準偏差になります"
+        },
+        {
+          "option": "0になります",
+          "is_answer": true
+        },
+        {
+          "option": "1になります"
+        },
+        {
+          "option": "変わらないままです"
+        }
+      ]
+    },
+    {
+      "question": "欠損データを埋めるために最も頻度の高い値を使用する補完方法はどれですか?",
+      "options": [
+        {
+          "option": "線形回帰代入"
+        },
+        {
+          "option": "中央値の補完"
+        },
+        {
+          "option": "モード代入",
+          "is_answer": true
+        },
+        {
+          "option": "平均代入"
+        }
+      ]
+    },
+    {
+      "question": "外れ値のコンテキストにおいて、四分位範囲 (IQR) 法は何を識別するのでしょうか?",
+      "options": [
+        {
+          "option": "1.5 * IQR 以外の値",
+          "is_answer": true
+        },
+        {
+          "option": "0～1の範囲外の値"
+        },
+        {
+          "option": "平均値を超えた値"
+        },
+        {
+          "option": "データが欠落している値"
+        }
+      ]
+    },
+    {
+      "question": "SVM などのアルゴリズムでは、正規化よりも標準化が優先されるのはなぜですか?",
+      "options": [
+        {
+          "option": "欠損値を削除します"
+        },
+        {
+          "option": "計算が早いです"
+        },
+        {
+          "option": "常に 0 ～ 1 にスケールされます"
+        },
+        {
+          "option": "外れ値をより適切に処理します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Z スコア標準化後のデータセットの標準偏差はどれくらいですか?",
+      "options": [
+        {
+          "option": "1",
+          "is_answer": true
+        },
+        {
+          "option": "0"
+        },
+        {
+          "option": "0.5"
+        },
+        {
+          "option": "元のデータに依存します"
+        }
+      ]
+    },
+    {
+      "question": "Min-Max スケーリングの欠点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "より多くのRAMが必要です"
+        },
+        {
+          "option": "分布形状を変える"
+        },
+        {
+          "option": "負の数は扱えません"
+        },
+        {
+          "option": "異常値に敏感です",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "欠損値を他の特徴からの予測値に置き換えるプロセスを何と呼びますか?",
+      "options": [
+        {
+          "option": "モデルベースの代入",
+          "is_answer": true
+        },
+        {
+          "option": "正規化"
+        },
+        {
+          "option": "削除"
+        },
+        {
+          "option": "平均代入"
+        }
+      ]
+    },
+    {
+      "question": "スケーリングされていないデータによって最も影響を受けるアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "ランダムフォレスト"
+        },
+        {
+          "option": "ディシジョン ツリー"
+        },
+        {
+          "option": "ナイーブ・ベイズ"
+        },
+        {
+          "option": "K最近傍法",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "欠損値のある行を削除するとどのような影響がありますか?",
+      "options": [
+        {
+          "option": "情報の損失",
+          "is_answer": true
+        },
+        {
+          "option": "精度の向上"
+        },
+        {
+          "option": "スケーリングの向上"
+        },
+        {
+          "option": "トレーニングの高速化"
+        }
+      ]
+    },
+    {
+      "question": "データがガウス分布に従わない場合、どのスケーリング方法が最適ですか?",
+      "options": [
+        {
+          "option": "Zスコアの標準化"
+        },
+        {
+          "option": "最小-最大スケーリング",
+          "is_answer": true
+        },
+        {
+          "option": "ログ変換"
+        },
+        {
+          "option": "上記のどれでもない"
+        }
+      ]
+    },
+    {
+      "question": "外れ値検出の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "データセットを正規化するには"
+        },
+        {
+          "option": "異常なデータポイントを特定するには",
+          "is_answer": true
+        },
+        {
+          "option": "欠損値を埋めるには"
+        },
+        {
+          "option": "次元を減らすには"
+        }
+      ]
+    },
+    {
+      "question": "外れ値を検出するための堅牢な統計は次のうちどれですか?",
+      "options": [
+        {
+          "option": "分散"
+        },
+        {
+          "option": "平均"
+        },
+        {
+          "option": "中央値",
+          "is_answer": true
+        },
+        {
+          "option": "標準偏差"
+        }
+      ]
+    },
+    {
+      "question": "Zスコアの計算式は何ですか?",
+      "options": [
+        {
+          "option": "(x + 平均) / 標準"
+        },
+        {
+          "option": "(x * 平均) / 標準"
+        },
+        {
+          "option": "(x - 標準) / 平均"
+        },
+        {
+          "option": "(x - 平均) / 標準",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "カテゴリカル データにはどの補完方法が適していますか?",
+      "options": [
+        {
+          "option": "Z スコアの代入"
+        },
+        {
+          "option": "モード代入",
+          "is_answer": true
+        },
+        {
+          "option": "平均代入"
+        },
+        {
+          "option": "中央値の補完"
+        }
+      ]
+    },
+    {
+      "question": "機械学習におけるホールドアウト法の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "目に見えないデータに対するモデルのパフォーマンスを推定するには",
+          "is_answer": true
+        },
+        {
+          "option": "アルゴリズムのトレーニング速度を上げるには"
+        },
+        {
+          "option": "ハイパーパラメータ調整の必要性を排除するには"
+        },
+        {
+          "option": "トレーニング データセットの偏りを軽減するには"
+        }
+      ]
+    },
+    {
+      "question": "K-Fold Cross-Validation では、データセットはどうなりますか?",
+      "options": [
+        {
+          "option": "単一の検証セットに縮小されます"
+        },
+        {
+          "option": "ターゲット変数の値によってソートされます"
+        },
+        {
+          "option": "K回複製されます"
+        },
+        {
+          "option": "K個の等しい大きさの折り目に分割されます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分類タスクでは、標準 K-Fold よりも層化 K-Fold が優先されるのはなぜですか?",
+      "options": [
+        {
+          "option": "各クラスのサンプルの割合を保存します。",
+          "is_answer": true
+        },
+        {
+          "option": "計算の複雑さが軽減されます"
+        },
+        {
+          "option": "モデルのより高速な収束が可能になります"
+        },
+        {
+          "option": "トレーニングセットでの過剰適合を防ぎます"
+        }
+      ]
+    },
+    {
+      "question": "Leave-One-Out 相互検証 (LOOCV) の主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "大規模なデータセットでは計算コストが高くなります",
+          "is_answer": true
+        },
+        {
+          "option": "大規模な検証セットが必要です"
+        },
+        {
+          "option": "モデル内で高いバイアスが発生する"
+        },
+        {
+          "option": "すべてのデータをトレーニングに使用するわけではありません"
+        }
+      ]
+    },
+    {
+      "question": "機械学習でよく使用される典型的なトレーニングとテストの分割比はどれくらいですか?",
+      "options": [
+        {
+          "option": "10% のトレーニングと 90% のテスト"
+        },
+        {
+          "option": "99% のトレーニングと 1% のテスト"
+        },
+        {
+          "option": "80% のトレーニングと 20% のテスト",
+          "is_answer": true
+        },
+        {
+          "option": "50% のトレーニングと 50% のテスト"
+        }
+      ]
+    },
+    {
+      "question": "小規模なデータセットに最も適したリサンプリング手法はどれですか?",
+      "options": [
+        {
+          "option": "ホールドアウト方式"
+        },
+        {
+          "option": "リーブワンアウト相互検証",
+          "is_answer": true
+        },
+        {
+          "option": "大きな K フォールド (例: K=2)"
+        },
+        {
+          "option": "ランダムサブサンプリング"
+        }
+      ]
+    },
+    {
+      "question": "K-Fold Cross-Validation の「K」は何を表しますか?",
+      "options": [
+        {
+          "option": "ターゲット変数内のクラスの数"
+        },
+        {
+          "option": "データが分割されるサブセットの数",
+          "is_answer": true
+        },
+        {
+          "option": "データセット内のフィーチャの数"
+        },
+        {
+          "option": "トレーニングの反復回数"
+        }
+      ]
+    },
+    {
+      "question": "K 分割相互検証の前にデータをシャッフルする主な目的は何ですか?",
+      "options": [
+        {
+          "option": "トレーニングプロセスをスピードアップするには"
+        },
+        {
+          "option": "折り目が全体の分布を代表していることを確認するため",
+          "is_answer": true
+        },
+        {
+          "option": "データセットのサイズを増やすには"
+        },
+        {
+          "option": "機能の数を減らすには"
+        }
+      ]
+    },
+    {
+      "question": "モデルがトレーニング データでは良好にパフォーマンスするが、テスト データではパフォーマンスが低下する場合は、次のような問題が発生している可能性があります。",
+      "options": [
+        {
+          "option": "過学習",
+          "is_answer": true
+        },
+        {
+          "option": "アンダーフィッティング"
+        },
+        {
+          "option": "高バイアス"
+        },
+        {
+          "option": "データ漏洩"
+        }
+      ]
+    },
+    {
+      "question": "単一のトレーニングとテストの分割に対して相互検証を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "モデルのパフォーマンスのより確実な推定を提供します。",
+          "is_answer": true
+        },
+        {
+          "option": "必要なメモリが少なくなります"
+        },
+        {
+          "option": "計算は常に高速です"
+        },
+        {
+          "option": "モデルが過剰適合しないことを保証します"
+        }
+      ]
+    },
+    {
+      "question": "検証の文脈における「データ漏洩」とは何ですか?",
+      "options": [
+        {
+          "option": "トレーニング プロセスに影響を与えるテスト セットからの情報",
+          "is_answer": true
+        },
+        {
+          "option": "モデルが収束しない"
+        },
+        {
+          "option": "モデル内で使用する機能が多すぎる"
+        },
+        {
+          "option": "トレーニングセットからの行の削除"
+        }
+      ]
+    },
+    {
+      "question": "どの検証方法が計算コストが最も高いですか?",
+      "options": [
+        {
+          "option": "10 分割相互検証"
+        },
+        {
+          "option": "リーブワンアウト相互検証",
+          "is_answer": true
+        },
+        {
+          "option": "5 分割相互検証"
+        },
+        {
+          "option": "ホールドアウト方式"
+        }
+      ]
+    },
+    {
+      "question": "train-test 分割における「random_state」パラメータの目的は何ですか?",
+      "options": [
+        {
+          "option": "分割の再現性を確保するには",
+          "is_answer": true
+        },
+        {
+          "option": "データの順序をランダム化するには"
+        },
+        {
+          "option": "クラスのバランスをとるために"
+        },
+        {
+          "option": "テストセットのサイズを増やすには"
+        }
+      ]
+    },
+    {
+      "question": "K-Fold を使用する場合、通常、最終的なパフォーマンス指標はどれくらいですか?",
+      "options": [
+        {
+          "option": "すべてのフォールドのスコアの合計"
+        },
+        {
+          "option": "最初のフォールドのスコア"
+        },
+        {
+          "option": "最後のフォールドのスコア"
+        },
+        {
+          "option": "K 個すべてのフォールドのスコアの平均",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ホールドアウト法の欠点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "回帰タスクには適していません"
+        },
+        {
+          "option": "複数のモデルをトレーニングする必要がある"
+        },
+        {
+          "option": "評価は、どのデータ ポイントがテスト セットに含まれるかに大きく依存します。",
+          "is_answer": true
+        },
+        {
+          "option": "大規模なデータセットには遅すぎる"
+        }
+      ]
+    },
+    {
+      "question": "K が K-Fold Cross-Validation のサンプル数と同じに設定された場合はどうなりますか?",
+      "options": [
+        {
+          "option": "単純な train-test 分割になります"
+        },
+        {
+          "option": "モデルはトレーニングされません"
+        },
+        {
+          "option": "精度は常に 100% です"
+        },
+        {
+          "option": "Leave-One-Out 相互検証になります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "層化サンプリングでは、ひだはどのように作成されますか?",
+      "options": [
+        {
+          "option": "サンプルをフォールドにランダムに割り当てることにより"
+        },
+        {
+          "option": "各フォールドのクラス分布を維持することで",
+          "is_answer": true
+        },
+        {
+          "option": "データを並べ替えて順番に分割する"
+        },
+        {
+          "option": "過半数クラスのサンプルのみを選択することにより"
+        }
+      ]
+    },
+    {
+      "question": "相互検証中に分類モデルを評価するために一般的に使用されるメトリックはどれですか?",
+      "options": [
+        {
+          "option": "R二乗"
+        },
+        {
+          "option": "精度",
+          "is_answer": true
+        },
+        {
+          "option": "平均二乗誤差"
+        },
+        {
+          "option": "平均絶対誤差"
+        }
+      ]
+    },
+    {
+      "question": "検証セットを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "テストセットを過剰適合させずにハイパーパラメータを調整するには",
+          "is_answer": true
+        },
+        {
+          "option": "相互検証の必要性を置き換えるには"
+        },
+        {
+          "option": "トレーニングデータのサイズを増やすには"
+        },
+        {
+          "option": "モデルのトレーニングを高速化するには"
+        }
+      ]
+    },
+    {
+      "question": "相互検証は時系列データに使用できますか?",
+      "options": [
+        {
+          "option": "いいえ、時系列データにはラベルがないためです"
+        },
+        {
+          "option": "はい、ただしデータがシャッフルされている場合に限ります"
+        },
+        {
+          "option": "いいえ、標準の K-Fold は時間的な依存性があるため適していません。",
+          "is_answer": true
+        },
+        {
+          "option": "はい、それが標準的なアプローチです"
+        }
+      ]
+    },
+    {
+      "question": "どのエンコード技術が特徴内の固有のカテゴリごとに新しいバイナリ列を作成しますか?",
+      "options": [
+        {
+          "option": "序数エンコーディング"
+        },
+        {
+          "option": "バイナリエンコーディング"
+        },
+        {
+          "option": "ラベルエンコーディング"
+        },
+        {
+          "option": "ワンホットエンコーディング",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "公称データに対してラベル エンコーディングを使用する主なリスクは何ですか?",
+      "options": [
+        {
+          "option": "モデルは人為的な順序を仮定します",
+          "is_answer": true
+        },
+        {
+          "option": "メモリオーバーフロー"
+        },
+        {
+          "option": "データ損失"
+        },
+        {
+          "option": "次元の増加"
+        }
+      ]
+    },
+    {
+      "question": "数値特徴間の線形関係を特定するために使用される統計ツールはどれですか?",
+      "options": [
+        {
+          "option": "混同マトリックス"
+        },
+        {
+          "option": "機能重要度プロット"
+        },
+        {
+          "option": "共分散行列"
+        },
+        {
+          "option": "相関行列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "次元削減の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "さらに機能を追加する"
+        },
+        {
+          "option": "ターゲット変数の削除"
+        },
+        {
+          "option": "データノイズの増加"
+        },
+        {
+          "option": "計算の複雑さの軽減",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "データを直交軸に投影することによる次元削減に一般的に使用される手法はどれですか?",
+      "options": [
+        {
+          "option": "主成分分析 (PCA)",
+          "is_answer": true
+        },
+        {
+          "option": "ワンホットエンコーディング"
+        },
+        {
+          "option": "ラベルエンコーディング"
+        },
+        {
+          "option": "標準化"
+        }
+      ]
+    },
+    {
+      "question": "ワンホット エンコーディングがカーディナリティの高いカテゴリ特徴量に適用されると、特徴空間はどうなりますか?",
+      "options": [
+        {
+          "option": "次元が大幅に増加",
+          "is_answer": true
+        },
+        {
+          "option": "次元が減少する"
+        },
+        {
+          "option": "データが正規化される"
+        },
+        {
+          "option": "モデルの精度は常に向上します"
+        }
+      ]
+    },
+    {
+      "question": "順序が重要な順序データにはどのエンコード方法が最適ですか?",
+      "options": [
+        {
+          "option": "バイナリエンコーディング"
+        },
+        {
+          "option": "ワンホットエンコーディング"
+        },
+        {
+          "option": "序数エンコーディング",
+          "is_answer": true
+        },
+        {
+          "option": "ハッシュエンコーディング"
+        }
+      ]
+    },
+    {
+      "question": "「次元の呪い」とは何ですか？",
+      "options": [
+        {
+          "option": "GPUを使用できない"
+        },
+        {
+          "option": "機能が多すぎるためパフォーマンスが低下する",
+          "is_answer": true
+        },
+        {
+          "option": "エンコード中のデータの損失"
+        },
+        {
+          "option": "小さなデータセットでの過学習"
+        }
+      ]
+    },
+    {
+      "question": "特徴抽出手法は次のうちどれですか?",
+      "options": [
+        {
+          "option": "主成分分析",
+          "is_answer": true
+        },
+        {
+          "option": "ワンホットエンコーディング"
+        },
+        {
+          "option": "最小-最大スケーリング"
+        },
+        {
+          "option": "ラベルエンコーディング"
+        }
+      ]
+    },
+    {
+      "question": "相関行列で値 1 は何を示しますか?",
+      "options": [
+        {
+          "option": "完全な正の相関",
+          "is_answer": true
+        },
+        {
+          "option": "完全な負の相関"
+        },
+        {
+          "option": "逆の関係"
+        },
+        {
+          "option": "相関関係なし"
+        }
+      ]
+    },
+    {
+      "question": "非常に多数のカテゴリを持つカテゴリ変数を処理するには、どのエンコード手法が最適ですか?",
+      "options": [
+        {
+          "option": "序数エンコーディング"
+        },
+        {
+          "option": "ワンホットエンコーディング"
+        },
+        {
+          "option": "ラベルエンコーディング"
+        },
+        {
+          "option": "ターゲットエンコーディング",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "特徴量エンジニアリングの主な目標は何ですか?",
+      "options": [
+        {
+          "option": "モデルのパフォーマンスの向上",
+          "is_answer": true
+        },
+        {
+          "option": "ランダムノイズを追加する"
+        },
+        {
+          "option": "モデルの解釈可能性の低下"
+        },
+        {
+          "option": "トレーニング時間を増やす"
+        }
+      ]
+    },
+    {
+      "question": "データセット内の多重共線性の結果として発生するものは次のうちどれですか?",
+      "options": [
+        {
+          "option": "モデルの精度の向上"
+        },
+        {
+          "option": "不安定な係数推定値",
+          "is_answer": true
+        },
+        {
+          "option": "自動機能選択"
+        },
+        {
+          "option": "トレーニング時間の短縮"
+        }
+      ]
+    },
+    {
+      "question": "特徴分析におけるヒートマップの目的は何ですか?",
+      "options": [
+        {
+          "option": "数値データのスケーリング"
+        },
+        {
+          "option": "寸法の縮小"
+        },
+        {
+          "option": "相関行列の可視化",
+          "is_answer": true
+        },
+        {
+          "option": "カテゴリデータのエンコード"
+        }
+      ]
+    },
+    {
+      "question": "各カテゴリに一意の整数を割り当てるエンコード方法はどれですか?",
+      "options": [
+        {
+          "option": "ワンホットエンコーディング"
+        },
+        {
+          "option": "ラベルエンコーディング",
+          "is_answer": true
+        },
+        {
+          "option": "バイナリエンコーディング"
+        },
+        {
+          "option": "ハッシュエンコーディング"
+        }
+      ]
+    },
+    {
+      "question": "数値特徴の欠損値を処理する一般的な方法は何ですか?",
+      "options": [
+        {
+          "option": "ワンホットエンコーディング"
+        },
+        {
+          "option": "ラベルエンコーディング"
+        },
+        {
+          "option": "平均値または中央値による代入",
+          "is_answer": true
+        },
+        {
+          "option": "すべての行を削除する"
+        }
+      ]
+    },
+    {
+      "question": "関連する特徴のサブセットを選択することで次元を削減する手法はどれですか?",
+      "options": [
+        {
+          "option": "機能の選択",
+          "is_answer": true
+        },
+        {
+          "option": "ワンホットエンコーディング"
+        },
+        {
+          "option": "特徴抽出"
+        },
+        {
+          "option": "正規化"
+        }
+      ]
+    },
+    {
+      "question": "特徴選択と比較した特徴抽出の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "必要な計算量が少なくなる"
+        },
+        {
+          "option": "解釈が容易になる"
+        },
+        {
+          "option": "新しい有益な機能を作成します",
+          "is_answer": true
+        },
+        {
+          "option": "オリジナルの機能を維持"
+        }
+      ]
+    },
+    {
+      "question": "One-Hot Encoding に関する潜在的な問題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "秩序の喪失"
+        },
+        {
+          "option": "ダミー変数トラップ",
+          "is_answer": true
+        },
+        {
+          "option": "データ損失"
+        },
+        {
+          "option": "正規化エラー"
+        }
+      ]
+    },
+    {
+      "question": "相関係数 0 は何を示しますか?",
+      "options": [
+        {
+          "option": "強い負の関係"
+        },
+        {
+          "option": "線形関係はありません",
+          "is_answer": true
+        },
+        {
+          "option": "強力なポジティブな関係"
+        },
+        {
+          "option": "完璧な関係"
+        }
+      ]
+    },
+    {
+      "question": "デシジョンツリーの最上位のノードは何と呼ばれますか?",
+      "options": [
+        {
+          "option": "ルートノード",
+          "is_answer": true
+        },
+        {
+          "option": "ブランチノード"
+        },
+        {
+          "option": "リーフノード"
+        },
+        {
+          "option": "内部ノード"
+        }
+      ]
+    },
+    {
+      "question": "デシジョン ツリー内のどのノードが最終出力または分類を表しますか?",
+      "options": [
+        {
+          "option": "ルートノード"
+        },
+        {
+          "option": "リーフノード",
+          "is_answer": true
+        },
+        {
+          "option": "意思決定ノード"
+        },
+        {
+          "option": "親ノード"
+        }
+      ]
+    },
+    {
+      "question": "デシジョンツリーにおけるツリー枝刈りの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ツリーの深さを増やすには"
+        },
+        {
+          "option": "トレーニング時間を増やすには"
+        },
+        {
+          "option": "過学習を防ぐには",
+          "is_answer": true
+        },
+        {
+          "option": "精度を下げるには"
+        }
+      ]
+    },
+    {
+      "question": "CART アルゴリズムが最適な分割を決定するために使用するメトリックはどれですか?",
+      "options": [
+        {
+          "option": "エントロピー"
+        },
+        {
+          "option": "ジニ不純物",
+          "is_answer": true
+        },
+        {
+          "option": "情報の獲得"
+        },
+        {
+          "option": "分散の削減"
+        }
+      ]
+    },
+    {
+      "question": "ジニ不純物の値 0 は何を示していますか?",
+      "options": [
+        {
+          "option": "純粋なノード",
+          "is_answer": true
+        },
+        {
+          "option": "ランダム分類"
+        },
+        {
+          "option": "最大不純物"
+        },
+        {
+          "option": "高い不確実性"
+        }
+      ]
+    },
+    {
+      "question": "Information Gain は次の概念に基づいています。",
+      "options": [
+        {
+          "option": "標準偏差"
+        },
+        {
+          "option": "エントロピー",
+          "is_answer": true
+        },
+        {
+          "option": "平均二乗誤差"
+        },
+        {
+          "option": "ジニ不純物"
+        }
+      ]
+    },
+    {
+      "question": "データセットがより均一になるとエントロピーはどうなるでしょうか?",
+      "options": [
+        {
+          "option": "一定のままです"
+        },
+        {
+          "option": "無限になる"
+        },
+        {
+          "option": "増えます"
+        },
+        {
+          "option": "減少します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "決定木の複雑さを軽減する手法は次のうちどれですか?",
+      "options": [
+        {
+          "option": "機能のスケーリング"
+        },
+        {
+          "option": "ブースティング"
+        },
+        {
+          "option": "袋詰め"
+        },
+        {
+          "option": "剪定",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "デシジョン ツリーにおける内部ノードとは何ですか?",
+      "options": [
+        {
+          "option": "開始ノードのみ"
+        },
+        {
+          "option": "さらに分岐するノード",
+          "is_answer": true
+        },
+        {
+          "option": "子のないノード"
+        },
+        {
+          "option": "最終出力ノード"
+        }
+      ]
+    },
+    {
+      "question": "二値分類問題のジニ不純物の最大値はいくらですか?",
+      "options": [
+        {
+          "option": "0.75"
+        },
+        {
+          "option": "0.25"
+        },
+        {
+          "option": "1.0"
+        },
+        {
+          "option": "0.5",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "情報利得を分割基準として使用するアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "K 平均法"
+        },
+        {
+          "option": "カート"
+        },
+        {
+          "option": "ID3",
+          "is_answer": true
+        },
+        {
+          "option": "ランダムフォレスト"
+        }
+      ]
+    },
+    {
+      "question": "非常に深い決定木の効果は何ですか?",
+      "options": [
+        {
+          "option": "過剰適合の高いリスク",
+          "is_answer": true
+        },
+        {
+          "option": "トレーニングの高速化"
+        },
+        {
+          "option": "アンダーフィッティングのリスクが高い"
+        },
+        {
+          "option": "より良い一般化"
+        }
+      ]
+    },
+    {
+      "question": "エントロピーは次の尺度です。",
+      "options": [
+        {
+          "option": "不純物または無秩序",
+          "is_answer": true
+        },
+        {
+          "option": "メモリ使用量"
+        },
+        {
+          "option": "精度"
+        },
+        {
+          "option": "速度"
+        }
+      ]
+    },
+    {
+      "question": "決定ノードのサブノードを削除するプロセスは何と呼ばれますか?",
+      "options": [
+        {
+          "option": "トレーニング"
+        },
+        {
+          "option": "テスト"
+        },
+        {
+          "option": "分割"
+        },
+        {
+          "option": "剪定",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "木の成長を止める基準は次のうちどれですか?",
+      "options": [
+        {
+          "option": "最大エントロピー"
+        },
+        {
+          "option": "最小データポイント"
+        },
+        {
+          "option": "最小ジニ不純物"
+        },
+        {
+          "option": "ツリーの最大深さ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "デシジョン ツリーは次の目的で使用できます。",
+      "options": [
+        {
+          "option": "分類のみ"
+        },
+        {
+          "option": "クラスタリングのみ"
+        },
+        {
+          "option": "回帰のみ"
+        },
+        {
+          "option": "分類と回帰の両方",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分類ツリーのリーフ ノードには何が含まれますか?",
+      "options": [
+        {
+          "option": "確率分布"
+        },
+        {
+          "option": "特徴量"
+        },
+        {
+          "option": "分割しきい値"
+        },
+        {
+          "option": "クラスラベル",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ノードが純粋な場合、そのエントロピーはいくらでしょうか?",
+      "options": [
+        {
+          "option": "1"
+        },
+        {
+          "option": "無限大"
+        },
+        {
+          "option": "0.5"
+        },
+        {
+          "option": "0",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ツリーのサイズを制御するのに役立つパラメータはどれですか?",
+      "options": [
+        {
+          "option": "min_impurity_decrease"
+        },
+        {
+          "option": "上記のすべて"
+        },
+        {
+          "option": "最大深さ",
+          "is_answer": true
+        },
+        {
+          "option": "min_samples_split"
+        }
+      ]
+    },
+    {
+      "question": "デシジョン ツリーの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "高い計算コスト"
+        },
+        {
+          "option": "異常値に敏感"
+        },
+        {
+          "option": "データの正規化が必要"
+        },
+        {
+          "option": "解釈と視覚化が容易",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ランダム フォレストでのバギングの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "複数のモデルを平均して分散を減らすには",
+          "is_answer": true
+        },
+        {
+          "option": "モデルのバイアスを増やすには"
+        },
+        {
+          "option": "トレーニングデータの必要性を排除するには"
+        },
+        {
+          "option": "モデルを強制的にオーバーフィットさせるには"
+        }
+      ]
+    },
+    {
+      "question": "ランダム フォレストの OOB エラーは何を表しますか?",
+      "options": [
+        {
+          "option": "範囲外エラー"
+        },
+        {
+          "option": "ブートストラップの最適化エラー"
+        },
+        {
+          "option": "バッグ外エラー",
+          "is_answer": true
+        },
+        {
+          "option": "基準超過エラー"
+        }
+      ]
+    },
+    {
+      "question": "「n_estimators」ハイパーパラメータはランダム フォレストにどのような影響を与えますか?",
+      "options": [
+        {
+          "option": "考慮する特徴の数を定義します"
+        },
+        {
+          "option": "森の中の木の数を定義します",
+          "is_answer": true
+        },
+        {
+          "option": "モデルの学習率を定義します"
+        },
+        {
+          "option": "各ツリーの最大深さを定義します。"
+        }
+      ]
+    },
+    {
+      "question": "ランダム フォレストで「max_ Depth」を増やすとどのような影響がありますか?",
+      "options": [
+        {
+          "option": "森の木の数が減ります"
+        },
+        {
+          "option": "モデルを線形回帰変数にすることを強制します。"
+        },
+        {
+          "option": "モデルのトレーニング時間を短縮します"
+        },
+        {
+          "option": "複雑さと過学習のリスクが増大します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ランダム フォレストのツリーごとに異なるデータのサブセットを作成するために使用される手法はどれですか?",
+      "options": [
+        {
+          "option": "勾配ブースティング"
+        },
+        {
+          "option": "ブートストラッピング",
+          "is_answer": true
+        },
+        {
+          "option": "機能のスケーリング"
+        },
+        {
+          "option": "相互検証"
+        }
+      ]
+    },
+    {
+      "question": "ツリーの数が増えると OOB エラーはどうなりますか?",
+      "options": [
+        {
+          "option": "指数関数的に増加します"
+        },
+        {
+          "option": "すぐにゼロになる"
+        },
+        {
+          "option": "木に関係なく一定です"
+        },
+        {
+          "option": "一般的には安定または減少します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ランダム フォレストがアンサンブル手法とみなされるのはなぜですか?",
+      "options": [
+        {
+          "option": "トレーニングデータを必要としないため"
+        },
+        {
+          "option": "大きな決定木を 1 つだけ使用するため"
+        },
+        {
+          "option": "ニューラルネットワークの一種なので"
+        },
+        {
+          "option": "複数のデシジョンツリーからの予測を組み合わせるため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "OOB サンプルを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "これらはモデルをより速くトレーニングするために使用されます"
+        },
+        {
+          "option": "木の深さが増す"
+        },
+        {
+          "option": "検証セットの必要性を置き換えます。"
+        },
+        {
+          "option": "テスト誤差の不偏推定値を提供します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ランダム フォレストでは、「ブートストラップ」とは何を指しますか?",
+      "options": [
+        {
+          "option": "交換を伴うサンプリング",
+          "is_answer": true
+        },
+        {
+          "option": "置換なしのサンプリング"
+        },
+        {
+          "option": "データセットから外れ値を削除する"
+        },
+        {
+          "option": "目標値によるデータの並べ替え"
+        }
+      ]
+    },
+    {
+      "question": "分割で考慮する特徴の最大数を制御するハイパーパラメータはどれですか?",
+      "options": [
+        {
+          "option": "min_samples_split"
+        },
+        {
+          "option": "最大深さ"
+        },
+        {
+          "option": "max_features",
+          "is_answer": true
+        },
+        {
+          "option": "n_estimators"
+        }
+      ]
+    },
+    {
+      "question": "「max_ Depth」が None に設定されている場合はどうなりますか?",
+      "options": [
+        {
+          "option": "モデルは 1 つの機能のみを使用します"
+        },
+        {
+          "option": "モデルはトレーニングをすぐに停止します"
+        },
+        {
+          "option": "ツリーにはノードが 1 つだけあります"
+        },
+        {
+          "option": "すべての葉が純粋になるまでノードが拡張されます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ランダム フォレストは一般に、次のどれに対して堅牢ですか?",
+      "options": [
+        {
+          "option": "高バイアス"
+        },
+        {
+          "option": "外れ値"
+        },
+        {
+          "option": "データが欠落しています"
+        },
+        {
+          "option": "過学習",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "バギングの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "偏見を軽減します"
+        },
+        {
+          "option": "分散が減少します",
+          "is_answer": true
+        },
+        {
+          "option": "トレーニング速度が向上します"
+        },
+        {
+          "option": "モデルを解釈可能にする"
+        }
+      ]
+    },
+    {
+      "question": "ランダム フォレストのハイパーパラメータは次のうちどれですか?",
+      "options": [
+        {
+          "option": "アクティベーション機能"
+        },
+        {
+          "option": "学習率"
+        },
+        {
+          "option": "min_samples_leaf",
+          "is_answer": true
+        },
+        {
+          "option": "隠しレイヤー"
+        }
+      ]
+    },
+    {
+      "question": "ブートストラップ集約における「集約」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "複数のモデルの結果を組み合わせる",
+          "is_answer": true
+        },
+        {
+          "option": "トレーニングセットの並べ替え"
+        },
+        {
+          "option": "冗長データの削除"
+        },
+        {
+          "option": "機能の数を増やす"
+        }
+      ]
+    },
+    {
+      "question": "n_estimators が 100 に設定されている場合、ツリーは何本構築されますか?",
+      "options": [
+        {
+          "option": "50"
+        },
+        {
+          "option": "100",
+          "is_answer": true
+        },
+        {
+          "option": "10"
+        },
+        {
+          "option": "1"
+        }
+      ]
+    },
+    {
+      "question": "「max_ Depth」を設定する主な目的は何ですか?",
+      "options": [
+        {
+          "option": "データ読み込みプロセスを高速化するには"
+        },
+        {
+          "option": "機能の数を増やすには"
+        },
+        {
+          "option": "木をできるだけ深く成長させるために"
+        },
+        {
+          "option": "ツリーが深くなりすぎて過適合になるのを防ぐため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "標準的なランダム フォレストの基本学習器はどのアルゴリズムですか?",
+      "options": [
+        {
+          "option": "デシジョンツリー",
+          "is_answer": true
+        },
+        {
+          "option": "K最近傍法"
+        },
+        {
+          "option": "サポートベクターマシン"
+        },
+        {
+          "option": "線形回帰"
+        }
+      ]
+    },
+    {
+      "question": "モデルの分散に対するバギングの結果はどうなりますか?",
+      "options": [
+        {
+          "option": "分散が無限大になる"
+        },
+        {
+          "option": "分散が増加します"
+        },
+        {
+          "option": "分散が減少します",
+          "is_answer": true
+        },
+        {
+          "option": "分散には影響しない"
+        }
+      ]
+    },
+    {
+      "question": "ランダムフォレストにおける「ランダム」とは何を指しますか?",
+      "options": [
+        {
+          "option": "出力ラベルのランダムなシャッフル"
+        },
+        {
+          "option": "ハイパーパラメータのランダムな選択"
+        },
+        {
+          "option": "特徴とデータサンプルのランダムな選択",
+          "is_answer": true
+        },
+        {
+          "option": "重みのランダムな初期化"
+        }
+      ]
+    },
+    {
+      "question": "Boosting アンサンブル手法の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "弱い学習者を強い学習者に変えるには",
+          "is_answer": true
+        },
+        {
+          "option": "次元削減を実行するには"
+        },
+        {
+          "option": "トレーニングプロセスを並列化するには"
+        },
+        {
+          "option": "単一モデルの分散を減らすには"
+        }
+      ]
+    },
+    {
+      "question": "AdaBoost では、誤って分類されたインスタンスの重みはどのように更新されますか?",
+      "options": [
+        {
+          "option": "次の反復でより重要になるように増加します",
+          "is_answer": true
+        },
+        {
+          "option": "一定に保つ"
+        },
+        {
+          "option": "無視することが減った"
+        },
+        {
+          "option": "ゼロに設定する"
+        }
+      ]
+    },
+    {
+      "question": "勾配ブースティング マシン (GBM) は損失関数を最小限に抑えるために何を使用しますか?",
+      "options": [
+        {
+          "option": "ランダムフォレストサンプリング"
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "K 平均法クラスタリング"
+        },
+        {
+          "option": "勾配降下法",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "XGBoost を従来の GBM より高速にする機能はどれですか?",
+      "options": [
+        {
+          "option": "すべての正則化を削除する"
+        },
+        {
+          "option": "線形モデルのみを使用する"
+        },
+        {
+          "option": "袋詰めのみを使用する"
+        },
+        {
+          "option": "ツリー構築の並列処理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "XGBoost に対する LightGBM の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "レベルごとのツリーの成長"
+        },
+        {
+          "option": "葉ごとの木の成長によるトレーニングの迅速化",
+          "is_answer": true
+        },
+        {
+          "option": "メモリ消費量の増加"
+        },
+        {
+          "option": "GPU サポートの欠如"
+        }
+      ]
+    },
+    {
+      "question": "CatBoost はカテゴリ特徴をどのように処理しますか?",
+      "options": [
+        {
+          "option": "ターゲットエンコーディングを自動的に使用する",
+          "is_answer": true
+        },
+        {
+          "option": "すべてにワンホットエンコーディングを必要とする"
+        },
+        {
+          "option": "それらを完全に無視する"
+        },
+        {
+          "option": "ランダムノイズに変換する"
+        }
+      ]
+    },
+    {
+      "question": "ブースティングでは、学習率 (縮小) の役割は何ですか?",
+      "options": [
+        {
+          "option": "木の数を増やすには"
+        },
+        {
+          "option": "データをランダム化するには"
+        },
+        {
+          "option": "それぞれの新しいツリーの貢献度を調整するには",
+          "is_answer": true
+        },
+        {
+          "option": "トレーニングを早く中止するには"
+        }
+      ]
+    },
+    {
+      "question": "正規化されていない場合のブースティングでよくある問題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "低い分散"
+        },
+        {
+          "option": "アンダーフィッティング"
+        },
+        {
+          "option": "過学習",
+          "is_answer": true
+        },
+        {
+          "option": "高バイアス"
+        }
+      ]
+    },
+    {
+      "question": "勾配ブースティングで通常使用される基本学習器は何ですか?",
+      "options": [
+        {
+          "option": "ディシジョンツリー",
+          "is_answer": true
+        },
+        {
+          "option": "サポートベクターマシン"
+        },
+        {
+          "option": "ニューラルネットワーク"
+        },
+        {
+          "option": "線形回帰"
+        }
+      ]
+    },
+    {
+      "question": "勾配ブースティングにおける「勾配」とは何を指しますか?",
+      "options": [
+        {
+          "option": "損失関数の勾配",
+          "is_answer": true
+        },
+        {
+          "option": "入力データの傾き"
+        },
+        {
+          "option": "アルゴリズムの速度"
+        },
+        {
+          "option": "木の数"
+        }
+      ]
+    },
+    {
+      "question": "カテゴリ変数を効率的に処理するために特別に設計されたブースティング アルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "キャットブースト",
+          "is_answer": true
+        },
+        {
+          "option": "XGブースト"
+        },
+        {
+          "option": "エイダブースト"
+        },
+        {
+          "option": "GBM"
+        }
+      ]
+    },
+    {
+      "question": "ブーストアルゴリズムにおける「早期停止」の目的は何ですか?",
+      "options": [
+        {
+          "option": "検証スコアの改善が止まったときに停止することで過剰適合を防止する",
+          "is_answer": true
+        },
+        {
+          "option": "トレーニングをスピードアップするには"
+        },
+        {
+          "option": "学習率を上げるには"
+        },
+        {
+          "option": "機能の数を減らすには"
+        }
+      ]
+    },
+    {
+      "question": "XGBoost は欠損値をどのように処理しますか?",
+      "options": [
+        {
+          "option": "各ノードの欠損値に対する最適な方向を学習します。",
+          "is_answer": true
+        },
+        {
+          "option": "エラーがスローされます"
+        },
+        {
+          "option": "それらを平均値に置き換えます"
+        },
+        {
+          "option": "欠損値のある行をすべて削除します"
+        }
+      ]
+    },
+    {
+      "question": "バギングとブースティングの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "バギングはデシジョン ツリーのみを使用します"
+        },
+        {
+          "option": "ブーストでは線形モデルのみを使用します"
+        },
+        {
+          "option": "ブーストは順次、バギングは並列",
+          "is_answer": true
+        },
+        {
+          "option": "ブーストは並列、バギングは順次"
+        }
+      ]
+    },
+    {
+      "question": "XGBoost のどのパラメータがツリーの複雑さを制御しますか?",
+      "options": [
+        {
+          "option": "学習率"
+        },
+        {
+          "option": "サブサンプル"
+        },
+        {
+          "option": "最大深さ",
+          "is_answer": true
+        },
+        {
+          "option": "n_estimators"
+        }
+      ]
+    },
+    {
+      "question": "ブースティングで「n_estimators」パラメータを増やすとどのような効果がありますか?",
+      "options": [
+        {
+          "option": "モデルの複雑さを軽減します"
+        },
+        {
+          "option": "常にパフォーマンスを向上させます"
+        },
+        {
+          "option": "シーケンシャルモデルの数を増やす",
+          "is_answer": true
+        },
+        {
+          "option": "トレーニング時間を短縮します"
+        }
+      ]
+    },
+    {
+      "question": "LightGBM はメモリ使用量を削減するためにどの技術を使用しますか?",
+      "options": [
+        {
+          "option": "勾配ベースの片側サンプリング (GOSS)",
+          "is_answer": true
+        },
+        {
+          "option": "ランダムサンプリング"
+        },
+        {
+          "option": "木の剪定"
+        },
+        {
+          "option": "機能のバギング"
+        }
+      ]
+    },
+    {
+      "question": "ブースティングにおける損失関数の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "トレーニング データをランダム化するには"
+        },
+        {
+          "option": "モデルのサイズを大きくするには"
+        },
+        {
+          "option": "最適な機能を選択するには"
+        },
+        {
+          "option": "予測値と実際の値の差を測定するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CatBoost が過学習に対して堅牢であると考えられるのはなぜですか?",
+      "options": [
+        {
+          "option": "すべてのカテゴリ特徴を無視します"
+        },
+        {
+          "option": "順序付けブースティングを使用します",
+          "is_answer": true
+        },
+        {
+          "option": "正規化は使用しません"
+        },
+        {
+          "option": "使用する木は1本だけ"
+        }
+      ]
+    },
+    {
+      "question": "グラディエント ブースティングの「サブサンプル」パラメータは何を制御しますか?",
+      "options": [
+        {
+          "option": "使用する機能の数"
+        },
+        {
+          "option": "木の数"
+        },
+        {
+          "option": "個々の基本学習者のフィッティングに使用されるサンプルの割合",
+          "is_answer": true
+        },
+        {
+          "option": "学習率"
+        }
+      ]
+    },
+    {
+      "question": "K 最近傍 (KNN) アルゴリズムの主な特徴は何ですか?",
+      "options": [
+        {
+          "option": "パラメトリックな熱心な学習アルゴリズムです"
+        },
+        {
+          "option": "主に教師なしクラスタリングに使用されます"
+        },
+        {
+          "option": "ノンパラメトリックな遅延学習アルゴリズムです",
+          "is_answer": true
+        },
+        {
+          "option": "モデルを構築するにはトレーニングフェーズが必要です"
+        }
+      ]
+    },
+    {
+      "question": "L2 ノルムに相当する距離メトリックはどれですか?",
+      "options": [
+        {
+          "option": "マンハッタンの距離"
+        },
+        {
+          "option": "ユークリッド距離",
+          "is_answer": true
+        },
+        {
+          "option": "コサイン類似度"
+        },
+        {
+          "option": "ミンコフスキー距離（p=1）"
+        }
+      ]
+    },
+    {
+      "question": "KNN で K が増加すると決定境界はどうなるでしょうか?",
+      "options": [
+        {
+          "option": "より複雑になります"
+        },
+        {
+          "option": "ノイズに敏感になる"
+        },
+        {
+          "option": "より滑らかになります",
+          "is_answer": true
+        },
+        {
+          "option": "変わらないままです"
+        }
+      ]
+    },
+    {
+      "question": "KNN の「次元の呪い」によって引き起こされる主な問題は何ですか?",
+      "options": [
+        {
+          "option": "寸法が増加すると、距離メトリクスの意味が薄れる",
+          "is_answer": true
+        },
+        {
+          "option": "機能が増えると精度が常に向上します"
+        },
+        {
+          "option": "機能が増えてアルゴリズムが高速化"
+        },
+        {
+          "option": "このモデルは必要なメモリが少なくて済みます"
+        }
+      ]
+    },
+    {
+      "question": "タクシー ジオメトリとも呼ばれる距離メトリックはどれですか?",
+      "options": [
+        {
+          "option": "ミンコフスキー距離（p=2）"
+        },
+        {
+          "option": "マンハッタンの距離",
+          "is_answer": true
+        },
+        {
+          "option": "ユークリッド距離"
+        },
+        {
+          "option": "チェビシェフ距離"
+        }
+      ]
+    },
+    {
+      "question": "ミンコフスキー距離では、パラメーター「p」は何を表しますか?",
+      "options": [
+        {
+          "option": "機能の重み"
+        },
+        {
+          "option": "次元数"
+        },
+        {
+          "option": "近隣住民の数"
+        },
+        {
+          "option": "規範の順序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "KNN を適用する前に次元の呪いを軽減する一般的な手法は何ですか?",
+      "options": [
+        {
+          "option": "より大きなデータセットの使用"
+        },
+        {
+          "option": "隣人の数を増やす"
+        },
+        {
+          "option": "距離メトリックの変更"
+        },
+        {
+          "option": "次元削減 (PCA など)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "KNN で K=1 の場合、トレーニング データで考えられる結果は何でしょうか?",
+      "options": [
+        {
+          "option": "アンダーフィッティング"
+        },
+        {
+          "option": "高バイアス"
+        },
+        {
+          "option": "過学習",
+          "is_answer": true
+        },
+        {
+          "option": "完全な一般化"
+        }
+      ]
+    },
+    {
+      "question": "KNN にとって特徴のスケーリング (正規化/標準化) が重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "KNN はツリーベースであるため、"
+        },
+        {
+          "option": "KNN は勾配ベースであるため、"
+        },
+        {
+          "option": "KNN は距離ベースであるため、",
+          "is_answer": true
+        },
+        {
+          "option": "KNN は確率ベースであるため、"
+        }
+      ]
+    },
+    {
+      "question": "予測フェーズにおける KNN の計算の複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(log N)"
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(N^2)"
+        },
+        {
+          "option": "O(N)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "KNN の欠点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "予測中は非常に高速です"
+        },
+        {
+          "option": "大規模なデータセットのメモリ使用量が多い",
+          "is_answer": true
+        },
+        {
+          "option": "分かりやすいです"
+        },
+        {
+          "option": "トレーニングは必要ありません"
+        }
+      ]
+    },
+    {
+      "question": "KNN はカテゴリ変数をどのように処理しますか?",
+      "options": [
+        {
+          "option": "エンコードする必要があります (例: ワンホット エンコーディング)",
+          "is_answer": true
+        },
+        {
+          "option": "彼らは無視されます"
+        },
+        {
+          "option": "KNN はそれらをネイティブに処理します"
+        },
+        {
+          "option": "それらは自動的に浮動小数点に変換されます"
+        }
+      ]
+    },
+    {
+      "question": "K がデータ ポイントの総数と等しくなるように選択された場合はどうなりますか?",
+      "options": [
+        {
+          "option": "モデルは常に多数派クラスを予測します",
+          "is_answer": true
+        },
+        {
+          "option": "モデルは非常に正確になります"
+        },
+        {
+          "option": "モデルは実行に失敗します"
+        },
+        {
+          "option": "モデルは過剰適合します"
+        }
+      ]
+    },
+    {
+      "question": "ミンコフスキー距離において、p=2 は何を表しますか?",
+      "options": [
+        {
+          "option": "マンハッタンの距離"
+        },
+        {
+          "option": "ユークリッド距離",
+          "is_answer": true
+        },
+        {
+          "option": "ハミング距離"
+        },
+        {
+          "option": "チェビシェフ距離"
+        }
+      ]
+    },
+    {
+      "question": "外れ値が KNN に与える影響は何ですか?",
+      "options": [
+        {
+          "option": "それらは何の効果もありません"
+        },
+        {
+          "option": "モデルの精度が向上します"
+        },
+        {
+          "option": "モデルを高速化します"
+        },
+        {
+          "option": "予測に大きな影響を与える可能性があります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "最適な K を選択する一般的な方法は次のうちどれですか?",
+      "options": [
+        {
+          "option": "ランダムな選択"
+        },
+        {
+          "option": "相互検証",
+          "is_answer": true
+        },
+        {
+          "option": "特徴の数に基づいて K を選択する"
+        },
+        {
+          "option": "常に K=1 を選択します"
+        }
+      ]
+    },
+    {
+      "question": "加重 KNN を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "Kが不要になります"
+        },
+        {
+          "option": "必要なメモリが少なくなります"
+        },
+        {
+          "option": "近い隣人ほど影響力が大きい",
+          "is_answer": true
+        },
+        {
+          "option": "標準の KNN よりも高速です"
+        }
+      ]
+    },
+    {
+      "question": "KNN では、「怠惰な学習」という用語は何を意味しますか?",
+      "options": [
+        {
+          "option": "モデルの学習は非常に遅い"
+        },
+        {
+          "option": "モデルは非効率的です"
+        },
+        {
+          "option": "モデルはデータを保存しません"
+        },
+        {
+          "option": "明示的なトレーニング段階はありません",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "少数の特徴のみが関連する高次元データに最も適した距離メトリックはどれですか?",
+      "options": [
+        {
+          "option": "マンハッタンの距離",
+          "is_answer": true
+        },
+        {
+          "option": "コサイン類似度"
+        },
+        {
+          "option": "ユークリッド距離"
+        },
+        {
+          "option": "ミンコフスキー距離"
+        }
+      ]
+    },
+    {
+      "question": "K が非常に大きい場合、KNN の結果はどうなりますか?",
+      "options": [
+        {
+          "option": "過学習"
+        },
+        {
+          "option": "ノイズに対する高い感度"
+        },
+        {
+          "option": "アンダーフィッティング",
+          "is_answer": true
+        },
+        {
+          "option": "高い分散"
+        }
+      ]
+    },
+    {
+      "question": "サポート ベクター マシン (SVM) の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "クラス間のマージンを最大化する最適な超平面を見つけるには",
+          "is_answer": true
+        },
+        {
+          "option": "予測の平均二乗誤差を最小限に抑えるには"
+        },
+        {
+          "option": "入力特徴空間の次元を削減するには"
+        },
+        {
+          "option": "データポイントを K 個の異なるグループにクラスタリングするには"
+        }
+      ]
+    },
+    {
+      "question": "SVM で超平面の位置を定義するのはどのデータ ポイントですか?",
+      "options": [
+        {
+          "option": "外れ値"
+        },
+        {
+          "option": "重心"
+        },
+        {
+          "option": "サポートベクター",
+          "is_answer": true
+        },
+        {
+          "option": "ランダムサンプル"
+        }
+      ]
+    },
+    {
+      "question": "ソフト マージン SVM の「C」パラメータは何を制御しますか?",
+      "options": [
+        {
+          "option": "モデルで使用されるカーネルの数"
+        },
+        {
+          "option": "マージンの最大化とエラーの最小化の間のトレードオフ",
+          "is_answer": true
+        },
+        {
+          "option": "変換された特徴空間の次元数"
+        },
+        {
+          "option": "最適化アルゴリズムの学習率"
+        }
+      ]
+    },
+    {
+      "question": "SVM のカーネル トリックの目的は何ですか?",
+      "options": [
+        {
+          "option": "モデルの計算の複雑さを軽減するには"
+        },
+        {
+          "option": "入力特徴を正規化するには"
+        },
+        {
+          "option": "入力データを高次元空間にマッピングして線形分離可能にする",
+          "is_answer": true
+        },
+        {
+          "option": "ノイズを除去して過学習を防止するには"
+        }
+      ]
+    },
+    {
+      "question": "SVM で「C」パラメータが非常に大きい場合はどうなりますか?",
+      "options": [
+        {
+          "option": "モデルはアンダーフィッティングになりやすくなります"
+        },
+        {
+          "option": "このモデルでは誤分類に大きなペナルティが課され、マージンが狭くなります。",
+          "is_answer": true
+        },
+        {
+          "option": "モデルはデフォルトで線形カーネルを使用します"
+        },
+        {
+          "option": "モデルは、より広いマージンを実現するために誤分類を無視します。"
+        }
+      ]
+    },
+    {
+      "question": "SVM で使用される一般的なカーネル関数は次のうちどれですか?",
+      "options": [
+        {
+          "option": "対数関数"
+        },
+        {
+          "option": "平方根関数"
+        },
+        {
+          "option": "指数関数的減衰関数"
+        },
+        {
+          "option": "ラジアル基底関数 (RBF)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SVMのマージンとは何ですか?",
+      "options": [
+        {
+          "option": "超平面といずれかのクラスの最も近いデータ点の間の距離",
+          "is_answer": true
+        },
+        {
+          "option": "サポートベクターの総数"
+        },
+        {
+          "option": "特徴空間の次元数"
+        },
+        {
+          "option": "分類器のエラー率"
+        }
+      ]
+    },
+    {
+      "question": "ハード マージン SVM では、データに関する前提条件は何ですか?",
+      "options": [
+        {
+          "option": "データは非線形でなければなりません"
+        },
+        {
+          "option": "データにはノイズが含まれている必要があります"
+        },
+        {
+          "option": "データは完全に線形分離可能である必要があります",
+          "is_answer": true
+        },
+        {
+          "option": "データは正規化する必要があります"
+        }
+      ]
+    },
+    {
+      "question": "RBF カーネルのガンマ パラメーターの影響は何ですか?",
+      "options": [
+        {
+          "option": "これは、単一のトレーニング インスタンスの範囲を定義します。値が大きいほど、到達距離が近くなります",
+          "is_answer": true
+        },
+        {
+          "option": "マージン幅を直接制御します"
+        },
+        {
+          "option": "入力特徴をスケーリングします"
+        },
+        {
+          "option": "サポートベクターの数を決定します"
+        }
+      ]
+    },
+    {
+      "question": "SVM が堅牢なアルゴリズムとみなされるのはなぜですか?",
+      "options": [
+        {
+          "option": "マージンを最大化し、オーバーフィットのリスクを軽減するため",
+          "is_answer": true
+        },
+        {
+          "option": "ニューラルネットワークよりも常に高速であるため"
+        },
+        {
+          "option": "小規模なデータセットでのみ機能するため"
+        },
+        {
+          "option": "パラメータチューニングが不要なため"
+        }
+      ]
+    },
+    {
+      "question": "SVM の二重定式化は何に使用されますか?",
+      "options": [
+        {
+          "option": "入力フィーチャの数を増やすには"
+        },
+        {
+          "option": "データを 3D で視覚化するには"
+        },
+        {
+          "option": "ラグランジュ乗算器とカーネル トリックを使用して最適化問題を解決するには",
+          "is_answer": true
+        },
+        {
+          "option": "授業数を減らすには"
+        }
+      ]
+    },
+    {
+      "question": "SVM の欠点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "非常に大規模なデータセットでは計算コストが高くなります",
+          "is_answer": true
+        },
+        {
+          "option": "非線形データは扱えない"
+        },
+        {
+          "option": "異常値に対して非常に敏感です"
+        },
+        {
+          "option": "データが正規分布する必要がある"
+        }
+      ]
+    },
+    {
+      "question": "SVM の多項式カーネルでは何が可能になりますか?",
+      "options": [
+        {
+          "option": "モデルを線形にすることを強制します"
+        },
+        {
+          "option": "外れ値を自動的に削除します"
+        },
+        {
+          "option": "特徴の相互作用を考慮することで、非線形境界の学習が可能になります",
+          "is_answer": true
+        },
+        {
+          "option": "サポートベクターの数が減ります"
+        }
+      ]
+    },
+    {
+      "question": "SVM 超平面方程式におけるバイアス項の役割は何ですか?",
+      "options": [
+        {
+          "option": "正則化パラメータとして機能します"
+        },
+        {
+          "option": "超平面を原点からずらすことができます",
+          "is_answer": true
+        },
+        {
+          "option": "クラス数を決定します"
+        },
+        {
+          "option": "入力データをスケーリングします"
+        }
+      ]
+    },
+    {
+      "question": "ハード マージンとソフト マージン SVM の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "ハードマージンの方が計算が速い"
+        },
+        {
+          "option": "ソフトマージンは、より良いマージンを達成するために一部の誤分類を許容します",
+          "is_answer": true
+        },
+        {
+          "option": "ハードマージンは回帰に使用されます"
+        },
+        {
+          "option": "ソフトマージンは線形カーネルでのみ機能します"
+        }
+      ]
+    },
+    {
+      "question": "SVM はどの最適化問題を解決しますか?",
+      "options": [
+        {
+          "option": "二次計画問題",
+          "is_answer": true
+        },
+        {
+          "option": "K 平均法クラスタリング問題"
+        },
+        {
+          "option": "勾配降下の最適化"
+        },
+        {
+          "option": "線形回帰問題"
+        }
+      ]
+    },
+    {
+      "question": "C パラメータが非常に小さい場合、マージンはどうなりますか?",
+      "options": [
+        {
+          "option": "モデルが収束しない"
+        },
+        {
+          "option": "マージンが狭くなり、誤分類が減少します"
+        },
+        {
+          "option": "マージンが広くなり、より多くの誤分類が可能になる",
+          "is_answer": true
+        },
+        {
+          "option": "モデルはより複雑になります"
+        }
+      ]
+    },
+    {
+      "question": "カーネル トリックを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "モデルはノイズの影響を受けなくなります"
+        },
+        {
+          "option": "CPUのメモリ使用量を削減します"
+        },
+        {
+          "option": "これにより、明示的に座標を計算することなく、SVM が高次元空間で動作できるようになります。",
+          "is_answer": true
+        },
+        {
+          "option": "トレーニングデータが不要になります"
+        }
+      ]
+    },
+    {
+      "question": "サポート ベクターについて正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "これらは超平面に最も近いデータ ポイントです",
+          "is_answer": true
+        },
+        {
+          "option": "ランダムに選ばれたポイントです"
+        },
+        {
+          "option": "これらは超平面から最も遠いデータ ポイントです。"
+        },
+        {
+          "option": "これらはすべてのデータポイントの平均です"
+        }
+      ]
+    },
+    {
+      "question": "SVM はマルチクラス分類をどのように処理しますか?",
+      "options": [
+        {
+          "option": "複数クラスの問題を処理できない"
+        },
+        {
+          "option": "One-vs-One や One-vs-Rest などの戦略を使用する",
+          "is_answer": true
+        },
+        {
+          "option": "ニューラルネットワーク層を使用することで"
+        },
+        {
+          "option": "データポイントごとに個別のモデルを作成することによって"
+        }
+      ]
+    },
+    {
+      "question": "ナイーブ ベイズ分類器によって行われる中心的な仮定は何ですか?",
+      "options": [
+        {
+          "option": "クラスラベルが与えられた場合、機能は条件付きで独立しています",
+          "is_answer": true
+        },
+        {
+          "option": "データは一様分布に従います"
+        },
+        {
+          "option": "モデルには大量のメモリが必要です"
+        },
+        {
+          "option": "特徴は相互に高度に相関している"
+        }
+      ]
+    },
+    {
+      "question": "ナイーブ ベイズの数学的基礎を形成する定理はどれですか?",
+      "options": [
+        {
+          "option": "ベイズの定理",
+          "is_answer": true
+        },
+        {
+          "option": "ピタゴラスの定理"
+        },
+        {
+          "option": "中心極限定理"
+        },
+        {
+          "option": "大数の法則"
+        }
+      ]
+    },
+    {
+      "question": "多項単純ベイズでラプラス平滑化が使用されるのはなぜですか?",
+      "options": [
+        {
+          "option": "入力データを正規化するには"
+        },
+        {
+          "option": "機能の数を減らすには"
+        },
+        {
+          "option": "アルゴリズムの速度を上げるには"
+        },
+        {
+          "option": "目に見えないフィーチャの可能性がゼロになるのを防ぐため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Naive Bayes のどのバリアントが連続データに最適ですか?",
+      "options": [
+        {
+          "option": "ガウス単純ベイズ",
+          "is_answer": true
+        },
+        {
+          "option": "単純ベイズの補完"
+        },
+        {
+          "option": "多項単純ベイズ"
+        },
+        {
+          "option": "ベルヌーイ ナイーブ ベイズ"
+        }
+      ]
+    },
+    {
+      "question": "ガウス単純ベイズでは、特徴量に対してどのような分布が想定されますか?",
+      "options": [
+        {
+          "option": "ポアソン分布"
+        },
+        {
+          "option": "指数分布"
+        },
+        {
+          "option": "二項分布"
+        },
+        {
+          "option": "正規分布",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Naive Bayes の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "トレーニングデータは必要ありません"
+        },
+        {
+          "option": "高速で高次元データをうまく処理します",
+          "is_answer": true
+        },
+        {
+          "option": "常に最も正確なモデルです"
+        },
+        {
+          "option": "非独立機能を完全に処理できます"
+        }
+      ]
+    },
+    {
+      "question": "単語数によるテキスト分類にはどのタイプの単純ベイズが通常使用されますか?",
+      "options": [
+        {
+          "option": "多項単純ベイズ",
+          "is_answer": true
+        },
+        {
+          "option": "単純ベイズの補完"
+        },
+        {
+          "option": "ベルヌーイ ナイーブ ベイズ"
+        },
+        {
+          "option": "ガウス単純ベイズ"
+        }
+      ]
+    },
+    {
+      "question": "特徴の相関性が高い場合、Naive Bayes モデルはどうなりますか?",
+      "options": [
+        {
+          "option": "独立性の前提の違反によりパフォーマンスが低下する可能性がある",
+          "is_answer": true
+        },
+        {
+          "option": "モデルがより正確になります"
+        },
+        {
+          "option": "モデルがクラッシュする"
+        },
+        {
+          "option": "トレーニング時間が大幅に短縮される"
+        }
+      ]
+    },
+    {
+      "question": "ベイズの定理では、P(A|B) は何を表しますか?",
+      "options": [
+        {
+          "option": "可能性"
+        },
+        {
+          "option": "事前確率"
+        },
+        {
+          "option": "証拠"
+        },
+        {
+          "option": "事後確率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Naive Bayes のどのバリアントがバイナリ特徴に使用されますか?",
+      "options": [
+        {
+          "option": "ベルヌーイ ナイーブ ベイズ",
+          "is_answer": true
+        },
+        {
+          "option": "多項単純ベイズ"
+        },
+        {
+          "option": "単純ベイズの補完"
+        },
+        {
+          "option": "ガウス単純ベイズ"
+        }
+      ]
+    },
+    {
+      "question": "ナイーブ ベイズにおける「事前」確率の役割は何ですか?",
+      "options": [
+        {
+          "option": "クラスが与えられたデータの確率です"
+        },
+        {
+          "option": "証拠の確率です"
+        },
+        {
+          "option": "これはクラス分布に関する初期の信念を表します",
+          "is_answer": true
+        },
+        {
+          "option": "データを平滑化するために使用されます"
+        }
+      ]
+    },
+    {
+      "question": "ナイーブ ベイズの「ナイーブ」とは何を指しますか?",
+      "options": [
+        {
+          "option": "小規模なデータセットの使用"
+        },
+        {
+          "option": "すべての特徴が独立しているという仮定",
+          "is_answer": true
+        },
+        {
+          "option": "トレーニングデータが不足している"
+        },
+        {
+          "option": "コードの単純さ"
+        }
+      ]
+    },
+    {
+      "question": "ガウス単純ベイズでは通常どのパラメータが調整されますか?",
+      "options": [
+        {
+          "option": "学習率"
+        },
+        {
+          "option": "Var_smoothing",
+          "is_answer": true
+        },
+        {
+          "option": "木の深さ"
+        },
+        {
+          "option": "クラスターの数"
+        }
+      ]
+    },
+    {
+      "question": "単純ベイズ分類器の出力は何ですか?",
+      "options": [
+        {
+          "option": "すべてのクラスの正確な確率"
+        },
+        {
+          "option": "回帰値"
+        },
+        {
+          "option": "事後確率が最も高いクラス",
+          "is_answer": true
+        },
+        {
+          "option": "クラスターラベル"
+        }
+      ]
+    },
+    {
+      "question": "Naive Bayes は欠損データをどのように処理しますか?",
+      "options": [
+        {
+          "option": "トレーニングの前に代入が必要です"
+        },
+        {
+          "option": "実行に失敗します"
+        },
+        {
+          "option": "それらを平均値に置き換えます"
+        },
+        {
+          "option": "確率計算時に欠損値を無視します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Naive Bayes の一般的なアプリケーションは次のうちどれですか?",
+      "options": [
+        {
+          "option": "スパムフィルタリング",
+          "is_answer": true
+        },
+        {
+          "option": "強化学習"
+        },
+        {
+          "option": "ニューラルネットワークトレーニング"
+        },
+        {
+          "option": "画像生成"
+        }
+      ]
+    },
+    {
+      "question": "ラプラス平滑化が確率に与える影響は何ですか?",
+      "options": [
+        {
+          "option": "確率が完全にゼロになることはありません",
+          "is_answer": true
+        },
+        {
+          "option": "異常値を除去します"
+        },
+        {
+          "option": "すべての確率が等しくなります"
+        },
+        {
+          "option": "モデルの分散が増加します"
+        }
+      ]
+    },
+    {
+      "question": "Naive Bayes は複数クラス分類に使用できますか?",
+      "options": [
+        {
+          "option": "データがガウスの場合のみ"
+        },
+        {
+          "option": "いいえ、二項分類にのみ機能します"
+        },
+        {
+          "option": "はい、当然のことながらマルチクラス分類をサポートします",
+          "is_answer": true
+        },
+        {
+          "option": "データが正規化されている場合のみ"
+        }
+      ]
+    },
+    {
+      "question": "トレーニング中の Naive Bayes の計算の複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "特徴の数に関して指数関数的"
+        },
+        {
+          "option": "特徴とサンプルの数に関して線形",
+          "is_answer": true
+        },
+        {
+          "option": "定数"
+        },
+        {
+          "option": "サンプル数に関する二次関数"
+        }
+      ]
+    },
+    {
+      "question": "Naive Bayes に必要ない仮定はどれですか?",
+      "options": [
+        {
+          "option": "クラスラベルは既知です"
+        },
+        {
+          "option": "トレーニングデータは代表的なものです"
+        },
+        {
+          "option": "特徴は正規分布する必要がある",
+          "is_answer": true
+        },
+        {
+          "option": "機能は条件付きで独立しています"
+        }
+      ]
+    },
+    {
+      "question": "K-Means アルゴリズムで重心は何を表しますか?",
+      "options": [
+        {
+          "option": "クラスターに割り当てられたすべてのポイントの算術平均",
+          "is_answer": true
+        },
+        {
+          "option": "初期のランダム データ ポイント"
+        },
+        {
+          "option": "クラスターの中心から最も遠い点"
+        },
+        {
+          "option": "データセット全体の中央値"
+        }
+      ]
+    },
+    {
+      "question": "K-Means クラスタリングにおける「慣性」とは何ですか?",
+      "options": [
+        {
+          "option": "データセット全体の分散"
+        },
+        {
+          "option": "クラスターの総数"
+        },
+        {
+          "option": "収束するために必要な反復回数"
+        },
+        {
+          "option": "サンプルから最も近いクラスター中心までの距離の二乗の合計",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "通常、エルボー法を使用して最適なクラスター数 (K) はどのように決定されますか?",
+      "options": [
+        {
+          "option": "ゼロ慣性をもたらす K を選択することにより"
+        },
+        {
+          "option": "可能な最大の慣性を選択することにより"
+        },
+        {
+          "option": "慣性の低下が大幅に鈍化するポイントを特定することで",
+          "is_answer": true
+        },
+        {
+          "option": "すべてのデータポイントの平均を計算することによって"
+        }
+      ]
+    },
+    {
+      "question": "シルエット スコア +1 は何を示しますか?",
+      "options": [
+        {
+          "option": "サンプルは隣接するクラスターから遠く離れています",
+          "is_answer": true
+        },
+        {
+          "option": "サンプルはまさにクラスター境界上にあります"
+        },
+        {
+          "option": "サンプルは誤って分類されました"
+        },
+        {
+          "option": "サンプルは重心と同一です"
+        }
+      ]
+    },
+    {
+      "question": "K-Medoid は K-Means とどう違うのですか?",
+      "options": [
+        {
+          "option": "K-Medoids は実際のデータポイントを中心として使用しますが、K-Means は計算された平均を使用します。",
+          "is_answer": true
+        },
+        {
+          "option": "K 平均法は外れ値に対してより堅牢です"
+        },
+        {
+          "option": "K-Medoids は大規模なデータセットに対して高速です"
+        },
+        {
+          "option": "K-Medoids は距離メトリックを必要としません"
+        }
+      ]
+    },
+    {
+      "question": "K-Means クラスタリングの主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "ラベル付きデータが必要です"
+        },
+        {
+          "option": "初期の重心位置に影響を受けます",
+          "is_answer": true
+        },
+        {
+          "option": "常に同じ結果が得られます"
+        },
+        {
+          "option": "大規模なデータセットを処理できない"
+        }
+      ]
+    },
+    {
+      "question": "標準の K 平均法で最も一般的に使用される距離メトリックはどれですか?",
+      "options": [
+        {
+          "option": "コサイン類似度"
+        },
+        {
+          "option": "マンハッタンの距離"
+        },
+        {
+          "option": "ユークリッド距離",
+          "is_answer": true
+        },
+        {
+          "option": "ジャカード距離"
+        }
+      ]
+    },
+    {
+      "question": "K が K-Means のデータ ポイントの数に設定されている場合はどうなりますか?",
+      "options": [
+        {
+          "option": "すべてのポイントが 1 つのクラスターに割り当てられます"
+        },
+        {
+          "option": "慣性が最大になる"
+        },
+        {
+          "option": "アルゴリズムの実行に失敗する"
+        },
+        {
+          "option": "各ポイントは独自のクラスターになります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "外れ値に関して、K-Means に対する K-Medoids の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "K-Medoids は球状クラスターに対してより正確です"
+        },
+        {
+          "option": "K-Medoids は異常値に対する感度が低い",
+          "is_answer": true
+        },
+        {
+          "option": "K-Medoids のほうが速い"
+        },
+        {
+          "option": "K-MedoidsにはKは必要ありません"
+        }
+      ]
+    },
+    {
+      "question": "シルエット スコアは何を測定しますか?",
+      "options": [
+        {
+          "option": "反復の合計数"
+        },
+        {
+          "option": "重心間の距離"
+        },
+        {
+          "option": "オブジェクトが他のクラスターと比較して、そのクラスターとどの程度類似しているか",
+          "is_answer": true
+        },
+        {
+          "option": "データセットの密度"
+        }
+      ]
+    },
+    {
+      "question": "K 平均法における代入ステップの目的は何ですか?",
+      "options": [
+        {
+          "option": "クラスターの数の決定"
+        },
+        {
+          "option": "重心位置の更新"
+        },
+        {
+          "option": "各データ ポイントを最も近い重心に割り当てる",
+          "is_answer": true
+        },
+        {
+          "option": "慣性モーメントの計算"
+        }
+      ]
+    },
+    {
+      "question": "K-Means の更新ステップとは何ですか?",
+      "options": [
+        {
+          "option": "シルエットスコアの計算"
+        },
+        {
+          "option": "ポイントを新しいクラスターに移動する"
+        },
+        {
+          "option": "新しい K 値の選択"
+        },
+        {
+          "option": "クラスター内の点の平均として重心を再計算する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PAM (Partitioning Around Medoids) とも呼ばれるアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "K 平均法"
+        },
+        {
+          "option": "階層的クラスタリング"
+        },
+        {
+          "option": "DBSCAN"
+        },
+        {
+          "option": "K-メドイド",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "クラスター (K) の数が増えると慣性はどうなりますか?",
+      "options": [
+        {
+          "option": "一般的には増えます"
+        },
+        {
+          "option": "一般的には減っていきます",
+          "is_answer": true
+        },
+        {
+          "option": "一定のままです"
+        },
+        {
+          "option": "ランダムに変動します"
+        }
+      ]
+    },
+    {
+      "question": "K-Means が教師なし学習アルゴリズムとみなされるのはなぜですか?",
+      "options": [
+        {
+          "option": "分類タスクに使用されます"
+        },
+        {
+          "option": "ニューラルネットワークを使用しています"
+        },
+        {
+          "option": "ターゲット変数が必要です"
+        },
+        {
+          "option": "ラベルのないデータでも機能します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "K-Means と比較した K-Medoids の計算上の主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "より高い計算の複雑さ",
+          "is_answer": true
+        },
+        {
+          "option": "精度が低い"
+        },
+        {
+          "option": "より多くのメモリが必要"
+        },
+        {
+          "option": "数値データを扱えない"
+        }
+      ]
+    },
+    {
+      "question": "K-Means の有効な初期化方法は次のうちどれですか?",
+      "options": [
+        {
+          "option": "すべての重心に対してデータセット全体の平均を使用する"
+        },
+        {
+          "option": "すべての重心をゼロに設定する"
+        },
+        {
+          "option": "すべてのポイントをランダムに選択"
+        },
+        {
+          "option": "K 平均法++",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "シルエットスコアの範囲はどれくらいですか?",
+      "options": [
+        {
+          "option": "-1 ～ +1",
+          "is_answer": true
+        },
+        {
+          "option": "0から1"
+        },
+        {
+          "option": "-無限大から+無限大まで"
+        },
+        {
+          "option": "0から無限大まで"
+        }
+      ]
+    },
+    {
+      "question": "K 平均法では、反復間で重心が変化しない場合はどうなるのでしょうか?",
+      "options": [
+        {
+          "option": "アルゴリズムが行き詰まっている"
+        },
+        {
+          "option": "アルゴリズムのパフォーマンスが低下しています"
+        },
+        {
+          "option": "アルゴリズムにはさらに多くのデータが必要です"
+        },
+        {
+          "option": "アルゴリズムは収束しました",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "K-Medoids アルゴリズムの「Medoid」とは何ですか?",
+      "options": [
+        {
+          "option": "クラスター内の最も中心に位置するオブジェクト",
+          "is_answer": true
+        },
+        {
+          "option": "ランダムに生成されるポイント"
+        },
+        {
+          "option": "距離が最大となる点"
+        },
+        {
+          "option": "全ポイントの平均"
+        }
+      ]
+    },
+    {
+      "question": "凝集型階層クラスタリングでは、クラスターを形成するために使用される主なアプローチは何ですか?",
+      "options": [
+        {
+          "option": "密度に基づく分割"
+        },
+        {
+          "option": "ボトムアップアプローチ",
+          "is_answer": true
+        },
+        {
+          "option": "ランダム初期化"
+        },
+        {
+          "option": "トップダウンアプローチ"
+        }
+      ]
+    },
+    {
+      "question": "2 つのクラスターの最も近い 2 点間の距離を計算するリンケージ方法はどれですか?",
+      "options": [
+        {
+          "option": "完全な連携"
+        },
+        {
+          "option": "平均的なリンケージ"
+        },
+        {
+          "option": "シングルリンケージ",
+          "is_answer": true
+        },
+        {
+          "option": "ワードの連携"
+        }
+      ]
+    },
+    {
+      "question": "階層的クラスタリングにおける樹状図は何を表しますか?",
+      "options": [
+        {
+          "option": "データセット内のノイズ レベル"
+        },
+        {
+          "option": "データポイントの密度"
+        },
+        {
+          "option": "クラスターの階層構造",
+          "is_answer": true
+        },
+        {
+          "option": "K 平均法の反復回数"
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN における「コアポイント」とは何ですか?",
+      "options": [
+        {
+          "option": "どのクラスターにも属さない点"
+        },
+        {
+          "option": "クラスターの端にある点"
+        },
+        {
+          "option": "データセット内で密度が最も高いポイント"
+        },
+        {
+          "option": "eps 半径内に少なくとも min_samples がある点",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN の「eps」パラメータの役割は何ですか?",
+      "options": [
+        {
+          "option": "距離メトリックを定義します"
+        },
+        {
+          "option": "クラスターの数を定義します"
+        },
+        {
+          "option": "最小ポイント数を定義します"
+        },
+        {
+          "option": "近傍の半径を定義します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分裂的な階層的クラスタリングと凝集的なクラスタリングはどう違うのでしょうか?",
+      "options": [
+        {
+          "option": "密度ベースです"
+        },
+        {
+          "option": "1 つのクラスターから始まり、それを分割します",
+          "is_answer": true
+        },
+        {
+          "option": "個々の点から始まり、それらを結合します"
+        },
+        {
+          "option": "事前に定義された数のクラスターが必要です"
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN では、何が「ノイズ」とみなされますか?",
+      "options": [
+        {
+          "option": "コアポイントまたは境界ポイントではないポイント",
+          "is_answer": true
+        },
+        {
+          "option": "eps 境界上に正確に位置する点"
+        },
+        {
+          "option": "クラスターの中心を形成する点"
+        },
+        {
+          "option": "非常に高密度の点"
+        }
+      ]
+    },
+    {
+      "question": "どのリンケージ方法が外れ値の影響を受けやすいですか?",
+      "options": [
+        {
+          "option": "ワードの連携"
+        },
+        {
+          "option": "重心リンケージ"
+        },
+        {
+          "option": "シングルリンケージ",
+          "is_answer": true
+        },
+        {
+          "option": "平均的なリンケージ"
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN の「境界点」とは何ですか?",
+      "options": [
+        {
+          "option": "クラスターの重心を定義する点"
+        },
+        {
+          "option": "他のすべての点から遠く離れた点"
+        },
+        {
+          "option": "min_samples を超える近傍を持つポイント"
+        },
+        {
+          "option": "核点ではないが核点の近傍にある点",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "K 平均法と比較した DBSCAN の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "パラメータは必要ありません"
+        },
+        {
+          "option": "任意の形状のクラスターを発見できます",
+          "is_answer": true
+        },
+        {
+          "option": "常に同じ結果が得られます"
+        },
+        {
+          "option": "非常に大規模なデータセットの場合は高速になります"
+        }
+      ]
+    },
+    {
+      "question": "樹状図の縦軸は何を表しますか?",
+      "options": [
+        {
+          "option": "クラスター間の距離または非類似性",
+          "is_answer": true
+        },
+        {
+          "option": "クラスターの密度"
+        },
+        {
+          "option": "クラスターのインデックス"
+        },
+        {
+          "option": "データポイントの数"
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN のどのパラメータがノイズの処理に役立ちますか?",
+      "options": [
+        {
+          "option": "距離メトリック"
+        },
+        {
+          "option": "min_samples",
+          "is_answer": true
+        },
+        {
+          "option": "eps"
+        },
+        {
+          "option": "クラスタラベル"
+        }
+      ]
+    },
+    {
+      "question": "「コンプリートリンケージ」とは何ですか?",
+      "options": [
+        {
+          "option": "平均的なリンケージ"
+        },
+        {
+          "option": "最大リンケージ",
+          "is_answer": true
+        },
+        {
+          "option": "最小リンケージ"
+        },
+        {
+          "option": "重心リンケージ"
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN で「eps」の設定が小さすぎる場合はどうなりますか?",
+      "options": [
+        {
+          "option": "クラスターが多すぎます"
+        },
+        {
+          "option": "アルゴリズムの実行が速くなります"
+        },
+        {
+          "option": "すべての点が 1 つの大きなクラスターを形成します"
+        },
+        {
+          "option": "ほとんどのポイントはノイズとしてラベル付けされます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "どのクラスタリング手法が決定論的ですか?",
+      "options": [
+        {
+          "option": "凝集型階層クラスタリング",
+          "is_answer": true
+        },
+        {
+          "option": "K 平均法クラスタリング"
+        },
+        {
+          "option": "ファジーC-means"
+        },
+        {
+          "option": "ランダム初期化を使用した DBSCAN"
+        }
+      ]
+    },
+    {
+      "question": "大規模なデータセットでの階層クラスタリングの主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "高い計算複雑性",
+          "is_answer": true
+        },
+        {
+          "option": "初期シードに対する感度"
+        },
+        {
+          "option": "ノイズに対応できない"
+        },
+        {
+          "option": "固定クラスター数の要件"
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN では、コアポイント間の関係は何ですか?",
+      "options": [
+        {
+          "option": "相互に密度に到達可能である可能性があります",
+          "is_answer": true
+        },
+        {
+          "option": "同じクラスター内に存在することはできません"
+        },
+        {
+          "option": "それらはいつもノイズだ"
+        },
+        {
+          "option": "それらは同一である必要があります"
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN の「min_samples」は何を表しますか?",
+      "options": [
+        {
+          "option": "点間の最大距離"
+        },
+        {
+          "option": "クラスターの総数"
+        },
+        {
+          "option": "反復回数"
+        },
+        {
+          "option": "密集領域を形成するために必要な最小点",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ウォードのリンケージの特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "クラスター内の分散を最小限に抑える",
+          "is_answer": true
+        },
+        {
+          "option": "重心間の距離を計算します"
+        },
+        {
+          "option": "点間の最小距離を使用します"
+        },
+        {
+          "option": "ポイント間の最大距離を使用します"
+        }
+      ]
+    },
+    {
+      "question": "樹状図を特定の高さで切断すると、どのような結果が得られますか?",
+      "options": [
+        {
+          "option": "ノイズポイントのリスト"
+        },
+        {
+          "option": "単一のクラスター"
+        },
+        {
+          "option": "固定数のクラスター",
+          "is_answer": true
+        },
+        {
+          "option": "元のデータセット"
+        }
+      ]
+    },
+    {
+      "question": "PCA のコンテキストでは固有ベクトルは何を表しますか?",
+      "options": [
+        {
+          "option": "分散の大きさ"
+        },
+        {
+          "option": "データ内のノイズレベル"
+        },
+        {
+          "option": "主成分の方向",
+          "is_answer": true
+        },
+        {
+          "option": "特徴の数"
+        }
+      ]
+    },
+    {
+      "question": "PCA における固有値は何を表しますか?",
+      "options": [
+        {
+          "option": "入力空間の次元数"
+        },
+        {
+          "option": "対応する固有ベクトルによって説明される分散量",
+          "is_answer": true
+        },
+        {
+          "option": "データポイントの総数"
+        },
+        {
+          "option": "特徴間の相関関係"
+        }
+      ]
+    },
+    {
+      "question": "PCA の主成分に関して正しいのはどれですか?",
+      "options": [
+        {
+          "option": "それらは常に相関関係にあります"
+        },
+        {
+          "option": "それらは非線形関係を表します"
+        },
+        {
+          "option": "それらは互いに直交しています",
+          "is_answer": true
+        },
+        {
+          "option": "それらの数は元のフィーチャと同じである必要があります"
+        }
+      ]
+    },
+    {
+      "question": "t-SNE の主な目標は何ですか?",
+      "options": [
+        {
+          "option": "グローバル分散を最大化するには"
+        },
+        {
+          "option": "低次元空間での局所構造を保存するには",
+          "is_answer": true
+        },
+        {
+          "option": "トレーニングの計算の複雑さを軽減するには"
+        },
+        {
+          "option": "線形回帰を実行するには"
+        }
+      ]
+    },
+    {
+      "question": "UMAP は t-SNE とどう違うのですか?",
+      "options": [
+        {
+          "option": "厳密に直線的です"
+        },
+        {
+          "option": "グラフベースの手法は使用しません"
+        },
+        {
+          "option": "大規模なデータセットを処理できない"
+        },
+        {
+          "option": "一般に、より高速で、よりグローバルな構造を保持します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PCAの「説明分散比」とは何ですか?",
+      "options": [
+        {
+          "option": "アルゴリズムの速度"
+        },
+        {
+          "option": "データセットの合計分散のうち主成分の軸に沿った割合",
+          "is_answer": true
+        },
+        {
+          "option": "ノイズと信号の比率"
+        },
+        {
+          "option": "データ内のクラスターの数"
+        }
+      ]
+    },
+    {
+      "question": "PCA の前にデータのスケーリング (標準化) が重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "次元数が増えるから"
+        },
+        {
+          "option": "PCA は機能の規模に敏感であるため",
+          "is_answer": true
+        },
+        {
+          "option": "すべての外れ値を除去するため、"
+        },
+        {
+          "option": "データが非線形になるため"
+        }
+      ]
+    },
+    {
+      "question": "非線形次元削減手法は次のうちどれですか?",
+      "options": [
+        {
+          "option": "線形判別分析"
+        },
+        {
+          "option": "要因分析"
+        },
+        {
+          "option": "PCA"
+        },
+        {
+          "option": "t-SNE",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "t-SNE の「perplexity」パラメータは何を制御しますか?",
+      "options": [
+        {
+          "option": "反復回数"
+        },
+        {
+          "option": "学習率"
+        },
+        {
+          "option": "データのローカルな側面とグローバルな側面の間のバランス",
+          "is_answer": true
+        },
+        {
+          "option": "出力の次元数"
+        }
+      ]
+    },
+    {
+      "question": "PCA では、すべての主成分を保持するとどうなりますか?",
+      "options": [
+        {
+          "option": "元の差異を 100% 保持します",
+          "is_answer": true
+        },
+        {
+          "option": "次元が上がる"
+        },
+        {
+          "option": "データが非線形になる"
+        },
+        {
+          "option": "すべての情報を失います"
+        }
+      ]
+    },
+    {
+      "question": "リーマン幾何学と代数トポロジーに基づいているアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "K 平均法"
+        },
+        {
+          "option": "PCA"
+        },
+        {
+          "option": "UMAP",
+          "is_answer": true
+        },
+        {
+          "option": "t-SNE"
+        }
+      ]
+    },
+    {
+      "question": "PCA の主な制限は何ですか?",
+      "options": [
+        {
+          "option": "線形関係のみを捉えます",
+          "is_answer": true
+        },
+        {
+          "option": "視覚化には使用できません"
+        },
+        {
+          "option": "遅すぎます"
+        },
+        {
+          "option": "ラベル付きデータが必要です"
+        }
+      ]
+    },
+    {
+      "question": "PCA の「n_components」パラメータの目的は何ですか?",
+      "options": [
+        {
+          "option": "クラスターの数を定義するには"
+        },
+        {
+          "option": "データを正規化するには"
+        },
+        {
+          "option": "学習率を設定するには"
+        },
+        {
+          "option": "保持する主成分の数を指定するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "高次元クラスターを視覚化するには、一般的にどの手法が適していますか?",
+      "options": [
+        {
+          "option": "線形回帰"
+        },
+        {
+          "option": "標準化"
+        },
+        {
+          "option": "t-SNE",
+          "is_answer": true
+        },
+        {
+          "option": "PCA"
+        }
+      ]
+    },
+    {
+      "question": "PCA でスクリー プロットは何に使用されますか?",
+      "options": [
+        {
+          "option": "データセットの平均を計算するには"
+        },
+        {
+          "option": "特徴間の相関関係を示すには"
+        },
+        {
+          "option": "各主成分によって説明される分散を視覚化する",
+          "is_answer": true
+        },
+        {
+          "option": "元のデータポイントをプロットするには"
+        }
+      ]
+    },
+    {
+      "question": "PCA では、共分散行列を使用して以下を見つけます。",
+      "options": [
+        {
+          "option": "クラスターの数"
+        },
+        {
+          "option": "点間の距離"
+        },
+        {
+          "option": "データの平均"
+        },
+        {
+          "option": "固有値と固有ベクトル",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "決定論的アルゴリズムは次のうちどれですか?",
+      "options": [
+        {
+          "option": "PCA",
+          "is_answer": true
+        },
+        {
+          "option": "UMAP"
+        },
+        {
+          "option": "t-SNE"
+        },
+        {
+          "option": "K-Means (ランダム初期化あり)"
+        }
+      ]
+    },
+    {
+      "question": "UMAP とは何の略ですか?",
+      "options": [
+        {
+          "option": "均一多様体の近似と投影",
+          "is_answer": true
+        },
+        {
+          "option": "ユニバーサル多様体解析プログラム"
+        },
+        {
+          "option": "統合されたマッピングと投影"
+        },
+        {
+          "option": "独自の多様体近似プロセス"
+        }
+      ]
+    },
+    {
+      "question": "t-SNE に対する PCA の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "局所構造をより良く保存します"
+        },
+        {
+          "option": "クラスタリングに適しています"
+        },
+        {
+          "option": "非線形です"
+        },
+        {
+          "option": "計算的にははるかに高速です",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PCA を適用するとデータはどうなりますか?",
+      "options": [
+        {
+          "option": "カテゴリデータに変換されます"
+        },
+        {
+          "option": "削除されました"
+        },
+        {
+          "option": "新しい直交軸のセットに投影されます",
+          "is_answer": true
+        },
+        {
+          "option": "値でソートされます"
+        }
+      ]
+    },
+    {
+      "question": "勾配降下法における学習率 (アルファ) の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "損失関数値を計算するには"
+        },
+        {
+          "option": "最小値に向けてステップ サイズを制御するには",
+          "is_answer": true
+        },
+        {
+          "option": "モデルの重みを初期化するには"
+        },
+        {
+          "option": "反復回数を決定するには"
+        }
+      ]
+    },
+    {
+      "question": "バッチ勾配降下法の特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "データセット全体を使用して各ステップの勾配を計算します。",
+          "is_answer": true
+        },
+        {
+          "option": "トレーニング例ごとに重みを更新します"
+        },
+        {
+          "option": "非常に大規模なデータセットの場合、計算が高速になります。"
+        },
+        {
+          "option": "更新のばらつきが大きくなりやすい"
+        }
+      ]
+    },
+    {
+      "question": "バッチ勾配降下法と比較した確率的勾配降下法 (SGD) の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "常にグローバル最小値に収束します"
+        },
+        {
+          "option": "グラデーションを保存するために必要なメモリが少なくなります"
+        },
+        {
+          "option": "各サンプルの後に更新されるため、大規模なデータセットの場合は高速になります。",
+          "is_answer": true
+        },
+        {
+          "option": "トレーニングプロセス中はより安定しています"
+        }
+      ]
+    },
+    {
+      "question": "ミニバッチ勾配降下法を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "グローバル最小値への最速の収束を保証します"
+        },
+        {
+          "option": "学習率が不要になります"
+        },
+        {
+          "option": "ハイパーパラメータの調整は必要ありません"
+        },
+        {
+          "option": "Batch GD の効率と SGD の速度のバランスをとります。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Momentum オプティマイザーは勾配降下法をどのように改善しますか?",
+      "options": [
+        {
+          "option": "各パラメータの学習率を自動的に調整します"
+        },
+        {
+          "option": "バッチサイズを縮小して計算を高速化します"
+        },
+        {
+          "option": "収束を加速するために、以前の更新の一部を現在の更新に追加します。",
+          "is_answer": true
+        },
+        {
+          "option": "モデルの過剰適合を防ぎます"
+        }
+      ]
+    },
+    {
+      "question": "標準の勾配降下法と比較して、Adam オプティマイザーがユニークな点は何ですか?",
+      "options": [
+        {
+          "option": "小規模なデータセットでのみ機能します"
+        },
+        {
+          "option": "一次モーメントと二次モーメントを使用して各パラメーターの適応学習率を計算します",
+          "is_answer": true
+        },
+        {
+          "option": "勾配計算は必要ありません"
+        },
+        {
+          "option": "すべてのパラメータに対して固定学習率を使用します"
+        }
+      ]
+    },
+    {
+      "question": "学習率の設定が高すぎるとどうなりますか?",
+      "options": [
+        {
+          "option": "モデルが最小値をオーバーシュートし、収束に失敗する可能性があります",
+          "is_answer": true
+        },
+        {
+          "option": "モデルはより正確になります"
+        },
+        {
+          "option": "モデルははるかに速く収束します"
+        },
+        {
+          "option": "勾配はすぐにゼロになります"
+        }
+      ]
+    },
+    {
+      "question": "アダムの文脈では、最初と二番目の瞬間は何を表しますか?",
+      "options": [
+        {
+          "option": "学習率とバッチサイズ"
+        },
+        {
+          "option": "勾配の平均分散と非中心分散",
+          "is_answer": true
+        },
+        {
+          "option": "重みの初期化とバイアス"
+        },
+        {
+          "option": "損失関数と活性化関数"
+        }
+      ]
+    },
+    {
+      "question": "Momentum は勾配降下法のどの問題の解決に役立ちますか?",
+      "options": [
+        {
+          "option": "深いネットワークにおける勾配の消失"
+        },
+        {
+          "option": "渓谷や狭い谷での振動",
+          "is_answer": true
+        },
+        {
+          "option": "トレーニング中のメモリ使用量が多い"
+        },
+        {
+          "option": "重みの初期化が遅い"
+        }
+      ]
+    },
+    {
+      "question": "学習率が非常に小さい場合、どのような影響がありますか?",
+      "options": [
+        {
+          "option": "収束プロセスが非常に遅くなる",
+          "is_answer": true
+        },
+        {
+          "option": "モデルが分岐してしまう"
+        },
+        {
+          "option": "モデルは即座にグローバル最小値に到達します"
+        },
+        {
+          "option": "モデルは学習を完全に停止します"
+        }
+      ]
+    },
+    {
+      "question": "ミニバッチ勾配降下法の一般的なバッチ サイズは次のうちどれですか?",
+      "options": [
+        {
+          "option": "常に0"
+        },
+        {
+          "option": "1 またはデータセットの合計サイズ"
+        },
+        {
+          "option": "32、64、または 128",
+          "is_answer": true
+        },
+        {
+          "option": "10000以上"
+        }
+      ]
+    },
+    {
+      "question": "Momentum における「ベータ」パラメータの役割は何ですか?",
+      "options": [
+        {
+          "option": "以前の勾配をどれだけ保持するかを決定します",
+          "is_answer": true
+        },
+        {
+          "option": "エポック数を定義します"
+        },
+        {
+          "option": "バッチサイズを制御します"
+        },
+        {
+          "option": "学習率を設定します"
+        }
+      ]
+    },
+    {
+      "question": "実際にミニバッチ勾配降下法が好まれるのはなぜですか?",
+      "options": [
+        {
+          "option": "学習率の減衰は必要ありません"
+        },
+        {
+          "option": "収束速度と安定性の間で適切なトレードオフを実現します。",
+          "is_answer": true
+        },
+        {
+          "option": "常にグローバル最小値を見つけます"
+        },
+        {
+          "option": "GPU で動作する唯一の方法です"
+        }
+      ]
+    },
+    {
+      "question": "確率的勾配降下法の「確率的」とはどういう意味ですか?",
+      "options": [
+        {
+          "option": "更新ごとに 1 つのサンプルをランダムに選択する",
+          "is_answer": true
+        },
+        {
+          "option": "更新ごとにデータセット全体を使用する"
+        },
+        {
+          "option": "重みをエポックごとに 1 回だけ更新する"
+        },
+        {
+          "option": "固定されたサンプルセットの使用"
+        }
+      ]
+    },
+    {
+      "question": "適応学習率機能で知られるオプティマイザーはどれですか?",
+      "options": [
+        {
+          "option": "標準運動量"
+        },
+        {
+          "option": "確率的勾配降下法"
+        },
+        {
+          "option": "バッチ勾配降下法"
+        },
+        {
+          "option": "アダム",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "非常に大規模なデータセットに対するバッチ勾配降下法の主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "最低値に達することはない"
+        },
+        {
+          "option": "必要なハイパーパラメータが多すぎます"
+        },
+        {
+          "option": "データセット全体をメモリにロードする必要があります",
+          "is_answer": true
+        },
+        {
+          "option": "収束するには遅すぎる"
+        }
+      ]
+    },
+    {
+      "question": "アダムにおいて、バイアス修正の目的は何でしょうか?",
+      "options": [
+        {
+          "option": "学習率を上げるには"
+        },
+        {
+          "option": "モデルのクラッシュを防ぐには"
+        },
+        {
+          "option": "パラメータの数を減らすには"
+        },
+        {
+          "option": "ゼロでのモーメントの初期化を考慮するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SGD に勢いを加えるとどのような効果がありますか?",
+      "options": [
+        {
+          "option": "過学習のリスクが高まる"
+        },
+        {
+          "option": "トレーニングプロセスが遅くなります"
+        },
+        {
+          "option": "損失関数が不要になります"
+        },
+        {
+          "option": "振動を抑え、収束を早めます。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "学習率について正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "損失関数により自動計算されます"
+        },
+        {
+          "option": "常に 1.0 に設定されます"
+        },
+        {
+          "option": "トレーニング前に設定する必要があるハイパーパラメータです",
+          "is_answer": true
+        },
+        {
+          "option": "モデルが学習したパラメータです"
+        }
+      ]
+    },
+    {
+      "question": "「Adam」オプティマイザーの名前は何を表していますか?",
+      "options": [
+        {
+          "option": "高度なデータ管理"
+        },
+        {
+          "option": "適応モデルの調整"
+        },
+        {
+          "option": "自動降下アルゴリズム"
+        },
+        {
+          "option": "適応モーメント推定",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マーケットバスケット分析の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ストアの総収益を計算するには"
+        },
+        {
+          "option": "データベースの CPU スケジューリングを最適化するには"
+        },
+        {
+          "option": "一緒に購入した商品間の関係性を特定するため",
+          "is_answer": true
+        },
+        {
+          "option": "将来の株式市場の動向を予測するため"
+        }
+      ]
+    },
+    {
+      "question": "Apriori アルゴリズムでは、「サポート」は何を測定しますか?",
+      "options": [
+        {
+          "option": "収束に必要な反復回数"
+        },
+        {
+          "option": "データセット内のアイテムセットの頻度",
+          "is_answer": true
+        },
+        {
+          "option": "信頼度と期待される信頼度の比率"
+        },
+        {
+          "option": "2 つの項目間の含意の強さ"
+        }
+      ]
+    },
+    {
+      "question": "相関ルール X -> Y の「信頼度」はどのように計算されますか?",
+      "options": [
+        {
+          "option": "サポート(X U Y) / サポート(Y)"
+        },
+        {
+          "option": "サポート(X U Y) * サポート(X)"
+        },
+        {
+          "option": "サポート(X U Y) / サポート(X)",
+          "is_answer": true
+        },
+        {
+          "option": "サポート(X) / サポート(Y)"
+        }
+      ]
+    },
+    {
+      "question": "相関ルールマイニングにおいてリフト値 1 は何を示しますか?",
+      "options": [
+        {
+          "option": "項目間の相関性が高い"
+        },
+        {
+          "option": "アイテムは一緒に購入されることはありません"
+        },
+        {
+          "option": "項目は互いに独立しています",
+          "is_answer": true
+        },
+        {
+          "option": "ルールが無効です"
+        }
+      ]
+    },
+    {
+      "question": "Apriori アルゴリズムは検索スペースをプルーニングするためにどのプロパティを使用しますか?",
+      "options": [
+        {
+          "option": "上向き拡張性"
+        },
+        {
+          "option": "ランダムサンプリングのプロパティ"
+        },
+        {
+          "option": "貪欲な検索プロパティ"
+        },
+        {
+          "option": "下向き閉塞特性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「よく使うアイテムセット」とは何ですか?",
+      "options": [
+        {
+          "option": "アイテムを 1 つだけ含むアイテムセット"
+        },
+        {
+          "option": "すべてのトランザクションに表示されるアイテムセット"
+        },
+        {
+          "option": "サポートが最小サポートしきい値を超えているアイテムセット",
+          "is_answer": true
+        },
+        {
+          "option": "リフト値がゼロのアイテムセット"
+        }
+      ]
+    },
+    {
+      "question": "リフト > 1 の場合、相関ルールについて何を意味しますか?",
+      "options": [
+        {
+          "option": "項目は独立しています"
+        },
+        {
+          "option": "項目は負の相関関係にあります"
+        },
+        {
+          "option": "ルールが冗長です"
+        },
+        {
+          "option": "項目は正の相関関係にあります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Apriori アルゴリズムの主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "数値データのみで動作します"
+        },
+        {
+          "option": "大規模なデータセットを処理できない"
+        },
+        {
+          "option": "小さなデータセットには遅すぎます"
+        },
+        {
+          "option": "複数のデータベーススキャンが必要です",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Apriori での候補生成ステップは次のうちどれですか?",
+      "options": [
+        {
+          "option": "すべてのアイテムのリフトを計算する"
+        },
+        {
+          "option": "データベースをトランザクション ID で並べ替える"
+        },
+        {
+          "option": "サポートの高いアイテムをすべて削除する"
+        },
+        {
+          "option": "頻繁に使用される k 項目セットを結合して (k+1) 項目セットを形成する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "信頼性指標の範囲はどれくらいですか?",
+      "options": [
+        {
+          "option": "0から1",
+          "is_answer": true
+        },
+        {
+          "option": "0から無限大まで"
+        },
+        {
+          "option": "-1対1"
+        },
+        {
+          "option": "1から100まで"
+        }
+      ]
+    },
+    {
+      "question": "アソシエーション ルール マイニングでは、「先行例」とは何を指しますか?",
+      "options": [
+        {
+          "option": "サポートのしきい値"
+        },
+        {
+          "option": "合計トランザクション数"
+        },
+        {
+          "option": "ルールの「その後」の部分"
+        },
+        {
+          "option": "ルールの「if」部分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "相関ルールの「結果」とは何ですか?",
+      "options": [
+        {
+          "option": "信頼値"
+        },
+        {
+          "option": "ルールの「if」部分"
+        },
+        {
+          "option": "分析中のアイテムセット"
+        },
+        {
+          "option": "ルールの「その後」の部分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ツリー構造を使用することで Apriori を改良したアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "K 平均法"
+        },
+        {
+          "option": "FP-成長",
+          "is_answer": true
+        },
+        {
+          "option": "デシジョンツリー"
+        },
+        {
+          "option": "SVM"
+        }
+      ]
+    },
+    {
+      "question": "1 未満のリフト値は何を示していますか?",
+      "options": [
+        {
+          "option": "このルールは非常に重要です"
+        },
+        {
+          "option": "項目は独立しています"
+        },
+        {
+          "option": "項目は正の相関関係にあります"
+        },
+        {
+          "option": "項目は負の相関関係にあります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「最小サポート」のしきい値の目的は何ですか?",
+      "options": [
+        {
+          "option": "アルゴリズムの速度を上げるには"
+        },
+        {
+          "option": "頻度の低いアイテムセットをフィルタリングして除外するには",
+          "is_answer": true
+        },
+        {
+          "option": "ルールのリフトを計算するには"
+        },
+        {
+          "option": "クラスターの数を定義するには"
+        }
+      ]
+    },
+    {
+      "question": "アプリオリの物件について正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "頻繁に使用されるアイテムセットのサブセットもまた頻繁に使用される必要があります",
+          "is_answer": true
+        },
+        {
+          "option": "頻繁に使用されるアイテムセットのスーパーセットはすべて、頻繁に使用される必要があります"
+        },
+        {
+          "option": "アイテムセットのサポートは常に 1 です"
+        },
+        {
+          "option": "信頼は常に支持よりも高い"
+        }
+      ]
+    },
+    {
+      "question": "小売業における相関ルールマイニングの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "サーバーのハードウェアパフォーマンスの向上"
+        },
+        {
+          "option": "原材料コストの削減"
+        },
+        {
+          "option": "顧客取引データの暗号化"
+        },
+        {
+          "option": "製品の配置とクロスセルの最適化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "アイテムセットのサポートが 0.05 である場合、それは何を意味しますか?",
+      "options": [
+        {
+          "option": "非常に使用頻度の高いアイテムセットです"
+        },
+        {
+          "option": "0.05 トランザクションで表示されます"
+        },
+        {
+          "option": "すべてのトランザクションの 5% に表示されます",
+          "is_answer": true
+        },
+        {
+          "option": "すべてのトランザクションの 50% に表示されます"
+        }
+      ]
+    },
+    {
+      "question": "相関ルールの信頼性を測定する指標はどれですか?",
+      "options": [
+        {
+          "option": "自信",
+          "is_answer": true
+        },
+        {
+          "option": "サポート"
+        },
+        {
+          "option": "トランザクション数"
+        },
+        {
+          "option": "リフト"
+        }
+      ]
+    },
+    {
+      "question": "Apriori アルゴリズムでの自己結合の結果は何ですか?",
+      "options": [
+        {
+          "option": "サイズ k+1 の候補アイテムセットの生成",
+          "is_answer": true
+        },
+        {
+          "option": "サイズ k の頻繁なアイテムセットの生成"
+        },
+        {
+          "option": "すべてのアイテムのサポートを計算する"
+        },
+        {
+          "option": "頻度の低い項目をフィルタリングする"
+        }
+      ]
+    },
+    {
+      "question": "パーセプトロンにおけるバイアス項の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "アクティベーション関数を左または右にシフトするには",
+          "is_answer": true
+        },
+        {
+          "option": "入力フィーチャの数を増やすには"
+        },
+        {
+          "option": "入力データを正規化するには"
+        },
+        {
+          "option": "学習率を下げるには"
+        }
+      ]
+    },
+    {
+      "question": "0 と 1 の間の値を出力する活性化関数はどれですか?",
+      "options": [
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "リーキーReLU"
+        },
+        {
+          "option": "タン"
+        },
+        {
+          "option": "シグモイド",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "シグモイドではなく ReLU を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "勾配消失の問題を軽減するのに役立ちます",
+          "is_answer": true
+        },
+        {
+          "option": "制限された出力を生成します"
+        },
+        {
+          "option": "常にゼロで微分可能です"
+        },
+        {
+          "option": "計算的には安くなる"
+        }
+      ]
+    },
+    {
+      "question": "マルチクラス分類の出力層で一般的に使用される活性化関数はどれですか?",
+      "options": [
+        {
+          "option": "ソフトマックス",
+          "is_answer": true
+        },
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "タン"
+        },
+        {
+          "option": "シグモイド"
+        }
+      ]
+    },
+    {
+      "question": "入力が負の場合、Tanh 関数の出力はどうなりますか?",
+      "options": [
+        {
+          "option": "-1 から 0 までの値を出力します",
+          "is_answer": true
+        },
+        {
+          "option": "0から1の間の値を出力します"
+        },
+        {
+          "option": "0を出力します"
+        },
+        {
+          "option": "正の値を出力します"
+        }
+      ]
+    },
+    {
+      "question": "「瀕死のReLU」問題とは何ですか?",
+      "options": [
+        {
+          "option": "バイアス項が負になる"
+        },
+        {
+          "option": "重みが大きくなりすぎる"
+        },
+        {
+          "option": "勾配が大きくなりすぎる"
+        },
+        {
+          "option": "ニューロンは非アクティブになり、すべての入力に対してゼロを出力します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Leaky ReLU は標準 ReLU とどのように異なりますか?",
+      "options": [
+        {
+          "option": "入力が負の場合、ゼロ以外の小さな勾配が可能になります。",
+          "is_answer": true
+        },
+        {
+          "option": "常にポジティブです"
+        },
+        {
+          "option": "0 と 1 の間で制限されます"
+        },
+        {
+          "option": "一次関数です"
+        }
+      ]
+    },
+    {
+      "question": "パーセプトロンでは、重みは何を表しますか?",
+      "options": [
+        {
+          "option": "学習率"
+        },
+        {
+          "option": "ニューロンのバイアス"
+        },
+        {
+          "option": "入力接続の強度または重要性",
+          "is_answer": true
+        },
+        {
+          "option": "アクティベーションのしきい値"
+        }
+      ]
+    },
+    {
+      "question": "非線形活性化関数は次のうちどれですか?",
+      "options": [
+        {
+          "option": "アイデンティティ"
+        },
+        {
+          "option": "リニア"
+        },
+        {
+          "option": "上記のどれでもない"
+        },
+        {
+          "option": "ReLU",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "シグモイド活性化関数の範囲はどれくらいですか?",
+      "options": [
+        {
+          "option": "(0、無限大)"
+        },
+        {
+          "option": "(-無限大、無限大)"
+        },
+        {
+          "option": "(-1, 1)"
+        },
+        {
+          "option": "(0, 1)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ニューラル ネットワークにおける活性化関数の主な役割は何ですか?",
+      "options": [
+        {
+          "option": "重みを正規化するには"
+        },
+        {
+          "option": "損失関数を計算するには"
+        },
+        {
+          "option": "ネットワークに非線形性を導入するには",
+          "is_answer": true
+        },
+        {
+          "option": "トレーニングプロセスをスピードアップするには"
+        }
+      ]
+    },
+    {
+      "question": "入力ベクトルが [1, 2, 3] の場合、Softmax 関数の出力は何ですか?",
+      "options": [
+        {
+          "option": "ベクトル内の最大値"
+        },
+        {
+          "option": "確率分布の合計が 1 になる",
+          "is_answer": true
+        },
+        {
+          "option": "バイナリ値のベクトル"
+        },
+        {
+          "option": "ベクトル要素の合計"
+        }
+      ]
+    },
+    {
+      "question": "f(x) = max(0, x) として定義される活性化関数はどれですか?",
+      "options": [
+        {
+          "option": "ReLU",
+          "is_answer": true
+        },
+        {
+          "option": "タン"
+        },
+        {
+          "option": "シグモイド"
+        },
+        {
+          "option": "ソフトマックス"
+        }
+      ]
+    },
+    {
+      "question": "Tanh 関数がシグモイド関数よりも好まれるのはなぜですか?",
+      "options": [
+        {
+          "option": "常に直線的です"
+        },
+        {
+          "option": "勾配消失の問題を完全に回避します"
+        },
+        {
+          "option": "計算が早いです"
+        },
+        {
+          "option": "その出力はゼロ中心です",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ニューラル ネットワーク内のすべての重みが 0 に初期化されたらどうなるでしょうか?",
+      "options": [
+        {
+          "option": "ネットワークは何も学習しません"
+        },
+        {
+          "option": "重みは永遠にゼロのままになります"
+        },
+        {
+          "option": "すべてのニューロンは同じ特徴を学習します",
+          "is_answer": true
+        },
+        {
+          "option": "ネットワークはより速く収束します"
+        }
+      ]
+    },
+    {
+      "question": "Softmax 関数の特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "出力を正規化して確率を表現します",
+          "is_answer": true
+        },
+        {
+          "option": "-1 から 1 までの値を出力します"
+        },
+        {
+          "option": "線形活性化関数です"
+        },
+        {
+          "option": "回帰タスクに使用されます"
+        }
+      ]
+    },
+    {
+      "question": "ニューラル ネットワークにおける「学習率」の目的は何ですか?",
+      "options": [
+        {
+          "option": "バイアス項を初期化するには"
+        },
+        {
+          "option": "アクティベーション機能を選択するには"
+        },
+        {
+          "option": "重みの更新中にステップ サイズを制御するには",
+          "is_answer": true
+        },
+        {
+          "option": "レイヤーの数を決定するには"
+        }
+      ]
+    },
+    {
+      "question": "深層ネットワークの隠れ層に最も適している活性化関数はどれですか?",
+      "options": [
+        {
+          "option": "ソフトマックス"
+        },
+        {
+          "option": "シグモイド"
+        },
+        {
+          "option": "ReLU",
+          "is_answer": true
+        },
+        {
+          "option": "タン"
+        }
+      ]
+    },
+    {
+      "question": "ステップ関数を使用した場合、加重合計が 0、バイアスが 0.5 の場合、パーセプトロンの出力はどうなりますか?",
+      "options": [
+        {
+          "option": "0.5"
+        },
+        {
+          "option": "1",
+          "is_answer": true
+        },
+        {
+          "option": "-1"
+        },
+        {
+          "option": "0"
+        }
+      ]
+    },
+    {
+      "question": "「バックプロパゲーション」という用語は何を指しますか?",
+      "options": [
+        {
+          "option": "The process of initializing weights"
+        },
+        {
+          "option": "ニューロンにバイアスを加える技術"
+        },
+        {
+          "option": "重み更新の勾配を計算するために使用されるアルゴリズム",
+          "is_answer": true
+        },
+        {
+          "option": "活性化関数の選択方法"
+        }
+      ]
+    },
+    {
+      "question": "ニューラル ネットワークにおけるフィードフォワード プロセスの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "入力データに基づいて出力予測を計算するには",
+          "is_answer": true
+        },
+        {
+          "option": "勾配降下法を使用して重みを更新するには"
+        },
+        {
+          "option": "レイヤー全体にグラデーションを逆方向に伝播するには"
+        },
+        {
+          "option": "予測とターゲットの間の誤差を計算するには"
+        }
+      ]
+    },
+    {
+      "question": "逆伝播アルゴリズムの基礎となる数学的規則はどれですか?",
+      "options": [
+        {
+          "option": "商の法則"
+        },
+        {
+          "option": "チェーンルール",
+          "is_answer": true
+        },
+        {
+          "option": "べき乗則"
+        },
+        {
+          "option": "製品ルール"
+        }
+      ]
+    },
+    {
+      "question": "勾配消失問題の主な原因は何ですか?",
+      "options": [
+        {
+          "option": "大きな重みの初期化"
+        },
+        {
+          "option": "トレーニングデータの過学習"
+        },
+        {
+          "option": "バックプロパゲーション中の小さな導関数の繰り返し乗算",
+          "is_answer": true
+        },
+        {
+          "option": "高い学習率"
+        }
+      ]
+    },
+    {
+      "question": "二値分類タスクには通常どの損失関数が使用されますか?",
+      "options": [
+        {
+          "option": "平均二乗誤差"
+        },
+        {
+          "option": "ヒンジの損失"
+        },
+        {
+          "option": "カテゴリカルクロスエントロピー"
+        },
+        {
+          "option": "バイナリクロスエントロピー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "逆伝播フェーズでは何が起こるのでしょうか?",
+      "options": [
+        {
+          "option": "入力データはネットワーク経由で渡されます"
+        },
+        {
+          "option": "損失関数が初期化される"
+        },
+        {
+          "option": "モデルが予測を行う"
+        },
+        {
+          "option": "損失関数の勾配は重みに関して計算されます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "爆発的な勾配の問題はどのように軽減できるでしょうか?",
+      "options": [
+        {
+          "option": "Gradient clipping",
+          "is_answer": true
+        },
+        {
+          "option": "Using deeper networks"
+        },
+        {
+          "option": "学習率の向上"
+        },
+        {
+          "option": "アクティベーション関数の削除"
+        }
+      ]
+    },
+    {
+      "question": "ニューラル ネットワークにおける活性化関数の役割は何ですか?",
+      "options": [
+        {
+          "option": "重みを初期化するには"
+        },
+        {
+          "option": "入力データを正規化するには"
+        },
+        {
+          "option": "ネットワークに非線形性を導入するには",
+          "is_answer": true
+        },
+        {
+          "option": "損失を計算するには"
+        }
+      ]
+    },
+    {
+      "question": "回帰問題の一般的な損失関数は次のうちどれですか?",
+      "options": [
+        {
+          "option": "平均二乗誤差",
+          "is_answer": true
+        },
+        {
+          "option": "クロスエントロピー"
+        },
+        {
+          "option": "シグモイド"
+        },
+        {
+          "option": "ソフトマックス"
+        }
+      ]
+    },
+    {
+      "question": "連鎖ルールによりニューラル ネットワークで何ができるようになるのでしょうか?",
+      "options": [
+        {
+          "option": "重みをランダムに初期化する"
+        },
+        {
+          "option": "フィードフォワードプロセスを高速化する"
+        },
+        {
+          "option": "レイヤーの数を減らす"
+        },
+        {
+          "option": "複合関数の勾配を計算する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "トレーニング中のオプティマイザーの主な目標は何ですか?",
+      "options": [
+        {
+          "option": "アーキテクチャを変更するには"
+        },
+        {
+          "option": "損失関数を最小化するには",
+          "is_answer": true
+        },
+        {
+          "option": "ニューロンの数を増やすには"
+        },
+        {
+          "option": "入力データを最大化するには"
+        }
+      ]
+    },
+    {
+      "question": "どの活性化関数が勾配消失問題を最も起こしやすいですか?",
+      "options": [
+        {
+          "option": "エル"
+        },
+        {
+          "option": "リーキーReLU"
+        },
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "シグモイド",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "学習率の目的は何ですか?",
+      "options": [
+        {
+          "option": "To determine the step size during weight updates",
+          "is_answer": true
+        },
+        {
+          "option": "To set the initial weights"
+        },
+        {
+          "option": "To define the number of hidden layers"
+        },
+        {
+          "option": "To calculate the final accuracy"
+        }
+      ]
+    },
+    {
+      "question": "ニューラル ネットワークのコンテキストでは、エポックとは何ですか?",
+      "options": [
+        {
+          "option": "The time taken to train the model"
+        },
+        {
+          "option": "ネットワークを介したトレーニング データセット全体の 1 回のフルパス",
+          "is_answer": true
+        },
+        {
+          "option": "1 回の重み更新"
+        },
+        {
+          "option": "The number of layers in the network"
+        }
+      ]
+    },
+    {
+      "question": "ニューラル ネットワーク トレーニングにおける「勾配」は何を表しますか?",
+      "options": [
+        {
+          "option": "The number of training iterations"
+        },
+        {
+          "option": "入力データベクトル"
+        },
+        {
+          "option": "The output of the activation function"
+        },
+        {
+          "option": "重みに関する損失関数の偏導関数",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "過学習を防ぐ一般的な手法は次のうちどれですか?",
+      "options": [
+        {
+          "option": "損失関数の削除"
+        },
+        {
+          "option": "より大きな学習率を使用する"
+        },
+        {
+          "option": "レイヤー数を増やす"
+        },
+        {
+          "option": "ドロップアウト",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Softmax 関数の出力は何に使用されますか?",
+      "options": [
+        {
+          "option": "入力の平均を計算する"
+        },
+        {
+          "option": "グラデーションの方向を決定する"
+        },
+        {
+          "option": "生のスコアをマルチクラス分類の確率に変換する",
+          "is_answer": true
+        },
+        {
+          "option": "重みを正規化する"
+        }
+      ]
+    },
+    {
+      "question": "学習率が高すぎるとどうなるでしょうか?",
+      "options": [
+        {
+          "option": "モデルは問題なく高速にトレーニングされます"
+        },
+        {
+          "option": "モデルが最小値をオーバーシュートし、収束に失敗する可能性があります",
+          "is_answer": true
+        },
+        {
+          "option": "グラデーションが消えてしまいます"
+        },
+        {
+          "option": "損失は単調減少します"
+        }
+      ]
+    },
+    {
+      "question": "ニューラル ネットワークの重みを更新するために一般的に使用されるアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "K 平均法クラスタリング"
+        },
+        {
+          "option": "線形回帰"
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "確率的勾配降下法 (SGD)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ニューロンにおけるバイアス項の目的は何ですか?",
+      "options": [
+        {
+          "option": "出力を正規化するには"
+        },
+        {
+          "option": "グラデーション値を保存するには"
+        },
+        {
+          "option": "データによりよく適合するように活性化関数をシフトするには",
+          "is_answer": true
+        },
+        {
+          "option": "入力数を増やすには"
+        }
+      ]
+    },
+    {
+      "question": "ディープ ニューラル ネットワークでは、なぜ ReLU がシグモイドよりも好まれるのでしょうか?",
+      "options": [
+        {
+          "option": "常に直線的です"
+        },
+        {
+          "option": "勾配消失の問題を軽減するのに役立ちます",
+          "is_answer": true
+        },
+        {
+          "option": "計算コストが高くなります"
+        },
+        {
+          "option": "負の出力を生成します"
+        }
+      ]
+    },
+    {
+      "question": "CNN における畳み込み演算の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "3D テンソルを平坦化するには"
+        },
+        {
+          "option": "ピクセル値を正規化するには"
+        },
+        {
+          "option": "画像の解像度を上げるには"
+        },
+        {
+          "option": "入力画像から特徴を抽出するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "畳み込み層の「ストライド」パラメータは何を表しますか?",
+      "options": [
+        {
+          "option": "追加されるゼロパディングの量"
+        },
+        {
+          "option": "出力チャンネル数"
+        },
+        {
+          "option": "カーネルが入力上でシフトするピクセル数",
+          "is_answer": true
+        },
+        {
+          "option": "フィルターカーネルのサイズ"
+        }
+      ]
+    },
+    {
+      "question": "CNN レイヤーの「パディング」の効果は何ですか?",
+      "options": [
+        {
+          "option": "入力の空間次元を維持します。",
+          "is_answer": true
+        },
+        {
+          "option": "過学習の防止"
+        },
+        {
+          "option": "カーネルサイズを大きくします"
+        },
+        {
+          "option": "パラメータの数を減らす"
+        }
+      ]
+    },
+    {
+      "question": "どのプーリング操作が特徴マップ領域から最大値を選択しますか?",
+      "options": [
+        {
+          "option": "グローバルプーリング"
+        },
+        {
+          "option": "合計プーリング"
+        },
+        {
+          "option": "平均プーリング"
+        },
+        {
+          "option": "最大プーリング",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ストライド 1 でパディングなしの 3x3 フィルターを使用すると、画像の空間寸法はどうなりますか?",
+      "options": [
+        {
+          "option": "寸法は変わりません"
+        },
+        {
+          "option": "寸法が増加する"
+        },
+        {
+          "option": "寸法が減少します",
+          "is_answer": true
+        },
+        {
+          "option": "次元がゼロになる"
+        }
+      ]
+    },
+    {
+      "question": "CNN におけるカーネル (フィルター) の主な役割は何ですか?",
+      "options": [
+        {
+          "option": "重みをランダムに初期化するには"
+        },
+        {
+          "option": "学習率を下げるには"
+        },
+        {
+          "option": "レイヤーの数を増やすには"
+        },
+        {
+          "option": "エッジやテクスチャなどの特定のパターンを検出するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CNN の計算の複雑さを軽減するために通常どの層が使用されますか?",
+      "options": [
+        {
+          "option": "プーリング層",
+          "is_answer": true
+        },
+        {
+          "option": "畳み込み層"
+        },
+        {
+          "option": "全結合層"
+        },
+        {
+          "option": "入力層"
+        }
+      ]
+    },
+    {
+      "question": "畳み込み演算の出力は何と呼ばれますか?",
+      "options": [
+        {
+          "option": "プーリングマップ"
+        },
+        {
+          "option": "重み行列"
+        },
+        {
+          "option": "機能マップ",
+          "is_answer": true
+        },
+        {
+          "option": "カーネルマップ"
+        }
+      ]
+    },
+    {
+      "question": "一部の CNN アーキテクチャで Average Pooling が使用されるのはなぜですか?",
+      "options": [
+        {
+          "option": "パラメータの数を増やすには"
+        },
+        {
+          "option": "非線形性を追加するには"
+        },
+        {
+          "option": "エッジを鋭くするには"
+        },
+        {
+          "option": "特徴マップを滑らかにするには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CNN の「完全に接続された」レイヤーは何をしますか?",
+      "options": [
+        {
+          "option": "抽出された特徴に基づいて画像を分類します",
+          "is_answer": true
+        },
+        {
+          "option": "低レベルの特徴を抽出します"
+        },
+        {
+          "option": "空間寸法を削減します"
+        },
+        {
+          "option": "畳み込みを実行します"
+        }
+      ]
+    },
+    {
+      "question": "歩幅を大きくするとどのような効果があるのでしょうか？",
+      "options": [
+        {
+          "option": "機能の数を増やす"
+        },
+        {
+          "option": "精度が大幅に向上します"
+        },
+        {
+          "option": "出力サイズを大きくします"
+        },
+        {
+          "option": "出力サイズを縮小します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CNN で使用される一般的な活性化関数は次のうちどれですか?",
+      "options": [
+        {
+          "option": "ReLU",
+          "is_answer": true
+        },
+        {
+          "option": "ソフトマックス"
+        },
+        {
+          "option": "タン"
+        },
+        {
+          "option": "シグモイド"
+        }
+      ]
+    },
+    {
+      "question": "「ゼロ パディング」の目的は何ですか?",
+      "options": [
+        {
+          "option": "勾配爆発を防ぐには"
+        },
+        {
+          "option": "計算時間を短縮するには"
+        },
+        {
+          "option": "チャンネル数を増やすには"
+        },
+        {
+          "option": "入力の空間サイズを維持するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "1x1 畳み込み層は何をするのでしょうか?",
+      "options": [
+        {
+          "option": "カーネルサイズを大きくします"
+        },
+        {
+          "option": "空間次元を変更します"
+        },
+        {
+          "option": "チャンネル数を変更します",
+          "is_answer": true
+        },
+        {
+          "option": "大きな物体を検出します"
+        }
+      ]
+    },
+    {
+      "question": "CNN では、出力ボリュームの「深さ」とは何ですか?",
+      "options": [
+        {
+          "option": "画素数"
+        },
+        {
+          "option": "画像の幅"
+        },
+        {
+          "option": "使用するフィルターの数",
+          "is_answer": true
+        },
+        {
+          "option": "画像の高さ"
+        }
+      ]
+    },
+    {
+      "question": "Max Pooling を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "計算量を削減し、過学習を防止します",
+          "is_answer": true
+        },
+        {
+          "option": "モデルの速度が遅くなります"
+        },
+        {
+          "option": "画像の解像度を上げます"
+        },
+        {
+          "option": "機能の数を増やす"
+        }
+      ]
+    },
+    {
+      "question": "通常、CNN への入力は何ですか?",
+      "options": [
+        {
+          "option": "整数のリスト"
+        },
+        {
+          "option": "テキスト文字列"
+        },
+        {
+          "option": "多次元配列 (テンソル)",
+          "is_answer": true
+        },
+        {
+          "option": "単一のスカラー値"
+        }
+      ]
+    },
+    {
+      "question": "カーネル サイズが入力サイズより大きい場合はどうなりますか?",
+      "options": [
+        {
+          "option": "モデルがより正確になります"
+        },
+        {
+          "option": "操作を実行できません",
+          "is_answer": true
+        },
+        {
+          "option": "画像は自動的にサイズ変更されます"
+        },
+        {
+          "option": "出力サイズは変わりません"
+        }
+      ]
+    },
+    {
+      "question": "CNN のどのコンポーネントが非線形性の原因となっていますか?",
+      "options": [
+        {
+          "option": "入力層"
+        },
+        {
+          "option": "アクティベーション機能",
+          "is_answer": true
+        },
+        {
+          "option": "畳み込み層"
+        },
+        {
+          "option": "プーリング層"
+        }
+      ]
+    },
+    {
+      "question": "CNN を使用した画像認識の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "画像の色を変更するには"
+        },
+        {
+          "option": "画像のファイルサイズを大きくするには"
+        },
+        {
+          "option": "画像を削除するには"
+        },
+        {
+          "option": "画像内のオブジェクトまたはパターンを識別するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NLP におけるトークン化の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "テキストを単語やサブワードなどの小さな単位に分割する",
+          "is_answer": true
+        },
+        {
+          "option": "コーパスからストップワードを削除する"
+        },
+        {
+          "option": "単語を数値ベクトルに変換する"
+        },
+        {
+          "option": "単語をその原形に還元する"
+        }
+      ]
+    },
+    {
+      "question": "ストップワードの一般的な例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "の",
+          "is_answer": true
+        },
+        {
+          "option": "リンゴ"
+        },
+        {
+          "option": "コンピュータ"
+        },
+        {
+          "option": "走っている"
+        }
+      ]
+    },
+    {
+      "question": "ステミングと見出し語化の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "見出語化は高速ですが、精度は低くなります"
+        },
+        {
+          "option": "見出し語化では語彙と形態素解析が使用され、ステミングではヒューリスティック ルールが使用されます。",
+          "is_answer": true
+        },
+        {
+          "option": "ステミングは常に有効な辞書単語を生成します"
+        },
+        {
+          "option": "ステミングは常に見出し語化よりも正確です"
+        }
+      ]
+    },
+    {
+      "question": "Bag of Words (BoW) モデルは何を表していますか?",
+      "options": [
+        {
+          "option": "順序を無視した文書内の単語の頻度カウント",
+          "is_answer": true
+        },
+        {
+          "option": "文章の文法構造"
+        },
+        {
+          "option": "単語間の意味上の関係"
+        },
+        {
+          "option": "文書内の単語の順序"
+        }
+      ]
+    },
+    {
+      "question": "TF-IDF とは何の略ですか?",
+      "options": [
+        {
+          "option": "テキストの頻度 - 内部ドキュメント形式"
+        },
+        {
+          "option": "用語頻度 - 逆文書頻度",
+          "is_answer": true
+        },
+        {
+          "option": "用語の形式 - 索引文書の頻度"
+        },
+        {
+          "option": "総周波数逆データ フロー"
+        }
+      ]
+    },
+    {
+      "question": "ワンホット エンコーディングよりも単語埋め込みが好まれるのはなぜですか?",
+      "options": [
+        {
+          "option": "計算が簡単です"
+        },
+        {
+          "option": "意味論的な意味を捉え、次元を削減します。",
+          "is_answer": true
+        },
+        {
+          "option": "単語をバイナリベクトルとして表現します"
+        },
+        {
+          "option": "トレーニングは必要ありません"
+        }
+      ]
+    },
+    {
+      "question": "単語埋め込みの生成にはどのアルゴリズムが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "Word2Vec",
+          "is_answer": true
+        },
+        {
+          "option": "デシジョンツリー"
+        },
+        {
+          "option": "線形回帰"
+        },
+        {
+          "option": "K 平均法"
+        }
+      ]
+    },
+    {
+      "question": "ストップワードを削除する目的は何ですか?",
+      "options": [
+        {
+          "option": "テキストの文法の正確性を向上させるため"
+        },
+        {
+          "option": "データセットのサイズを増やすには"
+        },
+        {
+          "option": "テキストの言語を変更するには"
+        },
+        {
+          "option": "ノイズを減らし、意味のある言葉に集中するため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "TF-IDF では、高い IDF スコアは何を示していますか?",
+      "options": [
+        {
+          "option": "この単語は文書内で非常に一般的です"
+        },
+        {
+          "option": "その言葉はストップワードです"
+        },
+        {
+          "option": "この単語はコーパス全体でまれです",
+          "is_answer": true
+        },
+        {
+          "option": "その言葉に意味はない"
+        }
+      ]
+    },
+    {
+      "question": "見出し語化ツールは次のうちどれですか?",
+      "options": [
+        {
+          "option": "スノーボールステマー"
+        },
+        {
+          "option": "ワードネット",
+          "is_answer": true
+        },
+        {
+          "option": "NLTK ポーターステマー"
+        },
+        {
+          "option": "正規表現"
+        }
+      ]
+    },
+    {
+      "question": "Bag of Words モデルの主な制限は何ですか?",
+      "options": [
+        {
+          "option": "必要なメモリが多すぎる"
+        },
+        {
+          "option": "文脈や単語の順序を無視する",
+          "is_answer": true
+        },
+        {
+          "option": "大規模なデータセットを処理できない"
+        },
+        {
+          "option": "リアルタイム処理するには遅すぎる"
+        }
+      ]
+    },
+    {
+      "question": "辞書を使用して単語をその基本形に戻す手法はどれですか?",
+      "options": [
+        {
+          "option": "見出し語化",
+          "is_answer": true
+        },
+        {
+          "option": "ステミング"
+        },
+        {
+          "option": "ベクトル化"
+        },
+        {
+          "option": "トークン化"
+        }
+      ]
+    },
+    {
+      "question": "NLP では単語ベクトルは何を表しますか?",
+      "options": [
+        {
+          "option": "単語の文法タグ"
+        },
+        {
+          "option": "辞書内の単語の位置"
+        },
+        {
+          "option": "単語の意味を数値で表現したもの",
+          "is_answer": true
+        },
+        {
+          "option": "文中の単語の頻度"
+        }
+      ]
+    },
+    {
+      "question": "ステミング アルゴリズムは次のうちどれですか?",
+      "options": [
+        {
+          "option": "グローブ"
+        },
+        {
+          "option": "ファストテキスト"
+        },
+        {
+          "option": "Word2Vec"
+        },
+        {
+          "option": "ポーター・ステマー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NLP におけるコーパスとは何ですか?",
+      "options": [
+        {
+          "option": "機械学習モデルの一種"
+        },
+        {
+          "option": "ストップワードのリスト"
+        },
+        {
+          "option": "テキストドキュメントの大規模なコレクション",
+          "is_answer": true
+        },
+        {
+          "option": "一言"
+        }
+      ]
+    },
+    {
+      "question": "トークナイザーの出力は何ですか?",
+      "options": [
+        {
+          "option": "本文の要約"
+        },
+        {
+          "option": "トークンのリスト",
+          "is_answer": true
+        },
+        {
+          "option": "単一のベクトル"
+        },
+        {
+          "option": "文法ツリー"
+        }
+      ]
+    },
+    {
+      "question": "TF-IDF を使用する利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "ほとんど情報を含まない一般的な単語を罰します",
+          "is_answer": true
+        },
+        {
+          "option": "密なベクトルを作成します"
+        },
+        {
+          "option": "計算的には安いです"
+        },
+        {
+          "option": "語順を完璧に捉えています"
+        }
+      ]
+    },
+    {
+      "question": "単語埋め込みの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "単語を実数のベクトルにマッピングするには",
+          "is_answer": true
+        },
+        {
+          "option": "句読点を削除するには"
+        },
+        {
+          "option": "単語数を数えるには"
+        },
+        {
+          "option": "テキストを別の言語に翻訳するには"
+        }
+      ]
+    },
+    {
+      "question": "正規化手法の例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "TF-IDF"
+        },
+        {
+          "option": "トークン化"
+        },
+        {
+          "option": "言葉の袋"
+        },
+        {
+          "option": "ステミング",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "単語埋め込みにおける「次元性」とは何を指しますか?",
+      "options": [
+        {
+          "option": "ストップワードの数"
+        },
+        {
+          "option": "テキストの長さ"
+        },
+        {
+          "option": "書類の数"
+        },
+        {
+          "option": "ベクトル空間のサイズ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "強化学習において、意思決定を行い、環境と対話するエンティティは何ですか?",
+      "options": [
+        {
+          "option": "エージェント",
+          "is_answer": true
+        },
+        {
+          "option": "州"
+        },
+        {
+          "option": "報酬"
+        },
+        {
+          "option": "ポリシー"
+        }
+      ]
+    },
+    {
+      "question": "RL のどのコンポーネントが、エージェントが次のアクションを決定するために使用する戦略を定義しますか?",
+      "options": [
+        {
+          "option": "ご褒美機能"
+        },
+        {
+          "option": "ポリシー",
+          "is_answer": true
+        },
+        {
+          "option": "状態空間"
+        },
+        {
+          "option": "環境"
+        }
+      ]
+    },
+    {
+      "question": "RL エージェントの主な目標は何ですか?",
+      "options": [
+        {
+          "option": "累積報酬を最大化する",
+          "is_answer": true
+        },
+        {
+          "option": "環境との相互作用を避ける"
+        },
+        {
+          "option": "アクションをランダム化する"
+        },
+        {
+          "option": "状態空間を最小化する"
+        }
+      ]
+    },
+    {
+      "question": "Q ラーニングでは、Q 値は何を表しますか?",
+      "options": [
+        {
+          "option": "現在の状態の確率"
+        },
+        {
+          "option": "アクションの総数"
+        },
+        {
+          "option": "ある状態でのアクションに対して期待される将来の報酬",
+          "is_answer": true
+        },
+        {
+          "option": "エージェントのスピード"
+        }
+      ]
+    },
+    {
+      "question": "強化学習モデルにおける AI バイアスの一般的な原因は何ですか?",
+      "options": [
+        {
+          "option": "偏ったトレーニング データまたは報酬関数",
+          "is_answer": true
+        },
+        {
+          "option": "高いCPU速度"
+        },
+        {
+          "option": "スレッドが多すぎます"
+        },
+        {
+          "option": "大容量メモリ"
+        }
+      ]
+    },
+    {
+      "question": "エージェントが陥る可能性のあるすべての状況を表す用語はどれですか?",
+      "options": [
+        {
+          "option": "アクションスペース"
+        },
+        {
+          "option": "政策空間"
+        },
+        {
+          "option": "状態空間",
+          "is_answer": true
+        },
+        {
+          "option": "ご褒美スペース"
+        }
+      ]
+    },
+    {
+      "question": "RL における「探索 vs 搾取」のジレンマとは何ですか?",
+      "options": [
+        {
+          "option": "新しいアクションを試すか、既知の最適なアクションを使用するかを選択します",
+          "is_answer": true
+        },
+        {
+          "option": "CPU と GPU の選択"
+        },
+        {
+          "option": "データかメモリかの選択"
+        },
+        {
+          "option": "倫理かパフォーマンスかの選択"
+        }
+      ]
+    },
+    {
+      "question": "RL でモデルの公平性をどのように改善できるでしょうか?",
+      "options": [
+        {
+          "option": "状態空間を無視することで"
+        },
+        {
+          "option": "トレーニング時間を短縮することで"
+        },
+        {
+          "option": "CPUコア数を増やすことで"
+        },
+        {
+          "option": "差別的な結果に対する報酬関数を監査することによって",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "強化学習における「報酬」とは何ですか?",
+      "options": [
+        {
+          "option": "アルゴリズムの実行速度"
+        },
+        {
+          "option": "入力データ形式"
+        },
+        {
+          "option": "アクションの成功を示すフィードバック信号",
+          "is_answer": true
+        },
+        {
+          "option": "エージェントのメモリストレージ"
+        }
+      ]
+    },
+    {
+      "question": "モデルフリー RL アルゴリズムは次のうちどれですか?",
+      "options": [
+        {
+          "option": "動的プログラミング"
+        },
+        {
+          "option": "モデルベースの計画"
+        },
+        {
+          "option": "Qラーニング",
+          "is_answer": true
+        },
+        {
+          "option": "完璧な環境シミュレーション"
+        }
+      ]
+    },
+    {
+      "question": "RL における「環境」の役割は何ですか?",
+      "options": [
+        {
+          "option": "倫理方針を定義します"
+        },
+        {
+          "option": "CPU使用率を計算します"
+        },
+        {
+          "option": "エージェントのアクションに基づいて状態と報酬を提供します",
+          "is_answer": true
+        },
+        {
+          "option": "エージェントのコードを保存します"
+        }
+      ]
+    },
+    {
+      "question": "AI システムにおいて透明性が重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "RAMの使用量を増やすには"
+        },
+        {
+          "option": "状態の数を減らすには"
+        },
+        {
+          "option": "説明責任と倫理的な意思決定を確保するため",
+          "is_answer": true
+        },
+        {
+          "option": "アルゴリズムをより高速に実行するには"
+        }
+      ]
+    },
+    {
+      "question": "RL における「ポリシー」とは何ですか?",
+      "options": [
+        {
+          "option": "記憶装置の一種"
+        },
+        {
+          "option": "状態からアクションへのマッピング",
+          "is_answer": true
+        },
+        {
+          "option": "データクリーニングツール"
+        },
+        {
+          "option": "ハードウェアコンポーネント"
+        }
+      ]
+    },
+    {
+      "question": "RL エージェントが偏った過去のデータから学習する場合、どのような倫理的懸念が生じますか?",
+      "options": [
+        {
+          "option": "CPU 遅延の増加"
+        },
+        {
+          "option": "メモリオーバーフロー"
+        },
+        {
+          "option": "社会的不平等の永続",
+          "is_answer": true
+        },
+        {
+          "option": "アルゴリズム構文エラー"
+        }
+      ]
+    },
+    {
+      "question": "RL の「割引率」(ガンマ) は何を決定しますか?",
+      "options": [
+        {
+          "option": "エージェントの数"
+        },
+        {
+          "option": "当面の報酬と将来の報酬の重要性",
+          "is_answer": true
+        },
+        {
+          "option": "トレーニングデータのサイズ"
+        },
+        {
+          "option": "CPUの速度"
+        }
+      ]
+    },
+    {
+      "question": "強化学習における「エピソード」とは何ですか?",
+      "options": [
+        {
+          "option": "記憶の単位"
+        },
+        {
+          "option": "単一の CPU サイクル"
+        },
+        {
+          "option": "開始状態から終了状態までの一連の状態とアクション",
+          "is_answer": true
+        },
+        {
+          "option": "偏見の一種"
+        }
+      ]
+    },
+    {
+      "question": "RL モデルのバイアスを減らすのに役立つテクニックはどれですか?",
+      "options": [
+        {
+          "option": "CPUのクロック速度を上げる"
+        },
+        {
+          "option": "公平性を意識した報酬形成",
+          "is_answer": true
+        },
+        {
+          "option": "環境を無視する"
+        },
+        {
+          "option": "ランダムノイズをさらに追加する"
+        }
+      ]
+    },
+    {
+      "question": "RL の「状態」とは何ですか?",
+      "options": [
+        {
+          "option": "エージェントの現在の状況の表現",
+          "is_answer": true
+        },
+        {
+          "option": "使用されるRAMの量"
+        },
+        {
+          "option": "アルゴリズムの速度"
+        },
+        {
+          "option": "考えられるすべての報酬のリスト"
+        }
+      ]
+    },
+    {
+      "question": "「報酬ハッキング」が倫理的および技術的問題とみなされるのはなぜですか?",
+      "options": [
+        {
+          "option": "CPUメモリの使用量が多すぎる"
+        },
+        {
+          "option": "コードが複雑になりすぎます"
+        },
+        {
+          "option": "エージェントは、目標を達成せずに報酬を得る抜け穴を見つけます",
+          "is_answer": true
+        },
+        {
+          "option": "エージェントの学習を妨げます"
+        }
+      ]
+    },
+    {
+      "question": "RL アルゴリズムの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "環境を削除するには"
+        },
+        {
+          "option": "試行錯誤しながら最適な方針を学ぶ",
+          "is_answer": true
+        },
+        {
+          "option": "データをROMに保存するには"
+        },
+        {
+          "option": "CPUの温度を上げるには"
+        }
+      ]
+    }
+  ]
+}

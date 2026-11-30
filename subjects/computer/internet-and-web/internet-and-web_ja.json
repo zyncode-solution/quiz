@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "ホスト名を IPv4 アドレスにマップするためにどの DNS レコード タイプが使用されますか?",
+      "options": [
+        {
+          "option": "CNAME"
+        },
+        {
+          "option": "ああああ"
+        },
+        {
+          "option": "MX"
+        },
+        {
+          "option": "あ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ホスト名を IPv6 アドレスにマップするためにどの DNS レコード タイプが使用されますか?",
+      "options": [
+        {
+          "option": "TXT"
+        },
+        {
+          "option": "NS"
+        },
+        {
+          "option": "ああああ",
+          "is_answer": true
+        },
+        {
+          "option": "あ"
+        }
+      ]
+    },
+    {
+      "question": "CNAME レコードの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "メールサーバーを定義するには"
+        },
+        {
+          "option": "任意のテキストデータを保存するには"
+        },
+        {
+          "option": "権限のあるサーバーを指定するには"
+        },
+        {
+          "option": "ドメイン名のエイリアスを作成するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ドメインの電子メールの受信を担当するメール サーバーを指定するには、どのレコード タイプが使用されますか?",
+      "options": [
+        {
+          "option": "あ"
+        },
+        {
+          "option": "CNAME"
+        },
+        {
+          "option": "MX",
+          "is_answer": true
+        },
+        {
+          "option": "NS"
+        }
+      ]
+    },
+    {
+      "question": "DNS レコードの TTL (Time to Live) 値は何を示していますか?",
+      "options": [
+        {
+          "option": "サーバーの更新にかかる時間"
+        },
+        {
+          "option": "許可されるリクエストの最大数"
+        },
+        {
+          "option": "ドメイン登録の有効期限"
+        },
+        {
+          "option": "リゾルバーによってレコードがキャッシュされる期間",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DNS 階層の最上位にあるサーバーはどれですか?",
+      "options": [
+        {
+          "option": "TLDサーバー"
+        },
+        {
+          "option": "再帰的リゾルバー"
+        },
+        {
+          "option": "権威サーバー"
+        },
+        {
+          "option": "ルートサーバー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NS レコードの目的は何ですか?",
+      "options": [
+        {
+          "option": "セキュリティ情報を提供するため"
+        },
+        {
+          "option": "IP アドレスをドメインにマッピングするには"
+        },
+        {
+          "option": "DNS ゾーンを権威ネームサーバーに委任するには",
+          "is_answer": true
+        },
+        {
+          "option": "連絡先情報を保存するため"
+        }
+      ]
+    },
+    {
+      "question": "トップレベル ドメイン (TLD) は次のうちどれですか?",
+      "options": [
+        {
+          "option": "google.com"
+        },
+        {
+          "option": "dns.org"
+        },
+        {
+          "option": ".com",
+          "is_answer": true
+        },
+        {
+          "option": "www"
+        }
+      ]
+    },
+    {
+      "question": "権威DNSサーバーの役割は何ですか?",
+      "options": [
+        {
+          "option": "ドメインの実際の DNS レコードを保持します。",
+          "is_answer": true
+        },
+        {
+          "option": "ルートゾーンを管理します"
+        },
+        {
+          "option": "クライアントの DNS クエリをキャッシュします"
+        },
+        {
+          "option": "IPアドレスをホスト名に変換します"
+        }
+      ]
+    },
+    {
+      "question": "SPF または DKIM によく使用される、任意のテキスト データに使用されるレコード タイプはどれですか?",
+      "options": [
+        {
+          "option": "あ"
+        },
+        {
+          "option": "MX"
+        },
+        {
+          "option": "TXT",
+          "is_answer": true
+        },
+        {
+          "option": "CNAME"
+        }
+      ]
+    },
+    {
+      "question": "DNS リゾルバーがキャッシュ内で答えを見つけられない場合はどうなりますか?",
+      "options": [
+        {
+          "option": "既存のレコードをすべて削除します"
+        },
+        {
+          "option": "すぐにエラーを返します"
+        },
+        {
+          "option": "ネットワークインターフェースを再起動します"
+        },
+        {
+          "option": "ルートサーバーに問い合わせます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DNS のルート ゾーンを管理しているのはどの組織ですか?",
+      "options": [
+        {
+          "option": "ISO"
+        },
+        {
+          "option": "IEEE"
+        },
+        {
+          "option": "W3C"
+        },
+        {
+          "option": "IANA/ICANN",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DNS システムの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "Web サイトのファイルをホストするには"
+        },
+        {
+          "option": "インターネットトラフィックを暗号化するには"
+        },
+        {
+          "option": "ドメイン名を IP アドレスに解決するには",
+          "is_answer": true
+        },
+        {
+          "option": "電子メールのルーティングを管理するには"
+        }
+      ]
+    },
+    {
+      "question": "有効な TLD は次のうちどれですか?",
+      "options": [
+        {
+          "option": ".dns"
+        },
+        {
+          "option": ".root"
+        },
+        {
+          "option": ".www"
+        },
+        {
+          "option": ".org",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DNS ラベルの最大長はどれくらいですか?",
+      "options": [
+        {
+          "option": "63文字",
+          "is_answer": true
+        },
+        {
+          "option": "255文字"
+        },
+        {
+          "option": "32文字"
+        },
+        {
+          "option": "128文字"
+        }
+      ]
+    },
+    {
+      "question": "DNS はクエリに主にどのプロトコルを使用しますか?",
+      "options": [
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "UDP",
+          "is_answer": true
+        },
+        {
+          "option": "ICMP"
+        },
+        {
+          "option": "TCP"
+        }
+      ]
+    },
+    {
+      "question": "DNSゾーンとは何ですか?",
+      "options": [
+        {
+          "option": "サーバーの物理的な場所"
+        },
+        {
+          "option": "IP アドレスのコレクション"
+        },
+        {
+          "option": "ファイアウォールの一種"
+        },
+        {
+          "option": "特定の組織によって管理される DNS 名前空間の一部",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "再帰的 DNS リゾルバーは何をしますか?",
+      "options": [
+        {
+          "option": "ローカル キャッシュからのみ応答します"
+        },
+        {
+          "option": "悪意のあるドメインをブロックします"
+        },
+        {
+          "option": "クライアントに代わって完全な検索プロセスを実行します。",
+          "is_answer": true
+        },
+        {
+          "option": "ルートサーバーとして機能します"
+        }
+      ]
+    },
+    {
+      "question": "エイリアスの正規名を提供するためにどのレコード タイプが使用されますか?",
+      "options": [
+        {
+          "option": "NS"
+        },
+        {
+          "option": "MX"
+        },
+        {
+          "option": "あ"
+        },
+        {
+          "option": "CNAME",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DNS の「A」レコードの目的は何ですか?",
+      "options": [
+        {
+          "option": "ドメイン名を IPv4 アドレスにマップするには",
+          "is_answer": true
+        },
+        {
+          "option": "ドメイン名を IPv6 アドレスにマップするには"
+        },
+        {
+          "option": "メールサーバーを定義するには"
+        },
+        {
+          "option": "テキストによる説明を提供するには"
+        }
+      ]
+    },
+    {
+      "question": "インターネットと World Wide Web の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "インターネットはインフラストラクチャであり、WWW はその上のサービスです。",
+          "is_answer": true
+        },
+        {
+          "option": "WWW はハードウェアであり、インターネットはソフトウェアです。"
+        },
+        {
+          "option": "インターネットは電子メールのみに使用されますが、WWW は閲覧に使用されます。"
+        },
+        {
+          "option": "それらは同じものです。"
+        }
+      ]
+    },
+    {
+      "question": "クライアントサーバーモデルでは、クライアントの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "サーバーにリソースまたはサービスを要求するため。",
+          "is_answer": true
+        },
+        {
+          "option": "データ パケットのルーターとして機能します。"
+        },
+        {
+          "option": "サーバーのハードウェアを管理するため。"
+        },
+        {
+          "option": "ネットワークのすべてのデータを保存します。"
+        }
+      ]
+    },
+    {
+      "question": "URL のどのコンポーネントが使用される通信プロトコルを指定しますか?",
+      "options": [
+        {
+          "option": "ドメイン"
+        },
+        {
+          "option": "クエリ文字列"
+        },
+        {
+          "option": "パス"
+        },
+        {
+          "option": "スキーム",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "URL の「サブドメイン」部分は通常何を表しますか?",
+      "options": [
+        {
+          "option": "サーバー上のファイル パス。"
+        },
+        {
+          "option": "データベースの検索パラメータ。"
+        },
+        {
+          "option": "メイン ドメインの特定のセクションまたはサービス。",
+          "is_answer": true
+        },
+        {
+          "option": "使用されているプロトコル。"
+        }
+      ]
+    },
+    {
+      "question": "URL の「クエリ」コンポーネントの目的は何ですか?",
+      "options": [
+        {
+          "option": "サーバーのIPアドレスを指定します。"
+        },
+        {
+          "option": "処理のためにデータをサーバーに渡すため。",
+          "is_answer": true
+        },
+        {
+          "option": "プロトコルを識別するため。"
+        },
+        {
+          "option": "ファイル拡張子を定義します。"
+        }
+      ]
+    },
+    {
+      "question": "URI の完全な形式は何ですか?",
+      "options": [
+        {
+          "option": "ユニバーサル リソース インターネット"
+        },
+        {
+          "option": "ユニバーサル検索インデックス"
+        },
+        {
+          "option": "統一リソース識別子",
+          "is_answer": true
+        },
+        {
+          "option": "均一なリソースの統合"
+        }
+      ]
+    },
+    {
+      "question": "URL「https://www.example.com/index.html」のどの部分がドメインですか?",
+      "options": [
+        {
+          "option": "/index.html"
+        },
+        {
+          "option": "www"
+        },
+        {
+          "option": "https"
+        },
+        {
+          "option": "例.com",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Web サーバーの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "ユーザーにインターネット接続を提供するため。"
+        },
+        {
+          "option": "クライアントのローカル メモリを管理するため。"
+        },
+        {
+          "option": "Web ページを保存、処理し、クライアントに配信するため。",
+          "is_answer": true
+        },
+        {
+          "option": "ネットワークのファイアウォールとして機能します。"
+        }
+      ]
+    },
+    {
+      "question": "URL 内のクエリ文字列の開始に通常使用される記号はどれですか?",
+      "options": [
+        {
+          "option": ":"
+        },
+        {
+          "option": ""
+        },
+        {
+          "option": "#\n\n ?",
+          "is_answer": true
+        },
+        {
+          "option": "/"
+        }
+      ]
+    },
+    {
+      "question": "URL の「パス」の役割は何ですか?",
+      "options": [
+        {
+          "option": "サーバー上のリソースの場所を指定します。",
+          "is_answer": true
+        },
+        {
+          "option": "プロトコルを定義します。"
+        },
+        {
+          "option": "ユーザーのブラウザを識別するため。"
+        },
+        {
+          "option": "ユーザーのセッション データを保存するため。"
+        }
+      ]
+    },
+    {
+      "question": "URL 内の有効なプロトコルは次のうちどれですか?",
+      "options": [
+        {
+          "option": "コム"
+        },
+        {
+          "option": "https",
+          "is_answer": true
+        },
+        {
+          "option": "html"
+        },
+        {
+          "option": "www"
+        }
+      ]
+    },
+    {
+      "question": "URL と URI の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "URL は、リソースの場所を指定する URI の一種です。",
+          "is_answer": true
+        },
+        {
+          "option": "URL はファイルのみに使用されますが、URI は Web サイトに使用されます。"
+        },
+        {
+          "option": "それらは全く無関係です。"
+        },
+        {
+          "option": "URI は URL の一種です。"
+        }
+      ]
+    },
+    {
+      "question": "クライアント/サーバー アーキテクチャにおける「要求/応答」サイクルとは何ですか?",
+      "options": [
+        {
+          "option": "クライアントがデータを要求し、サーバーがそれを提供するプロセス。",
+          "is_answer": true
+        },
+        {
+          "option": "サーバーのOSをアップデートするプロセス。"
+        },
+        {
+          "option": "2 台のサーバーを接続する方法。"
+        },
+        {
+          "option": "データパケットを暗号化するプロセス。"
+        }
+      ]
+    },
+    {
+      "question": "URL の「www」はどの部分ですか?",
+      "options": [
+        {
+          "option": "プロトコル"
+        },
+        {
+          "option": "パス"
+        },
+        {
+          "option": "サブドメイン",
+          "is_answer": true
+        },
+        {
+          "option": "ドメイン"
+        }
+      ]
+    },
+    {
+      "question": "ドメイン名の目的は何ですか?",
+      "options": [
+        {
+          "option": "データ送信を暗号化するため。"
+        },
+        {
+          "option": "インターネット接続を高速化するため。"
+        },
+        {
+          "option": "人間が判読できる IP アドレスを提供するため。",
+          "is_answer": true
+        },
+        {
+          "option": "ウェブサイトのソースコードを保存するため。"
+        }
+      ]
+    },
+    {
+      "question": "一般的な Web サーバー ソフトウェアは次のうちどれですか?",
+      "options": [
+        {
+          "option": "クロム"
+        },
+        {
+          "option": "Firefox"
+        },
+        {
+          "option": "サファリ"
+        },
+        {
+          "option": "アパッチ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「https」の「s」は何を表していますか?",
+      "options": [
+        {
+          "option": "単純"
+        },
+        {
+          "option": "安全",
+          "is_answer": true
+        },
+        {
+          "option": "標準"
+        },
+        {
+          "option": "システム"
+        }
+      ]
+    },
+    {
+      "question": "クライアント側アプリケーションは次のうちどれですか?",
+      "options": [
+        {
+          "option": "ウェブブラウザ",
+          "is_answer": true
+        },
+        {
+          "option": "ファイルサーバー"
+        },
+        {
+          "option": "データベースサーバー"
+        },
+        {
+          "option": "メールサーバー"
+        }
+      ]
+    },
+    {
+      "question": "DNSサーバーの機能は何ですか?",
+      "options": [
+        {
+          "option": "Web サイトのファイルをホストするため。"
+        },
+        {
+          "option": "ドメイン名を IP アドレスに変換します。",
+          "is_answer": true
+        },
+        {
+          "option": "ハッカーからネットワークを保護するため。"
+        },
+        {
+          "option": "インターネットアクセスを提供するため。"
+        }
+      ]
+    },
+    {
+      "question": "URL において、プロトコルとアドレスの残りの部分を区別するものは何ですか?",
+      "options": [
+        {
+          "option": ""
+        },
+        {
+          "option": "#\n\n /"
+        },
+        {
+          "option": "。"
+        },
+        {
+          "option": "://",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サーバーからデータを取得するために主に使用される HTTP メソッドはどれですか?",
+      "options": [
+        {
+          "option": "削除"
+        },
+        {
+          "option": "投稿"
+        },
+        {
+          "option": "ゲット",
+          "is_answer": true
+        },
+        {
+          "option": "置く"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/1.1 における永続的接続の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "パケットサイズが小さくなる"
+        },
+        {
+          "option": "セキュリティの強化"
+        },
+        {
+          "option": "TCP 接続を再利用することで遅延を削減",
+          "is_answer": true
+        },
+        {
+          "option": "自動データ圧縮"
+        }
+      ]
+    },
+    {
+      "question": "処理対象のデータを指定されたリソースに送信するには、どの HTTP メソッドが使用されますか?",
+      "options": [
+        {
+          "option": "オプション"
+        },
+        {
+          "option": "ゲット"
+        },
+        {
+          "option": "頭"
+        },
+        {
+          "option": "投稿",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ターゲット リソースの現在の表現をリクエスト ペイロードに置き換えるには、どの HTTP メソッドが使用されますか?",
+      "options": [
+        {
+          "option": "ゲット"
+        },
+        {
+          "option": "置く",
+          "is_answer": true
+        },
+        {
+          "option": "パッチ"
+        },
+        {
+          "option": "投稿"
+        }
+      ]
+    },
+    {
+      "question": "GET メソッドが使用された場合に返されるヘッダーを要求するには、どの HTTP メソッドが使用されますか?",
+      "options": [
+        {
+          "option": "ゲット"
+        },
+        {
+          "option": "頭",
+          "is_answer": true
+        },
+        {
+          "option": "トレース"
+        },
+        {
+          "option": "オプション"
+        }
+      ]
+    },
+    {
+      "question": "ターゲット リソースの通信オプションを記述するためにどの HTTP メソッドが使用されますか?",
+      "options": [
+        {
+          "option": "ゲット"
+        },
+        {
+          "option": "オプション",
+          "is_answer": true
+        },
+        {
+          "option": "投稿"
+        },
+        {
+          "option": "頭"
+        }
+      ]
+    },
+    {
+      "question": "PUT と PATCH の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "違いはありません"
+        },
+        {
+          "option": "PUTは作成、PATCHは削除"
+        },
+        {
+          "option": "PUT は冪等ですが、PATCH は冪等ではありません"
+        },
+        {
+          "option": "PUT はリソース全体を置き換え、PATCH は部分的な変更を適用します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "指定されたリソースを削除するにはどの HTTP メソッドが使用されますか?",
+      "options": [
+        {
+          "option": "置く"
+        },
+        {
+          "option": "投稿"
+        },
+        {
+          "option": "削除",
+          "is_answer": true
+        },
+        {
+          "option": "ゲット"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/1.0 では、各要求/応答サイクルの後に接続はどうなったのでしょうか?",
+      "options": [
+        {
+          "option": "接続がアップグレードされました"
+        },
+        {
+          "option": "接続が閉じられました",
+          "is_answer": true
+        },
+        {
+          "option": "接続は開いたままでした"
+        },
+        {
+          "option": "接続が一時停止されました"
+        }
+      ]
+    },
+    {
+      "question": "リソースが正常に作成されたことを示す HTTP ステータス コードはどれですか?",
+      "options": [
+        {
+          "option": "200 OK"
+        },
+        {
+          "option": "204 コンテンツがありません"
+        },
+        {
+          "option": "404 見つかりません"
+        },
+        {
+          "option": "201 件が作成されました",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTP メソッドのコンテキストにおける「冪等」プロパティは何を意味しますか?",
+      "options": [
+        {
+          "option": "リクエストは常に成功します"
+        },
+        {
+          "option": "リクエストは暗号化する必要があります"
+        },
+        {
+          "option": "リクエストは認証される必要があります"
+        },
+        {
+          "option": "複数の同一のリクエストは単一のリクエストと同じ効果があります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "べき等とみなされない HTTP メソッドはどれですか?",
+      "options": [
+        {
+          "option": "ゲット"
+        },
+        {
+          "option": "削除"
+        },
+        {
+          "option": "置く"
+        },
+        {
+          "option": "投稿",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTP通信のデフォルトのポートは何ですか?",
+      "options": [
+        {
+          "option": "80",
+          "is_answer": true
+        },
+        {
+          "option": "21"
+        },
+        {
+          "option": "8080"
+        },
+        {
+          "option": "443"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/1.1 で永続的な接続を有効にするために使用されるヘッダーはどれですか?",
+      "options": [
+        {
+          "option": "接続: キープアライブ",
+          "is_answer": true
+        },
+        {
+          "option": "キープアライブ: true"
+        },
+        {
+          "option": "永続的: はい"
+        },
+        {
+          "option": "接続: 永続的"
+        }
+      ]
+    },
+    {
+      "question": "リソースに部分的な変更を適用するために使用される HTTP メソッドはどれですか?",
+      "options": [
+        {
+          "option": "ゲット"
+        },
+        {
+          "option": "パッチ",
+          "is_answer": true
+        },
+        {
+          "option": "投稿"
+        },
+        {
+          "option": "置く"
+        }
+      ]
+    },
+    {
+      "question": "「OPTIONS」メソッドの目的は何ですか?",
+      "options": [
+        {
+          "option": "サポートされているメソッドについてサーバーに問い合わせるには",
+          "is_answer": true
+        },
+        {
+          "option": "リソースを取得するには"
+        },
+        {
+          "option": "リソースを削除するには"
+        },
+        {
+          "option": "リソースを更新するには"
+        }
+      ]
+    },
+    {
+      "question": "リクエストが成功したことを示す HTTP ステータス コードはどれですか?",
+      "options": [
+        {
+          "option": "200 OK",
+          "is_answer": true
+        },
+        {
+          "option": "400 不正なリクエスト"
+        },
+        {
+          "option": "500 内部サーバーエラー"
+        },
+        {
+          "option": "301 永久に移動しました"
+        }
+      ]
+    },
+    {
+      "question": "HTTP リクエストの「Host」ヘッダーは何を指定しますか?",
+      "options": [
+        {
+          "option": "クライアントのIPアドレス"
+        },
+        {
+          "option": "ブラウザのバージョン"
+        },
+        {
+          "option": "オペレーティングシステム"
+        },
+        {
+          "option": "サーバーのドメイン名",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サーバーの状態を変更しないため、「安全」とみなされる HTTP メソッドはどれですか?",
+      "options": [
+        {
+          "option": "置く"
+        },
+        {
+          "option": "削除"
+        },
+        {
+          "option": "投稿"
+        },
+        {
+          "option": "ゲット",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「User-Agent」ヘッダーの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "コンテンツタイプを定義するには"
+        },
+        {
+          "option": "クライアント ソフトウェアを識別するには",
+          "is_answer": true
+        },
+        {
+          "option": "キャッシュポリシーを設定するには"
+        },
+        {
+          "option": "言語を指定するには"
+        }
+      ]
+    },
+    {
+      "question": "ISP のどの層が、中継料金を支払わずにグローバル接続を提供しますか?",
+      "options": [
+        {
+          "option": "階層 2"
+        },
+        {
+          "option": "ティア3"
+        },
+        {
+          "option": "階層 4"
+        },
+        {
+          "option": "ティア1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Internet Exchange Point (IXP) の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "Tier 1 ISPとして機能するには"
+        },
+        {
+          "option": "海底ファイバーケーブルの製造"
+        },
+        {
+          "option": "ネットワークがピアリングしてトラフィックを直接交換できるようにするには",
+          "is_answer": true
+        },
+        {
+          "option": "エンドユーザーにインターネットアクセスを提供するため"
+        }
+      ]
+    },
+    {
+      "question": "長距離の国際データ伝送に主に使用されるテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "衛星リンク"
+        },
+        {
+          "option": "マイクロ波リレー"
+        },
+        {
+          "option": "海底光ファイバーケーブル",
+          "is_answer": true
+        },
+        {
+          "option": "銅同軸ケーブル"
+        }
+      ]
+    },
+    {
+      "question": "Tier 3 ISP の特徴は何ですか?",
+      "options": [
+        {
+          "option": "Tier 2 ISP からトランジットを購入してエンドユーザーにサービスを提供します",
+          "is_answer": true
+        },
+        {
+          "option": "彼らは世界的なバックボーンを所有しています"
+        },
+        {
+          "option": "彼らは衛星インターネットのみを提供します"
+        },
+        {
+          "option": "彼らは交通費を支払わない"
+        }
+      ]
+    },
+    {
+      "question": "インターネット アーキテクチャにおける BGP (ボーダー ゲートウェイ プロトコル) の機能は何ですか?",
+      "options": [
+        {
+          "option": "ローカルエリアネットワークトラフィックの管理"
+        },
+        {
+          "option": "自律システム間のデータのルーティング",
+          "is_answer": true
+        },
+        {
+          "option": "データパケットの暗号化"
+        },
+        {
+          "option": "デバイスへの IP アドレスの割り当て"
+        }
+      ]
+    },
+    {
+      "question": "トラフィック交換を容易にするためにさまざまな ISP を接続するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "モデム"
+        },
+        {
+          "option": "ルーター"
+        },
+        {
+          "option": "IXP (インターネット エクスチェンジ ポイント)",
+          "is_answer": true
+        },
+        {
+          "option": "スイッチ"
+        }
+      ]
+    },
+    {
+      "question": "海底ケーブルでのデータ伝送の主な媒体は何ですか?",
+      "options": [
+        {
+          "option": "銅の電気信号"
+        },
+        {
+          "option": "電波"
+        },
+        {
+          "option": "ガラス繊維内の光パルス",
+          "is_answer": true
+        },
+        {
+          "option": "赤外線信号"
+        }
+      ]
+    },
+    {
+      "question": "インターネットにおける自律システム (AS) とは何ですか?",
+      "options": [
+        {
+          "option": "電子メール用のソフトウェア プロトコル"
+        },
+        {
+          "option": "スタンドアロンのコンピュータ"
+        },
+        {
+          "option": "海底ケーブルの一種"
+        },
+        {
+          "option": "単一の管理制御下にある IP ネットワークの集合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "グローバル IP アドレスの割り当てを管理しているのはどの組織ですか?",
+      "options": [
+        {
+          "option": "IANA/ICANN",
+          "is_answer": true
+        },
+        {
+          "option": "W3C"
+        },
+        {
+          "option": "IEEE"
+        },
+        {
+          "option": "ISO"
+        }
+      ]
+    },
+    {
+      "question": "Tier 2 ISP の役割は何ですか?",
+      "options": [
+        {
+          "option": "彼らはインターネット全体を所有しています"
+        },
+        {
+          "option": "彼らは他の Tier 2 とピアリングし、Tier 1 から交通機関を購入します。",
+          "is_answer": true
+        },
+        {
+          "option": "ローカル Wi-Fi のみを提供します"
+        },
+        {
+          "option": "他のネットワークには接続しません"
+        }
+      ]
+    },
+    {
+      "question": "インターネット バックボーンとして衛星よりも海底ケーブルが好まれるのはなぜですか?",
+      "options": [
+        {
+          "option": "宇宙での修理が容易になる"
+        },
+        {
+          "option": "より安く立ち上げられる"
+        },
+        {
+          "option": "信号干渉なし"
+        },
+        {
+          "option": "遅延の短縮と帯域幅の拡大",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "インターネットインフラにおける「ピアリング」とは何ですか?",
+      "options": [
+        {
+          "option": "セキュリティファイアウォールの一種"
+        },
+        {
+          "option": "Webブラウジング用のプロトコル"
+        },
+        {
+          "option": "2 つのネットワーク間の直接相互接続によるトラフィック交換",
+          "is_answer": true
+        },
+        {
+          "option": "データ圧縮の方法"
+        }
+      ]
+    },
+    {
+      "question": "BGP は OSI モデルのどの層で動作しますか?",
+      "options": [
+        {
+          "option": "データリンク層"
+        },
+        {
+          "option": "トランスポート層"
+        },
+        {
+          "option": "アプリケーション層",
+          "is_answer": true
+        },
+        {
+          "option": "物理層"
+        }
+      ]
+    },
+    {
+      "question": "海底ケーブル陸揚げ局の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "インターネット用の電力を生成するには"
+        },
+        {
+          "option": "海底ケーブルを地上ネットワークに接続するには",
+          "is_answer": true
+        },
+        {
+          "option": "衛星地上局として機能する"
+        },
+        {
+          "option": "ユーザーのためにデータを保存するため"
+        }
+      ]
+    },
+    {
+      "question": "ネットワーク アーキテクチャにおける「レイテンシー」という用語は何を指しますか?",
+      "options": [
+        {
+          "option": "CPUの速度"
+        },
+        {
+          "option": "データがソースから宛先まで移動するのにかかる時間",
+          "is_answer": true
+        },
+        {
+          "option": "転送されたデータの総量"
+        },
+        {
+          "option": "接続されているデバイスの数"
+        }
+      ]
+    },
+    {
+      "question": "IXP に共通する機能は次のうちどれですか?",
+      "options": [
+        {
+          "option": "1 つの ISP への排他的アクセス"
+        },
+        {
+          "option": "ハードウェアの製造"
+        },
+        {
+          "option": "ユーザーの高額なサブスクリプション料金"
+        },
+        {
+          "option": "中立性と非営利運営",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「トランジット」協定の役割は何ですか?",
+      "options": [
+        {
+          "option": "無料のデータ交換"
+        },
+        {
+          "option": "ハードウェア設置標準"
+        },
+        {
+          "option": "データのセキュリティプロトコル"
+        },
+        {
+          "option": "あるネットワークが別のネットワークにトラフィックを伝送する有料サービス",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "異なるネットワーク間でトラフィックを転送する役割を担うのはどのデバイスですか?",
+      "options": [
+        {
+          "option": "ハブ"
+        },
+        {
+          "option": "リピータ"
+        },
+        {
+          "option": "橋"
+        },
+        {
+          "option": "ルーター",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "インターネットの「バックボーン」とは何ですか?",
+      "options": [
+        {
+          "option": "主要なネットワークを接続する主要な高速データ ルート",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーのコンピュータ"
+        },
+        {
+          "option": "ローカルWi-Fiルーター"
+        },
+        {
+          "option": "ウェブブラウザ"
+        }
+      ]
+    },
+    {
+      "question": "Tier 1 ISP はどのように接続を維持しますか?",
+      "options": [
+        {
+          "option": "衛星リンクのみを使用する"
+        },
+        {
+          "option": "他のすべての Tier 1 ISP とピアリングすることによって",
+          "is_answer": true
+        },
+        {
+          "option": "Tier 3 ISP に依存することにより"
+        },
+        {
+          "option": "全員に交通費を支払うことで"
+        }
+      ]
+    },
+    {
+      "question": "HTTPS トラフィックの標準ポートはどのポートですか?",
+      "options": [
+        {
+          "option": "22"
+        },
+        {
+          "option": "443",
+          "is_answer": true
+        },
+        {
+          "option": "25"
+        },
+        {
+          "option": "80"
+        }
+      ]
+    },
+    {
+      "question": "SSL/TLS ハンドシェイクの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "安全な通信パラメータを確立するには",
+          "is_answer": true
+        },
+        {
+          "option": "データパケットを圧縮するには"
+        },
+        {
+          "option": "TCP接続を終了するには"
+        },
+        {
+          "option": "ブラウザのキャッシュを更新するには"
+        }
+      ]
+    },
+    {
+      "question": "HTTPS における対称セッション キーの役割は何ですか?",
+      "options": [
+        {
+          "option": "送信される実際のデータを暗号化するには",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーパスワードを保存するには"
+        },
+        {
+          "option": "サーバー ID を認証するには"
+        },
+        {
+          "option": "最初のハンドシェイクを実行するには"
+        }
+      ]
+    },
+    {
+      "question": "HSTS (HTTP Strict Transport Security) の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ブラウザ履歴を暗号化するには"
+        },
+        {
+          "option": "サーバーへの不正アクセスを防ぐため"
+        },
+        {
+          "option": "ブラウザに HTTP の代わりに HTTPS を使用させるには",
+          "is_answer": true
+        },
+        {
+          "option": "SSLハンドシェイクを高速化するには"
+        }
+      ]
+    },
+    {
+      "question": "TLS でのサーバー認証にはどの暗号化方式が使用されますか?",
+      "options": [
+        {
+          "option": "ステガノグラフィー"
+        },
+        {
+          "option": "ハッシュのみ"
+        },
+        {
+          "option": "非対称暗号化",
+          "is_answer": true
+        },
+        {
+          "option": "対称暗号化"
+        }
+      ]
+    },
+    {
+      "question": "デジタル証明書は TLS ハンドシェイク中に何を検証しますか?",
+      "options": [
+        {
+          "option": "ネットワークの速度"
+        },
+        {
+          "option": "ブラウザのバージョン"
+        },
+        {
+          "option": "サーバーのアイデンティティ",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーのIPアドレス"
+        }
+      ]
+    },
+    {
+      "question": "HTTPS でのデータ転送に対称暗号化が使用されるのはなぜですか?",
+      "options": [
+        {
+          "option": "非対称暗号化よりも安全です"
+        },
+        {
+          "option": "非対称暗号化よりも高速です",
+          "is_answer": true
+        },
+        {
+          "option": "キーは必要ありません"
+        },
+        {
+          "option": "TCPプロトコルで必要です"
+        }
+      ]
+    },
+    {
+      "question": "認証局 (CA) の機能は何ですか?",
+      "options": [
+        {
+          "option": "サーバーのハードウェアを管理するには"
+        },
+        {
+          "option": "悪意のある IP アドレスをブロックするには"
+        },
+        {
+          "option": "ユーザーのハードドライブを暗号化するには"
+        },
+        {
+          "option": "デジタル証明書を発行して検証するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ブラウザが無効な SSL 証明書を検出するとどうなりますか?",
+      "options": [
+        {
+          "option": "コンピューターをシャットダウンします"
+        },
+        {
+          "option": "エラーを無視して続行します"
+        },
+        {
+          "option": "ユーザーにセキュリティ警告を表示します",
+          "is_answer": true
+        },
+        {
+          "option": "証明書を自動的に修正します"
+        }
+      ]
+    },
+    {
+      "question": "TLS はどのプロトコルに置き換わりましたか?",
+      "options": [
+        {
+          "option": "FTP"
+        },
+        {
+          "option": "SSL",
+          "is_answer": true
+        },
+        {
+          "option": "SMTP"
+        },
+        {
+          "option": "HTTP"
+        }
+      ]
+    },
+    {
+      "question": "TLS ハンドシェイクでは、「Client Hello」メッセージは何に使用されますか?",
+      "options": [
+        {
+          "option": "ファイルのダウンロードをリクエストするには"
+        },
+        {
+          "option": "接続を開始して暗号スイートを提案するには",
+          "is_answer": true
+        },
+        {
+          "option": "セッションを終了するには"
+        },
+        {
+          "option": "ユーザーのパスワードを送信するには"
+        }
+      ]
+    },
+    {
+      "question": "SSL/TLS のコンテキストにおける「暗号スイート」とは何ですか?",
+      "options": [
+        {
+          "option": "ハードウェアセキュリティモジュール"
+        },
+        {
+          "option": "ブラウザ拡張機能の一種"
+        },
+        {
+          "option": "ブロックされた Web サイトのリスト"
+        },
+        {
+          "option": "安全な通信のための一連のアルゴリズム",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTP に対する HTTPS の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "古いハードウェアとの互換性"
+        },
+        {
+          "option": "ページの読み込み速度が速くなりました"
+        },
+        {
+          "option": "データの暗号化と整合性",
+          "is_answer": true
+        },
+        {
+          "option": "検索エンジンのランキングの向上"
+        }
+      ]
+    },
+    {
+      "question": "「Perfect Forward Secrecy」(PFS) は何を提供しますか?",
+      "options": [
+        {
+          "option": "秘密鍵が漏洩した場合の過去のセッションの保護",
+          "is_answer": true
+        },
+        {
+          "option": "サーバーのハードドライブの暗号化"
+        },
+        {
+          "option": "自動パスワード回復"
+        },
+        {
+          "option": "ハンドシェイク速度の高速化"
+        }
+      ]
+    },
+    {
+      "question": "TLS で使用される一般的な対称暗号化アルゴリズムは次のうちどれですか?",
+      "options": [
+        {
+          "option": "AES",
+          "is_answer": true
+        },
+        {
+          "option": "ECDSA"
+        },
+        {
+          "option": "ディフィー・ヘルマン"
+        },
+        {
+          "option": "RSA"
+        }
+      ]
+    },
+    {
+      "question": "TLS ハンドシェイクの「Server Hello」メッセージの目的は何ですか?",
+      "options": [
+        {
+          "option": "接続を閉じるには"
+        },
+        {
+          "option": "選択した暗号スイートを確認し、証明書を送信するには",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーのクレジットカードをリクエストするには"
+        },
+        {
+          "option": "クライアントの CPU に ping を実行するには"
+        }
+      ]
+    },
+    {
+      "question": "HSTS は何を防ぎますか?",
+      "options": [
+        {
+          "option": "DDoS攻撃"
+        },
+        {
+          "option": "SQLインジェクション"
+        },
+        {
+          "option": "フィッシング攻撃"
+        },
+        {
+          "option": "SSLストリッピング攻撃",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "標準の RSA ベースの TLS ハンドシェイクでプレマスター シークレットの暗号化に使用されるキーはどれですか?",
+      "options": [
+        {
+          "option": "サーバーの秘密鍵"
+        },
+        {
+          "option": "セッションキー"
+        },
+        {
+          "option": "クライアントの秘密鍵"
+        },
+        {
+          "option": "サーバーの公開鍵",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SSL と TLS の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "違いはありません"
+        },
+        {
+          "option": "SSL は TLS より高速です"
+        },
+        {
+          "option": "TLS は、最新のより安全な SSL の後継です。",
+          "is_answer": true
+        },
+        {
+          "option": "SSLは電子メールに使用され、TLSはWebに使用されます"
+        }
+      ]
+    },
+    {
+      "question": "HTTPS における「セッション キー」の目的は何ですか?",
+      "options": [
+        {
+          "option": "ユーザーのログインを認証するには"
+        },
+        {
+          "option": "ユーザーのデータを永久に保存するには"
+        },
+        {
+          "option": "ブラウザの種類を識別するには"
+        },
+        {
+          "option": "セッション中にデータを暗号化するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "単一の TCP 接続を介して複数の要求と応答を同時に送信できるようにする HTTP/2 の機能はどれですか?",
+      "options": [
+        {
+          "option": "フロー制御"
+        },
+        {
+          "option": "サーバープッシュ"
+        },
+        {
+          "option": "多重化",
+          "is_answer": true
+        },
+        {
+          "option": "HPACK圧縮"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 における HPACK の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "データの暗号化"
+        },
+        {
+          "option": "ヘッダー圧縮",
+          "is_answer": true
+        },
+        {
+          "option": "サーバープッシュの最適化"
+        },
+        {
+          "option": "接続の多重化"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/3 は TCP の代わりにどのトランスポート層プロトコルを使用しますか?",
+      "options": [
+        {
+          "option": "UDP"
+        },
+        {
+          "option": "クイック",
+          "is_answer": true
+        },
+        {
+          "option": "TLS"
+        },
+        {
+          "option": "SCTP"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 におけるサーバー プッシュの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "画像を自動的に圧縮する"
+        },
+        {
+          "option": "クライアントがリソースを要求する前にリソースを送信することで、待ち時間を短縮します。",
+          "is_answer": true
+        },
+        {
+          "option": "サーバーの CPU 使用率の削減"
+        },
+        {
+          "option": "データパケットの暗号化"
+        }
+      ]
+    },
+    {
+      "question": "TCP 行頭ブロックに関して、HTTP/3 はどの問題を解決しますか?",
+      "options": [
+        {
+          "option": "帯域幅を増加します"
+        },
+        {
+          "option": "ヘッダーを暗号化します"
+        },
+        {
+          "option": "パケットサイズを削減します"
+        },
+        {
+          "option": "QUIC で独立したストリームを使用することでブロッキングを排除します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "QUIC の基礎となるトランスポート プロトコルは何ですか?",
+      "options": [
+        {
+          "option": "ICMP"
+        },
+        {
+          "option": "UDP",
+          "is_answer": true
+        },
+        {
+          "option": "TCP"
+        },
+        {
+          "option": "IP"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 では、ヘッダーはどのように圧縮されますか?",
+      "options": [
+        {
+          "option": "Base64エンコーディングの使用"
+        },
+        {
+          "option": "GZIP 圧縮の使用"
+        },
+        {
+          "option": "HPACK アルゴリズムの使用",
+          "is_answer": true
+        },
+        {
+          "option": "ハフマンコーディングのみを使用する"
+        }
+      ]
+    },
+    {
+      "question": "QUIC プロトコルの重要な機能は何ですか?",
+      "options": [
+        {
+          "option": "HTTP/1.1のみを使用します"
+        },
+        {
+          "option": "0-RTT接続の確立",
+          "is_answer": true
+        },
+        {
+          "option": "TCPハンドシェイクが必要です"
+        },
+        {
+          "option": "暗号化はサポートされていません"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 多重化について正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "ヘッダー圧縮を無効にします"
+        },
+        {
+          "option": "複数の TCP 接続が必要です"
+        },
+        {
+          "option": "テキスト ファイルに対してのみ機能します"
+        },
+        {
+          "option": "複数のストリームが同じ TCP 接続を共有する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTP/3 の主な目標は何ですか?",
+      "options": [
+        {
+          "option": "HTMLを置き換える"
+        },
+        {
+          "option": "セキュリティプロトコルを無効にする"
+        },
+        {
+          "option": "Web パフォーマンスを向上させ、遅延を削減します",
+          "is_answer": true
+        },
+        {
+          "option": "サーバーストレージを増やす"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 はバイナリ フレームをどのように処理しますか?",
+      "options": [
+        {
+          "option": "手動構成が必要です"
+        },
+        {
+          "option": "すべてのデータを ASCII に変換します"
+        },
+        {
+          "option": "メッセージを小さなバイナリフレームに分割します",
+          "is_answer": true
+        },
+        {
+          "option": "テキストベースのフレームを使用する"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 でパケットが失われた場合、接続はどうなりますか?",
+      "options": [
+        {
+          "option": "TCP 接続全体がブロックされています",
+          "is_answer": true
+        },
+        {
+          "option": "データは UDP 経由で再送信されます"
+        },
+        {
+          "option": "接続は自動的にリセットされます"
+        },
+        {
+          "option": "影響を受けるストリームのみがブロックされる"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/3 に必須のプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "SSL2.0"
+        },
+        {
+          "option": "TLS1.3",
+          "is_answer": true
+        },
+        {
+          "option": "TLS1.0"
+        },
+        {
+          "option": "暗号化なし"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 における「ストリーム」概念の役割は何ですか?",
+      "options": [
+        {
+          "option": "単一の TCP パケット"
+        },
+        {
+          "option": "サーバー側のキャッシュ"
+        },
+        {
+          "option": "ヘッダー暗号化の方式"
+        },
+        {
+          "option": "フレームの独立した双方向フロー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "高損失ネットワークでは HTTP/3 が HTTP/2 よりも高速であると考えられるのはなぜですか?",
+      "options": [
+        {
+          "option": "より大きなパケットサイズを使用するため"
+        },
+        {
+          "option": "すべてのヘッダーが削除されるため、"
+        },
+        {
+          "option": "より多くの TCP 接続を使用するため"
+        },
+        {
+          "option": "QUIC はストリームごとに独立してパケット損失を処理するため、",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 の「フロー制御」メカニズムの目的は何ですか?",
+      "options": [
+        {
+          "option": "CPUの速度を上げるには"
+        },
+        {
+          "option": "画像を圧縮するには"
+        },
+        {
+          "option": "送信者が受信者を圧倒するのを防ぐため",
+          "is_answer": true
+        },
+        {
+          "option": "サーバー側のメモリを管理するには"
+        }
+      ]
+    },
+    {
+      "question": "QUIC の機能は次のうちどれですか?",
+      "options": [
+        {
+          "option": "多重化を無効にします"
+        },
+        {
+          "option": "接続の移行",
+          "is_answer": true
+        },
+        {
+          "option": "静的IPが必要です"
+        },
+        {
+          "option": "IPv4のみをサポート"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 では、サーバー プッシュ中に何が起こりますか?",
+      "options": [
+        {
+          "option": "クライアントはデータをサーバーにプッシュします"
+        },
+        {
+          "option": "サーバーはデータベース全体を圧縮します"
+        },
+        {
+          "option": "The server sends resources before the client asks for them",
+          "is_answer": true
+        },
+        {
+          "option": "The server forces a connection reset"
+        }
+      ]
+    },
+    {
+      "question": "What is the main advantage of using UDP for QUIC?",
+      "options": [
+        {
+          "option": "自動データ圧縮"
+        },
+        {
+          "option": "Lower CPU usage for all tasks"
+        },
+        {
+          "option": "Higher security than TCP"
+        },
+        {
+          "option": "Flexibility to implement custom congestion control",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Which header compression technique is used in HTTP/2?",
+      "options": [
+        {
+          "option": "LZ77"
+        },
+        {
+          "option": "DEFLATE"
+        },
+        {
+          "option": "HPACK",
+          "is_answer": true
+        },
+        {
+          "option": "GZIP"
+        }
+      ]
+    },
+    {
+      "question": "Which component is responsible for parsing HTML and CSS to display content on the screen?",
+      "options": [
+        {
+          "option": "UIバックエンド"
+        },
+        {
+          "option": "レンダリングエンジン",
+          "is_answer": true
+        },
+        {
+          "option": "ネットワーキング層"
+        },
+        {
+          "option": "JavaScript エンジン"
+        }
+      ]
+    },
+    {
+      "question": "Chrome や Edge などの Chromium ベースのブラウザではどの JavaScript エンジンが使用されていますか?",
+      "options": [
+        {
+          "option": "V8",
+          "is_answer": true
+        },
+        {
+          "option": "チャクラ"
+        },
+        {
+          "option": "JavaScriptコア"
+        },
+        {
+          "option": "スパイダーモンキー"
+        }
+      ]
+    },
+    {
+      "question": "ブラウザ エンジンの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "JavaScriptコードの実行"
+        },
+        {
+          "option": "UI とレンダリング エンジン間のアクションの調整",
+          "is_answer": true
+        },
+        {
+          "option": "ネットワークリクエストの処理"
+        },
+        {
+          "option": "グラフィックスのレンダリング"
+        }
+      ]
+    },
+    {
+      "question": "Firefox ブラウザではどのレンダリング エンジンが使用されますか?",
+      "options": [
+        {
+          "option": "まばたき"
+        },
+        {
+          "option": "トライデント"
+        },
+        {
+          "option": "ヤモリ",
+          "is_answer": true
+        },
+        {
+          "option": "ウェブキット"
+        }
+      ]
+    },
+    {
+      "question": "UI バックエンド コンポーネントはブラウザーで何を処理しますか?",
+      "options": [
+        {
+          "option": "スクリプトの実行"
+        },
+        {
+          "option": "HTMLタグの解析"
+        },
+        {
+          "option": "コンボボックスやウィンドウなどの基本的なウィジェットの描画",
+          "is_answer": true
+        },
+        {
+          "option": "ネットワークプロトコルの管理"
+        }
+      ]
+    },
+    {
+      "question": "Safari ブラウザを動かしているレンダリング エンジンはどれですか?",
+      "options": [
+        {
+          "option": "ヤモリ"
+        },
+        {
+          "option": "プレスト"
+        },
+        {
+          "option": "ウェブキット",
+          "is_answer": true
+        },
+        {
+          "option": "まばたき"
+        }
+      ]
+    },
+    {
+      "question": "ブラウザにおけるネットワーク コンポーネントの役割は何ですか?",
+      "options": [
+        {
+          "option": "フォントのレンダリング"
+        },
+        {
+          "option": "Handling HTTP requests and security protocols",
+          "is_answer": true
+        },
+        {
+          "option": "CSS スタイルの解析"
+        },
+        {
+          "option": "DOM操作の実行"
+        }
+      ]
+    },
+    {
+      "question": "最新の Chrome および Edge ブラウザではどのレンダリング エンジンが使用されていますか?",
+      "options": [
+        {
+          "option": "エッジHTML"
+        },
+        {
+          "option": "ウェブキット"
+        },
+        {
+          "option": "まばたき",
+          "is_answer": true
+        },
+        {
+          "option": "ヤモリ"
+        }
+      ]
+    },
+    {
+      "question": "レンダリング プロセスにおける DOM ツリーの目的は何ですか?",
+      "options": [
+        {
+          "option": "HTML文書の構造を表現する",
+          "is_answer": true
+        },
+        {
+          "option": "ネットワークキャッシュの管理"
+        },
+        {
+          "option": "JavaScript変数の保存"
+        },
+        {
+          "option": "UIボタンの描画"
+        }
+      ]
+    },
+    {
+      "question": "ブラウザでの JavaScript コードの実行を担当するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "データの永続性"
+        },
+        {
+          "option": "UIバックエンド"
+        },
+        {
+          "option": "レンダリングエンジン"
+        },
+        {
+          "option": "JavaScript エンジン",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「Blink」エンジンの起源は何ですか?",
+      "options": [
+        {
+          "option": "ウェブキット",
+          "is_answer": true
+        },
+        {
+          "option": "ヤモリ"
+        },
+        {
+          "option": "トライデント"
+        },
+        {
+          "option": "プレスト"
+        }
+      ]
+    },
+    {
+      "question": "HTML と CSS を画面上のピクセルに変換するプロセスはどれですか?",
+      "options": [
+        {
+          "option": "コンパイル中"
+        },
+        {
+          "option": "解析中"
+        },
+        {
+          "option": "ネットワーキング"
+        },
+        {
+          "option": "レンダリング",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSSOM ツリーの主なタスクは何ですか?",
+      "options": [
+        {
+          "option": "CSS スタイル ルールの表現",
+          "is_answer": true
+        },
+        {
+          "option": "JavaScriptの実行"
+        },
+        {
+          "option": "ネットワークリクエストの処理"
+        },
+        {
+          "option": "HTMLタグの保存"
+        }
+      ]
+    },
+    {
+      "question": "ブラウザの履歴とブックマークを管理するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "JavaScript エンジン"
+        },
+        {
+          "option": "レンダリングエンジン"
+        },
+        {
+          "option": "UIバックエンド"
+        },
+        {
+          "option": "ブラウザエンジン",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "JS エンジンにおける「インタープリター」の主な役割は何ですか?",
+      "options": [
+        {
+          "option": "コードを一行ずつ実行する",
+          "is_answer": true
+        },
+        {
+          "option": "コードを機械語にコンパイルする"
+        },
+        {
+          "option": "HTMLの解析"
+        },
+        {
+          "option": "メモリ使用量の最適化"
+        }
+      ]
+    },
+    {
+      "question": "最新のブラウザ アーキテクチャに共通する機能は次のうちどれですか?",
+      "options": [
+        {
+          "option": "シングルスレッド実行"
+        },
+        {
+          "option": "マルチプロセスアーキテクチャ",
+          "is_answer": true
+        },
+        {
+          "option": "静的メモリ割り当て"
+        },
+        {
+          "option": "ネットワークサポートなし"
+        }
+      ]
+    },
+    {
+      "question": "レンダリングにおける「レイアウト」フェーズの機能は何ですか?",
+      "options": [
+        {
+          "option": "画像をダウンロードする"
+        },
+        {
+          "option": "要素の位置とサイズの計算",
+          "is_answer": true
+        },
+        {
+          "option": "JavaScriptの実行"
+        },
+        {
+          "option": "HTMLの解析"
+        }
+      ]
+    },
+    {
+      "question": "Cookie やローカル ストレージなどのデータの保存を担当するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "ネットワーキング"
+        },
+        {
+          "option": "レンダリングエンジン"
+        },
+        {
+          "option": "データの永続性",
+          "is_answer": true
+        },
+        {
+          "option": "UIバックエンド"
+        }
+      ]
+    },
+    {
+      "question": "レンダリングにおける「ペイント」フェーズの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "HTML構造の解析"
+        },
+        {
+          "option": "JavaScript の実行"
+        },
+        {
+          "option": "外部リソースの取得"
+        },
+        {
+          "option": "レイアウトを画面上のピクセルに変換する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「Quantum」プロジェクトで知られるブラウザ エンジンはどれですか?",
+      "options": [
+        {
+          "option": "トライデント"
+        },
+        {
+          "option": "ヤモリ",
+          "is_answer": true
+        },
+        {
+          "option": "まばたき"
+        },
+        {
+          "option": "ウェブキット"
+        }
+      ]
+    },
+    {
+      "question": "リクエストが成功し、新しいリソースが作成されたことを示す HTTP ステータス コードはどれですか?",
+      "options": [
+        {
+          "option": "201 件が作成されました",
+          "is_answer": true
+        },
+        {
+          "option": "200 OK"
+        },
+        {
+          "option": "202 承認済み"
+        },
+        {
+          "option": "204 コンテンツがありません"
+        }
+      ]
+    },
+    {
+      "question": "404 Not Found ステータス コードは何を意味しますか?",
+      "options": [
+        {
+          "option": "リクエストの形式が正しくありませんでした"
+        },
+        {
+          "option": "メンテナンスのためサーバーが停止しています"
+        },
+        {
+          "option": "クライアントは許可されていません"
+        },
+        {
+          "option": "サーバーは要求されたリソースを見つけることができません",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サーバーが過負荷またはメンテナンスのために一時的にリクエストを処理できない場合に返されるステータス コードはどれですか?",
+      "options": [
+        {
+          "option": "503 サービスは利用できません",
+          "is_answer": true
+        },
+        {
+          "option": "500 内部サーバーエラー"
+        },
+        {
+          "option": "404 見つかりません"
+        },
+        {
+          "option": "502 不正なゲートウェイ"
+        }
+      ]
+    },
+    {
+      "question": "301 Moved Permanently ステータス コードの意味は何ですか?",
+      "options": [
+        {
+          "option": "リソースには新しい永続 URI が割り当てられました",
+          "is_answer": true
+        },
+        {
+          "option": "リソースが削除されました"
+        },
+        {
+          "option": "リソースは一時的に移動されます"
+        },
+        {
+          "option": "リクエストはキャッシュにリダイレクトされます"
+        }
+      ]
+    },
+    {
+      "question": "リクエストは成功したが、送り返すコンテンツがないことを示すステータス コードはどれですか?",
+      "options": [
+        {
+          "option": "201 件が作成されました"
+        },
+        {
+          "option": "202 承認済み"
+        },
+        {
+          "option": "204 コンテンツがありません",
+          "is_answer": true
+        },
+        {
+          "option": "200 OK"
+        }
+      ]
+    },
+    {
+      "question": "401 Unauthorized ステータス コードは何を意味しますか?",
+      "options": [
+        {
+          "option": "サーバーがリクエストの承認を拒否しました"
+        },
+        {
+          "option": "リクエストにはユーザー認証が必要です",
+          "is_answer": true
+        },
+        {
+          "option": "リソースは禁止されています"
+        },
+        {
+          "option": "サーバーが見つかりません"
+        }
+      ]
+    },
+    {
+      "question": "一般的なサーバー側エラーを示すステータス コードはどれですか?",
+      "options": [
+        {
+          "option": "503 サービスは利用できません"
+        },
+        {
+          "option": "500 内部サーバーエラー",
+          "is_answer": true
+        },
+        {
+          "option": "400 不正なリクエスト"
+        },
+        {
+          "option": "502 不正なゲートウェイ"
+        }
+      ]
+    },
+    {
+      "question": "403 Forbidden ステータス コードは何を示していますか?",
+      "options": [
+        {
+          "option": "サーバーが過負荷になっています"
+        },
+        {
+          "option": "サーバーはリクエストを理解しましたが、承認を拒否しました",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーは認証されていません"
+        },
+        {
+          "option": "ページは存在しません"
+        }
+      ]
+    },
+    {
+      "question": "一時的なリダイレクトにはどのステータス コードが使用されますか?",
+      "options": [
+        {
+          "option": "302 件見つかりました",
+          "is_answer": true
+        },
+        {
+          "option": "301 永久に移動しました"
+        },
+        {
+          "option": "404 見つかりません"
+        },
+        {
+          "option": "200 OK"
+        }
+      ]
+    },
+    {
+      "question": "400 Bad Request ステータス コードは何を意味しますか?",
+      "options": [
+        {
+          "option": "クライアントエラーのため、サーバーはリクエストを処理できません",
+          "is_answer": true
+        },
+        {
+          "option": "リソースが移動されました"
+        },
+        {
+          "option": "サーバーがダウンしています"
+        },
+        {
+          "option": "リクエストは不正です"
+        }
+      ]
+    },
+    {
+      "question": "サーバーがゲートウェイまたはプロキシとして機能しているときに、上流サーバーから無効な応答を受信したことを示すステータス コードはどれですか?",
+      "options": [
+        {
+          "option": "502 不正なゲートウェイ",
+          "is_answer": true
+        },
+        {
+          "option": "404 見つかりません"
+        },
+        {
+          "option": "503 サービスは利用できません"
+        },
+        {
+          "option": "500 内部サーバーエラー"
+        }
+      ]
+    },
+    {
+      "question": "情報応答を表す HTTP ステータス コードのカテゴリはどれですか?",
+      "options": [
+        {
+          "option": "4xx"
+        },
+        {
+          "option": "1xx",
+          "is_answer": true
+        },
+        {
+          "option": "3xx"
+        },
+        {
+          "option": "2xx"
+        }
+      ]
+    },
+    {
+      "question": "成功した HTTP リクエストの標準ステータス コードは何ですか?",
+      "options": [
+        {
+          "option": "200 OK",
+          "is_answer": true
+        },
+        {
+          "option": "201 件が作成されました"
+        },
+        {
+          "option": "301 永久に移動しました"
+        },
+        {
+          "option": "204 コンテンツがありません"
+        }
+      ]
+    },
+    {
+      "question": "クライアント側のエラーにはどのステータス コードの範囲が使用されますか?",
+      "options": [
+        {
+          "option": "2xx"
+        },
+        {
+          "option": "1xx"
+        },
+        {
+          "option": "5xx"
+        },
+        {
+          "option": "4xx",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サーバー側のエラーにはどのステータス コードの範囲が使用されますか?",
+      "options": [
+        {
+          "option": "4xx"
+        },
+        {
+          "option": "2xx"
+        },
+        {
+          "option": "5xx",
+          "is_answer": true
+        },
+        {
+          "option": "1xx"
+        }
+      ]
+    },
+    {
+      "question": "ステータス コードの 3xx 範囲は一般に何を示しますか?",
+      "options": [
+        {
+          "option": "成功"
+        },
+        {
+          "option": "クライアントエラー"
+        },
+        {
+          "option": "サーバーエラー"
+        },
+        {
+          "option": "リダイレクト",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サーバーが 200 OK を返した場合、それは何を意味しますか?",
+      "options": [
+        {
+          "option": "リクエストはリダイレクトされます"
+        },
+        {
+          "option": "リクエストは成功しました",
+          "is_answer": true
+        },
+        {
+          "option": "リクエストは失敗しました"
+        },
+        {
+          "option": "サーバーがビジー状態です"
+        }
+      ]
+    },
+    {
+      "question": "クライアントがリソースへのアクセスを許可されていない場合に返されるステータス コードはどれですか?",
+      "options": [
+        {
+          "option": "404 見つかりません"
+        },
+        {
+          "option": "401 不正",
+          "is_answer": true
+        },
+        {
+          "option": "403 禁止"
+        },
+        {
+          "option": "500 内部サーバーエラー"
+        }
+      ]
+    },
+    {
+      "question": "1xx ステータス コード範囲の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "情報提供",
+          "is_answer": true
+        },
+        {
+          "option": "リダイレクトメッセージ"
+        },
+        {
+          "option": "成功した応答"
+        },
+        {
+          "option": "エラーメッセージ"
+        }
+      ]
+    },
+    {
+      "question": "サーバーがリクエストの実行を妨げる予期しない状況に遭遇したことを示すステータス コードはどれですか?",
+      "options": [
+        {
+          "option": "503 サービスは利用できません"
+        },
+        {
+          "option": "404 見つかりません"
+        },
+        {
+          "option": "500 内部サーバーエラー",
+          "is_answer": true
+        },
+        {
+          "option": "400 不正なリクエスト"
+        }
+      ]
+    },
+    {
+      "question": "クライアント側スクリプトが Cookie にアクセスできないようにする属性はどれですか?",
+      "options": [
+        {
+          "option": "同じサイト"
+        },
+        {
+          "option": "パス"
+        },
+        {
+          "option": "安全"
+        },
+        {
+          "option": "HTTPのみ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "有効期限がなく、ブラウザを閉じた後も保持されるストレージ メカニズムはどれですか?",
+      "options": [
+        {
+          "option": "ローカルストレージ",
+          "is_answer": true
+        },
+        {
+          "option": "キャッシュAPI"
+        },
+        {
+          "option": "クッキー"
+        },
+        {
+          "option": "セッションストレージ"
+        }
+      ]
+    },
+    {
+      "question": "Cookie をファーストパーティのコンテキストのみに制限する SameSite Cookie 属性値はどれですか?",
+      "options": [
+        {
+          "option": "ラックス"
+        },
+        {
+          "option": "デフォルト"
+        },
+        {
+          "option": "なし"
+        },
+        {
+          "option": "厳格",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "キャッシュ API の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "大きなバイナリファイルの保存"
+        },
+        {
+          "option": "小さなキーと値のペアの保存"
+        },
+        {
+          "option": "ユーザーセッションデータの保存"
+        },
+        {
+          "option": "ネットワーク要求と応答のペアの保存",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "大量の構造化データに最適なストレージ タイプはどれですか?",
+      "options": [
+        {
+          "option": "インデックス付きDB",
+          "is_answer": true
+        },
+        {
+          "option": "ローカルストレージ"
+        },
+        {
+          "option": "セッションストレージ"
+        },
+        {
+          "option": "クッキー"
+        }
+      ]
+    },
+    {
+      "question": "ブラウザーのタブを閉じると、SessionStorage データはどうなりますか?",
+      "options": [
+        {
+          "option": "削除されました",
+          "is_answer": true
+        },
+        {
+          "option": "それは続く"
+        },
+        {
+          "option": "LocalStorageに移動されます"
+        },
+        {
+          "option": "暗号化されています"
+        }
+      ]
+    },
+    {
+      "question": "Cookie が暗号化された HTTPS 接続経由でのみ送信されることを保証するフラグはどれですか?",
+      "options": [
+        {
+          "option": "同じサイト"
+        },
+        {
+          "option": "HTTPのみ"
+        },
+        {
+          "option": "安全",
+          "is_answer": true
+        },
+        {
+          "option": "ドメイン"
+        }
+      ]
+    },
+    {
+      "question": "ほとんどのブラウザーにおける LocalStorage の一般的なストレージ制限はどれくらいですか?",
+      "options": [
+        {
+          "option": "100KB"
+        },
+        {
+          "option": "5MB～10MB",
+          "is_answer": true
+        },
+        {
+          "option": "1KB"
+        },
+        {
+          "option": "1GB"
+        }
+      ]
+    },
+    {
+      "question": "IndexedDB はどのデータ モデルに基づいていますか?",
+      "options": [
+        {
+          "option": "オブジェクト指向",
+          "is_answer": true
+        },
+        {
+          "option": "リレーショナル"
+        },
+        {
+          "option": "ネットワーク"
+        },
+        {
+          "option": "階層的"
+        }
+      ]
+    },
+    {
+      "question": "Web アプリケーションがオフラインで使用するためにリソースをキャッシュできるようにする API はどれですか?",
+      "options": [
+        {
+          "option": "キャッシュAPI",
+          "is_answer": true
+        },
+        {
+          "option": "インデックス付きDB"
+        },
+        {
+          "option": "クッキー"
+        },
+        {
+          "option": "ローカルストレージ"
+        }
+      ]
+    },
+    {
+      "question": "1 つの Cookie の最大サイズはどれくらいですか?",
+      "options": [
+        {
+          "option": "100KB"
+        },
+        {
+          "option": "1MB"
+        },
+        {
+          "option": "10MB"
+        },
+        {
+          "option": "4KB",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "本質的に同期的なストレージ メカニズムはどれですか?",
+      "options": [
+        {
+          "option": "ローカルストレージ",
+          "is_answer": true
+        },
+        {
+          "option": "キャッシュAPI"
+        },
+        {
+          "option": "ウェブSQL"
+        },
+        {
+          "option": "インデックス付きDB"
+        }
+      ]
+    },
+    {
+      "question": "リクエストがトップレベルのナビゲーションである場合、クロスサイトリクエストで Cookie を送信できるようにする SameSite 属性値はどれですか?",
+      "options": [
+        {
+          "option": "厳格"
+        },
+        {
+          "option": "ラックス",
+          "is_answer": true
+        },
+        {
+          "option": "デフォルト"
+        },
+        {
+          "option": "なし"
+        }
+      ]
+    },
+    {
+      "question": "最新のブラウザで有効なストレージ メカニズムではないものは次のうちどれですか?",
+      "options": [
+        {
+          "option": "インデックス付きDB"
+        },
+        {
+          "option": "セッションストレージ"
+        },
+        {
+          "option": "グローバルストレージ",
+          "is_answer": true
+        },
+        {
+          "option": "ローカルストレージ"
+        }
+      ]
+    },
+    {
+      "question": "LocalStorage と SessionStorage の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "ストレージ容量"
+        },
+        {
+          "option": "有効期限",
+          "is_answer": true
+        },
+        {
+          "option": "データ形式"
+        },
+        {
+          "option": "セキュリティレベル"
+        }
+      ]
+    },
+    {
+      "question": "LocalStorage から項目を削除するにはどの方法が使用されますか?",
+      "options": [
+        {
+          "option": "クリアアイテム()"
+        },
+        {
+          "option": "ドロップアイテム()"
+        },
+        {
+          "option": "削除項目()",
+          "is_answer": true
+        },
+        {
+          "option": "deleteItem()"
+        }
+      ]
+    },
+    {
+      "question": "IndexedDB の操作は主に次のとおりです。",
+      "options": [
+        {
+          "option": "非同期",
+          "is_answer": true
+        },
+        {
+          "option": "ブロッキング"
+        },
+        {
+          "option": "同期"
+        },
+        {
+          "option": "ネジロック済み"
+        }
+      ]
+    },
+    {
+      "question": "サーバーから Cookie を設定するためにどのヘッダーが使用されますか?",
+      "options": [
+        {
+          "option": "クッキーセット"
+        },
+        {
+          "option": "クッキーの追加"
+        },
+        {
+          "option": "セットクッキー",
+          "is_answer": true
+        },
+        {
+          "option": "ストア-Cookie"
+        }
+      ]
+    },
+    {
+      "question": "SessionStorage の範囲は何ですか?",
+      "options": [
+        {
+          "option": "ブラウザインスタンスごと"
+        },
+        {
+          "option": "タブ/ウィンドウごと",
+          "is_answer": true
+        },
+        {
+          "option": "ドメインごと"
+        },
+        {
+          "option": "ユーザーアカウントごと"
+        }
+      ]
+    },
+    {
+      "question": "画像や BLOB などの大きなバイナリ オブジェクトを保存するには、どのストレージ メカニズムが最適ですか?",
+      "options": [
+        {
+          "option": "クッキー"
+        },
+        {
+          "option": "インデックス付きDB",
+          "is_answer": true
+        },
+        {
+          "option": "ローカルストレージ"
+        },
+        {
+          "option": "セッションストレージ"
+        }
+      ]
+    },
+    {
+      "question": "ドキュメントのメインコンテンツを定義するために使用される HTML5 要素はどれですか?",
+      "options": [
+        {
+          "option": "メイン",
+          "is_answer": true
+        },
+        {
+          "option": "ヘッダー"
+        },
+        {
+          "option": "セクション"
+        },
+        {
+          "option": "記事"
+        }
+      ]
+    },
+    {
+      "question": "ブラウザー提供の再生コントロールを表示するために <video> タグで使用される属性はどれですか?",
+      "options": [
+        {
+          "option": "自動再生"
+        },
+        {
+          "option": "コントロール",
+          "is_answer": true
+        },
+        {
+          "option": "ループ"
+        },
+        {
+          "option": "ミュートされた"
+        }
+      ]
+    },
+    {
+      "question": "独立した自己完結型コンテンツ用に特別に設計された HTML5 要素はどれですか?",
+      "options": [
+        {
+          "option": "ディビジョン"
+        },
+        {
+          "option": "セクション"
+        },
+        {
+          "option": "記事",
+          "is_answer": true
+        },
+        {
+          "option": "脇に"
+        }
+      ]
+    },
+    {
+      "question": "HTML5 の <canvas> 要素の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "外部ドキュメントを埋め込むには"
+        },
+        {
+          "option": "スクリプトを使用してグラフィックを描画するには",
+          "is_answer": true
+        },
+        {
+          "option": "オーディオファイルを再生するには"
+        },
+        {
+          "option": "フォーム入力を作成するには"
+        }
+      ]
+    },
+    {
+      "question": "HTML5 フォームで電子メール アドレスを収集するために使用される入力タイプはどれですか?",
+      "options": [
+        {
+          "option": "電子メール",
+          "is_answer": true
+        },
+        {
+          "option": "URL"
+        },
+        {
+          "option": "テキスト"
+        },
+        {
+          "option": "検索"
+        }
+      ]
+    },
+    {
+      "question": "どのセマンティック タグがナビゲーション リンクに最適ですか?",
+      "options": [
+        {
+          "option": "フッター"
+        },
+        {
+          "option": "ナビ",
+          "is_answer": true
+        },
+        {
+          "option": "セクション"
+        },
+        {
+          "option": "ヘッダー"
+        }
+      ]
+    },
+    {
+      "question": "<audio> タグ内のどの属性により、オーディオの自動再生が確実に開始されますか?",
+      "options": [
+        {
+          "option": "プリロード"
+        },
+        {
+          "option": "ループ"
+        },
+        {
+          "option": "コントロール"
+        },
+        {
+          "option": "自動再生",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "スライダー コントロールを提供する HTML5 入力タイプはどれですか?",
+      "options": [
+        {
+          "option": "チェックボックス"
+        },
+        {
+          "option": "番号"
+        },
+        {
+          "option": "テキスト"
+        },
+        {
+          "option": "範囲",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "<aside> タグの目的は何ですか?",
+      "options": [
+        {
+          "option": "ページのフッターを定義するには"
+        },
+        {
+          "option": "メインコンテンツとは別にコンテンツを定義するには",
+          "is_answer": true
+        },
+        {
+          "option": "重要なテキストを強調表示するには"
+        },
+        {
+          "option": "サイドバーナビゲーションを作成するには"
+        }
+      ]
+    },
+    {
+      "question": "フォームの入力フィールドを必須にするために使用される属性はどれですか?",
+      "options": [
+        {
+          "option": "オートフォーカス"
+        },
+        {
+          "option": "無効化された"
+        },
+        {
+          "option": "読み取り専用"
+        },
+        {
+          "option": "必須",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ドキュメント内の関連コンテンツをグループ化するために使用される要素はどれですか?",
+      "options": [
+        {
+          "option": "脇に"
+        },
+        {
+          "option": "ヘッダー"
+        },
+        {
+          "option": "セクション",
+          "is_answer": true
+        },
+        {
+          "option": "ナビ"
+        }
+      ]
+    },
+    {
+      "question": "日付の選択にはどの入力タイプが最適ですか?",
+      "options": [
+        {
+          "option": "日付",
+          "is_answer": true
+        },
+        {
+          "option": "カレンダー"
+        },
+        {
+          "option": "テキスト"
+        },
+        {
+          "option": "日時"
+        }
+      ]
+    },
+    {
+      "question": "<video> の「poster」属性は何をするのでしょうか?",
+      "options": [
+        {
+          "option": "ビデオの再生前に画像を表示します",
+          "is_answer": true
+        },
+        {
+          "option": "ビデオをミュートします"
+        },
+        {
+          "option": "ビデオのサムネイルを設定します"
+        },
+        {
+          "option": "ビデオをループします"
+        }
+      ]
+    },
+    {
+      "question": "ドキュメントまたはセクションのフッターを定義するために使用されるタグはどれですか?",
+      "options": [
+        {
+          "option": "終わり"
+        },
+        {
+          "option": "セクション"
+        },
+        {
+          "option": "一番下"
+        },
+        {
+          "option": "フッター",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "パスワードフィールドで文字をマスクするためにどの入力タイプが使用されますか?",
+      "options": [
+        {
+          "option": "隠された"
+        },
+        {
+          "option": "秘密"
+        },
+        {
+          "option": "テキスト"
+        },
+        {
+          "option": "パスワード",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ドキュメントまたはセクションのヘッダーを定義するために使用される HTML5 要素はどれですか?",
+      "options": [
+        {
+          "option": "頭"
+        },
+        {
+          "option": "ナビ"
+        },
+        {
+          "option": "トップ"
+        },
+        {
+          "option": "ヘッダー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "input type='file' で複数のファイルを選択できる属性はどれですか?",
+      "options": [
+        {
+          "option": "ファイル"
+        },
+        {
+          "option": "たくさんの"
+        },
+        {
+          "option": "配列"
+        },
+        {
+          "option": "複数の",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "<datalist> 要素の目的は何ですか?",
+      "options": [
+        {
+          "option": "ドロップダウン メニューを作成するには"
+        },
+        {
+          "option": "アイテムのリストを表示するには"
+        },
+        {
+          "option": "データをローカルに保存するには"
+        },
+        {
+          "option": "入力用のオートコンプリート リストを提供するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "入力検証用の正規表現を指定するためにどの属性が使用されますか?",
+      "options": [
+        {
+          "option": "正規表現"
+        },
+        {
+          "option": "チェックする"
+        },
+        {
+          "option": "パターン",
+          "is_answer": true
+        },
+        {
+          "option": "検証する"
+        }
+      ]
+    },
+    {
+      "question": "コンテンツのテーマの区切りを定義するために使用される要素はどれですか?",
+      "options": [
+        {
+          "option": "br"
+        },
+        {
+          "option": "休憩"
+        },
+        {
+          "option": "ライン"
+        },
+        {
+          "option": "時",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "どの CSS セレクターが最も高い特異性を持っていますか?",
+      "options": [
+        {
+          "option": "インラインスタイル",
+          "is_answer": true
+        },
+        {
+          "option": "IDセレクター"
+        },
+        {
+          "option": "クラスセレクター"
+        },
+        {
+          "option": "要素セレクター"
+        }
+      ]
+    },
+    {
+      "question": "フレックスコンテナ内のフレックスアイテム間のスペースを変更するために使用されるプロパティはどれですか?",
+      "options": [
+        {
+          "option": "マージン"
+        },
+        {
+          "option": "間隔"
+        },
+        {
+          "option": "ギャップ",
+          "is_answer": true
+        },
+        {
+          "option": "パディング"
+        }
+      ]
+    },
+    {
+      "question": "CSS ボックス モデルで、境界線の内側でコンテンツの外側にあるプロパティはどれですか?",
+      "options": [
+        {
+          "option": "概要"
+        },
+        {
+          "option": "パディング",
+          "is_answer": true
+        },
+        {
+          "option": "境界線の間隔"
+        },
+        {
+          "option": "マージン"
+        }
+      ]
+    },
+    {
+      "question": "列のサイズを定義する CSS Grid プロパティはどれですか?",
+      "options": [
+        {
+          "option": "グリッドレイアウト"
+        },
+        {
+          "option": "列サイズ"
+        },
+        {
+          "option": "グリッド列"
+        },
+        {
+          "option": "グリッドテンプレート列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSS の「position」プロパティのデフォルト値は何ですか?",
+      "options": [
+        {
+          "option": "相対的"
+        },
+        {
+          "option": "静的",
+          "is_answer": true
+        },
+        {
+          "option": "絶対的な"
+        },
+        {
+          "option": "固定された"
+        }
+      ]
+    },
+    {
+      "question": "ビューポートの幅をチェックするメディア クエリ機能はどれですか?",
+      "options": [
+        {
+          "option": "最大高さ"
+        },
+        {
+          "option": "画面サイズ"
+        },
+        {
+          "option": "デバイス幅"
+        },
+        {
+          "option": "最小幅",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Flexbox で項目を横軸に沿って配置するために使用される CSS プロパティはどれですか?",
+      "options": [
+        {
+          "option": "フレックスアライン"
+        },
+        {
+          "option": "コンテンツの正当化"
+        },
+        {
+          "option": "コンテンツの整列"
+        },
+        {
+          "option": "アイテムの整列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "特定の ID を持つ要素をターゲットにするセレクターはどれですか?",
+      "options": [
+        {
+          "option": ".className"
+        },
+        {
+          "option": "*"
+        },
+        {
+          "option": "要素名"
+        },
+        {
+          "option": "#idName",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSS グリッドの「fr」ユニットは何を表しますか?",
+      "options": [
+        {
+          "option": "小数単位",
+          "is_answer": true
+        },
+        {
+          "option": "フリースペース"
+        },
+        {
+          "option": "フレキシブルな列"
+        },
+        {
+          "option": "固定比率"
+        }
+      ]
+    },
+    {
+      "question": "要素を非表示にし、レイアウト内のスペースを維持するプロパティはどれですか?",
+      "options": [
+        {
+          "option": "z インデックス: -1"
+        },
+        {
+          "option": "表示: なし"
+        },
+        {
+          "option": "可視性: 非表示",
+          "is_answer": true
+        },
+        {
+          "option": "不透明度: 0"
+        }
+      ]
+    },
+    {
+      "question": "配置された要素の重なり順を制御する CSS プロパティはどれですか?",
+      "options": [
+        {
+          "option": "レイヤーの順序"
+        },
+        {
+          "option": "位置インデックス"
+        },
+        {
+          "option": "スタック順序"
+        },
+        {
+          "option": "Zインデックス",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「display」プロパティのどの値がフレックスコンテナを作成しますか?",
+      "options": [
+        {
+          "option": "インライン"
+        },
+        {
+          "option": "ブロック"
+        },
+        {
+          "option": "グリッド"
+        },
+        {
+          "option": "フレックス",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マウスを上に置いたときに要素をターゲットにする CSS 疑似クラスはどれですか?",
+      "options": [
+        {
+          "option": ":アクティブ"
+        },
+        {
+          "option": ":ホバー",
+          "is_answer": true
+        },
+        {
+          "option": ":フォーカス"
+        },
+        {
+          "option": ":訪問しました"
+        }
+      ]
+    },
+    {
+      "question": "「box-sizing: border-box」プロパティの目的は何ですか?",
+      "options": [
+        {
+          "option": "幅にマージンを追加します"
+        },
+        {
+          "option": "境界線を削除します"
+        },
+        {
+          "option": "幅にはパディングとボーダーが含まれます",
+          "is_answer": true
+        },
+        {
+          "option": "ボックスの影を設定します"
+        }
+      ]
+    },
+    {
+      "question": "テキストの色を変更するにはどのプロパティが使用されますか?",
+      "options": [
+        {
+          "option": "色",
+          "is_answer": true
+        },
+        {
+          "option": "フォントの色"
+        },
+        {
+          "option": "文字色"
+        },
+        {
+          "option": "前景"
+        }
+      ]
+    },
+    {
+      "question": "ルート要素のフォント サイズに相対的な CSS 単位はどれですか?",
+      "options": [
+        {
+          "option": "うーん"
+        },
+        {
+          "option": "レム",
+          "is_answer": true
+        },
+        {
+          "option": "えっと"
+        },
+        {
+          "option": "ピクセル"
+        }
+      ]
+    },
+    {
+      "question": "要素の境界線の外側のスペースを定義するプロパティはどれですか?",
+      "options": [
+        {
+          "option": "概要"
+        },
+        {
+          "option": "境界線の間隔"
+        },
+        {
+          "option": "パディング"
+        },
+        {
+          "option": "マージン",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ページ上のすべての要素を選択する CSS セレクターはどれですか?",
+      "options": [
+        {
+          "option": "*",
+          "is_answer": true
+        },
+        {
+          "option": "体"
+        },
+        {
+          "option": "html"
+        },
+        {
+          "option": "全て"
+        }
+      ]
+    },
+    {
+      "question": "テキストを太字にするためにどのプロパティが使用されますか?",
+      "options": [
+        {
+          "option": "大胆な"
+        },
+        {
+          "option": "フォントスタイル"
+        },
+        {
+          "option": "フォントの太さ",
+          "is_answer": true
+        },
+        {
+          "option": "テキストの太さ"
+        }
+      ]
+    },
+    {
+      "question": "丸い角を作成するにはどの CSS プロパティが使用されますか?",
+      "options": [
+        {
+          "option": "丸い角"
+        },
+        {
+          "option": "コーナー半径"
+        },
+        {
+          "option": "境界半径",
+          "is_answer": true
+        },
+        {
+          "option": "ボーダーラウンド"
+        }
+      ]
+    },
+    {
+      "question": "最初の HTML ドキュメントが完全にロードされ、解析されたときに発生するイベントはどれですか?",
+      "options": [
+        {
+          "option": "DOMコンテンツロード済み",
+          "is_answer": true
+        },
+        {
+          "option": "荷降ろし前"
+        },
+        {
+          "option": "準備完了状態変更"
+        },
+        {
+          "option": "負荷をかける"
+        }
+      ]
+    },
+    {
+      "question": "addEventListener によって追加されたイベント リスナーのデフォルトのフェーズは何ですか?",
+      "options": [
+        {
+          "option": "泡立つ",
+          "is_answer": true
+        },
+        {
+          "option": "なし"
+        },
+        {
+          "option": "捕獲中"
+        },
+        {
+          "option": "ターゲット"
+        }
+      ]
+    },
+    {
+      "question": "イベントが DOM ツリーの上に伝播するのを阻止するために使用される方法はどれですか?",
+      "options": [
+        {
+          "option": "防止デフォルト()"
+        },
+        {
+          "option": "cancelBubble()"
+        },
+        {
+          "option": "stopImmediatePropagation()"
+        },
+        {
+          "option": "stopPropagation()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "イベント委任の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "デフォルトのブラウザ動作の防止"
+        },
+        {
+          "option": "DOM レンダリングの高速化"
+        },
+        {
+          "option": "イベントキャプチャの有効化"
+        },
+        {
+          "option": "アタッチするリスナーの数を減らすことによるメモリ効率の向上",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "イベント オブジェクトのどのプロパティが、イベントをトリガーした要素を参照していますか?",
+      "options": [
+        {
+          "option": "現在のターゲット"
+        },
+        {
+          "option": "ターゲット",
+          "is_answer": true
+        },
+        {
+          "option": "src要素"
+        },
+        {
+          "option": "オリジナルターゲット"
+        }
+      ]
+    },
+    {
+      "question": "DOM 階層内のブラウザ ウィンドウを表すオブジェクトはどれですか?",
+      "options": [
+        {
+          "option": "窓",
+          "is_answer": true
+        },
+        {
+          "option": "文書"
+        },
+        {
+          "option": "画面"
+        },
+        {
+          "option": "ナビゲーター"
+        }
+      ]
+    },
+    {
+      "question": "PreventDefault() は何をするのでしょうか?",
+      "options": [
+        {
+          "option": "イベントのバブリングを停止します"
+        },
+        {
+          "option": "イベントリスナーを削除します"
+        },
+        {
+          "option": "イベントのデフォルトアクションをキャンセルします",
+          "is_answer": true
+        },
+        {
+          "option": "スクリプトの実行を阻止します"
+        }
+      ]
+    },
+    {
+      "question": "DOM 内に新しい要素を作成するにはどの方法が使用されますか?",
+      "options": [
+        {
+          "option": "document.newNode()"
+        },
+        {
+          "option": "document.appendChild()"
+        },
+        {
+          "option": "document.createElement()",
+          "is_answer": true
+        },
+        {
+          "option": "document.createNode()"
+        }
+      ]
+    },
+    {
+      "question": "イベント伝播モデルでは、フェーズの順序は何ですか?",
+      "options": [
+        {
+          "option": "キャプチャ、ターゲット、バブリング",
+          "is_answer": true
+        },
+        {
+          "option": "ターゲット、キャプチャ、バブリング"
+        },
+        {
+          "option": "キャプチャ、バブリング、ターゲット"
+        },
+        {
+          "option": "バブリング、ターゲット、キャプチャ"
+        }
+      ]
+    },
+    {
+      "question": "要素とそのすべての子孫のテキスト コンテンツを返すプロパティはどれですか?",
+      "options": [
+        {
+          "option": "テキストコンテンツ",
+          "is_answer": true
+        },
+        {
+          "option": "内部テキスト"
+        },
+        {
+          "option": "内部HTML"
+        },
+        {
+          "option": "ノード値"
+        }
+      ]
+    },
+    {
+      "question": "イベントリスナーを削除するにはどうすればよいですか?",
+      "options": [
+        {
+          "option": "削除イベントリスナー()",
+          "is_answer": true
+        },
+        {
+          "option": "deleteEventListener()"
+        },
+        {
+          "option": "オフ()"
+        },
+        {
+          "option": "クリアイベントリスナー()"
+        }
+      ]
+    },
+    {
+      "question": "CSS セレクターに一致する最初の要素を選択するにはどの方法が使用されますか?",
+      "options": [
+        {
+          "option": "querySelector()",
+          "is_answer": true
+        },
+        {
+          "option": "querySelectorAll()"
+        },
+        {
+          "option": "getElementsByClassName()"
+        },
+        {
+          "option": "getElementById()"
+        }
+      ]
+    },
+    {
+      "question": "innerHTML と textContent の違いは何ですか?",
+      "options": [
+        {
+          "option": "innerHTML は HTML タグを解析しますが、textContent は解析しません",
+          "is_answer": true
+        },
+        {
+          "option": "innerHTML は textContent より高速です"
+        },
+        {
+          "option": "textContent は HTML タグを解析しますが、innerHTML は解析しません"
+        },
+        {
+          "option": "それらは同一です"
+        }
+      ]
+    },
+    {
+      "question": "ドキュメントにアクセスするためにウィンドウ オブジェクトのどのプロパティが使用されますか?",
+      "options": [
+        {
+          "option": "ルート"
+        },
+        {
+          "option": "体"
+        },
+        {
+          "option": "文書",
+          "is_answer": true
+        },
+        {
+          "option": "ドム"
+        }
+      ]
+    },
+    {
+      "question": "Event オブジェクトの「bubbles」プロパティは何を示していますか?",
+      "options": [
+        {
+          "option": "イベントが中止になるかどうか"
+        },
+        {
+          "option": "イベントのフェーズ"
+        },
+        {
+          "option": "イベントが DOM をバブルアップするかどうか",
+          "is_answer": true
+        },
+        {
+          "option": "イベントが信頼できるかどうか"
+        }
+      ]
+    },
+    {
+      "question": "親ノードの最後の子としてノードを挿入するにはどの方法が使用されますか?",
+      "options": [
+        {
+          "option": "replaceChild()"
+        },
+        {
+          "option": "削除子()"
+        },
+        {
+          "option": "appendChild()",
+          "is_answer": true
+        },
+        {
+          "option": "insertBefore()"
+        }
+      ]
+    },
+    {
+      "question": "addEventListener の「capture」オプションの目的は何ですか?",
+      "options": [
+        {
+          "option": "キャプチャフェーズ中にイベントをトリガーするには",
+          "is_answer": true
+        },
+        {
+          "option": "バブリングフェーズ中にイベントをトリガーするには"
+        },
+        {
+          "option": "イベントの伝播を停止するには"
+        },
+        {
+          "option": "イベントのバブリングを防ぐには"
+        }
+      ]
+    },
+    {
+      "question": "指定されたノードの親ノードを返すプロパティはどれですか?",
+      "options": [
+        {
+          "option": "子供たち"
+        },
+        {
+          "option": "親要素"
+        },
+        {
+          "option": "子ノード"
+        },
+        {
+          "option": "親ノード",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "getElementById を介して存在しない要素にアクセスすると、結果はどうなりますか?",
+      "options": [
+        {
+          "option": "偽"
+        },
+        {
+          "option": "ヌル",
+          "is_answer": true
+        },
+        {
+          "option": "エラー"
+        },
+        {
+          "option": "未定義"
+        }
+      ]
+    },
+    {
+      "question": "要素がフォーカスを失ったときにトリガーされるイベントはどれですか?",
+      "options": [
+        {
+          "option": "フォーカスアウト"
+        },
+        {
+          "option": "入力"
+        },
+        {
+          "option": "ぼかし",
+          "is_answer": true
+        },
+        {
+          "option": "変化する"
+        }
+      ]
+    },
+    {
+      "question": "JavaScript イベント ループ内のマイクロタスクは次のうちどれですか?",
+      "options": [
+        {
+          "option": "setTimeout コールバック"
+        },
+        {
+          "option": "I/O操作"
+        },
+        {
+          "option": "Promise 解決コールバック",
+          "is_answer": true
+        },
+        {
+          "option": "setInterval コールバック"
+        }
+      ]
+    },
+    {
+      "question": "XMLHttpRequest と Fetch API の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "フェッチはデフォルトで同期です"
+        },
+        {
+          "option": "Fetch は Promises を使用しますが、XHR はコールバックを使用します",
+          "is_answer": true
+        },
+        {
+          "option": "フェッチでは JSON を処理できません"
+        },
+        {
+          "option": "XHR はストリーミングをネイティブにサポートします"
+        }
+      ]
+    },
+    {
+      "question": "JavaScript で JSON 文字列を解析するにはどの方法が使用されますか?",
+      "options": [
+        {
+          "option": "JSON.stringify()"
+        },
+        {
+          "option": "JSON.decode()"
+        },
+        {
+          "option": "JSON.parse()",
+          "is_answer": true
+        },
+        {
+          "option": "JSON.read()"
+        }
+      ]
+    },
+    {
+      "question": "try-catch ブロックでキャッチされない非同期関数でエラーが発生した場合はどうなりますか?",
+      "options": [
+        {
+          "option": "関数によって返された Promise が拒否されました",
+          "is_answer": true
+        },
+        {
+          "option": "イベントループが停止する"
+        },
+        {
+          "option": "ブラウザがクラッシュする"
+        },
+        {
+          "option": "スクリプトは黙って続行されます"
+        }
+      ]
+    },
+    {
+      "question": "イベント ループ内のマクロタスクは次のうちどれですか?",
+      "options": [
+        {
+          "option": "キューマイクロタスク"
+        },
+        {
+          "option": "setTimeout",
+          "is_answer": true
+        },
+        {
+          "option": "約束してください。それでは"
+        },
+        {
+          "option": "突然変異観察者"
+        }
+      ]
+    },
+    {
+      "question": "HTTP エラー ステータス (404 など) が発生した場合の Fetch API のデフォルトの動作は何ですか?",
+      "options": [
+        {
+          "option": "要求を無視します"
+        },
+        {
+          "option": "例外がスローされます"
+        },
+        {
+          "option": "それは約束を拒否します"
+        },
+        {
+          "option": "プロミスは普通に解決します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Promise が解決されるまで非同期関数の実行を一時停止するために使用されるキーワードはどれですか?",
+      "options": [
+        {
+          "option": "一時停止"
+        },
+        {
+          "option": "収量"
+        },
+        {
+          "option": "待ってください"
+        },
+        {
+          "option": "待つ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "正常に完了した Promise はどのような状態ですか?",
+      "options": [
+        {
+          "option": "解決済み"
+        },
+        {
+          "option": "完了しました"
+        },
+        {
+          "option": "満たされた",
+          "is_answer": true
+        },
+        {
+          "option": "終わった"
+        }
+      ]
+    },
+    {
+      "question": "古いブラウザで非同期 HTTP リクエストを送信するために使用されるオブジェクトはどれですか?",
+      "options": [
+        {
+          "option": "リクエスト"
+        },
+        {
+          "option": "HTTPクライアント"
+        },
+        {
+          "option": "XMLHttpRequest",
+          "is_answer": true
+        },
+        {
+          "option": "フェッチ"
+        }
+      ]
+    },
+    {
+      "question": "Promise.all() の目的は何ですか?",
+      "options": [
+        {
+          "option": "Promise を順番に実行するには"
+        },
+        {
+          "option": "すべての約束をキャンセルするには"
+        },
+        {
+          "option": "すべての Promise のエラーを検出するには"
+        },
+        {
+          "option": "すべての約束が解決されるまで待つ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Promise チェーンのエラーを処理する有効な方法は次のうちどれですか?",
+      "options": [
+        {
+          "option": ".error()"
+        },
+        {
+          "option": ".catch()",
+          "is_answer": true
+        },
+        {
+          "option": ".fail()"
+        },
+        {
+          "option": ".reject()"
+        }
+      ]
+    },
+    {
+      "question": "「async」キーワードを関数の前に置くとどうなりますか?",
+      "options": [
+        {
+          "option": "関数が確実に Promise を返すようにします",
+          "is_answer": true
+        },
+        {
+          "option": "関数を同期させます"
+        },
+        {
+          "option": "関数を別のスレッドで実行します"
+        },
+        {
+          "option": "イベントループを無効にします"
+        }
+      ]
+    },
+    {
+      "question": "JavaScript オブジェクトを JSON 文字列に変換するにはどのメソッドが使用されますか?",
+      "options": [
+        {
+          "option": "JSON.stringify()",
+          "is_answer": true
+        },
+        {
+          "option": "JSON.parse()"
+        },
+        {
+          "option": "JSON.serialize()"
+        },
+        {
+          "option": "JSON.toObject()"
+        }
+      ]
+    },
+    {
+      "question": "イベント ループでは、マイクロタスクはいつ実行されますか?",
+      "options": [
+        {
+          "option": "スクリプト実行全体の終了時"
+        },
+        {
+          "option": "現在のタスクの直後、次のマクロタスクの前",
+          "is_answer": true
+        },
+        {
+          "option": "CPUがアイドル状態のときのみ"
+        },
+        {
+          "option": "現在のタスクが開始される前に"
+        }
+      ]
+    },
+    {
+      "question": "引数なしで fetch() を呼び出した結果はどうなりますか?",
+      "options": [
+        {
+          "option": "空のオブジェクトを返します"
+        },
+        {
+          "option": "現在のページを取得します"
+        },
+        {
+          "option": "null を返します"
+        },
+        {
+          "option": "TypeError がスローされます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "有効な Promise 状態は次のうちどれですか?",
+      "options": [
+        {
+          "option": "走っている"
+        },
+        {
+          "option": "保留中",
+          "is_answer": true
+        },
+        {
+          "option": "アクティブな"
+        },
+        {
+          "option": "待っています"
+        }
+      ]
+    },
+    {
+      "question": "生の Promise よりも async/await を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "セキュリティの向上"
+        },
+        {
+          "option": "自動メモリ管理"
+        },
+        {
+          "option": "よりクリーンで読みやすいコード",
+          "is_answer": true
+        },
+        {
+          "option": "実行速度の高速化"
+        }
+      ]
+    },
+    {
+      "question": "Fetch リクエストで JSON データを送信するために一般的に使用されるヘッダーはどれですか?",
+      "options": [
+        {
+          "option": "受け入れる: application/json"
+        },
+        {
+          "option": "データ型: json"
+        },
+        {
+          "option": "エンコーディング: json"
+        },
+        {
+          "option": "コンテンツタイプ: application/json",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Promise チェーンの「finally」ブロックは何をするのでしょうか?",
+      "options": [
+        {
+          "option": "成功または失敗に関係なく実行されます",
+          "is_answer": true
+        },
+        {
+          "option": "失敗時のみ実行"
+        },
+        {
+          "option": "成功した場合にのみ実行されます"
+        },
+        {
+          "option": "約束の連鎖を止める"
+        }
+      ]
+    },
+    {
+      "question": "フェッチで使用される有効な HTTP メソッドではないものは次のうちどれですか?",
+      "options": [
+        {
+          "option": "ゲット"
+        },
+        {
+          "option": "置く"
+        },
+        {
+          "option": "送信",
+          "is_answer": true
+        },
+        {
+          "option": "投稿"
+        }
+      ]
+    },
+    {
+      "question": "モバイルファーストデザインの主な目標は何ですか?",
+      "options": [
+        {
+          "option": "最初に最小の画面サイズに合わせて設計する",
+          "is_answer": true
+        },
+        {
+          "option": "まずはデスクトップ向けにデザインする"
+        },
+        {
+          "option": "デスクトップユーザーを無視する"
+        },
+        {
+          "option": "モバイル固有のフレームワークのみを使用する"
+        }
+      ]
+    },
+    {
+      "question": "レスポンシブ デザインでビューポートを制御するために不可欠なメタ タグはどれですか?",
+      "options": [
+        {
+          "option": "<meta name='viewport' content='width=1024'>"
+        },
+        {
+          "option": "<meta name='response' content='true'>"
+        },
+        {
+          "option": "<meta name='viewport' content='width=デバイス幅、初期スケール=1.0'>",
+          "is_answer": true
+        },
+        {
+          "option": "<meta name='viewport' content='fixed'>"
+        }
+      ]
+    },
+    {
+      "question": "流体グリッドを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "要素のピクセル幅は固定されています"
+        },
+        {
+          "option": "要素は画面の幅に基づいて比例してサイズ変更されます",
+          "is_answer": true
+        },
+        {
+          "option": "要素は絶対位置指定のみを使用します"
+        },
+        {
+          "option": "小さな画面では要素が非表示になります"
+        }
+      ]
+    },
+    {
+      "question": "CSS メディア クエリのブレークポイントとは何ですか?",
+      "options": [
+        {
+          "option": "ブラウザがクラッシュするポイント"
+        },
+        {
+          "option": "画像の読み込みが停止するポイント"
+        },
+        {
+          "option": "画面サイズに合わせてレイアウトが変わる箇所",
+          "is_answer": true
+        },
+        {
+          "option": "CSSコードが無視される箇所"
+        }
+      ]
+    },
+    {
+      "question": "<img> タグの「srcset」属性の目的は何ですか?",
+      "options": [
+        {
+          "option": "画像に枠線を追加するには"
+        },
+        {
+          "option": "異なる画面解像度に複数の画像ソースを提供するには",
+          "is_answer": true
+        },
+        {
+          "option": "画像をアニメーション化するには"
+        },
+        {
+          "option": "画像の幅を 100% に設定するには"
+        }
+      ]
+    },
+    {
+      "question": "流動的なレイアウトを作成するにはどの CSS ユニットが最適ですか?",
+      "options": [
+        {
+          "option": "ピクセル (ピクセル)"
+        },
+        {
+          "option": "ポイント(pt)"
+        },
+        {
+          "option": "インチ (インチ)"
+        },
+        {
+          "option": "パーセンテージ (%)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ビューポートメタタグの「initial-scale=1.0」は何をしますか?",
+      "options": [
+        {
+          "option": "ページの読み込み時にズーム レベルを 100% に設定します。",
+          "is_answer": true
+        },
+        {
+          "option": "ズームを完全に無効にします"
+        },
+        {
+          "option": "ページ幅を 1.0 ピクセルに設定します"
+        },
+        {
+          "option": "ページを強制的に横向きにします"
+        }
+      ]
+    },
+    {
+      "question": "画像をレスポンシブにするために一般的に使用される CSS プロパティはどれですか?",
+      "options": [
+        {
+          "option": "高さ: 自動"
+        },
+        {
+          "option": "幅: 1000ピクセル"
+        },
+        {
+          "option": "最大幅: 100%",
+          "is_answer": true
+        },
+        {
+          "option": "表示: ブロック"
+        }
+      ]
+    },
+    {
+      "question": "「srcset」と組み合わせて使用される「sizes」属性は何ですか?",
+      "options": [
+        {
+          "option": "画像の意図された表示サイズをブラウザに伝えるには",
+          "is_answer": true
+        },
+        {
+          "option": "ファイルサイズ制限を設定するには"
+        },
+        {
+          "option": "画像の代替テキストを設定するには"
+        },
+        {
+          "option": "画像の縦横比を定義するには"
+        }
+      ]
+    },
+    {
+      "question": "モバイルファーストのデザインがパフォーマンスの点で優れていると考えられるのはなぜですか?",
+      "options": [
+        {
+          "option": "開発者は重要なコンテンツを優先する必要があります",
+          "is_answer": true
+        },
+        {
+          "option": "より多くの JavaScript を使用します"
+        },
+        {
+          "option": "CSSメディアクエリを無視します"
+        },
+        {
+          "option": "より大きな画像が必要です"
+        }
+      ]
+    },
+    {
+      "question": "幅が指定されていない場合のブロックレベル要素のデフォルトの動作は何ですか?",
+      "options": [
+        {
+          "option": "内容に合わせて縮小します"
+        },
+        {
+          "option": "消えてしまう"
+        },
+        {
+          "option": "コンテナの幅いっぱいに広がる",
+          "is_answer": true
+        },
+        {
+          "option": "左に浮きます"
+        }
+      ]
+    },
+    {
+      "question": "画面幅の検出にはどのメディア機能が一般的に使用されますか?",
+      "options": [
+        {
+          "option": "最小幅",
+          "is_answer": true
+        },
+        {
+          "option": "最小高さ"
+        },
+        {
+          "option": "向き"
+        },
+        {
+          "option": "解像度"
+        }
+      ]
+    },
+    {
+      "question": "「em」や「rem」などの相対単位を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "常にピクセルよりも大きくなります"
+        },
+        {
+          "option": "モバイルでのみサポートされています"
+        },
+        {
+          "option": "ユーザー設定または親要素に基づいてスケールします。",
+          "is_answer": true
+        },
+        {
+          "option": "レンダリングが高速です"
+        }
+      ]
+    },
+    {
+      "question": "ビューポートのメタタグが見つからない場合はどうなりますか?",
+      "options": [
+        {
+          "option": "イメージが崩れてしまいます"
+        },
+        {
+          "option": "モバイル ブラウザでは、ページがデスクトップ上にあるかのように表示される場合があります。",
+          "is_answer": true
+        },
+        {
+          "option": "CSSは適用されません"
+        },
+        {
+          "option": "ページが読み込まれません"
+        }
+      ]
+    },
+    {
+      "question": "レスポンシブ グリッドに最も効果的な CSS レイアウト モデルはどれですか?",
+      "options": [
+        {
+          "option": "テーブルベースのレイアウト"
+        },
+        {
+          "option": "フレックスボックスとCSSグリッド",
+          "is_answer": true
+        },
+        {
+          "option": "フロートベースのレイアウト"
+        },
+        {
+          "option": "絶対位置決め"
+        }
+      ]
+    },
+    {
+      "question": "CSS の「メディア クエリ」の目的は何ですか?",
+      "options": [
+        {
+          "option": "デバイスの特性に基づいてスタイルを適用するには",
+          "is_answer": true
+        },
+        {
+          "option": "フォントファミリーを定義するには"
+        },
+        {
+          "option": "背景色を設定するには"
+        },
+        {
+          "option": "外部スクリプトをロードするには"
+        }
+      ]
+    },
+    {
+      "question": "レスポンシブ画像の「max-width」は何をしますか?",
+      "options": [
+        {
+          "option": "画像を無効にします"
+        },
+        {
+          "option": "画像を可能な最大サイズに設定します"
+        },
+        {
+          "option": "画像がコンテナの幅を超えないようにする",
+          "is_answer": true
+        },
+        {
+          "option": "画像を強制的に正方形にします"
+        }
+      ]
+    },
+    {
+      "question": "タブレットの一般的なブレークポイントは次のうちどれですか?",
+      "options": [
+        {
+          "option": "1920ピクセル"
+        },
+        {
+          "option": "320ピクセル"
+        },
+        {
+          "option": "768ピクセル",
+          "is_answer": true
+        },
+        {
+          "option": "100ピクセル"
+        }
+      ]
+    },
+    {
+      "question": "レスポンシブ画像に「img」要素ではなく「picture」要素を使用する利点は何ですか?",
+      "options": [
+        {
+          "option": "異なるレイアウトに異なる画像を提供することでアートディレクションが可能になります",
+          "is_answer": true
+        },
+        {
+          "option": "画像を自動で圧縮してくれる"
+        },
+        {
+          "option": "読み込みが早いです"
+        },
+        {
+          "option": "入力しやすくなります"
+        }
+      ]
+    },
+    {
+      "question": "レスポンシブ Web デザインの主な目標は何ですか?",
+      "options": [
+        {
+          "option": "Web サイトがすべてのデバイスで同一に見えるようにするには"
+        },
+        {
+          "option": "すべてのデバイスで最適な視聴体験を提供するため",
+          "is_answer": true
+        },
+        {
+          "option": "ページ数を減らすには"
+        },
+        {
+          "option": "画像数を増やすには"
+        }
+      ]
+    },
+    {
+      "question": "クライアントからサーバーへの各リクエストに、リクエストを理解するために必要なすべての情報が含まれている必要がある REST 制約はどれですか?",
+      "options": [
+        {
+          "option": "ステートレス",
+          "is_answer": true
+        },
+        {
+          "option": "階層化システム"
+        },
+        {
+          "option": "均一なインターフェース"
+        },
+        {
+          "option": "キャッシュ可能"
+        }
+      ]
+    },
+    {
+      "question": "RESTful API で新しいリソースを作成するために通常どの HTTP メソッドが使用されますか?",
+      "options": [
+        {
+          "option": "投稿",
+          "is_answer": true
+        },
+        {
+          "option": "置く"
+        },
+        {
+          "option": "ゲット"
+        },
+        {
+          "option": "削除"
+        }
+      ]
+    },
+    {
+      "question": "データの取得に関して、REST API と比較した GraphQL の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "より多くのネットワークリクエストが必要です"
+        },
+        {
+          "option": "HTTPステータスコードに厳密に従います"
+        },
+        {
+          "option": "JSON の代わりに XML を使用します"
+        },
+        {
+          "option": "オーバーフェッチとアンダーフェッチを防止します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "べき等であり、既存のリソースを完全に更新するために使用される HTTP メソッドはどれですか?",
+      "options": [
+        {
+          "option": "置く",
+          "is_answer": true
+        },
+        {
+          "option": "ゲット"
+        },
+        {
+          "option": "投稿"
+        },
+        {
+          "option": "パッチ"
+        }
+      ]
+    },
+    {
+      "question": "REST アーキテクチャでは、「統一インターフェイス」制約は何を意味しますか?",
+      "options": [
+        {
+          "option": "サーバーはクライアントのセッション状態を保存する必要があります"
+        },
+        {
+          "option": "GET リクエストのみが許可されます"
+        },
+        {
+          "option": "すべてのクライアントは同じプログラミング言語を使用する必要があります"
+        },
+        {
+          "option": "リソースと対話する標準化された方法",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "最新の REST API でリクエストおよびレスポンスの本文に最も一般的に使用されるデータ形式はどれですか?",
+      "options": [
+        {
+          "option": "HTML"
+        },
+        {
+          "option": "JSON",
+          "is_answer": true
+        },
+        {
+          "option": "XML"
+        },
+        {
+          "option": "YAML"
+        }
+      ]
+    },
+    {
+      "question": "RESTful サービスの「DELETE」メソッドの目的は何ですか?",
+      "options": [
+        {
+          "option": "特定のリソースを削除するには",
+          "is_answer": true
+        },
+        {
+          "option": "新しいリソースを作成するには"
+        },
+        {
+          "option": "リソースを部分的に更新するには"
+        },
+        {
+          "option": "リソースを取得するには"
+        }
+      ]
+    },
+    {
+      "question": "クライアントが返されるデータの構造を定義できるようにする GraphQL の概念はどれですか?",
+      "options": [
+        {
+          "option": "クエリ",
+          "is_answer": true
+        },
+        {
+          "option": "スキーマ"
+        },
+        {
+          "option": "リゾルバー"
+        },
+        {
+          "option": "突然変異"
+        }
+      ]
+    },
+    {
+      "question": "リソースが正常に作成されたことを示す HTTP ステータス コードはどれですか?",
+      "options": [
+        {
+          "option": "404 見つかりません"
+        },
+        {
+          "option": "200 OK"
+        },
+        {
+          "option": "500 内部サーバーエラー"
+        },
+        {
+          "option": "201 件が作成されました",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "REST の「キャッシュ可能」制約は何を意味しますか?",
+      "options": [
+        {
+          "option": "応答はそれ自体をキャッシュ可能かどうかを定義する必要があります",
+          "is_answer": true
+        },
+        {
+          "option": "サーバーはすべてのリクエストをキャッシュする必要があります"
+        },
+        {
+          "option": "RESTではキャッシュは禁止されています"
+        },
+        {
+          "option": "すべてのデータはクライアントによってキャッシュされる必要があります"
+        }
+      ]
+    },
+    {
+      "question": "リソースを部分的に更新するにはどの HTTP メソッドが使用されますか?",
+      "options": [
+        {
+          "option": "置く"
+        },
+        {
+          "option": "投稿"
+        },
+        {
+          "option": "パッチ",
+          "is_answer": true
+        },
+        {
+          "option": "ゲット"
+        }
+      ]
+    },
+    {
+      "question": "GraphQL では、「ミューテーション」は何に使用されますか?",
+      "options": [
+        {
+          "option": "認証の処理"
+        },
+        {
+          "option": "サーバー側データの変更",
+          "is_answer": true
+        },
+        {
+          "option": "データ型の定義"
+        },
+        {
+          "option": "データの取得"
+        }
+      ]
+    },
+    {
+      "question": "REST の 'GET' メソッドの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "リソースを削除するには"
+        },
+        {
+          "option": "リソースの表現を取得するには",
+          "is_answer": true
+        },
+        {
+          "option": "既存のリソースを更新するには"
+        },
+        {
+          "option": "新しいリソースを作成するには"
+        }
+      ]
+    },
+    {
+      "question": "クライアント側のエラーによりクライアントのリクエストを処理できなかったことを示す HTTP ステータス コードはどれですか?",
+      "options": [
+        {
+          "option": "2xx (例: 200 OK)"
+        },
+        {
+          "option": "5xx (例: 500 内部サーバー エラー)"
+        },
+        {
+          "option": "4xx (例: 400 Bad Request)",
+          "is_answer": true
+        },
+        {
+          "option": "3xx (例: 301 は永久に移動されました)"
+        }
+      ]
+    },
+    {
+      "question": "REST アーキテクチャにおける「階層化システム」の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "クライアントにサーバー構造を強制的に知らせます"
+        },
+        {
+          "option": "HTTPメソッドの数を減らす"
+        },
+        {
+          "option": "ネットワーク遅延が増加する"
+        },
+        {
+          "option": "スケーラビリティとセキュリティの向上",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RESTful サービスの中核原則は次のうちどれですか?",
+      "options": [
+        {
+          "option": "ステートレス通信",
+          "is_answer": true
+        },
+        {
+          "option": "クライアントとサーバー間の緊密な結合"
+        },
+        {
+          "option": "独自のプロトコルの使用"
+        },
+        {
+          "option": "ステートフルセッション"
+        }
+      ]
+    },
+    {
+      "question": "GraphQL の「スキーマ」は何を定義しますか?",
+      "options": [
+        {
+          "option": "API で使用できるタイプ、クエリ、およびミューテーション",
+          "is_answer": true
+        },
+        {
+          "option": "クライアントのIPアドレス"
+        },
+        {
+          "option": "サーバーの物理的な場所"
+        },
+        {
+          "option": "データベースのパスワード"
+        }
+      ]
+    },
+    {
+      "question": "サーバーが予期しない状況に遭遇したときに返される HTTP ステータス コードはどれですか?",
+      "options": [
+        {
+          "option": "404 見つかりません"
+        },
+        {
+          "option": "200 OK"
+        },
+        {
+          "option": "500 内部サーバーエラー",
+          "is_answer": true
+        },
+        {
+          "option": "403 禁止"
+        }
+      ]
+    },
+    {
+      "question": "GraphQL における「リゾルバー」の主な役割は何ですか?",
+      "options": [
+        {
+          "option": "応答を暗号化するには"
+        },
+        {
+          "option": "特定のフィールドのデータを取得するには",
+          "is_answer": true
+        },
+        {
+          "option": "データベーススキーマを保存するには"
+        },
+        {
+          "option": "ユーザー入力を検証するには"
+        }
+      ]
+    },
+    {
+      "question": "クライアントがサーバーの内部実装を知る必要がないことを保証する制約はどれですか?",
+      "options": [
+        {
+          "option": "キャッシュ可能"
+        },
+        {
+          "option": "クライアントとサーバーの分離"
+        },
+        {
+          "option": "均一なインターフェース",
+          "is_answer": true
+        },
+        {
+          "option": "ステートレス"
+        }
+      ]
+    },
+    {
+      "question": "ターゲット サーバーに永続的に保存される悪意のあるスクリプトが含まれる XSS のタイプはどれですか?",
+      "options": [
+        {
+          "option": "保存された XSS",
+          "is_answer": true
+        },
+        {
+          "option": "DOMベースのXSS"
+        },
+        {
+          "option": "反射型 XSS"
+        },
+        {
+          "option": "ブラインド XSS"
+        }
+      ]
+    },
+    {
+      "question": "CSRF トークンの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "SQLインジェクション攻撃を防ぐには"
+        },
+        {
+          "option": "データベースクエリを高速化するには"
+        },
+        {
+          "option": "ユーザーのパスワードを暗号化するには"
+        },
+        {
+          "option": "リクエストがユーザーによって意図的に開始されたことを確認するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "コンテンツ セキュリティ ポリシー (CSP) の実装にはどの HTTP ヘッダーが使用されますか?",
+      "options": [
+        {
+          "option": "厳格な輸送セキュリティ"
+        },
+        {
+          "option": "X-コンテンツタイプ-オプション"
+        },
+        {
+          "option": "コンテンツセキュリティポリシー",
+          "is_answer": true
+        },
+        {
+          "option": "X フレーム オプション"
+        }
+      ]
+    },
+    {
+      "question": "Reflected XSS では、悪意のあるスクリプトは通常どこに埋め込まれますか?",
+      "options": [
+        {
+          "option": "URLパラメータ内",
+          "is_answer": true
+        },
+        {
+          "option": "サーバーログ内"
+        },
+        {
+          "option": "データベース内"
+        },
+        {
+          "option": "ブラウザのキャッシュ内"
+        }
+      ]
+    },
+    {
+      "question": "CSP は主に何から保護しますか?",
+      "options": [
+        {
+          "option": "クロスサイト スクリプティング (XSS) およびデータ インジェクション攻撃",
+          "is_answer": true
+        },
+        {
+          "option": "DDoS攻撃"
+        },
+        {
+          "option": "ブルートフォース攻撃"
+        },
+        {
+          "option": "中間者攻撃"
+        }
+      ]
+    },
+    {
+      "question": "CSRF リスクを軽減するために Cookie に追加できる属性はどれですか?",
+      "options": [
+        {
+          "option": "ドメイン"
+        },
+        {
+          "option": "同じサイト",
+          "is_answer": true
+        },
+        {
+          "option": "安全"
+        },
+        {
+          "option": "HTTPのみ"
+        }
+      ]
+    },
+    {
+      "question": "保存 XSS と反映 XSS の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "ブラウザの種類"
+        },
+        {
+          "option": "使用されるプログラミング言語"
+        },
+        {
+          "option": "スクリプトの永続化",
+          "is_answer": true
+        },
+        {
+          "option": "サーバーのオペレーティング システム"
+        }
+      ]
+    },
+    {
+      "question": "CSP のどのディレクティブが、スクリプトをロードできるソースを制限しますか?",
+      "options": [
+        {
+          "option": "img-src"
+        },
+        {
+          "option": "接続元"
+        },
+        {
+          "option": "スタイルソース"
+        },
+        {
+          "option": "スクリプトソース",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Web アプリケーションで XSS を防ぐ一般的な方法は何ですか?",
+      "options": [
+        {
+          "option": "JavaScriptを無効にする"
+        },
+        {
+          "option": "入力検証と出力エンコーディング",
+          "is_answer": true
+        },
+        {
+          "option": "複雑なパスワードを使用する"
+        },
+        {
+          "option": "HTTPSのみを使用する"
+        }
+      ]
+    },
+    {
+      "question": "CSRF トークンが見つからない、または無効な場合はどうなりますか?",
+      "options": [
+        {
+          "option": "リクエストは正常に処理されます"
+        },
+        {
+          "option": "ブラウザがクラッシュする"
+        },
+        {
+          "option": "サーバーがリクエストを拒否しました",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーは自動的にログアウトされます"
+        }
+      ]
+    },
+    {
+      "question": "同じオリジンからのスクリプトのみを許可する有効な CSP ポリシーは次のうちどれですか?",
+      "options": [
+        {
+          "option": "script-src 'unsafe-inline'"
+        },
+        {
+          "option": "スクリプトソース *"
+        },
+        {
+          "option": "スクリプトソース 'self'",
+          "is_answer": true
+        },
+        {
+          "option": "スクリプトソース「なし」"
+        }
+      ]
+    },
+    {
+      "question": "CSRF 攻撃の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "サーバーをクラッシュするには"
+        },
+        {
+          "option": "ユーザーのパスワードを盗むには"
+        },
+        {
+          "option": "ウェブサイトを改ざんするため"
+        },
+        {
+          "option": "認証されたユーザーに代わって未承認のアクションを実行するため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "インライン スクリプトの実行を妨げる CSP ディレクティブはどれですか?",
+      "options": [
+        {
+          "option": "script-src 'unsafe-inline'"
+        },
+        {
+          "option": "スクリプトソース「なし」"
+        },
+        {
+          "option": "スクリプト-src 'unsafe-eval'"
+        },
+        {
+          "option": "スクリプトソース 'self'",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Cookie の「SameSite」属性は何を防ぐために設計されていますか?",
+      "options": [
+        {
+          "option": "XSS 攻撃"
+        },
+        {
+          "option": "CSRF攻撃",
+          "is_answer": true
+        },
+        {
+          "option": "SQLインジェクション"
+        },
+        {
+          "option": "ブルートフォース"
+        }
+      ]
+    },
+    {
+      "question": "DOM ベース XSS の一般的なソースは次のうちどれですか?",
+      "options": [
+        {
+          "option": "セッションストレージ"
+        },
+        {
+          "option": "ローカルストレージ"
+        },
+        {
+          "option": "ドキュメント.クッキー"
+        },
+        {
+          "option": "location.hash",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSP の「unsafe-eval」ディレクティブでは何が許可されますか?",
+      "options": [
+        {
+          "option": "eval() および同様の関数の使用",
+          "is_answer": true
+        },
+        {
+          "option": "インラインスクリプトの使用"
+        },
+        {
+          "option": "CSS スタイルの使用"
+        },
+        {
+          "option": "外部スクリプトの読み込み"
+        }
+      ]
+    },
+    {
+      "question": "CSRF 対策トークンを使用することが重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "データベースへの不正アクセスを防ぐため"
+        },
+        {
+          "option": "ウェブサイトのパフォーマンスを向上させるため"
+        },
+        {
+          "option": "データ送信を暗号化するには"
+        },
+        {
+          "option": "リクエストが正規のアプリケーション UI からのものであることを確認するため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "XSS に対する防御策は次のうちどれですか?",
+      "options": [
+        {
+          "option": "コンテキストを意識した出力エンコーディング",
+          "is_answer": true
+        },
+        {
+          "option": "プレーンテキストの使用"
+        },
+        {
+          "option": "HTTPの使用"
+        },
+        {
+          "option": "Cookieを無効にする"
+        }
+      ]
+    },
+    {
+      "question": "SameSite Cookie 属性の「Strict」値の影響は何ですか?",
+      "options": [
+        {
+          "option": "Cookie はすべてのクロスサイトリクエストで送信されます"
+        },
+        {
+          "option": "Cookie は HTTPS 経由でのみ送信されます"
+        },
+        {
+          "option": "Cookie は送信されません"
+        },
+        {
+          "option": "Cookie はファーストパーティのコンテキストでのみ送信されます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSP の「report-uri」ディレクティブの目的は何ですか?",
+      "options": [
+        {
+          "option": "指定した URL に違反レポートを送信するには",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーアクティビティをログに記録するには"
+        },
+        {
+          "option": "すべてのスクリプトを許可するには"
+        },
+        {
+          "option": "すべてのスクリプトをブロックするには"
+        }
+      ]
+    },
+    {
+      "question": "単一の TCP 接続上で全二重通信チャネルを提供するプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "WebRTC"
+        },
+        {
+          "option": "ウェブソケット",
+          "is_answer": true
+        },
+        {
+          "option": "SSE"
+        },
+        {
+          "option": "HTTP/1.1"
+        }
+      ]
+    },
+    {
+      "question": "Server-Sent Events (SSE) の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "双方向ピアツーピア通信"
+        },
+        {
+          "option": "安全な VPN トンネルの確立"
+        },
+        {
+          "option": "サーバーからクライアントへの一方向データストリーミング",
+          "is_answer": true
+        },
+        {
+          "option": "クライアント側のデータキャッシュ"
+        }
+      ]
+    },
+    {
+      "question": "低遅延のピアツーピアオーディオおよびビデオストリーミングに最適なテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "SSE"
+        },
+        {
+          "option": "ウェブソケット"
+        },
+        {
+          "option": "WebRTC",
+          "is_answer": true
+        },
+        {
+          "option": "REST API"
+        }
+      ]
+    },
+    {
+      "question": "WebSocket Secure (wss) 接続のデフォルトのポートは何ですか?",
+      "options": [
+        {
+          "option": "8080"
+        },
+        {
+          "option": "80"
+        },
+        {
+          "option": "22"
+        },
+        {
+          "option": "443",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebSocket ハンドシェイクを開始するためにどの HTTP ヘッダーが使用されますか?",
+      "options": [
+        {
+          "option": "コンテンツタイプ"
+        },
+        {
+          "option": "転送エンコーディング"
+        },
+        {
+          "option": "接続タイプ"
+        },
+        {
+          "option": "アップグレード",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebRTC における STUN サーバーの役割は何ですか?",
+      "options": [
+        {
+          "option": "シグナリングプロセスを管理するには"
+        },
+        {
+          "option": "クライアントのパブリック IP アドレスを検出するには",
+          "is_answer": true
+        },
+        {
+          "option": "ピア間でメディア トラフィックを中継するには"
+        },
+        {
+          "option": "データストリームを暗号化するには"
+        }
+      ]
+    },
+    {
+      "question": "Server-Sent Events (SSE) の制限は次のうちどれですか?",
+      "options": [
+        {
+          "option": "一方向通信のみをサポートします",
+          "is_answer": true
+        },
+        {
+          "option": "最新のブラウザではサポートされていません"
+        },
+        {
+          "option": "カスタムプロトコルが必要です"
+        },
+        {
+          "option": "バイナリデータはサポートしていません"
+        }
+      ]
+    },
+    {
+      "question": "WebRTC の「シグナリング」フェーズの目的は何ですか?",
+      "options": [
+        {
+          "option": "ユーザーを認証するには"
+        },
+        {
+          "option": "ビデオデータを圧縮するには"
+        },
+        {
+          "option": "ピア間で接続メタデータを交換するには",
+          "is_answer": true
+        },
+        {
+          "option": "実際のメディア ストリームを確立するには"
+        }
+      ]
+    },
+    {
+      "question": "HTTP 上に構築され、「text/event-stream」コンテンツ タイプを使用するプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "FTP"
+        },
+        {
+          "option": "ウェブソケット"
+        },
+        {
+          "option": "WebRTC"
+        },
+        {
+          "option": "SSE",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebSocket 接続が中断されるとどうなりますか?",
+      "options": [
+        {
+          "option": "TCP 接続は開いたままになります"
+        },
+        {
+          "option": "クライアントは再接続ロジックを実装する必要があります",
+          "is_answer": true
+        },
+        {
+          "option": "ブラウザがクラッシュする"
+        },
+        {
+          "option": "サーバーは自動的に再接続します"
+        }
+      ]
+    },
+    {
+      "question": "直接ピアツーピア接続を確立できない場合、どの WebRTC コンポーネントが使用されますか?",
+      "options": [
+        {
+          "option": "ターンサーバー",
+          "is_answer": true
+        },
+        {
+          "option": "シグナリングサーバー"
+        },
+        {
+          "option": "WebSocketサーバー"
+        },
+        {
+          "option": "STUNサーバー"
+        }
+      ]
+    },
+    {
+      "question": "WebSocket プロトコルはどのトランスポート層プロトコルに基づいていますか?",
+      "options": [
+        {
+          "option": "ICMP"
+        },
+        {
+          "option": "TCP",
+          "is_answer": true
+        },
+        {
+          "option": "UDP"
+        },
+        {
+          "option": "IP"
+        }
+      ]
+    },
+    {
+      "question": "HTTP ポーリングに対する WebSocket の主な利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "プロキシとの互換性の向上"
+        },
+        {
+          "option": "レイテンシーとオーバーヘッドの削減",
+          "is_answer": true
+        },
+        {
+          "option": "より高いセキュリティ"
+        },
+        {
+          "option": "より簡単な実装"
+        }
+      ]
+    },
+    {
+      "question": "WebSocket の「onmessage」イベントの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "ハンドシェイクを初期化するには"
+        },
+        {
+          "option": "サーバーにデータを送信するには"
+        },
+        {
+          "option": "接続を閉じるには"
+        },
+        {
+          "option": "サーバーから受信したデータを処理するため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebRTC の機能ではないものは次のうちどれですか?",
+      "options": [
+        {
+          "option": "内蔵データベースストレージ",
+          "is_answer": true
+        },
+        {
+          "option": "リアルタイム音声通信"
+        },
+        {
+          "option": "任意のデータのデータチャネル"
+        },
+        {
+          "option": "リアルタイムビデオコミュニケーション"
+        }
+      ]
+    },
+    {
+      "question": "古いブラウザの SSE で許可される同時接続の最大数はどれくらいですか?",
+      "options": [
+        {
+          "option": "6",
+          "is_answer": true
+        },
+        {
+          "option": "無制限"
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "10"
+        }
+      ]
+    },
+    {
+      "question": "「ws://」URI スキームを使用するプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "ウェブソケット",
+          "is_answer": true
+        },
+        {
+          "option": "WebRTC"
+        },
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "SSE"
+        }
+      ]
+    },
+    {
+      "question": "WebRTC では、ICE は何の略ですか?",
+      "options": [
+        {
+          "option": "インターネット通信交換"
+        },
+        {
+          "option": "内部接続エンジン"
+        },
+        {
+          "option": "統合されたチャネルエンコーディング"
+        },
+        {
+          "option": "インタラクティブな接続の確立",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "全二重通信の特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "データの送受信を同時に行うことができる",
+          "is_answer": true
+        },
+        {
+          "option": "データは一方向にのみ送信できます"
+        },
+        {
+          "option": "コミュニケーションはテキストのみに限定されます"
+        },
+        {
+          "option": "データはブロック単位で送信されます"
+        }
+      ]
+    },
+    {
+      "question": "最新の Web ブラウザで WebRTC を実装するために使用される API はどれですか?",
+      "options": [
+        {
+          "option": "ソケットIO"
+        },
+        {
+          "option": "WebSocketAPI"
+        },
+        {
+          "option": "RTCPeerConnection",
+          "is_answer": true
+        },
+        {
+          "option": "SSEインターフェース"
+        }
+      ]
+    },
+    {
+      "question": "CDN におけるエッジ サーバーの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ウェブサイトのマスターコピーを保存するには"
+        },
+        {
+          "option": "オリジンサーバーのファイアウォールとして機能する"
+        },
+        {
+          "option": "エンドユーザーに近いコンテンツをキャッシュするには",
+          "is_answer": true
+        },
+        {
+          "option": "重いデータベース処理を実行するには"
+        }
+      ]
+    },
+    {
+      "question": "複数のサーバーが同じ IP アドレスを共有してトラフィックを最も近いノードに送信できるようにするルーティング メカニズムはどれですか?",
+      "options": [
+        {
+          "option": "マルチキャスト"
+        },
+        {
+          "option": "エニーキャスト",
+          "is_answer": true
+        },
+        {
+          "option": "ユニキャスト"
+        },
+        {
+          "option": "ブロードキャスト"
+        }
+      ]
+    },
+    {
+      "question": "どの Cache-Control ヘッダー ディレクティブがブラウザーに応答をキャッシュするが、使用前にサーバーで再検証するように指示しますか?",
+      "options": [
+        {
+          "option": "無店舗"
+        },
+        {
+          "option": "プライベート"
+        },
+        {
+          "option": "キャッシュなし",
+          "is_answer": true
+        },
+        {
+          "option": "最大年齢=0"
+        }
+      ]
+    },
+    {
+      "question": "CDN で Origin Shielding を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "リクエストのレイテンシの増加"
+        },
+        {
+          "option": "オリジンサーバーの負荷を軽減する",
+          "is_answer": true
+        },
+        {
+          "option": "すべてのユーザートラフィックを暗号化する"
+        },
+        {
+          "option": "CDN キャッシュのバイパス"
+        }
+      ]
+    },
+    {
+      "question": "ユーザーがリクエストする前にキャッシュにコンテンツを事前に取り込むキャッシュ戦略はどれですか?",
+      "options": [
+        {
+          "option": "遅延読み込み"
+        },
+        {
+          "option": "TTL 有効期限"
+        },
+        {
+          "option": "キャッシュの無効化"
+        },
+        {
+          "option": "キャッシュの事前ウォーミング",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Cache-Control ヘッダーの「max-age」ディレクティブは何を指定しますか?",
+      "options": [
+        {
+          "option": "最大同時接続数"
+        },
+        {
+          "option": "リソースが新鮮であるとみなされる最大時間 (秒単位)",
+          "is_answer": true
+        },
+        {
+          "option": "キャッシュ内で許可される最大ファイル サイズ"
+        },
+        {
+          "option": "1 秒あたりの最大リクエスト数"
+        }
+      ]
+    },
+    {
+      "question": "エッジサーバーでキャッシュミスが発生するとどうなりますか?",
+      "options": [
+        {
+          "option": "サーバーが 404 エラーを返します"
+        },
+        {
+          "option": "サーバーはオリジンまたは別のキャッシュからコンテンツをフェッチします",
+          "is_answer": true
+        },
+        {
+          "option": "サーバーは既存のキャッシュをすべて削除します"
+        },
+        {
+          "option": "サーバーはリクエストをブロックします"
+        }
+      ]
+    },
+    {
+      "question": "キャッシュされたコンテンツがまだ最新であるかどうかを検証するためにどの HTTP ヘッダーが使用されますか?",
+      "options": [
+        {
+          "option": "セットクッキー"
+        },
+        {
+          "option": "サーバー"
+        },
+        {
+          "option": "コンテンツタイプ"
+        },
+        {
+          "option": "Eタグ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CDN の主な目標は何ですか?",
+      "options": [
+        {
+          "option": "ホスティング費用を増やすため"
+        },
+        {
+          "option": "無制限のストレージスペースを提供するには"
+        },
+        {
+          "option": "Web サイトのパフォーマンスを向上させ、待ち時間を短縮するため",
+          "is_answer": true
+        },
+        {
+          "option": "Web サーバーの必要性を置き換えるには"
+        }
+      ]
+    },
+    {
+      "question": "キャッシュを無効にする一般的な方法は次のうちどれですか?",
+      "options": [
+        {
+          "option": "パージ",
+          "is_answer": true
+        },
+        {
+          "option": "アーカイブ"
+        },
+        {
+          "option": "削除中"
+        },
+        {
+          "option": "さわやか"
+        }
+      ]
+    },
+    {
+      "question": "Cache-Control ヘッダーの「no-store」は何を示していますか?",
+      "options": [
+        {
+          "option": "応答はすぐに期限切れになります"
+        },
+        {
+          "option": "応答は保存できますが、再検証する必要があります"
+        },
+        {
+          "option": "応答はキャッシュに保存しないでください",
+          "is_answer": true
+        },
+        {
+          "option": "回答は私的使用のみを目的としています"
+        }
+      ]
+    },
+    {
+      "question": "エニーキャストは CDN のパフォーマンスをどのように向上させますか?",
+      "options": [
+        {
+          "option": "ユーザーを地理的に最も近いサーバーにルーティングすることによって",
+          "is_answer": true
+        },
+        {
+          "option": "画像を自動で圧縮することで、"
+        },
+        {
+          "option": "オリジンサーバーの帯域幅を増やすことによって"
+        },
+        {
+          "option": "エッジでデータを暗号化することで"
+        }
+      ]
+    },
+    {
+      "question": "キャッシュにおける「Vary」ヘッダーの役割は何ですか?",
+      "options": [
+        {
+          "option": "キャッシュの有効期限を設定します"
+        },
+        {
+          "option": "サーバーの種類を識別します"
+        },
+        {
+          "option": "ブラウザにキャッシュを強制的にクリアします"
+        },
+        {
+          "option": "応答が特定の要求ヘッダーに依存していることをキャッシュに伝えます。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CDN サーバーがオリジン サーバーからコンテンツを取得するプロセスを表す用語はどれですか?",
+      "options": [
+        {
+          "option": "キャッシュパージ"
+        },
+        {
+          "option": "キャッシュバイパス"
+        },
+        {
+          "option": "キャッシュフィル",
+          "is_answer": true
+        },
+        {
+          "option": "キャッシュヒット"
+        }
+      ]
+    },
+    {
+      "question": "「キャッシュヒット」とは何ですか?",
+      "options": [
+        {
+          "option": "サーバーがダウンしているとき"
+        },
+        {
+          "option": "要求されたコンテンツが見つからない場合"
+        },
+        {
+          "option": "リクエストされたコンテンツがキャッシュ内に見つかった場合",
+          "is_answer": true
+        },
+        {
+          "option": "キャッシュがいっぱいの場合"
+        }
+      ]
+    },
+    {
+      "question": "応答が単一ユーザーを対象としており、共有キャッシュにキャッシュすべきではないことを示すヘッダーはどれですか?",
+      "options": [
+        {
+          "option": "キャッシュなし"
+        },
+        {
+          "option": "再検証する必要がある"
+        },
+        {
+          "option": "公共の"
+        },
+        {
+          "option": "プライベート",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「must-revalidate」ディレクティブの目的は何ですか?",
+      "options": [
+        {
+          "option": "古いコンテンツを提供する前に、キャッシュで強制的に再検証します。",
+          "is_answer": true
+        },
+        {
+          "option": "キャッシュにデータが保存されないようにする"
+        },
+        {
+          "option": "キャッシュをすぐに削除します"
+        },
+        {
+          "option": "キャッシュサイズが増加します"
+        }
+      ]
+    },
+    {
+      "question": "画像や CSS などの静的アセットに CDN を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "ユーザーとの距離が近いため、より迅速な配達が可能",
+          "is_answer": true
+        },
+        {
+          "option": "サーバー側の処理能力の向上"
+        },
+        {
+          "option": "データベースのセキュリティの向上"
+        },
+        {
+          "option": "自動コード最適化"
+        }
+      ]
+    },
+    {
+      "question": "CDN を使用するときによくある課題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "サーバーコストの増加"
+        },
+        {
+          "option": "大量のトラフィックを処理できない"
+        },
+        {
+          "option": "HTTPS のサポートの欠如"
+        },
+        {
+          "option": "さまざまなエッジの場所にわたるキャッシュの一貫性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "オリジンシールドの機能は何ですか?",
+      "options": [
+        {
+          "option": "オリジンサーバーのハードドライブを暗号化するには"
+        },
+        {
+          "option": "オリジンへのすべての受信トラフィックをブロックするには"
+        },
+        {
+          "option": "CDN エッジとオリジンの間の集中キャッシュ レイヤーとして機能するため",
+          "is_answer": true
+        },
+        {
+          "option": "オリジンサーバーを完全に置き換えるには"
+        }
+      ]
+    },
+    {
+      "question": "ファイルサイズを減らすためにソースコードから空白やコメントなどの不要な文字を削除するプロセスはどれですか?",
+      "options": [
+        {
+          "option": "同梱"
+        },
+        {
+          "option": "縮小化",
+          "is_answer": true
+        },
+        {
+          "option": "転写"
+        },
+        {
+          "option": "圧縮"
+        }
+      ]
+    },
+    {
+      "question": "一般に、Web アセットに対して Gzip よりも優れた圧縮率を提供する圧縮アルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "ブロトリ",
+          "is_answer": true
+        },
+        {
+          "option": "しぼむ"
+        },
+        {
+          "option": "LZ77"
+        },
+        {
+          "option": "ハフマンコーディング"
+        }
+      ]
+    },
+    {
+      "question": "Web 画像に JPEG ではなく WebP を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "高解像度のサポート"
+        },
+        {
+          "option": "CPU でのレンダリングの高速化"
+        },
+        {
+          "option": "同等の品質でファイルサイズが小さくなる",
+          "is_answer": true
+        },
+        {
+          "option": "ベクター グラフィックスのネイティブ サポート"
+        }
+      ]
+    },
+    {
+      "question": "画像の遅延読み込みの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "画像の解像度を上げる"
+        },
+        {
+          "option": "サーバーの CPU 使用率の削減"
+        },
+        {
+          "option": "画像をRAMにキャッシュする"
+        },
+        {
+          "option": "必要になるまでオフスクリーン画像の読み込みを延期する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "クリティカル レンダリング パスで「レンダリング ブロック」リソースとみなされる要素はどれですか?",
+      "options": [
+        {
+          "option": "非同期JavaScript"
+        },
+        {
+          "option": "遅延イメージ"
+        },
+        {
+          "option": "同期CSSファイル",
+          "is_answer": true
+        },
+        {
+          "option": "メディアクエリ"
+        }
+      ]
+    },
+    {
+      "question": "応答が Brotli で圧縮されていることをブラウザに通知するために使用される HTTP ヘッダーはどれですか?",
+      "options": [
+        {
+          "option": "受け入れエンコーディング: br"
+        },
+        {
+          "option": "コンテンツエンコーディング: br",
+          "is_answer": true
+        },
+        {
+          "option": "転送エンコーディング: gzip"
+        },
+        {
+          "option": "コンテンツ タイプ: br"
+        }
+      ]
+    },
+    {
+      "question": "「クリティカル レンダリング パス」とは何を指しますか?",
+      "options": [
+        {
+          "option": "HTML/CSS/JS をピクセルに変換する一連の手順",
+          "is_answer": true
+        },
+        {
+          "option": "JavaScript を縮小するプロセス"
+        },
+        {
+          "option": "メインの HTML ファイルのダウンロードにかかる時間"
+        },
+        {
+          "option": "サーバー側のデータベース クエリのシーケンス"
+        }
+      ]
+    },
+    {
+      "question": "最新のブラウザで画像のネイティブ遅延読み込みを実装するために使用される属性はどれですか?",
+      "options": [
+        {
+          "option": "怠け者 = '本当'"
+        },
+        {
+          "option": "読み込み='怠惰'",
+          "is_answer": true
+        },
+        {
+          "option": "data-lazy='true'"
+        },
+        {
+          "option": "src-lazy='true'"
+        }
+      ]
+    },
+    {
+      "question": "JavaScript ファイルを縮小する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "CPUでの実行速度の高速化"
+        },
+        {
+          "option": "ペイロードサイズの縮小によりネットワーク転送が高速化",
+          "is_answer": true
+        },
+        {
+          "option": "開発者にとってのコードの可読性の向上"
+        },
+        {
+          "option": "自動バグ検出"
+        }
+      ]
+    },
+    {
+      "question": "Web 用に最適化された非可逆画像形式は次のうちどれですか?",
+      "options": [
+        {
+          "option": "WebP",
+          "is_answer": true
+        },
+        {
+          "option": "PNG"
+        },
+        {
+          "option": "BMP"
+        },
+        {
+          "option": "TIFF"
+        }
+      ]
+    },
+    {
+      "question": "大きな CSS ファイルが縮小されていない場合はどうなりますか?",
+      "options": [
+        {
+          "option": "サーバーはリクエストを拒否します"
+        },
+        {
+          "option": "ブラウザがクラッシュしてしまう"
+        },
+        {
+          "option": "ファイルサイズが大きくなるためダウンロード時間が増加する",
+          "is_answer": true
+        },
+        {
+          "option": "CSSは解析されません"
+        }
+      ]
+    },
+    {
+      "question": "Gzip または Brotli を使用して圧縮されるのが最も一般的なリソース タイプはどれですか?",
+      "options": [
+        {
+          "option": "テキストベースのファイル (HTML、CSS、JS)",
+          "is_answer": true
+        },
+        {
+          "option": "ビデオファイル"
+        },
+        {
+          "option": "コンパイルされた実行可能ファイル"
+        },
+        {
+          "option": "バイナリイメージファイル"
+        }
+      ]
+    },
+    {
+      "question": "クリティカル レンダリング パスを最適化する主な目標は何ですか?",
+      "options": [
+        {
+          "option": "ブラウザの合計 RAM 使用量の削減"
+        },
+        {
+          "option": "最初のコンテンツフル ペイントまでの時間を短縮する",
+          "is_answer": true
+        },
+        {
+          "option": "サーバーの応答時間を短縮する"
+        },
+        {
+          "option": "HTTPリクエストの数を増やす"
+        }
+      ]
+    },
+    {
+      "question": "必要なリソースのみをロードすることで、ページの初期ロード時間を短縮するのに役立つテクニックはどれですか?",
+      "options": [
+        {
+          "option": "遅延読み込み",
+          "is_answer": true
+        },
+        {
+          "option": "キャッシング"
+        },
+        {
+          "option": "圧縮"
+        },
+        {
+          "option": "縮小化"
+        }
+      ]
+    },
+    {
+      "question": "HTML ドキュメントの先頭であまりにも多くの同期スクリプトを使用しないほうがよいのはなぜですか?",
+      "options": [
+        {
+          "option": "画像圧縮を妨げます"
+        },
+        {
+          "option": "サーバーの遅延が増加します"
+        },
+        {
+          "option": "RAMを大量に消費します"
+        },
+        {
+          "option": "DOM 構築をブロックします。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Web サーバーで Gzip を有効にするとどのような影響がありますか?",
+      "options": [
+        {
+          "option": "ユーザー数が減る"
+        },
+        {
+          "option": "画質を向上させます"
+        },
+        {
+          "option": "転送されるデータのサイズを削減します",
+          "is_answer": true
+        },
+        {
+          "option": "サーバーのCPU負荷が増加します"
+        }
+      ]
+    },
+    {
+      "question": "画像の最適化のベストプラクティスは次のうちどれですか?",
+      "options": [
+        {
+          "option": "可能な限り最大の解像度を使用する"
+        },
+        {
+          "option": "遅延読み込みを無効にする"
+        },
+        {
+          "option": "すべての画像を BMP に変換する"
+        },
+        {
+          "option": "デバイスに適切なサイズの画像を提供する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Web パフォーマンスの文脈における「DOM」は何を表しますか?",
+      "options": [
+        {
+          "option": "デジタル出力モジュール"
+        },
+        {
+          "option": "データオブジェクトの管理"
+        },
+        {
+          "option": "動的最適化手法"
+        },
+        {
+          "option": "ドキュメントオブジェクトモデル",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Web ページのクリティカル レンダリング パスを分析するにはどのツールを使用できますか?",
+      "options": [
+        {
+          "option": "Pingコマンド"
+        },
+        {
+          "option": "テキストエディタ"
+        },
+        {
+          "option": "Chrome DevTools の [パフォーマンス] タブ",
+          "is_answer": true
+        },
+        {
+          "option": "Windowsタスクマネージャー"
+        }
+      ]
+    },
+    {
+      "question": "重要な資産を「プリロード」する目的は何ですか?",
+      "options": [
+        {
+          "option": "アセットをユーザーの RAM に保存するには"
+        },
+        {
+          "option": "レンダリングプロセスをブロックするには"
+        },
+        {
+          "option": "クライアント側でファイルを圧縮するには"
+        },
+        {
+          "option": "ブラウザが自然に行うよりも早く重要なリソースを取得するため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PWA をユーザーのデバイスにインストールするにはどのファイルが必要ですか?",
+      "options": [
+        {
+          "option": "キャッシュAPI"
+        },
+        {
+          "option": "インデックス付きDB"
+        },
+        {
+          "option": "ウェブアプリマニフェスト",
+          "is_answer": true
+        },
+        {
+          "option": "サービスワーカー"
+        }
+      ]
+    },
+    {
+      "question": "PWA における Service Worker の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "CPU に負荷のかかる計算を実行する"
+        },
+        {
+          "option": "ネットワークリクエストをインターセプトして資産をキャッシュする",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザー認証セッションを管理する"
+        },
+        {
+          "option": "複雑な 3D グラフィックスのレンダリング"
+        }
+      ]
+    },
+    {
+      "question": "PWA が機能するために必須のプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "SMTP"
+        },
+        {
+          "option": "HTTPS",
+          "is_answer": true
+        },
+        {
+          "option": "FTP"
+        }
+      ]
+    },
+    {
+      "question": "Service Worker が最初にインストールされたときにどのイベントがトリガーされますか?",
+      "options": [
+        {
+          "option": "アクティブ化する"
+        },
+        {
+          "option": "押す"
+        },
+        {
+          "option": "インストールする",
+          "is_answer": true
+        },
+        {
+          "option": "フェッチ"
+        }
+      ]
+    },
+    {
+      "question": "Web アプリ マニフェストの「start_url」プロパティは何を定義しますか?",
+      "options": [
+        {
+          "option": "アイコンのURL"
+        },
+        {
+          "option": "スプラッシュ画面の背景色"
+        },
+        {
+          "option": "PWAの範囲"
+        },
+        {
+          "option": "アプリ起動時に読み込まれるURL",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PWA でプッシュ通知を処理するためにどの API が使用されますか?",
+      "options": [
+        {
+          "option": "地理位置情報 API"
+        },
+        {
+          "option": "通知API"
+        },
+        {
+          "option": "プッシュAPI",
+          "is_answer": true
+        },
+        {
+          "option": "バックグラウンド同期API"
+        }
+      ]
+    },
+    {
+      "question": "マニフェスト ファイルの「scope」プロパティは何に使用されますか?",
+      "options": [
+        {
+          "option": "テーマカラーの定義"
+        },
+        {
+          "option": "アプリ名の設定"
+        },
+        {
+          "option": "表示モードの設定"
+        },
+        {
+          "option": "PWA のナビゲーション範囲の定義",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ブラウザー UI を非表示にして、PWA をネイティブ アプリのように見せる表示モードはどれですか?",
+      "options": [
+        {
+          "option": "最小限のUI"
+        },
+        {
+          "option": "ブラウザ"
+        },
+        {
+          "option": "全画面表示"
+        },
+        {
+          "option": "スタンドアロン",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「キャッシュ ストレージ」API の目的は何ですか?",
+      "options": [
+        {
+          "option": "ユーザー設定の保存"
+        },
+        {
+          "option": "大きなバイナリファイルの保存"
+        },
+        {
+          "option": "セッションCookieの保存"
+        },
+        {
+          "option": "オフラインアクセス用にネットワーク応答を保存する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Service Worker の更新にはどのライフサイクル イベントが使用されますか?",
+      "options": [
+        {
+          "option": "インストールする",
+          "is_answer": true
+        },
+        {
+          "option": "メッセージ"
+        },
+        {
+          "option": "フェッチ"
+        },
+        {
+          "option": "同期する"
+        }
+      ]
+    },
+    {
+      "question": "従来の Web サイトと比較して PWA を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "常時インターネット接続が必要"
+        },
+        {
+          "option": "ファイルサイズが大きくなる"
+        },
+        {
+          "option": "RAM 使用量の増加"
+        },
+        {
+          "option": "オフライン機能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Web アプリ マニフェストにはどのファイル形式が使用されますか?",
+      "options": [
+        {
+          "option": "HTML"
+        },
+        {
+          "option": "XML"
+        },
+        {
+          "option": "YAML"
+        },
+        {
+          "option": "JSON",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Service Worker が正しく登録されていない場合はどうなりますか?",
+      "options": [
+        {
+          "option": "ブラウザがクラッシュしてしまう"
+        },
+        {
+          "option": "PWA はオフラインでは動作しません",
+          "is_answer": true
+        },
+        {
+          "option": "マニフェストは削除されます"
+        },
+        {
+          "option": "サーバーはリクエストをブロックします"
+        }
+      ]
+    },
+    {
+      "question": "アプリが閉じているときでも PWA がタスクを実行できるようにする API はどれですか?",
+      "options": [
+        {
+          "option": "キャンバスAPI"
+        },
+        {
+          "option": "DOM API"
+        },
+        {
+          "option": "ウェブストレージAPI"
+        },
+        {
+          "option": "バックグラウンド同期API",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マニフェスト ファイル内の 'icons' 配列は何に使用されますか?",
+      "options": [
+        {
+          "option": "ユーザープロフィール画像の保存"
+        },
+        {
+          "option": "さまざまな画面サイズに合わせたアプリアイコンの定義",
+          "is_answer": true
+        },
+        {
+          "option": "アプリのロゴの色の定義"
+        },
+        {
+          "option": "オフラインで使用するために画像をキャッシュする"
+        }
+      ]
+    },
+    {
+      "question": "Service Worker でネットワーク リクエストをインターセプトするためにどのイベントが使用されますか?",
+      "options": [
+        {
+          "option": "フェッチ",
+          "is_answer": true
+        },
+        {
+          "option": "インストールする"
+        },
+        {
+          "option": "アクティブ化する"
+        },
+        {
+          "option": "押す"
+        }
+      ]
+    },
+    {
+      "question": "「キャッシュファースト」戦略の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "サーバー負荷の軽減"
+        },
+        {
+          "option": "常に最新のデータを取得"
+        },
+        {
+          "option": "ブラウザキャッシュの回避"
+        },
+        {
+          "option": "リピートユーザーの読み込み時間の短縮",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PWA プッシュ通知に不可欠なブラウザ機能はどれですか?",
+      "options": [
+        {
+          "option": "ウェブオーディオAPI"
+        },
+        {
+          "option": "ウェブUSB API"
+        },
+        {
+          "option": "プッシュAPIと通知API",
+          "is_answer": true
+        },
+        {
+          "option": "ウェブ Bluetooth API"
+        }
+      ]
+    },
+    {
+      "question": "マニフェストの「theme_color」の目的は何ですか?",
+      "options": [
+        {
+          "option": "ブラウザのツールバーの色の設定",
+          "is_answer": true
+        },
+        {
+          "option": "アプリの背景色の設定"
+        },
+        {
+          "option": "アイコンの枠線の色の設定"
+        },
+        {
+          "option": "文字色の設定"
+        }
+      ]
+    },
+    {
+      "question": "PWA はアプリ ストアを通じて配布できますか?",
+      "options": [
+        {
+          "option": "はい、パッケージ化して送信できます",
+          "is_answer": true
+        },
+        {
+          "option": "いいえ、ブラウザ専用です"
+        },
+        {
+          "option": "Androidのみ"
+        },
+        {
+          "option": "iOSのみ"
+        }
+      ]
+    },
+    {
+      "question": "検索エンジンの結果に対して Web ページのコンテンツの簡単な概要を提供するために主に使用されるメタ タグはどれですか?",
+      "options": [
+        {
+          "option": "メタディスクリプション",
+          "is_answer": true
+        },
+        {
+          "option": "メタキーワード"
+        },
+        {
+          "option": "メタ著者"
+        },
+        {
+          "option": "メタビューポート"
+        }
+      ]
+    },
+    {
+      "question": "Facebook でよく使用される、Web ページをソーシャル グラフのリッチ オブジェクトにすることができるプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "スキーマ.org"
+        },
+        {
+          "option": "JSON-LD"
+        },
+        {
+          "option": "ダブリンコア"
+        },
+        {
+          "option": "グラフを開く",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "sitemap.xml ファイルの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "検索エンジンが Web サイトのページをクロールしてインデックスを作成できるようにするため",
+          "is_answer": true
+        },
+        {
+          "option": "ページ上に画像を表示するには"
+        },
+        {
+          "option": "Web サイトのレイアウトのスタイルを設定するには"
+        },
+        {
+          "option": "ユーザーのパスワードを保存するには"
+        }
+      ]
+    },
+    {
+      "question": "Web サイトのどの部分を処理してはならないかを検索エンジンのクローラーに指示するファイルはどれですか?",
+      "options": [
+        {
+          "option": "ロボット.txt",
+          "is_answer": true
+        },
+        {
+          "option": "アクセス"
+        },
+        {
+          "option": "インデックス.html"
+        },
+        {
+          "option": "サイトマップ.xml"
+        }
+      ]
+    },
+    {
+      "question": "正規 URL の機能は何ですか?",
+      "options": [
+        {
+          "option": "コンテンツの重複の問題を回避するためにページの優先バージョンを指定するには",
+          "is_answer": true
+        },
+        {
+          "option": "検索エンジンからページを非表示にするには"
+        },
+        {
+          "option": "ユーザーを新しいドメインにリダイレクトするには"
+        },
+        {
+          "option": "ユーザーのクリックを追跡するには"
+        }
+      ]
+    },
+    {
+      "question": "検索エンジンがコンテンツを理解するのに役立つ構造化データに一般的に使用される語彙はどれですか?",
+      "options": [
+        {
+          "option": "JavaScript"
+        },
+        {
+          "option": "CSS3"
+        },
+        {
+          "option": "HTML5"
+        },
+        {
+          "option": "スキーマ.org",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "検索エンジンが特定のページのインデックスを作成しないようにするには、どのメタ タグ属性が使用されますか?",
+      "options": [
+        {
+          "option": "noindex",
+          "is_answer": true
+        },
+        {
+          "option": "フォローしない"
+        },
+        {
+          "option": "抜粋"
+        },
+        {
+          "option": "アーカイブなし"
+        }
+      ]
+    },
+    {
+      "question": "構造化データの実装にはどのような形式が推奨されますか?",
+      "options": [
+        {
+          "option": "フラッシュ"
+        },
+        {
+          "option": "プレーンテキスト"
+        },
+        {
+          "option": "JSON-LD",
+          "is_answer": true
+        },
+        {
+          "option": "PDF"
+        }
+      ]
+    },
+    {
+      "question": "robots メタタグの「nofollow」値は何を示していますか?",
+      "options": [
+        {
+          "option": "このページにインデックスを付けないでください"
+        },
+        {
+          "option": "このページをキャッシュしないでください"
+        },
+        {
+          "option": "スニペットを表示しない"
+        },
+        {
+          "option": "このページのリンクをたどらないでください",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "検索結果の Web ページのタイトルを定義するために使用されるタグはどれですか?",
+      "options": [
+        {
+          "option": "<h1>"
+        },
+        {
+          "option": "<ヘッダー>"
+        },
+        {
+          "option": "<メタ名='タイトル'>"
+        },
+        {
+          "option": "<タイトル>",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "検索結果でメタディスクリプションが切り詰められないようにするには、メタディスクリプションの推奨最大長はどれくらいですか?",
+      "options": [
+        {
+          "option": "50～60文字"
+        },
+        {
+          "option": "1000文字"
+        },
+        {
+          "option": "150～160文字",
+          "is_answer": true
+        },
+        {
+          "option": "300～400文字"
+        }
+      ]
+    },
+    {
+      "question": "コンテンツのタイトルを定義するために Open Graph のどのプロパティが使用されますか?",
+      "options": [
+        {
+          "option": "OG:説明"
+        },
+        {
+          "option": "例:タイトル",
+          "is_answer": true
+        },
+        {
+          "option": "ログ:URL"
+        },
+        {
+          "option": "OG:画像"
+        }
+      ]
+    },
+    {
+      "question": "robots.txt ファイルは Web サイトのどこに配置する必要がありますか?",
+      "options": [
+        {
+          "option": "ルートディレクトリ内",
+          "is_answer": true
+        },
+        {
+          "option": "CSSフォルダー内"
+        },
+        {
+          "option": "画像フォルダ内"
+        },
+        {
+          "option": "フッター内"
+        }
+      ]
+    },
+    {
+      "question": "robots.txt の「User-agent」ディレクティブの目的は何ですか?",
+      "options": [
+        {
+          "option": "サイト所有者を定義するには"
+        },
+        {
+          "option": "サイト言語を設定するには"
+        },
+        {
+          "option": "すべてのユーザーをブロックするには"
+        },
+        {
+          "option": "ルールを適用するクローラーを指定するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "レビューと評価のマークアップにはどの構造化データ タイプが使用されますか?",
+      "options": [
+        {
+          "option": "記事"
+        },
+        {
+          "option": "組織"
+        },
+        {
+          "option": "レビュー",
+          "is_answer": true
+        },
+        {
+          "option": "製品"
+        }
+      ]
+    },
+    {
+      "question": "「301 リダイレクト」は検索エンジンに何を知らせますか?",
+      "options": [
+        {
+          "option": "ページは完全に移動されました",
+          "is_answer": true
+        },
+        {
+          "option": "ページが重複しています"
+        },
+        {
+          "option": "ページは存在しません"
+        },
+        {
+          "option": "ページは一時的に利用できません"
+        }
+      ]
+    },
+    {
+      "question": "モバイル デバイス上の Web ページのレイアウトを制御するために使用されるメタ タグはどれですか?",
+      "options": [
+        {
+          "option": "説明"
+        },
+        {
+          "option": "キーワード"
+        },
+        {
+          "option": "ビューポート",
+          "is_answer": true
+        },
+        {
+          "option": "文字セット"
+        }
+      ]
+    },
+    {
+      "question": "スキーマ マークアップを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "Increased RAM usage"
+        },
+        {
+          "option": "Faster page loading"
+        },
+        {
+          "option": "検索結果のリッチ スニペット",
+          "is_answer": true
+        },
+        {
+          "option": "サーバーセキュリティの向上"
+        }
+      ]
+    },
+    {
+      "question": "Which tag is used to prevent search engines from following links on a page?",
+      "options": [
+        {
+          "option": "<link rel='canonical'>"
+        },
+        {
+          "option": "<meta name='robots' content='nofollow'>",
+          "is_answer": true
+        },
+        {
+          "option": "<meta name='viewport'>"
+        },
+        {
+          "option": "<meta name='robots' content='noindex'>"
+        }
+      ]
+    },
+    {
+      "question": "What is the purpose of the 'lastmod' tag in a sitemap.xml file?",
+      "options": [
+        {
+          "option": "ページの優先度を設定するには"
+        },
+        {
+          "option": "To list the page author"
+        },
+        {
+          "option": "ページが最後に変更された時期を示すには",
+          "is_answer": true
+        },
+        {
+          "option": "ページ言語を定義するには"
+        }
+      ]
+    },
+    {
+      "question": "What is the primary difference between an SPA and an MPA regarding page loading?",
+      "options": [
+        {
+          "option": "SPA はページ全体を更新せずにコンテンツを動的に読み込みますが、MPA はページ全体を再読み込みします。",
+          "is_answer": true
+        },
+        {
+          "option": "SPA requires a server-side database for every click, while MPA does not."
+        },
+        {
+          "option": "SPA is always faster than MPA regardless of the application size."
+        },
+        {
+          "option": "MPA はクライアント側のルーティングのみを使用しますが、SPA はサーバー側のルーティングを使用します。"
+        }
+      ]
+    },
+    {
+      "question": "What is the main purpose of the Virtual DOM in frameworks like React?",
+      "options": [
+        {
+          "option": "To execute JavaScript code faster than the browser's engine."
+        },
+        {
+          "option": "To minimize direct manipulation of the real DOM for better performance.",
+          "is_answer": true
+        },
+        {
+          "option": "To replace the browser's rendering engine entirely."
+        },
+        {
+          "option": "To store all application data in the browser's RAM."
+        }
+      ]
+    },
+    {
+      "question": "Which tool is commonly used as a module bundler in modern web development?",
+      "options": [
+        {
+          "option": "CSS"
+        },
+        {
+          "option": "JSON"
+        },
+        {
+          "option": "Webpack",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP"
+        }
+      ]
+    },
+    {
+      "question": "How does client-side routing work in an SPA?",
+      "options": [
+        {
+          "option": "URL が変更されるたびに、サーバーにリクエストが送信されます。"
+        },
+        {
+          "option": "ユーザーが移動するたびにアプリケーション全体がリロードされます。"
+        },
+        {
+          "option": "サーバー側のリダイレクトを使用してすべてのナビゲーションを処理します。"
+        },
+        {
+          "option": "サーバーに新しいページを要求せずに、URL を更新し、コンポーネントをレンダリングします。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Webpack のような古いバンドラーではなく Vite を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "It is the only bundler that supports React."
+        },
+        {
+          "option": "これにより、プロジェクト内で JavaScript が必要なくなります。"
+        },
+        {
+          "option": "It automatically converts all CSS to JavaScript."
+        },
+        {
+          "option": "ネイティブ ES モジュールを使用した開発サーバーの起動の高速化。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "In the context of SPAs, what is 'Hydration'?",
+      "options": [
+        {
+          "option": "サーバーでレンダリングされた HTML にイベント リスナーをアタッチするプロセス。",
+          "is_answer": true
+        },
+        {
+          "option": "The process of clearing the browser cache."
+        },
+        {
+          "option": "サーバーから画像をダウンロードするプロセス。"
+        },
+        {
+          "option": "TypeScript を JavaScript にコンパイルするプロセス。"
+        }
+      ]
+    },
+    {
+      "question": "SPA の欠点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "MPA よりも SEO 向けに最適化するのが簡単です。"
+        },
+        {
+          "option": "これらは常に MPA よりも高速です。"
+        },
+        {
+          "option": "JavaScript バンドルが大きいため、初期読み込み時間が遅くなる場合があります。",
+          "is_answer": true
+        },
+        {
+          "option": "クライアント側で必要なメモリは少なくなります。"
+        }
+      ]
+    },
+    {
+      "question": "Virtual DOM における「差分」アルゴリズムは何をしますか?",
+      "options": [
+        {
+          "option": "新しい仮想 DOM と以前の仮想 DOM を比較して、変更を特定します。",
+          "is_answer": true
+        },
+        {
+          "option": "DOM ツリー全体を削除して再構築します。"
+        },
+        {
+          "option": "画像を圧縮して読み込みを高速化します。"
+        },
+        {
+          "option": "サーバーの CPU 使用率を最適化します。"
+        }
+      ]
+    },
+    {
+      "question": "SEO は SPA にとって難しいと考えられるのはなぜですか?",
+      "options": [
+        {
+          "option": "SPA は HTML タグを使用しません。"
+        },
+        {
+          "option": "検索エンジンはすべての SPA Web サイトをブロックします。"
+        },
+        {
+          "option": "SPA は小さすぎるため、検索エンジンでは見つけることができません。"
+        },
+        {
+          "option": "コンテンツは JavaScript を介して動的にレンダリングされるため、一部のクローラーはインデックス付けに苦労します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "最新の SPA プロジェクトにおけるバンドラーの役割は何ですか?",
+      "options": [
+        {
+          "option": "データベース接続を管理するため。"
+        },
+        {
+          "option": "複数のファイルとアセットをブラウザ用に最適化されたバンドルに結合します。",
+          "is_answer": true
+        },
+        {
+          "option": "開発者向けに CSS コードを作成します。"
+        },
+        {
+          "option": "サーバー上で Web サイトをホストするため。"
+        }
+      ]
+    },
+    {
+      "question": "人気のある SPA フレームワークは次のうちどれですか?",
+      "options": [
+        {
+          "option": "Nginx"
+        },
+        {
+          "option": "アパッチ"
+        },
+        {
+          "option": "MySQL"
+        },
+        {
+          "option": "角度のある",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ユーザーが SPA 内のリンクをクリックするとどうなりますか?",
+      "options": [
+        {
+          "option": "クライアント側ルーターはクリックをインターセプトし、完全なリロードを行わずにビューを更新します。",
+          "is_answer": true
+        },
+        {
+          "option": "アプリケーション全体の状態がデフォルトにリセットされます。"
+        },
+        {
+          "option": "ブラウザはサーバーにリクエストを送信して、新しい HTML ページを取得します。"
+        },
+        {
+          "option": "ブラウザは現在のタブを閉じて、新しいタブを開きます。"
+        }
+      ]
+    },
+    {
+      "question": "SPA に対する MPA の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "必要なサーバー側の処理が少なくなります。"
+        },
+        {
+          "option": "各ページが個別の HTML ファイルであるため、すぐに使用できる SEO が向上します。",
+          "is_answer": true
+        },
+        {
+          "option": "初期ロード後のインタラクションが高速化されました。"
+        },
+        {
+          "option": "アプリケーション全体の状態管理が容易になります。"
+        }
+      ]
+    },
+    {
+      "question": "Vite などのツールの「ホット モジュール交換」(HMR) の目的は何ですか?",
+      "options": [
+        {
+          "option": "セキュリティのためにソースコードを暗号化します。"
+        },
+        {
+          "option": "使用されていないコードを自動的に削除します。"
+        },
+        {
+          "option": "サーバーのCPU速度を上げるため。"
+        },
+        {
+          "option": "開発中にページ全体をリロードすることなく、ブラウザーでモジュールを更新します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SPA の構築には主にどの言語が使用されますか?",
+      "options": [
+        {
+          "option": "SQL"
+        },
+        {
+          "option": "C++"
+        },
+        {
+          "option": "パイソン"
+        },
+        {
+          "option": "JavaScript",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "React または Vue のコンテキストにおける「コンポーネント」とは何ですか?",
+      "options": [
+        {
+          "option": "データベーステーブル。"
+        },
+        {
+          "option": "ネットワークプロトコル。"
+        },
+        {
+          "option": "再利用可能な自己完結型の UI。",
+          "is_answer": true
+        },
+        {
+          "option": "サーバーサイドスクリプト。"
+        }
+      ]
+    },
+    {
+      "question": "SPA は状態管理をどのように処理しますか?",
+      "options": [
+        {
+          "option": "すべてをサーバーの RAM に保存することによって。"
+        },
+        {
+          "option": "クライアント側の状態管理ライブラリまたは組み込みフックを使用します。",
+          "is_answer": true
+        },
+        {
+          "option": "ページをリロードして状態をリセットします。"
+        },
+        {
+          "option": "単一の変数ごとに Cookie を使用します。"
+        }
+      ]
+    },
+    {
+      "question": "SPA におけるブラウザ履歴 API の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "ユーザーのパスワードを保存するため。"
+        },
+        {
+          "option": "ユーザーの物理的な位置を追跡するため。"
+        },
+        {
+          "option": "ブラウザのメモリ容量を増やすため。"
+        },
+        {
+          "option": "ページをリロードせずにナビゲーションを許可します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Webpack/Vite などの最新のバンドラーに共通する機能は次のうちどれですか?",
+      "options": [
+        {
+          "option": "単体テストを自動的に作成します。"
+        },
+        {
+          "option": "クラウドサーバー上でアプリケーションをホストします。"
+        },
+        {
+          "option": "コードを分割してアプリケーションの必要な部分のみをロードします。",
+          "is_answer": true
+        },
+        {
+          "option": "データベースを直接編集します。"
+        }
+      ]
+    },
+    {
+      "question": "SPA開発におけるライブラリとフレームワークの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "ライブラリを実行するにはサーバーが必要です。"
+        },
+        {
+          "option": "フレームワークは独自の構造を提供しますが、ライブラリはより柔軟です。",
+          "is_answer": true
+        },
+        {
+          "option": "ライブラリは常にフレームワークよりも大きくなります。"
+        },
+        {
+          "option": "JavaScript ではフレームワークを使用できません。"
+        }
+      ]
+    },
+    {
+      "question": "Same-Origin Policy (SOP) の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ユーザー認証セッションを管理するには"
+        },
+        {
+          "option": "クライアントとサーバー間で送信されるデータを暗号化するには"
+        },
+        {
+          "option": "Webページの読み込みを高速化するには"
+        },
+        {
+          "option": "あるページ上の悪意のあるスクリプトが別のページ上の機密データにアクセスするのを防ぐには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CORS プリフライト要求にはどの HTTP メソッドが使用されますか?",
+      "options": [
+        {
+          "option": "投稿"
+        },
+        {
+          "option": "頭"
+        },
+        {
+          "option": "オプション",
+          "is_answer": true
+        },
+        {
+          "option": "ゲット"
+        }
+      ]
+    },
+    {
+      "question": "どのヘッダーがサーバーによってリソースへのアクセスを許可されるオリジンを指定するために使用されますか?",
+      "options": [
+        {
+          "option": "アクセス制御許可オリジン",
+          "is_answer": true
+        },
+        {
+          "option": "オリジンポリシー"
+        },
+        {
+          "option": "アクセス制御許可ヘッダー"
+        },
+        {
+          "option": "アクセス制御許可メソッド"
+        }
+      ]
+    },
+    {
+      "question": "CORS プリフライト リクエストがブラウザーによって自動的にトリガーされるのはいつですか?",
+      "options": [
+        {
+          "option": "サーバーがダウンしているとき"
+        },
+        {
+          "option": "ユーザーがブラウザのキャッシュをクリアしたとき"
+        },
+        {
+          "option": "単純なGETリクエストを行う場合"
+        },
+        {
+          "option": "PUT や DELETE などの単純でない HTTP メソッドを使用する場合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SOP のコンテキストで「Origin」を定義するものは次のうちどれですか?",
+      "options": [
+        {
+          "option": "ブラウザのバージョンとOS"
+        },
+        {
+          "option": "IPアドレスとサブネットマスク"
+        },
+        {
+          "option": "プロトコル、ドメイン、ポート",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーエージェントとCookie"
+        }
+      ]
+    },
+    {
+      "question": "Access-Control-Allow-Origin ヘッダーがクロスオリジン応答にない場合はどうなりますか?",
+      "options": [
+        {
+          "option": "リクエストは無期限に再試行されます"
+        },
+        {
+          "option": "サーバーがクラッシュする"
+        },
+        {
+          "option": "ブラウザはリクエストを自動的に許可します"
+        },
+        {
+          "option": "ブラウザは、クライアント側のコードによる応答の読み取りをブロックします。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "プリフライトを必要としない「単純なリクエスト」とみなされるのはどれですか?",
+      "options": [
+        {
+          "option": "標準ヘッダーを含む GET リクエスト",
+          "is_answer": true
+        },
+        {
+          "option": "application/json コンテンツ タイプの POST リクエスト"
+        },
+        {
+          "option": "PUT リクエスト"
+        },
+        {
+          "option": "DELETEリクエスト"
+        }
+      ]
+    },
+    {
+      "question": "「Access-Control-Allow-Credentials」ヘッダーの目的は何ですか?",
+      "options": [
+        {
+          "option": "SSL暗号化を有効にするには"
+        },
+        {
+          "option": "サーバーのIPアドレスを指定するには"
+        },
+        {
+          "option": "リクエストとともに Cookie または認証ヘッダーを送信できるようにするには",
+          "is_answer": true
+        },
+        {
+          "option": "リクエストのタイムアウトを定義するには"
+        }
+      ]
+    },
+    {
+      "question": "「http://example.com」上のスクリプトは、SOP に基づいて「https://example.com」のデータにアクセスできますか?",
+      "options": [
+        {
+          "option": "はい、同じサーバー上にあるためです"
+        },
+        {
+          "option": "いいえ、ポートが異なるためです"
+        },
+        {
+          "option": "はい、ドメインが同じなので"
+        },
+        {
+          "option": "いいえ、プロトコルが異なるためです",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サーバーにリクエストの送信元を通知するヘッダーはどれですか?",
+      "options": [
+        {
+          "option": "起源",
+          "is_answer": true
+        },
+        {
+          "option": "リファラー"
+        },
+        {
+          "option": "ホスト"
+        },
+        {
+          "option": "X-リクエスト済み-付き"
+        }
+      ]
+    },
+    {
+      "question": "Access-Control-Allow-Origin のワイルドカード '*' は何を意味しますか?",
+      "options": [
+        {
+          "option": "オリジンは許可されません"
+        },
+        {
+          "option": "安全なオリジンのみが許可されます"
+        },
+        {
+          "option": "現在の原点のみが許可されます"
+        },
+        {
+          "option": "どのオリジンでもリソースへのアクセスが許可されます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "プリフライト応答で許可された HTTP メソッドをリストするために使用される HTTP ヘッダーはどれですか?",
+      "options": [
+        {
+          "option": "アクセス制御許可メソッド",
+          "is_answer": true
+        },
+        {
+          "option": "許可する"
+        },
+        {
+          "option": "許可されるメソッド"
+        },
+        {
+          "option": "アクセス制御要求メソッド"
+        }
+      ]
+    },
+    {
+      "question": "SOP が軽減を目指す主なセキュリティ リスクは何ですか?",
+      "options": [
+        {
+          "option": "ブルートフォースパスワード推測"
+        },
+        {
+          "option": "サービス拒否 (DoS) 攻撃"
+        },
+        {
+          "option": "サーバーサイド SQL インジェクション"
+        },
+        {
+          "option": "クロスサイト リクエスト フォージェリ (CSRF) とデータ盗難",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サーバーが複数のオリジンを許可したい場合、何をしなければなりませんか?",
+      "options": [
+        {
+          "option": "複数のオリジンを許可することはできません"
+        },
+        {
+          "option": "複数の「*」ワイルドカードを使用する"
+        },
+        {
+          "option": "Origin ヘッダーに基づいて Access-Control-Allow-Origin ヘッダーを動的に設定する",
+          "is_answer": true
+        },
+        {
+          "option": "すべての起点を単一のカンマ区切り文字列でリストします。"
+        }
+      ]
+    },
+    {
+      "question": "実際のリクエストでどのメソッドを使用するかを示すためにクライアントによって送信されるヘッダーはどれですか?",
+      "options": [
+        {
+          "option": "メソッドリクエスト"
+        },
+        {
+          "option": "X-HTTP-メソッド-オーバーライド"
+        },
+        {
+          "option": "アクセス制御要求メソッド",
+          "is_answer": true
+        },
+        {
+          "option": "アクセス制御許可メソッド"
+        }
+      ]
+    },
+    {
+      "question": "プリフライトリクエストが失敗した場合はどうなりますか?",
+      "options": [
+        {
+          "option": "実際のリクエストは送信されません",
+          "is_answer": true
+        },
+        {
+          "option": "ブラウザはエラーを無視します"
+        },
+        {
+          "option": "サーバーは CORS ポリシーを自動的に修正します"
+        },
+        {
+          "option": "実際のリクエストはとにかく送信されます"
+        }
+      ]
+    },
+    {
+      "question": "有効な CORS ヘッダーは次のうちどれですか?",
+      "options": [
+        {
+          "option": "アクセス制御ポリシー"
+        },
+        {
+          "option": "アクセス制御制限"
+        },
+        {
+          "option": "アクセス制御の最大有効期間",
+          "is_answer": true
+        },
+        {
+          "option": "アクセス制御タイムアウト"
+        }
+      ]
+    },
+    {
+      "question": "「Access-Control-Max-Age」ヘッダーの目的は何ですか?",
+      "options": [
+        {
+          "option": "リクエストボディのサイズを制限するには"
+        },
+        {
+          "option": "プリフライトリクエストの結果をキャッシュするには",
+          "is_answer": true
+        },
+        {
+          "option": "同時リクエストの最大数を定義するには"
+        },
+        {
+          "option": "セッションの有効期限を設定するには"
+        }
+      ]
+    },
+    {
+      "question": "SOP は <script> タグ経由でロードされたリソースに適用されますか?",
+      "options": [
+        {
+          "option": "スクリプトがHTTPSではない場合のみ"
+        },
+        {
+          "option": "いいえ、SOP は他のオリジンからのスクリプトのロードを制限しません",
+          "is_answer": true
+        },
+        {
+          "option": "スクリプトが別のドメインからのものである場合のみ"
+        },
+        {
+          "option": "はい、SOP はすべてのクロスオリジンスクリプト読み込みをブロックします"
+        }
+      ]
+    },
+    {
+      "question": "開発中に CORS 問題を回避する一般的な方法は次のうちどれですか?",
+      "options": [
+        {
+          "option": "サーバーのIPアドレスを変更する"
+        },
+        {
+          "option": "ブラウザのセキュリティを完全に無効にする"
+        },
+        {
+          "option": "別のブラウザを使用する"
+        },
+        {
+          "option": "ローカルプロキシサーバーの使用",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WCAG 2.1 レベル AA に従って、通常のテキストに必要な最小コントラスト比はどれくらいですか?",
+      "options": [
+        {
+          "option": "4.5:1",
+          "is_answer": true
+        },
+        {
+          "option": "3:1"
+        },
+        {
+          "option": "7:1"
+        },
+        {
+          "option": "2:1"
+        }
+      ]
+    },
+    {
+      "question": "トグル ボタンの現在の状態を定義するために使用される ARIA 属性はどれですか?",
+      "options": [
+        {
+          "option": "アリアを押した",
+          "is_answer": true
+        },
+        {
+          "option": "アリアチェック済み"
+        },
+        {
+          "option": "アリア展開"
+        },
+        {
+          "option": "アリアが選択した"
+        }
+      ]
+    },
+    {
+      "question": "スクリーン リーダーがメイン コンテンツ領域を確実にアナウンスするには、どの HTML 要素を使用する必要がありますか?",
+      "options": [
+        {
+          "option": "<セクション>"
+        },
+        {
+          "option": "<メイン>",
+          "is_answer": true
+        },
+        {
+          "option": "<記事>"
+        },
+        {
+          "option": "<div>"
+        }
+      ]
+    },
+    {
+      "question": "<img> タグの「alt」属性の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "スクリーン リーダーに代替テキストを提供するには",
+          "is_answer": true
+        },
+        {
+          "option": "画像の寸法を定義するには"
+        },
+        {
+          "option": "SEOランキングを向上させるには"
+        },
+        {
+          "option": "画像の境界線を設定するには"
+        }
+      ]
+    },
+    {
+      "question": "Web ページ上のインタラクティブな要素間を移動するために通常使用されるキーボードのキーはどれですか?",
+      "options": [
+        {
+          "option": "入力してください"
+        },
+        {
+          "option": "タブ",
+          "is_answer": true
+        },
+        {
+          "option": "Esc"
+        },
+        {
+          "option": "宇宙"
+        }
+      ]
+    },
+    {
+      "question": "WCAG とは何の略ですか?",
+      "options": [
+        {
+          "option": "Web コンポーネント アクセス グループ"
+        },
+        {
+          "option": "Web コンテンツのアクセシビリティに関するガイドライン",
+          "is_answer": true
+        },
+        {
+          "option": "Web コントロールのアクセス ガイドライン"
+        },
+        {
+          "option": "世界のコンテンツ アクセシビリティ ガイド"
+        }
+      ]
+    },
+    {
+      "question": "表示されるテキストのない要素にラベルを提供するために使用される ARIA 属性はどれですか?",
+      "options": [
+        {
+          "option": "アリアラベル",
+          "is_answer": true
+        },
+        {
+          "option": "アリアのタイトル"
+        },
+        {
+          "option": "アリアラベル付き"
+        },
+        {
+          "option": "アリアの説明"
+        }
+      ]
+    },
+    {
+      "question": "「ナビゲーションをスキップ」リンクの目的は何ですか?",
+      "options": [
+        {
+          "option": "フッターに移動するには"
+        },
+        {
+          "option": "広告をスキップするには"
+        },
+        {
+          "option": "ページを更新するには"
+        },
+        {
+          "option": "ユーザーがメインコンテンツに直接ジャンプできるようにするには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ナビゲーション ランドマークを定義するために使用される HTML タグはどれですか?",
+      "options": [
+        {
+          "option": "<メニュー>"
+        },
+        {
+          "option": "<ヘッダー>"
+        },
+        {
+          "option": "<ナビ>",
+          "is_answer": true
+        },
+        {
+          "option": "<ナビゲーション>"
+        }
+      ]
+    },
+    {
+      "question": "アクセシビリティを確保するために、タッチ ターゲットに推奨される最小ターゲット サイズはどれくらいですか?",
+      "options": [
+        {
+          "option": "10×10ピクセル"
+        },
+        {
+          "option": "44×44ピクセル",
+          "is_answer": true
+        },
+        {
+          "option": "20×20ピクセル"
+        },
+        {
+          "option": "30×30ピクセル"
+        }
+      ]
+    },
+    {
+      "question": "モーダル ダイアログにはどの ARIA ロールを使用する必要がありますか?",
+      "options": [
+        {
+          "option": "役割='モーダル'"
+        },
+        {
+          "option": "役割='ダイアログ'",
+          "is_answer": true
+        },
+        {
+          "option": "役割='ポップアップ'"
+        },
+        {
+          "option": "役割='ウィンドウ'"
+        }
+      ]
+    },
+    {
+      "question": "「aria-live」属性は何を制御しますか?",
+      "options": [
+        {
+          "option": "動的コンテンツ更新のお知らせ",
+          "is_answer": true
+        },
+        {
+          "option": "要素の可視性"
+        },
+        {
+          "option": "文字の色"
+        },
+        {
+          "option": "要素のフォーカス順序"
+        }
+      ]
+    },
+    {
+      "question": "WCAG の原則は次のうちどれですか?",
+      "options": [
+        {
+          "option": "ダイナミック"
+        },
+        {
+          "option": "レスポンシブ"
+        },
+        {
+          "option": "知覚可能",
+          "is_answer": true
+        },
+        {
+          "option": "インタラクティブ"
+        }
+      ]
+    },
+    {
+      "question": "「tabindex」属性の目的は何ですか?",
+      "options": [
+        {
+          "option": "スクリーン リーダーから要素を非表示にするには"
+        },
+        {
+          "option": "背景色を変更するには"
+        },
+        {
+          "option": "フォントサイズを設定するには"
+        },
+        {
+          "option": "キーボードナビゲーションの順序を指定するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "アクションを実行するボタンに最適な HTML 要素はどれですか?",
+      "options": [
+        {
+          "option": "<スパン>"
+        },
+        {
+          "option": "<div>"
+        },
+        {
+          "option": "<ボタン>",
+          "is_answer": true
+        },
+        {
+          "option": "<a>"
+        }
+      ]
+    },
+    {
+      "question": "コンテンツを視覚的に非表示にし、スクリーン リーダーで利用できるようにする正しい方法は何ですか?",
+      "options": [
+        {
+          "option": "可視性の設定: 非表示"
+        },
+        {
+          "option": "クリップパスまたはオフスクリーン配置で CSS クラスを使用する",
+          "is_answer": true
+        },
+        {
+          "option": "設定表示：なし"
+        },
+        {
+          "option": "不透明度の設定: 0"
+        }
+      ]
+    },
+    {
+      "question": "要素が展開されているか折りたたまれているかを示す ARIA 属性はどれですか?",
+      "options": [
+        {
+          "option": "アリア展開",
+          "is_answer": true
+        },
+        {
+          "option": "アリアトグル"
+        },
+        {
+          "option": "アリア隠し"
+        },
+        {
+          "option": "アリア可視"
+        }
+      ]
+    },
+    {
+      "question": "「aria-hidden=\"true\"」属性は何をするのでしょうか?",
+      "options": [
+        {
+          "option": "要素を支援技術から非表示にします",
+          "is_answer": true
+        },
+        {
+          "option": "要素を非表示にします"
+        },
+        {
+          "option": "すべてのユーザーに対して要素を非表示にします"
+        },
+        {
+          "option": "要素を無効にします"
+        }
+      ]
+    },
+    {
+      "question": "情報とユーザー インターフェイス コンポーネントは、ユーザーが認識できる方法でユーザーに提示できる必要があると規定している WCAG 原則はどれですか?",
+      "options": [
+        {
+          "option": "堅牢"
+        },
+        {
+          "option": "操作可能"
+        },
+        {
+          "option": "理解できる"
+        },
+        {
+          "option": "知覚可能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "<html> タグの「lang」属性の目的は何ですか?",
+      "options": [
+        {
+          "option": "文字エンコーディングを定義するには"
+        },
+        {
+          "option": "文書のタイトルを指定するには"
+        },
+        {
+          "option": "フォントファミリーを設定するには"
+        },
+        {
+          "option": "スクリーン リーダーのドキュメントの主言語を定義するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CPU や RAM などの同じサーバー リソースを共有する複数の Web サイトを含むホスティング タイプはどれですか?",
+      "options": [
+        {
+          "option": "共有ホスティング",
+          "is_answer": true
+        },
+        {
+          "option": "専用ホスティング"
+        },
+        {
+          "option": "VPSホスティング"
+        },
+        {
+          "option": "クラウドホスティング"
+        }
+      ]
+    },
+    {
+      "question": "共有ホスティングと比較した仮想プライベート サーバー (VPS) の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "より簡単なセットアップ"
+        },
+        {
+          "option": "専用リソースと root アクセス",
+          "is_answer": true
+        },
+        {
+          "option": "無制限の帯域幅"
+        },
+        {
+          "option": "低コスト"
+        }
+      ]
+    },
+    {
+      "question": "クラウド ホスティングがトラフィックに基づいてリソースを動的に拡張できるようにするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "自動スケーリング",
+          "is_answer": true
+        },
+        {
+          "option": "静的割り当て"
+        },
+        {
+          "option": "ハードコーディングされた制限"
+        },
+        {
+          "option": "手動パーティショニング"
+        }
+      ]
+    },
+    {
+      "question": "サーバーレス機能(FaaS)の主な特徴は何ですか?",
+      "options": [
+        {
+          "option": "サーバーの定期的なメンテナンスが必要"
+        },
+        {
+          "option": "常に単一の専用マシン上で実行される"
+        },
+        {
+          "option": "サーバーを管理せずに、イベントに応答してコードが実行されます。",
+          "is_answer": true
+        },
+        {
+          "option": "手動の OS アップデートが必要"
+        }
+      ]
+    },
+    {
+      "question": "ドメイン名を IPv4 アドレスにマップするためにどの DNS レコード タイプが使用されますか?",
+      "options": [
+        {
+          "option": "記録",
+          "is_answer": true
+        },
+        {
+          "option": "CNAMEレコード"
+        },
+        {
+          "option": "TXTレコード"
+        },
+        {
+          "option": "MXレコード"
+        }
+      ]
+    },
+    {
+      "question": "Let's Encrypt は Web サイトに何を提供しますか?",
+      "options": [
+        {
+          "option": "ドメイン登録"
+        },
+        {
+          "option": "クラウドストレージ"
+        },
+        {
+          "option": "無料のSSL/TLS証明書",
+          "is_answer": true
+        },
+        {
+          "option": "サーバーハードウェア"
+        }
+      ]
+    },
+    {
+      "question": "別のドメイン名のエイリアスを作成するためにどの DNS レコードが使用されますか?",
+      "options": [
+        {
+          "option": "CNAMEレコード",
+          "is_answer": true
+        },
+        {
+          "option": "記録"
+        },
+        {
+          "option": "NSレコード"
+        },
+        {
+          "option": "SOAレコード"
+        }
+      ]
+    },
+    {
+      "question": "SSL 証明書の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "DNS レコードの管理"
+        },
+        {
+          "option": "サーバーコストの削減"
+        },
+        {
+          "option": "サーバー速度の向上"
+        },
+        {
+          "option": "クライアントとサーバー間のデータの暗号化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "クラウド ホスティングにおける「従量課金制」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "サーバー全体の料金を前払いする"
+        },
+        {
+          "option": "未使用のリソースに対する支払い"
+        },
+        {
+          "option": "消費したリソースに対してのみ支払い",
+          "is_answer": true
+        },
+        {
+          "option": "月額固定料金を支払う"
+        }
+      ]
+    },
+    {
+      "question": "クラウド ホスティングでコンテンツ配信ネットワーク (CDN) を使用する利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "サーバーハードウェアコストの増加"
+        },
+        {
+          "option": "DNS の必要性の排除"
+        },
+        {
+          "option": "コンテンツをユーザーの近くにキャッシュすることで遅延を短縮",
+          "is_answer": true
+        },
+        {
+          "option": "SSLの自動削除"
+        }
+      ]
+    },
+    {
+      "question": "DNS における MX レコードの機能は何ですか?",
+      "options": [
+        {
+          "option": "セキュリティキーの提供"
+        },
+        {
+          "option": "ドメイン所有権の定義"
+        },
+        {
+          "option": "電子メールをメールサーバーに送信する",
+          "is_answer": true
+        },
+        {
+          "option": "IPアドレスのマッピング"
+        }
+      ]
+    },
+    {
+      "question": "最高レベルの分離を提供するホスティング環境はどれですか?",
+      "options": [
+        {
+          "option": "共有ホスティング"
+        },
+        {
+          "option": "クラウドインスタンス"
+        },
+        {
+          "option": "専用サーバー",
+          "is_answer": true
+        },
+        {
+          "option": "VPS"
+        }
+      ]
+    },
+    {
+      "question": "SSL 証明書の有効期限が切れるとどうなりますか?",
+      "options": [
+        {
+          "option": "ウェブサイトが削除されました"
+        },
+        {
+          "option": "ブラウザがユーザーにセキュリティ警告を表示する",
+          "is_answer": true
+        },
+        {
+          "option": "DNSが機能しなくなる"
+        },
+        {
+          "option": "サーバーがシャットダウンします"
+        }
+      ]
+    },
+    {
+      "question": "アプリケーションをクラウドに移行するプロセスを表す用語はどれですか?",
+      "options": [
+        {
+          "option": "サーバーのクローン作成"
+        },
+        {
+          "option": "DNSの伝播"
+        },
+        {
+          "option": "クラウド移行",
+          "is_answer": true
+        },
+        {
+          "option": "SSL終端"
+        }
+      ]
+    },
+    {
+      "question": "クラウド ホスティングにおけるロード バランサーの役割は何ですか?",
+      "options": [
+        {
+          "option": "ユーザーパスワードの暗号化"
+        },
+        {
+          "option": "複数のサーバー間でトラフィックを分散する",
+          "is_answer": true
+        },
+        {
+          "option": "ドメイン名の管理"
+        },
+        {
+          "option": "Webサイトファイルの保存"
+        }
+      ]
+    },
+    {
+      "question": "Google Workspace などのサービスのドメイン所有権を確認するために使用される DNS レコードはどれですか?",
+      "options": [
+        {
+          "option": "CNAMEレコード"
+        },
+        {
+          "option": "記録"
+        },
+        {
+          "option": "TXTレコード",
+          "is_answer": true
+        },
+        {
+          "option": "PTRレコード"
+        }
+      ]
+    },
+    {
+      "question": "開発者にとってサーバーレス アーキテクチャの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "ハードウェアコストの削減"
+        },
+        {
+          "option": "インフラストラクチャではなくコードに焦点を当てる",
+          "is_answer": true
+        },
+        {
+          "option": "データベースの必要性をなくす"
+        },
+        {
+          "option": "サーバー速度の向上"
+        }
+      ]
+    },
+    {
+      "question": "「DNS 伝播」とは何を指しますか?",
+      "options": [
+        {
+          "option": "DNS の変更がグローバルに更新されるのにかかる時間",
+          "is_answer": true
+        },
+        {
+          "option": "サーバーの速度"
+        },
+        {
+          "option": "データをバックアップするプロセス"
+        },
+        {
+          "option": "トラフィックの暗号化"
+        }
+      ]
+    },
+    {
+      "question": "インターネット上の通信を保護するためにどのプロトコルが使用されますか?",
+      "options": [
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "FTP"
+        },
+        {
+          "option": "HTTPS",
+          "is_answer": true
+        },
+        {
+          "option": "SMTP"
+        }
+      ]
+    },
+    {
+      "question": "「クラウドインスタンス」とは何ですか?",
+      "options": [
+        {
+          "option": "SSL暗号化対応ソフト"
+        },
+        {
+          "option": "クラウド環境で稼働する仮想サーバー",
+          "is_answer": true
+        },
+        {
+          "option": "データセンター内の物理サーバー"
+        },
+        {
+          "option": "DNS レコードの一種"
+        }
+      ]
+    }
+  ]
+}

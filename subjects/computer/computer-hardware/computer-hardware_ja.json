@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "標準サイズ (通常 12 x 9.6 インチ) はどのマザーボード フォーム ファクターですか?",
+      "options": [
+        {
+          "option": "ミニITX"
+        },
+        {
+          "option": "マイクロATX"
+        },
+        {
+          "option": "E-ATX"
+        },
+        {
+          "option": "ATX",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マザーボード上の CMOS バッテリーの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "チップセットを冷却するには"
+        },
+        {
+          "option": "RAMへの電圧を調整するには"
+        },
+        {
+          "option": "BIOS 設定とシステム時間を維持するには",
+          "is_answer": true
+        },
+        {
+          "option": "CPUに電力を供給するには"
+        }
+      ]
+    },
+    {
+      "question": "CPU ではなくマザーボード上のピンを備えているソケットのタイプはどれですか?",
+      "options": [
+        {
+          "option": "PGA (ピングリッドアレイ)"
+        },
+        {
+          "option": "ZIF (ゼロ挿入力)"
+        },
+        {
+          "option": "BGA (ボール グリッド アレイ)"
+        },
+        {
+          "option": "LGA (ランドグリッドアレイ)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "VRM (電圧レギュレータ モジュール) はマザーボード上で何をしますか?",
+      "options": [
+        {
+          "option": "冷却ファンの速度を制御します"
+        },
+        {
+          "option": "RAMとCPU間のデータ転送を管理します"
+        },
+        {
+          "option": "高電圧をCPUが必要とする低電圧に変換します。",
+          "is_answer": true
+        },
+        {
+          "option": "システムファームウェアを保存します"
+        }
+      ]
+    },
+    {
+      "question": "小型でコンパクトなシステム向けに設計されており、通常は PCIe スロットが 1 つしかないフォーム ファクターはどれですか?",
+      "options": [
+        {
+          "option": "ATX"
+        },
+        {
+          "option": "マイクロATX"
+        },
+        {
+          "option": "XL-ATX"
+        },
+        {
+          "option": "ミニITX",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マザーボード上のチップセットの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "マザーボードに電力を供給するには"
+        },
+        {
+          "option": "モニターにグラフィックを表示するには"
+        },
+        {
+          "option": "ユーザーファイルを保存するには"
+        },
+        {
+          "option": "CPU、RAM、周辺機器間の通信を容易にするため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "プロセッサ自体にピンが配置されているソケット タイプはどれですか?",
+      "options": [
+        {
+          "option": "DIMM"
+        },
+        {
+          "option": "LGA (ランドグリッドアレイ)"
+        },
+        {
+          "option": "PGA (ピングリッドアレイ)",
+          "is_answer": true
+        },
+        {
+          "option": "PCIe"
+        }
+      ]
+    },
+    {
+      "question": "ATX に対する Micro-ATX の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "拡張スロットの追加"
+        },
+        {
+          "option": "高速な CPU サポート"
+        },
+        {
+          "option": "物理的なサイズが小さい",
+          "is_answer": true
+        },
+        {
+          "option": "より高い出力"
+        }
+      ]
+    },
+    {
+      "question": "マザーボード上のどのコンポーネントが BIOS/UEFI 設定の保持を担当していますか?",
+      "options": [
+        {
+          "option": "CMOS/フラッシュメモリ",
+          "is_answer": true
+        },
+        {
+          "option": "サウスブリッジ"
+        },
+        {
+          "option": "ノースブリッジ"
+        },
+        {
+          "option": "VRM"
+        }
+      ]
+    },
+    {
+      "question": "ノースブリッジ チップセットは通常何を管理しますか?",
+      "options": [
+        {
+          "option": "オーディオとBIOS"
+        },
+        {
+          "option": "電源管理"
+        },
+        {
+          "option": "CPU、RAM、GPUなどの高速インターフェース",
+          "is_answer": true
+        },
+        {
+          "option": "USB および SATA ポート"
+        }
+      ]
+    },
+    {
+      "question": "一般的なマザーボードのフォームファクターは次のうちどれですか?",
+      "options": [
+        {
+          "option": "SATA"
+        },
+        {
+          "option": "DDR4"
+        },
+        {
+          "option": "LGA1200"
+        },
+        {
+          "option": "ATX",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CMOS バッテリーが故障したらどうなりますか?",
+      "options": [
+        {
+          "option": "RAM のデータが失われます"
+        },
+        {
+          "option": "CPUがオーバーヒートしてしまいます"
+        },
+        {
+          "option": "コンピューターの電源がまったく入らない"
+        },
+        {
+          "option": "システム時刻がリセットされ、BIOS 設定がデフォルトに戻ります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CPU に供給される電力を制御するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "BIOS"
+        },
+        {
+          "option": "CMOS"
+        },
+        {
+          "option": "VRM",
+          "is_answer": true
+        },
+        {
+          "option": "チップセット"
+        }
+      ]
+    },
+    {
+      "question": "LGA ソケットと PGA ソケットの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "マザーボードのサイズ"
+        },
+        {
+          "option": "サポートされているRAMの種類"
+        },
+        {
+          "option": "サポートされるコアの数"
+        },
+        {
+          "option": "ピンの位置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "標準のフォームファクタの中で最も小さいのはどれですか?",
+      "options": [
+        {
+          "option": "ミニITX",
+          "is_answer": true
+        },
+        {
+          "option": "マイクロATX"
+        },
+        {
+          "option": "E-ATX"
+        },
+        {
+          "option": "ATX"
+        }
+      ]
+    },
+    {
+      "question": "古いマザーボード アーキテクチャにおけるサウスブリッジの役割は何ですか?",
+      "options": [
+        {
+          "option": "グラフィック処理"
+        },
+        {
+          "option": "USB、SATA、オーディオなどのI/O機能",
+          "is_answer": true
+        },
+        {
+          "option": "RAM速度"
+        },
+        {
+          "option": "CPU通信"
+        }
+      ]
+    },
+    {
+      "question": "VRM が高性能 CPU にとって重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "RAMの速度が向上します"
+        },
+        {
+          "option": "BIOS アップデートを管理します"
+        },
+        {
+          "option": "ワイヤレス接続を提供します"
+        },
+        {
+          "option": "重負荷下でも安定した電力供給を保証します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "最新の Intel プロセッサに一般的なソケット タイプは次のうちどれですか?",
+      "options": [
+        {
+          "option": "PGA940"
+        },
+        {
+          "option": "PGA 478"
+        },
+        {
+          "option": "LGA1700",
+          "is_answer": true
+        },
+        {
+          "option": "LGA775"
+        }
+      ]
+    },
+    {
+      "question": "マザーボードの拡張スロットの目的は何ですか?",
+      "options": [
+        {
+          "option": "CPUを冷却するには"
+        },
+        {
+          "option": "オペレーティング システムを保存するには"
+        },
+        {
+          "option": "電源を接続するには"
+        },
+        {
+          "option": "GPU やネットワーク カードなどのハードウェアを追加するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CMOS バッテリーの標準電圧はどれくらいですか?",
+      "options": [
+        {
+          "option": "3ボルト",
+          "is_answer": true
+        },
+        {
+          "option": "5ボルト"
+        },
+        {
+          "option": "12ボルト"
+        },
+        {
+          "option": "1.5ボルト"
+        }
+      ]
+    },
+    {
+      "question": "Intel の第 12 世代、第 13 世代、および第 14 世代プロセッサー用に特別に設計された CPU ソケットはどれですか?",
+      "options": [
+        {
+          "option": "LGA1700",
+          "is_answer": true
+        },
+        {
+          "option": "午前4時"
+        },
+        {
+          "option": "午前5時"
+        },
+        {
+          "option": "LGA1200"
+        }
+      ]
+    },
+    {
+      "question": "CPU 冷却システムにおけるサーマルペーストの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "CPUとクーラーの間の微細な隙間を埋めるため",
+          "is_answer": true
+        },
+        {
+          "option": "粉塵の蓄積を防ぐために"
+        },
+        {
+          "option": "CPUのクロック速度を上げるには"
+        },
+        {
+          "option": "電気絶縁体として機能するため"
+        }
+      ]
+    },
+    {
+      "question": "DDR5 メモリと PCIe 5.0 のサポートを導入した AMD ソケットはどれですか?",
+      "options": [
+        {
+          "option": "午前4時"
+        },
+        {
+          "option": "LGA1200"
+        },
+        {
+          "option": "LGA1700"
+        },
+        {
+          "option": "午前5時",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "空冷クーラーのヒートパイプは主にどのようにして CPU から熱を奪うのでしょうか?",
+      "options": [
+        {
+          "option": "磁気誘導により"
+        },
+        {
+          "option": "周囲の空気の対流によって"
+        },
+        {
+          "option": "内部流体の相変化により",
+          "is_answer": true
+        },
+        {
+          "option": "電気伝導により"
+        }
+      ]
+    },
+    {
+      "question": "AIO (オールインワン) 水冷クーラーの冷媒を循環させる主なコンポーネントは何ですか?",
+      "options": [
+        {
+          "option": "貯水池"
+        },
+        {
+          "option": "ポンプ",
+          "is_answer": true
+        },
+        {
+          "option": "ラジエーター"
+        },
+        {
+          "option": "ヒートシンク"
+        }
+      ]
+    },
+    {
+      "question": "第 10 世代と第 11 世代のプロセッサーにはどの Intel ソケットが使用されましたか?",
+      "options": [
+        {
+          "option": "LGA1700"
+        },
+        {
+          "option": "午前5時"
+        },
+        {
+          "option": "LGA1200",
+          "is_answer": true
+        },
+        {
+          "option": "午前4時"
+        }
+      ]
+    },
+    {
+      "question": "AIO 液冷システムのラジエーターの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "冷却水を濾過するには"
+        },
+        {
+          "option": "CPUファンに電力を供給するには"
+        },
+        {
+          "option": "余ったクーラントを保管するため"
+        },
+        {
+          "option": "液体から空気へ熱を放散するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "高性能 CPU クーラーのヒートパイプに最も一般的に使用されている素材はどれですか?",
+      "options": [
+        {
+          "option": "アルミニウム"
+        },
+        {
+          "option": "プラスチック"
+        },
+        {
+          "option": "銅",
+          "is_answer": true
+        },
+        {
+          "option": "スチール"
+        }
+      ]
+    },
+    {
+      "question": "LGA ソケットと PGA ソケットの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "違いはありません"
+        },
+        {
+          "option": "LGAはAMD用、PGAはIntel用"
+        },
+        {
+          "option": "LGA はマザーボード上にピンがあり、PGA は CPU 上にピンがあります。",
+          "is_answer": true
+        },
+        {
+          "option": "LGAは液体冷却を使用し、PGAは空冷を使用します"
+        }
+      ]
+    },
+    {
+      "question": "新しい放熱ペーストを塗布する前に古い放熱ペーストを洗浄することが重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "最適な熱伝導率を確保するには",
+          "is_answer": true
+        },
+        {
+          "option": "CPUの色を変更するには"
+        },
+        {
+          "option": "CPUの錆びを防ぐには"
+        },
+        {
+          "option": "CPUの重量を増やすには"
+        }
+      ]
+    },
+    {
+      "question": "CPU 過熱の一般的な症状は次のうちどれですか?",
+      "options": [
+        {
+          "option": "モニター表示が明るくなった"
+        },
+        {
+          "option": "システムのサーマルスロットルまたは突然のシャットダウン",
+          "is_answer": true
+        },
+        {
+          "option": "より高速なインターネット接続"
+        },
+        {
+          "option": "RAM速度の向上"
+        }
+      ]
+    },
+    {
+      "question": "Intel ソケット名の「LGA」は何を表しますか?",
+      "options": [
+        {
+          "option": "ランドグリッドアレイ",
+          "is_answer": true
+        },
+        {
+          "option": "大型ゲートアレイ"
+        },
+        {
+          "option": "液体グリッドアセンブリ"
+        },
+        {
+          "option": "ローカルグリッドアクセス"
+        }
+      ]
+    },
+    {
+      "question": "空気冷却器のどのコンポーネントがフィンを介して空気を移動させる役割を担っていますか?",
+      "options": [
+        {
+          "option": "ファン",
+          "is_answer": true
+        },
+        {
+          "option": "ヒートパイプ"
+        },
+        {
+          "option": "ベースプレート"
+        },
+        {
+          "option": "取付金具"
+        }
+      ]
+    },
+    {
+      "question": "標準の空冷クーラーと比較して、AIO 液体クーラーを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "低コスト"
+        },
+        {
+          "option": "すべてのケースでノイズが少ない"
+        },
+        {
+          "option": "ハイエンドCPUの放熱性の向上",
+          "is_answer": true
+        },
+        {
+          "option": "より簡単な設置"
+        }
+      ]
+    },
+    {
+      "question": "Ryzen 1000 ～ 5000 シリーズ プロセッサの標準となっている AMD ソケットはどれですか?",
+      "options": [
+        {
+          "option": "午前5時"
+        },
+        {
+          "option": "LGA1700"
+        },
+        {
+          "option": "午前4時",
+          "is_answer": true
+        },
+        {
+          "option": "LGA1200"
+        }
+      ]
+    },
+    {
+      "question": "CPU クーラーのベース プレートの目的は何ですか?",
+      "options": [
+        {
+          "option": "RAM を所定の位置に保持するには"
+        },
+        {
+          "option": "電源に接続するには"
+        },
+        {
+          "option": "マザーボードをホコリから守るために"
+        },
+        {
+          "option": "CPU ヒートスプレッダーに直接接触させるには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "一般的なサーマルペーストの塗布パターンは次のうちどれですか?",
+      "options": [
+        {
+          "option": "マザーボード全体を覆う"
+        },
+        {
+          "option": "中央に豆粒大のドット",
+          "is_answer": true
+        },
+        {
+          "option": "RAMスロットに適用する"
+        },
+        {
+          "option": "冷却ファンブレードへの塗布"
+        }
+      ]
+    },
+    {
+      "question": "CPU クーラーが十分な圧力で取り付けられていない場合はどうなりますか?",
+      "options": [
+        {
+          "option": "熱接触が不十分で過熱の原因となる",
+          "is_answer": true
+        },
+        {
+          "option": "マザーボードがショートしてしまいます"
+        },
+        {
+          "option": "CPUの動作が速くなります"
+        },
+        {
+          "option": "RAMが動作しなくなります"
+        }
+      ]
+    },
+    {
+      "question": "冷却システムのどのコンポーネントが電気エネルギーを機械エネルギーに変換して空気を移動させる役割を果たしますか?",
+      "options": [
+        {
+          "option": "ヒートパイプ"
+        },
+        {
+          "option": "ファンモーター",
+          "is_answer": true
+        },
+        {
+          "option": "ラジエターフィン"
+        },
+        {
+          "option": "サーマルペースト"
+        }
+      ]
+    },
+    {
+      "question": "ヒートシンクのフィンの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "防塵フィルターとして機能する"
+        },
+        {
+          "option": "クーラーの見た目を良くするために"
+        },
+        {
+          "option": "クーラーの重量を軽くするには"
+        },
+        {
+          "option": "放熱のための表面積を増やすため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "データの信頼性を向上させるためにオンダイ ECC の使用を導入したのはどの RAM 世代ですか?",
+      "options": [
+        {
+          "option": "DDR2"
+        },
+        {
+          "option": "DDR4"
+        },
+        {
+          "option": "DDR5",
+          "is_answer": true
+        },
+        {
+          "option": "DDR3"
+        }
+      ]
+    },
+    {
+      "question": "DIMM と SODIMM の主な物理的な違いは何ですか?",
+      "options": [
+        {
+          "option": "データ転送速度"
+        },
+        {
+          "option": "電圧要件"
+        },
+        {
+          "option": "フォームファクタのサイズ",
+          "is_answer": true
+        },
+        {
+          "option": "CAS 遅延"
+        }
+      ]
+    },
+    {
+      "question": "CAS レイテンシは RAM のパフォーマンスにおいて何を表しますか?",
+      "options": [
+        {
+          "option": "モジュールの消費電力"
+        },
+        {
+          "option": "RAMの総容量"
+        },
+        {
+          "option": "メモリのクロック速度"
+        },
+        {
+          "option": "コマンドからデータが利用可能になるまでの遅延",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RAM 内の XMP (Extreme Memory Profile) の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "システムの過熱を防ぐには"
+        },
+        {
+          "option": "RAM を簡単にオーバークロックできるようにするには",
+          "is_answer": true
+        },
+        {
+          "option": "物理RAMサイズを増やすには"
+        },
+        {
+          "option": "消費電力を抑えるには"
+        }
+      ]
+    },
+    {
+      "question": "CPU が 2 つのメモリ モジュールに同時にアクセスして帯域幅を増やすことができる機能はどれですか?",
+      "options": [
+        {
+          "option": "XMP"
+        },
+        {
+          "option": "デュアルチャンネル",
+          "is_answer": true
+        },
+        {
+          "option": "シングルランク"
+        },
+        {
+          "option": "ECC"
+        }
+      ]
+    },
+    {
+      "question": "DDR4 RAM は通常どのような標準電圧で動作しますか?",
+      "options": [
+        {
+          "option": "1.35V"
+        },
+        {
+          "option": "1.2V",
+          "is_answer": true
+        },
+        {
+          "option": "1.1V"
+        },
+        {
+          "option": "1.5V"
+        }
+      ]
+    },
+    {
+      "question": "主にラップトップおよび小型フォームファクタ PC 向けに設計されたメモリ テクノロジはどれですか?",
+      "options": [
+        {
+          "option": "LRDIMM"
+        },
+        {
+          "option": "DIMM"
+        },
+        {
+          "option": "RDIMM"
+        },
+        {
+          "option": "ソディム",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DDR5 の「DDR」は何の略ですか?",
+      "options": [
+        {
+          "option": "デュアルデータレート"
+        },
+        {
+          "option": "ダイレクトデータレート"
+        },
+        {
+          "option": "ダブルデータレート",
+          "is_answer": true
+        },
+        {
+          "option": "動的データレート"
+        }
+      ]
+    },
+    {
+      "question": "AMD プラットフォームで EXPO プロファイルを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "ECC サポートの有効化"
+        },
+        {
+          "option": "AMD CPU向けに最適化されたメモリオーバークロック",
+          "is_answer": true
+        },
+        {
+          "option": "RAM温度を下げる"
+        },
+        {
+          "option": "メモリスロットの数を増やす"
+        }
+      ]
+    },
+    {
+      "question": "物理キーイングが原因で DDR4 スロットと互換性のない RAM 世代はどれですか?",
+      "options": [
+        {
+          "option": "DDR3"
+        },
+        {
+          "option": "DDR2"
+        },
+        {
+          "option": "DDR1"
+        },
+        {
+          "option": "DDR5",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DDR5 モジュールの PMIC (電源管理集積回路) の機能は何ですか?",
+      "options": [
+        {
+          "option": "BIOS 設定を保存するには"
+        },
+        {
+          "option": "データ転送速度を上げるには"
+        },
+        {
+          "option": "メモリチップを冷却するには"
+        },
+        {
+          "option": "RAM スティック上でローカルに電源を管理するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "デュアルチャネルのマザーボードをお持ちの場合、最適なパフォーマンスを得るには 2 つの RAM スティックをどこに取り付ければよいでしょうか?",
+      "options": [
+        {
+          "option": "スロット 1 と 2"
+        },
+        {
+          "option": "どのスロットでも"
+        },
+        {
+          "option": "スロット 3 と 4"
+        },
+        {
+          "option": "スロット 2 と 4",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DDR4 RAM の一般的な CAS レイテンシー値は次のうちどれですか?",
+      "options": [
+        {
+          "option": "CL16",
+          "is_answer": true
+        },
+        {
+          "option": "CL1"
+        },
+        {
+          "option": "CL50"
+        },
+        {
+          "option": "CL2"
+        }
+      ]
+    },
+    {
+      "question": "CPU がサポートするものよりも高速な RAM をインストールするとどうなりますか?",
+      "options": [
+        {
+          "option": "RAM は CPU がサポートする最大速度で動作します。",
+          "is_answer": true
+        },
+        {
+          "option": "RAMが破損します"
+        },
+        {
+          "option": "CPUは自動的にオーバークロックします"
+        },
+        {
+          "option": "コンピュータが起動しない"
+        }
+      ]
+    },
+    {
+      "question": "DDR4 よりもベース クロック速度が高いことで知られている RAM のタイプはどれですか?",
+      "options": [
+        {
+          "option": "SDRAM"
+        },
+        {
+          "option": "DDR5",
+          "is_answer": true
+        },
+        {
+          "option": "DDR2"
+        },
+        {
+          "option": "DDR3"
+        }
+      ]
+    },
+    {
+      "question": "高周波数 RAM の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "データ転送速度の向上",
+          "is_answer": true
+        },
+        {
+          "option": "古いCPUとの互換性が向上"
+        },
+        {
+          "option": "消費電力の低減"
+        },
+        {
+          "option": "物理的なサイズが小さい"
+        }
+      ]
+    },
+    {
+      "question": "RAM と CPU 間の通信を管理するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "メモリコントローラー",
+          "is_answer": true
+        },
+        {
+          "option": "グラフィックスカード"
+        },
+        {
+          "option": "ハードドライブ"
+        },
+        {
+          "option": "電源"
+        }
+      ]
+    },
+    {
+      "question": "RAM の文脈における「揮発性」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "データは永久に保存されます"
+        },
+        {
+          "option": "RAMは非常に壊れやすい"
+        },
+        {
+          "option": "RAMは非常に高速です"
+        },
+        {
+          "option": "電源を切るとデータが失われる",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "デスクトップ RAM の標準フォーム ファクタは次のうちどれですか?",
+      "options": [
+        {
+          "option": "マイクロ DIMM"
+        },
+        {
+          "option": "ミニ DIMM"
+        },
+        {
+          "option": "ソディム"
+        },
+        {
+          "option": "DIMM",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ECC (エラー訂正コード) RAM の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "RAMを安くするには"
+        },
+        {
+          "option": "データ破損を検出して修正するには",
+          "is_answer": true
+        },
+        {
+          "option": "発熱を抑えるには"
+        },
+        {
+          "option": "クロック速度を上げるには"
+        }
+      ]
+    },
+    {
+      "question": "CPU の L3 キャッシュの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "プロセッサのクロック速度を上げるには"
+        },
+        {
+          "option": "CPUの熱出力を管理するには"
+        },
+        {
+          "option": "永続的なオペレーティング システム ファイルを保存するには"
+        },
+        {
+          "option": "メインメモリからのデータへのアクセスにかかる時間を短縮するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CPU製造における「リソグラフィー」とは何を指しますか?",
+      "options": [
+        {
+          "option": "プロセッサー内の物理コアの数"
+        },
+        {
+          "option": "CPUが消費する電力量"
+        },
+        {
+          "option": "シリコンウエハー上に回路パターンを印刷する工程",
+          "is_answer": true
+        },
+        {
+          "option": "CPUが命令を実行する速度"
+        }
+      ]
+    },
+    {
+      "question": "1 つの物理 CPU コアが 2 つの論理コアとして機能できるようにするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "オーバークロック"
+        },
+        {
+          "option": "マルチコア処理"
+        },
+        {
+          "option": "ハイパースレッディング",
+          "is_answer": true
+        },
+        {
+          "option": "ターボブースト"
+        }
+      ]
+    },
+    {
+      "question": "CPU ハードウェアの文脈において、TDP は何を表しますか?",
+      "options": [
+        {
+          "option": "熱設計力",
+          "is_answer": true
+        },
+        {
+          "option": "トータルデータ処理"
+        },
+        {
+          "option": "技術設計プロトコル"
+        },
+        {
+          "option": "熱分布性能"
+        }
+      ]
+    },
+    {
+      "question": "CPU のクロック速度を上げることの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "物理的耐久性の向上"
+        },
+        {
+          "option": "1 秒あたりに実行される命令数の増加",
+          "is_answer": true
+        },
+        {
+          "option": "キャッシュメモリ容量の増加"
+        },
+        {
+          "option": "消費電力の低減"
+        }
+      ]
+    },
+    {
+      "question": "CPU がオーバークロックされるとどうなりますか?",
+      "options": [
+        {
+          "option": "物理コアを自動的に追加します"
+        },
+        {
+          "option": "消費電力が少なくなります"
+        },
+        {
+          "option": "工場出荷時の定格速度よりも高いクロック速度で動作します",
+          "is_answer": true
+        },
+        {
+          "option": "CPUから発生する熱を軽減します"
+        }
+      ]
+    },
+    {
+      "question": "通常、最も小さくて速いキャッシュ レベルはどれですか?",
+      "options": [
+        {
+          "option": "L2キャッシュ"
+        },
+        {
+          "option": "L3キャッシュ"
+        },
+        {
+          "option": "L1キャッシュ",
+          "is_answer": true
+        },
+        {
+          "option": "RAM"
+        }
+      ]
+    },
+    {
+      "question": "マルチコアプロセッサの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "マザーボードのコストを下げるため"
+        },
+        {
+          "option": "ハードドライブのサイズを増やすには"
+        },
+        {
+          "option": "RAM の必要性を置き換えるには"
+        },
+        {
+          "option": "作業負荷を分散して複数のタスクを同時に実行する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CPU アーキテクチャにおける「nm」（ナノメートル）は何を表しますか?",
+      "options": [
+        {
+          "option": "チップ上のトランジスタのサイズ",
+          "is_answer": true
+        },
+        {
+          "option": "CPUの動作に必要な電圧"
+        },
+        {
+          "option": "CPUファンの回転数"
+        },
+        {
+          "option": "CPUの総ストレージ容量"
+        }
+      ]
+    },
+    {
+      "question": "CPU のオーバークロックに関連する主なリスクは何ですか?",
+      "options": [
+        {
+          "option": "すべてのアプリケーションでパフォーマンスが低下する"
+        },
+        {
+          "option": "発熱が増加し、ハードウェアが損傷する可能性があります",
+          "is_answer": true
+        },
+        {
+          "option": "システムファイルの自動削除"
+        },
+        {
+          "option": "すべてのソフトウェアとの互換性がない"
+        }
+      ]
+    },
+    {
+      "question": "CPU と RAM の間のブリッジとして機能するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "ハードドライブ"
+        },
+        {
+          "option": "グラフィックスカード"
+        },
+        {
+          "option": "電源"
+        },
+        {
+          "option": "メモリコントローラー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CPU の命令セットの目的は何ですか?",
+      "options": [
+        {
+          "option": "ユーザーデータを永久に保存するには"
+        },
+        {
+          "option": "マザーボードに電力を供給するには"
+        },
+        {
+          "option": "プロセッサが実行できる基本コマンドを定義するには",
+          "is_answer": true
+        },
+        {
+          "option": "ディスプレイ解像度を管理するには"
+        }
+      ]
+    },
+    {
+      "question": "一般に、より小さなリソグラフィー (例: 5nm と 14nm) の方が優れているのはなぜですか?",
+      "options": [
+        {
+          "option": "動作するにはより多くの電力が必要です"
+        },
+        {
+          "option": "CPUの製造コストが安くなる"
+        },
+        {
+          "option": "より多くのトランジスタが可能になり、効率と速度が向上します。",
+          "is_answer": true
+        },
+        {
+          "option": "CPUが物理的に大きくなります"
+        }
+      ]
+    },
+    {
+      "question": "CPU の「クロック速度」は何を測定しますか?",
+      "options": [
+        {
+          "option": "プロセッサの物理サイズ"
+        },
+        {
+          "option": "CPUが1秒間に実行するサイクル数",
+          "is_answer": true
+        },
+        {
+          "option": "RAMに転送されるデータ量"
+        },
+        {
+          "option": "キャッシュメモリの総量"
+        }
+      ]
+    },
+    {
+      "question": "最新のマルチコア CPU に共通する機能は次のうちどれですか?",
+      "options": [
+        {
+          "option": "変更できない固定クロック速度"
+        },
+        {
+          "option": "共有L3キャッシュ",
+          "is_answer": true
+        },
+        {
+          "option": "シングルスレッド実行のみ"
+        },
+        {
+          "option": "内部キャッシュなし"
+        }
+      ]
+    },
+    {
+      "question": "CPU アーキテクチャにおける「バス」の役割は何ですか?",
+      "options": [
+        {
+          "option": "一時ファイルを保存するには"
+        },
+        {
+          "option": "CPUに電力を供給するため"
+        },
+        {
+          "option": "プロセッサーを冷却するには"
+        },
+        {
+          "option": "コンポーネント間でデータを転送するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CPU のコントロール ユニット (CU) の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "数学的計算を実行するには"
+        },
+        {
+          "option": "電源を管理するには"
+        },
+        {
+          "option": "データを永久に保存するには"
+        },
+        {
+          "option": "プロセッサの動作を指示するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「ターボ ブースト」は CPU で何をしますか?",
+      "options": [
+        {
+          "option": "コア数を永続的に増加します"
+        },
+        {
+          "option": "CPUの消費電力を抑える"
+        },
+        {
+          "option": "L3 キャッシュを無効にしてメモリを節約します"
+        },
+        {
+          "option": "高いパフォーマンスが必要な場合に一時的にクロック速度を上げます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CPUのクロック速度を測定するために使用される単位はどれですか?",
+      "options": [
+        {
+          "option": "ギガヘルツ (GHz)",
+          "is_answer": true
+        },
+        {
+          "option": "ナノメートル (nm)"
+        },
+        {
+          "option": "ギガバイト (GB)"
+        },
+        {
+          "option": "ワット (W)"
+        }
+      ]
+    },
+    {
+      "question": "CPU の ALU (算術論理演算装置) の目的は何ですか?",
+      "options": [
+        {
+          "option": "オペレーティング システムを保存するには"
+        },
+        {
+          "option": "算術演算および論理演算を実行するには",
+          "is_answer": true
+        },
+        {
+          "option": "冷却ファンの速度を制御するには"
+        },
+        {
+          "option": "入出力デバイスを管理するには"
+        }
+      ]
+    },
+    {
+      "question": "最も高い耐久性を備え、セルあたり 1 ビットのデータのみを保存する NAND フラッシュ タイプはどれですか?",
+      "options": [
+        {
+          "option": "TLC"
+        },
+        {
+          "option": "SLC",
+          "is_answer": true
+        },
+        {
+          "option": "QLC"
+        },
+        {
+          "option": "MLC"
+        }
+      ]
+    },
+    {
+      "question": "SSD における SATA に対する NVMe の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "待ち時間の短縮とスループットの向上",
+          "is_answer": true
+        },
+        {
+          "option": "物理的なサイズが大きくなる"
+        },
+        {
+          "option": "消費電力の低減"
+        },
+        {
+          "option": "古いBIOSとの互換性"
+        }
+      ]
+    },
+    {
+      "question": "セルごとに 4 ビットのデータを保存する NAND タイプはどれですか?",
+      "options": [
+        {
+          "option": "QLC",
+          "is_answer": true
+        },
+        {
+          "option": "SLC"
+        },
+        {
+          "option": "TLC"
+        },
+        {
+          "option": "MLC"
+        }
+      ]
+    },
+    {
+      "question": "SSD の DRAM の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "NANDフラッシュチップを冷却するには"
+        },
+        {
+          "option": "停電時に電力を供給するには"
+        },
+        {
+          "option": "論理-物理マッピングテーブルを保存するには",
+          "is_answer": true
+        },
+        {
+          "option": "物理ストレージ容量を増やすには"
+        }
+      ]
+    },
+    {
+      "question": "2.5 インチ SSD で通常使用されるインターフェイスはどれですか?",
+      "options": [
+        {
+          "option": "IDE"
+        },
+        {
+          "option": "USB2.0"
+        },
+        {
+          "option": "SATA",
+          "is_answer": true
+        },
+        {
+          "option": "PCIe"
+        }
+      ]
+    },
+    {
+      "question": "DRAM レス SSD の主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "彼らは物理的に大きいです"
+        },
+        {
+          "option": "Windows と互換性がありません"
+        },
+        {
+          "option": "継続的な高負荷時のパフォーマンスの低下",
+          "is_answer": true
+        },
+        {
+          "option": "より多くの電力を消費します"
+        }
+      ]
+    },
+    {
+      "question": "TLC NAND はセルあたり何ビットを保存しますか?",
+      "options": [
+        {
+          "option": "2ビット"
+        },
+        {
+          "option": "3ビット",
+          "is_answer": true
+        },
+        {
+          "option": "4ビット"
+        },
+        {
+          "option": "1ビット"
+        }
+      ]
+    },
+    {
+      "question": "NVMe SSD に一般的に関連付けられているのはどのフォーム ファクターですか?",
+      "options": [
+        {
+          "option": "2.5インチ"
+        },
+        {
+          "option": "mSATA"
+        },
+        {
+          "option": "3.5インチ"
+        },
+        {
+          "option": "M.2",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NAND フラッシュの頭字語 SLC は何の略ですか?",
+      "options": [
+        {
+          "option": "シリアルロジックコントローラー"
+        },
+        {
+          "option": "システムレベルキャッシュ"
+        },
+        {
+          "option": "シングルレベルセル",
+          "is_answer": true
+        },
+        {
+          "option": "単層容量"
+        }
+      ]
+    },
+    {
+      "question": "ギガバイトあたりのコストが最も低い NAND タイプはどれですか?",
+      "options": [
+        {
+          "option": "MLC"
+        },
+        {
+          "option": "QLC",
+          "is_answer": true
+        },
+        {
+          "option": "TLC"
+        },
+        {
+          "option": "SLC"
+        }
+      ]
+    },
+    {
+      "question": "2.5 インチ SATA SSD ではなく M.2 NVMe SSD を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "耐久性の向上"
+        },
+        {
+          "option": "大幅に高速な読み取り/書き込み速度",
+          "is_answer": true
+        },
+        {
+          "option": "より高いストレージ容量"
+        },
+        {
+          "option": "低コスト"
+        }
+      ]
+    },
+    {
+      "question": "寿命が最も短いことで知られている NAND タイプはどれですか?",
+      "options": [
+        {
+          "option": "TLC"
+        },
+        {
+          "option": "MLC"
+        },
+        {
+          "option": "SLC"
+        },
+        {
+          "option": "QLC",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SSDコントローラーの機能は何ですか?",
+      "options": [
+        {
+          "option": "RAM速度を上げる"
+        },
+        {
+          "option": "マザーボードに電力を供給する"
+        },
+        {
+          "option": "データ配置とウェアレベリングの管理",
+          "is_answer": true
+        },
+        {
+          "option": "デジタル信号をアナログに変換する"
+        }
+      ]
+    },
+    {
+      "question": "MLC NAND はセルあたり何ビットを保存しますか?",
+      "options": [
+        {
+          "option": "2ビット",
+          "is_answer": true
+        },
+        {
+          "option": "3ビット"
+        },
+        {
+          "option": "4ビット"
+        },
+        {
+          "option": "1ビット"
+        }
+      ]
+    },
+    {
+      "question": "SSD における「ウェアレベリング」という用語は何を指しますか?",
+      "options": [
+        {
+          "option": "書き込み操作を NAND セル全体に均等に分散する",
+          "is_answer": true
+        },
+        {
+          "option": "ファイルを圧縮してスペースを節約する"
+        },
+        {
+          "option": "データ転送速度の向上"
+        },
+        {
+          "option": "SSDキャッシュのクリーニング"
+        }
+      ]
+    },
+    {
+      "question": "不揮発性メモリストレージ専用に設計されたプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "IDE"
+        },
+        {
+          "option": "NVMe",
+          "is_answer": true
+        },
+        {
+          "option": "SATA"
+        },
+        {
+          "option": "SCSI"
+        }
+      ]
+    },
+    {
+      "question": "SLC と QLC の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "SLC は QLC より多くの電力を使用します"
+        },
+        {
+          "option": "QLC は SLC よりも物理的に小さい"
+        },
+        {
+          "option": "QLC は SLC よりも高速で耐久性があります"
+        },
+        {
+          "option": "SLC は QLC よりも高速で耐久性があります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SSD における NAND フラッシュ メモリの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "CPU命令の処理"
+        },
+        {
+          "option": "一時キャッシュの提供"
+        },
+        {
+          "option": "システムメモリの管理"
+        },
+        {
+          "option": "データを永久に保存する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "一般的な M.2 インターフェイス タイプは次のうちどれですか?",
+      "options": [
+        {
+          "option": "イーサネット"
+        },
+        {
+          "option": "SATA"
+        },
+        {
+          "option": "PCIe",
+          "is_answer": true
+        },
+        {
+          "option": "USB"
+        }
+      ]
+    },
+    {
+      "question": "電源を切ると SSD 内のデータはどうなりますか?",
+      "options": [
+        {
+          "option": "RAMに移動される"
+        },
+        {
+          "option": "削除されました"
+        },
+        {
+          "option": "破損しています"
+        },
+        {
+          "option": "保管されています",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SATA III の理論上の最大帯域幅はどれくらいですか?",
+      "options": [
+        {
+          "option": "12Gbps"
+        },
+        {
+          "option": "3Gbps"
+        },
+        {
+          "option": "6Gbps",
+          "is_answer": true
+        },
+        {
+          "option": "1.5Gbps"
+        }
+      ]
+    },
+    {
+      "question": "PCIe バス経由で接続された不揮発性メモリ用に特別に設計されたプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "AHCI"
+        },
+        {
+          "option": "NVMe",
+          "is_answer": true
+        },
+        {
+          "option": "SCSI"
+        },
+        {
+          "option": "IDE"
+        }
+      ]
+    },
+    {
+      "question": "ストレージ インターフェイスの文脈において、AHCI は何を表しますか?",
+      "options": [
+        {
+          "option": "高度なハードウェア接続インターフェイス"
+        },
+        {
+          "option": "高度なホスト コントローラー インターフェイス",
+          "is_answer": true
+        },
+        {
+          "option": "高度なハードドライブ制御インターフェイス"
+        },
+        {
+          "option": "自動ホストキャッシュインターフェイス"
+        }
+      ]
+    },
+    {
+      "question": "標準の PCIe x4 スロットでは通常何レーンが使用されますか?",
+      "options": [
+        {
+          "option": "8"
+        },
+        {
+          "option": "4",
+          "is_answer": true
+        },
+        {
+          "option": "16"
+        },
+        {
+          "option": "1"
+        }
+      ]
+    },
+    {
+      "question": "主にエンタープライズレベルのストレージに使用され、デュアルポート接続をサポートするインターフェイスはどれですか?",
+      "options": [
+        {
+          "option": "SATA"
+        },
+        {
+          "option": "IDE"
+        },
+        {
+          "option": "eSATA"
+        },
+        {
+          "option": "SAS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "eSATA の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "電源管理"
+        },
+        {
+          "option": "外部ストレージ接続",
+          "is_answer": true
+        },
+        {
+          "option": "内部マザーボード冷却"
+        },
+        {
+          "option": "ネットワークデータ転送"
+        }
+      ]
+    },
+    {
+      "question": "3 Gbps の速度を導入したのはどの世代の SATA ですか?",
+      "options": [
+        {
+          "option": "SATA IV"
+        },
+        {
+          "option": "SATA I"
+        },
+        {
+          "option": "SATA II",
+          "is_answer": true
+        },
+        {
+          "option": "SATAⅢ"
+        }
+      ]
+    },
+    {
+      "question": "NVMe ドライブは通常、どのコンポーネントと直接通信しますか?",
+      "options": [
+        {
+          "option": "BIOS"
+        },
+        {
+          "option": "CPU",
+          "is_answer": true
+        },
+        {
+          "option": "RAM"
+        },
+        {
+          "option": "電源"
+        }
+      ]
+    },
+    {
+      "question": "フルサイズの PCIe スロットでサポートされるレーンの最大数はどれくらいですか?",
+      "options": [
+        {
+          "option": "32"
+        },
+        {
+          "option": "8"
+        },
+        {
+          "option": "4"
+        },
+        {
+          "option": "16",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SATA ドライブが複数のコマンドを同時に処理できるようにする機能はどれですか?",
+      "options": [
+        {
+          "option": "AHCIモード"
+        },
+        {
+          "option": "RAID"
+        },
+        {
+          "option": "NCQ (ネイティブ コマンド キューイング)",
+          "is_answer": true
+        },
+        {
+          "option": "ホットスワップ"
+        }
+      ]
+    },
+    {
+      "question": "SAS ドライブはどのインターフェイスと下位互換性がありますか?",
+      "options": [
+        {
+          "option": "PCIe"
+        },
+        {
+          "option": "IDE"
+        },
+        {
+          "option": "SATA",
+          "is_answer": true
+        },
+        {
+          "option": "NVMe"
+        }
+      ]
+    },
+    {
+      "question": "AHCI に対する NVMe の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "待ち時間の短縮とスループットの向上",
+          "is_answer": true
+        },
+        {
+          "option": "古い IDE ドライブとの互換性"
+        },
+        {
+          "option": "物理的なサイズが大きくなる"
+        },
+        {
+          "option": "消費電力の低減"
+        }
+      ]
+    },
+    {
+      "question": "高速 NVMe SSD に最も一般的に使用される PCIe レーン構成はどれですか?",
+      "options": [
+        {
+          "option": "×1"
+        },
+        {
+          "option": "×4",
+          "is_answer": true
+        },
+        {
+          "option": "x8"
+        },
+        {
+          "option": "×16"
+        }
+      ]
+    },
+    {
+      "question": "内部 SATA と比較した eSATA の主な制限は何ですか?",
+      "options": [
+        {
+          "option": "データ転送速度が遅い"
+        },
+        {
+          "option": "最新のOSとの互換性がない"
+        },
+        {
+          "option": "待ち時間が長い"
+        },
+        {
+          "option": "ケーブルを介した電力供給の欠如",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "どのバス アーキテクチャがポイントツーポイント シリアル通信を可能にしますか?",
+      "options": [
+        {
+          "option": "ISA"
+        },
+        {
+          "option": "IDE"
+        },
+        {
+          "option": "PCI"
+        },
+        {
+          "option": "PCIe",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PCIe x16 の「x」は何を表しますか?",
+      "options": [
+        {
+          "option": "バスの生成"
+        },
+        {
+          "option": "最大電圧"
+        },
+        {
+          "option": "レーン数",
+          "is_answer": true
+        },
+        {
+          "option": "データ転送速度"
+        }
+      ]
+    },
+    {
+      "question": "高性能サーバー環境向けに設計されたストレージ インターフェイスはどれですか?",
+      "options": [
+        {
+          "option": "USB2.0"
+        },
+        {
+          "option": "SAS",
+          "is_answer": true
+        },
+        {
+          "option": "SATA"
+        },
+        {
+          "option": "IDE"
+        }
+      ]
+    },
+    {
+      "question": "BIOS 設定における AHCI モードの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "CPUのクロック速度を上げる"
+        },
+        {
+          "option": "ネットワークブートの構成"
+        },
+        {
+          "option": "高度な SATA 機能の有効化",
+          "is_answer": true
+        },
+        {
+          "option": "RAMタイミングの管理"
+        }
+      ]
+    },
+    {
+      "question": "SAS の重要な特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "ケーブル長に制限がある"
+        },
+        {
+          "option": "並列データ転送"
+        },
+        {
+          "option": "半二重通信"
+        },
+        {
+          "option": "全二重通信",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PCIe 3.0 レーンのおおよその速度はどれくらいですか?",
+      "options": [
+        {
+          "option": "～100MB/秒"
+        },
+        {
+          "option": "～2 GB/秒"
+        },
+        {
+          "option": "～1 GB/秒",
+          "is_answer": true
+        },
+        {
+          "option": "~500MB/秒"
+        }
+      ]
+    },
+    {
+      "question": "強い紫外線を当てると消去できるROMはどれですか？",
+      "options": [
+        {
+          "option": "EEPROM"
+        },
+        {
+          "option": "EPROM",
+          "is_answer": true
+        },
+        {
+          "option": "マスクROM"
+        },
+        {
+          "option": "プロム"
+        }
+      ]
+    },
+    {
+      "question": "コンピューター起動時の BIOS チップの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "POST とハードウェアの初期化",
+          "is_answer": true
+        },
+        {
+          "option": "アプリケーションソフトウェアを実行する"
+        },
+        {
+          "option": "ユーザーファイルの管理"
+        },
+        {
+          "option": "オペレーティング システムのロード"
+        }
+      ]
+    },
+    {
+      "question": "より大きなハードドライブとより速い起動時間をサポートするために、レガシー BIOS を置き換えたファームウェア インターフェイスはどれですか?",
+      "options": [
+        {
+          "option": "プロム"
+        },
+        {
+          "option": "UEFI",
+          "is_answer": true
+        },
+        {
+          "option": "CMOS"
+        },
+        {
+          "option": "キャッシュ"
+        }
+      ]
+    },
+    {
+      "question": "UEFI ファームウェアのセキュア ブートの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "CPUのクロック速度を上げる"
+        },
+        {
+          "option": "ネットワーク接続の管理"
+        },
+        {
+          "option": "不正なファームウェアまたは OS のロードを防止する",
+          "is_answer": true
+        },
+        {
+          "option": "ハードドライブ上のユーザーデータの暗号化"
+        }
+      ]
+    },
+    {
+      "question": "「ファームウェアのフラッシュ」という用語は何を指しますか?",
+      "options": [
+        {
+          "option": "新しいオペレーティング システムのインストール"
+        },
+        {
+          "option": "RAM からすべてのデータを削除する"
+        },
+        {
+          "option": "ファームウェアコードの更新または上書き",
+          "is_answer": true
+        },
+        {
+          "option": "マザーボードの掃除"
+        }
+      ]
+    },
+    {
+      "question": "不揮発性で電気的に消去および再プログラムできるメモリのタイプはどれですか?",
+      "options": [
+        {
+          "option": "ドラム"
+        },
+        {
+          "option": "プロム"
+        },
+        {
+          "option": "EEPROM",
+          "is_answer": true
+        },
+        {
+          "option": "SRAM"
+        }
+      ]
+    },
+    {
+      "question": "PROMチップとは何ですか?",
+      "options": [
+        {
+          "option": "ポータブル読み取り専用メディア"
+        },
+        {
+          "option": "プログラマブル読み取り専用メモリ",
+          "is_answer": true
+        },
+        {
+          "option": "永久ランダム動作メモリ"
+        },
+        {
+          "option": "プライマリ読み取り専用モジュール"
+        }
+      ]
+    },
+    {
+      "question": "ファームウェアのフラッシュプロセスを中断することが危険なのはなぜですか?",
+      "options": [
+        {
+          "option": "CPUの速度が遅くなる"
+        },
+        {
+          "option": "ユーザー文書を削除します"
+        },
+        {
+          "option": "デバイスが壊れる可能性があります",
+          "is_answer": true
+        },
+        {
+          "option": "消費電力が増加します"
+        }
+      ]
+    },
+    {
+      "question": "日付、時刻、起動順序などの BIOS 設定を保存するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "CMOS",
+          "is_answer": true
+        },
+        {
+          "option": "RAM"
+        },
+        {
+          "option": "CPU"
+        },
+        {
+          "option": "キャッシュ"
+        }
+      ]
+    },
+    {
+      "question": "BIOS の文脈における POST は何を表しますか?",
+      "options": [
+        {
+          "option": "プロセッサのオンライン システム テスト"
+        },
+        {
+          "option": "主要なオペレーティング システムのテスト"
+        },
+        {
+          "option": "電源投入時システムテスト"
+        },
+        {
+          "option": "電源投入時セルフテスト",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ROM の特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "不揮発性メモリ",
+          "is_answer": true
+        },
+        {
+          "option": "揮発性メモリ"
+        },
+        {
+          "option": "データを保持するには一定の電力が必要です"
+        },
+        {
+          "option": "一時的な保管に使用されます"
+        }
+      ]
+    },
+    {
+      "question": "BIOS に対する UEFI の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "物理的なサイズが小さい"
+        },
+        {
+          "option": "生産コストの削減"
+        },
+        {
+          "option": "消費電力の低減"
+        },
+        {
+          "option": "大容量ドライブと高速ブートのサポート",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "パソコンの電源を切るとROM内のデータはどうなりますか?",
+      "options": [
+        {
+          "option": "データはそのまま残ります",
+          "is_answer": true
+        },
+        {
+          "option": "データはRAMに移動されます"
+        },
+        {
+          "option": "データが破損する"
+        },
+        {
+          "option": "データが消去される"
+        }
+      ]
+    },
+    {
+      "question": "製造プロセス中にプログラムされ、変更できない ROM のタイプはどれですか?",
+      "options": [
+        {
+          "option": "EEPROM"
+        },
+        {
+          "option": "EPROM"
+        },
+        {
+          "option": "フラッシュROM"
+        },
+        {
+          "option": "マスクROM",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "コンピューターシステムにおけるファームウェアの役割は何ですか?",
+      "options": [
+        {
+          "option": "ハードウェアに低レベルの制御を提供します",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーアプリケーションを実行します"
+        },
+        {
+          "option": "個人の写真を保存します"
+        },
+        {
+          "option": "インターネット閲覧を管理します"
+        }
+      ]
+    },
+    {
+      "question": "ファームウェアを更新する一般的な方法は次のうちどれですか?",
+      "options": [
+        {
+          "option": "ファイルをRAMにコピーする"
+        },
+        {
+          "option": "メーカー提供のアップデートユーティリティを使用する",
+          "is_answer": true
+        },
+        {
+          "option": "BIOSチップの削除"
+        },
+        {
+          "option": "OSの再インストール"
+        }
+      ]
+    },
+    {
+      "question": "「EEPROM」とは何の略ですか?",
+      "options": [
+        {
+          "option": "電子消去可能プログラム可能読み取り専用メモリ"
+        },
+        {
+          "option": "電気的に消去可能なプログラム可能な読み取り専用メモリ",
+          "is_answer": true
+        },
+        {
+          "option": "電気的に消去されたプログラム可能な読み取り専用メモリ"
+        },
+        {
+          "option": "電子的に消去されたプログラム可能な読み取り専用メモリ"
+        }
+      ]
+    },
+    {
+      "question": "ブートローダーの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "電源の管理"
+        },
+        {
+          "option": "RAMのテスト"
+        },
+        {
+          "option": "オペレーティング システムをメモリにロードする",
+          "is_answer": true
+        },
+        {
+          "option": "CPUの設定"
+        }
+      ]
+    },
+    {
+      "question": "最新の UEFI ファームウェアのセキュリティ機能は次のうちどれですか?",
+      "options": [
+        {
+          "option": "高速ブート"
+        },
+        {
+          "option": "ディスクのパーティショニング"
+        },
+        {
+          "option": "オーバークロック"
+        },
+        {
+          "option": "セキュアブート",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PROM と EPROM の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "PROM は揮発性ですが、EPROM は揮発性ではありません"
+        },
+        {
+          "option": "EPROM は消去して再利用できますが、PROM は消去できません",
+          "is_answer": true
+        },
+        {
+          "option": "PROM は EPROM よりも高速です"
+        },
+        {
+          "option": "EPROM は PROM よりも安価です"
+        }
+      ]
+    },
+    {
+      "question": "HDD のスピンドルの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "プラッターを一定の速度で回転させるには",
+          "is_answer": true
+        },
+        {
+          "option": "読み取り/書き込みヘッドを移動するには"
+        },
+        {
+          "option": "内部コンポーネントを冷却するには"
+        },
+        {
+          "option": "磁気データを保存するには"
+        }
+      ]
+    },
+    {
+      "question": "HDD のどのコンポーネントがデータの読み取りと書き込みを担当しますか?",
+      "options": [
+        {
+          "option": "アクチュエーターアーム"
+        },
+        {
+          "option": "スピンドルモーター"
+        },
+        {
+          "option": "大皿"
+        },
+        {
+          "option": "読み取り/書き込みヘッド",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HDD の 7200 RPM は何を示していますか?",
+      "options": [
+        {
+          "option": "プラッターの 1 分あたりの回転数",
+          "is_answer": true
+        },
+        {
+          "option": "読み取り速度 (MB/秒)"
+        },
+        {
+          "option": "平均シーク時間 (ミリ秒)"
+        },
+        {
+          "option": "トラックあたりのセクター数"
+        }
+      ]
+    },
+    {
+      "question": "HDD アーキテクチャにおける「シリンダー」とは何ですか?",
+      "options": [
+        {
+          "option": "すべてのプラッターにわたって同じ半径にあるトラックの垂直スタック",
+          "is_answer": true
+        },
+        {
+          "option": "ディスクを回転させるモーター"
+        },
+        {
+          "option": "大皿の外縁"
+        },
+        {
+          "option": "トラック上の単一セクター"
+        }
+      ]
+    },
+    {
+      "question": "HDD の「シーク時間」とは何を表しますか?",
+      "options": [
+        {
+          "option": "データをRAMに転送する時間"
+        },
+        {
+          "option": "ディスクをフォーマットする時間です"
+        },
+        {
+          "option": "ヘッドがターゲットトラックに到達するまでにかかる時間",
+          "is_answer": true
+        },
+        {
+          "option": "ディスクをスピンアップする時間です"
+        }
+      ]
+    },
+    {
+      "question": "HDD の信頼性における MTBF とは何ですか?",
+      "options": [
+        {
+          "option": "最大転送ビット周波数"
+        },
+        {
+          "option": "平均故障間隔",
+          "is_answer": true
+        },
+        {
+          "option": "フォーマット前の最小時間"
+        },
+        {
+          "option": "メイントラックのバッファー係数"
+        }
+      ]
+    },
+    {
+      "question": "ハードディスクプラッタ上のトラックを分割するのに使用される単位はどれですか?",
+      "options": [
+        {
+          "option": "頭"
+        },
+        {
+          "option": "セクター",
+          "is_answer": true
+        },
+        {
+          "option": "シリンダー"
+        },
+        {
+          "option": "クラスター"
+        }
+      ]
+    },
+    {
+      "question": "HDD プラッターのコーティングに使用される主な材料は何ですか?",
+      "options": [
+        {
+          "option": "銅"
+        },
+        {
+          "option": "磁性体",
+          "is_answer": true
+        },
+        {
+          "option": "プラスチック"
+        },
+        {
+          "option": "ガラス"
+        }
+      ]
+    },
+    {
+      "question": "一般に、5400 RPM ドライブと 7200 RPM ドライブを比較するとどうなるでしょうか?",
+      "options": [
+        {
+          "option": "パフォーマンスの低下と消費電力の低下",
+          "is_answer": true
+        },
+        {
+          "option": "より高速なパフォーマンスとより高いノイズ"
+        },
+        {
+          "option": "大容量と低コスト"
+        },
+        {
+          "option": "速度は同じでもインターフェースが異なる"
+        }
+      ]
+    },
+    {
+      "question": "ハードディスク上の「トラック」とは何ですか?",
+      "options": [
+        {
+          "option": "プラッター表面の同心円",
+          "is_answer": true
+        },
+        {
+          "option": "ドライブの物理的なアーム"
+        },
+        {
+          "option": "円盤の垂直スライス"
+        },
+        {
+          "option": "電子回路基板"
+        }
+      ]
+    },
+    {
+      "question": "読み取り/書き込みヘッドがプラッター表面に触れるとどうなりますか?",
+      "options": [
+        {
+          "option": "ヘッドクラッシュ",
+          "is_answer": true
+        },
+        {
+          "option": "セクターの拡大"
+        },
+        {
+          "option": "回転数の増加"
+        },
+        {
+          "option": "データ圧縮"
+        }
+      ]
+    },
+    {
+      "question": "標準の HDD フォームファクタは次のうちどれですか?",
+      "options": [
+        {
+          "option": "8インチ"
+        },
+        {
+          "option": "3.5インチ",
+          "is_answer": true
+        },
+        {
+          "option": "1インチ"
+        },
+        {
+          "option": "10インチ"
+        }
+      ]
+    },
+    {
+      "question": "アクチュエーターアームの目的は何ですか?",
+      "options": [
+        {
+          "option": "読み取り/書き込みヘッドを正しいトラック上に配置するには",
+          "is_answer": true
+        },
+        {
+          "option": "プラッターを回転させるには"
+        },
+        {
+          "option": "HDDをマザーボードに接続するには"
+        },
+        {
+          "option": "BIOS 設定を保存するには"
+        }
+      ]
+    },
+    {
+      "question": "標準的な HDD の 1 セクターの標準的な容量はどれくらいですか?",
+      "options": [
+        {
+          "option": "1MB"
+        },
+        {
+          "option": "1024ビット"
+        },
+        {
+          "option": "2KB"
+        },
+        {
+          "option": "512バイト",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HDD の「レイテンシー」とは何を指しますか?",
+      "options": [
+        {
+          "option": "ファイルをコピーする時間"
+        },
+        {
+          "option": "コンピューターを起動する時間です"
+        },
+        {
+          "option": "目的のセクターがヘッドの下で回転する時間",
+          "is_answer": true
+        },
+        {
+          "option": "OSをインストールする時間"
+        }
+      ]
+    },
+    {
+      "question": "HDD をホコリやゴミから守るコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "読み取り/書き込みヘッド"
+        },
+        {
+          "option": "スピンドル"
+        },
+        {
+          "option": "アクチュエーター"
+        },
+        {
+          "option": "HDDエンクロージャ/ケース",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HDDコントローラーの役割は何ですか?",
+      "options": [
+        {
+          "option": "モーターを回転させるには"
+        },
+        {
+          "option": "ドライブとコンピュータ間のデータフローを管理するには",
+          "is_answer": true
+        },
+        {
+          "option": "大皿を冷やすには"
+        },
+        {
+          "option": "オペレーティング システムを保存するには"
+        }
+      ]
+    },
+    {
+      "question": "HDDの電源を切るとデータはどうなるのですか？",
+      "options": [
+        {
+          "option": "データはRAMに移動します"
+        },
+        {
+          "option": "データは磁気プラッターに保存されたままになります",
+          "is_answer": true
+        },
+        {
+          "option": "プラッターからデータが消去される"
+        },
+        {
+          "option": "データは圧縮されています"
+        }
+      ]
+    },
+    {
+      "question": "「ヘッドクラッシュ」現象とは何ですか？",
+      "options": [
+        {
+          "option": "ヘッドとプラッター間の物理的接触",
+          "is_answer": true
+        },
+        {
+          "option": "電源の故障"
+        },
+        {
+          "option": "OSのソフトウェアエラー"
+        },
+        {
+          "option": "ディスクに対するウイルス攻撃"
+        }
+      ]
+    },
+    {
+      "question": "不揮発性記憶装置は次のうちどれですか?",
+      "options": [
+        {
+          "option": "レジスター"
+        },
+        {
+          "option": "キャッシュメモリ"
+        },
+        {
+          "option": "ハードディスクドライブ",
+          "is_answer": true
+        },
+        {
+          "option": "RAM"
+        }
+      ]
+    },
+    {
+      "question": "コンピュータ システムにおける SMPS の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "データを永久に保存するには"
+        },
+        {
+          "option": "マザーボードを冷却するため"
+        },
+        {
+          "option": "CPUのクロック速度を上げるには"
+        },
+        {
+          "option": "AC入力電圧をDC出力電圧に変換するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "最も高いエネルギー効率を表す 80 Plus 認証レベルはどれですか?",
+      "options": [
+        {
+          "option": "チタン",
+          "is_answer": true
+        },
+        {
+          "option": "ゴールド"
+        },
+        {
+          "option": "シルバー"
+        },
+        {
+          "option": "ブロンズ"
+        }
+      ]
+    },
+    {
+      "question": "完全モジュール式電源の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "非モジュール式ユニットよりも常に安価です"
+        },
+        {
+          "option": "冷却ファンが不要になります"
+        },
+        {
+          "option": "CPUに高い電圧を供給します"
+        },
+        {
+          "option": "必要なケーブルのみ接続可能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "最新の PC では、「12V レール」は主に何を供給しますか?",
+      "options": [
+        {
+          "option": "BIOSチップ"
+        },
+        {
+          "option": "キーボードとマウス"
+        },
+        {
+          "option": "ハードドライブプラッター"
+        },
+        {
+          "option": "CPUとGPU",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ほとんどのデスクトップタワーの標準サイズはどの ATX フォームファクターですか?",
+      "options": [
+        {
+          "option": "ATX",
+          "is_answer": true
+        },
+        {
+          "option": "特撮"
+        },
+        {
+          "option": "TFX"
+        },
+        {
+          "option": "フレックス ATX"
+        }
+      ]
+    },
+    {
+      "question": "80 Plus ブロンズ評価は何を保証しますか?",
+      "options": [
+        {
+          "option": "20%、50%、および 100% の負荷で少なくとも 82% の効率",
+          "is_answer": true
+        },
+        {
+          "option": "常に 100% の効率"
+        },
+        {
+          "option": "発熱ゼロ"
+        },
+        {
+          "option": "すべてのマザーボードとの互換性"
+        }
+      ]
+    },
+    {
+      "question": "非モジュラー電源とは何ですか?",
+      "options": [
+        {
+          "option": "内部ファンはありません"
+        },
+        {
+          "option": "ケーブルは接続できません"
+        },
+        {
+          "option": "すべてのケーブルは PSU に永久的に接続されています",
+          "is_answer": true
+        },
+        {
+          "option": "外部バッテリーのみを使用します"
+        }
+      ]
+    },
+    {
+      "question": "SMPS の高効率が重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "ストレージ容量が増加します"
+        },
+        {
+          "option": "熱として無駄になるエネルギーを削減します",
+          "is_answer": true
+        },
+        {
+          "option": "コンピューターの動作が速くなります"
+        },
+        {
+          "option": "OSのクラッシュを防ぎます"
+        }
+      ]
+    },
+    {
+      "question": "24 ピン ATX コネクタの目的は何ですか?",
+      "options": [
+        {
+          "option": "マザーボードに主電源を供給するには",
+          "is_answer": true
+        },
+        {
+          "option": "CPUに直接電力を供給するには"
+        },
+        {
+          "option": "SATA ドライブに電力を供給するには"
+        },
+        {
+          "option": "モニターを接続するには"
+        }
+      ]
+    },
+    {
+      "question": "SMPS のどのコンポーネントが出力電圧の平滑化に役立ちますか?",
+      "options": [
+        {
+          "option": "コンデンサ",
+          "is_answer": true
+        },
+        {
+          "option": "スイッチ"
+        },
+        {
+          "option": "LED"
+        },
+        {
+          "option": "抵抗器"
+        }
+      ]
+    },
+    {
+      "question": "ゴールド 80 プラスとプラチナ 80 Plus の評価の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "ゴールドはラップトップのみに適用されます"
+        },
+        {
+          "option": "ゴールドはプラチナよりも効率的です"
+        },
+        {
+          "option": "プラチナはゴールドより安い"
+        },
+        {
+          "option": "プラチナはゴールドよりも効率的です",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "セミモジュラー電源は何を提供しますか?",
+      "options": [
+        {
+          "option": "重要なケーブルは固定されており、その他は取り外し可能です",
+          "is_answer": true
+        },
+        {
+          "option": "すべてのケーブルは取り外し可能です"
+        },
+        {
+          "option": "ケーブルがまったくありません"
+        },
+        {
+          "option": "取り外し可能なケーブルはありません"
+        }
+      ]
+    },
+    {
+      "question": "8 ピン EPS コネクタの機能は何ですか?",
+      "options": [
+        {
+          "option": "GPUに電力を供給するには"
+        },
+        {
+          "option": "CPUに電力を供給するには",
+          "is_answer": true
+        },
+        {
+          "option": "冷却ファンに電力を供給するには"
+        },
+        {
+          "option": "フロントパネルを接続するには"
+        }
+      ]
+    },
+    {
+      "question": "最新の SMPS に共通の安全機能は次のうちどれですか?",
+      "options": [
+        {
+          "option": "アナログ信号処理"
+        },
+        {
+          "option": "外部バッテリーバックアップ"
+        },
+        {
+          "option": "過電圧保護 (OVP)",
+          "is_answer": true
+        },
+        {
+          "option": "手動電圧選択"
+        }
+      ]
+    },
+    {
+      "question": "ほとんどの PC コンポーネントの標準電圧出力は何ですか?",
+      "options": [
+        {
+          "option": "110Vと220V"
+        },
+        {
+          "option": "3.3V、5V、12V",
+          "is_answer": true
+        },
+        {
+          "option": "1.5Vと9V"
+        },
+        {
+          "option": "24Vと48V"
+        }
+      ]
+    },
+    {
+      "question": "80 Plus の「Plus」は何を意味しますか?",
+      "options": [
+        {
+          "option": "追加の冷却ファン"
+        },
+        {
+          "option": "追加の保証年数"
+        },
+        {
+          "option": "効率認証プログラム",
+          "is_answer": true
+        },
+        {
+          "option": "追加の電力容量"
+        }
+      ]
+    },
+    {
+      "question": "ケーブル管理にモジュラー電源が推奨されるのはなぜですか?",
+      "options": [
+        {
+          "option": "使用しないケーブルを削除することで混乱を軽減します",
+          "is_answer": true
+        },
+        {
+          "option": "それはいつもより強力です"
+        },
+        {
+          "option": "他のユニットに比べて静かです"
+        },
+        {
+          "option": "スクリーンが内蔵されています"
+        }
+      ]
+    },
+    {
+      "question": "SMPS における冷却ファンの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "CPUに空気を吹き込むには"
+        },
+        {
+          "option": "マザーボードのホコリを掃除するには"
+        },
+        {
+          "option": "内部コンポーネントから発生する熱を放散するため",
+          "is_answer": true
+        },
+        {
+          "option": "出力を上げるには"
+        }
+      ]
+    },
+    {
+      "question": "最新のグラフィックス カードに特に使用されるコネクタはどれですか?",
+      "options": [
+        {
+          "option": "SATA"
+        },
+        {
+          "option": "PCIe 6+2ピン",
+          "is_answer": true
+        },
+        {
+          "option": "モレックス"
+        },
+        {
+          "option": "フロッピーコネクタ"
+        }
+      ]
+    },
+    {
+      "question": "SMPS が過負荷になるとどうなりますか?",
+      "options": [
+        {
+          "option": "より多くの電圧を生成し始めます"
+        },
+        {
+          "option": "損傷を防ぐためにシャットダウンする場合があります",
+          "is_answer": true
+        },
+        {
+          "option": "自動的に容量が増えます"
+        },
+        {
+          "option": "バッテリーモードに切り替わります"
+        }
+      ]
+    },
+    {
+      "question": "通常、最新の専用グラフィックス カードに最も高い帯域幅を提供する PCIe スロット サイズはどれですか?",
+      "options": [
+        {
+          "option": "PCIe x16",
+          "is_answer": true
+        },
+        {
+          "option": "PCIe x8"
+        },
+        {
+          "option": "PCIe x1"
+        },
+        {
+          "option": "PCIe x4"
+        }
+      ]
+    },
+    {
+      "question": "RAID コントローラ カードの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "高品質のオーディオ出力を提供するには"
+        },
+        {
+          "option": "パフォーマンスまたは冗長性のために複数のハードドライブを管理するには",
+          "is_answer": true
+        },
+        {
+          "option": "外部ソースからビデオをキャプチャするには"
+        },
+        {
+          "option": "コンピュータをネットワークに接続するには"
+        }
+      ]
+    },
+    {
+      "question": "コンピュータを高速インターネットまたはローカル ネットワークに接続するカードはどれですか?",
+      "options": [
+        {
+          "option": "ビデオキャプチャカード"
+        },
+        {
+          "option": "サウンドカード"
+        },
+        {
+          "option": "専用NIC",
+          "is_answer": true
+        },
+        {
+          "option": "RAIDコントローラー"
+        }
+      ]
+    },
+    {
+      "question": "ビデオ キャプチャ カードの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "データをハードドライブに保存するには"
+        },
+        {
+          "option": "外部機器からの映像信号を記録するには",
+          "is_answer": true
+        },
+        {
+          "option": "ゲームのフレームレートを改善するには"
+        },
+        {
+          "option": "サラウンドサウンドを提供するには"
+        }
+      ]
+    },
+    {
+      "question": "PCI および AGP の後継となる拡張スロットのタイプはどれですか?",
+      "options": [
+        {
+          "option": "PCIe",
+          "is_answer": true
+        },
+        {
+          "option": "PCI-X"
+        },
+        {
+          "option": "ISA"
+        },
+        {
+          "option": "VESAローカルバス"
+        }
+      ]
+    },
+    {
+      "question": "PCIe の「e」は何を表しますか?",
+      "options": [
+        {
+          "option": "外部"
+        },
+        {
+          "option": "急行",
+          "is_answer": true
+        },
+        {
+          "option": "強化された"
+        },
+        {
+          "option": "拡張された"
+        }
+      ]
+    },
+    {
+      "question": "オンボードのマザーボードの機能を超えてオーディオ品質を向上させるために主に使用されるコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "RAIDコントローラー"
+        },
+        {
+          "option": "ビデオキャプチャカード"
+        },
+        {
+          "option": "NIC"
+        },
+        {
+          "option": "サウンドカード",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RAID 1 構成を使用する利点は何ですか?",
+      "options": [
+        {
+          "option": "消費電力の低減"
+        },
+        {
+          "option": "速度の向上（ストライピング）"
+        },
+        {
+          "option": "最大ストレージ容量"
+        },
+        {
+          "option": "データの冗長性（ミラーリング）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "最新の高速 NIC ではどのインターフェイスが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "ISA"
+        },
+        {
+          "option": "PCIe",
+          "is_answer": true
+        },
+        {
+          "option": "AGP"
+        },
+        {
+          "option": "PCI"
+        }
+      ]
+    },
+    {
+      "question": "PCIe のコンテキストにおける「レーン」とは何ですか?",
+      "options": [
+        {
+          "option": "冷却ファン"
+        },
+        {
+          "option": "メモリスロット"
+        },
+        {
+          "option": "電源コネクタ"
+        },
+        {
+          "option": "双方向データパス",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "コンソールのゲームプレイを PC にストリーミングするにはどのカードを取り付けますか?",
+      "options": [
+        {
+          "option": "RAIDコントローラー"
+        },
+        {
+          "option": "サウンドカード"
+        },
+        {
+          "option": "ビデオキャプチャカード",
+          "is_answer": true
+        },
+        {
+          "option": "NIC"
+        }
+      ]
+    },
+    {
+      "question": "統合 NIC と比較した専用 NIC の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "ネットワーク処理をCPUからオフロードする",
+          "is_answer": true
+        },
+        {
+          "option": "より簡単な設置"
+        },
+        {
+          "option": "低コスト"
+        },
+        {
+          "option": "物理的なサイズが小さい"
+        }
+      ]
+    },
+    {
+      "question": "フォールト トレランスのためにパリティ付きストライピングを提供する RAID レベルはどれですか?",
+      "options": [
+        {
+          "option": "RAID 5",
+          "is_answer": true
+        },
+        {
+          "option": "RAID 10"
+        },
+        {
+          "option": "RAID 0"
+        },
+        {
+          "option": "RAID 1"
+        }
+      ]
+    },
+    {
+      "question": "PCIe x16 スロットと比較した PCIe x1 スロットの物理サイズはどれくらいですか?",
+      "options": [
+        {
+          "option": "同一"
+        },
+        {
+          "option": "変数"
+        },
+        {
+          "option": "より大きな"
+        },
+        {
+          "option": "より小さい",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "アナログオーディオ信号をデジタルに変換するために使用されるデバイスはどれですか?",
+      "options": [
+        {
+          "option": "NIC"
+        },
+        {
+          "option": "RAIDコントローラー"
+        },
+        {
+          "option": "ビデオキャプチャカード"
+        },
+        {
+          "option": "サウンドカード",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RAID コントローラの文脈における「ホットスワップ可能」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "カードは非常に熱くなります"
+        },
+        {
+          "option": "カードは簡単にオーバークロックできます"
+        },
+        {
+          "option": "カードは高速データをサポートします"
+        },
+        {
+          "option": "システムの電源を切らずにドライブを交換する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "プロのビデオ編集ワークステーションに不可欠な拡張カードはどれですか?",
+      "options": [
+        {
+          "option": "サウンドカード"
+        },
+        {
+          "option": "NIC"
+        },
+        {
+          "option": "RAIDコントローラー"
+        },
+        {
+          "option": "ビデオキャプチャカード",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NIC の MAC アドレスの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "IPアドレスを保存するには"
+        },
+        {
+          "option": "インターネット速度を上げるには"
+        },
+        {
+          "option": "データ暗号化を管理するには"
+        },
+        {
+          "option": "ネットワーク上での一意のハードウェア識別",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "現在、最も高い理論上の帯域幅を提供する PCIe バージョンはどれですか?",
+      "options": [
+        {
+          "option": "PCIe 3.0"
+        },
+        {
+          "option": "PCIe4.0"
+        },
+        {
+          "option": "PCIe5.0",
+          "is_answer": true
+        },
+        {
+          "option": "PCIe 2.0"
+        }
+      ]
+    },
+    {
+      "question": "RAID コントローラのキャッシュ メモリの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "オペレーティング システムを保存するには"
+        },
+        {
+          "option": "ネットワーク接続を提供するには"
+        },
+        {
+          "option": "プロセッサーを冷却するには"
+        },
+        {
+          "option": "読み取り/書き込み操作を高速化するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "統合グラフィックスと専用グラフィックスの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "統合型はシステム RAM を共有しますが、専用型は独自の VRAM を備えています",
+          "is_answer": true
+        },
+        {
+          "option": "統合型は専用型よりも高速です"
+        },
+        {
+          "option": "専用グラフィックスは常に CPU にはんだ付けされます"
+        },
+        {
+          "option": "統合グラフィックスには別の電源が必要です"
+        }
+      ]
+    },
+    {
+      "question": "最新の高性能ゲーム用 GPU ではどのメモリ タイプが一般的に使用されていますか?",
+      "options": [
+        {
+          "option": "DDR3"
+        },
+        {
+          "option": "SRAM"
+        },
+        {
+          "option": "GDDR6",
+          "is_answer": true
+        },
+        {
+          "option": "LPDDR4"
+        }
+      ]
+    },
+    {
+      "question": "NVIDIA GPU の CUDA コアの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "GPU冷却ファンの速度を制御する"
+        },
+        {
+          "option": "グラフィックスと計算タスクの並列処理",
+          "is_answer": true
+        },
+        {
+          "option": "一時的なテクスチャ データの保存"
+        },
+        {
+          "option": "ディスプレイ出力解像度の管理"
+        }
+      ]
+    },
+    {
+      "question": "AMD GPU における「ストリーム プロセッサ」とは何ですか?",
+      "options": [
+        {
+          "option": "VRAM用のメモリコントローラー"
+        },
+        {
+          "option": "モニター用の物理ポート"
+        },
+        {
+          "option": "レイトレーシング専用のハードウェア"
+        },
+        {
+          "option": "並列処理用の CUDA コアと同等",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "レイ トレーシングは 3D グラフィックスで主に何をシミュレートしますか?",
+      "options": [
+        {
+          "option": "3Dキャラクターの動き"
+        },
+        {
+          "option": "光の物理的挙動",
+          "is_answer": true
+        },
+        {
+          "option": "GPUクロックの速度"
+        },
+        {
+          "option": "モニターの解像度"
+        }
+      ]
+    },
+    {
+      "question": "4K/144Hz モニターの最も高い帯域幅をサポートするディスプレイ出力規格はどれですか?",
+      "options": [
+        {
+          "option": "VGA"
+        },
+        {
+          "option": "HDMI1.2"
+        },
+        {
+          "option": "DVI-D"
+        },
+        {
+          "option": "DisplayPort 1.4/2.0",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GDDR6 に対する HBM (高帯域幅メモリ) の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "ゲーム向けのより高いクロック速度"
+        },
+        {
+          "option": "製造コストが安くなる"
+        },
+        {
+          "option": "ユーザーによるアップグレードが容易になる"
+        },
+        {
+          "option": "より高い帯域幅とより低い消費電力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GPU の VRAM の目的は何ですか?",
+      "options": [
+        {
+          "option": "CPU命令の処理"
+        },
+        {
+          "option": "マザーボードに電力を供給する"
+        },
+        {
+          "option": "オペレーティングシステムの保存"
+        },
+        {
+          "option": "テクスチャ、フレーム バッファ、ジオメトリ データの保存",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GPU 上のどのコンポーネントが、古いモニター用にデジタル信号をアナログに変換する役割を果たしますか?",
+      "options": [
+        {
+          "option": "ラムダック",
+          "is_answer": true
+        },
+        {
+          "option": "CUDAコア"
+        },
+        {
+          "option": "PCIeレーン"
+        },
+        {
+          "option": "VRAM"
+        }
+      ]
+    },
+    {
+      "question": "グラフィックス カードの「TDP」は何を表しますか?",
+      "options": [
+        {
+          "option": "時間遅延プロトコル"
+        },
+        {
+          "option": "トータルディスプレイパフォーマンス"
+        },
+        {
+          "option": "熱設計電力 (放熱要件)",
+          "is_answer": true
+        },
+        {
+          "option": "テクスチャデータ処理"
+        }
+      ]
+    },
+    {
+      "question": "最新の GPU をマザーボードに接続するためにどのインターフェイスが使用されますか?",
+      "options": [
+        {
+          "option": "IDE"
+        },
+        {
+          "option": "USB2.0"
+        },
+        {
+          "option": "SATA"
+        },
+        {
+          "option": "PCIエクスプレス（PCIe）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GPU の「クロック速度」の役割は何ですか?",
+      "options": [
+        {
+          "option": "電源のワット数を決定します"
+        },
+        {
+          "option": "ディスプレイポートの数を決定します"
+        },
+        {
+          "option": "VRAMのサイズを決定します"
+        },
+        {
+          "option": "GPU コアが 1 秒あたりに実行するサイクル数を決定します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GPUメモリの「フレームバッファ」とは何ですか?",
+      "options": [
+        {
+          "option": "CPU命令のキャッシュ"
+        },
+        {
+          "option": "表示される最終画像を保持する VRAM の一部",
+          "is_answer": true
+        },
+        {
+          "option": "GPUの冷却機構"
+        },
+        {
+          "option": "ディスプレイケーブルの一種"
+        }
+      ]
+    },
+    {
+      "question": "複数の GPU を 1 つのシステムで連携できるようにするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "ターボブースト"
+        },
+        {
+          "option": "ハイパースレッディング"
+        },
+        {
+          "option": "SLI / クロスファイア",
+          "is_answer": true
+        },
+        {
+          "option": "デュアルチャンネル"
+        }
+      ]
+    },
+    {
+      "question": "GPU の「Tensor コア」の機能は何ですか?",
+      "options": [
+        {
+          "option": "AI とディープラーニングのタスクを高速化する",
+          "is_answer": true
+        },
+        {
+          "option": "オーディオ出力の管理"
+        },
+        {
+          "option": "基本的な 2D ラインのレンダリング"
+        },
+        {
+          "option": "BIOS の制御"
+        }
+      ]
+    },
+    {
+      "question": "グラフィック設定の「V-Sync」は何をしますか?",
+      "options": [
+        {
+          "option": "ディスプレイの解像度を変更します"
+        },
+        {
+          "option": "GPUのフレームレートをモニターのリフレッシュレートと同期させます。",
+          "is_answer": true
+        },
+        {
+          "option": "GPUのクロック速度を上げる"
+        },
+        {
+          "option": "VRAMの使用量を削減します"
+        }
+      ]
+    },
+    {
+      "question": "一般的なディスプレイ出力コネクタは次のうちどれですか?",
+      "options": [
+        {
+          "option": "モレックス"
+        },
+        {
+          "option": "PCIe"
+        },
+        {
+          "option": "SATA"
+        },
+        {
+          "option": "HDMI",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GPU ヒートシンクとファンの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "GPUチップから発生する熱を放散するため",
+          "is_answer": true
+        },
+        {
+          "option": "GPUに電力を供給するには"
+        },
+        {
+          "option": "GPUをモニターに接続するには"
+        },
+        {
+          "option": "VRAM容量を増やすには"
+        }
+      ]
+    },
+    {
+      "question": "グラフィックスの「アンチエイリアシング」とは何ですか?",
+      "options": [
+        {
+          "option": "記憶装置の一種"
+        },
+        {
+          "option": "フレームレートを上げる方法"
+        },
+        {
+          "option": "画像のギザギザを滑らかにする技術",
+          "is_answer": true
+        },
+        {
+          "option": "GPUをオーバークロックする方法"
+        }
+      ]
+    },
+    {
+      "question": "GPU の「メモリ バス」の機能は何ですか?",
+      "options": [
+        {
+          "option": "BIOS設定を保存します"
+        },
+        {
+          "option": "GPUを電源に接続します"
+        },
+        {
+          "option": "GPUコアとVRAMの間でデータを転送します。",
+          "is_answer": true
+        },
+        {
+          "option": "モニターの明るさを制御します"
+        }
+      ]
+    },
+    {
+      "question": "リニアで静かなことで知られ、ゲーマーに好まれるメカニカル スイッチのタイプはどれですか?",
+      "options": [
+        {
+          "option": "チェリーMXレッド",
+          "is_answer": true
+        },
+        {
+          "option": "チェリーMXブラウン"
+        },
+        {
+          "option": "メンブレンスイッチ"
+        },
+        {
+          "option": "チェリーMXブルー"
+        }
+      ]
+    },
+    {
+      "question": "Cherry MX Blue スイッチの主な特徴は何ですか?",
+      "options": [
+        {
+          "option": "触覚的なバンプと可聴クリック感",
+          "is_answer": true
+        },
+        {
+          "option": "光学センサーの作動"
+        },
+        {
+          "option": "抵抗感のないリニアな打感"
+        },
+        {
+          "option": "サイレント動作"
+        }
+      ]
+    },
+    {
+      "question": "キーボードの文脈において、NKRO は何を表しますか?",
+      "options": [
+        {
+          "option": "新しいキー応答の出力"
+        },
+        {
+          "option": "キーリレー以外の動作"
+        },
+        {
+          "option": "ネットワークキーロールオーバー"
+        },
+        {
+          "option": "Nキーロールオーバー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "光学式スイッチは機械式スイッチとどう違うのですか?",
+      "options": [
+        {
+          "option": "彼らはいつもうるさいです"
+        },
+        {
+          "option": "ラバードームを使用しています"
+        },
+        {
+          "option": "より多くの力が必要です"
+        },
+        {
+          "option": "作動には光線を使用します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "高品質で耐久性のあるキーキャップに最も一般的に使用されている素材はどれですか?",
+      "options": [
+        {
+          "option": "ABS"
+        },
+        {
+          "option": "PBT",
+          "is_answer": true
+        },
+        {
+          "option": "PVC"
+        },
+        {
+          "option": "シリコーン"
+        }
+      ]
+    },
+    {
+      "question": "メンブレン キーボードの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "低コストで動作音も静か",
+          "is_answer": true
+        },
+        {
+          "option": "高い耐久性"
+        },
+        {
+          "option": "触覚フィードバック"
+        },
+        {
+          "option": "最速の応答時間"
+        }
+      ]
+    },
+    {
+      "question": "メカニカルスイッチの「タクタイルバンプ」とは何ですか?",
+      "options": [
+        {
+          "option": "スイッチから出る音"
+        },
+        {
+          "option": "スイッチから発せられる光は"
+        },
+        {
+          "option": "キーを押すときの物理的な抵抗点",
+          "is_answer": true
+        },
+        {
+          "option": "キーの戻りの速さ"
+        }
+      ]
+    },
+    {
+      "question": "赤スイッチと青スイッチのハイブリッドとしてよく説明されるスイッチ タイプはどれですか?",
+      "options": [
+        {
+          "option": "チェリーMXグリーン"
+        },
+        {
+          "option": "チェリーMXブラック"
+        },
+        {
+          "option": "チェリーMXブラウン",
+          "is_answer": true
+        },
+        {
+          "option": "チェリーMXシルバー"
+        }
+      ]
+    },
+    {
+      "question": "スイッチにおける「アクチュエーションポイント」とは何を指しますか?",
+      "options": [
+        {
+          "option": "打鍵を登録する深さ",
+          "is_answer": true
+        },
+        {
+          "option": "キーキャップの重さ"
+        },
+        {
+          "option": "クリック音の周波数"
+        },
+        {
+          "option": "キーが移動する合計距離"
+        }
+      ]
+    },
+    {
+      "question": "ABS キーキャップと PBT キーキャップの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "PBT は光沢と摩耗に対する耐性が優れています",
+          "is_answer": true
+        },
+        {
+          "option": "ABSの方が高価です"
+        },
+        {
+          "option": "PBTは手触りが柔らかいです"
+        },
+        {
+          "option": "ABS は常にテクスチャー加工されています"
+        }
+      ]
+    },
+    {
+      "question": "キーボード上の「ゴースト」を防ぐ機能はどれですか?",
+      "options": [
+        {
+          "option": "アンチゴースト回路",
+          "is_answer": true
+        },
+        {
+          "option": "メカニカルスイッチ"
+        },
+        {
+          "option": "RGBライティング"
+        },
+        {
+          "option": "USB-C接続"
+        }
+      ]
+    },
+    {
+      "question": "ホットスワップ対応キーボードの利点は何ですか?",
+      "options": [
+        {
+          "option": "はんだ付けなしでスイッチの交換が可能",
+          "is_answer": true
+        },
+        {
+          "option": "キーボードはワイヤレスです"
+        },
+        {
+          "option": "防水です"
+        },
+        {
+          "option": "さらに多くのキーが付いています"
+        }
+      ]
+    },
+    {
+      "question": "ほとんどのメカニカルスイッチの標準移動距離はどれくらいですか?",
+      "options": [
+        {
+          "option": "4.0mm",
+          "is_answer": true
+        },
+        {
+          "option": "2.5mm"
+        },
+        {
+          "option": "1.0mm"
+        },
+        {
+          "option": "8.0mm"
+        }
+      ]
+    },
+    {
+      "question": "操作力が軽いため、ペースの速いゲームに最適なスイッチのタイプはどれですか?",
+      "options": [
+        {
+          "option": "膜"
+        },
+        {
+          "option": "チェリーMXブラウン"
+        },
+        {
+          "option": "チェリーMXレッド",
+          "is_answer": true
+        },
+        {
+          "option": "チェリーMXブルー"
+        }
+      ]
+    },
+    {
+      "question": "キーボードのスタビライザーの目的は何ですか?",
+      "options": [
+        {
+          "option": "スイッチの色を変更するには"
+        },
+        {
+          "option": "パソコンに接続するには"
+        },
+        {
+          "option": "大きなキーのバランスを保つには",
+          "is_answer": true
+        },
+        {
+          "option": "タイピング速度を上げるには"
+        }
+      ]
+    },
+    {
+      "question": "メカニカルスイッチの文脈における「リニア」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "激しい抵抗"
+        },
+        {
+          "option": "ラバードームベース"
+        },
+        {
+          "option": "打鍵感のないスムーズなキーストローク",
+          "is_answer": true
+        },
+        {
+          "option": "大きなクリック音"
+        }
+      ]
+    },
+    {
+      "question": "すべての列にわたって高さが均一であることで知られているキーキャップのプロファイルはどれですか?",
+      "options": [
+        {
+          "option": "DSA",
+          "is_answer": true
+        },
+        {
+          "option": "OEM"
+        },
+        {
+          "option": "SA"
+        },
+        {
+          "option": "チェリー"
+        }
+      ]
+    },
+    {
+      "question": "メカニカルキーボードとメンブレンキーボードの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "機械式のほうが安い"
+        },
+        {
+          "option": "メンブレンの方が速い"
+        },
+        {
+          "option": "メンブレンは金属バネを使用"
+        },
+        {
+          "option": "メカニカルではキーごとに個別のスイッチを使用します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "機械式スイッチに対する光スイッチの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "彼らは静かです"
+        },
+        {
+          "option": "軽い作動による応答時間の短縮",
+          "is_answer": true
+        },
+        {
+          "option": "彼らはより多くの触覚フィードバックを持っています"
+        },
+        {
+          "option": "製造コストが安くなります"
+        }
+      ]
+    },
+    {
+      "question": "タイピングにおける「底打ち」とはどういう意味ですか?",
+      "options": [
+        {
+          "option": "キーを離すのが速すぎる"
+        },
+        {
+          "option": "鍵が引っかかってしまう"
+        },
+        {
+          "option": "キーを最後まで押し込む",
+          "is_answer": true
+        },
+        {
+          "option": "キーを押し忘れた"
+        }
+      ]
+    },
+    {
+      "question": "応答時間が最も速いことで知られ、競技ゲームで一般的に使用されているパネル テクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "IPS (面内スイッチング)"
+        },
+        {
+          "option": "OLED（有機LED）"
+        },
+        {
+          "option": "TN (ツイストネマティック)",
+          "is_answer": true
+        },
+        {
+          "option": "VA (垂直配置)"
+        }
+      ]
+    },
+    {
+      "question": "TN パネルと比較した IPS パネルの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "応答時間の短縮"
+        },
+        {
+          "option": "色精度と視野角の向上",
+          "is_answer": true
+        },
+        {
+          "option": "消費電力の低減"
+        },
+        {
+          "option": "より高いコントラスト比"
+        }
+      ]
+    },
+    {
+      "question": "個々のピクセルをオフにすることで「無限の」コントラスト比を提供するディスプレイ技術はどれですか?",
+      "options": [
+        {
+          "option": "バージニア州"
+        },
+        {
+          "option": "IPS"
+        },
+        {
+          "option": "OLED",
+          "is_answer": true
+        },
+        {
+          "option": "テネシー州"
+        }
+      ]
+    },
+    {
+      "question": "モニターの応答時間に関して、GtG は何を表しますか?",
+      "options": [
+        {
+          "option": "グレーからグレー",
+          "is_answer": true
+        },
+        {
+          "option": "ゲートツーゲート"
+        },
+        {
+          "option": "緑から緑へ"
+        },
+        {
+          "option": "グラフィックスからグラフィックスへ"
+        }
+      ]
+    },
+    {
+      "question": "ネイティブ コントラスト比が最も高いことで最もよく知られているパネル タイプはどれですか?",
+      "options": [
+        {
+          "option": "テネシー州"
+        },
+        {
+          "option": "バージニア州",
+          "is_answer": true
+        },
+        {
+          "option": "IPS"
+        },
+        {
+          "option": "OLED"
+        }
+      ]
+    },
+    {
+      "question": "最新のワイドスクリーン モニターの標準アスペクト比はどれくらいですか?",
+      "options": [
+        {
+          "option": "16:10"
+        },
+        {
+          "option": "21:9"
+        },
+        {
+          "option": "4:3"
+        },
+        {
+          "option": "16:9",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "リフレッシュ レートを 60Hz から 144Hz に増やすと、主にどのような結果が得られますか?",
+      "options": [
+        {
+          "option": "色の深みが向上"
+        },
+        {
+          "option": "より高い解像度"
+        },
+        {
+          "option": "電力使用量の削減"
+        },
+        {
+          "option": "よりスムーズな動作と入力遅延の低減",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "TN パネルに関連する一般的な問題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "高い消費電力"
+        },
+        {
+          "option": "焼き付きのリスク"
+        },
+        {
+          "option": "視野角が悪い",
+          "is_answer": true
+        },
+        {
+          "option": "低いリフレッシュレート"
+        }
+      ]
+    },
+    {
+      "question": "OLED ディスプレイに静止画像を長時間表示する場合の主なリスクは何ですか?",
+      "options": [
+        {
+          "option": "バックライトブリード"
+        },
+        {
+          "option": "色の変化"
+        },
+        {
+          "option": "焼き付き",
+          "is_answer": true
+        },
+        {
+          "option": "ゴースティング"
+        }
+      ]
+    },
+    {
+      "question": "リフレッシュ レート 240Hz は何を示していますか?",
+      "options": [
+        {
+          "option": "画面は 1 分間に 240 回更新されます"
+        },
+        {
+          "option": "画面解像度は240ピクセルです"
+        },
+        {
+          "option": "応答時間は240msです"
+        },
+        {
+          "option": "画面は 1 秒あたり 240 回更新されます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "TN と IPS の間の「中間点」と考えられるパネル技術はどれですか?",
+      "options": [
+        {
+          "option": "OLED"
+        },
+        {
+          "option": "バージニア州",
+          "is_answer": true
+        },
+        {
+          "option": "ブラウン管"
+        },
+        {
+          "option": "液晶"
+        }
+      ]
+    },
+    {
+      "question": "「バックライトブリード」が最もよく見られるのは何ですか?",
+      "options": [
+        {
+          "option": "液晶パネル（IPS/VA/TN）",
+          "is_answer": true
+        },
+        {
+          "option": "CRTモニター"
+        },
+        {
+          "option": "OLEDパネル"
+        },
+        {
+          "option": "プラズマディスプレイ"
+        }
+      ]
+    },
+    {
+      "question": "一般に「ウルトラワイド」と呼ばれるアスペクト比はどれですか?",
+      "options": [
+        {
+          "option": "21:9",
+          "is_answer": true
+        },
+        {
+          "option": "16:9"
+        },
+        {
+          "option": "16:10"
+        },
+        {
+          "option": "4:3"
+        }
+      ]
+    },
+    {
+      "question": "GtG 応答時間の値が低いことは何を示していますか?",
+      "options": [
+        {
+          "option": "ピクセル遷移が遅い"
+        },
+        {
+          "option": "ピクセル遷移の高速化",
+          "is_answer": true
+        },
+        {
+          "option": "色精度の向上"
+        },
+        {
+          "option": "消費電力が高い"
+        }
+      ]
+    },
+    {
+      "question": "バックライトを必要としないディスプレイのタイプはどれですか?",
+      "options": [
+        {
+          "option": "IPS"
+        },
+        {
+          "option": "バージニア州"
+        },
+        {
+          "option": "テネシー州"
+        },
+        {
+          "option": "OLED",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "60Hz モニターと比較した 240Hz モニターの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "より高い色域"
+        },
+        {
+          "option": "動きの明瞭さの向上",
+          "is_answer": true
+        },
+        {
+          "option": "低価格"
+        },
+        {
+          "option": "コントラストの向上"
+        }
+      ]
+    },
+    {
+      "question": "プロのカラーグレーディングやデザイン作業にはどのパネルテクノロジーが適していますか?",
+      "options": [
+        {
+          "option": "OLED"
+        },
+        {
+          "option": "バージニア州"
+        },
+        {
+          "option": "IPS",
+          "is_answer": true
+        },
+        {
+          "option": "テネシー州"
+        }
+      ]
+    },
+    {
+      "question": "高いコントラスト比の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "リフレッシュレートの高速化"
+        },
+        {
+          "option": "広い視野角"
+        },
+        {
+          "option": "応答時間の短縮"
+        },
+        {
+          "option": "より深い黒とより明るい白",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "VA パネルの欠点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "暗いシーンでのゴースト/スミアリング",
+          "is_answer": true
+        },
+        {
+          "option": "限られた色域"
+        },
+        {
+          "option": "コントラストが悪い"
+        },
+        {
+          "option": "高い消費電力"
+        }
+      ]
+    },
+    {
+      "question": "モニターにおける「ネイティブ解像度」という用語は何を指しますか?",
+      "options": [
+        {
+          "option": "最大リフレッシュレート"
+        },
+        {
+          "option": "色の深さ"
+        },
+        {
+          "option": "パネルの固定物理ピクセル数",
+          "is_answer": true
+        },
+        {
+          "option": "アスペクト比"
+        }
+      ]
+    },
+    {
+      "question": "フラットベッド スキャナーのセンサー テクノロジーは、文書に直接接触する一連の LED とセンサーの列を使用するのはどれですか?",
+      "options": [
+        {
+          "option": "CIS（コンタクトイメージセンサー）",
+          "is_answer": true
+        },
+        {
+          "option": "CCD (電荷結合素子)"
+        },
+        {
+          "option": "PMT（光電子増倍管）"
+        },
+        {
+          "option": "CMOS (相補型金属酸化膜半導体)"
+        }
+      ]
+    },
+    {
+      "question": "光学解像度の文脈における DPI は何を表しますか?",
+      "options": [
+        {
+          "option": "インチあたりのデータ"
+        },
+        {
+          "option": "デジタル ピクセル インデックス"
+        },
+        {
+          "option": "インチあたりのドット数",
+          "is_answer": true
+        },
+        {
+          "option": "画像あたりのドット数"
+        }
+      ]
+    },
+    {
+      "question": "銀行小切手の磁気インク文字を読み取るために主に使用されているテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "OCR"
+        },
+        {
+          "option": "MICR",
+          "is_answer": true
+        },
+        {
+          "option": "バーコード"
+        },
+        {
+          "option": "OMR"
+        }
+      ]
+    },
+    {
+      "question": "被写界深度と色の再現性が優れていることで知られているスキャナーのセンサー技術はどれですか?",
+      "options": [
+        {
+          "option": "CIS"
+        },
+        {
+          "option": "CMOS"
+        },
+        {
+          "option": "CCD",
+          "is_answer": true
+        },
+        {
+          "option": "赤外線"
+        }
+      ]
+    },
+    {
+      "question": "OMR テクノロジーの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "磁気インクを読み取るには"
+        },
+        {
+          "option": "紙のフォーム上のマークを検出するには",
+          "is_answer": true
+        },
+        {
+          "option": "3D オブジェクトをスキャンするには"
+        },
+        {
+          "option": "画像を編集可能なテキストに変換するには"
+        }
+      ]
+    },
+    {
+      "question": "手書きまたは印刷されたテキストのスキャン画像を機械エンコードされたテキストに変換するテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "OMR"
+        },
+        {
+          "option": "MICR"
+        },
+        {
+          "option": "バーコード"
+        },
+        {
+          "option": "OCR",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CCD スキャナに対する CIS スキャナの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "消費電力が低く、サイズもコンパクト",
+          "is_answer": true
+        },
+        {
+          "option": "より高い解像度"
+        },
+        {
+          "option": "スキャン速度の高速化"
+        },
+        {
+          "option": "色の深みが向上"
+        }
+      ]
+    },
+    {
+      "question": "二次元であり、標準の線形バーコードよりも多くのデータを保存できるバーコードのタイプはどれですか?",
+      "options": [
+        {
+          "option": "EAN-13"
+        },
+        {
+          "option": "UPC"
+        },
+        {
+          "option": "QRコード",
+          "is_answer": true
+        },
+        {
+          "option": "コード39"
+        }
+      ]
+    },
+    {
+      "question": "OCR の「O」は何を表しますか?",
+      "options": [
+        {
+          "option": "光学",
+          "is_answer": true
+        },
+        {
+          "option": "オリジナル"
+        },
+        {
+          "option": "オブジェクト"
+        },
+        {
+          "option": "出力"
+        }
+      ]
+    },
+    {
+      "question": "フラットベッド スキャナーのどのコンポーネントが文書上を移動して画像をキャプチャしますか?",
+      "options": [
+        {
+          "option": "スキャンヘッド",
+          "is_answer": true
+        },
+        {
+          "option": "用紙トレイ"
+        },
+        {
+          "option": "電源"
+        },
+        {
+          "option": "コントロールパネル"
+        }
+      ]
+    },
+    {
+      "question": "QR コード スキャナーの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "文書を印刷するには"
+        },
+        {
+          "option": "物理的な写真をスキャンするには"
+        },
+        {
+          "option": "2D マトリックスに格納された情報をデコードするには",
+          "is_answer": true
+        },
+        {
+          "option": "音声をテキストに変換するには"
+        }
+      ]
+    },
+    {
+      "question": "OMR の一般的なアプリケーションは次のうちどれですか?",
+      "options": [
+        {
+          "option": "多肢選択式テストの採点",
+          "is_answer": true
+        },
+        {
+          "option": "銀行小切手のスキャン"
+        },
+        {
+          "option": "製品ラベルの読み方"
+        },
+        {
+          "option": "手書きをデジタルテキストに変換する"
+        }
+      ]
+    },
+    {
+      "question": "光源に関する CCD センサーと CIS センサーの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "CCDはレーザーを使用し、CISは赤外線を使用します"
+        },
+        {
+          "option": "どちらも同じ光源を使用します"
+        },
+        {
+          "option": "CCDは冷陰極管、CISはLEDを使用",
+          "is_answer": true
+        },
+        {
+          "option": "CCDはLEDを使用し、CISは蛍光灯を使用します"
+        }
+      ]
+    },
+    {
+      "question": "小切手の下部にある特殊文字を読み取るために使用されるデバイスはどれですか?",
+      "options": [
+        {
+          "option": "OMRスキャナ"
+        },
+        {
+          "option": "MICRリーダー",
+          "is_answer": true
+        },
+        {
+          "option": "バーコードリーダー"
+        },
+        {
+          "option": "OCRスキャナ"
+        }
+      ]
+    },
+    {
+      "question": "DPI 設定を高くすると、スキャン中にどのような結果が生じますか?",
+      "options": [
+        {
+          "option": "画像解像度が低くなり、ファイルサイズが小さくなります"
+        },
+        {
+          "option": "画像解像度が高く、ファイルサイズが大きい",
+          "is_answer": true
+        },
+        {
+          "option": "色精度のみが向上"
+        },
+        {
+          "option": "スキャン速度の高速化"
+        }
+      ]
+    },
+    {
+      "question": "数千の調査フォームを迅速に処理するにはどのテクノロジーが最適ですか?",
+      "options": [
+        {
+          "option": "OMR",
+          "is_answer": true
+        },
+        {
+          "option": "MICR"
+        },
+        {
+          "option": "バーコード"
+        },
+        {
+          "option": "OCR"
+        }
+      ]
+    },
+    {
+      "question": "文書管理で OCR を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "セキュリティのために文書を暗号化する"
+        },
+        {
+          "option": "画像のファイルサイズを小さくする"
+        },
+        {
+          "option": "スキャンしたドキュメントを検索および編集可能にする",
+          "is_answer": true
+        },
+        {
+          "option": "写真の色の品質を向上させる"
+        }
+      ]
+    },
+    {
+      "question": "CIS スキャナーの制限は次のうちどれですか?",
+      "options": [
+        {
+          "option": "物理的なサイズが大きい"
+        },
+        {
+          "option": "高い消費電力"
+        },
+        {
+          "option": "3D オブジェクトの被写界深度が浅い",
+          "is_answer": true
+        },
+        {
+          "option": "カラー文書をスキャンできない"
+        }
+      ]
+    },
+    {
+      "question": "MICR の完全な形式は何ですか?",
+      "options": [
+        {
+          "option": "磁気インク文字認識",
+          "is_answer": true
+        },
+        {
+          "option": "磁気インクコードリーダー"
+        },
+        {
+          "option": "磁気イメージ文字リーダー"
+        },
+        {
+          "option": "メインインク文字認識"
+        }
+      ]
+    },
+    {
+      "question": "ハンドヘルド バーコード スキャナではどのスキャン技術が通常使用されますか?",
+      "options": [
+        {
+          "option": "CCDセンサーのみ"
+        },
+        {
+          "option": "レーザーまたはLEDベースの光学センサー",
+          "is_answer": true
+        },
+        {
+          "option": "機械式ドラムセンサー"
+        },
+        {
+          "option": "CISセンサーのみ"
+        }
+      ]
+    },
+    {
+      "question": "光学式 LED マウスとレーザー マウスの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "レーザー マウスは追跡に赤外線レーザーを使用しますが、光学式マウスは LED を使用します。",
+          "is_answer": true
+        },
+        {
+          "option": "光学式マウスはレーザー式マウスよりも DPI が高くなります。"
+        },
+        {
+          "option": "レーザーマウスは機能するために表面を必要としません。"
+        },
+        {
+          "option": "レーザー マウスは常にワイヤレスですが、光学式マウスは有線です。"
+        }
+      ]
+    },
+    {
+      "question": "マウスの感度に関して DPI は何を表しますか?",
+      "options": [
+        {
+          "option": "インチあたりのドット数",
+          "is_answer": true
+        },
+        {
+          "option": "データ処理インデックス"
+        },
+        {
+          "option": "デジタル ポインター インターフェイス"
+        },
+        {
+          "option": "デバイスの精度の増分"
+        }
+      ]
+    },
+    {
+      "question": "ポーリング レートが高い (例: 1000Hz) ということは、マウスについて何を示しているのでしょうか?",
+      "options": [
+        {
+          "option": "マウスのバッテリー消費量は少なくなります。"
+        },
+        {
+          "option": "マウスには高解像度のセンサーが搭載されています。"
+        },
+        {
+          "option": "マウスのカーソル速度が速くなります。"
+        },
+        {
+          "option": "マウスはその位置を 1 秒あたり 1000 回コンピュータに報告します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ユーザーがカーソルを移動させるために回転するボールを備えた固定ベースを使用するデバイスはどれですか?",
+      "options": [
+        {
+          "option": "トラックボール",
+          "is_answer": true
+        },
+        {
+          "option": "スタイラスデジタイザー"
+        },
+        {
+          "option": "タッチパッド"
+        },
+        {
+          "option": "光学式マウス"
+        }
+      ]
+    },
+    {
+      "question": "標準マウスに対するスタイラス デジタイザーの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "投票率が高くなります。"
+        },
+        {
+          "option": "オフィスソフトとの互換性も向上。"
+        },
+        {
+          "option": "カーソルの移動速度が速くなります。"
+        },
+        {
+          "option": "描画と手書きの筆圧感知。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "光学 LED センサーにとって一般的に問題となるのはどの表面タイプですか?",
+      "options": [
+        {
+          "option": "ホワイトペーパー"
+        },
+        {
+          "option": "透明ガラス",
+          "is_answer": true
+        },
+        {
+          "option": "マットブラックのマウスパッド"
+        },
+        {
+          "option": "木目調デスク"
+        }
+      ]
+    },
+    {
+      "question": "ゲーミング マウスの「リフトオフ ディスタンス」(LOD) の役割は何ですか?",
+      "options": [
+        {
+          "option": "持ち上げたときにセンサーが追跡を停止する高さ。",
+          "is_answer": true
+        },
+        {
+          "option": "マウスとモニターの間の距離。"
+        },
+        {
+          "option": "マウスのクリック速度。"
+        },
+        {
+          "option": "マウスが移動できる最大距離。"
+        }
+      ]
+    },
+    {
+      "question": "最新のラップトップのタッチパッドのほとんどは、指の動きを検出するためにどのようなテクノロジーを使用していますか?",
+      "options": [
+        {
+          "option": "静電容量センシング",
+          "is_answer": true
+        },
+        {
+          "option": "メカニカルスイッチ"
+        },
+        {
+          "option": "光学レーザー"
+        },
+        {
+          "option": "赤外線ビーム"
+        }
+      ]
+    },
+    {
+      "question": "マウスの DPI 設定を上げると、次のような結果になります。",
+      "options": [
+        {
+          "option": "投票率が高くなります。"
+        },
+        {
+          "option": "カーソル速度を下げます。"
+        },
+        {
+          "option": "バッテリー寿命の向上。"
+        },
+        {
+          "option": "カーソルの感度と速度が向上しました。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "標準マウスに対するトラックボールの一般的な利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "必要なデスクスペースが少なくて済みます。",
+          "is_answer": true
+        },
+        {
+          "option": "掃除が簡単になります。"
+        },
+        {
+          "option": "製造コストが安くなります。"
+        },
+        {
+          "option": "ゲーム向けにより正確です。"
+        }
+      ]
+    },
+    {
+      "question": "デジタイザー タブレットの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "タイピング用のキーボードの代わりに。"
+        },
+        {
+          "option": "セカンダリ モニターとして機能します。"
+        },
+        {
+          "option": "デジタルアートやデザインへの正確な入力を可能にします。",
+          "is_answer": true
+        },
+        {
+          "option": "CPUのパフォーマンスを上げるため。"
+        }
+      ]
+    },
+    {
+      "question": "マウス設定の「加速」とは何を指しますか?",
+      "options": [
+        {
+          "option": "マウスの重さ。"
+        },
+        {
+          "option": "マウスの移動速度に応じてカーソル速度が増加します。",
+          "is_answer": true
+        },
+        {
+          "option": "クリックして登録するのにかかる時間。"
+        },
+        {
+          "option": "マウスが到達できる最大速度。"
+        }
+      ]
+    },
+    {
+      "question": "一般的に、ガラス表面の追跡にはどのタイプのセンサーが適していますか?",
+      "options": [
+        {
+          "option": "標準光学LED"
+        },
+        {
+          "option": "暗視野レーザーセンサー",
+          "is_answer": true
+        },
+        {
+          "option": "赤外線LED"
+        },
+        {
+          "option": "メカニカルボール"
+        }
+      ]
+    },
+    {
+      "question": "ポーリング レートの測定単位は何ですか?",
+      "options": [
+        {
+          "option": "インチあたりのドット数 (DPI)"
+        },
+        {
+          "option": "1 秒あたりのピクセル数"
+        },
+        {
+          "option": "ヘルツ (Hz)",
+          "is_answer": true
+        },
+        {
+          "option": "ミリ秒 (ms)"
+        }
+      ]
+    },
+    {
+      "question": "一部のユーザーが競技ゲーム用にワイヤレス マウスよりも有線マウスを好むのはなぜですか?",
+      "options": [
+        {
+          "option": "より高い DPI 設定。"
+        },
+        {
+          "option": "より多くのプログラム可能なボタン。"
+        },
+        {
+          "option": "より優れた美的デザイン。"
+        },
+        {
+          "option": "遅延が短く、バッテリーの充電も必要ありません。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ゲーミングマウスの「マクロ」の機能は何ですか?",
+      "options": [
+        {
+          "option": "ボタンを 1 回押すだけで一連のコマンドを実行します。",
+          "is_answer": true
+        },
+        {
+          "option": "投票率を上げるため。"
+        },
+        {
+          "option": "センサーを校正します。"
+        },
+        {
+          "option": "マウスのライトの色を変更します。"
+        }
+      ]
+    },
+    {
+      "question": "タッチパッドとタッチスクリーンの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "タッチパッドはディスプレイとは別の入力デバイスですが、タッチスクリーンは統合されています。",
+          "is_answer": true
+        },
+        {
+          "option": "タッチパッドはマルチタッチ ジェスチャをサポートしていません。"
+        },
+        {
+          "option": "タッチパッドはラップトップ専用です。"
+        },
+        {
+          "option": "タッチスクリーンはタッチパッドよりも正確です。"
+        }
+      ]
+    },
+    {
+      "question": "マウスセンサーの文脈における「ジッター」とは何を指しますか?",
+      "options": [
+        {
+          "option": "ボタンのクリック音。"
+        },
+        {
+          "option": "マウスの速度。"
+        },
+        {
+          "option": "センサーのノイズによって発生する不要なカーソルの動き。",
+          "is_answer": true
+        },
+        {
+          "option": "マウスケーブルの重さ。"
+        }
+      ]
+    },
+    {
+      "question": "光学式マウスで物理的な動きをデジタル データに変換する役割を担うコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "容量性グリッド"
+        },
+        {
+          "option": "CMOSセンサー",
+          "is_answer": true
+        },
+        {
+          "option": "圧力トランスデューサ"
+        },
+        {
+          "option": "機械式エンコーダ"
+        }
+      ]
+    },
+    {
+      "question": "適切なマウスパッドで高品質センサーを搭載したマウスを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "表面がなくても作業できる能力。"
+        },
+        {
+          "option": "ソフトウェアの自動アップデート。"
+        },
+        {
+          "option": "さまざまな速度にわたって一貫した正確なトラッキングを実現します。",
+          "is_answer": true
+        },
+        {
+          "option": "消費電力の低減。"
+        }
+      ]
+    },
+    {
+      "question": "アナログオーディオ信号をデジタルデータに変換する役割を担うコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "ADC (アナログデジタルコンバーター)",
+          "is_answer": true
+        },
+        {
+          "option": "DSP（デジタルシグナルプロセッサー）"
+        },
+        {
+          "option": "DAC (デジタル - アナログ コンバーター)"
+        },
+        {
+          "option": "コーデック"
+        }
+      ]
+    },
+    {
+      "question": "通常、動作するためにファンタム電源が必要なマイクのタイプはどれですか?",
+      "options": [
+        {
+          "option": "圧電マイク"
+        },
+        {
+          "option": "リボンマイク"
+        },
+        {
+          "option": "ダイナミックマイク"
+        },
+        {
+          "option": "コンデンサーマイク",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CCD センサーと比較した、Web カメラの CMOS センサーの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "色精度の向上"
+        },
+        {
+          "option": "光に対する感度が高い"
+        },
+        {
+          "option": "消費電力の低減",
+          "is_answer": true
+        },
+        {
+          "option": "物理的なサイズが大きくなる"
+        }
+      ]
+    },
+    {
+      "question": "ビデオ制作におけるキャプチャカードの役割は何ですか?",
+      "options": [
+        {
+          "option": "外部ビデオ信号をコンピュータが読み取り可能な形式に変換するには",
+          "is_answer": true
+        },
+        {
+          "option": "ビデオ ファイルをハード ドライブに保存するには"
+        },
+        {
+          "option": "ビデオの解像度を上げるには"
+        },
+        {
+          "option": "ストリーミング用にビデオ ファイルを圧縮するには"
+        }
+      ]
+    },
+    {
+      "question": "一般的に耐久性が高く、ライブステージパフォーマンスに適したマイクのタイプはどれですか?",
+      "options": [
+        {
+          "option": "ダイナミックマイク",
+          "is_answer": true
+        },
+        {
+          "option": "エレクトレットマイク"
+        },
+        {
+          "option": "コンデンサーマイク"
+        },
+        {
+          "option": "チューブマイク"
+        }
+      ]
+    },
+    {
+      "question": "サウンドカードの文脈において、DAC は何を表しますか?",
+      "options": [
+        {
+          "option": "データアナログコンバーター"
+        },
+        {
+          "option": "デジタル/アナログコンバータ",
+          "is_answer": true
+        },
+        {
+          "option": "デジタルアナログコントローラー"
+        },
+        {
+          "option": "データからオーディオへのコントローラー"
+        }
+      ]
+    },
+    {
+      "question": "最新のウェブカメラで最も一般的に使用されているセンサー技術はどれですか?",
+      "options": [
+        {
+          "option": "CMOS-BSI"
+        },
+        {
+          "option": "CCD"
+        },
+        {
+          "option": "CMOS",
+          "is_answer": true
+        },
+        {
+          "option": "NMOS"
+        }
+      ]
+    },
+    {
+      "question": "オーディオインターフェイスのプリアンプの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ファンタム電源のみを供給するには"
+        },
+        {
+          "option": "バックグラウンドノイズを低減するには"
+        },
+        {
+          "option": "デジタルをアナログに変換するには"
+        },
+        {
+          "option": "ローレベル信号をラインレベルにブーストするには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "コンデンサーマイクの特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "電力要件なし"
+        },
+        {
+          "option": "高感度と高速過渡応答",
+          "is_answer": true
+        },
+        {
+          "option": "低感度と頑丈な構造"
+        },
+        {
+          "option": "限られた周波数範囲"
+        }
+      ]
+    },
+    {
+      "question": "キャプチャ カードのエンコーダの役割は何ですか?",
+      "options": [
+        {
+          "option": "フレームレートを上げるには"
+        },
+        {
+          "option": "Webカメラの解像度を向上させるには"
+        },
+        {
+          "option": "ビデオデータを圧縮して効率的に送信するため",
+          "is_answer": true
+        },
+        {
+          "option": "オーディオをビデオに変換するには"
+        }
+      ]
+    },
+    {
+      "question": "最新の外部キャプチャ カードで最も一般的に使用される接続タイプはどれですか?",
+      "options": [
+        {
+          "option": "パラレルポート"
+        },
+        {
+          "option": "VGA"
+        },
+        {
+          "option": "USB 3.0 または USB-C",
+          "is_answer": true
+        },
+        {
+          "option": "シリアルポート"
+        }
+      ]
+    },
+    {
+      "question": "ダイナミックマイクとコンデンサーマイクの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "マイクの重さ"
+        },
+        {
+          "option": "マイクのサイズ"
+        },
+        {
+          "option": "マイクの色"
+        },
+        {
+          "option": "音波を電気信号に変換する方法",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "デジタルオーディオにおける「サンプリングレート」とは何を指しますか?",
+      "options": [
+        {
+          "option": "オーディオの音量"
+        },
+        {
+          "option": "マイクの周波数特性"
+        },
+        {
+          "option": "オーディオのビット深度"
+        },
+        {
+          "option": "1秒あたりに取得されるサンプルの数",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "高品質 Web カメラの一般的な解像度は次のうちどれですか?",
+      "options": [
+        {
+          "option": "480p"
+        },
+        {
+          "option": "1080p",
+          "is_answer": true
+        },
+        {
+          "option": "360p"
+        },
+        {
+          "option": "240p"
+        }
+      ]
+    },
+    {
+      "question": "マイクで使用される「ポップフィルター」の目的は何ですか?",
+      "options": [
+        {
+          "option": "マイクをホコリから守るために"
+        },
+        {
+          "option": "マイクの指向性パターンを変更するには"
+        },
+        {
+          "option": "音量を上げるには"
+        },
+        {
+          "option": "「p」や「b」などの破裂音を軽減するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "複数のマイクを単一のコンピューター入力に接続するために使用されるデバイスはどれですか?",
+      "options": [
+        {
+          "option": "オーディオミキサーまたはオーディオインターフェイス",
+          "is_answer": true
+        },
+        {
+          "option": "キャプチャカード"
+        },
+        {
+          "option": "DAC"
+        },
+        {
+          "option": "ウェブカメラ"
+        }
+      ]
+    },
+    {
+      "question": "ストリーミング用に USB Web カメラで専用のキャプチャ カードを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "物理的なサイズが小さい"
+        },
+        {
+          "option": "より簡単なセットアップ"
+        },
+        {
+          "option": "低コスト"
+        },
+        {
+          "option": "より高いビデオ品質とより低い遅延",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "デジタルオーディオにおける「ビット深度」は何を決定するのでしょうか?",
+      "options": [
+        {
+          "option": "オーディオのダイナミックレンジと解像度",
+          "is_answer": true
+        },
+        {
+          "option": "音声の速度"
+        },
+        {
+          "option": "マイクの感度"
+        },
+        {
+          "option": "ファイルサイズのみ"
+        }
+      ]
+    },
+    {
+      "question": "ドラムなどの大音量の音源を録音する場合、どのタイプのマイクが最適ですか?",
+      "options": [
+        {
+          "option": "コンデンサーマイク"
+        },
+        {
+          "option": "ラベリアマイク"
+        },
+        {
+          "option": "リボンマイク"
+        },
+        {
+          "option": "ダイナミックマイク",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ウェブカメラのレンズの役割は何ですか?",
+      "options": [
+        {
+          "option": "イメージセンサーに光を集中させるには",
+          "is_answer": true
+        },
+        {
+          "option": "動画ファイルを保存するには"
+        },
+        {
+          "option": "マイクの音量を調整するには"
+        },
+        {
+          "option": "光をデジタルデータに変換するには"
+        }
+      ]
+    },
+    {
+      "question": "向きに関係なく接続できる USB-C コネクタの機能はどれですか?",
+      "options": [
+        {
+          "option": "サンダーボルトとの互換性"
+        },
+        {
+          "option": "リバーシブルデザイン",
+          "is_answer": true
+        },
+        {
+          "option": "データ転送速度"
+        },
+        {
+          "option": "高電力供給"
+        }
+      ]
+    },
+    {
+      "question": "USB4 の理論上の最大帯域幅はどれくらいですか?",
+      "options": [
+        {
+          "option": "10Gbps"
+        },
+        {
+          "option": "20Gbps"
+        },
+        {
+          "option": "40Gbps",
+          "is_answer": true
+        },
+        {
+          "option": "5Gbps"
+        }
+      ]
+    },
+    {
+      "question": "120Hz の 4K および 60Hz の 8K のサポートを導入した HDMI バージョンはどれですか?",
+      "options": [
+        {
+          "option": "HDMI1.4"
+        },
+        {
+          "option": "HDMI2.0"
+        },
+        {
+          "option": "HDMI2.1",
+          "is_answer": true
+        },
+        {
+          "option": "HDMI1.2"
+        }
+      ]
+    },
+    {
+      "question": "Thunderbolt 3 はどの物理コネクタ タイプを使用しますか?",
+      "options": [
+        {
+          "option": "ディスプレイポート"
+        },
+        {
+          "option": "USB-A"
+        },
+        {
+          "option": "ミニディスプレイポート"
+        },
+        {
+          "option": "USB-C",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RJ-45 ポートの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "電力充電"
+        },
+        {
+          "option": "音声入力"
+        },
+        {
+          "option": "ビデオ出力"
+        },
+        {
+          "option": "イーサネットネットワーキング",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DisplayPort 2.1 は、次の解像度までサポートできます。",
+      "options": [
+        {
+          "option": "1080p"
+        },
+        {
+          "option": "16K",
+          "is_answer": true
+        },
+        {
+          "option": "4K"
+        },
+        {
+          "option": "8K"
+        }
+      ]
+    },
+    {
+      "question": "SuperSpeed USB 10Gbps とも呼ばれる USB 規格はどれですか?",
+      "options": [
+        {
+          "option": "USB 3.2 Gen 2",
+          "is_answer": true
+        },
+        {
+          "option": "USB1.1"
+        },
+        {
+          "option": "USB3.0"
+        },
+        {
+          "option": "USB2.0"
+        }
+      ]
+    },
+    {
+      "question": "Thunderbolt 3 と Thunderbolt 4 の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "メーカー"
+        },
+        {
+          "option": "電力供給"
+        },
+        {
+          "option": "データとビデオの最小要件",
+          "is_answer": true
+        },
+        {
+          "option": "コネクタ形状"
+        }
+      ]
+    },
+    {
+      "question": "PC の有線インターネット接続に一般的に使用されるポートはどれですか?",
+      "options": [
+        {
+          "option": "ディスプレイポート"
+        },
+        {
+          "option": "USB-A"
+        },
+        {
+          "option": "HDMI"
+        },
+        {
+          "option": "RJ-45",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "USB 3.2 Gen 2x2の最大データ転送速度はどれくらいですか?",
+      "options": [
+        {
+          "option": "10Gbps"
+        },
+        {
+          "option": "20Gbps",
+          "is_answer": true
+        },
+        {
+          "option": "40Gbps"
+        },
+        {
+          "option": "5Gbps"
+        }
+      ]
+    },
+    {
+      "question": "HDMI 2.0 は次の最大帯域幅をサポートします。",
+      "options": [
+        {
+          "option": "18Gbps",
+          "is_answer": true
+        },
+        {
+          "option": "10Gbps"
+        },
+        {
+          "option": "5Gbps"
+        },
+        {
+          "option": "48Gbps"
+        }
+      ]
+    },
+    {
+      "question": "古い USB デバイスでよく見られる長方形のコネクタはどれですか?",
+      "options": [
+        {
+          "option": "マイクロUSB"
+        },
+        {
+          "option": "USB-A",
+          "is_answer": true
+        },
+        {
+          "option": "USB-C"
+        },
+        {
+          "option": "ミニUSB"
+        }
+      ]
+    },
+    {
+      "question": "DisplayPort 1.4 はどのハイ ダイナミック レンジ テクノロジーをサポートしていますか?",
+      "options": [
+        {
+          "option": "SDR"
+        },
+        {
+          "option": "HDR10",
+          "is_answer": true
+        },
+        {
+          "option": "ドルビービジョン"
+        },
+        {
+          "option": "なし"
+        }
+      ]
+    },
+    {
+      "question": "USB4 の「4」はそのアーキテクチャに関して何を意味しますか?",
+      "options": [
+        {
+          "option": "400Mbpsの速度"
+        },
+        {
+          "option": "第4世代USB"
+        },
+        {
+          "option": "4ポート"
+        },
+        {
+          "option": "Thunderbolt 3プロトコルに基づく",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HDMI 2.1 の 48 Gbps 帯域幅をすべて実現するにはどのケーブル タイプが必要ですか?",
+      "options": [
+        {
+          "option": "超高速HDMI",
+          "is_answer": true
+        },
+        {
+          "option": "標準HDMI"
+        },
+        {
+          "option": "プレミアムハイスピードHDMI"
+        },
+        {
+          "option": "ハイスピードHDMI"
+        }
+      ]
+    },
+    {
+      "question": "プロの設定における HDMI に対する DisplayPort の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "マルチストリームトランスポート(MST)",
+          "is_answer": true
+        },
+        {
+          "option": "低コスト"
+        },
+        {
+          "option": "より高いオーディオ品質"
+        },
+        {
+          "option": "より良いケーブル長さ"
+        }
+      ]
+    },
+    {
+      "question": "モニターが 1 本のケーブルを介して電力とビデオ信号を受信できるようにする USB-C 機能はどれですか?",
+      "options": [
+        {
+          "option": "DisplayPort Alt モード",
+          "is_answer": true
+        },
+        {
+          "option": "サンダーボルト"
+        },
+        {
+          "option": "HDMI 代替モード"
+        },
+        {
+          "option": "USB電源供給"
+        }
+      ]
+    },
+    {
+      "question": "標準の RJ-45 イーサネット コネクタには通常何本のピンがありますか?",
+      "options": [
+        {
+          "option": "6ピン"
+        },
+        {
+          "option": "4ピン"
+        },
+        {
+          "option": "12ピン"
+        },
+        {
+          "option": "8ピン",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "リバーシブル Type-C コネクタを導入した USB のバージョンはどれですか?",
+      "options": [
+        {
+          "option": "USB3.1",
+          "is_answer": true
+        },
+        {
+          "option": "USB2.0"
+        },
+        {
+          "option": "USB1.1"
+        },
+        {
+          "option": "USB3.0"
+        }
+      ]
+    },
+    {
+      "question": "USB-C Power Delivery (PD) 規格の最大電力供給容量はどれくらいですか?",
+      "options": [
+        {
+          "option": "15W"
+        },
+        {
+          "option": "60W"
+        },
+        {
+          "option": "240W",
+          "is_answer": true
+        },
+        {
+          "option": "100W"
+        }
+      ]
+    },
+    {
+      "question": "ドット マトリクス プリンタのどのコンポーネントが、リボンを叩いて文字を作成する役割を担っていますか?",
+      "options": [
+        {
+          "option": "トナーカートリッジ"
+        },
+        {
+          "option": "感熱素子"
+        },
+        {
+          "option": "プリントヘッドピン",
+          "is_answer": true
+        },
+        {
+          "option": "定着器ユニット"
+        }
+      ]
+    },
+    {
+      "question": "インクジェット プリンターでは、インクを加熱してインク滴を吐出するどのような技術が使用されていますか?",
+      "options": [
+        {
+          "option": "インパクト印刷"
+        },
+        {
+          "option": "サーマルインクジェット",
+          "is_answer": true
+        },
+        {
+          "option": "圧電"
+        },
+        {
+          "option": "レーザースキャン"
+        }
+      ]
+    },
+    {
+      "question": "レーザープリンターの定着器ユニットの役割は何ですか?",
+      "options": [
+        {
+          "option": "文書をスキャンするには"
+        },
+        {
+          "option": "用紙を保管するには"
+        },
+        {
+          "option": "トナーを溶かして紙に接着させるため",
+          "is_answer": true
+        },
+        {
+          "option": "ドラムに電荷を移すには"
+        }
+      ]
+    },
+    {
+      "question": "圧電結晶を使用して形状を変化させ、ノズルからインクを押し出すタイプのプリンタはどれですか?",
+      "options": [
+        {
+          "option": "サーマルインクジェット"
+        },
+        {
+          "option": "圧電インクジェット",
+          "is_answer": true
+        },
+        {
+          "option": "昇華型"
+        },
+        {
+          "option": "ドットマトリクス"
+        }
+      ]
+    },
+    {
+      "question": "レーザー プリンターの感光体ドラムの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "紙を加熱するには"
+        },
+        {
+          "option": "インクを保管するには"
+        },
+        {
+          "option": "紙を切るには"
+        },
+        {
+          "option": "トナー粒子を引き付けて画像を形成するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "昇華型プリンターは、どの用途向けに高品質の出力を生成することで最もよく知られていますか?",
+      "options": [
+        {
+          "option": "ドラフトコピー"
+        },
+        {
+          "option": "写真プリント",
+          "is_answer": true
+        },
+        {
+          "option": "テキスト文書"
+        },
+        {
+          "option": "領収書"
+        }
+      ]
+    },
+    {
+      "question": "画像の作成に感熱紙を使用するプリンターの種類はどれですか?",
+      "options": [
+        {
+          "option": "レーザープリンター"
+        },
+        {
+          "option": "サーマルプリンター",
+          "is_answer": true
+        },
+        {
+          "option": "ドットマトリクスプリンター"
+        },
+        {
+          "option": "インクジェットプリンター"
+        }
+      ]
+    },
+    {
+      "question": "レーザープリンターで紙に画像を作成するために使用される物質は何ですか?",
+      "options": [
+        {
+          "option": "ワックス"
+        },
+        {
+          "option": "リボンインク"
+        },
+        {
+          "option": "液体インク"
+        },
+        {
+          "option": "トナー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "インパクトプリンターの例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "レーザープリンター"
+        },
+        {
+          "option": "インクジェットプリンター"
+        },
+        {
+          "option": "ドットマトリクスプリンター",
+          "is_answer": true
+        },
+        {
+          "option": "サーマルプリンター"
+        }
+      ]
+    },
+    {
+      "question": "インパクトプリンターと比較したノンインパクトプリンターの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "より静かな動作",
+          "is_answer": true
+        },
+        {
+          "option": "より速い物理的衝撃"
+        },
+        {
+          "option": "リボンを使用"
+        },
+        {
+          "option": "低コスト"
+        }
+      ]
+    },
+    {
+      "question": "昇華型では、印刷プロセス中に固体染料はどうなりますか?",
+      "options": [
+        {
+          "option": "結晶化する"
+        },
+        {
+          "option": "液体になります"
+        },
+        {
+          "option": "直接ガスになります",
+          "is_answer": true
+        },
+        {
+          "option": "しっかり残っています"
+        }
+      ]
+    },
+    {
+      "question": "トナー パウダーを保持する役割を担っているプリンターのコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "トナーカートリッジ",
+          "is_answer": true
+        },
+        {
+          "option": "定着器"
+        },
+        {
+          "option": "ドラムユニット"
+        },
+        {
+          "option": "用紙トレイ"
+        }
+      ]
+    },
+    {
+      "question": "ドットマトリックス プリンタの出力の主な特徴は何ですか?",
+      "options": [
+        {
+          "option": "サイレント印刷"
+        },
+        {
+          "option": "カラーブレンディング"
+        },
+        {
+          "option": "高解像度の写真"
+        },
+        {
+          "option": "点で形成された文字",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サーマルプリンターは何を印刷するために最も一般的に使用されますか?",
+      "options": [
+        {
+          "option": "本"
+        },
+        {
+          "option": "大型ポスター"
+        },
+        {
+          "option": "領収書とラベル",
+          "is_answer": true
+        },
+        {
+          "option": "高品質の写真"
+        }
+      ]
+    },
+    {
+      "question": "レーザー プリンターのどの部分が用紙をピックアップする役割を果たしますか?",
+      "options": [
+        {
+          "option": "レーザースキャナー"
+        },
+        {
+          "option": "定着器"
+        },
+        {
+          "option": "ピックアップローラー",
+          "is_answer": true
+        },
+        {
+          "option": "ドラム"
+        }
+      ]
+    },
+    {
+      "question": "サーマルプリンターとインクジェットプリンターの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "サーマルはインパクトプリンターです"
+        },
+        {
+          "option": "インクジェットはノンインパクトプリンターです"
+        },
+        {
+          "option": "インクジェットは熱を使用し、サーマルはトナーを使用します"
+        },
+        {
+          "option": "サーマルは感熱紙を使用し、インクジェットは液体インクを使用します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "どのタイプのプリンタがノンインパクト プリンタとみなされますか?",
+      "options": [
+        {
+          "option": "レーザープリンター",
+          "is_answer": true
+        },
+        {
+          "option": "デイジーホイールプリンター"
+        },
+        {
+          "option": "ドットマトリクスプリンター"
+        },
+        {
+          "option": "ラインプリンター"
+        }
+      ]
+    },
+    {
+      "question": "レーザー プリンターのレーザー ビームの役割は何ですか?",
+      "options": [
+        {
+          "option": "ドラムに絵を描くには",
+          "is_answer": true
+        },
+        {
+          "option": "トナーを加熱するには"
+        },
+        {
+          "option": "紙を移動するには"
+        },
+        {
+          "option": "ドラムを掃除するには"
+        }
+      ]
+    },
+    {
+      "question": "インクを紙に転写するためにリボンを使用するプリンタはどれですか?",
+      "options": [
+        {
+          "option": "レーザープリンター"
+        },
+        {
+          "option": "サーマルプリンター"
+        },
+        {
+          "option": "インクジェットプリンター"
+        },
+        {
+          "option": "ドットマトリクスプリンター",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "圧電インクジェット プリンタを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "トナーを使用します"
+        },
+        {
+          "option": "印刷には熱を使用します"
+        },
+        {
+          "option": "インク滴サイズの正確な制御",
+          "is_answer": true
+        },
+        {
+          "option": "高い衝撃力"
+        }
+      ]
+    },
+    {
+      "question": "5.1 サラウンド サウンド システムにおける「.1」は何を表しますか?",
+      "options": [
+        {
+          "option": "フロント左右のスピーカー"
+        },
+        {
+          "option": "サブウーファーの LFE (低周波効果) チャンネル",
+          "is_answer": true
+        },
+        {
+          "option": "リアサラウンドスピーカー"
+        },
+        {
+          "option": "センターチャンネルスピーカー"
+        }
+      ]
+    },
+    {
+      "question": "オーディオ システムにおける DAC の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "デジタルバイナリデータをアナログ電気信号に変換する",
+          "is_answer": true
+        },
+        {
+          "option": "パッシブスピーカーの信号を増幅する"
+        },
+        {
+          "option": "高周波ノイズを除去する"
+        },
+        {
+          "option": "ヘッドフォンのインピーダンスを上げる"
+        }
+      ]
+    },
+    {
+      "question": "7.1 サラウンド サウンドのセットアップでは、通常何本のスピーカーが使用されますか?",
+      "options": [
+        {
+          "option": "5 つのスピーカーと 2 つのサブウーファー"
+        },
+        {
+          "option": "8 つのスピーカーと 1 つのサブウーファー"
+        },
+        {
+          "option": "7 つのスピーカーと 1 つのサブウーファー",
+          "is_answer": true
+        },
+        {
+          "option": "6 つのスピーカーと 1 つのサブウーファー"
+        }
+      ]
+    },
+    {
+      "question": "スピーカーのインピーダンス (オーム) がアンプに対して低すぎる場合はどうなりますか?",
+      "options": [
+        {
+          "option": "音量が自動的に大きくなります"
+        },
+        {
+          "option": "音質が大幅に向上します"
+        },
+        {
+          "option": "スピーカーからはまったく音が出なくなります"
+        },
+        {
+          "option": "アンプが過熱したり破損したりする可能性があります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "スピーカーを駆動するオーディオ信号の出力を増加させる役割を担うコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "DAC"
+        },
+        {
+          "option": "プリアンプ"
+        },
+        {
+          "option": "アンプ",
+          "is_answer": true
+        },
+        {
+          "option": "イコライザー"
+        }
+      ]
+    },
+    {
+      "question": "ほとんどのホームオーディオスピーカーの標準インピーダンスはどれくらいですか?",
+      "options": [
+        {
+          "option": "600オーム"
+        },
+        {
+          "option": "8オーム",
+          "is_answer": true
+        },
+        {
+          "option": "32オーム"
+        },
+        {
+          "option": "2オーム"
+        }
+      ]
+    },
+    {
+      "question": "「パッシブ」スピーカーとは何ですか?",
+      "options": [
+        {
+          "option": "外部アンプが必要なスピーカー",
+          "is_answer": true
+        },
+        {
+          "option": "Bluetoothのみで動作するスピーカー"
+        },
+        {
+          "option": "アンプ内蔵スピーカー"
+        },
+        {
+          "option": "電気を必要としないスピーカー"
+        }
+      ]
+    },
+    {
+      "question": "スピーカーシステムにおけるクロスオーバーの目的は何ですか?",
+      "options": [
+        {
+          "option": "デジタル信号をアナログに変換するには"
+        },
+        {
+          "option": "オーディオ信号を特定のドライバーの異なる周波数範囲に分割するには",
+          "is_answer": true
+        },
+        {
+          "option": "低音の音量を上げるには"
+        },
+        {
+          "option": "複数のスピーカーを直列に接続するには"
+        }
+      ]
+    },
+    {
+      "question": "2 つのメイン スピーカーと 1 つのサブウーファーを使用するオーディオ出力システムのタイプはどれですか?",
+      "options": [
+        {
+          "option": "5.1システム"
+        },
+        {
+          "option": "2.1システム",
+          "is_answer": true
+        },
+        {
+          "option": "2.0システム"
+        },
+        {
+          "option": "7.1システム"
+        }
+      ]
+    },
+    {
+      "question": "オーディオ機器の仕様における「SNR」とは何の略ですか?",
+      "options": [
+        {
+          "option": "信号対雑音比",
+          "is_answer": true
+        },
+        {
+          "option": "音のノイズ低減"
+        },
+        {
+          "option": "システムネットワーク応答"
+        },
+        {
+          "option": "スピーカーの公称定格"
+        }
+      ]
+    },
+    {
+      "question": "バランスオーディオ接続 (XLR) の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "より多くのスピーカーを接続可能"
+        },
+        {
+          "option": "より大音量の出力"
+        },
+        {
+          "option": "電磁妨害とノイズの低減",
+          "is_answer": true
+        },
+        {
+          "option": "消費電力の低減"
+        }
+      ]
+    },
+    {
+      "question": "再生を目的としたスピーカーシステムの「ツイーター」とは何ですか?",
+      "options": [
+        {
+          "option": "高周波音",
+          "is_answer": true
+        },
+        {
+          "option": "中音域の周波数"
+        },
+        {
+          "option": "サブベース周波数"
+        },
+        {
+          "option": "低周波音"
+        }
+      ]
+    },
+    {
+      "question": "「ウーファー」の役割とは何ですか？",
+      "options": [
+        {
+          "option": "信号を増幅するには"
+        },
+        {
+          "option": "低音を再生するには",
+          "is_answer": true
+        },
+        {
+          "option": "デジタルデータを変換するには"
+        },
+        {
+          "option": "高周波音を再生するには"
+        }
+      ]
+    },
+    {
+      "question": "高品質のアナログオーディオ伝送にはどの接続タイプが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "RCAまたはXLR",
+          "is_answer": true
+        },
+        {
+          "option": "USB-A"
+        },
+        {
+          "option": "光学"
+        },
+        {
+          "option": "HDMI"
+        }
+      ]
+    },
+    {
+      "question": "アンプの仕様における「THD」とは何の略ですか?",
+      "options": [
+        {
+          "option": "トランジスタのハードウェア設計"
+        },
+        {
+          "option": "熱放散"
+        },
+        {
+          "option": "トータルハイビジョン"
+        },
+        {
+          "option": "全高調波歪み",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サブウーファーの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "中音域の周波数を増幅するには"
+        },
+        {
+          "option": "DACとして機能するには"
+        },
+        {
+          "option": "深みのある低音を再現するには",
+          "is_answer": true
+        },
+        {
+          "option": "サラウンドサウンド効果を提供するには"
+        }
+      ]
+    },
+    {
+      "question": "オーディオアンプの「クリッピング」とは何ですか?",
+      "options": [
+        {
+          "option": "ノイズをフィルタリングするプロセス"
+        },
+        {
+          "option": "オーディオのデジタル変換"
+        },
+        {
+          "option": "スピーカーの接続方法"
+        },
+        {
+          "option": "アンプの最大出力制限を超えることで生じる歪み",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "デバイス間のデジタルオーディオ伝送にはどのケーブルが通常使用されますか?",
+      "options": [
+        {
+          "option": "XLR"
+        },
+        {
+          "option": "RCA"
+        },
+        {
+          "option": "TRS"
+        },
+        {
+          "option": "光学式 (トスリンク)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「プリアンプ」とはどのような役割をするのでしょうか？",
+      "options": [
+        {
+          "option": "オーディオファイルを保存するには"
+        },
+        {
+          "option": "デジタル信号をアナログに変換するには"
+        },
+        {
+          "option": "パワーアンプ用の低レベル信号を準備するには",
+          "is_answer": true
+        },
+        {
+          "option": "スピーカーを直接駆動するには"
+        }
+      ]
+    },
+    {
+      "question": "スピーカーの「感度」とは何を測定しますか?",
+      "options": [
+        {
+          "option": "スピーカーが処理できる最大パワー"
+        },
+        {
+          "option": "スピーカーのインピーダンス"
+        },
+        {
+          "option": "スピーカーの周波数範囲"
+        },
+        {
+          "option": "特定の電力入力に対してスピーカーが生成する音圧レベル (音量)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "加熱されたノズルから押し出される熱可塑性フィラメントを使用する 3D プリンティング テクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "SLS"
+        },
+        {
+          "option": "DLP"
+        },
+        {
+          "option": "FDM",
+          "is_answer": true
+        },
+        {
+          "option": "SLA"
+        }
+      ]
+    },
+    {
+      "question": "SLA 3D プリンティングでは、液体樹脂を硬化させるために何が使用されますか?",
+      "options": [
+        {
+          "option": "電子ビーム"
+        },
+        {
+          "option": "UVレーザー",
+          "is_answer": true
+        },
+        {
+          "option": "CO2レーザー"
+        },
+        {
+          "option": "加熱ノズル"
+        }
+      ]
+    },
+    {
+      "question": "高出力レーザーを使用してポリマー粉末の小さな粒子を融合する技術はどれですか?",
+      "options": [
+        {
+          "option": "FDM"
+        },
+        {
+          "option": "FJP"
+        },
+        {
+          "option": "SLS",
+          "is_answer": true
+        },
+        {
+          "option": "SLA"
+        }
+      ]
+    },
+    {
+      "question": "ドラム プロッタとフラットベッド プロッタの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "インクの種類"
+        },
+        {
+          "option": "印刷速度"
+        },
+        {
+          "option": "用紙移動機構",
+          "is_answer": true
+        },
+        {
+          "option": "解像度"
+        }
+      ]
+    },
+    {
+      "question": "ペンを使用して連続線を描くように特別に設計されたデバイスはどれですか?",
+      "options": [
+        {
+          "option": "ドットマトリックスプリンター"
+        },
+        {
+          "option": "レーザープリンター"
+        },
+        {
+          "option": "インクジェットプリンター"
+        },
+        {
+          "option": "プロッター",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FDM 印刷において、オーバーハングに使用されるサポート構造を指す用語は何ですか?",
+      "options": [
+        {
+          "option": "つば"
+        },
+        {
+          "option": "インフィル"
+        },
+        {
+          "option": "サポート材",
+          "is_answer": true
+        },
+        {
+          "option": "いかだ"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントに最も一般的に使用されるファイル形式はどれですか?",
+      "options": [
+        {
+          "option": "MP3"
+        },
+        {
+          "option": "JPEG"
+        },
+        {
+          "option": "DOCX"
+        },
+        {
+          "option": "STL",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "フラットベッド プロッターの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "低コスト"
+        },
+        {
+          "option": "携帯性"
+        },
+        {
+          "option": "高速"
+        },
+        {
+          "option": "大きな図面でも高精度に対応",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FDM プリンタのどのコンポーネントがフィラメントを溶かしますか?",
+      "options": [
+        {
+          "option": "ビルドプレート"
+        },
+        {
+          "option": "冷却ファン"
+        },
+        {
+          "option": "ステッピングモーター"
+        },
+        {
+          "option": "エクストルーダー/ホットエンド",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ベクトル描画ハードウェアは主にどの座標系に依存しますか?",
+      "options": [
+        {
+          "option": "デカルト座標 (X、Y、Z)",
+          "is_answer": true
+        },
+        {
+          "option": "球状"
+        },
+        {
+          "option": "ポーラー"
+        },
+        {
+          "option": "円筒形"
+        }
+      ]
+    },
+    {
+      "question": "3D プリントにおける「インフィル」の機能は何ですか?",
+      "options": [
+        {
+          "option": "印刷速度が向上します"
+        },
+        {
+          "option": "色が変わります"
+        },
+        {
+          "option": "表面を滑らかにします"
+        },
+        {
+          "option": "内部密度を決定します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "用紙を前後に移動させるプロッタのタイプはどれですか?",
+      "options": [
+        {
+          "option": "インクジェットプロッター"
+        },
+        {
+          "option": "フラットベッドプロッター"
+        },
+        {
+          "option": "静電プロッター"
+        },
+        {
+          "option": "ドラムプロッタ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリントにおける「スライサー」ソフトウェアの目的は何ですか?",
+      "options": [
+        {
+          "option": "3Dモデルをデザインする"
+        },
+        {
+          "option": "3DモデルをGコードに変換",
+          "is_answer": true
+        },
+        {
+          "option": "プリンターの温度を制御する"
+        },
+        {
+          "option": "オブジェクトをスキャンする"
+        }
+      ]
+    },
+    {
+      "question": "SLS 3D プリントではどの素材が一般的に使用されますか?",
+      "options": [
+        {
+          "option": "金属線"
+        },
+        {
+          "option": "液状樹脂"
+        },
+        {
+          "option": "PLAフィラメント"
+        },
+        {
+          "option": "ナイロンパウダー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D プリントの文脈において、G コードは何を表しますか?",
+      "options": [
+        {
+          "option": "3D モデルのジオメトリ"
+        },
+        {
+          "option": "プリンターの移動手順",
+          "is_answer": true
+        },
+        {
+          "option": "プリンターファームウェア"
+        },
+        {
+          "option": "材料特性"
+        }
+      ]
+    },
+    {
+      "question": "ベクター グラフィックスの特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "解像度に依存しない",
+          "is_answer": true
+        },
+        {
+          "option": "ピクセルベース"
+        },
+        {
+          "option": "非可逆圧縮"
+        },
+        {
+          "option": "固定サイズ"
+        }
+      ]
+    },
+    {
+      "question": "FDM に対する SLA の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "印刷速度の向上"
+        },
+        {
+          "option": "材料費の削減"
+        },
+        {
+          "option": "後処理が容易になる"
+        },
+        {
+          "option": "より高いディテールと表面仕上げ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ペン キャリッジを使用して静止した紙の上を移動するデバイスはどれですか?",
+      "options": [
+        {
+          "option": "ドットマトリクスプリンター"
+        },
+        {
+          "option": "レーザープリンター"
+        },
+        {
+          "option": "フラットベッドプロッター",
+          "is_answer": true
+        },
+        {
+          "option": "ドラムプロッタ"
+        }
+      ]
+    },
+    {
+      "question": "3Dプリンターの「ビルドプレート」とは何ですか?",
+      "options": [
+        {
+          "option": "オブジェクトが印刷される表面",
+          "is_answer": true
+        },
+        {
+          "option": "ノズルホルダー"
+        },
+        {
+          "option": "電源"
+        },
+        {
+          "option": "コントロールパネル"
+        }
+      ]
+    },
+    {
+      "question": "高強度の機能部品を作るのに最適な技術は何ですか?",
+      "options": [
+        {
+          "option": "SLS",
+          "is_answer": true
+        },
+        {
+          "option": "FDM"
+        },
+        {
+          "option": "SLA"
+        },
+        {
+          "option": "インクジェット"
+        }
+      ]
+    },
+    {
+      "question": "RAM 障害の典型的な症状は次のうちどれですか?",
+      "options": [
+        {
+          "option": "メモリを集中的に使用するタスク中の BSOD (死のブルー スクリーン)",
+          "is_answer": true
+        },
+        {
+          "option": "GPU からの一定のファンノイズ"
+        },
+        {
+          "option": "ハードディスクのカチカチ音"
+        },
+        {
+          "option": "高いリフレッシュレートでモニターがちらつく"
+        }
+      ]
+    },
+    {
+      "question": "画面上の GPU アーティファクトの主な原因は何ですか?",
+      "options": [
+        {
+          "option": "破損したOSドライバー"
+        },
+        {
+          "option": "電源ケーブルの不良"
+        },
+        {
+          "option": "RAMが不十分です"
+        },
+        {
+          "option": "VRAM の過熱または障害",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SMART データを使用して HDD の健康状態をチェックするにはどのツールを使用しますか?",
+      "options": [
+        {
+          "option": "CrystalDiskInfo",
+          "is_answer": true
+        },
+        {
+          "option": "タスクマネージャー"
+        },
+        {
+          "option": "ディスク管理"
+        },
+        {
+          "option": "デバイスマネージャー"
+        }
+      ]
+    },
+    {
+      "question": "機械式ハードドライブからの「カチッ」という音は通常何を示しますか?",
+      "options": [
+        {
+          "option": "物理的なヘッドのクラッシュまたは機械的故障",
+          "is_answer": true
+        },
+        {
+          "option": "CPUの過熱"
+        },
+        {
+          "option": "電力供給が不十分です"
+        },
+        {
+          "option": "ディスクの通常の動作"
+        }
+      ]
+    },
+    {
+      "question": "電源ユニット (PSU) の故障を最もよく示す症状はどれですか?",
+      "options": [
+        {
+          "option": "ランダムなシステムの再起動またはシャットダウン",
+          "is_answer": true
+        },
+        {
+          "option": "キーボードが反応しない"
+        },
+        {
+          "option": "インターネット速度が遅い"
+        },
+        {
+          "option": "マウスカーソルがフリーズする"
+        }
+      ]
+    },
+    {
+      "question": "SMART 属性「再割り当てセクター数」は何を意味しますか?",
+      "options": [
+        {
+          "option": "ドライブのRAMが不足しています"
+        },
+        {
+          "option": "ドライブが過熱しています"
+        },
+        {
+          "option": "ドライブはフルスピードで動作しています"
+        },
+        {
+          "option": "ドライブが不良セクタを検出し、データをスペア領域に移動しました",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "コンピューターが POST に失敗し、一連のビープ音が鳴る場合、考えられる原因は何ですか?",
+      "options": [
+        {
+          "option": "RAMまたはハードウェアの初期化エラー",
+          "is_answer": true
+        },
+        {
+          "option": "ハードドライブがいっぱいです"
+        },
+        {
+          "option": "GPUドライバーの問題"
+        },
+        {
+          "option": "OSの破損"
+        }
+      ]
+    },
+    {
+      "question": "GPU VRAM 障害の一般的な兆候は次のうちどれですか?",
+      "options": [
+        {
+          "option": "HDDから異音がする"
+        },
+        {
+          "option": "システムの動作が速すぎます"
+        },
+        {
+          "option": "画面上に現れる幾何学模様または「雪」",
+          "is_answer": true
+        },
+        {
+          "option": "キーボードのバックライトがちらつく"
+        }
+      ]
+    },
+    {
+      "question": "「MemTest86」ユーティリティの目的は何ですか?",
+      "options": [
+        {
+          "option": "ハードドライブをクリーニングするには"
+        },
+        {
+          "option": "GPUドライバーを更新するには"
+        },
+        {
+          "option": "CPU温度を監視するには"
+        },
+        {
+          "option": "RAM エラーを診断するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PC が高負荷時にすぐにシャットダウンした場合、どのコンポーネントに障害が発生する可能性が最も高いですか?",
+      "options": [
+        {
+          "option": "キーボード"
+        },
+        {
+          "option": "マウス"
+        },
+        {
+          "option": "モニター"
+        },
+        {
+          "option": "電源ユニット（PSU）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HDD 上の「不良セクター」とは何を表しますか?",
+      "options": [
+        {
+          "option": "速すぎるセクター"
+        },
+        {
+          "option": "システムファイルのみに使用されるセクター"
+        },
+        {
+          "option": "ディスク上のクラスターが読み取りまたは書き込みできない",
+          "is_answer": true
+        },
+        {
+          "option": "空のセクター"
+        }
+      ]
+    },
+    {
+      "question": "故障した GPU ファンの症状は次のうちどれですか?",
+      "options": [
+        {
+          "option": "システムクロックのリセット"
+        },
+        {
+          "option": "GPUの過熱とサーマルスロットリング",
+          "is_answer": true
+        },
+        {
+          "option": "モニターの色の歪み"
+        },
+        {
+          "option": "ハードドライブのデータ損失"
+        }
+      ]
+    },
+    {
+      "question": "ハードドライブの SMART システムの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "ドライブの健全性の監視と障害の予測",
+          "is_answer": true
+        },
+        {
+          "option": "ファイルの圧縮"
+        },
+        {
+          "option": "データ転送速度の向上"
+        },
+        {
+          "option": "データの暗号化"
+        }
+      ]
+    },
+    {
+      "question": "電源問題の一般的な障害点はどのケーブル接続ですか?",
+      "options": [
+        {
+          "option": "イーサネットケーブル"
+        },
+        {
+          "option": "USBケーブル"
+        },
+        {
+          "option": "SATAデータケーブル"
+        },
+        {
+          "option": "24ピンATXコネクタ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GPU に対する「サーマル スロットリング」の影響は何ですか?",
+      "options": [
+        {
+          "option": "ファン速度の増加"
+        },
+        {
+          "option": "画面解像度の変更"
+        },
+        {
+          "option": "温度が下がるとパフォーマンスが低下する",
+          "is_answer": true
+        },
+        {
+          "option": "システムのシャットダウン"
+        }
+      ]
+    },
+    {
+      "question": "マザーボードのコンデンサの故障の兆候は次のうちどれですか?",
+      "options": [
+        {
+          "option": "コンデンサの膨張または漏れ",
+          "is_answer": true
+        },
+        {
+          "option": "モニターの明るさの問題"
+        },
+        {
+          "option": "キーボードの入力エラー"
+        },
+        {
+          "option": "マウスの動きが遅い"
+        }
+      ]
+    },
+    {
+      "question": "ハードドライブの故障が疑われる場合はどうすればよいですか?",
+      "options": [
+        {
+          "option": "システムファイルを削除する"
+        },
+        {
+          "option": "CPUをオーバークロックする"
+        },
+        {
+          "option": "データをすぐにバックアップする",
+          "is_answer": true
+        },
+        {
+          "option": "ドライブをフォーマットする"
+        }
+      ]
+    },
+    {
+      "question": "PSU 電圧の監視にはどのソフトウェアを使用できますか?",
+      "options": [
+        {
+          "option": "ペイント"
+        },
+        {
+          "option": "メモ帳"
+        },
+        {
+          "option": "ハードウェアモニター",
+          "is_answer": true
+        },
+        {
+          "option": "電卓"
+        }
+      ]
+    },
+    {
+      "question": "RAM がマザーボードによって検出されない一般的な原因は何ですか?",
+      "options": [
+        {
+          "option": "ハードドライブの空き容量"
+        },
+        {
+          "option": "RAM 接点の汚れまたは酸化",
+          "is_answer": true
+        },
+        {
+          "option": "GPUドライバーのバージョン"
+        },
+        {
+          "option": "モニターの解像度"
+        }
+      ]
+    },
+    {
+      "question": "モニターに表示される「信号なし」メッセージは何を示していることが多いですか?",
+      "options": [
+        {
+          "option": "ハードドライブの故障"
+        },
+        {
+          "option": "CPUの過熱"
+        },
+        {
+          "option": "GPU またはケーブル接続の問題",
+          "is_answer": true
+        },
+        {
+          "option": "RAM障害"
+        }
+      ]
+    },
+    {
+      "question": "マイクロコントローラーとマイクロプロセッサーの主な違いは次のうちどれですか?",
+      "options": [
+        {
+          "option": "マイクロコントローラーは、単一チップ上に RAM、ROM、および I/O を統合しています。",
+          "is_answer": true
+        },
+        {
+          "option": "マイクロプロセッサは常にマイクロコントローラよりも安価です"
+        },
+        {
+          "option": "マイクロプロセッサにはフラッシュメモリが内蔵されています"
+        },
+        {
+          "option": "マイクロコントローラーは高性能コンピューティング用に設計されています"
+        }
+      ]
+    },
+    {
+      "question": "組み込みシステムにおける GPIO ピンの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "プロセッサのクロック速度を上げるには"
+        },
+        {
+          "option": "入力または出力のために外部デジタルデバイスと接続するため",
+          "is_answer": true
+        },
+        {
+          "option": "CPUに電力を供給するには"
+        },
+        {
+          "option": "永続的なファームウェアデータを保存するには"
+        }
+      ]
+    },
+    {
+      "question": "Raspberry Pi は一般的にどのようなものとみなされますか?",
+      "options": [
+        {
+          "option": "専用センサーモジュール"
+        },
+        {
+          "option": "電源ユニット"
+        },
+        {
+          "option": "シングルボードコンピュータ (SBC)",
+          "is_answer": true
+        },
+        {
+          "option": "シンプルなマイクロコントローラー"
+        }
+      ]
+    },
+    {
+      "question": "IoT システムのアクチュエーターとみなされるコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "温度センサー"
+        },
+        {
+          "option": "光センサー"
+        },
+        {
+          "option": "マイク"
+        },
+        {
+          "option": "サーボモーター",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SoC は組み込みハードウェアの何を表しますか?",
+      "options": [
+        {
+          "option": "回路上のセンサー"
+        },
+        {
+          "option": "標準動作回路"
+        },
+        {
+          "option": "コンポーネントのシステム"
+        },
+        {
+          "option": "システムオンチップ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Arduino ボードの特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "それらはマイクロコントローラーに基づいています",
+          "is_answer": true
+        },
+        {
+          "option": "これらは主にハイエンドのビデオ処理に使用されます。"
+        },
+        {
+          "option": "フルデスクトップ OS を実行している"
+        },
+        {
+          "option": "ハードドライブが内蔵されています"
+        }
+      ]
+    },
+    {
+      "question": "IoT デバイスのセンサーの目的は何ですか?",
+      "options": [
+        {
+          "option": "ユーザーファイルを保存するには"
+        },
+        {
+          "option": "データを処理するには"
+        },
+        {
+          "option": "環境の変化を検知するには",
+          "is_answer": true
+        },
+        {
+          "option": "出力を表示するには"
+        }
+      ]
+    },
+    {
+      "question": "マイクロコントローラーとセンサー間のシリアル通信にはどのインターフェースが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "I2C",
+          "is_answer": true
+        },
+        {
+          "option": "HDMI"
+        },
+        {
+          "option": "イーサネット"
+        },
+        {
+          "option": "VGA"
+        }
+      ]
+    },
+    {
+      "question": "単純な組み込みタスクでマイクロプロセッサよりもマイクロコントローラを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "処理速度の向上"
+        },
+        {
+          "option": "複雑な OS を実行する機能"
+        },
+        {
+          "option": "より大きなメモリ容量"
+        },
+        {
+          "option": "消費電力とコストの削減",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Arduino で一般的なプログラミング言語は次のうちどれですか?",
+      "options": [
+        {
+          "option": "CSS"
+        },
+        {
+          "option": "C++",
+          "is_answer": true
+        },
+        {
+          "option": "SQL"
+        },
+        {
+          "option": "HTML"
+        }
+      ]
+    },
+    {
+      "question": "アクチュエーターの制御において、PWM は何を表しますか?",
+      "options": [
+        {
+          "option": "一次電力計"
+        },
+        {
+          "option": "相線モード"
+        },
+        {
+          "option": "電力波管理"
+        },
+        {
+          "option": "パルス幅変調",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "完全な Linux オペレーティング システムを必要とするタスクにはどのボードが適していますか?",
+      "options": [
+        {
+          "option": "ラズベリーパイ",
+          "is_answer": true
+        },
+        {
+          "option": "ESP8266"
+        },
+        {
+          "option": "Arduino Uno"
+        },
+        {
+          "option": "8051 マイクロコントローラー"
+        }
+      ]
+    },
+    {
+      "question": "マイクロコントローラーの ADC の機能は何ですか?",
+      "options": [
+        {
+          "option": "クロック周波数を上げる"
+        },
+        {
+          "option": "アナログ信号をデジタル値に変換する",
+          "is_answer": true
+        },
+        {
+          "option": "デジタル信号をアナログに変換する"
+        },
+        {
+          "option": "一時データを保存する"
+        }
+      ]
+    },
+    {
+      "question": "揮発性メモリの種類は次のうちどれですか?",
+      "options": [
+        {
+          "option": "フラッシュ"
+        },
+        {
+          "option": "EEPROM"
+        },
+        {
+          "option": "ROM"
+        },
+        {
+          "option": "RAM",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ブートローダーの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ボードに電力を供給するには"
+        },
+        {
+          "option": "温度を測定するには"
+        },
+        {
+          "option": "インターネットに接続するには"
+        },
+        {
+          "option": "オペレーティング システムまたはプログラムをメモリにロードするには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マイクロコントローラーのどのピンが通常グランド接続に使用されますか?",
+      "options": [
+        {
+          "option": "VCC"
+        },
+        {
+          "option": "リセット"
+        },
+        {
+          "option": "グランド",
+          "is_answer": true
+        },
+        {
+          "option": "GPIO"
+        }
+      ]
+    },
+    {
+      "question": "SoC を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "物理的なサイズの増加"
+        },
+        {
+          "option": "サイズと消費電力の削減",
+          "is_answer": true
+        },
+        {
+          "option": "生産コストの上昇"
+        },
+        {
+          "option": "より多くの外部コンポーネントが必要"
+        }
+      ]
+    },
+    {
+      "question": "組み込みシステムの入力デバイスの例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "ブザー"
+        },
+        {
+          "option": "LED"
+        },
+        {
+          "option": "モーター"
+        },
+        {
+          "option": "押しボタン",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GPIO の「I」は何を表しますか?",
+      "options": [
+        {
+          "option": "内部"
+        },
+        {
+          "option": "インターフェース"
+        },
+        {
+          "option": "入力",
+          "is_answer": true
+        },
+        {
+          "option": "統合された"
+        }
+      ]
+    },
+    {
+      "question": "IoT における近距離無線通信に一般的に使用されるプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "AMラジオ"
+        },
+        {
+          "option": "ブルートゥース",
+          "is_answer": true
+        },
+        {
+          "option": "衛星"
+        },
+        {
+          "option": "光ファイバー"
+        }
+      ]
+    },
+    {
+      "question": "CPU、メモリ、周辺機器間のデータ フローの管理を担当するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "BIOS"
+        },
+        {
+          "option": "スーパーI/O"
+        },
+        {
+          "option": "サウスブリッジ"
+        },
+        {
+          "option": "ノースブリッジ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CPU の L1 キャッシュの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "消費電力を管理するには"
+        },
+        {
+          "option": "RAMとインターフェースするには"
+        },
+        {
+          "option": "頻繁に使用されるデータへの超高速アクセスを提供するため",
+          "is_answer": true
+        },
+        {
+          "option": "オペレーティング システムのカーネルを保存するには"
+        }
+      ]
+    },
+    {
+      "question": "複数の CPU コアで複数のスレッドを同時に実行できるテクノロジはどれですか?",
+      "options": [
+        {
+          "option": "同時マルチスレッド (SMT)",
+          "is_answer": true
+        },
+        {
+          "option": "クイックパス相互接続"
+        },
+        {
+          "option": "ダイレクトメディアインターフェイス"
+        },
+        {
+          "option": "ハイパートランスポート"
+        }
+      ]
+    },
+    {
+      "question": "サーバー ハードウェアの文脈において、ECC RAM は何を表しますか?",
+      "options": [
+        {
+          "option": "電子回路コンポーネントRAM"
+        },
+        {
+          "option": "強化されたコンピューティング能力 RAM"
+        },
+        {
+          "option": "拡張キャッシュ制御RAM"
+        },
+        {
+          "option": "エラー訂正コードRAM",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "高速グラフィックス カードにはどのバス アーキテクチャが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "PCI"
+        },
+        {
+          "option": "AGP"
+        },
+        {
+          "option": "PCIエクスプレス",
+          "is_answer": true
+        },
+        {
+          "option": "ISA"
+        }
+      ]
+    },
+    {
+      "question": "コンピューター起動時の POST プロセスの目的は何ですか?",
+      "options": [
+        {
+          "option": "BIOS ファームウェアをアップデートするには"
+        },
+        {
+          "option": "ネットワーク設定を構成するには"
+        },
+        {
+          "option": "オペレーティング システムをロードするには"
+        },
+        {
+          "option": "ハードウェアコンポーネントの機能をテストするには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "シリアル通信プロトコルを使用し、PATA の後継となるストレージ インターフェイスはどれですか?",
+      "options": [
+        {
+          "option": "SATA",
+          "is_answer": true
+        },
+        {
+          "option": "SCSI"
+        },
+        {
+          "option": "IDE"
+        },
+        {
+          "option": "エイデ"
+        }
+      ]
+    },
+    {
+      "question": "SSD 向けの従来の AHCI と比較した NVMe の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "古いHDDとの互換性"
+        },
+        {
+          "option": "物理的なサイズが大きくなる"
+        },
+        {
+          "option": "レイテンシが低くなり、キューの深さが大きくなります",
+          "is_answer": true
+        },
+        {
+          "option": "消費電力の低減"
+        }
+      ]
+    },
+    {
+      "question": "壁のコンセントからの AC 電力をコンピュータ コンポーネント用の DC 電力に変換するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "変圧器"
+        },
+        {
+          "option": "インバータ"
+        },
+        {
+          "option": "電圧レギュレータモジュール(VRM)"
+        },
+        {
+          "option": "電源ユニット（PSU）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マザーボード上の CMOS バッテリーの機能は何ですか?",
+      "options": [
+        {
+          "option": "BIOS 設定とシステムクロックを維持するには",
+          "is_answer": true
+        },
+        {
+          "option": "起動時に CPU に電力を供給するには"
+        },
+        {
+          "option": "ユーザーファイルを保存するには"
+        },
+        {
+          "option": "ファン速度を調整するには"
+        }
+      ]
+    },
+    {
+      "question": "揮発性であり、データを保持するために一定の電力を必要とするメモリのタイプはどれですか?",
+      "options": [
+        {
+          "option": "フラッシュメモリ"
+        },
+        {
+          "option": "ROM"
+        },
+        {
+          "option": "EEPROM"
+        },
+        {
+          "option": "ドラム",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "古いマザーボード アーキテクチャにおけるノースブリッジの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "CPU を RAM や GPU などの高速コンポーネントに接続する",
+          "is_answer": true
+        },
+        {
+          "option": "電源の制御"
+        },
+        {
+          "option": "ブートローダーの保存"
+        },
+        {
+          "option": "遅い I/O デバイスの管理"
+        }
+      ]
+    },
+    {
+      "question": "ハイエンドのグラフィックス カードに追加の電力を供給するためにどのコネクタが使用されますか?",
+      "options": [
+        {
+          "option": "24ピンATX"
+        },
+        {
+          "option": "モレックス"
+        },
+        {
+          "option": "SATA電源"
+        },
+        {
+          "option": "PCIe 6/8ピン",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "コンピューター システムのヒートシンクの機能は何ですか?",
+      "options": [
+        {
+          "option": "電気ノイズをフィルタリングするには"
+        },
+        {
+          "option": "処理速度を上げるには"
+        },
+        {
+          "option": "CPUなどのコンポーネントからの熱を放散するため",
+          "is_answer": true
+        },
+        {
+          "option": "構造的なサポートを提供するため"
+        }
+      ]
+    },
+    {
+      "question": "外付け SSD などの外付け高速周辺機器の接続にはどのインターフェイスが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "シリアルポート"
+        },
+        {
+          "option": "PS/2"
+        },
+        {
+          "option": "サンダーボルト",
+          "is_answer": true
+        },
+        {
+          "option": "VGA"
+        }
+      ]
+    },
+    {
+      "question": "CPU アーキテクチャにおける「クロック マルチプライヤ」という用語は何を指しますか?",
+      "options": [
+        {
+          "option": "内部CPU速度と外部バス速度の比率",
+          "is_answer": true
+        },
+        {
+          "option": "キャッシュメモリの量"
+        },
+        {
+          "option": "CPUに供給される電圧"
+        },
+        {
+          "option": "CPUのコア数"
+        }
+      ]
+    },
+    {
+      "question": "電気的に消去および再プログラムできる ROM のタイプはどれですか?",
+      "options": [
+        {
+          "option": "EPROM"
+        },
+        {
+          "option": "マスクROM"
+        },
+        {
+          "option": "EEPROM",
+          "is_answer": true
+        },
+        {
+          "option": "プロム"
+        }
+      ]
+    },
+    {
+      "question": "マザーボード上のチップセットの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "RAMに電力を供給するには"
+        },
+        {
+          "option": "CPUと他のコンポーネント間の通信を容易にするため",
+          "is_answer": true
+        },
+        {
+          "option": "ディスプレイ出力を管理するには"
+        },
+        {
+          "option": "オペレーティング システムを保存するには"
+        }
+      ]
+    },
+    {
+      "question": "マザーボードの物理的寸法と取り付け穴を定義する規格はどれですか?",
+      "options": [
+        {
+          "option": "ソケットの種類"
+        },
+        {
+          "option": "フォームファクター",
+          "is_answer": true
+        },
+        {
+          "option": "BIOS規格"
+        },
+        {
+          "option": "ATX仕様"
+        }
+      ]
+    },
+    {
+      "question": "「割り込み要求」(IRQ) ラインの機能は何ですか?",
+      "options": [
+        {
+          "option": "システムクロックを調整するには"
+        },
+        {
+          "option": "RAMとディスク間でデータを転送するには"
+        },
+        {
+          "option": "電源状態を管理するには"
+        },
+        {
+          "option": "ハードウェアが CPU に注意を促す信号を送信できるようにするには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "コンピュータの初期起動プロセスを担当するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "BIOS/UEFI",
+          "is_answer": true
+        },
+        {
+          "option": "ハードドライブ"
+        },
+        {
+          "option": "RAM"
+        },
+        {
+          "option": "オペレーティングシステム"
+        }
+      ]
+    },
+    {
+      "question": "DDR3 RAM と DDR4 RAM の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "電圧とピン構成",
+          "is_answer": true
+        },
+        {
+          "option": "モジュールの色"
+        },
+        {
+          "option": "メーカー"
+        },
+        {
+          "option": "ストレージ容量"
+        }
+      ]
+    },
+    {
+      "question": "コンピューターがハードドライブの一部を仮想メモリとして使用できるようにするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "バッファリング"
+        },
+        {
+          "option": "ページング/スワップ ファイル",
+          "is_answer": true
+        },
+        {
+          "option": "RAID"
+        },
+        {
+          "option": "キャッシング"
+        }
+      ]
+    },
+    {
+      "question": "CPU のどのコンポーネントが算術演算および論理演算の実行を担当しますか?",
+      "options": [
+        {
+          "option": "アル",
+          "is_answer": true
+        },
+        {
+          "option": "登録する"
+        },
+        {
+          "option": "コントロールユニット"
+        },
+        {
+          "option": "キャッシュ"
+        }
+      ]
+    },
+    {
+      "question": "マザーボードのチップセットにおけるノースブリッジの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "I/Oデバイスの管理"
+        },
+        {
+          "option": "CPU、RAM、GPU間の高速通信の管理",
+          "is_answer": true
+        },
+        {
+          "option": "電源の管理"
+        },
+        {
+          "option": "BIOS設定の管理"
+        }
+      ]
+    },
+    {
+      "question": "揮発性で、保存された情報を維持するために電力を必要とするメモリのタイプはどれですか?",
+      "options": [
+        {
+          "option": "ROM"
+        },
+        {
+          "option": "RAM",
+          "is_answer": true
+        },
+        {
+          "option": "EEPROM"
+        },
+        {
+          "option": "プロム"
+        }
+      ]
+    },
+    {
+      "question": "ECC (エラー訂正コード) RAM の目的は何ですか?",
+      "options": [
+        {
+          "option": "データ破損の検出と修復",
+          "is_answer": true
+        },
+        {
+          "option": "ストレージ容量の拡張"
+        },
+        {
+          "option": "クロック速度の向上"
+        },
+        {
+          "option": "消費電力の削減"
+        }
+      ]
+    },
+    {
+      "question": "グラフィックス カードなどの高速周辺機器を接続するために一般的に使用されるバス アーキテクチャはどれですか?",
+      "options": [
+        {
+          "option": "ISA"
+        },
+        {
+          "option": "PCI"
+        },
+        {
+          "option": "AGP"
+        },
+        {
+          "option": "PCIe",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "最新の CPU における「ハイパー スレッディング」という用語は何を指しますか?",
+      "options": [
+        {
+          "option": "物理クロック速度を上げる"
+        },
+        {
+          "option": "熱出力の低減"
+        },
+        {
+          "option": "1 つの物理コアが 2 つの論理コアとして機能できるようにする",
+          "is_answer": true
+        },
+        {
+          "option": "キャッシュサイズを2倍にする"
+        }
+      ]
+    },
+    {
+      "question": "データを永続的に保存するためにフラッシュ メモリを使用するストレージ テクノロジはどれですか?",
+      "options": [
+        {
+          "option": "磁気テープ"
+        },
+        {
+          "option": "SSD",
+          "is_answer": true
+        },
+        {
+          "option": "HDD"
+        },
+        {
+          "option": "フロッピーディスク"
+        }
+      ]
+    },
+    {
+      "question": "起動プロセス中の BIOS/UEFI ファームウェアの機能は何ですか?",
+      "options": [
+        {
+          "option": "オペレーティング システム カーネルのロード"
+        },
+        {
+          "option": "ハードウェアコンポーネントの初期化とテスト",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーアカウントの管理"
+        },
+        {
+          "option": "アプリケーションソフトウェアを実行する"
+        }
+      ]
+    },
+    {
+      "question": "GPU の VRAM の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "テクスチャとフレームバッファの保存",
+          "is_answer": true
+        },
+        {
+          "option": "算術計算の処理"
+        },
+        {
+          "option": "冷却ファンの制御"
+        },
+        {
+          "option": "システムメモリの管理"
+        }
+      ]
+    },
+    {
+      "question": "内蔵ハードドライブとSSDの接続にはどのインターフェースが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "HDMI"
+        },
+        {
+          "option": "VGA"
+        },
+        {
+          "option": "SATA",
+          "is_answer": true
+        },
+        {
+          "option": "USB"
+        }
+      ]
+    },
+    {
+      "question": "マザーボードにおけるサウスブリッジの役割は何ですか?",
+      "options": [
+        {
+          "option": "メモリ速度の制御"
+        },
+        {
+          "option": "BIOS 命令の実行"
+        },
+        {
+          "option": "CPUキャッシュの管理"
+        },
+        {
+          "option": "USB、オーディオ、SATA などの低速周辺機器の処理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "機械式ハードドライブのパフォーマンスに最も大きな影響を与える要因はどれですか?",
+      "options": [
+        {
+          "option": "物理的寸法"
+        },
+        {
+          "option": "インターフェースの種類"
+        },
+        {
+          "option": "回転速度（RPM）",
+          "is_answer": true
+        },
+        {
+          "option": "キャッシュサイズ"
+        }
+      ]
+    },
+    {
+      "question": "マルチチャネル メモリ アーキテクチャを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "より高いストレージ容量"
+        },
+        {
+          "option": "メモリ帯域幅の増加",
+          "is_answer": true
+        },
+        {
+          "option": "消費電力の低減"
+        },
+        {
+          "option": "CPUクロック速度の高速化"
+        }
+      ]
+    },
+    {
+      "question": "壁のコンセントからの AC 電源をコンピュータ コンポーネント用の DC 電源に変換するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "PSU（電源供給ユニット）",
+          "is_answer": true
+        },
+        {
+          "option": "変圧器"
+        },
+        {
+          "option": "UPS"
+        },
+        {
+          "option": "電圧レギュレータ"
+        }
+      ]
+    },
+    {
+      "question": "複数の GPU が連携してグラフィックスをレンダリングできるようにするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "SLI / クロスファイア",
+          "is_answer": true
+        },
+        {
+          "option": "ターボブースト"
+        },
+        {
+          "option": "ハイパースレッディング"
+        },
+        {
+          "option": "仮想化"
+        }
+      ]
+    },
+    {
+      "question": "CPU 上のヒートシンクとファン アセンブリの目的は何ですか?",
+      "options": [
+        {
+          "option": "データ転送速度の向上"
+        },
+        {
+          "option": "処理速度の向上"
+        },
+        {
+          "option": "電気ノイズの低減"
+        },
+        {
+          "option": "熱を放散して過熱を防ぐ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "高解像度のデジタルビデオとオーディオの伝送にはどのタイプのコネクタが使用されますか?",
+      "options": [
+        {
+          "option": "シリアルポート"
+        },
+        {
+          "option": "PS/2"
+        },
+        {
+          "option": "VGA"
+        },
+        {
+          "option": "HDMI",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SRAM と DRAM の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "SRAMはDRAMよりも高速で高価です",
+          "is_answer": true
+        },
+        {
+          "option": "SRAM は定期的なリフレッシュが必要です"
+        },
+        {
+          "option": "DRAMはSRAMより速い"
+        },
+        {
+          "option": "DRAM はストレージにフリップフロップを使用します"
+        }
+      ]
+    },
+    {
+      "question": "すべてのコンピュータ部品の物理的な接続を担当するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "電源"
+        },
+        {
+          "option": "マザーボード",
+          "is_answer": true
+        },
+        {
+          "option": "シャーシ"
+        },
+        {
+          "option": "CPU"
+        }
+      ]
+    },
+    {
+      "question": "コンピュータシステムにおける「時計」の役割は何ですか?",
+      "options": [
+        {
+          "option": "CPUコンポーネントの動作を同期させる",
+          "is_answer": true
+        },
+        {
+          "option": "冷却ファンの速度を制御する"
+        },
+        {
+          "option": "ネットワーク接続の管理"
+        },
+        {
+          "option": "時刻を計測する"
+        }
+      ]
+    },
+    {
+      "question": "キーボードやマウスなどの外部デバイスの接続にはどの規格が使用されますか?",
+      "options": [
+        {
+          "option": "SATA"
+        },
+        {
+          "option": "PCIe"
+        },
+        {
+          "option": "USB",
+          "is_answer": true
+        },
+        {
+          "option": "IDE"
+        }
+      ]
+    },
+    {
+      "question": "古いコンピュータ アーキテクチャにおけるノースブリッジの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "CPU を RAM および AGP/PCIe に接続する",
+          "is_answer": true
+        },
+        {
+          "option": "キーボードとマウスの接続"
+        },
+        {
+          "option": "電源の制御"
+        },
+        {
+          "option": "BIOS の管理"
+        }
+      ]
+    },
+    {
+      "question": "不揮発性で通常 BIOS を保存するメモリのタイプはどれですか?",
+      "options": [
+        {
+          "option": "RAM"
+        },
+        {
+          "option": "登録する"
+        },
+        {
+          "option": "ROM",
+          "is_answer": true
+        },
+        {
+          "option": "キャッシュ"
+        }
+      ]
+    },
+    {
+      "question": "CPU 内の仮想アドレスから物理アドレスへの変換を担当するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "MMU (メモリ管理ユニット)",
+          "is_answer": true
+        },
+        {
+          "option": "ALU (算術論理演算装置)"
+        },
+        {
+          "option": "CU（コントロールユニット）"
+        },
+        {
+          "option": "FPU (浮動小数点ユニット)"
+        }
+      ]
+    },
+    {
+      "question": "データの各ビットを保存するためにコンデンサを使用し、定期的なリフレッシュを必要とするタイプの RAM はどれですか?",
+      "options": [
+        {
+          "option": "フラッシュメモリ"
+        },
+        {
+          "option": "EEPROM"
+        },
+        {
+          "option": "SRAM"
+        },
+        {
+          "option": "ドラム",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "プロセッサーの L1 キャッシュの目的は何ですか?",
+      "options": [
+        {
+          "option": "ハードドライブの二次ストレージとして機能するには"
+        },
+        {
+          "option": "CPUの冷却システムを管理するには"
+        },
+        {
+          "option": "頻繁に使用される命令やデータに最速でアクセスできるようにするため",
+          "is_answer": true
+        },
+        {
+          "option": "オペレーティング システムのカーネルを保存するには"
+        }
+      ]
+    },
+    {
+      "question": "グラフィックス カードなどの高速周辺機器接続にはどのバス アーキテクチャが使用されますか?",
+      "options": [
+        {
+          "option": "PCI"
+        },
+        {
+          "option": "ISA"
+        },
+        {
+          "option": "PCIe (ペリフェラルコンポーネントインターコネクトエクスプレス)",
+          "is_answer": true
+        },
+        {
+          "option": "AGP"
+        }
+      ]
+    },
+    {
+      "question": "Intel プロセッサにおける「ハイパー スレッディング」という用語は何を指しますか?",
+      "options": [
+        {
+          "option": "CPUの消費電力を抑える"
+        },
+        {
+          "option": "プロセッサに物理コアを追加する"
+        },
+        {
+          "option": "同時マルチスレッド処理による CPU 効率の向上",
+          "is_answer": true
+        },
+        {
+          "option": "CPUのクロック速度を上げる"
+        }
+      ]
+    },
+    {
+      "question": "少なくとも 3 台のドライブを必要とするパリティ付きストライピングを提供する RAID レベルはどれですか?",
+      "options": [
+        {
+          "option": "RAID 0"
+        },
+        {
+          "option": "RAID 10"
+        },
+        {
+          "option": "RAID 5",
+          "is_answer": true
+        },
+        {
+          "option": "RAID 1"
+        }
+      ]
+    },
+    {
+      "question": "マザーボードにおけるサウスブリッジの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "CPUのメモリコントローラーの管理"
+        },
+        {
+          "option": "USB、オーディオ、SATA などの低速周辺機器の処理",
+          "is_answer": true
+        },
+        {
+          "option": "CPUの電圧を調整する"
+        },
+        {
+          "option": "グラフィックス用の PCIe レーンの制御"
+        }
+      ]
+    },
+    {
+      "question": "CPU が実行ステージをオーバーラップさせて複数の命令を同時に実行できるようにするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "オーバークロック"
+        },
+        {
+          "option": "仮想化"
+        },
+        {
+          "option": "パイプライン化",
+          "is_answer": true
+        },
+        {
+          "option": "マルチプロセッシング"
+        }
+      ]
+    },
+    {
+      "question": "ECC (エラー訂正コード) RAM を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "起動時間の短縮が可能"
+        },
+        {
+          "option": "データ破損の検出と修復",
+          "is_answer": true
+        },
+        {
+          "option": "システムの消費電力の削減"
+        },
+        {
+          "option": "RAMのクロック速度を上げる"
+        }
+      ]
+    },
+    {
+      "question": "ハードドライブ内のどのコンポーネントがデータの読み取りと書き込みを担当しますか?",
+      "options": [
+        {
+          "option": "スピンドル"
+        },
+        {
+          "option": "大皿"
+        },
+        {
+          "option": "読み取り/書き込みヘッド",
+          "is_answer": true
+        },
+        {
+          "option": "アクチュエーターアーム"
+        }
+      ]
+    },
+    {
+      "question": "BIOS/UEFI ファームウェアの目的は何ですか?",
+      "options": [
+        {
+          "option": "ハードドライブ上のファイルシステムを管理するには"
+        },
+        {
+          "option": "ハードウェアを初期化してオペレーティング システムを起動するには",
+          "is_answer": true
+        },
+        {
+          "option": "OS でバックグラウンド アプリケーションを実行するには"
+        },
+        {
+          "option": "ユーザーにグラフィカル ユーザー インターフェイスを提供するため"
+        }
+      ]
+    },
+    {
+      "question": "電流を流すと発光する有機化合物を使用したディスプレイ技術はどれですか?",
+      "options": [
+        {
+          "option": "OLED",
+          "is_answer": true
+        },
+        {
+          "option": "液晶"
+        },
+        {
+          "option": "LED"
+        },
+        {
+          "option": "ブラウン管"
+        }
+      ]
+    },
+    {
+      "question": "CPU の「TDP」(熱設計電力) 定格は何を示していますか?",
+      "options": [
+        {
+          "option": "CPUが消費できる最大電力"
+        },
+        {
+          "option": "CPUがデータを処理する速度"
+        },
+        {
+          "option": "冷却システムが放散しなければならない熱の最大量",
+          "is_answer": true
+        },
+        {
+          "option": "CPUの動作に必要な電圧"
+        }
+      ]
+    },
+    {
+      "question": "高速ソリッド ステート ドライブ (SSD) の接続にはどのインターフェイスが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "パタ"
+        },
+        {
+          "option": "NVMe",
+          "is_answer": true
+        },
+        {
+          "option": "IDE"
+        },
+        {
+          "option": "SATA"
+        }
+      ]
+    }
+  ]
+}

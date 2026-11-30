@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "SLAM の「ループ クロージャ」プロセスの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "点群データを圧縮するには"
+        },
+        {
+          "option": "カメラのフレームレートを上げるには"
+        },
+        {
+          "option": "IMU センサーを校正するには"
+        },
+        {
+          "option": "以前訪れた場所を認識して蓄積されたドリフトを修正する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Visual SLAM でキーポイントを特定するために一般的に使用される特徴抽出アルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "HTML5"
+        },
+        {
+          "option": "MPEG-4"
+        },
+        {
+          "option": "ORB (方向性 FAST および回転 BRIEF)",
+          "is_answer": true
+        },
+        {
+          "option": "JPEG"
+        }
+      ]
+    },
+    {
+      "question": "SLAM のコンテキストにおける「点群」とは何ですか?",
+      "options": [
+        {
+          "option": "気象条件の一種"
+        },
+        {
+          "option": "無線通信の方式の一つ"
+        },
+        {
+          "option": "クラウドベースのストレージサービス"
+        },
+        {
+          "option": "環境の 3D 構造を表す空間内のデータ ポイントのセット",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM システムの「フロントエンド」は主に何を処理しますか?",
+      "options": [
+        {
+          "option": "グローバルマップの最適化"
+        },
+        {
+          "option": "ループ終了検出"
+        },
+        {
+          "option": "センサーデータの処理と特徴追跡",
+          "is_answer": true
+        },
+        {
+          "option": "ナビゲーションのための経路計画"
+        }
+      ]
+    },
+    {
+      "question": "「ビジュアルオドメトリ」の主な課題は何ですか?",
+      "options": [
+        {
+          "option": "バッテリー使用量が多い"
+        },
+        {
+          "option": "カラーサポートの欠如"
+        },
+        {
+          "option": "インターネット接続が遅い"
+        },
+        {
+          "option": "時間の経過とともに蓄積された誤差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "VIO (Visual-Inertial Odometry) で方位データを提供するために不可欠なセンサーはどれですか?",
+      "options": [
+        {
+          "option": "マイク"
+        },
+        {
+          "option": "温度計"
+        },
+        {
+          "option": "バロメーター"
+        },
+        {
+          "option": "ジャイロスコープ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM の「バンドル調整」の目的は何ですか?",
+      "options": [
+        {
+          "option": "古い地図データを削除するには"
+        },
+        {
+          "option": "画像の明るさを高めるには"
+        },
+        {
+          "option": "3D 構造とカメラのポーズを同時に調整するには",
+          "is_answer": true
+        },
+        {
+          "option": "Wi-Fi ネットワークに接続するには"
+        }
+      ]
+    },
+    {
+      "question": "SLAM の「キーフレーム」とは何ですか?",
+      "options": [
+        {
+          "option": "ビデオの最初のフレーム"
+        },
+        {
+          "option": "データの破損したフレーム"
+        },
+        {
+          "option": "マップ内の特定の場所を表すために使用される選択されたフレーム",
+          "is_answer": true
+        },
+        {
+          "option": "何も機能を含まないフレーム"
+        }
+      ]
+    },
+    {
+      "question": "SLAM では、「バックエンド」の最適化には通常何が含まれますか?",
+      "options": [
+        {
+          "option": "エラーを最小限に抑えるためのグラフベースの最適化",
+          "is_answer": true
+        },
+        {
+          "option": "生のセンサーデータの前処理"
+        },
+        {
+          "option": "カメラから画像を取り込む"
+        },
+        {
+          "option": "ユーザーに地図を表示する"
+        }
+      ]
+    },
+    {
+      "question": "SLAM で IMU を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "カメラの必要性を置き換えます"
+        },
+        {
+          "option": "ストレージ容量が増加します"
+        },
+        {
+          "option": "視覚的な追跡が失敗した場合でも、高周波のモーション データを提供します。",
+          "is_answer": true
+        },
+        {
+          "option": "カメラを防水にします"
+        }
+      ]
+    },
+    {
+      "question": "Visual SLAM の「特徴マッチング」とは何ですか?",
+      "options": [
+        {
+          "option": "カメラのフォーカスを調整する"
+        },
+        {
+          "option": "重複した画像を削除する"
+        },
+        {
+          "option": "地図の色の変更"
+        },
+        {
+          "option": "異なるフレーム内の特徴間の対応関係を見つける",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM でよくある問題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "ワイヤレス接続"
+        },
+        {
+          "option": "高速処理"
+        },
+        {
+          "option": "高解像度"
+        },
+        {
+          "option": "ドリフト",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM システムにおける加速度センサーの役割は何ですか?",
+      "options": [
+        {
+          "option": "湿度を測定するには"
+        },
+        {
+          "option": "温度を測定するには"
+        },
+        {
+          "option": "直線加速度を測定するには",
+          "is_answer": true
+        },
+        {
+          "option": "光の強さを測定するには"
+        }
+      ]
+    },
+    {
+      "question": "SLAM の文脈における「ポーズ」とは何ですか?",
+      "options": [
+        {
+          "option": "オブジェクトの色"
+        },
+        {
+          "option": "画像ファイルのサイズ"
+        },
+        {
+          "option": "プロセッサの速度"
+        },
+        {
+          "option": "3D空間におけるセンサーの位置と向き",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM における「密マッピング」とは何を指しますか?",
+      "options": [
+        {
+          "option": "環境全体の詳細な 3D 再構成の作成",
+          "is_answer": true
+        },
+        {
+          "option": "数点のみをマッピングする"
+        },
+        {
+          "option": "天井のみのマッピング"
+        },
+        {
+          "option": "フロアのみのマッピング"
+        }
+      ]
+    },
+    {
+      "question": "SLAM アルゴリズムの主な出力は何ですか?",
+      "options": [
+        {
+          "option": "ハードウェア仕様の一覧"
+        },
+        {
+          "option": "環境の地図とセンサーの軌跡",
+          "is_answer": true
+        },
+        {
+          "option": "圧縮されたビデオ ファイル"
+        },
+        {
+          "option": "ソフトウェアエラーのリスト"
+        }
+      ]
+    },
+    {
+      "question": "「ビジュアル慣性オドメトリ」(VIO) とは何ですか?",
+      "options": [
+        {
+          "option": "カメラのレンズの一種"
+        },
+        {
+          "option": "インターネット速度を上げる方法"
+        },
+        {
+          "option": "カメラのセンサーを掃除する方法"
+        },
+        {
+          "option": "視覚データと慣性測定の融合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "長期的な SLAM にとって「ループ クロージャ」が重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "地図を見やすくするには"
+        },
+        {
+          "option": "フレームレートを上げるには"
+        },
+        {
+          "option": "地図が無限に移動しないようにするには",
+          "is_answer": true
+        },
+        {
+          "option": "バッテリー寿命を節約するには"
+        }
+      ]
+    },
+    {
+      "question": "SLAM システムの一般的な入力は次のうちどれですか?",
+      "options": [
+        {
+          "option": "プリンターのステータス"
+        },
+        {
+          "option": "マウスのクリック"
+        },
+        {
+          "option": "キーボード入力"
+        },
+        {
+          "option": "カメラ画像",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "1994 年に「現実と仮想の連続体」を提案したのは誰ですか?",
+      "options": [
+        {
+          "option": "ポール・ミルグラム",
+          "is_answer": true
+        },
+        {
+          "option": "スティーブ・ジョブズ"
+        },
+        {
+          "option": "マーク・ザッカーバーグ"
+        },
+        {
+          "option": "アイヴァン・サザーランド"
+        }
+      ]
+    },
+    {
+      "question": "完全に没入型のデジタル環境を提供するテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "仮想現実",
+          "is_answer": true
+        },
+        {
+          "option": "複合現実"
+        },
+        {
+          "option": "拡張現実"
+        },
+        {
+          "option": "拡張現実"
+        }
+      ]
+    },
+    {
+      "question": "拡張現実 (AR) の主な特徴は何ですか?",
+      "options": [
+        {
+          "option": "現実世界へのデジタルオーバーレイ",
+          "is_answer": true
+        },
+        {
+          "option": "ホログラフィック投影のみ"
+        },
+        {
+          "option": "デジタルオブジェクトとの物理的な相互作用"
+        },
+        {
+          "option": "現実から完全に隔離される"
+        }
+      ]
+    },
+    {
+      "question": "Mixed Reality (MR) における重要なインタラクション機能は何ですか?",
+      "options": [
+        {
+          "option": "デジタルオブジェクトだけが存在する"
+        },
+        {
+          "option": "それは厳密に 2D 体験です"
+        },
+        {
+          "option": "ユーザーは現実世界に対して完全に盲目です"
+        },
+        {
+          "option": "デジタルオブジェクトと物理オブジェクトはリアルタイムで相互作用します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "バーチャル リアリティ ヘッドセットの典型的な例はどのデバイスですか?",
+      "options": [
+        {
+          "option": "グーグルグラス"
+        },
+        {
+          "option": "マジックリープ"
+        },
+        {
+          "option": "メタクエスト",
+          "is_answer": true
+        },
+        {
+          "option": "マイクロソフト ホロレンズ"
+        }
+      ]
+    },
+    {
+      "question": "拡張現実は現実と仮想の連続体のどこに位置しますか?",
+      "options": [
+        {
+          "option": "まさに真ん中"
+        },
+        {
+          "option": "より現実の環境に近い",
+          "is_answer": true
+        },
+        {
+          "option": "仮想環境に近づく"
+        },
+        {
+          "option": "連続体の外側"
+        }
+      ]
+    },
+    {
+      "question": "ユーザーが物理世界を遮断するヘッドセットを装着する必要があるのはどのテクノロジーですか?",
+      "options": [
+        {
+          "option": "拡張現実"
+        },
+        {
+          "option": "ウェブの閲覧"
+        },
+        {
+          "option": "仮想現実",
+          "is_answer": true
+        },
+        {
+          "option": "複合現実"
+        }
+      ]
+    },
+    {
+      "question": "ARとMRの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "違いはありません"
+        },
+        {
+          "option": "ARはMRより高価です"
+        },
+        {
+          "option": "ARは常に3Dですが、MRは2Dです"
+        },
+        {
+          "option": "MR により、デジタルオブジェクトと物理オブジェクト間のインタラクションが可能になります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "拡張現実の一般的な使用例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "本格的なフライトシミュレーション"
+        },
+        {
+          "option": "VRでの遠隔手術"
+        },
+        {
+          "option": "家具配置アプリ",
+          "is_answer": true
+        },
+        {
+          "option": "完全に仮想的なゲーム"
+        }
+      ]
+    },
+    {
+      "question": "VR における「没入」という用語は何を指しますか?",
+      "options": [
+        {
+          "option": "画面の明るさ"
+        },
+        {
+          "option": "インターネット接続の速度"
+        },
+        {
+          "option": "仮想世界に物理的に存在しているかのような感覚",
+          "is_answer": true
+        },
+        {
+          "option": "ヘッドセットの重量"
+        }
+      ]
+    },
+    {
+      "question": "安全な環境で外科医を訓練するためによく使用されるテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "仮想現実",
+          "is_answer": true
+        },
+        {
+          "option": "拡張現実"
+        },
+        {
+          "option": "標準ビデオ"
+        },
+        {
+          "option": "静止画像"
+        }
+      ]
+    },
+    {
+      "question": "Mixed Reality における「ホログラム」とは何ですか?",
+      "options": [
+        {
+          "option": "VRヘッドセットの一種"
+        },
+        {
+          "option": "物理空間に存在しているように見える 3D デジタル オブジェクト",
+          "is_answer": true
+        },
+        {
+          "option": "物理的なロボット"
+        },
+        {
+          "option": "壁に貼られた 2D 写真"
+        }
+      ]
+    },
+    {
+      "question": "VR システムの重要なコンポーネントは次のうちどれですか?",
+      "options": [
+        {
+          "option": "ヘッドマウントディスプレイ",
+          "is_answer": true
+        },
+        {
+          "option": "紙の地図"
+        },
+        {
+          "option": "プロジェクタースクリーン"
+        },
+        {
+          "option": "物理キーボード"
+        }
+      ]
+    },
+    {
+      "question": "現実と仮想の連続体の主な目標は何ですか?",
+      "options": [
+        {
+          "option": "さまざまなレベルのデジタル統合を分類するには",
+          "is_answer": true
+        },
+        {
+          "option": "VRヘッドセットをもっと売るために"
+        },
+        {
+          "option": "インターネット速度を定義するには"
+        },
+        {
+          "option": "画面解像度を測定するには"
+        }
+      ]
+    },
+    {
+      "question": "デジタル コンテンツをオーバーレイしながら、ユーザーが現実世界を見ることを可能にするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "仮想現実"
+        },
+        {
+          "option": "完全な没入"
+        },
+        {
+          "option": "拡張現実",
+          "is_answer": true
+        },
+        {
+          "option": "クローズドループVR"
+        }
+      ]
+    },
+    {
+      "question": "VR 導入における共通の課題は何ですか?",
+      "options": [
+        {
+          "option": "電力不足"
+        },
+        {
+          "option": "日光が多すぎる"
+        },
+        {
+          "option": "乗り物酔い",
+          "is_answer": true
+        },
+        {
+          "option": "ソフトウェアの重量"
+        }
+      ]
+    },
+    {
+      "question": "AR アプリケーションの例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "オキュラスホーム"
+        },
+        {
+          "option": "SteamVR"
+        },
+        {
+          "option": "仮想デスクトップ"
+        },
+        {
+          "option": "ポケモンGO",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「拡張現実」(XR) には何が含まれますか?",
+      "options": [
+        {
+          "option": "VRのみ"
+        },
+        {
+          "option": "AR、VR、MR",
+          "is_answer": true
+        },
+        {
+          "option": "ARのみ"
+        },
+        {
+          "option": "2D ゲームのみ"
+        }
+      ]
+    },
+    {
+      "question": "VR/AR で頭の動きを追跡するために一般的に使用されるセンサーはどれですか?",
+      "options": [
+        {
+          "option": "ジャイロスコープ",
+          "is_answer": true
+        },
+        {
+          "option": "スピーカー"
+        },
+        {
+          "option": "マイク"
+        },
+        {
+          "option": "タッチパッド"
+        }
+      ]
+    },
+    {
+      "question": "連続体の文脈において、一番右端にあるものは何でしょうか?",
+      "options": [
+        {
+          "option": "拡張現実"
+        },
+        {
+          "option": "仮想現実",
+          "is_answer": true
+        },
+        {
+          "option": "実環境"
+        },
+        {
+          "option": "複合現実"
+        }
+      ]
+    },
+    {
+      "question": "AR で使用される基準マーカーの主な例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "加速度計データ"
+        },
+        {
+          "option": "GPS座標"
+        },
+        {
+          "option": "環境光センサー"
+        },
+        {
+          "option": "アルコマーカー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マーカーベースの AR に対するマーカーレス AR の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "レンダリング速度の高速化"
+        },
+        {
+          "option": "より高い追跡精度"
+        },
+        {
+          "option": "物理的なターゲットは必要ありません",
+          "is_answer": true
+        },
+        {
+          "option": "バッテリー消費量の削減"
+        }
+      ]
+    },
+    {
+      "question": "マーカーレス AR の表面検出にはどの技術が一般的に使用されますか?",
+      "options": [
+        {
+          "option": "バーコード認識"
+        },
+        {
+          "option": "QRコードのスキャン"
+        },
+        {
+          "option": "SLAM (同時ローカリゼーションとマッピング)",
+          "is_answer": true
+        },
+        {
+          "option": "画像ターゲット追跡"
+        }
+      ]
+    },
+    {
+      "question": "マーカーベース AR の一般的な制限は何ですか?",
+      "options": [
+        {
+          "option": "暗い環境でのみ動作します"
+        },
+        {
+          "option": "3D オブジェクトを追跡できません"
+        },
+        {
+          "option": "高速インターネットが必要です"
+        },
+        {
+          "option": "事前に印刷された画像またはパターンが必要です",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マーカーレス AR が空間内のデバイスの動きを追跡するために最も重要なセンサーはどれですか?",
+      "options": [
+        {
+          "option": "温度センサー"
+        },
+        {
+          "option": "IMU (慣性計測ユニット)",
+          "is_answer": true
+        },
+        {
+          "option": "バロメーター"
+        },
+        {
+          "option": "マイク"
+        }
+      ]
+    },
+    {
+      "question": "マーカーベース AR における QR コードの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "バッテリー寿命の向上"
+        },
+        {
+          "option": "追跡アンカーとして機能する",
+          "is_answer": true
+        },
+        {
+          "option": "3Dモデルの圧縮"
+        },
+        {
+          "option": "画面の明るさを上げる"
+        }
+      ]
+    },
+    {
+      "question": "マーカーレス AR にとって最も困難な環境はどれですか?",
+      "options": [
+        {
+          "option": "木々のある公園"
+        },
+        {
+          "option": "特徴のない、真っ白な壁",
+          "is_answer": true
+        },
+        {
+          "option": "家具のあるオフィス"
+        },
+        {
+          "option": "たくさんの物がある部屋"
+        }
+      ]
+    },
+    {
+      "question": "AR の文脈における「フィデューシャル」とは何を指しますか?",
+      "options": [
+        {
+          "option": "クラウドサーバー"
+        },
+        {
+          "option": "カメラのレンズの一種"
+        },
+        {
+          "option": "ソフトウェアのアップデート"
+        },
+        {
+          "option": "基準点またはオブジェクト",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マーカーレス AR 開発で人気のあるフレームワークは次のうちどれですか?",
+      "options": [
+        {
+          "option": "HTML5"
+        },
+        {
+          "option": "CSS3"
+        },
+        {
+          "option": "ARKit",
+          "is_answer": true
+        },
+        {
+          "option": "SQL"
+        }
+      ]
+    },
+    {
+      "question": "マーカーベースの AR で画像ターゲットを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "無限の追跡範囲"
+        },
+        {
+          "option": "高い安定性と認識の容易さ",
+          "is_answer": true
+        },
+        {
+          "option": "カメラは必要ありません"
+        },
+        {
+          "option": "光がなくても動作します"
+        }
+      ]
+    },
+    {
+      "question": "マーカーレス AR は照明の変化をどのように処理しますか?",
+      "options": [
+        {
+          "option": "すぐに動作しなくなります"
+        },
+        {
+          "option": "物理的なマーカーが必要です"
+        },
+        {
+          "option": "完全な暗闇でのみ機能します"
+        },
+        {
+          "option": "環境光推定を利用します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マーカーベース AR の要件は次のうちどれですか?",
+      "options": [
+        {
+          "option": "物理コントローラー"
+        },
+        {
+          "option": "VRヘッドセット"
+        },
+        {
+          "option": "高速5G接続"
+        },
+        {
+          "option": "マーカーを捉えるカメラ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マーカーレス AR における特徴点の役割は何ですか?",
+      "options": [
+        {
+          "option": "バックグラウンドミュージックを再生するには"
+        },
+        {
+          "option": "画面の解像度を上げるには"
+        },
+        {
+          "option": "デバイスを充電するには"
+        },
+        {
+          "option": "環境ジオメトリをマッピングするには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "屋内ナビゲーションに適した AR タイプはどれですか?",
+      "options": [
+        {
+          "option": "マーカーレスAR",
+          "is_answer": true
+        },
+        {
+          "option": "静止画AR"
+        },
+        {
+          "option": "音声のみのAR"
+        },
+        {
+          "option": "マーカーベースのAR"
+        }
+      ]
+    },
+    {
+      "question": "マーカーレス AR の「自然地物」とは何ですか?",
+      "options": [
+        {
+          "option": "シーン内の独特のテクスチャまたはエッジ",
+          "is_answer": true
+        },
+        {
+          "option": "特定のカラーマーカー"
+        },
+        {
+          "option": "物理的なプラスチックタグ"
+        },
+        {
+          "option": "印刷されたQRコード"
+        }
+      ]
+    },
+    {
+      "question": "マーカーとマーカーレス AR の両方に不可欠なデバイス コンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "心拍数モニター"
+        },
+        {
+          "option": "カメラ",
+          "is_answer": true
+        },
+        {
+          "option": "温度センサー"
+        },
+        {
+          "option": "プロジェクター"
+        }
+      ]
+    },
+    {
+      "question": "ArUco と QR コードの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "ArUco は姿勢推定用に最適化されています",
+          "is_answer": true
+        },
+        {
+          "option": "QRコードは3Dです"
+        },
+        {
+          "option": "QRコードのほうが速い"
+        },
+        {
+          "option": "ArUco はテキスト専用です"
+        }
+      ]
+    },
+    {
+      "question": "マーカーレス AR がより没入型であると考えられるのはなぜですか?",
+      "options": [
+        {
+          "option": "現実世界とシームレスに統合します",
+          "is_answer": true
+        },
+        {
+          "option": "より高い解像度を使用します"
+        },
+        {
+          "option": "必要な処理能力が少なくなります"
+        },
+        {
+          "option": "画面がなくても動作します"
+        }
+      ]
+    },
+    {
+      "question": "マーカーレス AR における「オクルージョン」の目的は何ですか?",
+      "options": [
+        {
+          "option": "オブジェクトを明るくするには"
+        },
+        {
+          "option": "インターネットを高速化するには"
+        },
+        {
+          "option": "ユーザーの音声を検出するには"
+        },
+        {
+          "option": "仮想オブジェクトを実際のオブジェクトの後ろに隠すには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マーカーベース AR の一般的な使用例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "屋内マッピング"
+        },
+        {
+          "option": "天気予報"
+        },
+        {
+          "option": "リアルタイムナビゲーション"
+        },
+        {
+          "option": "製品パッケージのインタラクション",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR トラッキングの文脈における 6DoF は何を表しますか?",
+      "options": [
+        {
+          "option": "フレームの 6 つのデータポイント"
+        },
+        {
+          "option": "6 つの自由度",
+          "is_answer": true
+        },
+        {
+          "option": "6 つの忠実度"
+        },
+        {
+          "option": "焦点の 6 つの側面"
+        }
+      ]
+    },
+    {
+      "question": "モバイル AR での SLAM ベースのトラッキングに主に使用されるセンサーはどれですか?",
+      "options": [
+        {
+          "option": "バロメーター"
+        },
+        {
+          "option": "温度計"
+        },
+        {
+          "option": "湿度計"
+        },
+        {
+          "option": "カメラ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR における空間アンカリングの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "デジタルオーバーレイの色を変更するには"
+        },
+        {
+          "option": "デバイスのバッテリー寿命を延ばすには"
+        },
+        {
+          "option": "To keep virtual objects fixed at a specific real-world location",
+          "is_answer": true
+        },
+        {
+          "option": "アプリケーションのフレームレートを上げるには"
+        }
+      ]
+    },
+    {
+      "question": "SLAM は AR テクノロジーの何を表しますか?",
+      "options": [
+        {
+          "option": "空間的な位置と動き"
+        },
+        {
+          "option": "レンズと動きの同期"
+        },
+        {
+          "option": "ローカリゼーションとマッピングの同時実行",
+          "is_answer": true
+        },
+        {
+          "option": "系統的な光とエリアのマッピング"
+        }
+      ]
+    },
+    {
+      "question": "Which component helps in tracking the orientation of the device in 3D space?",
+      "options": [
+        {
+          "option": "IMU (慣性計測ユニット)",
+          "is_answer": true
+        },
+        {
+          "option": "マイク"
+        },
+        {
+          "option": "懐中電灯"
+        },
+        {
+          "option": "スピーカー"
+        }
+      ]
+    },
+    {
+      "question": "What is the main challenge in achieving millimeter-precision in AR?",
+      "options": [
+        {
+          "option": "オーディオ品質"
+        },
+        {
+          "option": "センサーのノイズとドリフト",
+          "is_answer": true
+        },
+        {
+          "option": "画面の明るさ"
+        },
+        {
+          "option": "インターネット速度が遅い"
+        }
+      ]
+    },
+    {
+      "question": "Which process involves identifying feature points in the environment?",
+      "options": [
+        {
+          "option": "オーディオレンダリング"
+        },
+        {
+          "option": "データ圧縮"
+        },
+        {
+          "option": "特徴抽出",
+          "is_answer": true
+        },
+        {
+          "option": "ネットワーク遅延"
+        }
+      ]
+    },
+    {
+      "question": "What is 'Drift' in the context of AR tracking?",
+      "options": [
+        {
+          "option": "The speed of the camera movement"
+        },
+        {
+          "option": "The brightness of the virtual object"
+        },
+        {
+          "option": "Accumulated error in position over time",
+          "is_answer": true
+        },
+        {
+          "option": "装置の音"
+        }
+      ]
+    },
+    {
+      "question": "Which technology allows AR to understand the geometry of the real world?",
+      "options": [
+        {
+          "option": "NFC"
+        },
+        {
+          "option": "ブルートゥース"
+        },
+        {
+          "option": "Wi-Fi"
+        },
+        {
+          "option": "深度センシング",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "What is the role of the 'Pose' in AR?",
+      "options": [
+        {
+          "option": "カメラの位置と向きを定義する",
+          "is_answer": true
+        },
+        {
+          "option": "The battery level of the device"
+        },
+        {
+          "option": "The color of the virtual object"
+        },
+        {
+          "option": "画面のサイズ"
+        }
+      ]
+    },
+    {
+      "question": "空間マッピングの一般的な方法は次のうちどれですか?",
+      "options": [
+        {
+          "option": "ピクセルフィルタリング"
+        },
+        {
+          "option": "点群の生成",
+          "is_answer": true
+        },
+        {
+          "option": "オーディオサンプリング"
+        },
+        {
+          "option": "ネットワークパケットスイッチング"
+        }
+      ]
+    },
+    {
+      "question": "6DoF トラッキングによりユーザーは何ができるようになりますか?",
+      "options": [
+        {
+          "option": "ズームインとズームアウトのみ"
+        },
+        {
+          "option": "デバイスを回転させるだけです"
+        },
+        {
+          "option": "背景色を変更する"
+        },
+        {
+          "option": "ARオブジェクトは固定されたまま、3D空間内を自由に移動できます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "コンピュータビジョンにおける「特徴点」とは何ですか?",
+      "options": [
+        {
+          "option": "完全に黒いピクセル"
+        },
+        {
+          "option": "音の周波数"
+        },
+        {
+          "option": "追跡に使用される画像内の明確な点",
+          "is_answer": true
+        },
+        {
+          "option": "デバイス上のボタン"
+        }
+      ]
+    },
+    {
+      "question": "空間アンカーを維持するために不可欠なものは次のうちどれですか?",
+      "options": [
+        {
+          "option": "Bluetooth接続"
+        },
+        {
+          "option": "画面解像度"
+        },
+        {
+          "option": "永続的な追跡",
+          "is_answer": true
+        },
+        {
+          "option": "高速インターネット"
+        }
+      ]
+    },
+    {
+      "question": "AR における IMU の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "画像を表示する"
+        },
+        {
+          "option": "加速度と角速度の測定",
+          "is_answer": true
+        },
+        {
+          "option": "Wi-Fiに接続する"
+        },
+        {
+          "option": "音声の録音"
+        }
+      ]
+    },
+    {
+      "question": "AR における「オクルージョン」とは何ですか?",
+      "options": [
+        {
+          "option": "ARアプリのサイズ"
+        },
+        {
+          "option": "現実世界のオブジェクトによって隠された仮想オブジェクト",
+          "is_answer": true
+        },
+        {
+          "option": "画面の明るさ"
+        },
+        {
+          "option": "プロセッサの速度"
+        }
+      ]
+    },
+    {
+      "question": "AR ではどの座標系が通常使用されますか?",
+      "options": [
+        {
+          "option": "球面座標系"
+        },
+        {
+          "option": "二値座標系"
+        },
+        {
+          "option": "極座標系"
+        },
+        {
+          "option": "デカルト座標系",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARにおける「リローカライゼーション」の目的は何ですか?",
+      "options": [
+        {
+          "option": "アプリのバージョンを更新する"
+        },
+        {
+          "option": "音量を調整する"
+        },
+        {
+          "option": "ユーザープロファイルの変更"
+        },
+        {
+          "option": "追跡が失われた後のデバイスの位置の回復",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "表面までの距離の検出に役立つセンサーはどれですか?",
+      "options": [
+        {
+          "option": "光センサー"
+        },
+        {
+          "option": "近接センサー"
+        },
+        {
+          "option": "磁気センサー"
+        },
+        {
+          "option": "深度センサー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3DoF と比べた 6DoF の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "回転だけでなく 3D 空間での移動も可能",
+          "is_answer": true
+        },
+        {
+          "option": "必要なバッテリーが少なくなります"
+        },
+        {
+          "option": "より安価に導入できる"
+        },
+        {
+          "option": "カメラなしでも動作します"
+        }
+      ]
+    },
+    {
+      "question": "透明な導波管を使用してデジタル画像を現実世界に重ね合わせるテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "仮想現実"
+        },
+        {
+          "option": "光学シースルー",
+          "is_answer": true
+        },
+        {
+          "option": "ホログラフィックプロジェクション"
+        },
+        {
+          "option": "ビデオパススルー"
+        }
+      ]
+    },
+    {
+      "question": "ビデオ パススルー ヘッドセットの代表的な例はどのデバイスですか?",
+      "options": [
+        {
+          "option": "マジック リープ 2"
+        },
+        {
+          "option": "アップルビジョンプロ",
+          "is_answer": true
+        },
+        {
+          "option": "Vuzix ブレード"
+        },
+        {
+          "option": "マイクロソフト ホロレンズ 2"
+        }
+      ]
+    },
+    {
+      "question": "光学シースルーに対するビデオ パススルーの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "デジタル照明と現実世界の照明を完璧にブレンドする機能",
+          "is_answer": true
+        },
+        {
+          "option": "軽量化"
+        },
+        {
+          "option": "待ち時間の短縮"
+        },
+        {
+          "option": "カメラに依存しない"
+        }
+      ]
+    },
+    {
+      "question": "ユーザーがガラスやレンズを通して現実世界を直接見ることを可能にするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "光学シースルー",
+          "is_answer": true
+        },
+        {
+          "option": "プロジェクションマッピング"
+        },
+        {
+          "option": "ビデオパススルー"
+        },
+        {
+          "option": "フルVR"
+        }
+      ]
+    },
+    {
+      "question": "光学式シースルー ヘッドセットの一般的な制限は何ですか?",
+      "options": [
+        {
+          "option": "奥行き感の欠如"
+        },
+        {
+          "option": "インターネット接続が必要です"
+        },
+        {
+          "option": "視野の制限と透明性の問題",
+          "is_answer": true
+        },
+        {
+          "option": "高い消費電力"
+        }
+      ]
+    },
+    {
+      "question": "ビデオ パススルー ヘッドセットは、現実世界をキャプチャするためにどのコンポーネントに依存していますか?",
+      "options": [
+        {
+          "option": "ホログラフィックミラー"
+        },
+        {
+          "option": "導波路"
+        },
+        {
+          "option": "外部カメラ",
+          "is_answer": true
+        },
+        {
+          "option": "透明ガラス"
+        }
+      ]
+    },
+    {
+      "question": "光学シースルー技術のよく知られた例はどのヘッドセットですか?",
+      "options": [
+        {
+          "option": "メタクエスト3"
+        },
+        {
+          "option": "プレイステーションVR2"
+        },
+        {
+          "option": "マイクロソフト ホロレンズ",
+          "is_answer": true
+        },
+        {
+          "option": "アップルビジョンプロ"
+        }
+      ]
+    },
+    {
+      "question": "ビデオ パススルー ヘッドセットにとっての大きな課題は何ですか?",
+      "options": [
+        {
+          "option": "デバイスの重量"
+        },
+        {
+          "option": "現実世界の動きと表示の間の遅延",
+          "is_answer": true
+        },
+        {
+          "option": "バッテリー寿命"
+        },
+        {
+          "option": "画面の解像度"
+        }
+      ]
+    },
+    {
+      "question": "Optical See-Through では、デジタル コンテンツが現実世界とどのように組み合わされるのでしょうか?",
+      "options": [
+        {
+          "option": "ビデオを録画し、グラフィックスをオーバーレイすることによって"
+        },
+        {
+          "option": "現実世界を完全に遮断することで、"
+        },
+        {
+          "option": "鏡を使って画面を反射することで、"
+        },
+        {
+          "option": "導波管を通してユーザーの目に光を投影することにより、",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "技術的に完全な仮想現実デバイスとして機能できるヘッドセットはどれですか?",
+      "options": [
+        {
+          "option": "単眼AR"
+        },
+        {
+          "option": "スマートグラス"
+        },
+        {
+          "option": "ビデオパススルー",
+          "is_answer": true
+        },
+        {
+          "option": "光学シースルー"
+        }
+      ]
+    },
+    {
+      "question": "光学式シースルー ヘッドセットの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "色精度の向上"
+        },
+        {
+          "option": "デジタル処理を行わない自然な現実世界の表示",
+          "is_answer": true
+        },
+        {
+          "option": "低コスト"
+        },
+        {
+          "option": "より高解像度のビデオ"
+        }
+      ]
+    },
+    {
+      "question": "ビデオ パススルー ヘッドセットは、複合現実感により没入感を感じることが多いのはなぜですか?",
+      "options": [
+        {
+          "option": "軽いです"
+        },
+        {
+          "option": "現実世界を完全に遮ってデジタルオブジェクトをブレンドすることができます。",
+          "is_answer": true
+        },
+        {
+          "option": "バッテリー寿命が長い"
+        },
+        {
+          "option": "製造コストが安くなります"
+        }
+      ]
+    },
+    {
+      "question": "光学シースルーで光を導くために使用される主なコンポーネントは何ですか?",
+      "options": [
+        {
+          "option": "GPU"
+        },
+        {
+          "option": "OLEDディスプレイ"
+        },
+        {
+          "option": "カメラセンサー"
+        },
+        {
+          "option": "導波管",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "カメラを使用して外界をユーザーの目に映すヘッドセットはどれですか?",
+      "options": [
+        {
+          "option": "グーグルグラス"
+        },
+        {
+          "option": "マジックリープ 1"
+        },
+        {
+          "option": "メタクエスト3",
+          "is_answer": true
+        },
+        {
+          "option": "ホロレンズ 2"
+        }
+      ]
+    },
+    {
+      "question": "デジタル オブジェクトに関する光学シースルーの一般的な問題は何ですか?",
+      "options": [
+        {
+          "option": "本当に不透明に見えることはありません",
+          "is_answer": true
+        },
+        {
+          "option": "常に点滅します"
+        },
+        {
+          "option": "小さすぎる"
+        },
+        {
+          "option": "彼らは明るすぎる"
+        }
+      ]
+    },
+    {
+      "question": "一般的に歩き回るのに安全なのはどのテクノロジーだと考えられていますか?",
+      "options": [
+        {
+          "option": "光学シースルー",
+          "is_answer": true
+        },
+        {
+          "option": "上記のどれでもない"
+        },
+        {
+          "option": "フルVR"
+        },
+        {
+          "option": "ビデオパススルー"
+        }
+      ]
+    },
+    {
+      "question": "ビデオ パススルー ヘッドセットのカメラの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "バッテリーを充電するには"
+        },
+        {
+          "option": "現実世界をキャプチャして内部画面に表示するため",
+          "is_answer": true
+        },
+        {
+          "option": "目の動きを追跡するには"
+        },
+        {
+          "option": "音声フィードバックを提供するには"
+        }
+      ]
+    },
+    {
+      "question": "ビデオ パススルーの欠点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "屋内では使用できません"
+        },
+        {
+          "option": "有線接続が必要です"
+        },
+        {
+          "option": "デジタルオブジェクトを表示できない"
+        },
+        {
+          "option": "カメラの品質と処理速度への依存",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "光学式シースルー ヘッドセットは、どのタイプのアプリケーションによく好まれますか?",
+      "options": [
+        {
+          "option": "没入型ゲーム"
+        },
+        {
+          "option": "ソーシャルメディアフィルター"
+        },
+        {
+          "option": "フルVRムービー"
+        },
+        {
+          "option": "産業用およびエンタープライズ AR",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "電源が落ちた場合、ビデオ パススルー ヘッドセットの現実の世界の表示はどうなりますか?",
+      "options": [
+        {
+          "option": "ユーザーに警告メッセージが表示される"
+        },
+        {
+          "option": "ユーザーはガラス越しに現実世界を見る"
+        },
+        {
+          "option": "ユーザーには何も表示されません (黒い画面)",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーには静止画像が表示されます"
+        }
+      ]
+    },
+    {
+      "question": "iOS 上で拡張現実エクスペリエンスを構築するために Apple が開発したフレームワークはどれですか?",
+      "options": [
+        {
+          "option": "ヴフォリア"
+        },
+        {
+          "option": "ARコア"
+        },
+        {
+          "option": "ユニティAR"
+        },
+        {
+          "option": "ARKit",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Android デバイスに AR 機能を提供する Google フレームワークはどれですか?",
+      "options": [
+        {
+          "option": "シーンキット"
+        },
+        {
+          "option": "ARKit"
+        },
+        {
+          "option": "ARコア",
+          "is_answer": true
+        },
+        {
+          "option": "リアリティキット"
+        }
+      ]
+    },
+    {
+      "question": "最新の Apple デバイスの AR 用 LiDAR スキャナの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "バッテリーの最適化"
+        },
+        {
+          "option": "リアルタイムメッシュ生成",
+          "is_answer": true
+        },
+        {
+          "option": "オーディオの空間化"
+        },
+        {
+          "option": "画面の明るさの制御"
+        }
+      ]
+    },
+    {
+      "question": "デバイスがカメラ ビュー内のオブジェクトの距離を認識できるようにする ARCore 機能はどれですか?",
+      "options": [
+        {
+          "option": "平面検出"
+        },
+        {
+          "option": "深度API",
+          "is_answer": true
+        },
+        {
+          "option": "モーショントラッキング"
+        },
+        {
+          "option": "クラウドアンカー"
+        }
+      ]
+    },
+    {
+      "question": "AR 開発専用に設計された高レベル エンジンである Apple フレームワークはどれですか?",
+      "options": [
+        {
+          "option": "スプライトキット"
+        },
+        {
+          "option": "リアリティキット",
+          "is_answer": true
+        },
+        {
+          "option": "金属"
+        },
+        {
+          "option": "シーンキット"
+        }
+      ]
+    },
+    {
+      "question": "ARCore の環境 HDR は何を達成するのに役立ちますか?",
+      "options": [
+        {
+          "option": "レンダリングの高速化"
+        },
+        {
+          "option": "より高い解像度"
+        },
+        {
+          "option": "バッテリー寿命の向上"
+        },
+        {
+          "option": "現実的な照明推定",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARCore では水平面と垂直面を検出するためにどのテクノロジーが使用されていますか?",
+      "options": [
+        {
+          "option": "画像認識"
+        },
+        {
+          "option": "平面検出",
+          "is_answer": true
+        },
+        {
+          "option": "LiDARメッシュ"
+        },
+        {
+          "option": "顔追跡"
+        }
+      ]
+    },
+    {
+      "question": "Apple エコシステムにおける SceneKit の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "ユーザー認証"
+        },
+        {
+          "option": "ネットワーク通信"
+        },
+        {
+          "option": "3Dシーンのレンダリング",
+          "is_answer": true
+        },
+        {
+          "option": "データベース管理"
+        }
+      ]
+    },
+    {
+      "question": "ARKit がモーション トラッキングに主に使用するセンサー データはどれですか?",
+      "options": [
+        {
+          "option": "バロメーター"
+        },
+        {
+          "option": "IMU (Accelerometer/Gyroscope)",
+          "is_answer": true
+        },
+        {
+          "option": "マイク"
+        },
+        {
+          "option": "環境光センサー"
+        }
+      ]
+    },
+    {
+      "question": "What is the purpose of 'Occlusion' in AR?",
+      "options": [
+        {
+          "option": "回転オブジェクト"
+        },
+        {
+          "option": "Making objects transparent"
+        },
+        {
+          "option": "オブジェクトのスケーリング"
+        },
+        {
+          "option": "Virtual objects hidden by real objects",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Android で ARCore を使用するにはどのフレームワークが必要ですか?",
+      "options": [
+        {
+          "option": "ARKit SDK"
+        },
+        {
+          "option": "SceneKit Library"
+        },
+        {
+          "option": "AR 向け Google Play サービス",
+          "is_answer": true
+        },
+        {
+          "option": "RealityKit Framework"
+        }
+      ]
+    },
+    {
+      "question": "ARKit における「ワールド トラッキング」とは何を指しますか?",
+      "options": [
+        {
+          "option": "バッテリー使用量の追跡"
+        },
+        {
+          "option": "ユーザーの目の動きを追跡する"
+        },
+        {
+          "option": "現実世界でのデバイスの位置の追跡",
+          "is_answer": true
+        },
+        {
+          "option": "Tracking internet speed"
+        }
+      ]
+    },
+    {
+      "question": "ARCore Depth API の重要な機能は次のうちどれですか?",
+      "options": [
+        {
+          "option": "深さに基づく衝突検出",
+          "is_answer": true
+        },
+        {
+          "option": "Bluetooth ペアリング"
+        },
+        {
+          "option": "音声認識"
+        },
+        {
+          "option": "クラウドストレージ"
+        }
+      ]
+    },
+    {
+      "question": "RealityKit は 3D アセットにどのファイル形式を使用しますか?",
+      "options": [
+        {
+          "option": "OBJ"
+        },
+        {
+          "option": "USDZ",
+          "is_answer": true
+        },
+        {
+          "option": "FBX"
+        },
+        {
+          "option": "STL"
+        }
+      ]
+    },
+    {
+      "question": "AR フレームワークにおける「Light Estimation」の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "室温を測定する"
+        },
+        {
+          "option": "ユーザーのジェスチャーの検出"
+        },
+        {
+          "option": "デバイスの向きの計算"
+        },
+        {
+          "option": "仮想ライトを現実世界のライトに一致させる",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARKit をサポートするプラットフォームはどれですか?",
+      "options": [
+        {
+          "option": "Windows Phone"
+        },
+        {
+          "option": "ブラックベリーOS"
+        },
+        {
+          "option": "アンドロイド"
+        },
+        {
+          "option": "iOS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARCore の「クラウド アンカー」では何が可能ですか?",
+      "options": [
+        {
+          "option": "オフラインデータストレージ"
+        },
+        {
+          "option": "より高速なインターネット接続"
+        },
+        {
+          "option": "デバイス間で共有された AR エクスペリエンス",
+          "is_answer": true
+        },
+        {
+          "option": "カメラ解像度の向上"
+        }
+      ]
+    },
+    {
+      "question": "RealityKit のどのコンポーネントが仮想オブジェクトの物理を処理しますか?",
+      "options": [
+        {
+          "option": "ライトコンポーネント"
+        },
+        {
+          "option": "物理ボディコンポーネント",
+          "is_answer": true
+        },
+        {
+          "option": "メッシュコンポーネント"
+        },
+        {
+          "option": "変換コンポーネント"
+        }
+      ]
+    },
+    {
+      "question": "ARKit で LiDAR を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "より良いオーディオ品質"
+        },
+        {
+          "option": "アプリサイズの縮小"
+        },
+        {
+          "option": "瞬時のサーフェス配置",
+          "is_answer": true
+        },
+        {
+          "option": "バッテリー寿命の延長"
+        }
+      ]
+    },
+    {
+      "question": "ARCore が機能するために必要な要件は次のうちどれですか?",
+      "options": [
+        {
+          "option": "物理キーボード"
+        },
+        {
+          "option": "外部GPU"
+        },
+        {
+          "option": "高速5G"
+        },
+        {
+          "option": "モーションセンサーデータ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "拡張現実における飛行機検出の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "アプリの音質を向上させるには"
+        },
+        {
+          "option": "デバイスのバッテリー寿命を延ばすには"
+        },
+        {
+          "option": "床や壁などの平らな面を識別するため",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーの目の動きを追跡するには"
+        }
+      ]
+    },
+    {
+      "question": "モバイル AR での平面検出に最もよく使用されるセンサーはどれですか?",
+      "options": [
+        {
+          "option": "スピーカー"
+        },
+        {
+          "option": "カメラとIMU",
+          "is_answer": true
+        },
+        {
+          "option": "ブルートゥース"
+        },
+        {
+          "option": "マイク"
+        }
+      ]
+    },
+    {
+      "question": "オクルージョンが有効になっている AR オブジェクトの前をユーザーの手が通過するとどうなりますか?",
+      "options": [
+        {
+          "option": "手で物体の視界が遮られる",
+          "is_answer": true
+        },
+        {
+          "option": "手が透明になる"
+        },
+        {
+          "option": "物体の形が変わる"
+        },
+        {
+          "option": "物体が完全に消えてしまう"
+        }
+      ]
+    },
+    {
+      "question": "通常、水平面として検出されるのはどのタイプの表面ですか?",
+      "options": [
+        {
+          "option": "壁"
+        },
+        {
+          "option": "床とかテーブルとか",
+          "is_answer": true
+        },
+        {
+          "option": "天井コーナー"
+        },
+        {
+          "option": "曲面ガラス"
+        }
+      ]
+    },
+    {
+      "question": "正確な環境オクルージョンに対する主な課題は何ですか?",
+      "options": [
+        {
+          "option": "オーディオの遅延"
+        },
+        {
+          "option": "画面の明るさ"
+        },
+        {
+          "option": "深さの推定",
+          "is_answer": true
+        },
+        {
+          "option": "ネットワーク速度"
+        }
+      ]
+    },
+    {
+      "question": "AR における垂直面は次のうちどれですか?",
+      "options": [
+        {
+          "option": "テーブルトップ"
+        },
+        {
+          "option": "フロア"
+        },
+        {
+          "option": "壁",
+          "is_answer": true
+        },
+        {
+          "option": "敷物"
+        }
+      ]
+    },
+    {
+      "question": "AR デバイスがオブジェクトの距離を理解するのに役立つテクノロジーは何ですか?",
+      "options": [
+        {
+          "option": "Wi-Fi 三角測量"
+        },
+        {
+          "option": "触覚フィードバック"
+        },
+        {
+          "option": "深度センシング",
+          "is_answer": true
+        },
+        {
+          "option": "Bluetooth ペアリング"
+        }
+      ]
+    },
+    {
+      "question": "仮想家具を配置する際に平面検出が重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "家具から音楽を再生するには"
+        },
+        {
+          "option": "表面に正しく設置されていることを確認するには",
+          "is_answer": true
+        },
+        {
+          "option": "家具を動かすには"
+        },
+        {
+          "option": "家具の色を変えるには"
+        }
+      ]
+    },
+    {
+      "question": "「ダイナミックオクルージョン」とは何ですか?",
+      "options": [
+        {
+          "option": "グリーン スクリーンを必要とするオクルージョン"
+        },
+        {
+          "option": "壁にのみ機能するオクルージョン"
+        },
+        {
+          "option": "リアルタイムで更新されるオクルージョン",
+          "is_answer": true
+        },
+        {
+          "option": "静的なオクルージョン"
+        }
+      ]
+    },
+    {
+      "question": "飛行機の検出を困難にする要因は何ですか?",
+      "options": [
+        {
+          "option": "低照度条件",
+          "is_answer": true
+        },
+        {
+          "option": "クリアなオーディオ"
+        },
+        {
+          "option": "高速インターネット"
+        },
+        {
+          "option": "大きな画面サイズ"
+        }
+      ]
+    },
+    {
+      "question": "AR における「点群」とは何ですか?",
+      "options": [
+        {
+          "option": "仮想現実ヘッドセットの一種"
+        },
+        {
+          "option": "クラウドストレージサービスです"
+        },
+        {
+          "option": "天気予報ツール"
+        },
+        {
+          "option": "表面を表すデータ点のセット",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "オクルージョンは AR への没入感をどのように向上させますか?",
+      "options": [
+        {
+          "option": "仮想オブジェクトを現実世界の一部のように感じさせることで",
+          "is_answer": true
+        },
+        {
+          "option": "フレームレートを上げることで"
+        },
+        {
+          "option": "さらに仮想オブジェクトを追加することで"
+        },
+        {
+          "option": "BGMを変えることで"
+        }
+      ]
+    },
+    {
+      "question": "平面検出における特徴点の役割は何ですか?",
+      "options": [
+        {
+          "option": "インターネットに接続するには"
+        },
+        {
+          "option": "効果音を再生するには"
+        },
+        {
+          "option": "ユーザーの位置を追跡するには"
+        },
+        {
+          "option": "サーフェスのジオメトリを識別しやすくするために",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "通常、AR で検出するのが最も難しい表面はどれですか?",
+      "options": [
+        {
+          "option": "反射性の高い表面または透明な表面",
+          "is_answer": true
+        },
+        {
+          "option": "カーペット敷きの床"
+        },
+        {
+          "option": "コンクリートの壁"
+        },
+        {
+          "option": "木の床"
+        }
+      ]
+    },
+    {
+      "question": "「平面推定」とは何を指しますか?",
+      "options": [
+        {
+          "option": "天気を予測する"
+        },
+        {
+          "option": "デバイスの価格を見積もる"
+        },
+        {
+          "option": "ユーザーの速度を測定する"
+        },
+        {
+          "option": "表面の向きと位置の計算",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "プレーンな白い壁よりもテクスチャーのある表面の方が平面検出に適しているのはなぜですか?",
+      "options": [
+        {
+          "option": "追跡のためのより多くの特徴点を提供します",
+          "is_answer": true
+        },
+        {
+          "option": "掃除が簡単です"
+        },
+        {
+          "option": "バッテリーの消費が少なくなります"
+        },
+        {
+          "option": "カメラで見るともっと良く見える"
+        }
+      ]
+    },
+    {
+      "question": "垂直面検出の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "音楽再生に役立ちます"
+        },
+        {
+          "option": "壁に仮想アートを配置できるようにします",
+          "is_answer": true
+        },
+        {
+          "option": "インターネット接続を改善します"
+        },
+        {
+          "option": "画面の解像度を上げる"
+        }
+      ]
+    },
+    {
+      "question": "平面検出をサポートする一般的な AR フレームワークは次のうちどれですか?",
+      "options": [
+        {
+          "option": "HTML5"
+        },
+        {
+          "option": "ARKit と ARCore",
+          "is_answer": true
+        },
+        {
+          "option": "パイソン"
+        },
+        {
+          "option": "SQL"
+        }
+      ]
+    },
+    {
+      "question": "AR アプリが飛行機の追跡を失ったらどうなりますか?",
+      "options": [
+        {
+          "option": "カメラが動作を停止します"
+        },
+        {
+          "option": "電話が切れる"
+        },
+        {
+          "option": "仮想オブジェクトが漂ったり消えたりする可能性がある",
+          "is_answer": true
+        },
+        {
+          "option": "アプリがすぐに落ちる"
+        }
+      ]
+    },
+    {
+      "question": "AR デバイスの文脈において、LiDAR は何を表しますか?",
+      "options": [
+        {
+          "option": "光イメージングと距離記録"
+        },
+        {
+          "option": "光強度検出アレイ"
+        },
+        {
+          "option": "レーザー統合データ範囲"
+        },
+        {
+          "option": "光の検出と測距",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "距離を決定するために光が物体で反射するのにかかる時間を測定するテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "写真測量"
+        },
+        {
+          "option": "飛行時間 (ToF)",
+          "is_answer": true
+        },
+        {
+          "option": "構造化された光"
+        },
+        {
+          "option": "ステレオビジョン"
+        }
+      ]
+    },
+    {
+      "question": "最新の iPhone および iPad の LiDAR スキャナーの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "環境のリアルタイム 3D 幾何学メッシュの作成",
+          "is_answer": true
+        },
+        {
+          "option": "カメラのズーム機能の改善"
+        },
+        {
+          "option": "画面の明るさを上げる"
+        },
+        {
+          "option": "ビデオ再生時のバッテリー寿命の向上"
+        }
+      ]
+    },
+    {
+      "question": "既知の光のパターンを表面に投影して深さを計算する方法はどれですか?",
+      "options": [
+        {
+          "option": "レーダー"
+        },
+        {
+          "option": "飛行時間"
+        },
+        {
+          "option": "超音波センシング"
+        },
+        {
+          "option": "構造化された光",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 深度センシングにおける「点群」とは何ですか?",
+      "options": [
+        {
+          "option": "オブジェクトの 3D 形状を表すデータ ポイントの集合",
+          "is_answer": true
+        },
+        {
+          "option": "AR アセット用のクラウド ストレージの一種"
+        },
+        {
+          "option": "ARデータ伝送用のネットワークプロトコル"
+        },
+        {
+          "option": "ARフィルターで使用される視覚効果"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR は AR エクスペリエンスをどのように向上させますか?",
+      "options": [
+        {
+          "option": "より高速かつ正確な表面検出とオクルージョンを可能にすることにより",
+          "is_answer": true
+        },
+        {
+          "option": "ARアプリの音質を向上させることで"
+        },
+        {
+          "option": "ディスプレイのフレームレートを上げることで"
+        },
+        {
+          "option": "装置の軽量化により"
+        }
+      ]
+    },
+    {
+      "question": "AR における「オクルージョン」とは何ですか?",
+      "options": [
+        {
+          "option": "ARオブジェクトの移動速度"
+        },
+        {
+          "option": "仮想光源の明るさ"
+        },
+        {
+          "option": "仮想オブジェクトが現実世界のオブジェクトの後ろに隠れている場合",
+          "is_answer": true
+        },
+        {
+          "option": "カメラを調整するプロセス"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR センサーで深度センシングに通常使用されるのはどの光スペクトルですか?",
+      "options": [
+        {
+          "option": "紫外線（UV）"
+        },
+        {
+          "option": "赤外線 (IR)",
+          "is_answer": true
+        },
+        {
+          "option": "可視青色光"
+        },
+        {
+          "option": "電子レンジ"
+        }
+      ]
+    },
+    {
+      "question": "AR開発における「メッシュ」とは何ですか?",
+      "options": [
+        {
+          "option": "動画ファイルを圧縮する方法の一つ"
+        },
+        {
+          "option": "ポリゴンで構成されるサーフェスの 3D 表現",
+          "is_answer": true
+        },
+        {
+          "option": "無線接続の一種"
+        },
+        {
+          "option": "AR用のソフトウェアライブラリ"
+        }
+      ]
+    },
+    {
+      "question": "モバイル AR では ToF が好まれることが多いのはなぜですか?",
+      "options": [
+        {
+          "option": "堅固な壁を通しても見ることができる"
+        },
+        {
+          "option": "コンパクトで、さまざまな照明条件でうまく機能します",
+          "is_answer": true
+        },
+        {
+          "option": "力は必要ありません"
+        },
+        {
+          "option": "普通のカメラより安い"
+        }
+      ]
+    },
+    {
+      "question": "深度検知システムにおけるフラッドイルミネーターの役割は何ですか?",
+      "options": [
+        {
+          "option": "広範囲の赤外線ビームを放射してシーンを照明するには",
+          "is_answer": true
+        },
+        {
+          "option": "高解像度の写真を撮影するには"
+        },
+        {
+          "option": "カメラ画像を安定させるには"
+        },
+        {
+          "option": "AR エクスペリエンスの音声を録音するには"
+        }
+      ]
+    },
+    {
+      "question": "AR における LiDAR の制限は次のうちどれですか?",
+      "options": [
+        {
+          "option": "長距離産業用LiDARに比べて範囲が限られている",
+          "is_answer": true
+        },
+        {
+          "option": "常時インターネット接続が必要です"
+        },
+        {
+          "option": "透明な物体をうまく検出できない"
+        },
+        {
+          "option": "完全な暗闇でのみ機能します"
+        }
+      ]
+    },
+    {
+      "question": "「深度マップ」とは何を表しますか?",
+      "options": [
+        {
+          "option": "各ピクセル値がセンサーからの距離を表す画像",
+          "is_answer": true
+        },
+        {
+          "option": "画像の色の濃さ"
+        },
+        {
+          "option": "インストールされているARアプリの一覧"
+        },
+        {
+          "option": "ユーザーの所在地の地図"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR センサーからの生データの処理を担当するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "スピーカーシステム"
+        },
+        {
+          "option": "デバイスの画像信号プロセッサ (ISP) とニューラル エンジン",
+          "is_answer": true
+        },
+        {
+          "option": "画面表示ドライバー"
+        },
+        {
+          "option": "バッテリー"
+        }
+      ]
+    },
+    {
+      "question": "標準のカメラベースの深度推定と比べて、LiDAR を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "さまざまな照明条件下でのより高い精度と速度",
+          "is_answer": true
+        },
+        {
+          "option": "製造コストが安くなる"
+        },
+        {
+          "option": "より高解像度のカラー画像を提供します"
+        },
+        {
+          "option": "消費電力が少なくなります"
+        }
+      ]
+    },
+    {
+      "question": "AR における「SLAM」とは何ですか?",
+      "options": [
+        {
+          "option": "センサーレベル拡張マッピング"
+        },
+        {
+          "option": "簡易光解析法"
+        },
+        {
+          "option": "体系的な位置と動き"
+        },
+        {
+          "option": "ローカリゼーションとマッピングの同時実行",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LiDAR センサーは反射面をどのように処理しますか?",
+      "options": [
+        {
+          "option": "それはそれらを固体の物体に変えます"
+        },
+        {
+          "option": "それらを完全に無視します"
+        },
+        {
+          "option": "光の散乱により正確な測定値を取得するのが難しい場合があります",
+          "is_answer": true
+        },
+        {
+          "option": "すべてのミラーで完璧に機能します"
+        }
+      ]
+    },
+    {
+      "question": "構造化ライト システムにおける「ドット プロジェクター」の目的は何ですか?",
+      "options": [
+        {
+          "option": "部屋の温度を測るには"
+        },
+        {
+          "option": "カメラのレンズの焦点を合わせるには"
+        },
+        {
+          "option": "ユーザーの目の動きを追跡するには"
+        },
+        {
+          "option": "赤外線ドットのグリッドをシーンに投影するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "深度センシング データに大きく依存している AR 機能はどれですか?",
+      "options": [
+        {
+          "option": "背景の色の変更"
+        },
+        {
+          "option": "物理ベースのインタラクション (例: 現実の床で跳ねる仮想ボール)",
+          "is_answer": true
+        },
+        {
+          "option": "バックグラウンドミュージックの再生"
+        },
+        {
+          "option": "テキストメッセージの送信"
+        }
+      ]
+    },
+    {
+      "question": "AR におけるリアルタイム ジオメトリック メッシュの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "アプリのサイズが小さくなります"
+        },
+        {
+          "option": "仮想オブジェクトが物理環境と現実的に相互作用できるようになります。",
+          "is_answer": true
+        },
+        {
+          "option": "デバイスの充電が速くなります"
+        },
+        {
+          "option": "インターネットの速度が向上します"
+        }
+      ]
+    },
+    {
+      "question": "Google Glass が初めてアーリーアダプターに利用可能になったのは何年ですか?",
+      "options": [
+        {
+          "option": "2013年",
+          "is_answer": true
+        },
+        {
+          "option": "2015年"
+        },
+        {
+          "option": "2010年"
+        },
+        {
+          "option": "2018年"
+        }
+      ]
+    },
+    {
+      "question": "Ray-Ban Meta スマート グラスに特に欠けている機能はどれですか?",
+      "options": [
+        {
+          "option": "音声アシスタント"
+        },
+        {
+          "option": "オーディオスピーカー"
+        },
+        {
+          "option": "一体型ディスプレイ",
+          "is_answer": true
+        },
+        {
+          "option": "内蔵カメラ"
+        }
+      ]
+    },
+    {
+      "question": "Snap Spectacles は画像を投影するためにどのような光学技術を使用していますか?",
+      "options": [
+        {
+          "option": "Eインク"
+        },
+        {
+          "option": "ブラウン管"
+        },
+        {
+          "option": "液晶パネル"
+        },
+        {
+          "option": "導波管",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Meta と協力して人気のスマート グラスを開発したのはどの企業ですか?",
+      "options": [
+        {
+          "option": "レイバン",
+          "is_answer": true
+        },
+        {
+          "option": "プラダ"
+        },
+        {
+          "option": "グッチ"
+        },
+        {
+          "option": "オークリー"
+        }
+      ]
+    },
+    {
+      "question": "Ray-Ban Meta メガネのカメラの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "アイトラッキング"
+        },
+        {
+          "option": "ナイトビジョン"
+        },
+        {
+          "option": "網膜スキャン"
+        },
+        {
+          "option": "写真とビデオのキャプチャ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "スマートグラスでヘッドトラッキング用に一般的に使用されているセンサーはどれですか?",
+      "options": [
+        {
+          "option": "ガイガーカウンター"
+        },
+        {
+          "option": "温度計"
+        },
+        {
+          "option": "バロメーター"
+        },
+        {
+          "option": "IMU (慣性計測ユニット)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "スマート グラスの文脈における AR は何を表しますか?",
+      "options": [
+        {
+          "option": "拡張現実",
+          "is_answer": true
+        },
+        {
+          "option": "人工現実"
+        },
+        {
+          "option": "高度なロボット工学"
+        },
+        {
+          "option": "自動ルーティング"
+        }
+      ]
+    },
+    {
+      "question": "スマート グラスのバッテリー寿命に関する一般的な課題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "小型フォームファクタ",
+          "is_answer": true
+        },
+        {
+          "option": "高い画面輝度"
+        },
+        {
+          "option": "重量級"
+        },
+        {
+          "option": "Wi-Fiの不足"
+        }
+      ]
+    },
+    {
+      "question": "AR グラスにおける導波路技術の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "かさばるデザイン"
+        },
+        {
+          "option": "高い消費電力"
+        },
+        {
+          "option": "薄くて透明なディスプレイ",
+          "is_answer": true
+        },
+        {
+          "option": "低解像度"
+        }
+      ]
+    },
+    {
+      "question": "スマートグラスでよく使われる入力方法はどれですか?",
+      "options": [
+        {
+          "option": "マウス"
+        },
+        {
+          "option": "音声コマンド",
+          "is_answer": true
+        },
+        {
+          "option": "物理キーボード"
+        },
+        {
+          "option": "ジョイスティック"
+        }
+      ]
+    },
+    {
+      "question": "スマートグラスにおける骨伝導オーディオの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "耳をふさがないプライベートリスニング",
+          "is_answer": true
+        },
+        {
+          "option": "ノイズキャンセリング"
+        },
+        {
+          "option": "音声の録音"
+        },
+        {
+          "option": "外部の音を増幅する"
+        }
+      ]
+    },
+    {
+      "question": "「Spectacles」ブランドを開発した会社はどこですか?",
+      "options": [
+        {
+          "option": "株式会社スナップ",
+          "is_answer": true
+        },
+        {
+          "option": "メタ"
+        },
+        {
+          "option": "アップル"
+        },
+        {
+          "option": "Google"
+        }
+      ]
+    },
+    {
+      "question": "カメラ付きスマートグラスに関してよくあるプライバシー上の懸念は何ですか?",
+      "options": [
+        {
+          "option": "Bluetoothの範囲"
+        },
+        {
+          "option": "データストレージサイズ"
+        },
+        {
+          "option": "バッテリーの過熱"
+        },
+        {
+          "option": "同意なしに人物を録画する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "レイバン メタ メガネの「AI」は主に何を支援しますか?",
+      "options": [
+        {
+          "option": "コンテキスト情報と分析",
+          "is_answer": true
+        },
+        {
+          "option": "フレーム調整"
+        },
+        {
+          "option": "レンズの着色"
+        },
+        {
+          "option": "ハードウェア冷却"
+        }
+      ]
+    },
+    {
+      "question": "スマートグラスのフレームを軽量化するために、一般的にどの素材が使用されていますか?",
+      "options": [
+        {
+          "option": "スチール"
+        },
+        {
+          "option": "TR90ナイロン",
+          "is_answer": true
+        },
+        {
+          "option": "コンクリート"
+        },
+        {
+          "option": "リード"
+        }
+      ]
+    },
+    {
+      "question": "スマートグラスの LED インジケーターの機能は何ですか?",
+      "options": [
+        {
+          "option": "Bluetooth ペアリング"
+        },
+        {
+          "option": "Wi-Fi信号強度"
+        },
+        {
+          "option": "シグナリング記録ステータス",
+          "is_answer": true
+        },
+        {
+          "option": "充電状態"
+        }
+      ]
+    },
+    {
+      "question": "スマート グラスが携帯電話と同期するために不可欠な接続規格はどれですか?",
+      "options": [
+        {
+          "option": "赤外線"
+        },
+        {
+          "option": "ブルートゥース",
+          "is_answer": true
+        },
+        {
+          "option": "イーサネット"
+        },
+        {
+          "option": "衛星"
+        }
+      ]
+    },
+    {
+      "question": "消費者市場における「スマートグラス」の主な目標は何ですか?",
+      "options": [
+        {
+          "option": "外科手術"
+        },
+        {
+          "option": "重工業製造業"
+        },
+        {
+          "option": "ハンズフリーのデジタルインタラクション",
+          "is_answer": true
+        },
+        {
+          "option": "スマートフォンを完全に置き換える"
+        }
+      ]
+    },
+    {
+      "question": "最新のスマート グラスに共通する機能は次のうちどれですか?",
+      "options": [
+        {
+          "option": "内蔵マイク",
+          "is_answer": true
+        },
+        {
+          "option": "内蔵プリンター"
+        },
+        {
+          "option": "プロジェクター内蔵"
+        },
+        {
+          "option": "内蔵ハードドライブ"
+        }
+      ]
+    },
+    {
+      "question": "スマートグラス用の充電ケースの目的は何ですか?",
+      "options": [
+        {
+          "option": "レンズを掃除するには"
+        },
+        {
+          "option": "雨から守るために"
+        },
+        {
+          "option": "メガネを保管および充電するには",
+          "is_answer": true
+        },
+        {
+          "option": "データを保存するには"
+        }
+      ]
+    },
+    {
+      "question": "空間オーディオの文脈において、HRTF は何を表しますか?",
+      "options": [
+        {
+          "option": "ヒューマン・レゾナンス・トラッキング・フィルター"
+        },
+        {
+          "option": "頭部伝達関数",
+          "is_answer": true
+        },
+        {
+          "option": "高解像度の時間周波数"
+        },
+        {
+          "option": "触覚応答伝達フィールド"
+        }
+      ]
+    },
+    {
+      "question": "音波がどのように人間の耳の形状と相互作用して方向性の手がかりを提供するかを説明する物理現象はどれですか?",
+      "options": [
+        {
+          "option": "屈折率"
+        },
+        {
+          "option": "音響共鳴",
+          "is_answer": true
+        },
+        {
+          "option": "ドップラー効果"
+        },
+        {
+          "option": "回折限界"
+        }
+      ]
+    },
+    {
+      "question": "AR において、仮想音源を固定の物理座標に固定する主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ユーザーが移動しても空間の一貫性を維持するため",
+          "is_answer": true
+        },
+        {
+          "option": "音の周波数を変更するには"
+        },
+        {
+          "option": "オーディオの音量を上げるには"
+        },
+        {
+          "option": "ARデバイスのバッテリー消費を抑えるには"
+        }
+      ]
+    },
+    {
+      "question": "水平面内で音の位置を特定する脳の能力に主に関与しているのはどの手がかりですか?",
+      "options": [
+        {
+          "option": "視覚的な視差"
+        },
+        {
+          "option": "両耳間時間差 (ITD)",
+          "is_answer": true
+        },
+        {
+          "option": "触覚フィードバック"
+        },
+        {
+          "option": "周囲のノイズフロア"
+        }
+      ]
+    },
+    {
+      "question": "空間聴覚における耳介の役割は何ですか?",
+      "options": [
+        {
+          "option": "デジタル信号をアナログに変換する"
+        },
+        {
+          "option": "低音を増幅する"
+        },
+        {
+          "option": "サウンドをフィルタリングして垂直方向の定位キューを提供する",
+          "is_answer": true
+        },
+        {
+          "option": "頭の動きを追跡する"
+        }
+      ]
+    },
+    {
+      "question": "AR ヘッドセットでリアルな 3D サウンドスケープを作成するために不可欠なテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "ステレオパンニング"
+        },
+        {
+          "option": "バイノーラルオーディオレンダリング",
+          "is_answer": true
+        },
+        {
+          "option": "モノラル出力"
+        },
+        {
+          "option": "ローパスフィルタリング"
+        }
+      ]
+    },
+    {
+      "question": "ユーザーがヘッドフォンを着用すると、HRTF プロファイルはどうなりますか?",
+      "options": [
+        {
+          "option": "オーディオ信号に適用され、3D 空間をシミュレートします。",
+          "is_answer": true
+        },
+        {
+          "option": "モノラル信号に置き換えられます"
+        },
+        {
+          "option": "処理能力を節約するために無効になっています"
+        },
+        {
+          "option": "ARソフトでは無視される"
+        }
+      ]
+    },
+    {
+      "question": "リスナーに対して音源が移動するときの音の周波数の変化を表す用語はどれですか?",
+      "options": [
+        {
+          "option": "位相のキャンセル"
+        },
+        {
+          "option": "ドップラー効果",
+          "is_answer": true
+        },
+        {
+          "option": "音響シャドーイング"
+        },
+        {
+          "option": "レゾナンスシフト"
+        }
+      ]
+    },
+    {
+      "question": "AR における「アコースティック オクルージョン」とは何ですか?",
+      "options": [
+        {
+          "option": "仮想の壁からの音の反射"
+        },
+        {
+          "option": "オーディオとビデオの同期"
+        },
+        {
+          "option": "AR 環境の完全な静寂"
+        },
+        {
+          "option": "仮想オブジェクトが物理オブジェクトの後ろにあるときに音がこもってしまう",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR の空間オーディオにとってヘッドトラッキングが重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "マイクの感度を調整するには"
+        },
+        {
+          "option": "AR ディスプレイの視覚的な解像度を向上させるには"
+        },
+        {
+          "option": "インターネット接続速度を上げるには"
+        },
+        {
+          "option": "ユーザーが頭を向けたときに HRTF フィルターを更新するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 用の空間オーディオを実装する際の主な課題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "ヘッドフォンが使えないこと"
+        },
+        {
+          "option": "HRTF フィルターの処理における計算遅延",
+          "is_answer": true
+        },
+        {
+          "option": "仮想環境では音が聞こえない"
+        },
+        {
+          "option": "デジタルオーディオファイルが不足している"
+        }
+      ]
+    },
+    {
+      "question": "空間オーディオの「ニアフィールド効果」とは何ですか?",
+      "options": [
+        {
+          "option": "広い部屋の反響音"
+        },
+        {
+          "option": "2 つのスピーカー間の距離"
+        },
+        {
+          "option": "マイクに響く風の音"
+        },
+        {
+          "option": "音源が耳に非常に近い場合の音の知覚の変化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "外耳 (耳介) の形状に最も影響を受ける周波数範囲はどれですか?",
+      "options": [
+        {
+          "option": "超低周波周波数"
+        },
+        {
+          "option": "低周波"
+        },
+        {
+          "option": "高周波",
+          "is_answer": true
+        },
+        {
+          "option": "サブベース周波数"
+        }
+      ]
+    },
+    {
+      "question": "ARにおける「音響残響」の目的は何ですか?",
+      "options": [
+        {
+          "option": "物理環境の音響をシミュレートするには",
+          "is_answer": true
+        },
+        {
+          "option": "音声ファイルのサイズを圧縮するには"
+        },
+        {
+          "option": "音声を大きくするには"
+        },
+        {
+          "option": "背景ノイズを除去するには"
+        }
+      ]
+    },
+    {
+      "question": "オーディオの文脈において「バイノーラル」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "両耳を使用して音声を録音または再生する",
+          "is_answer": true
+        },
+        {
+          "option": "デジタルオーディオ圧縮の一種"
+        },
+        {
+          "option": "マイクを 1 つだけ使用する"
+        },
+        {
+          "option": "スピーカーのみから鳴る音"
+        }
+      ]
+    },
+    {
+      "question": "オーディオの空間位置の計算に通常使用されない要素はどれですか?",
+      "options": [
+        {
+          "option": "両耳間のレベル差"
+        },
+        {
+          "option": "頭部伝達関数"
+        },
+        {
+          "option": "両耳間時間差"
+        },
+        {
+          "option": "仮想オブジェクトの色",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR ゲームにおける空間オーディオの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "ゲームのロード時間の短縮"
+        },
+        {
+          "option": "グラフィックスレンダリングの改善"
+        },
+        {
+          "option": "ハードウェア要件が低い"
+        },
+        {
+          "option": "没入感と状況認識の向上",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HRTF は垂直方向の音の定位にどのように役立ちますか?",
+      "options": [
+        {
+          "option": "音のボリュームを変えることで"
+        },
+        {
+          "option": "低音のレスポンスを高めることで"
+        },
+        {
+          "option": "光センサーを使用することで"
+        },
+        {
+          "option": "標高に基づいて周波数スペクトルを変更することにより",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「両耳レベル差」(ILD) とは何ですか?",
+      "options": [
+        {
+          "option": "耳間の時間の遅れ"
+        },
+        {
+          "option": "ピッチの違い"
+        },
+        {
+          "option": "スピーカーの質の違い"
+        },
+        {
+          "option": "両耳の音の強さの違い",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "モバイル AR の正確な空間オーディオにとって重要なデバイス コンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "カメラレンズの絞り"
+        },
+        {
+          "option": "バッテリー容量"
+        },
+        {
+          "option": "画面輝度センサー"
+        },
+        {
+          "option": "IMU (慣性計測ユニット)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "製造におけるハンズフリー組立ガイドに AR を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "紙マニュアルの要件"
+        },
+        {
+          "option": "組み立て速度が遅い"
+        },
+        {
+          "option": "技術者のエラー率の削減",
+          "is_answer": true
+        },
+        {
+          "option": "工具の物理的重量の増加"
+        }
+      ]
+    },
+    {
+      "question": "複雑なワイヤリング ハーネス アセンブリに AR を使用することで有名な企業はどこですか?",
+      "options": [
+        {
+          "option": "アップル"
+        },
+        {
+          "option": "マクドナルド"
+        },
+        {
+          "option": "Netflix"
+        },
+        {
+          "option": "ボーイング",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "産業メンテナンスにおける AR オーバーレイの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "デジタル情報を物理的な機器に投影するため",
+          "is_answer": true
+        },
+        {
+          "option": "マシンを物理的に自動的に修復するには"
+        },
+        {
+          "option": "トレーニング目的で音声を録音するため"
+        },
+        {
+          "option": "技術者の機械の視界を妨げるには"
+        }
+      ]
+    },
+    {
+      "question": "フィールドサービスにおけるハンズフリー AR には通常どのようなハードウェアが使用されますか?",
+      "options": [
+        {
+          "option": "標準的なデスクトップコンピュータ"
+        },
+        {
+          "option": "従来の固定電話"
+        },
+        {
+          "option": "スマートグラスまたはARヘッドセット",
+          "is_answer": true
+        },
+        {
+          "option": "紙ベースの設計図"
+        }
+      ]
+    },
+    {
+      "question": "AR は野外奉仕における出張の必要性をどのように軽減しますか?",
+      "options": [
+        {
+          "option": "機械に自ら修復させることで"
+        },
+        {
+          "option": "リモートトラブルシューティングを有効にすることで",
+          "is_answer": true
+        },
+        {
+          "option": "工場内の機械の数を減らすことで"
+        },
+        {
+          "option": "技術者を現場にテレポートさせる"
+        }
+      ]
+    },
+    {
+      "question": "従来の手動に比べて AR ガイド付き組み立ての主な利点は何ですか?",
+      "options": [
+        {
+          "option": "更新の欠如"
+        },
+        {
+          "option": "物理的な混乱の増加"
+        },
+        {
+          "option": "印刷コストが高くなる"
+        },
+        {
+          "option": "リアルタイムの視覚的ガイダンス",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "専門家が技術者の視野を活用できるのはどのテクノロジーですか?",
+      "options": [
+        {
+          "option": "仮想現実"
+        },
+        {
+          "option": "ARリモートアノテーション",
+          "is_answer": true
+        },
+        {
+          "option": "人工知能"
+        },
+        {
+          "option": "クラウドコンピューティング"
+        }
+      ]
+    },
+    {
+      "question": "産業環境に AR を実装する際の共通の課題は何ですか?",
+      "options": [
+        {
+          "option": "物理的スペースが多すぎる"
+        },
+        {
+          "option": "バッテリー寿命が長すぎる"
+        },
+        {
+          "option": "デジタルデータの不足"
+        },
+        {
+          "option": "接続と帯域幅の要件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR は新人技術者のトレーニングをどのように改善しますか?",
+      "options": [
+        {
+          "option": "機器へのアクセスを制限することで"
+        },
+        {
+          "option": "長い教科書を読ませることで、"
+        },
+        {
+          "option": "すべての安全プロトコルを削除することで"
+        },
+        {
+          "option": "インタラクティブで没入型の学習を提供することで、",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 産業アプリケーションの文脈において「ハンズフリー」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "電気を使わずに動作する"
+        },
+        {
+          "option": "ソフトウェアなしで動作する"
+        },
+        {
+          "option": "無人運転"
+        },
+        {
+          "option": "デバイスを持たずに操作できる",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "フィールド サービスにおいて AR によって改善された重要な指標は次のうちどれですか?",
+      "options": [
+        {
+          "option": "初回修正率",
+          "is_answer": true
+        },
+        {
+          "option": "コーヒーブレイクの数"
+        },
+        {
+          "option": "紙の消費量"
+        },
+        {
+          "option": "オフィスの賃料がかかる"
+        }
+      ]
+    },
+    {
+      "question": "AR支援メンテナンスにおける「デジタルツイン」の役割は何ですか?",
+      "options": [
+        {
+          "option": "機械の掃除"
+        },
+        {
+          "option": "物理マシンを完全に置き換える"
+        },
+        {
+          "option": "シミュレーション用の仮想レプリカの提供",
+          "is_answer": true
+        },
+        {
+          "option": "物理的なスペアパーツの保管"
+        }
+      ]
+    },
+    {
+      "question": "AR はなぜ複雑な配線作業に有効なのでしょうか?",
+      "options": [
+        {
+          "option": "機械の電源が入らなくなる"
+        },
+        {
+          "option": "電気の必要性を排除します"
+        },
+        {
+          "option": "ワイヤーが見えなくなります"
+        },
+        {
+          "option": "正確な接続ポイントを強調表示します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "産業環境で AR を使用することによる一般的な安全上の利点は何ですか?",
+      "options": [
+        {
+          "option": "マシンのアラートを無視する"
+        },
+        {
+          "option": "すべての安全装置を取り外します"
+        },
+        {
+          "option": "身体的危険の増加"
+        },
+        {
+          "option": "危険を視覚的に警告",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR はフィールド サービス中の在庫管理をどのように支援しますか?",
+      "options": [
+        {
+          "option": "技術者から在庫を隠すことによって"
+        },
+        {
+          "option": "視覚認識による部品の識別による",
+          "is_answer": true
+        },
+        {
+          "option": "インベントリデータベースを削除することで"
+        },
+        {
+          "option": "すべての項目を手動でカウントすることにより、"
+        }
+      ]
+    },
+    {
+      "question": "リモートの専門家による支援の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "専門家に肉体労働をさせるには"
+        },
+        {
+          "option": "現場の技術者を増員するため"
+        },
+        {
+          "option": "出張せずに問題をより迅速に解決するには",
+          "is_answer": true
+        },
+        {
+          "option": "修理の品質を下げるため"
+        }
+      ]
+    },
+    {
+      "question": "段階的な組み立てに最も役立つ AR の機能はどれですか?",
+      "options": [
+        {
+          "option": "物理部品上のデジタルオーバーレイ",
+          "is_answer": true
+        },
+        {
+          "option": "自動メール送信"
+        },
+        {
+          "option": "BGM の再生"
+        },
+        {
+          "option": "ソーシャルメディアの統合"
+        }
+      ]
+    },
+    {
+      "question": "AR における「ヘッドアップ」ディスプレイとは何ですか?",
+      "options": [
+        {
+          "option": "マウスを必要とするディスプレイ"
+        },
+        {
+          "option": "ユーザーの視線に表示される情報",
+          "is_answer": true
+        },
+        {
+          "option": "視界から隠されたディスプレイ"
+        },
+        {
+          "option": "暗闇でのみ動作するディスプレイ"
+        }
+      ]
+    },
+    {
+      "question": "AR は技術者のトレーニング時間にどのような影響を与えますか?",
+      "options": [
+        {
+          "option": "トレーニングが不可能になります"
+        },
+        {
+          "option": "トレーニング時間には影響しない"
+        },
+        {
+          "option": "トレーニング時間が増えます"
+        },
+        {
+          "option": "トレーニング時間を大幅に短縮します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "手術中に 3D CT スキャンを患者の解剖学的構造に直接投影する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "外科医の空間認識能力の向上",
+          "is_answer": true
+        },
+        {
+          "option": "手術のスピードを上げる"
+        },
+        {
+          "option": "手術器具の必要性をなくす"
+        },
+        {
+          "option": "麻酔の必要性を軽減"
+        }
+      ]
+    },
+    {
+      "question": "皮下静脈を視覚化するために、AccuVein などの静脈ファインダーで一般的に使用されているテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "磁気共鳴"
+        },
+        {
+          "option": "X線照射"
+        },
+        {
+          "option": "近赤外線",
+          "is_answer": true
+        },
+        {
+          "option": "超音波"
+        }
+      ]
+    },
+    {
+      "question": "AR 手術シミュレーターは医学生のトレーニングをどのように改善しますか?",
+      "options": [
+        {
+          "option": "病院の電気代を削減することで"
+        },
+        {
+          "option": "医学教科書を完全に置き換えることにより、"
+        },
+        {
+          "option": "リスクのない練習環境を提供することで",
+          "is_answer": true
+        },
+        {
+          "option": "自動で手術を行うことで"
+        }
+      ]
+    },
+    {
+      "question": "「手術ナビゲーション」システムの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "患者の解剖学的構造に対して器具をガイドするため",
+          "is_answer": true
+        },
+        {
+          "option": "手術室を滅菌するには"
+        },
+        {
+          "option": "入院患者の記録を管理するため"
+        },
+        {
+          "option": "患者の心拍数を監視するには"
+        }
+      ]
+    },
+    {
+      "question": "静脈を強調表示して瀉血を補助するためによく使用されるデバイスはどれですか?",
+      "options": [
+        {
+          "option": "アキュヴェイン",
+          "is_answer": true
+        },
+        {
+          "option": "パルスオキシメーター"
+        },
+        {
+          "option": "MRIスキャナー"
+        },
+        {
+          "option": "心電図"
+        }
+      ]
+    },
+    {
+      "question": "リアルタイムの手術ガイダンスに AR を実装する際の主な課題は何ですか?",
+      "options": [
+        {
+          "option": "インターネットアクセスの欠如"
+        },
+        {
+          "option": "患者プライバシー法"
+        },
+        {
+          "option": "手術用ガウンの値段が高い"
+        },
+        {
+          "option": "画像登録の遅延",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR手術における「画像登録」とは何を指しますか?",
+      "options": [
+        {
+          "option": "画像をデータベースに保存する"
+        },
+        {
+          "option": "病院で患者を登録する"
+        },
+        {
+          "option": "3D モデルの印刷"
+        },
+        {
+          "option": "仮想イメージと物理的な解剖学的構造の位置合わせ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "外科訓練における AR の利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "外科医の必要性の減少"
+        },
+        {
+          "option": "再現可能な複雑なシナリオ",
+          "is_answer": true
+        },
+        {
+          "option": "ヒューマンエラーの排除"
+        },
+        {
+          "option": "手術時間の増加"
+        }
+      ]
+    },
+    {
+      "question": "AR 外科用ヘッドセットではどのようなタイプのディスプレイが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "光学式シースルーディスプレイ",
+          "is_answer": true
+        },
+        {
+          "option": "不透明な VR ディスプレイ"
+        },
+        {
+          "option": "標準的なコンピューターモニター"
+        },
+        {
+          "option": "プロジェクタースクリーン"
+        }
+      ]
+    },
+    {
+      "question": "AR は低侵襲手術をどのように支援しますか?",
+      "options": [
+        {
+          "option": "外科医をロボットに置き換えることで"
+        },
+        {
+          "option": "手術部位を冷却することで"
+        },
+        {
+          "option": "内部構造の「X 線ビジョン」を提供することにより",
+          "is_answer": true
+        },
+        {
+          "option": "患者様に音楽を提供することで"
+        }
+      ]
+    },
+    {
+      "question": "AR 手術ナビゲーションにおけるマーカーの役割は何ですか?",
+      "options": [
+        {
+          "option": "外科医に光を提供するために"
+        },
+        {
+          "option": "手術器具にラベルを付けるには"
+        },
+        {
+          "option": "ツールの位置と解剖学的構造を追跡するため",
+          "is_answer": true
+        },
+        {
+          "option": "法的目的で手術を記録するため"
+        }
+      ]
+    },
+    {
+      "question": "AR ベースの手術ナビゲーションから最も恩恵を受ける医療分野はどれですか?",
+      "options": [
+        {
+          "option": "脳神経外科",
+          "is_answer": true
+        },
+        {
+          "option": "一般歯科"
+        },
+        {
+          "option": "検眼"
+        },
+        {
+          "option": "皮膚科"
+        }
+      ]
+    },
+    {
+      "question": "AR と CT スキャンを統合する主な目標は何ですか?",
+      "options": [
+        {
+          "option": "診断データを患者にオーバーレイするには",
+          "is_answer": true
+        },
+        {
+          "option": "CT スキャン ファイルを削除するには"
+        },
+        {
+          "option": "CT スキャンを紙に印刷するには"
+        },
+        {
+          "option": "スキャンを患者に電子メールで送信するには"
+        }
+      ]
+    },
+    {
+      "question": "AR 手術システムにおいて遅延が重大な問題となるのはなぜですか?",
+      "options": [
+        {
+          "option": "仮想オブジェクトと現実のオブジェクトの間にずれが生じる可能性があります",
+          "is_answer": true
+        },
+        {
+          "option": "ヘッドセットが重くなりすぎる"
+        },
+        {
+          "option": "バッテリーの消費量が増える"
+        },
+        {
+          "option": "外科医が話すのを妨げる"
+        }
+      ]
+    },
+    {
+      "question": "手術シミュレーターの「触覚フィードバック」は何を提供しますか?",
+      "options": [
+        {
+          "option": "触覚と抵抗感",
+          "is_answer": true
+        },
+        {
+          "option": "視覚的なアラート"
+        },
+        {
+          "option": "患者の体温データ"
+        },
+        {
+          "option": "聴覚による警告"
+        }
+      ]
+    },
+    {
+      "question": "医学教育における AR の一般的な応用は次のうちどれですか?",
+      "options": [
+        {
+          "option": "解剖学の視覚化",
+          "is_answer": true
+        },
+        {
+          "option": "保険処理"
+        },
+        {
+          "option": "病院の請求"
+        },
+        {
+          "option": "患者のスケジュール設定"
+        }
+      ]
+    },
+    {
+      "question": "静脈の視覚化に AR を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "針のコストが安くなる"
+        },
+        {
+          "option": "より速い血液凝固"
+        },
+        {
+          "option": "静脈穿刺の成功率の向上",
+          "is_answer": true
+        },
+        {
+          "option": "血液検査の必要性の減少"
+        }
+      ]
+    },
+    {
+      "question": "AR はどのように手術の精度を向上させますか?",
+      "options": [
+        {
+          "option": "外科医の作業を迅速化することで"
+        },
+        {
+          "option": "照明の必要性を減らすことで、"
+        },
+        {
+          "option": "リアルタイムのガイダンスオーバーレイを提供することにより",
+          "is_answer": true
+        },
+        {
+          "option": "自動で傷口を洗浄することで"
+        }
+      ]
+    },
+    {
+      "question": "AR手術における「デジタルツイン」とは何ですか?",
+      "options": [
+        {
+          "option": "第二手術室"
+        },
+        {
+          "option": "手術器具の複製セット"
+        },
+        {
+          "option": "患者の解剖学的構造の仮想レプリカ",
+          "is_answer": true
+        },
+        {
+          "option": "予備の外科医"
+        }
+      ]
+    },
+    {
+      "question": "外科医が皮膚を通して静脈の位置を確認できるようにするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "赤外線静脈照明",
+          "is_answer": true
+        },
+        {
+          "option": "X線撮影"
+        },
+        {
+          "option": "レーザー手術"
+        },
+        {
+          "option": "サーマルスキャン"
+        }
+      ]
+    },
+    {
+      "question": "ネイティブ AR アプリに対する WebAR の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "インターネットなしでも動作します"
+        },
+        {
+          "option": "より高いグラフィック忠実度"
+        },
+        {
+          "option": "バッテリーの使用量が少なくなる"
+        },
+        {
+          "option": "アプリのインストールは不要です",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebAR の 3D モデルに一般的に使用されるファイル形式はどれですか?",
+      "options": [
+        {
+          "option": "DOCX"
+        },
+        {
+          "option": "glTF",
+          "is_answer": true
+        },
+        {
+          "option": "エグゼ"
+        },
+        {
+          "option": "MP3"
+        }
+      ]
+    },
+    {
+      "question": "アプリを必要とせずに WebAR ソリューションを提供することで広く知られているプラットフォームはどれですか?",
+      "options": [
+        {
+          "option": "アドビフォトショップ"
+        },
+        {
+          "option": "スポティファイ"
+        },
+        {
+          "option": "第8の壁",
+          "is_answer": true
+        },
+        {
+          "option": "マイクロソフトエクセル"
+        }
+      ]
+    },
+    {
+      "question": "Web 上で AR および VR エクスペリエンスを実現するための標準となる API はどれですか?",
+      "options": [
+        {
+          "option": "ダイレクトX"
+        },
+        {
+          "option": "バルカン"
+        },
+        {
+          "option": "WebXR デバイス API",
+          "is_answer": true
+        },
+        {
+          "option": "OpenGL"
+        }
+      ]
+    },
+    {
+      "question": "iOS デバイスの AR クイック ルックに主に使用されるファイル形式はどれですか?",
+      "options": [
+        {
+          "option": "PNG"
+        },
+        {
+          "option": "USDZ",
+          "is_answer": true
+        },
+        {
+          "option": "ZIP"
+        },
+        {
+          "option": "PDF"
+        }
+      ]
+    },
+    {
+      "question": "ユーザーが WebAR コンテンツにアクセスするための重要な要件は何ですか?",
+      "options": [
+        {
+          "option": "VRヘッドセット"
+        },
+        {
+          "option": "ハイエンドゲーミングPC"
+        },
+        {
+          "option": "ウェブブラウザ",
+          "is_answer": true
+        },
+        {
+          "option": "特定のアプリストアアカウント"
+        }
+      ]
+    },
+    {
+      "question": "WebAR はデバイスの位置を追跡するために通常どのセンサーを使用しますか?",
+      "options": [
+        {
+          "option": "カメラとジャイロスコープ",
+          "is_answer": true
+        },
+        {
+          "option": "Wi-Fi"
+        },
+        {
+          "option": "マイク"
+        },
+        {
+          "option": "ブルートゥース"
+        }
+      ]
+    },
+    {
+      "question": "WebAR の文脈における「AR」は何を表しますか?",
+      "options": [
+        {
+          "option": "高度なレンダリング"
+        },
+        {
+          "option": "拡張現実",
+          "is_answer": true
+        },
+        {
+          "option": "人工ロボット工学"
+        },
+        {
+          "option": "自動応答"
+        }
+      ]
+    },
+    {
+      "question": "WebAR がネイティブ AR よりもアクセスしやすいと考えられるのはなぜですか?",
+      "options": [
+        {
+          "option": "インターネットは必要ありません"
+        },
+        {
+          "option": "オフライン機能"
+        },
+        {
+          "option": "パフォーマンスの向上"
+        },
+        {
+          "option": "ユーザーの負担を軽減",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebAR にとって共通の課題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "アプリが多すぎる"
+        },
+        {
+          "option": "インターネットの欠如"
+        },
+        {
+          "option": "ハードウェアの重量"
+        },
+        {
+          "option": "ブラウザの互換性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebXR デバイス API の主な役割は何ですか?",
+      "options": [
+        {
+          "option": "3Dモデルの編集"
+        },
+        {
+          "option": "画像を圧縮する"
+        },
+        {
+          "option": "Web コンテンツを AR/VR ハードウェアに接続する",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーパスワードの管理"
+        }
+      ]
+    },
+    {
+      "question": "WebAR でデジタル オブジェクトを現実世界にオーバーレイできるテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "ブロックチェーン"
+        },
+        {
+          "option": "人工知能"
+        },
+        {
+          "option": "コンピュータビジョン",
+          "is_answer": true
+        },
+        {
+          "option": "クラウドコンピューティング"
+        }
+      ]
+    },
+    {
+      "question": "「マーカーレス」WebAR エクスペリエンスとは何ですか?",
+      "options": [
+        {
+          "option": "QRコードを利用する"
+        },
+        {
+          "option": "印刷されたターゲットの必要性"
+        },
+        {
+          "option": "GPS トラッカーの使用"
+        },
+        {
+          "option": "物理的な画像を使用しない表面の追跡",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebAR が機能するために不可欠なブラウザ機能はどれですか?",
+      "options": [
+        {
+          "option": "印刷能力"
+        },
+        {
+          "option": "カメラアクセス",
+          "is_answer": true
+        },
+        {
+          "option": "ファイルのダウンロード履歴"
+        },
+        {
+          "option": "ブックマークの同期"
+        }
+      ]
+    },
+    {
+      "question": "WebAR に glTF を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "効率的なロードとレンダリング",
+          "is_answer": true
+        },
+        {
+          "option": "独自の暗号化"
+        },
+        {
+          "option": "ファイルサイズが大きい"
+        },
+        {
+          "option": "デスクトップでのみ動作します"
+        }
+      ]
+    },
+    {
+      "question": "通常、ユーザーはどのようにして WebAR エクスペリエンスをトリガーしますか?",
+      "options": [
+        {
+          "option": "リンクをクリックするか、QR コードをスキャンする",
+          "is_answer": true
+        },
+        {
+          "option": "ソフトウェアアップデートのインストール"
+        },
+        {
+          "option": "新しいアカウントの作成"
+        },
+        {
+          "option": "電話機を再起動する"
+        }
+      ]
+    },
+    {
+      "question": "WebAR における SLAM の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "簡単な言語と数学"
+        },
+        {
+          "option": "ローカリゼーションとマッピングの同時実行",
+          "is_answer": true
+        },
+        {
+          "option": "セキュアリンク認証方式"
+        },
+        {
+          "option": "システムレベルのアクセス管理"
+        }
+      ]
+    },
+    {
+      "question": "WebAR の一般的な使用例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "長い文書を書く"
+        },
+        {
+          "option": "メールの送信"
+        },
+        {
+          "option": "スプレッドシートの管理"
+        },
+        {
+          "option": "バーチャル製品試着",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebAR セッション中にユーザーがブラウザを閉じるとどうなりますか?",
+      "options": [
+        {
+          "option": "モデルはクラウドに保存されます"
+        },
+        {
+          "option": "AR体験は終了します",
+          "is_answer": true
+        },
+        {
+          "option": "アプリはバックグラウンドで継続します"
+        },
+        {
+          "option": "電話が再起動します"
+        }
+      ]
+    },
+    {
+      "question": "WebAR は主にどのタイプのデバイスで実行するように設計されていますか?",
+      "options": [
+        {
+          "option": "アナログ時計"
+        },
+        {
+          "option": "デスクトッププリンター"
+        },
+        {
+          "option": "モバイルデバイス",
+          "is_answer": true
+        },
+        {
+          "option": "スマート冷蔵庫"
+        }
+      ]
+    },
+    {
+      "question": "自動車分野における AR HUD の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "車のエンジンをデジタルディスプレイに置き換えるには"
+        },
+        {
+          "option": "運転中にドライバーに動画を再生するには"
+        },
+        {
+          "option": "車両を自動的に操縦するには"
+        },
+        {
+          "option": "ナビゲーション キューをフロントガラスに直接投影するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Google マップ ライブ ビューで道順を現実世界にオーバーレイできるテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "ビジュアルポジショニングシステム (VPS)",
+          "is_answer": true
+        },
+        {
+          "option": "衛星無線信号"
+        },
+        {
+          "option": "赤外線サーマルイメージング"
+        },
+        {
+          "option": "Bluetooth 近接センサー"
+        }
+      ]
+    },
+    {
+      "question": "スマートフォン画面の代わりに AR HUD を使用することによる重要な安全上の利点は何ですか?",
+      "options": [
+        {
+          "option": "車両の重量が軽減されます"
+        },
+        {
+          "option": "ハンドルが不要になります"
+        },
+        {
+          "option": "ドライバーは道路から目を離さない",
+          "is_answer": true
+        },
+        {
+          "option": "車の最高速度が上がります"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD がナビゲーションの矢印を道路に合わせるために不可欠なセンサーは何ですか?",
+      "options": [
+        {
+          "option": "カメラとIMU（慣性計測ユニット）",
+          "is_answer": true
+        },
+        {
+          "option": "マイク"
+        },
+        {
+          "option": "タイヤ空気圧センサー"
+        },
+        {
+          "option": "車室内温度センサー"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD テクノロジーにおける「視野」(FOV) とは何を指しますか?",
+      "options": [
+        {
+          "option": "ナビゲーション矢印の明るさ"
+        },
+        {
+          "option": "インターネット接続の速度"
+        },
+        {
+          "option": "ディスプレイを通して見える世界の広がり",
+          "is_answer": true
+        },
+        {
+          "option": "車と前の車との車間距離"
+        }
+      ]
+    },
+    {
+      "question": "明るい日光の下で AR HUD に共通する課題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "エンジンのオーバーヒート"
+        },
+        {
+          "option": "高いコントラストと視認性を維持",
+          "is_answer": true
+        },
+        {
+          "option": "燃料消費量の増加"
+        },
+        {
+          "option": "GPS信号の喪失"
+        }
+      ]
+    },
+    {
+      "question": "Google マップの「ライブビュー」の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "ライブ交通ニュースのストリーミング"
+        },
+        {
+          "option": "周囲の様子を動画で録画"
+        },
+        {
+          "option": "AR を使用してリアルタイムで徒歩ルートを提供する",
+          "is_answer": true
+        },
+        {
+          "option": "全世界の3D衛星画像を表示"
+        }
+      ]
+    },
+    {
+      "question": "AR ナビゲーション システムにとって低遅延が重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "HUDユニットのサイズを小さくするには"
+        },
+        {
+          "option": "仮想オブジェクトを現実世界に確実にロックするため",
+          "is_answer": true
+        },
+        {
+          "option": "音声プロンプトの音質を改善するには"
+        },
+        {
+          "option": "バッテリー寿命を節約するには"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD の「仮想画像距離」とは何ですか?",
+      "options": [
+        {
+          "option": "ドライバーとフロントガラスの間の物理的な距離"
+        },
+        {
+          "option": "車が1秒間に進む距離"
+        },
+        {
+          "option": "Bluetooth接続の範囲"
+        },
+        {
+          "option": "AR投影が浮いているように見える見かけの距離",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 投影用の光の生成を担当するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "画像生成ユニット (PGU)",
+          "is_answer": true
+        },
+        {
+          "option": "フロントガラス"
+        },
+        {
+          "option": "エンジン制御モジュール"
+        },
+        {
+          "option": "ステアリングホイールセンサー"
+        }
+      ]
+    },
+    {
+      "question": "歩行者ナビゲーションに AR を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "ユーザーは歩きながらゲームをプレイできるようになります"
+        },
+        {
+          "option": "携帯電話が軽くなります"
+        },
+        {
+          "option": "ユーザーが複雑な都市環境で自分自身の位置を把握するのに役立ちます",
+          "is_answer": true
+        },
+        {
+          "option": "コンパスの必要性を置き換えます"
+        }
+      ]
+    },
+    {
+      "question": "一部の AR HUD システムの「コンバイナー」の機能は何ですか?",
+      "options": [
+        {
+          "option": "ドライバーの目に画像を反射する透明な表面",
+          "is_answer": true
+        },
+        {
+          "option": "GPS 信号と Wi-Fi 信号を組み合わせるデバイス"
+        },
+        {
+          "option": "HUDプロジェクター用の冷却システム"
+        },
+        {
+          "option": "2つの異なる地図を結合するソフトウェア"
+        }
+      ]
+    },
+    {
+      "question": "AR ナビゲーションは車線誘導をどのように改善しますか?",
+      "options": [
+        {
+          "option": "ドライバーが走行すべき車線に直接矢印を描くことにより、",
+          "is_answer": true
+        },
+        {
+          "option": "車の塗装の色を変えることで"
+        },
+        {
+          "option": "順番を逃したときに大音量の音楽を流すことによって"
+        },
+        {
+          "option": "車に自動ブレーキをかけることで、"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD キャリブレーションの一般的な要件は何ですか?",
+      "options": [
+        {
+          "option": "車のソフトウェアを 1 時間ごとに更新する"
+        },
+        {
+          "option": "車の外装を毎日掃除する"
+        },
+        {
+          "option": "ドライバーの目の位置に投影を合わせる",
+          "is_answer": true
+        },
+        {
+          "option": "5Gネットワークに接続する"
+        }
+      ]
+    },
+    {
+      "question": "最新の AR HUD ではどのタイプのディスプレイ テクノロジーがよく使用されますか?",
+      "options": [
+        {
+          "option": "DLP (デジタル ライト プロセッシング) または LCoS",
+          "is_answer": true
+        },
+        {
+          "option": "CRT (陰極線管)"
+        },
+        {
+          "option": "プラズマディスプレイ"
+        },
+        {
+          "option": "Eインクディスプレイ"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD における「情報過多」の主なリスクは何ですか?",
+      "options": [
+        {
+          "option": "車を急停止させる原因となる"
+        },
+        {
+          "option": "ダッシュボードの重量を増やす"
+        },
+        {
+          "option": "ドライバーの注意を道路からそらす",
+          "is_answer": true
+        },
+        {
+          "option": "ディスプレイの明るさを下げる"
+        }
+      ]
+    },
+    {
+      "question": "AR ナビゲーションの文脈における「SLAM」は何を表しますか?",
+      "options": [
+        {
+          "option": "システムレベル分析モジュール"
+        },
+        {
+          "option": "ローカリゼーションとマッピングの同時実行",
+          "is_answer": true
+        },
+        {
+          "option": "センサーの位置とマッピング"
+        },
+        {
+          "option": "制限速度と自動監視"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 搭載車ではフロントガラスが特別にコーティングされていることが多いのはなぜですか?",
+      "options": [
+        {
+          "option": "ガラスを防弾にするために"
+        },
+        {
+          "option": "投写映像の反射を改善するには",
+          "is_answer": true
+        },
+        {
+          "option": "車の汚れを防ぐために"
+        },
+        {
+          "option": "空の色を変えるには"
+        }
+      ]
+    },
+    {
+      "question": "トンネル内でのナビゲーションに AR を使用する利点は何ですか?",
+      "options": [
+        {
+          "option": "GPS信号が弱い場合でもガイダンスを提供できます",
+          "is_answer": true
+        },
+        {
+          "option": "自動的に車の速度が上がります"
+        },
+        {
+          "option": "ドライバーの目を覚ますために音楽を再生します"
+        },
+        {
+          "option": "トンネルの明かりが明るくなります"
+        }
+      ]
+    },
+    {
+      "question": "AR ナビゲーションの重要な機能は次のうちどれですか?",
+      "options": [
+        {
+          "option": "視覚的な手がかりのない音声のみのナビゲーション"
+        },
+        {
+          "option": "シンプルな2D地図スクロール"
+        },
+        {
+          "option": "実際の環境に重ねられたコンテキストを意識した指示",
+          "is_answer": true
+        },
+        {
+          "option": "テキストのみの説明"
+        }
+      ]
+    },
+    {
+      "question": "IKEA Place がユーザーの家に実物大の寸法で家具を配置できるようにするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "QRコードのスキャン"
+        },
+        {
+          "option": "GPS追跡"
+        },
+        {
+          "option": "ARKit/ARCore プレーン検出",
+          "is_answer": true
+        },
+        {
+          "option": "クラウドコンピューティング"
+        }
+      ]
+    },
+    {
+      "question": "ロレアルのようなブランドにとって、バーチャル メイクアップ試着の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "顧客の信頼の向上と返品の削減",
+          "is_answer": true
+        },
+        {
+          "option": "実店舗を完全に置き換える"
+        },
+        {
+          "option": "インターネット速度を下げる"
+        },
+        {
+          "option": "カメラの必要性をなくす"
+        }
+      ]
+    },
+    {
+      "question": "AR アプリが物理環境をマッピングするために最も重要なセンサーはどれですか?",
+      "options": [
+        {
+          "option": "マイク"
+        },
+        {
+          "option": "カメラと深度センサー",
+          "is_answer": true
+        },
+        {
+          "option": "ブルートゥース"
+        },
+        {
+          "option": "スピーカー"
+        }
+      ]
+    },
+    {
+      "question": "「仮想試着」(VTO) は、デジタル アイテムをユーザーにオーバーレイするために主に何に依存していますか?",
+      "options": [
+        {
+          "option": "コンピュータービジョンと顔の追跡",
+          "is_answer": true
+        },
+        {
+          "option": "磁気共鳴"
+        },
+        {
+          "option": "熱画像処理"
+        },
+        {
+          "option": "電波"
+        }
+      ]
+    },
+    {
+      "question": "仮想靴のサイジングにおいて、AR を使用する主な目的は何ですか?",
+      "options": [
+        {
+          "option": "正確な足の測定によりサイズの誤差を軽減します",
+          "is_answer": true
+        },
+        {
+          "option": "靴の重量を増やす"
+        },
+        {
+          "option": "靴の色を変える"
+        },
+        {
+          "option": "ユーザーの位置を追跡する"
+        }
+      ]
+    },
+    {
+      "question": "AR における物理オブジェクトのデジタル表現を指す用語は何ですか?",
+      "options": [
+        {
+          "option": "音声ファイル"
+        },
+        {
+          "option": "スプレッドシート"
+        },
+        {
+          "option": "2Dテキスト"
+        },
+        {
+          "option": "3Dモデル",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 小売アプリケーションにとって共通の課題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "照明条件と表面の質感",
+          "is_answer": true
+        },
+        {
+          "option": "画面の明るさ"
+        },
+        {
+          "option": "インターネットの欠如"
+        },
+        {
+          "option": "バッテリーの使用量"
+        }
+      ]
+    },
+    {
+      "question": "AR 小売業の文脈における「オクルージョン」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "画面がオフになる"
+        },
+        {
+          "option": "アプリがクラッシュする"
+        },
+        {
+          "option": "物体が消える"
+        },
+        {
+          "option": "デジタルオブジェクトが現実世界のオブジェクトの後ろに隠れている",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "小売業者が家具の視覚化に AR を使用するのはなぜですか?",
+      "options": [
+        {
+          "option": "製品の欠陥を隠すため"
+        },
+        {
+          "option": "お客様が自分の空間で製品を視覚化できるようにする",
+          "is_answer": true
+        },
+        {
+          "option": "アイテムの価格を上げるには"
+        },
+        {
+          "option": "ユーザーの銀行詳細を追跡するには"
+        }
+      ]
+    },
+    {
+      "question": "開発者向けに ARKit を提供するモバイル プラットフォームはどれですか?",
+      "options": [
+        {
+          "option": "iOS（アップル）",
+          "is_answer": true
+        },
+        {
+          "option": "MS-DOS"
+        },
+        {
+          "option": "Linux"
+        },
+        {
+          "option": "窓"
+        }
+      ]
+    },
+    {
+      "question": "AR における「SLAM」の主な役割は何ですか?",
+      "options": [
+        {
+          "option": "ローカリゼーションとマッピングの同時実行",
+          "is_answer": true
+        },
+        {
+          "option": "シンプルな位置と移動"
+        },
+        {
+          "option": "体系的な光と動き"
+        },
+        {
+          "option": "標準的なレイアウトと寸法"
+        }
+      ]
+    },
+    {
+      "question": "仮想試着が環境にもたらす利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "電力消費量の増加"
+        },
+        {
+          "option": "プラスチック使用量の増加"
+        },
+        {
+          "option": "紙の無駄が増える"
+        },
+        {
+          "option": "製品返品の減少による二酸化炭素排出量の削減",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARアプリがスマートフォンで機能するには何が必要ですか?",
+      "options": [
+        {
+          "option": "カメラとモーションセンサー",
+          "is_answer": true
+        },
+        {
+          "option": "プリンター"
+        },
+        {
+          "option": "固定電話接続"
+        },
+        {
+          "option": "物理キーボード"
+        }
+      ]
+    },
+    {
+      "question": "AR はオンライン ショッピング エクスペリエンスをどのように強化しますか?",
+      "options": [
+        {
+          "option": "ウェブサイトの速度を遅くすることで"
+        },
+        {
+          "option": "すべての画像を削除すると、"
+        },
+        {
+          "option": "オンラインショッピングとオフラインショッピングの間のギャップを埋めることで",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーに店舗への訪問を強制することで、"
+        }
+      ]
+    },
+    {
+      "question": "「マーカーレスAR」の目的は何ですか？",
+      "options": [
+        {
+          "option": "To disable the camera"
+        },
+        {
+          "option": "特定の画像ターゲットを必要とせずにオブジェクトを追跡するには",
+          "is_answer": true
+        },
+        {
+          "option": "床に物理的なマーカーを必要とする場合"
+        },
+        {
+          "option": "QR コードのみを使用するには"
+        }
+      ]
+    },
+    {
+      "question": "AR ベースの家具配置アプリで知られる企業はどこですか?",
+      "options": [
+        {
+          "option": "Netflix"
+        },
+        {
+          "option": "IKEA",
+          "is_answer": true
+        },
+        {
+          "option": "ツイッター"
+        },
+        {
+          "option": "スポティファイ"
+        }
+      ]
+    },
+    {
+      "question": "仮想靴のサイズ調整に AR を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "靴を高価に見せる"
+        },
+        {
+          "option": "送料の値上げ"
+        },
+        {
+          "option": "購入前の適合に対する不安を軽減",
+          "is_answer": true
+        },
+        {
+          "option": "Changing the shoe design"
+        }
+      ]
+    },
+    {
+      "question": "AR 小売業における「デジタル ツイン」とは何ですか?",
+      "options": [
+        {
+          "option": "セカンダリカメラ"
+        },
+        {
+          "option": "アプリのバックアップ"
+        },
+        {
+          "option": "ユーザーの携帯電話のコピー"
+        },
+        {
+          "option": "物理製品の仮想レプリカ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "一般的な AR 小売機能は次のうちどれですか?",
+      "options": [
+        {
+          "option": "メガネのバーチャル試着",
+          "is_answer": true
+        },
+        {
+          "option": "オフラインで音楽を再生する"
+        },
+        {
+          "option": "税金の計算"
+        },
+        {
+          "option": "メールの送信"
+        }
+      ]
+    },
+    {
+      "question": "AR における「視野」(FOV) とは何を指しますか?",
+      "options": [
+        {
+          "option": "装置を通して見える世界の広がり",
+          "is_answer": true
+        },
+        {
+          "option": "インターネットの速度"
+        },
+        {
+          "option": "画面の明るさ"
+        },
+        {
+          "option": "オーディオの音量"
+        }
+      ]
+    },
+    {
+      "question": "Niantic Lightship ARDK を開発した会社はどこですか?",
+      "options": [
+        {
+          "option": "Google"
+        },
+        {
+          "option": "任天堂"
+        },
+        {
+          "option": "ナイアンティック",
+          "is_answer": true
+        },
+        {
+          "option": "団結"
+        }
+      ]
+    },
+    {
+      "question": "Pokémon GO が世界中でリリースされ、文化現象となったのは何年ですか?",
+      "options": [
+        {
+          "option": "2018年"
+        },
+        {
+          "option": "2016年",
+          "is_answer": true
+        },
+        {
+          "option": "2020年"
+        },
+        {
+          "option": "2014年"
+        }
+      ]
+    },
+    {
+      "question": "Pokémon GO が仮想オブジェクトを現実世界の場所に配置するために使用する主なテクノロジーは何ですか?",
+      "options": [
+        {
+          "option": "NFC"
+        },
+        {
+          "option": "赤外線"
+        },
+        {
+          "option": "GPS",
+          "is_answer": true
+        },
+        {
+          "option": "ブルートゥース"
+        }
+      ]
+    },
+    {
+      "question": "AR の特定の物理的な場所にデジタル コンテンツを固定するプロセスを指す用語は何ですか?",
+      "options": [
+        {
+          "option": "Geospatial anchoring",
+          "is_answer": true
+        },
+        {
+          "option": "Object tracking"
+        },
+        {
+          "option": "Cloud mapping"
+        },
+        {
+          "option": "画像認識"
+        }
+      ]
+    },
+    {
+      "question": "AR オブジェクトを現実世界のオブジェクトで遮ることができる Lightship エンジンの機能はどれですか?",
+      "options": [
+        {
+          "option": "Semantic segmentation"
+        },
+        {
+          "option": "Surface detection"
+        },
+        {
+          "option": "Light estimation"
+        },
+        {
+          "option": "深度センシング",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ゲームにおける「ポケストップ」の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "To trade Pokémon"
+        },
+        {
+          "option": "ジムと対戦するには"
+        },
+        {
+          "option": "アイテムを集めるには",
+          "is_answer": true
+        },
+        {
+          "option": "アバターを変更するには"
+        }
+      ]
+    },
+    {
+      "question": "Pokémon GO の位置ベースの追跡にとって最も重要なセンサーはどれですか?",
+      "options": [
+        {
+          "option": "GPS",
+          "is_answer": true
+        },
+        {
+          "option": "ジャイロスコープ"
+        },
+        {
+          "option": "加速度計"
+        },
+        {
+          "option": "磁力計"
+        }
+      ]
+    },
+    {
+      "question": "モバイル ゲームの文脈における AR は何を表しますか?",
+      "options": [
+        {
+          "option": "拡張現実",
+          "is_answer": true
+        },
+        {
+          "option": "高度なレンダリング"
+        },
+        {
+          "option": "人工現実"
+        },
+        {
+          "option": "自動応答"
+        }
+      ]
+    },
+    {
+      "question": "開発者が独自の位置ベースの AR ゲームを構築できる Niantic プラットフォームはどれですか?",
+      "options": [
+        {
+          "option": "ARKit"
+        },
+        {
+          "option": "ライトシップ",
+          "is_answer": true
+        },
+        {
+          "option": "ARコア"
+        },
+        {
+          "option": "ユニティAR"
+        }
+      ]
+    },
+    {
+      "question": "複数のプレイヤーが同じ AR 要素を見る、Pokémon GO の「共有」側面を表す用語は何ですか?",
+      "options": [
+        {
+          "option": "オフラインAR"
+        },
+        {
+          "option": "シングルプレイヤーモード"
+        },
+        {
+          "option": "マルチプレイヤー AR",
+          "is_answer": true
+        },
+        {
+          "option": "静的AR"
+        }
+      ]
+    },
+    {
+      "question": "Niantic Lightship エンジンのコア コンポーネントは次のうちどれですか?",
+      "options": [
+        {
+          "option": "クラウドストレージ"
+        },
+        {
+          "option": "触覚フィードバック"
+        },
+        {
+          "option": "音声認識"
+        },
+        {
+          "option": "メッシング",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "プレイヤーが野生のポケモンと対話する主な方法は何ですか?",
+      "options": [
+        {
+          "option": "Scanning QR codes"
+        },
+        {
+          "option": "Throwing Poké Balls",
+          "is_answer": true
+        },
+        {
+          "option": "音声コマンド"
+        },
+        {
+          "option": "Drawing shapes"
+        }
+      ]
+    },
+    {
+      "question": "AR ゲームにおける「地理空間」とは何を指しますか?",
+      "options": [
+        {
+          "option": "Graphic design quality"
+        },
+        {
+          "option": "Sound effects"
+        },
+        {
+          "option": "物理的な場所に関連するデータ",
+          "is_answer": true
+        },
+        {
+          "option": "Player score"
+        }
+      ]
+    },
+    {
+      "question": "AR オブジェクトがテーブルや床の上に置かれているように見えるのに役立つ機能はどれですか?",
+      "options": [
+        {
+          "option": "色補正"
+        },
+        {
+          "option": "Face tracking"
+        },
+        {
+          "option": "Surface detection",
+          "is_answer": true
+        },
+        {
+          "option": "オーディオの空間化"
+        }
+      ]
+    },
+    {
+      "question": "Pokémon GO における「ジム」の役割は何ですか?",
+      "options": [
+        {
+          "option": "トレーディングアイテム"
+        },
+        {
+          "option": "アイテムの購入"
+        },
+        {
+          "option": "癒しのポケモン"
+        },
+        {
+          "option": "チームベースの戦い",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR が環境の照明条件を理解できるようにするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "モーショントラッキング"
+        },
+        {
+          "option": "物体検出"
+        },
+        {
+          "option": "深度マッピング"
+        },
+        {
+          "option": "光の推定",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "屋外 AR ゲームの主な課題は何ですか?",
+      "options": [
+        {
+          "option": "バッテリー寿命"
+        },
+        {
+          "option": "変化する照明と天候",
+          "is_answer": true
+        },
+        {
+          "option": "インターネット速度"
+        },
+        {
+          "option": "デバイスの重量"
+        }
+      ]
+    },
+    {
+      "question": "AR 開発に Lightship を使用する主な利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "限定的なデバイスのサポート"
+        },
+        {
+          "option": "低解像度のグラフィックス"
+        },
+        {
+          "option": "オフラインゲームプレイのみ"
+        },
+        {
+          "option": "現実世界のスケールマッピング",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR における「セマンティック セグメンテーション」の目的は何ですか?",
+      "options": [
+        {
+          "option": "シーン内のオブジェクトのタイプを識別する",
+          "is_answer": true
+        },
+        {
+          "option": "プレーヤーの動きを追跡する"
+        },
+        {
+          "option": "メニューの表示"
+        },
+        {
+          "option": "音声の録音"
+        }
+      ]
+    },
+    {
+      "question": "Pokémon GO の「カメラビュー」に不可欠なデバイスコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "振動モーター"
+        },
+        {
+          "option": "スピーカー"
+        },
+        {
+          "option": "マイク"
+        },
+        {
+          "option": "カメラセンサー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR における空間アンカーの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "仮想コンテンツを現実世界の特定の場所に固定するには",
+          "is_answer": true
+        },
+        {
+          "option": "デバイスのバッテリー寿命を延ばすには"
+        },
+        {
+          "option": "アプリの背景色を変更するには"
+        },
+        {
+          "option": "カメラの解像度を向上するには"
+        }
+      ]
+    },
+    {
+      "question": "複数のユーザーが同じ AR オブジェクトを同時に見ることができる機能はどれですか?",
+      "options": [
+        {
+          "option": "ローカルストレージ"
+        },
+        {
+          "option": "オフラインレンダリング"
+        },
+        {
+          "option": "Bluetooth ペアリング"
+        },
+        {
+          "option": "クラウドアンカー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Cloud Anchor セッションをホストするには何が必要ですか?",
+      "options": [
+        {
+          "option": "インターネット接続",
+          "is_answer": true
+        },
+        {
+          "option": "特定の GPS 座標"
+        },
+        {
+          "option": "ハイエンドVRヘッドセット"
+        },
+        {
+          "option": "床上の物理的なマーカー"
+        }
+      ]
+    },
+    {
+      "question": "クラウド アンカーが「永続的」とみなされるのはなぜですか?",
+      "options": [
+        {
+          "option": "継続的なユーザー入力が必要です"
+        },
+        {
+          "option": "異なるセッション間でも同じ場所に留まります",
+          "is_answer": true
+        },
+        {
+          "option": "アプリのバージョンが自動的に更新されます"
+        },
+        {
+          "option": "これらはユーザーのローカル RAM に保存されます"
+        }
+      ]
+    },
+    {
+      "question": "Cloud Anchor セッション中にユーザーがインターネット接続を失った場合はどうなりますか?",
+      "options": [
+        {
+          "option": "デバイスは自動的にシャットダウンします"
+        },
+        {
+          "option": "ARオブジェクトが見えなくなります"
+        },
+        {
+          "option": "アンカーの解決または更新に失敗する可能性があります",
+          "is_answer": true
+        },
+        {
+          "option": "アプリはすべてのユーザーデータを削除します"
+        }
+      ]
+    },
+    {
+      "question": "空間アンカーの環境をマッピングするために通常どのテクノロジーが使用されますか?",
+      "options": [
+        {
+          "option": "磁気センサー"
+        },
+        {
+          "option": "赤外線レーザー"
+        },
+        {
+          "option": "視覚的特徴点",
+          "is_answer": true
+        },
+        {
+          "option": "音声の波"
+        }
+      ]
+    },
+    {
+      "question": "以前に保存したクラウド アンカーを取得するプロセスは何と呼ばれますか?",
+      "options": [
+        {
+          "option": "アンカリング"
+        },
+        {
+          "option": "ホスティング"
+        },
+        {
+          "option": "マッピング"
+        },
+        {
+          "option": "解決する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "小売業で Cloud Anchors を使用する主な利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "デバイスのバッテリー容量を増やす"
+        },
+        {
+          "option": "インターネット速度の向上"
+        },
+        {
+          "option": "製品の価格を下げる"
+        },
+        {
+          "option": "AR ショッピング体験の共有",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR アンカーのコンテキストにおける「特徴点」とは何ですか?",
+      "options": [
+        {
+          "option": "カメラレンズの明るさ"
+        },
+        {
+          "option": "追跡に使用される環境内の明確な視点",
+          "is_answer": true
+        },
+        {
+          "option": "画面上のボタン"
+        },
+        {
+          "option": "仮想オブジェクトの特定の色"
+        }
+      ]
+    },
+    {
+      "question": "Cloud Anchors は Android や iOS などの異なるオペレーティング システム間で動作しますか?",
+      "options": [
+        {
+          "option": "はい、クロスプラットフォームです",
+          "is_answer": true
+        },
+        {
+          "option": "デバイスが同じブランドの場合のみ"
+        },
+        {
+          "option": "いいえ、iOS でのみ動作します"
+        },
+        {
+          "option": "いいえ、Android でのみ動作します"
+        }
+      ]
+    },
+    {
+      "question": "この文脈における ARCore/ARKit クラウド サービスの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "ユーザーパスワードの管理"
+        },
+        {
+          "option": "オーディオ入力の処理"
+        },
+        {
+          "option": "アンカーデータの保存と共有",
+          "is_answer": true
+        },
+        {
+          "option": "3Dグラフィックスのレンダリング"
+        }
+      ]
+    },
+    {
+      "question": "空間アンカーの精度に最も悪影響を与える要因はどれですか?",
+      "options": [
+        {
+          "option": "床の色"
+        },
+        {
+          "option": "高速インターネット"
+        },
+        {
+          "option": "広い部屋のサイズ"
+        },
+        {
+          "option": "照明条件が悪い",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Cloud Anchors の「ホスティング」フェーズとは何ですか?",
+      "options": [
+        {
+          "option": "デバイスの電源を入れる"
+        },
+        {
+          "option": "アンカーデータをクラウドにアップロードする",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーの写真を撮る"
+        },
+        {
+          "option": "アプリをダウンロードする"
+        }
+      ]
+    },
+    {
+      "question": "アンカーを作成するときにデバイスを移動させることが重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "さまざまな角度からより多くの特徴点をキャプチャするには",
+          "is_answer": true
+        },
+        {
+          "option": "画面の明るさを調整するには"
+        },
+        {
+          "option": "より高速な Wi-Fi に接続するには"
+        },
+        {
+          "option": "バッテリーをより早く充電するには"
+        }
+      ]
+    },
+    {
+      "question": "「共有 AR」体験とは何ですか?",
+      "options": [
+        {
+          "option": "携帯電話で 2D ビデオを視聴する"
+        },
+        {
+          "option": "複数のユーザーが同じ仮想コンテンツを操作する",
+          "is_answer": true
+        },
+        {
+          "option": "シングルプレイヤー ゲームをプレイする 1 人のユーザー"
+        },
+        {
+          "option": "インターネットを閲覧するユーザー"
+        }
+      ]
+    },
+    {
+      "question": "クラウド アンカーの一般的な使用例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "天気予報の最新情報を確認する"
+        },
+        {
+          "option": "コラボレーションによるインテリアデザイン",
+          "is_answer": true
+        },
+        {
+          "option": "メールの送信"
+        },
+        {
+          "option": "オフラインで音楽を再生する"
+        }
+      ]
+    },
+    {
+      "question": "アンカーの「解決」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "アンカーをメールで共有する"
+        },
+        {
+          "option": "アンカーの名前を変更する"
+        },
+        {
+          "option": "クラウドからアンカーを削除する"
+        },
+        {
+          "option": "現在の環境でのアンカーの位置を見つける",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Cloud Anchors は環境の変化にどのように対処しますか?",
+      "options": [
+        {
+          "option": "特徴点を利用して空間を再認識する",
+          "is_answer": true
+        },
+        {
+          "option": "自分自身を自動的に削除します"
+        },
+        {
+          "option": "彼らは環境を完全に無視します"
+        },
+        {
+          "option": "1時間ごとに手動でリセットする必要がある"
+        }
+      ]
+    },
+    {
+      "question": "ローカル アンカーよりもクラウド アンカーを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "クロスデバイスの永続性",
+          "is_answer": true
+        },
+        {
+          "option": "インターネット要件なし"
+        },
+        {
+          "option": "処理速度の高速化"
+        },
+        {
+          "option": "データ使用量の削減"
+        }
+      ]
+    },
+    {
+      "question": "AR アンカーの初期配置に重要なセンサーはどれですか?",
+      "options": [
+        {
+          "option": "カメラ",
+          "is_answer": true
+        },
+        {
+          "option": "スピーカー"
+        },
+        {
+          "option": "ブルートゥース"
+        },
+        {
+          "option": "マイク"
+        }
+      ]
+    },
+    {
+      "question": "AR ヘッドセットにおける Micro-OLED ディスプレイの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "電気を使わずに発光する能力"
+        },
+        {
+          "option": "LCDよりも消費電力が低い"
+        },
+        {
+          "option": "物理的な画面の寸法が大きくなる"
+        },
+        {
+          "option": "高い画素密度とコンパクトなサイズ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "VR ヘッドセットの光路を折り曲げて厚みを減らすために一般的に使用される光学コンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "パンケーキレンズ",
+          "is_answer": true
+        },
+        {
+          "option": "凸面鏡"
+        },
+        {
+          "option": "回折格子"
+        },
+        {
+          "option": "凹面プリズム"
+        }
+      ]
+    },
+    {
+      "question": "ハイエンドのマイクロ OLED ディスプレイの一般的なピクセル密度のしきい値はどれくらいですか?",
+      "options": [
+        {
+          "option": "100～200ppiの間"
+        },
+        {
+          "option": "500ppi未満"
+        },
+        {
+          "option": "3,000ppi以上",
+          "is_answer": true
+        },
+        {
+          "option": "ちょうど 1,000 ppi"
+        }
+      ]
+    },
+    {
+      "question": "AR グラスでは回折導波路はどのように機能しますか?",
+      "options": [
+        {
+          "option": "曲面鏡に光を反射させることで"
+        },
+        {
+          "option": "液晶シャッターを採用することで"
+        },
+        {
+          "option": "ナノ構造を使用して目に光を回折させることにより",
+          "is_answer": true
+        },
+        {
+          "option": "網膜に直接映像を投影することで、"
+        }
+      ]
+    },
+    {
+      "question": "屋外 AR ディスプレイのパフォーマンスに高輝度が不可欠なのはなぜですか?",
+      "options": [
+        {
+          "option": "ヘッドセットの重量を軽減するには"
+        },
+        {
+          "option": "周囲の太陽光の干渉を克服するには",
+          "is_answer": true
+        },
+        {
+          "option": "バッテリー寿命を延ばすには"
+        },
+        {
+          "option": "音質を向上させるには"
+        }
+      ]
+    },
+    {
+      "question": "マイクロOLEDディスプレイの基板に使用される主な材料は何ですか?",
+      "options": [
+        {
+          "option": "ガラス"
+        },
+        {
+          "option": "アルミニウム"
+        },
+        {
+          "option": "シリコン (Si-OLED)",
+          "is_answer": true
+        },
+        {
+          "option": "プラスチック"
+        }
+      ]
+    },
+    {
+      "question": "光を導くために部分反射面を使用する導波路のタイプはどれですか?",
+      "options": [
+        {
+          "option": "回折導波路"
+        },
+        {
+          "option": "反射導波路",
+          "is_answer": true
+        },
+        {
+          "option": "偏光導波路"
+        },
+        {
+          "option": "ホログラフィック導波路"
+        }
+      ]
+    },
+    {
+      "question": "VR におけるパンケーキ レンズの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "体重の増加"
+        },
+        {
+          "option": "消費電力が高い"
+        },
+        {
+          "option": "解像度が低い"
+        },
+        {
+          "option": "焦点距離の短縮とフォームファクターの薄型化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ディスプレイ技術の「ppi」は何の略ですか?",
+      "options": [
+        {
+          "option": "照明あたりのピクセル数"
+        },
+        {
+          "option": "1 インチあたりのピクセル数",
+          "is_answer": true
+        },
+        {
+          "option": "インターフェイスあたりの電力"
+        },
+        {
+          "option": "画像ごとの処理"
+        }
+      ]
+    },
+    {
+      "question": "Micro-OLED が高輝度を達成できるのはどの技術ですか?",
+      "options": [
+        {
+          "option": "単層OLED"
+        },
+        {
+          "option": "タンデムOLED構造",
+          "is_answer": true
+        },
+        {
+          "option": "低電圧LED"
+        },
+        {
+          "option": "パッシブマトリックス駆動"
+        }
+      ]
+    },
+    {
+      "question": "導波路ディスプレイにおける「射出瞳」の役割は何ですか?",
+      "options": [
+        {
+          "option": "バッテリーコネクター"
+        },
+        {
+          "option": "冷却の仕組み"
+        },
+        {
+          "option": "光源の強度"
+        },
+        {
+          "option": "画像を見るために目の位置を決めなければならない領域",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "回折導波路にとって課題となるのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "ガラスの重さ"
+        },
+        {
+          "option": "透明性の欠如"
+        },
+        {
+          "option": "色の均一性と効率",
+          "is_answer": true
+        },
+        {
+          "option": "色を表示できない"
+        }
+      ]
+    },
+    {
+      "question": "Micro-OLED のような自発光ディスプレイの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "バックライトは不要です",
+          "is_answer": true
+        },
+        {
+          "option": "液晶を採用"
+        },
+        {
+          "option": "暗い部屋でのみ動作します"
+        },
+        {
+          "option": "強力なバックライトが必要"
+        }
+      ]
+    },
+    {
+      "question": "導波管内の「結合グレーティング」の目的は何ですか?",
+      "options": [
+        {
+          "option": "周囲の光を遮断するには"
+        },
+        {
+          "option": "バッテリーの電力を消耗するには"
+        },
+        {
+          "option": "導波路に光を注入するには",
+          "is_answer": true
+        },
+        {
+          "option": "体重を増やすには"
+        }
+      ]
+    },
+    {
+      "question": "反射導波路によって使用される光学現象はどれですか?",
+      "options": [
+        {
+          "option": "全内部反射 (TIR)",
+          "is_answer": true
+        },
+        {
+          "option": "回折のみ"
+        },
+        {
+          "option": "屈折のみ"
+        },
+        {
+          "option": "吸収"
+        }
+      ]
+    },
+    {
+      "question": "AR では LCD よりも Micro-OLED が好まれるのはなぜですか?",
+      "options": [
+        {
+          "option": "液晶ディスプレイは製造コストが安い"
+        },
+        {
+          "option": "LCDの方が画素密度が高い"
+        },
+        {
+          "option": "液晶がいつも明るくなる"
+        },
+        {
+          "option": "より高いコントラスト比とより高速な応答",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 光学における「アイボックス」の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "電源ユニット"
+        },
+        {
+          "option": "冷却ファン"
+        },
+        {
+          "option": "ユーザーが虚像を見ることができる空間領域",
+          "is_answer": true
+        },
+        {
+          "option": "メガネの収納ボックスです"
+        }
+      ]
+    },
+    {
+      "question": "Micro-OLED テクノロジーにおける「タンデム」とは何を指しますか?",
+      "options": [
+        {
+          "option": "デュアルプロセッサ"
+        },
+        {
+          "option": "電池を2個使用する場合"
+        },
+        {
+          "option": "複数の発光層を積層する",
+          "is_answer": true
+        },
+        {
+          "option": "2 つの独立したレンズ"
+        }
+      ]
+    },
+    {
+      "question": "導波管ディスプレイの視野 (FOV) を最も制限する要因はどれですか?",
+      "options": [
+        {
+          "option": "フレームの色"
+        },
+        {
+          "option": "デバイスの重量"
+        },
+        {
+          "option": "バッテリーのサイズ"
+        },
+        {
+          "option": "総内部反射角の制限",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「アウトカップリング」回折格子の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "光を導波管から目に導くには",
+          "is_answer": true
+        },
+        {
+          "option": "デバイスを充電するには"
+        },
+        {
+          "option": "ブルーライトを除去するには"
+        },
+        {
+          "option": "ビデオを録画するには"
+        }
+      ]
+    },
+    {
+      "question": "Apple Vision Pro は UI 要素を選択するために主にどの対話方法を使用しますか?",
+      "options": [
+        {
+          "option": "見つめてつまむ",
+          "is_answer": true
+        },
+        {
+          "option": "音声コマンドのみ"
+        },
+        {
+          "option": "物理的なマウスのクリック"
+        },
+        {
+          "option": "外部ジョイスティック"
+        }
+      ]
+    },
+    {
+      "question": "Leap Motionでハンドトラッキングに使用されている主なテクノロジーは何ですか?",
+      "options": [
+        {
+          "option": "超音波"
+        },
+        {
+          "option": "感圧マット"
+        },
+        {
+          "option": "磁気共鳴"
+        },
+        {
+          "option": "赤外線センサー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR インタラクションの文脈における NUI は何を表しますか?",
+      "options": [
+        {
+          "option": "ネットワーク化されたユーザーインターフェイス"
+        },
+        {
+          "option": "ニューラルユーザーインタラクション"
+        },
+        {
+          "option": "自然なユーザーインターフェイス",
+          "is_answer": true
+        },
+        {
+          "option": "非線形ユーザー入力"
+        }
+      ]
+    },
+    {
+      "question": "アイトラッキングにおける「中心窩レンダリング」技術は何に使用されますか?",
+      "options": [
+        {
+          "option": "色の精度を調整する"
+        },
+        {
+          "option": "ユーザーが見ている場所のみを高精細にレンダリングすることでパフォーマンスを最適化します。",
+          "is_answer": true
+        },
+        {
+          "option": "画面の明るさを調整する"
+        },
+        {
+          "option": "目の動きの速度を追跡する"
+        }
+      ]
+    },
+    {
+      "question": "AR でリング コントローラーを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "正確な指の追跡と触覚フィードバック",
+          "is_answer": true
+        },
+        {
+          "option": "バッテリー寿命の延長"
+        },
+        {
+          "option": "より広い視野"
+        },
+        {
+          "option": "ヘッドセットの軽量化"
+        }
+      ]
+    },
+    {
+      "question": "AR でユーザーの手の深さを検出するために通常どのタイプのセンサーが使用されますか?",
+      "options": [
+        {
+          "option": "環境光センサー"
+        },
+        {
+          "option": "マイク"
+        },
+        {
+          "option": "飛行時間型 (ToF) センサー",
+          "is_answer": true
+        },
+        {
+          "option": "気圧センサー"
+        }
+      ]
+    },
+    {
+      "question": "視線追跡インターフェースにおける「Midas Touch」問題とは何ですか?",
+      "options": [
+        {
+          "option": "長時間のセッションによる目の疲労"
+        },
+        {
+          "option": "速い目の動きを追跡するのが難しい"
+        },
+        {
+          "option": "メガネとの相性が悪い"
+        },
+        {
+          "option": "物体を見ただけで誤ってアクションを引き起こしてしまう",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR で「スクロール」に使用される一般的なジェスチャは次のうちどれですか?",
+      "options": [
+        {
+          "option": "拍手"
+        },
+        {
+          "option": "点滅"
+        },
+        {
+          "option": "ピンチしてドラッグ",
+          "is_answer": true
+        },
+        {
+          "option": "見つめる"
+        }
+      ]
+    },
+    {
+      "question": "視線追跡システムのキャリブレーションの目的は何ですか?",
+      "options": [
+        {
+          "option": "ヘッドセットのストラップを調整する"
+        },
+        {
+          "option": "ユーザーの視線を特定の画面座標にマッピングする",
+          "is_answer": true
+        },
+        {
+          "option": "ソフトウェアファームウェアのアップデート"
+        },
+        {
+          "option": "カメラのレンズの掃除"
+        }
+      ]
+    },
+    {
+      "question": "「見つめてつまむ」インタラクション パラダイムを広めたのはどのデバイスですか?",
+      "options": [
+        {
+          "option": "アップルビジョンプロ",
+          "is_answer": true
+        },
+        {
+          "option": "任天堂 パワーグローブ"
+        },
+        {
+          "option": "グーグルグラス"
+        },
+        {
+          "option": "オキュラスリフト"
+        }
+      ]
+    },
+    {
+      "question": "物理コントローラーではなくハンド トラッキングを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "処理速度の向上"
+        },
+        {
+          "option": "自然さと没入感の向上",
+          "is_answer": true
+        },
+        {
+          "option": "より良いオーディオ品質"
+        },
+        {
+          "option": "消費電力の低減"
+        }
+      ]
+    },
+    {
+      "question": "ジェスチャーベースの AR で「触覚フィードバック」は何を提供しますか?",
+      "options": [
+        {
+          "option": "動作を視覚的に確認"
+        },
+        {
+          "option": "タッチをシミュレートする触感",
+          "is_answer": true
+        },
+        {
+          "option": "エラーの聴覚的合図"
+        },
+        {
+          "option": "バッテリーステータスの更新"
+        }
+      ]
+    },
+    {
+      "question": "カメラベースのハンドトラッキングにとって課題となるのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "オクルージョン（手がお互いを遮る）",
+          "is_answer": true
+        },
+        {
+          "option": "高い画面解像度"
+        },
+        {
+          "option": "ワイヤレス接続"
+        },
+        {
+          "option": "ヘッドセットの重量"
+        }
+      ]
+    },
+    {
+      "question": "リングコントローラーにおける IMU (慣性測定ユニット) の役割は何ですか?",
+      "options": [
+        {
+          "option": "デバイスの冷却"
+        },
+        {
+          "option": "高解像度の写真を撮影する"
+        },
+        {
+          "option": "方向と動きの追跡",
+          "is_answer": true
+        },
+        {
+          "option": "ホログラフィック映像を投影する"
+        }
+      ]
+    },
+    {
+      "question": "AR では、ジェスチャ インタラクションに関する「遅延」とは何を指しますか?",
+      "options": [
+        {
+          "option": "ジェスチャとシステム応答の間の遅延",
+          "is_answer": true
+        },
+        {
+          "option": "ディスプレイの明るさ"
+        },
+        {
+          "option": "手の重さ"
+        },
+        {
+          "option": "インターネット接続の速度"
+        }
+      ]
+    },
+    {
+      "question": "AR ヘッドセットでジェスチャ インタラクション用の環境をマッピングできるテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "クラウドコンピューティング"
+        },
+        {
+          "option": "SLAM (同時ローカリゼーションとマッピング)",
+          "is_answer": true
+        },
+        {
+          "option": "5G接続"
+        },
+        {
+          "option": "Bluetooth 5.0"
+        }
+      ]
+    },
+    {
+      "question": "アイトラッキングに「赤外線」光がよく使用されるのはなぜですか?",
+      "options": [
+        {
+          "option": "人間の目には見えず、ユーザーの注意をそらすことはありません",
+          "is_answer": true
+        },
+        {
+          "option": "消費電力が少なくなります"
+        },
+        {
+          "option": "壁越しでも見える"
+        },
+        {
+          "option": "可視光線よりも明るいです"
+        }
+      ]
+    },
+    {
+      "question": "最新の AR における「ピンチ」ジェスチャの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "背景を変更する"
+        },
+        {
+          "option": "音量を調整する"
+        },
+        {
+          "option": "オブジェクトの削除"
+        },
+        {
+          "option": "オブジェクトの選択またはクリック",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "効果的なジェスチャ インタラクションの重要な要件は次のうちどれですか?",
+      "options": [
+        {
+          "option": "複雑なメニュー構造"
+        },
+        {
+          "option": "常時インターネットアクセス"
+        },
+        {
+          "option": "低遅延と高精度",
+          "is_answer": true
+        },
+        {
+          "option": "デバイスの重量が重い"
+        }
+      ]
+    },
+    {
+      "question": "「視線依存」表示とは何ですか?",
+      "options": [
+        {
+          "option": "暗闇でのみ動作するディスプレイ"
+        },
+        {
+          "option": "常にオフのディスプレイ"
+        },
+        {
+          "option": "物理キーボードが必要なディスプレイ"
+        },
+        {
+          "option": "ユーザーが見ている場所に応じて変化する表示コンテンツ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "標準の MediaPipe Face Mesh モデルは 3D 顔のランドマーク ポイントをいくつ追跡しますか?",
+      "options": [
+        {
+          "option": "1000"
+        },
+        {
+          "option": "100"
+        },
+        {
+          "option": "256"
+        },
+        {
+          "option": "468",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Instagram や Facebook の AR エフェクトを作成するために主に使用されるソフトウェア プラットフォームはどれですか?",
+      "options": [
+        {
+          "option": "ブレンダー"
+        },
+        {
+          "option": "ユニティ3D"
+        },
+        {
+          "option": "メタスパークスタジオ",
+          "is_answer": true
+        },
+        {
+          "option": "アドビプレミア"
+        }
+      ]
+    },
+    {
+      "question": "AR フィルターの「ビューティー シェーダー」の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ユーザーの声を変える"
+        },
+        {
+          "option": "手のジェスチャーの追跡"
+        },
+        {
+          "option": "背景に 3D オブジェクトを追加する"
+        },
+        {
+          "option": "肌の質感を滑らかにし、照明を調整する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR フィルターがデジタル マスクをユーザーの顔にリアルタイムでマッピングできるようにするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "クラウドコンピューティング"
+        },
+        {
+          "option": "ブロックチェーン"
+        },
+        {
+          "option": "顔のランドマークの追跡",
+          "is_answer": true
+        },
+        {
+          "option": "GPS 地理位置情報"
+        }
+      ]
+    },
+    {
+      "question": "Snapchat で見られるインタラクティブな AR 体験を指す用語は何ですか?",
+      "options": [
+        {
+          "option": "フレーム"
+        },
+        {
+          "option": "レンズ",
+          "is_answer": true
+        },
+        {
+          "option": "レイヤー"
+        },
+        {
+          "option": "フィルター"
+        }
+      ]
+    },
+    {
+      "question": "リアルタイム AR 顔追跡に不可欠なスマートフォンのコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "ジャイロスコープ"
+        },
+        {
+          "option": "指紋センサー"
+        },
+        {
+          "option": "前面カメラ",
+          "is_answer": true
+        },
+        {
+          "option": "NFCチップ"
+        }
+      ]
+    },
+    {
+      "question": "AR の文脈における「オクルージョン」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "カメラの焦点が合わない"
+        },
+        {
+          "option": "画面の明るさ"
+        },
+        {
+          "option": "デジタルオブジェクトが現実世界のオブジェクトの後ろに隠れている",
+          "is_answer": true
+        },
+        {
+          "option": "フィルターの遅れ"
+        }
+      ]
+    },
+    {
+      "question": "Meta Spark Studio のスクリプト ロジックに一般的に使用されるプログラミング言語はどれですか?",
+      "options": [
+        {
+          "option": "パイソン"
+        },
+        {
+          "option": "C++"
+        },
+        {
+          "option": "スウィフト"
+        },
+        {
+          "option": "JavaScript",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 開発における「フェイス トラッカー」の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "クリップに音楽を追加する"
+        },
+        {
+          "option": "ビデオの録画"
+        },
+        {
+          "option": "顔の動きを検出して追従する",
+          "is_answer": true
+        },
+        {
+          "option": "写真の編集"
+        }
+      ]
+    },
+    {
+      "question": "AR フェイス フィルターを作成するときによくある課題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "画面解像度"
+        },
+        {
+          "option": "バッテリー寿命"
+        },
+        {
+          "option": "Wi-Fiの速度"
+        },
+        {
+          "option": "さまざまな照明条件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Meta Spark Studio の「パッチ エディター」の目的は何ですか?",
+      "options": [
+        {
+          "option": "最終ファイルのエクスポート"
+        },
+        {
+          "option": "3D モデルのジオメトリの編集"
+        },
+        {
+          "option": "オーディオレベルの調整"
+        },
+        {
+          "option": "コードを書かずにビジュアルロジックを作成する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR フィルターの 3D アセットにはどのファイル形式が通常使用されますか?",
+      "options": [
+        {
+          "option": "MP3"
+        },
+        {
+          "option": "DOCX"
+        },
+        {
+          "option": "PDF"
+        },
+        {
+          "option": "FBXまたはGLB",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR フィルターの文脈における「リアルタイム」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "ユーザーが移動すると即座に処理が行われます",
+          "is_answer": true
+        },
+        {
+          "option": "フィルターは録画されたビデオにのみ機能します"
+        },
+        {
+          "option": "フィルターは事前にレンダリングされます"
+        },
+        {
+          "option": "フィルターにはインターネット接続が必要です"
+        }
+      ]
+    },
+    {
+      "question": "AR で使用される「セグメンテーション」マスクとは何ですか?",
+      "options": [
+        {
+          "option": "メイクアップを追加する"
+        },
+        {
+          "option": "口の動きを追跡する"
+        },
+        {
+          "option": "目の色を変える"
+        },
+        {
+          "option": "人物を背景から分離する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR フィルターが携帯電話の向きを理解するのに役立つセンサーはどれですか?",
+      "options": [
+        {
+          "option": "ブルートゥース"
+        },
+        {
+          "option": "マイク"
+        },
+        {
+          "option": "スピーカー"
+        },
+        {
+          "option": "加速度計",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR フィルターで圧縮テクスチャを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "画質の向上"
+        },
+        {
+          "option": "ファイルサイズを小さくして読み込みを高速化する",
+          "is_answer": true
+        },
+        {
+          "option": "さらに色を追加する"
+        },
+        {
+          "option": "フレームレートの向上"
+        }
+      ]
+    },
+    {
+      "question": "AR エフェクトの一般的なトリガーは次のうちどれですか?",
+      "options": [
+        {
+          "option": "携帯電話の充電"
+        },
+        {
+          "option": "タイピング"
+        },
+        {
+          "option": "ウォーキング"
+        },
+        {
+          "option": "口を開ける",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR シーン階層における「ヌル オブジェクト」の役割は何ですか?",
+      "options": [
+        {
+          "option": "壊れた 3D モデル"
+        },
+        {
+          "option": "他のオブジェクトをグループ化して変換するためのコンテナー",
+          "is_answer": true
+        },
+        {
+          "option": "隠しカメラ"
+        },
+        {
+          "option": "バックグラウンドサウンドファイル"
+        }
+      ]
+    },
+    {
+      "question": "AR フィルターの「フレーム レート」(FPS) は何を測定しますか?",
+      "options": [
+        {
+          "option": "アニメーションの滑らかさ",
+          "is_answer": true
+        },
+        {
+          "option": "ファイルサイズ"
+        },
+        {
+          "option": "インターネットの速度"
+        },
+        {
+          "option": "フィルターの明るさ"
+        }
+      ]
+    },
+    {
+      "question": "「Effect House」プラットフォームを開発した会社はどこですか?",
+      "options": [
+        {
+          "option": "マイクロソフト"
+        },
+        {
+          "option": "Google"
+        },
+        {
+          "option": "アップル"
+        },
+        {
+          "option": "TikTok",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "工場設定で IoT センサー データを AR と統合する主な目的は何ですか?",
+      "options": [
+        {
+          "option": "工場をインターネットから切断するには"
+        },
+        {
+          "option": "AR ヘッドセットの物理的な重量を増やすには"
+        },
+        {
+          "option": "物理機器に重ね合わせたリアルタイムのマシンパフォーマンスデータを視覚化する",
+          "is_answer": true
+        },
+        {
+          "option": "すべての人間の労働者を自動ロボットに置き換える"
+        }
+      ]
+    },
+    {
+      "question": "この統合では、どのテクノロジーが物理マシンの仮想表現として機能しますか?",
+      "options": [
+        {
+          "option": "デジタルツイン",
+          "is_answer": true
+        },
+        {
+          "option": "ブロックチェーン"
+        },
+        {
+          "option": "クラウドストレージ"
+        },
+        {
+          "option": "量子コンピューティング"
+        }
+      ]
+    },
+    {
+      "question": "メンテナンス技術者にとって AR ヘッドセットを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "診断データと修理手順にハンズフリーでアクセス",
+          "is_answer": true
+        },
+        {
+          "option": "工場内の電力使用量の削減"
+        },
+        {
+          "option": "マシンの物理サイズを大きくする"
+        },
+        {
+          "option": "インターネット接続の必要性をなくす"
+        }
+      ]
+    },
+    {
+      "question": "IoT センサー データをデジタル ツイン プラットフォームに送信するために一般的に使用されるプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "MQTT",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP/2"
+        },
+        {
+          "option": "FTP"
+        },
+        {
+          "option": "SMTP"
+        }
+      ]
+    },
+    {
+      "question": "リアルタイム AR テレメトリの文脈における「レイテンシー」とは何を指しますか?",
+      "options": [
+        {
+          "option": "ARディスプレイの明るさ"
+        },
+        {
+          "option": "IoTセンサーのバッテリー寿命"
+        },
+        {
+          "option": "タブレット端末の重量"
+        },
+        {
+          "option": "センサーデータの取得とAR視覚化の間の遅延",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR ベースの工場監視においてエッジ コンピューティングが重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "データをソースに近いところで処理することでレイテンシを短縮します。",
+          "is_answer": true
+        },
+        {
+          "option": "ARヘッドセットが重くなる"
+        },
+        {
+          "option": "それは機械の動作を妨げます"
+        },
+        {
+          "option": "ハードウェアのコストが増加します"
+        }
+      ]
+    },
+    {
+      "question": "工場統合における AR マーカーまたは空間アンカーの役割は何ですか?",
+      "options": [
+        {
+          "option": "仮想データ オーバーレイを物理マシンと調整するには",
+          "is_answer": true
+        },
+        {
+          "option": "センサーデータを保存するには"
+        },
+        {
+          "option": "Wi-Fiネットワークに接続するには"
+        },
+        {
+          "option": "マシンに電力を供給するには"
+        }
+      ]
+    },
+    {
+      "question": "デジタル ツインの振動データを提供する可能性が最も高いセンサーのタイプはどれですか?",
+      "options": [
+        {
+          "option": "加速度計",
+          "is_answer": true
+        },
+        {
+          "option": "光センサー"
+        },
+        {
+          "option": "マイク"
+        },
+        {
+          "option": "バロメーター"
+        }
+      ]
+    },
+    {
+      "question": "デジタルツインによって実現される「予測メンテナンス」の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "マシンの色を変える"
+        },
+        {
+          "option": "従業員数の削減"
+        },
+        {
+          "option": "マシンの物理的なサイズを大きくする"
+        },
+        {
+          "option": "潜在的な障害を発生前に特定する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Which AR feature allows users to see internal machine components without disassembly?",
+      "options": [
+        {
+          "option": "X線視覚 / 透過モード",
+          "is_answer": true
+        },
+        {
+          "option": "音声制御"
+        },
+        {
+          "option": "触覚フィードバック"
+        },
+        {
+          "option": "ジェスチャー認識"
+        }
+      ]
+    },
+    {
+      "question": "What is the term for a digital replica of a physical system that updates in real-time?",
+      "options": [
+        {
+          "option": "人工知能"
+        },
+        {
+          "option": "仮想現実"
+        },
+        {
+          "option": "デジタルツイン",
+          "is_answer": true
+        },
+        {
+          "option": "拡張現実"
+        }
+      ]
+    },
+    {
+      "question": "Which network technology is preferred for high-speed, low-latency AR factory applications?",
+      "options": [
+        {
+          "option": "ダイヤルアップ"
+        },
+        {
+          "option": "2G"
+        },
+        {
+          "option": "衛星"
+        },
+        {
+          "option": "5G",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "レガシー マシンと最新の IoT センサーを統合する際の主な課題は何ですか?",
+      "options": [
+        {
+          "option": "機械が新しすぎる"
+        },
+        {
+          "option": "機械は電気を使いません"
+        },
+        {
+          "option": "機械が小さすぎる"
+        },
+        {
+          "option": "古いマシンにはネイティブのデジタル接続がありません",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR は工場環境の安全性をどのように向上させるのでしょうか?",
+      "options": [
+        {
+          "option": "床を滑りやすくすることで、"
+        },
+        {
+          "option": "すべての安全ガードを取り外すことによって"
+        },
+        {
+          "option": "危険ゾーンを強調表示し、リアルタイムの警告を提供することにより、",
+          "is_answer": true
+        },
+        {
+          "option": "すべての照明を消すことで"
+        }
+      ]
+    },
+    {
+      "question": "ARメンテナンスにおける「触覚フィードバック」とは何ですか?",
+      "options": [
+        {
+          "option": "機械の音"
+        },
+        {
+          "option": "インタラクション中にユーザーに提供される触感",
+          "is_answer": true
+        },
+        {
+          "option": "インターネットの速度"
+        },
+        {
+          "option": "ARディスプレイの色"
+        }
+      ]
+    },
+    {
+      "question": "AR で温度を表示するために一般的に使用されているデータ視覚化手法はどれですか?",
+      "options": [
+        {
+          "option": "ヒートマップ",
+          "is_answer": true
+        },
+        {
+          "option": "円グラフ"
+        },
+        {
+          "option": "棒グラフ"
+        },
+        {
+          "option": "テキストログ"
+        }
+      ]
+    },
+    {
+      "question": "IoT-AR 工場セットアップにおける「ゲートウェイ」の役割は何ですか?",
+      "options": [
+        {
+          "option": "工場の床を掃除するには"
+        },
+        {
+          "option": "AR ヘッドセットに電力を供給するには"
+        },
+        {
+          "option": "機械を物理的に移動するには"
+        },
+        {
+          "option": "センサーからのデータを集約してクラウドに送信するため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "産業環境で使用される一般的な AR デバイスは次のうちどれですか?",
+      "options": [
+        {
+          "option": "スマートウォッチ"
+        },
+        {
+          "option": "標準的なスマートフォン"
+        },
+        {
+          "option": "マイクロソフト ホロレンズ",
+          "is_answer": true
+        },
+        {
+          "option": "デスクトップモニター"
+        }
+      ]
+    },
+    {
+      "question": "「デジタルツイン」同期の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "仮想モデルが物理的な状態と一致することを確認する",
+          "is_answer": true
+        },
+        {
+          "option": "センサーの数を増やす"
+        },
+        {
+          "option": "機械の軽量化"
+        },
+        {
+          "option": "機械の見栄えを良くする"
+        }
+      ]
+    },
+    {
+      "question": "デジタル ツイン データの管理にはどのソフトウェア アーキテクチャが通常使用されますか?",
+      "options": [
+        {
+          "option": "単層"
+        },
+        {
+          "option": "オフライン専用"
+        },
+        {
+          "option": "マイクロサービス",
+          "is_answer": true
+        },
+        {
+          "option": "モノリシック"
+        }
+      ]
+    },
+    {
+      "question": "医学生にとって AR で 3D 解剖学モデルを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "ハードウェアのコストの削減"
+        },
+        {
+          "option": "教科書の必要性が減る"
+        },
+        {
+          "option": "複雑な構造の空間理解の向上",
+          "is_answer": true
+        },
+        {
+          "option": "より高速なインターネット接続"
+        }
+      ]
+    },
+    {
+      "question": "AR は教室での太陽系の視覚化をどのように強化しますか?",
+      "options": [
+        {
+          "option": "物理モデルを自動的に印刷することにより"
+        },
+        {
+          "option": "学生が 3D で軌道力学を操作できるようにすることで、",
+          "is_answer": true
+        },
+        {
+          "option": "教室の温度を上げることで"
+        },
+        {
+          "option": "教師をロボットに置き換えることで"
+        }
+      ]
+    },
+    {
+      "question": "史跡再現に AR を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "記念碑を物理的に再建する"
+        },
+        {
+          "option": "ツアーガイドの必要性をなくす"
+        },
+        {
+          "option": "現在の遺跡に古代の建造物を重ね合わせる",
+          "is_answer": true
+        },
+        {
+          "option": "学生を物理的に過去に移動させる"
+        }
+      ]
+    },
+    {
+      "question": "インタラクティブな教科書で AR コンテンツをトリガーできるテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "画像認識またはQRコード",
+          "is_answer": true
+        },
+        {
+          "option": "Bluetoothスピーカー"
+        },
+        {
+          "option": "音声録音"
+        },
+        {
+          "option": "物理的な紙の折り方"
+        }
+      ]
+    },
+    {
+      "question": "「マーカーベース AR」で教育コンテンツを表示するには何が必要ですか?",
+      "options": [
+        {
+          "option": "物理的な VR ヘッドセット"
+        },
+        {
+          "option": "特定の視覚的ターゲットまたはイメージ",
+          "is_answer": true
+        },
+        {
+          "option": "GPS信号"
+        },
+        {
+          "option": "高速インターネット接続"
+        }
+      ]
+    },
+    {
+      "question": "AR はどのようにして生徒の科学の授業への参加を向上させることができるでしょうか?",
+      "options": [
+        {
+          "option": "実験室での実験の必要性を排除することで、"
+        },
+        {
+          "option": "教科書を動画のみに置き換えることで"
+        },
+        {
+          "option": "抽象的な概念を具体的かつインタラクティブにすることで",
+          "is_answer": true
+        },
+        {
+          "option": "より長い宿題を与えることで、"
+        }
+      ]
+    },
+    {
+      "question": "教室で AR を導入する際の主な課題は何ですか?",
+      "options": [
+        {
+          "option": "学生の関心の欠如"
+        },
+        {
+          "option": "技術が単純すぎる"
+        },
+        {
+          "option": "教師のトレーニングは必要ありません"
+        },
+        {
+          "option": "ハードウェアのコストとデバイスのアクセシビリティ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "学校で AR にアクセスするために最も一般的に使用されているデバイスはどれですか?",
+      "options": [
+        {
+          "option": "デスクトップコンピュータのみ"
+        },
+        {
+          "option": "紙の地図"
+        },
+        {
+          "option": "プロジェクターのみ"
+        },
+        {
+          "option": "スマートフォンとタブレット",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR は「実践による学習」をどのようにサポートしますか?",
+      "options": [
+        {
+          "option": "生徒が仮想オブジェクトを操作できるようにすることで、",
+          "is_answer": true
+        },
+        {
+          "option": "受動的講義を視聴することで"
+        },
+        {
+          "option": "長い文章を読むことで"
+        },
+        {
+          "option": "多肢選択式テストを受けることで"
+        }
+      ]
+    },
+    {
+      "question": "インタラクティブ教科書における AR マーカーの役割は何ですか?",
+      "options": [
+        {
+          "option": "価格設定用のバーコードです"
+        },
+        {
+          "option": "ページのブックマークです"
+        },
+        {
+          "option": "デジタルコンテンツのトリガーとして機能します",
+          "is_answer": true
+        },
+        {
+          "option": "装飾的なイメージです"
+        }
+      ]
+    },
+    {
+      "question": "AR 解剖学モデルから最も恩恵を受けるのはどの被験者ですか?",
+      "options": [
+        {
+          "option": "生物学と医学",
+          "is_answer": true
+        },
+        {
+          "option": "文学"
+        },
+        {
+          "option": "音楽理論"
+        },
+        {
+          "option": "体育"
+        }
+      ]
+    },
+    {
+      "question": "AR は静的な教科書のページに何を追加しますか?",
+      "options": [
+        {
+          "option": "さらにテキストを追加"
+        },
+        {
+          "option": "物理的なおもちゃ"
+        },
+        {
+          "option": "空白スペース"
+        },
+        {
+          "option": "インタラクティブな 3D アニメーションとデータ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR はなぜ天文学の教育に有効なのでしょうか?",
+      "options": [
+        {
+          "option": "スターの必要性を置き換えます"
+        },
+        {
+          "option": "惑星の規模や動きを可視化します",
+          "is_answer": true
+        },
+        {
+          "option": "望遠鏡が必要です"
+        },
+        {
+          "option": "教室が暗くなってしまいます"
+        }
+      ]
+    },
+    {
+      "question": "AR における「空間コンピューティング」とは何ですか?",
+      "options": [
+        {
+          "option": "3D オブジェクトの印刷"
+        },
+        {
+          "option": "クラウドにデータを保存する"
+        },
+        {
+          "option": "数学の問題を計算する"
+        },
+        {
+          "option": "デジタルオブジェクトを配置するための物理環境を理解する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR は古代遺跡の訪問にどのように役立ちますか?",
+      "options": [
+        {
+          "option": "全盛期の姿を見せることで",
+          "is_answer": true
+        },
+        {
+          "option": "より高い入場料を請求することで"
+        },
+        {
+          "option": "記念碑を物理的に動かすことによって"
+        },
+        {
+          "option": "遺跡の視界を遮ることで"
+        }
+      ]
+    },
+    {
+      "question": "インタラクティブ教科書の重要な機能は次のうちどれですか?",
+      "options": [
+        {
+          "option": "高額な値札"
+        },
+        {
+          "option": "埋め込み型 AR エクスペリエンス",
+          "is_answer": true
+        },
+        {
+          "option": "厚手の紙質"
+        },
+        {
+          "option": "画像が不足しています"
+        }
+      ]
+    },
+    {
+      "question": "教育における AR の使用の主な目標は何ですか?",
+      "options": [
+        {
+          "option": "生徒をガジェットに依存させるには"
+        },
+        {
+          "option": "教師の数を減らすために"
+        },
+        {
+          "option": "一日中ゲームをするには"
+        },
+        {
+          "option": "没頭することで学習成果を向上させる",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR を使用して複雑な外科手術をシミュレートするのはどの分野ですか?",
+      "options": [
+        {
+          "option": "美術史"
+        },
+        {
+          "option": "地理"
+        },
+        {
+          "option": "歴史"
+        },
+        {
+          "option": "医療研修",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "地理の授業における AR の利点は何ですか?",
+      "options": [
+        {
+          "option": "首都を覚える"
+        },
+        {
+          "option": "天気予報を見る"
+        },
+        {
+          "option": "3D 地形と地形の視覚化",
+          "is_answer": true
+        },
+        {
+          "option": "手書きで地図を描く"
+        }
+      ]
+    },
+    {
+      "question": "公共スペースで常時オンのカメラを備えた AR グラスに関してプライバシーに関する主な懸念事項は何ですか?",
+      "options": [
+        {
+          "option": "バッテリー消費量の増加"
+        },
+        {
+          "option": "同意のない傍観者の不注意による録画",
+          "is_answer": true
+        },
+        {
+          "option": "画像の解像度が低い"
+        },
+        {
+          "option": "ハードウェアのコストが高い"
+        }
+      ]
+    },
+    {
+      "question": "民家の空間マッピングが重大なセキュリティ リスクとみなされるのはなぜですか?",
+      "options": [
+        {
+          "option": "必要な保管スペースが多すぎる"
+        },
+        {
+          "option": "インターネット接続が遅くなる"
+        },
+        {
+          "option": "ARデバイスが重くなる"
+        },
+        {
+          "option": "ユーザーの私生活やレイアウトに関する機密情報が明らかになる可能性があります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR レコーディングにおける「同意のパラドックス」とは何ですか?",
+      "options": [
+        {
+          "option": "ユーザーはカメラをオフにする方法を知りません"
+        },
+        {
+          "option": "同意は音声のみに必要であり、ビデオには必要ありません"
+        },
+        {
+          "option": "混雑した公共の場で全員の同意を得るのは難しい",
+          "is_answer": true
+        },
+        {
+          "option": "AR デバイスが小さすぎて同意書を表示できない"
+        }
+      ]
+    },
+    {
+      "question": "AR デバイスが個室をスキャンするときに最も脆弱になるのはどのデータ タイプですか?",
+      "options": [
+        {
+          "option": "ユーザーの優先言語"
+        },
+        {
+          "option": "空間および環境データ",
+          "is_answer": true
+        },
+        {
+          "option": "デバイスのシリアル番号"
+        },
+        {
+          "option": "画面の明るさの設定"
+        }
+      ]
+    },
+    {
+      "question": "AR プライバシーにおける「ビジュアル フットプリント」とは何ですか?",
+      "options": [
+        {
+          "option": "ARヘッドセットの重量"
+        },
+        {
+          "option": "デバイスのバッテリー寿命"
+        },
+        {
+          "option": "ARグラスが残した物理的な痕跡"
+        },
+        {
+          "option": "ARセンサーを通じてユーザーの周囲に関するデータが収集される",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 企業は空間マッピング中のプライバシー リスクをどのように軽減できるでしょうか?",
+      "options": [
+        {
+          "option": "カメラを非表示にすることで"
+        },
+        {
+          "option": "デフォルトですべてのインタラクションを記録する"
+        },
+        {
+          "option": "クラウドではなくデバイス上でローカルにデータを処理することによって",
+          "is_answer": true
+        },
+        {
+          "option": "地図データを広告主に販売することで"
+        }
+      ]
+    },
+    {
+      "question": "傍観者にとって「常時オン」の AR カメラの主なリスクは何ですか?",
+      "options": [
+        {
+          "option": "プライベートな会話やアクティビティの意図しないキャプチャ",
+          "is_answer": true
+        },
+        {
+          "option": "AR表示がちらつく場合がある"
+        },
+        {
+          "option": "デバイスのメモリが不足している可能性があります"
+        },
+        {
+          "option": "カメラが過熱する可能性があります"
+        }
+      ]
+    },
+    {
+      "question": "AR 録画に関連付けられたメタデータがプライバシー上の懸念となるのはなぜですか?",
+      "options": [
+        {
+          "option": "ビデオの品質が悪くなります"
+        },
+        {
+          "option": "デバイスが Wi-Fi に接続できなくなります"
+        },
+        {
+          "option": "ファイルサイズが大きくなります"
+        },
+        {
+          "option": "プライベートな活動の場所とタイムスタンプを明らかにすることができます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR デバイスが録画中であることを示すために使用される一般的な特徴は何ですか?",
+      "options": [
+        {
+          "option": "ユーザーのポケットに振動が伝わる"
+        },
+        {
+          "option": "大きなサイレン音が鳴る"
+        },
+        {
+          "option": "物理的な LED インジケータライト",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーの携帯電話にポップアップ通知が表示される"
+        }
+      ]
+    },
+    {
+      "question": "AR データのセキュリティに対する潜在的な脅威は次のうちどれですか?",
+      "options": [
+        {
+          "option": "画面の傷"
+        },
+        {
+          "option": "インターネット速度が遅い"
+        },
+        {
+          "option": "バッテリー残量が少ない"
+        },
+        {
+          "option": "クラウドに保存された空間マップへの不正アクセス",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR プライバシーの文脈における「推論データ」とは何ですか?",
+      "options": [
+        {
+          "option": "ユーザーの習慣や好みを明らかにするセンサーデータから得られる情報",
+          "is_answer": true
+        },
+        {
+          "option": "すぐに削除されるデータ"
+        },
+        {
+          "option": "デフォルトで暗号化されるデータ"
+        },
+        {
+          "option": "システムアップデートのみに使用されるデータ"
+        }
+      ]
+    },
+    {
+      "question": "AR ユーザーは公共の場でプライバシーをどのように保護できますか?",
+      "options": [
+        {
+          "option": "画面の明るさを上げることで"
+        },
+        {
+          "option": "ARグラスの上からサングラスをかけることで"
+        },
+        {
+          "option": "不要な場合は録音機能を無効にする",
+          "is_answer": true
+        },
+        {
+          "option": "端末のWi-Fiをオフにすることで"
+        }
+      ]
+    },
+    {
+      "question": "AR に対する「プライバシー バイ デザイン」アプローチとは何ですか?",
+      "options": [
+        {
+          "option": "ユーザーに長い法的文書への署名を求める"
+        },
+        {
+          "option": "デバイスのバッテリー寿命を制限する"
+        },
+        {
+          "option": "製品のリリース後にプライバシー機能を追加する"
+        },
+        {
+          "option": "開発段階でプライバシー保護機能をデバイスに組み込む",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR における顔認識がプライバシーに関する重大な懸念となるのはなぜですか?",
+      "options": [
+        {
+          "option": "本人の知識や同意なしに個人を特定できる",
+          "is_answer": true
+        },
+        {
+          "option": "ARグラスが大きく見える"
+        },
+        {
+          "option": "インターネットデータを大量に消費します"
+        },
+        {
+          "option": "すべての AR アプリと互換性があるわけではありません"
+        }
+      ]
+    },
+    {
+      "question": "AR における「データ永続化」のリスクとは何ですか?",
+      "options": [
+        {
+          "option": "AR表示が時間の経過とともにぼやけてしまう"
+        },
+        {
+          "option": "デバイスがインターネット接続を失った"
+        },
+        {
+          "option": "デバイスのバッテリーの消耗が早すぎる"
+        },
+        {
+          "option": "セッション終了後もサーバー上に長時間残る機密空間データ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR における個人データの保護に関してよく引用される規制はどれですか?",
+      "options": [
+        {
+          "option": "GDPR (一般データ保護規則)",
+          "is_answer": true
+        },
+        {
+          "option": "公衆カメラ法"
+        },
+        {
+          "option": "空間マッピングプロトコル"
+        },
+        {
+          "option": "ARハードウェア法"
+        }
+      ]
+    },
+    {
+      "question": "「エッジ コンピューティング」は AR プライバシーにどのように役立ちますか?",
+      "options": [
+        {
+          "option": "デバイスが長期間録画できるようになります"
+        },
+        {
+          "option": "インターネットの速度が向上します"
+        },
+        {
+          "option": "ARグラスの製造コストが安くなる"
+        },
+        {
+          "option": "データをデバイス上で処理できるようになり、クラウドに送信する必要性が減ります。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR アプリにおける「プライバシー ポリシー」とは何ですか?",
+      "options": [
+        {
+          "option": "ARバッテリーの充電方法についてのガイド"
+        },
+        {
+          "option": "AR機能の使い方マニュアル"
+        },
+        {
+          "option": "アプリがユーザーデータをどのように収集、使用、保護するかを説明する文書",
+          "is_answer": true
+        },
+        {
+          "option": "互換性のあるすべての AR デバイスのリスト"
+        }
+      ]
+    },
+    {
+      "question": "ARデータにおける「匿名化」の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "デバイスの過熱を防ぐには"
+        },
+        {
+          "option": "データのファイルサイズを大きくするには"
+        },
+        {
+          "option": "収集したデータから個人を特定できる情報を削除するため",
+          "is_answer": true
+        },
+        {
+          "option": "データをより魅力的に見せるために"
+        }
+      ]
+    },
+    {
+      "question": "AR メガネがハッキングされるリスクがあるのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "権限のない者によるカメラとマイクへのリモート アクセス",
+          "is_answer": true
+        },
+        {
+          "option": "デバイスが Bluetooth 接続を失った"
+        },
+        {
+          "option": "デバイスが重すぎて着用できない"
+        },
+        {
+          "option": "端末の画面が真っ暗になる"
+        }
+      ]
+    },
+    {
+      "question": "リアルタイム レンダリングにおける従来の写真測量と比較した 3D ガウス スプラッティングの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "自動テクスチャ UV アンラッピング"
+        },
+        {
+          "option": "CAD ソフトウェアとの互換性の向上"
+        },
+        {
+          "option": "忠実度の高いリアルタイム レンダリング パフォーマンス",
+          "is_answer": true
+        },
+        {
+          "option": "生データのメモリ使用量の削減"
+        }
+      ]
+    },
+    {
+      "question": "写真測量において、「Structure from Motion」(SfM) は主に何を計算しますか?",
+      "options": [
+        {
+          "option": "リアルタイムの照明強度"
+        },
+        {
+          "option": "カメラの位置とまばらな点群",
+          "is_answer": true
+        },
+        {
+          "option": "ガウス共分散行列"
+        },
+        {
+          "option": "最終的なメッシュ テクスチャ解像度"
+        }
+      ]
+    },
+    {
+      "question": "3D ガウス スプラッティングの 1 つのガウスは何を表しますか?",
+      "options": [
+        {
+          "option": "シーン内の光源"
+        },
+        {
+          "option": "位置、回転、スケール、不透明度を備えた 3D 楕円体",
+          "is_answer": true
+        },
+        {
+          "option": "ポリゴンメッシュの頂点"
+        },
+        {
+          "option": "2D 画像内の 1 つのピクセル"
+        }
+      ]
+    },
+    {
+      "question": "AR エンジン用の写真測量メッシュをエクスポートするために一般的に使用されるファイル形式はどれですか?",
+      "options": [
+        {
+          "option": "TXTまたはCSV"
+        },
+        {
+          "option": "MP3またはWAV"
+        },
+        {
+          "option": "DOCXまたはPDF"
+        },
+        {
+          "option": "OBJまたはFBX",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D ガウス スプラッティングにおける「不透明度」の役割は何ですか?",
+      "options": [
+        {
+          "option": "ガウス分布を通過する光の量を決定します。",
+          "is_answer": true
+        },
+        {
+          "option": "レンダリングの速度を制御します"
+        },
+        {
+          "option": "ガウスの色を定義します"
+        },
+        {
+          "option": "カメラの焦点距離を設定します"
+        }
+      ]
+    },
+    {
+      "question": "写真測量において「画像のオーバーラップ」が重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "ソフトウェアが一致する特徴点を見つけられるようにするには",
+          "is_answer": true
+        },
+        {
+          "option": "ファイルサイズを大きくするには"
+        },
+        {
+          "option": "画像を芸術的に見せるには"
+        },
+        {
+          "option": "カメラのバッテリーの使用量を減らすには"
+        }
+      ]
+    },
+    {
+      "question": "3D ガウス スプラッティングに必要な主な入力データは何ですか?",
+      "options": [
+        {
+          "option": "手描きのスケッチ"
+        },
+        {
+          "option": "カメラのポーズを含む調整された画像のセット",
+          "is_answer": true
+        },
+        {
+          "option": "1 枚の 2D 写真"
+        },
+        {
+          "option": "事前に構築された 3D CAD モデル"
+        }
+      ]
+    },
+    {
+      "question": "写真測量で一般的なアーティファクトは次のうちどれですか?",
+      "options": [
+        {
+          "option": "オクルージョンによるメッシュの穴",
+          "is_answer": true
+        },
+        {
+          "option": "即時のリアルタイム更新"
+        },
+        {
+          "option": "完璧に滑らかな表面"
+        },
+        {
+          "option": "無限の解像度"
+        }
+      ]
+    },
+    {
+      "question": "写真測量における「バンドル調整」の目的は何ですか?",
+      "options": [
+        {
+          "option": "最終的な 3D モデルを圧縮するには"
+        },
+        {
+          "option": "カメラパラメータと 3D ポイントの位置を調整するには",
+          "is_answer": true
+        },
+        {
+          "option": "画像をビデオに変換するには"
+        },
+        {
+          "option": "シーンに照明効果を追加するには"
+        }
+      ]
+    },
+    {
+      "question": "ガウス スプラッティングは反射などのビュー依存の効果をどのように処理しますか?",
+      "options": [
+        {
+          "option": "反射を完全に無視することで"
+        },
+        {
+          "option": "球面調和関数を使用してカラーバリエーションを保存することにより",
+          "is_answer": true
+        },
+        {
+          "option": "シーンをビデオとしてレンダリングすることで"
+        },
+        {
+          "option": "静的テクスチャ マップを使用する"
+        }
+      ]
+    },
+    {
+      "question": "写真測量における「高密度点群」とは何ですか?",
+      "options": [
+        {
+          "option": "シーンのジオメトリを表す点の集合",
+          "is_answer": true
+        },
+        {
+          "option": "軽量3Dメッシュ"
+        },
+        {
+          "option": "低解像度の画像"
+        },
+        {
+          "option": "カメラのレンズの一種"
+        }
+      ]
+    },
+    {
+      "question": "ガウス スプラッティング モデルのトレーニングには通常どのハードウェアが必要ですか?",
+      "options": [
+        {
+          "option": "基本的なスマートフォンのプロセッサ"
+        },
+        {
+          "option": "標準的なオフィスプリンター"
+        },
+        {
+          "option": "高速インターネットルーター"
+        },
+        {
+          "option": "CUDA をサポートする強力な GPU",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "メッシュとガウス スプラットの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "メッシュは 2D です。スプラットは1Dです"
+        },
+        {
+          "option": "違いはありません"
+        },
+        {
+          "option": "メッシュはポリゴンを使用します。スプラットはポイントベースのガウスを使用します",
+          "is_answer": true
+        },
+        {
+          "option": "メッシュは常にリアルタイムです。スプラットはそうではありません"
+        }
+      ]
+    },
+    {
+      "question": "写真測量における「カメラ キャリブレーション」とは何ですか?",
+      "options": [
+        {
+          "option": "カメラのレンズの掃除"
+        },
+        {
+          "option": "焦点距離、主点、レンズの歪みの決定",
+          "is_answer": true
+        },
+        {
+          "option": "カメラのISOを設定する"
+        },
+        {
+          "option": "適切なカメラのブランドを選択する"
+        }
+      ]
+    },
+    {
+      "question": "ガウス スプラッティングが「ビュー依存」とみなされるのはなぜですか?",
+      "options": [
+        {
+          "option": "特定のモニターでのみ動作するため"
+        },
+        {
+          "option": "見る角度に応じてさまざまな色を表現できるため、",
+          "is_answer": true
+        },
+        {
+          "option": "VRヘッドセットが必要なため"
+        },
+        {
+          "option": "後ろからは見えないので"
+        }
+      ]
+    },
+    {
+      "question": "写真測量における「テクスチャ マッピング」の目的は何ですか?",
+      "options": [
+        {
+          "option": "2D イメージを 3D メッシュ サーフェスに投影するには",
+          "is_answer": true
+        },
+        {
+          "option": "ポリゴン数を増やすには"
+        },
+        {
+          "option": "不要な背景オブジェクトを削除するには"
+        },
+        {
+          "option": "物体の重さを計算するには"
+        }
+      ]
+    },
+    {
+      "question": "ガウス スプラッティングの制限は次のうちどれですか?",
+      "options": [
+        {
+          "option": "レンダリング速度が遅い"
+        },
+        {
+          "option": "手動による頂点ペイントが必要です"
+        },
+        {
+          "option": "大規模なシーンでは VRAM の使用率が高くなります",
+          "is_answer": true
+        },
+        {
+          "option": "リアルなテクスチャをレンダリングできない"
+        }
+      ]
+    },
+    {
+      "question": "3D スキャンにおける「点群」とは何ですか?",
+      "options": [
+        {
+          "option": "気象現象の一種"
+        },
+        {
+          "option": "2D ベクター線のコレクション"
+        },
+        {
+          "option": "クラウドベースのストレージサービス"
+        },
+        {
+          "option": "オブジェクトを表す空間内のデータ点のセット",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR を使用して写真測量アセットを視覚化する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "3Dモデルのファイルサイズを小さくします"
+        },
+        {
+          "option": "メッシュエラーを自動的に修正します"
+        },
+        {
+          "option": "ユーザーが現実世界の環境で 3D オブジェクトを表示できるようにします",
+          "is_answer": true
+        },
+        {
+          "option": "インターネット接続の必要性を軽減します"
+        }
+      ]
+    },
+    {
+      "question": "3D ガウスにおける「共分散」は何を表しますか?",
+      "options": [
+        {
+          "option": "カメラからの距離"
+        },
+        {
+          "option": "ガウスの形状と方向",
+          "is_answer": true
+        },
+        {
+          "option": "ガウスの明るさ"
+        },
+        {
+          "option": "オブジェクトの透明度"
+        }
+      ]
+    },
+    {
+      "question": "機能性 AR スマート コンタクト レンズのプロトタイプを開発して大きな注目を集めた企業はどこですか?",
+      "options": [
+        {
+          "option": "モジョ・ビジョン",
+          "is_answer": true
+        },
+        {
+          "option": "メタリアリティ研究所"
+        },
+        {
+          "option": "ニューラリンク"
+        },
+        {
+          "option": "マジックリープ"
+        }
+      ]
+    },
+    {
+      "question": "ニューラル インターフェイスと空間コンピューティングを統合する主な目的は何ですか?",
+      "options": [
+        {
+          "option": "脳からデバイスへの直接制御",
+          "is_answer": true
+        },
+        {
+          "option": "レンズの透明度を高める"
+        },
+        {
+          "option": "バッテリー寿命の向上"
+        },
+        {
+          "option": "製造コストの削減"
+        }
+      ]
+    },
+    {
+      "question": "AR コンタクト レンズの強化における大きな課題は何ですか?",
+      "options": [
+        {
+          "option": "ユーザーの目の快適さ"
+        },
+        {
+          "option": "レンズ素材の柔軟性"
+        },
+        {
+          "option": "無線データ伝送"
+        },
+        {
+          "option": "小型化されたエネルギー貯蔵",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "空間コンピューティングは、デジタル情報をどの環境にオーバーレイすることを目的としていますか?",
+      "options": [
+        {
+          "option": "クラウドサーバー"
+        },
+        {
+          "option": "スマートフォンの画面"
+        },
+        {
+          "option": "仮想現実ヘッドセット"
+        },
+        {
+          "option": "物理的な世界",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR レンズが目の動きを正確に追跡するために不可欠なテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "視線追跡センサー",
+          "is_answer": true
+        },
+        {
+          "option": "生体認証による指紋採取"
+        },
+        {
+          "option": "GPSナビゲーション"
+        },
+        {
+          "option": "顔認識"
+        }
+      ]
+    },
+    {
+      "question": "スマート レンズの文脈において「パーベイシブ コンピューティング」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "ゲーム専用のコンピューティング"
+        },
+        {
+          "option": "日常生活に組み込まれたコンピューティング",
+          "is_answer": true
+        },
+        {
+          "option": "重いハードウェアを必要とするコンピューティング"
+        },
+        {
+          "option": "コンピューティングは研究室に限定される"
+        }
+      ]
+    },
+    {
+      "question": "スマート コンタクト レンズで画像を表示するために通常使用されるコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "マイクロLEDディスプレイ",
+          "is_answer": true
+        },
+        {
+          "option": "OLEDスクリーン"
+        },
+        {
+          "option": "Eインクディスプレイ"
+        },
+        {
+          "option": "液晶パネル"
+        }
+      ]
+    },
+    {
+      "question": "AR メガネと比較した AR コンタクト レンズの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "より高い処理能力"
+        },
+        {
+          "option": "生産コストの削減"
+        },
+        {
+          "option": "フォームファクターと不可視性",
+          "is_answer": true
+        },
+        {
+          "option": "ソフトウェアアップデートが簡単に"
+        }
+      ]
+    },
+    {
+      "question": "スマート コンタクト レンズは通常どのように外部デバイスと通信しますか?",
+      "options": [
+        {
+          "option": "ワイヤレス接続 (Bluetooth/Wi-Fi)",
+          "is_answer": true
+        },
+        {
+          "option": "有線接続"
+        },
+        {
+          "option": "超音波"
+        },
+        {
+          "option": "赤外線パルス"
+        }
+      ]
+    },
+    {
+      "question": "電子コンタクトレンズの重要な安全要件は何ですか?",
+      "options": [
+        {
+          "option": "高解像度グラフィックス"
+        },
+        {
+          "option": "防水ケース"
+        },
+        {
+          "option": "生体適合性と放熱性",
+          "is_answer": true
+        },
+        {
+          "option": "速いインターネット速度"
+        }
+      ]
+    },
+    {
+      "question": "ニューラルインターフェイス制御に最も関連する研究分野はどれですか?",
+      "options": [
+        {
+          "option": "ブレイン コンピューター インターフェイス (BCI)",
+          "is_answer": true
+        },
+        {
+          "option": "機械工学"
+        },
+        {
+          "option": "土木工学"
+        },
+        {
+          "option": "農学"
+        }
+      ]
+    },
+    {
+      "question": "空間コンピューティングにおける「レイテンシー」の役割は何ですか?",
+      "options": [
+        {
+          "option": "バッテリーの充電速度"
+        },
+        {
+          "option": "レンズの重さ"
+        },
+        {
+          "option": "ディスプレイの明るさ"
+        },
+        {
+          "option": "アクションとデジタル応答の間の遅延",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "コンタクトレンズのフレキシブルエレクトロニクスとしてよく研究される材料はどれですか?",
+      "options": [
+        {
+          "option": "コンクリート"
+        },
+        {
+          "option": "アスベスト"
+        },
+        {
+          "option": "グラフェン",
+          "is_answer": true
+        },
+        {
+          "option": "リード"
+        }
+      ]
+    },
+    {
+      "question": "「シームレス」コンピューティングの主な目標は何ですか?",
+      "options": [
+        {
+          "option": "デバイスの数を増やす"
+        },
+        {
+          "option": "ハードウェアを見える化する"
+        },
+        {
+          "option": "ユーザーとテクノロジー間の摩擦を取り除く",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーアクセスを制限する"
+        }
+      ]
+    },
+    {
+      "question": "スマート コンタクト レンズの安全性を監督するのはどの規制機関でしょうか?",
+      "options": [
+        {
+          "option": "国連"
+        },
+        {
+          "option": "NASA"
+        },
+        {
+          "option": "FDA (食品医薬品局)",
+          "is_answer": true
+        },
+        {
+          "option": "FCC (連邦通信委員会)"
+        }
+      ]
+    },
+    {
+      "question": "スマートコンタクトレンズの潜在的な医療用途は何ですか?",
+      "options": [
+        {
+          "option": "皮膚を介して血圧を測定する"
+        },
+        {
+          "option": "虫歯の治療"
+        },
+        {
+          "option": "血糖値のモニタリング",
+          "is_answer": true
+        },
+        {
+          "option": "骨折の検出"
+        }
+      ]
+    },
+    {
+      "question": "AR における「オーバーレイ」の機能とは何ですか?",
+      "options": [
+        {
+          "option": "ユーザーの視界を遮る"
+        },
+        {
+          "option": "現実世界にデジタルデータを重ね合わせる",
+          "is_answer": true
+        },
+        {
+          "option": "物理ファイルの保存"
+        },
+        {
+          "option": "音声の録音"
+        }
+      ]
+    },
+    {
+      "question": "スマートレンズの長期装着に最も適した電源はどれですか?",
+      "options": [
+        {
+          "option": "交換可能な単三電池"
+        },
+        {
+          "option": "ソーラーパネル"
+        },
+        {
+          "option": "ワイヤレス電磁誘導充電",
+          "is_answer": true
+        },
+        {
+          "option": "手動手回し"
+        }
+      ]
+    },
+    {
+      "question": "空間コンピューティングにおける「小型化」の主な課題は何ですか?",
+      "options": [
+        {
+          "option": "バッテリー寿命の短縮"
+        },
+        {
+          "option": "複雑な回路を狭いスペースに収める",
+          "is_answer": true
+        },
+        {
+          "option": "デバイスの価格が高くなる"
+        },
+        {
+          "option": "装置の重量が増加する"
+        }
+      ]
+    },
+    {
+      "question": "AR デバイスにとって「空間認識」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "インターネット速度の追跡"
+        },
+        {
+          "option": "ユーザーの気分を知る"
+        },
+        {
+          "option": "物理的環境を理解する",
+          "is_answer": true
+        },
+        {
+          "option": "クラウドストレージの管理"
+        }
+      ]
+    },
+    {
+      "question": "拡張現実 (AR) の主な目標は何ですか?",
+      "options": [
+        {
+          "option": "物理世界を仮想世界に置き換える"
+        },
+        {
+          "option": "現実世界にデジタル情報を重ね合わせる",
+          "is_answer": true
+        },
+        {
+          "option": "遠隔手術に触覚フィードバックを提供するため"
+        },
+        {
+          "option": "完全に没入型の 3D 環境を作成するには"
+        }
+      ]
+    },
+    {
+      "question": "ユーザーの位置を追跡するために AR で一般的に使用されているテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "SLAM (同時ローカリゼーションとマッピング)",
+          "is_answer": true
+        },
+        {
+          "option": "ブロックチェーン"
+        },
+        {
+          "option": "量子コンピューティング"
+        },
+        {
+          "option": "クラウドストレージ"
+        }
+      ]
+    },
+    {
+      "question": "AR と仮想現実 (VR) の違いは何ですか?",
+      "options": [
+        {
+          "option": "ARはゲーム専用、VRは仕事用"
+        },
+        {
+          "option": "AR にはヘッドセットが必要ですが、VR にはヘッドセットが必要ありません"
+        },
+        {
+          "option": "AR は現実世界に追加され、VR は現実世界に置き換わります",
+          "is_answer": true
+        },
+        {
+          "option": "それらの間に違いはありません"
+        }
+      ]
+    },
+    {
+      "question": "AR エクスペリエンスに使用される一般的なハードウェア デバイスは次のうちどれですか?",
+      "options": [
+        {
+          "option": "アナログ時計"
+        },
+        {
+          "option": "スマートフォン",
+          "is_answer": true
+        },
+        {
+          "option": "メカニカルキーボード"
+        },
+        {
+          "option": "標準プロジェクター"
+        }
+      ]
+    }
+  ]
+}

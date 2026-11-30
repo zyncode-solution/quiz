@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "温度と相対湿度の両方を測定するために一般的に使用されるセンサーはどれですか?",
+      "options": [
+        {
+          "option": "PIR"
+        },
+        {
+          "option": "HC-SR04"
+        },
+        {
+          "option": "MQ-2"
+        },
+        {
+          "option": "DHT22",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HC-SR04 超音波センサーの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "光の強さ"
+        },
+        {
+          "option": "動き検出"
+        },
+        {
+          "option": "距離測定",
+          "is_answer": true
+        },
+        {
+          "option": "ガス検知"
+        }
+      ]
+    },
+    {
+      "question": "室内の人の存在を検出するにはどのセンサーが最適ですか?",
+      "options": [
+        {
+          "option": "DHT22"
+        },
+        {
+          "option": "加速度計"
+        },
+        {
+          "option": "MQ-135"
+        },
+        {
+          "option": "PIRセンサー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IMU (慣性測定ユニット) は通常何を測定しますか?",
+      "options": [
+        {
+          "option": "空気の質"
+        },
+        {
+          "option": "湿度"
+        },
+        {
+          "option": "加速と方向性",
+          "is_answer": true
+        },
+        {
+          "option": "距離"
+        }
+      ]
+    },
+    {
+      "question": "煙や可燃性ガスの検知にはどのセンサーが使用されますか?",
+      "options": [
+        {
+          "option": "DHT22"
+        },
+        {
+          "option": "HC-SR04"
+        },
+        {
+          "option": "PIR"
+        },
+        {
+          "option": "MQ-2",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "超音波センサーの動作原理は何ですか?",
+      "options": [
+        {
+          "option": "赤外線"
+        },
+        {
+          "option": "静電容量の変化"
+        },
+        {
+          "option": "化学反応"
+        },
+        {
+          "option": "音波の反射",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "大気質モニタリング (CO2/VOC) にはどのセンサーが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "PIR"
+        },
+        {
+          "option": "DHT22"
+        },
+        {
+          "option": "MQ-135",
+          "is_answer": true
+        },
+        {
+          "option": "HC-SR04"
+        }
+      ]
+    },
+    {
+      "question": "PIRセンサーは何を検出しますか?",
+      "options": [
+        {
+          "option": "音波"
+        },
+        {
+          "option": "加速"
+        },
+        {
+          "option": "熱源からの赤外線放射",
+          "is_answer": true
+        },
+        {
+          "option": "ガス濃度"
+        }
+      ]
+    },
+    {
+      "question": "回転を測定するために IMU に組み込まれることが多いコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "ジャイロスコープ",
+          "is_answer": true
+        },
+        {
+          "option": "マイク"
+        },
+        {
+          "option": "サーミスター"
+        },
+        {
+          "option": "フォトダイオード"
+        }
+      ]
+    },
+    {
+      "question": "DHT22 センサーの標準出力はどれくらいですか?",
+      "options": [
+        {
+          "option": "電流ループ"
+        },
+        {
+          "option": "周波数変調"
+        },
+        {
+          "option": "デジタル信号",
+          "is_answer": true
+        },
+        {
+          "option": "アナログ電圧"
+        }
+      ]
+    },
+    {
+      "question": "物体の傾きや傾きを測定するために使用されるセンサーはどれですか?",
+      "options": [
+        {
+          "option": "MQ-2"
+        },
+        {
+          "option": "DHT22"
+        },
+        {
+          "option": "HC-SR04"
+        },
+        {
+          "option": "加速度計",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PIR センサーの主な制限は何ですか?",
+      "options": [
+        {
+          "option": "水中でのみ機能します"
+        },
+        {
+          "option": "直接光が必要です"
+        },
+        {
+          "option": "高い消費電力"
+        },
+        {
+          "option": "静止物体を検出できない",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LPG またはプロパンの検出にはどのガスセンサーが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "PIR"
+        },
+        {
+          "option": "MQ-135"
+        },
+        {
+          "option": "MQ-2",
+          "is_answer": true
+        },
+        {
+          "option": "DHT22"
+        }
+      ]
+    },
+    {
+      "question": "DHT22 の「T」は何を表しますか?",
+      "options": [
+        {
+          "option": "熱"
+        },
+        {
+          "option": "送信"
+        },
+        {
+          "option": "時間"
+        },
+        {
+          "option": "温度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "加速度センサーの出力の測定にはどの単位が使用されますか?",
+      "options": [
+        {
+          "option": "m/s²",
+          "is_answer": true
+        },
+        {
+          "option": "摂氏"
+        },
+        {
+          "option": "デシベル"
+        },
+        {
+          "option": "PPM"
+        }
+      ]
+    },
+    {
+      "question": "HC-SR04 センサーの「トリガー」ピンの機能は何ですか?",
+      "options": [
+        {
+          "option": "アース接続"
+        },
+        {
+          "option": "超音波パルスを送信する",
+          "is_answer": true
+        },
+        {
+          "option": "電源"
+        },
+        {
+          "option": "エコーを受信する"
+        }
+      ]
+    },
+    {
+      "question": "アンモニアや煙などの空気質の変化に敏感なセンサーはどれですか?",
+      "options": [
+        {
+          "option": "HC-SR04"
+        },
+        {
+          "option": "DHT22"
+        },
+        {
+          "option": "PIR"
+        },
+        {
+          "option": "MQ-135",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PIR センサーのフレネル レンズの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "フィルターノイズ"
+        },
+        {
+          "option": "距離を測定する"
+        },
+        {
+          "option": "赤外線を集中させる",
+          "is_answer": true
+        },
+        {
+          "option": "音を増幅する"
+        }
+      ]
+    },
+    {
+      "question": "ドローンの方向を検出するにはどのセンサーを使用しますか?",
+      "options": [
+        {
+          "option": "PIR"
+        },
+        {
+          "option": "MQ-2"
+        },
+        {
+          "option": "DHT22"
+        },
+        {
+          "option": "IMU",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DHT22 の「H」は何を表しますか?",
+      "options": [
+        {
+          "option": "湿度",
+          "is_answer": true
+        },
+        {
+          "option": "熱"
+        },
+        {
+          "option": "水素"
+        },
+        {
+          "option": "ヘルツ"
+        }
+      ]
+    },
+    {
+      "question": "1999 年に「モノのインターネット」という用語を作ったのは誰ですか?",
+      "options": [
+        {
+          "option": "ケビン・アシュトン",
+          "is_answer": true
+        },
+        {
+          "option": "ヴィント・サーフ"
+        },
+        {
+          "option": "ビル・ゲイツ"
+        },
+        {
+          "option": "ティム・バーナーズ・リー"
+        }
+      ]
+    },
+    {
+      "question": "IoT アーキテクチャのどの層がセンサーを使用したデータ収集を担当しますか?",
+      "options": [
+        {
+          "option": "知覚層",
+          "is_answer": true
+        },
+        {
+          "option": "アプリケーション層"
+        },
+        {
+          "option": "ミドルウェア層"
+        },
+        {
+          "option": "ネットワーク層"
+        }
+      ]
+    },
+    {
+      "question": "IoT におけるネットワーク層の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "データセンシング"
+        },
+        {
+          "option": "ユーザーインターフェース"
+        },
+        {
+          "option": "データ処理"
+        },
+        {
+          "option": "データ送信",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IoT アーキテクチャのどの層がネットワークとアプリケーション間のブリッジとして機能しますか?",
+      "options": [
+        {
+          "option": "物理層"
+        },
+        {
+          "option": "ハードウェア層"
+        },
+        {
+          "option": "ミドルウェア層",
+          "is_answer": true
+        },
+        {
+          "option": "知覚層"
+        }
+      ]
+    },
+    {
+      "question": "「モノのインターネット」という用語が作られたのは何年ですか?",
+      "options": [
+        {
+          "option": "2005年"
+        },
+        {
+          "option": "1999年",
+          "is_answer": true
+        },
+        {
+          "option": "1995年"
+        },
+        {
+          "option": "2010年"
+        }
+      ]
+    },
+    {
+      "question": "IoT でエンドユーザーにサービスを提供するのはどの層ですか?",
+      "options": [
+        {
+          "option": "ネットワーク層"
+        },
+        {
+          "option": "ミドルウェア層"
+        },
+        {
+          "option": "アプリケーション層",
+          "is_answer": true
+        },
+        {
+          "option": "知覚層"
+        }
+      ]
+    },
+    {
+      "question": "知覚層の主な役割は何ですか?",
+      "options": [
+        {
+          "option": "ユーザーインタラクション"
+        },
+        {
+          "option": "データストレージ"
+        },
+        {
+          "option": "データルーティング"
+        },
+        {
+          "option": "センシングとデータ取得",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Perception レイヤーのコンポーネントは次のうちどれですか?",
+      "options": [
+        {
+          "option": "ルーター"
+        },
+        {
+          "option": "ウェブブラウザ"
+        },
+        {
+          "option": "センサー",
+          "is_answer": true
+        },
+        {
+          "option": "クラウドサーバー"
+        }
+      ]
+    },
+    {
+      "question": "IoT のミドルウェア層は主に次の目的で使用されます。",
+      "options": [
+        {
+          "option": "グラフィックの表示"
+        },
+        {
+          "option": "物理的な接続"
+        },
+        {
+          "option": "データの処理と管理",
+          "is_answer": true
+        },
+        {
+          "option": "信号伝送"
+        }
+      ]
+    },
+    {
+      "question": "標準的な IoT アーキテクチャでは通常、何層が定義されていますか?",
+      "options": [
+        {
+          "option": "4",
+          "is_answer": true
+        },
+        {
+          "option": "3"
+        },
+        {
+          "option": "5"
+        },
+        {
+          "option": "2"
+        }
+      ]
+    },
+    {
+      "question": "デバイスとネットワーク間の通信はどの層で処理されますか?",
+      "options": [
+        {
+          "option": "知覚層"
+        },
+        {
+          "option": "ネットワーク層",
+          "is_answer": true
+        },
+        {
+          "option": "ミドルウェア層"
+        },
+        {
+          "option": "アプリケーション層"
+        }
+      ]
+    },
+    {
+      "question": "アプリケーション層はユーザーに何を提供しますか?",
+      "options": [
+        {
+          "option": "スマートなサービスとインターフェース",
+          "is_answer": true
+        },
+        {
+          "option": "ハードウェアドライバー"
+        },
+        {
+          "option": "ネットワークプロトコル"
+        },
+        {
+          "option": "生のセンサーデータ"
+        }
+      ]
+    },
+    {
+      "question": "4 層 IoT アーキテクチャの層ではないものは次のうちどれですか?",
+      "options": [
+        {
+          "option": "データベース層",
+          "is_answer": true
+        },
+        {
+          "option": "知覚層"
+        },
+        {
+          "option": "ネットワーク層"
+        },
+        {
+          "option": "ミドルウェア層"
+        }
+      ]
+    },
+    {
+      "question": "知覚層は次のようにも呼ばれます。",
+      "options": [
+        {
+          "option": "ネットワーク層"
+        },
+        {
+          "option": "インターフェース層"
+        },
+        {
+          "option": "センサー層",
+          "is_answer": true
+        },
+        {
+          "option": "処理層"
+        }
+      ]
+    },
+    {
+      "question": "データのフィルタリングと集約を担当するのはどの層ですか?",
+      "options": [
+        {
+          "option": "知覚層"
+        },
+        {
+          "option": "ネットワーク層"
+        },
+        {
+          "option": "ミドルウェア層",
+          "is_answer": true
+        },
+        {
+          "option": "アプリケーション層"
+        }
+      ]
+    },
+    {
+      "question": "IoT アーキテクチャの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ハードウェアコストの増加"
+        },
+        {
+          "option": "インターネット速度の低下"
+        },
+        {
+          "option": "デバイスの接続を制限する"
+        },
+        {
+          "option": "通信とデータフローの標準化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "データの安全な送信を保証するのはどの層ですか?",
+      "options": [
+        {
+          "option": "知覚層"
+        },
+        {
+          "option": "ネットワーク層",
+          "is_answer": true
+        },
+        {
+          "option": "アプリケーション層"
+        },
+        {
+          "option": "ミドルウェア層"
+        }
+      ]
+    },
+    {
+      "question": "IoT の文脈における「モノ」とは何でしょうか?",
+      "options": [
+        {
+          "option": "センサーを備えた物理的オブジェクト",
+          "is_answer": true
+        },
+        {
+          "option": "携帯電話のみ"
+        },
+        {
+          "option": "コンピュータのみ"
+        },
+        {
+          "option": "ソフトウェアプログラム"
+        }
+      ]
+    },
+    {
+      "question": "物理環境に最も近い層はどれですか?",
+      "options": [
+        {
+          "option": "アプリケーション層"
+        },
+        {
+          "option": "知覚層",
+          "is_answer": true
+        },
+        {
+          "option": "ネットワーク層"
+        },
+        {
+          "option": "ミドルウェア層"
+        }
+      ]
+    },
+    {
+      "question": "4 層アーキテクチャにおける IoT データ ライフサイクルの最終段階は何ですか?",
+      "options": [
+        {
+          "option": "ミドルウェア層"
+        },
+        {
+          "option": "知覚層"
+        },
+        {
+          "option": "ネットワーク層"
+        },
+        {
+          "option": "アプリケーション層",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "低電圧 DC 信号を使用して高電圧 AC 機器を制御するために主に使用されるコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "ポテンショメータ"
+        },
+        {
+          "option": "サーボモーター"
+        },
+        {
+          "option": "リレー",
+          "is_answer": true
+        },
+        {
+          "option": "電磁弁"
+        }
+      ]
+    },
+    {
+      "question": "IoT プロジェクトでの正確な角度位置決めに最適なアクチュエータはどれですか?",
+      "options": [
+        {
+          "option": "ソレノイド"
+        },
+        {
+          "option": "リレー"
+        },
+        {
+          "option": "サーボモーター",
+          "is_answer": true
+        },
+        {
+          "option": "ブザー"
+        }
+      ]
+    },
+    {
+      "question": "IoT 灌漑システムにおける電磁弁の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "AC電源の切り替え"
+        },
+        {
+          "option": "土壌水分の測定"
+        },
+        {
+          "option": "カメラを回転させる"
+        },
+        {
+          "option": "流体の流れの制御",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "コイルに通電するとリレー内部で何が起こるのでしょうか?",
+      "options": [
+        {
+          "option": "電圧が上がる"
+        },
+        {
+          "option": "内部スイッチの状態が変化する",
+          "is_answer": true
+        },
+        {
+          "option": "バルブが全開になる"
+        },
+        {
+          "option": "モーターは180度回転します"
+        }
+      ]
+    },
+    {
+      "question": "磁場を使用して電気エネルギーを機械的な直線運動に変換するデバイスはどれですか?",
+      "options": [
+        {
+          "option": "リレー"
+        },
+        {
+          "option": "ソレノイド",
+          "is_answer": true
+        },
+        {
+          "option": "LED"
+        },
+        {
+          "option": "サーボ"
+        }
+      ]
+    },
+    {
+      "question": "フライバック ダイオードがリレーやソレノイドとともによく使用されるのはなぜですか?",
+      "options": [
+        {
+          "option": "信号周波数を変更するには"
+        },
+        {
+          "option": "逆起電力による損傷を防ぐには",
+          "is_answer": true
+        },
+        {
+          "option": "データを保存するには"
+        },
+        {
+          "option": "電圧を上げるには"
+        }
+      ]
+    },
+    {
+      "question": "特定の角度を必要とするロボットアームにはどのタイプのモーターが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "ステッピングモーター (フィードバックなし)"
+        },
+        {
+          "option": "DCモーター"
+        },
+        {
+          "option": "AC誘導モーター"
+        },
+        {
+          "option": "サーボモーター",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AC負荷のスイッチングにトランジスタではなくリレーを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "スイッチング速度の高速化"
+        },
+        {
+          "option": "物理的なサイズが小さい"
+        },
+        {
+          "option": "ガルバニック絶縁",
+          "is_answer": true
+        },
+        {
+          "option": "消費電力の低減"
+        }
+      ]
+    },
+    {
+      "question": "標準的なホビー用サーボ モーターの制御には、どの信号タイプが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "交流電流"
+        },
+        {
+          "option": "PWM (パルス幅変調)",
+          "is_answer": true
+        },
+        {
+          "option": "アナログ電圧"
+        },
+        {
+          "option": "シリアルデータ"
+        }
+      ]
+    },
+    {
+      "question": "ソレノイドバルブに間違った電圧が供給されるとどうなりますか?",
+      "options": [
+        {
+          "option": "回転が早くなります"
+        },
+        {
+          "option": "リレーになります"
+        },
+        {
+          "option": "信号範囲が広がります"
+        },
+        {
+          "option": "作動しなくなったり焼損したりする可能性があります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "スイッチ状態の変化を示す「クリック」音にはどのコンポーネントが最適ですか?",
+      "options": [
+        {
+          "option": "トランジスタ"
+        },
+        {
+          "option": "ソレノイド"
+        },
+        {
+          "option": "サーボ"
+        },
+        {
+          "option": "電気機械リレー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サーボモーター内の「ギアトレイン」の目的は何ですか?",
+      "options": [
+        {
+          "option": "ACをDCに変換するには"
+        },
+        {
+          "option": "温度を感知するには"
+        },
+        {
+          "option": "電気エネルギーを蓄えるには"
+        },
+        {
+          "option": "トルクを上げて速度を下げるには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "自動ドアロックによく使用されるアクチュエータはどれですか?",
+      "options": [
+        {
+          "option": "ソレノイド",
+          "is_answer": true
+        },
+        {
+          "option": "ブザー"
+        },
+        {
+          "option": "リレー"
+        },
+        {
+          "option": "サーボ"
+        }
+      ]
+    },
+    {
+      "question": "リレーに関して「ノーマルオープン」(NO) とは何を意味しますか?",
+      "options": [
+        {
+          "option": "リレーがオフの場合は回路が開きます",
+          "is_answer": true
+        },
+        {
+          "option": "リレーが壊れています"
+        },
+        {
+          "option": "リレーは常にオンです"
+        },
+        {
+          "option": "リレーがオフになると回路が閉じます"
+        }
+      ]
+    },
+    {
+      "question": "メカニカルリレーを使用する場合の欠点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "マイコンでは制御できない"
+        },
+        {
+          "option": "可動部品による寿命の制限",
+          "is_answer": true
+        },
+        {
+          "option": "動作するには大電流が必要です"
+        },
+        {
+          "option": "高電圧に対応できない"
+        }
+      ]
+    },
+    {
+      "question": "ソレノイドとサーボの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "ソレノイドは二進運動、サーボは位置制御",
+          "is_answer": true
+        },
+        {
+          "option": "違いはありません"
+        },
+        {
+          "option": "ソレノイドは回転用、サーボは直線運動用"
+        },
+        {
+          "option": "ソレノイドはデジタル、サーボはアナログのみ"
+        }
+      ]
+    },
+    {
+      "question": "マイクロコントローラーを高電圧リレー回路から絶縁するために使用されるコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "フォトカプラ",
+          "is_answer": true
+        },
+        {
+          "option": "抵抗器"
+        },
+        {
+          "option": "コンデンサ"
+        },
+        {
+          "option": "インダクタ"
+        }
+      ]
+    },
+    {
+      "question": "標準的なサーボモーター内のポテンショメーターの機能は何ですか?",
+      "options": [
+        {
+          "option": "モーターの速度を制御します"
+        },
+        {
+          "option": "電力を蓄える"
+        },
+        {
+          "option": "ノイズをフィルターします"
+        },
+        {
+          "option": "シャフト位置に関するフィードバックを提供します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ホームオートメーションにおけるリレーの一般的な用途は次のうちどれですか?",
+      "options": [
+        {
+          "option": "動きの検出"
+        },
+        {
+          "option": "画面上にテキストを表示する"
+        },
+        {
+          "option": "室温を測定する"
+        },
+        {
+          "option": "電球のオン/オフ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "電源が遮断されるとソレノイドはどうなりますか?",
+      "options": [
+        {
+          "option": "振動が始まります"
+        },
+        {
+          "option": "スプリングによりデフォルト状態に戻ります",
+          "is_answer": true
+        },
+        {
+          "option": "方向が逆になります"
+        },
+        {
+          "option": "最後の位置に留まります"
+        }
+      ]
+    },
+    {
+      "question": "MQTT で使用される主なアーキテクチャ モデルは何ですか?",
+      "options": [
+        {
+          "option": "クライアントサーバー"
+        },
+        {
+          "option": "ピアツーピア"
+        },
+        {
+          "option": "マスタースレーブ"
+        },
+        {
+          "option": "パブリッシュ-サブスクライブ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "人気のあるオープンソース MQTT ブローカーは次のうちどれですか?",
+      "options": [
+        {
+          "option": "レディス"
+        },
+        {
+          "option": "ラビットMQ"
+        },
+        {
+          "option": "モスキート",
+          "is_answer": true
+        },
+        {
+          "option": "アパッチ カフカ"
+        }
+      ]
+    },
+    {
+      "question": "MQTT で定義される QoS レベルの最大数はどれくらいですか?",
+      "options": [
+        {
+          "option": "2 (0, 1)"
+        },
+        {
+          "option": "1 (0)"
+        },
+        {
+          "option": "3 (0、1、2)",
+          "is_answer": true
+        },
+        {
+          "option": "4 (0、1、2、3)"
+        }
+      ]
+    },
+    {
+      "question": "メッセージが少なくとも 1 回配信されることを保証する QoS レベルはどれですか?",
+      "options": [
+        {
+          "option": "QoS1",
+          "is_answer": true
+        },
+        {
+          "option": "QoS0"
+        },
+        {
+          "option": "QoS3"
+        },
+        {
+          "option": "QoS2"
+        }
+      ]
+    },
+    {
+      "question": "MQTT over TCP のデフォルトのポートは何ですか?",
+      "options": [
+        {
+          "option": "21"
+        },
+        {
+          "option": "1883年",
+          "is_answer": true
+        },
+        {
+          "option": "443"
+        },
+        {
+          "option": "8080"
+        }
+      ]
+    },
+    {
+      "question": "1 回限りの配信を提供する QoS レベルはどれですか?",
+      "options": [
+        {
+          "option": "QoS0"
+        },
+        {
+          "option": "QoS1"
+        },
+        {
+          "option": "QoS2",
+          "is_answer": true
+        },
+        {
+          "option": "QoS3"
+        }
+      ]
+    },
+    {
+      "question": "「最大 1 回」配信 QoS レベルとは何ですか?",
+      "options": [
+        {
+          "option": "QoS1"
+        },
+        {
+          "option": "QoS2"
+        },
+        {
+          "option": "QoS0",
+          "is_answer": true
+        },
+        {
+          "option": "QoS3"
+        }
+      ]
+    },
+    {
+      "question": "IoT デバイスに対する MQTT の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "パケットサイズが大きい"
+        },
+        {
+          "option": "高いデータスループット"
+        },
+        {
+          "option": "複雑なセキュリティ"
+        },
+        {
+          "option": "帯域幅の使用量が少ない",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "MQTT におけるブローカーの役割は何ですか?",
+      "options": [
+        {
+          "option": "購読者へのメッセージの配信",
+          "is_answer": true
+        },
+        {
+          "option": "ハードウェアセンサーの管理"
+        },
+        {
+          "option": "データベースへのデータの保存"
+        },
+        {
+          "option": "ネットワークの暗号化"
+        }
+      ]
+    },
+    {
+      "question": "MQTT は通常どのトランスポート プロトコルで実行されますか?",
+      "options": [
+        {
+          "option": "UDP"
+        },
+        {
+          "option": "TCP/IP",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "FTP"
+        }
+      ]
+    },
+    {
+      "question": "MQTT の「トピック」とは何ですか?",
+      "options": [
+        {
+          "option": "ユーザーパスワード"
+        },
+        {
+          "option": "ハードウェアアドレス"
+        },
+        {
+          "option": "ネットワークエラーコード"
+        },
+        {
+          "option": "メッセージのルーティングに使用される文字列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "MQTT の「キープアライブ」間隔の目的は何ですか?",
+      "options": [
+        {
+          "option": "ペイロードを暗号化するには"
+        },
+        {
+          "option": "ユーザーを認証するには"
+        },
+        {
+          "option": "接続がまだアクティブかどうかを検出するには",
+          "is_answer": true
+        },
+        {
+          "option": "データを圧縮するには"
+        }
+      ]
+    },
+    {
+      "question": "有効な MQTT 制御パケット タイプは次のうちどれですか?",
+      "options": [
+        {
+          "option": "投稿"
+        },
+        {
+          "option": "置く"
+        },
+        {
+          "option": "接続する",
+          "is_answer": true
+        },
+        {
+          "option": "ゲット"
+        }
+      ]
+    },
+    {
+      "question": "MQTT の「Will メッセージ」とは何ですか?",
+      "options": [
+        {
+          "option": "セキュリティキーを含むメッセージ"
+        },
+        {
+          "option": "クライアントが予期せず切断されたときに送信されるメッセージ",
+          "is_answer": true
+        },
+        {
+          "option": "ファームウェアアップデートのメッセージ"
+        },
+        {
+          "option": "すべてのユーザーに送信されるメッセージ"
+        }
+      ]
+    },
+    {
+      "question": "MQTT の「保持」フラグは何をしますか?",
+      "options": [
+        {
+          "option": "QoSレベルを上げる"
+        },
+        {
+          "option": "新規加入者の最後のメッセージをブローカーに保存します",
+          "is_answer": true
+        },
+        {
+          "option": "メッセージをすぐに削除します"
+        },
+        {
+          "option": "メッセージを暗号化します"
+        }
+      ]
+    },
+    {
+      "question": "MQTT を標準化しているのはどの組織ですか?",
+      "options": [
+        {
+          "option": "IETF"
+        },
+        {
+          "option": "ISO"
+        },
+        {
+          "option": "IEEE"
+        },
+        {
+          "option": "オアシス",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "MQTT 固定ヘッダーの最大サイズはどれくらいですか?",
+      "options": [
+        {
+          "option": "2バイト"
+        },
+        {
+          "option": "1バイト"
+        },
+        {
+          "option": "10バイト"
+        },
+        {
+          "option": "5バイト",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "接続を開始するためにクライアントによって送信される MQTT パケットはどれですか?",
+      "options": [
+        {
+          "option": "出版する"
+        },
+        {
+          "option": "購読する"
+        },
+        {
+          "option": "ピングレック"
+        },
+        {
+          "option": "接続する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「SUBSCRIBE」パケットの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "トピックへの関心を登録するには",
+          "is_answer": true
+        },
+        {
+          "option": "ブローカーから切断するには"
+        },
+        {
+          "option": "トピックにデータを送信するには"
+        },
+        {
+          "option": "サーバーのステータスを確認するには"
+        }
+      ]
+    },
+    {
+      "question": "メッセージ フィルタリングを可能にする MQTT 機能はどれですか?",
+      "options": [
+        {
+          "option": "ペイロードの暗号化"
+        },
+        {
+          "option": "トピックのワイルドカード",
+          "is_answer": true
+        },
+        {
+          "option": "クライアントID"
+        },
+        {
+          "option": "QoSレベル"
+        }
+      ]
+    },
+    {
+      "question": "Zigbee テクノロジーの基礎となっている IEEE 標準はどれですか?",
+      "options": [
+        {
+          "option": "IEEE 802.3"
+        },
+        {
+          "option": "IEEE 802.15.4",
+          "is_answer": true
+        },
+        {
+          "option": "IEEE 802.16"
+        },
+        {
+          "option": "IEEE 802.11"
+        }
+      ]
+    },
+    {
+      "question": "Zigbee で使用される主な周波数帯域は何ですか?",
+      "options": [
+        {
+          "option": "2.4GHz",
+          "is_answer": true
+        },
+        {
+          "option": "900MHz"
+        },
+        {
+          "option": "5GHz"
+        },
+        {
+          "option": "433MHz"
+        }
+      ]
+    },
+    {
+      "question": "Wi-Fi 干渉を避けるために、Z-Wave は通常どの周波数範囲で動作しますか?",
+      "options": [
+        {
+          "option": "サブGHz",
+          "is_answer": true
+        },
+        {
+          "option": "6GHz"
+        },
+        {
+          "option": "2.4GHz"
+        },
+        {
+          "option": "5GHz"
+        }
+      ]
+    },
+    {
+      "question": "Zigbee と Z-Wave はどちらもどのようなタイプのネットワーク トポロジを利用しますか?",
+      "options": [
+        {
+          "option": "バス"
+        },
+        {
+          "option": "リング"
+        },
+        {
+          "option": "メッシュ",
+          "is_answer": true
+        },
+        {
+          "option": "スター"
+        }
+      ]
+    },
+    {
+      "question": "Z-Wave 標準を管理しているのはどの組織ですか?",
+      "options": [
+        {
+          "option": "Bluetooth SIG"
+        },
+        {
+          "option": "Wi-Fi アライアンス"
+        },
+        {
+          "option": "Z-Wave アライアンス",
+          "is_answer": true
+        },
+        {
+          "option": "ジグビーアライアンス"
+        }
+      ]
+    },
+    {
+      "question": "Z-Wave のサブ GHz 周波数の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "データ速度の向上"
+        },
+        {
+          "option": "グローバルな互換性"
+        },
+        {
+          "option": "壁貫通力の向上",
+          "is_answer": true
+        },
+        {
+          "option": "低コスト"
+        }
+      ]
+    },
+    {
+      "question": "Zigbee デバイスは、どの特定の電力特性で知られていますか?",
+      "options": [
+        {
+          "option": "高い消費電力"
+        },
+        {
+          "option": "低消費電力",
+          "is_answer": true
+        },
+        {
+          "option": "一定のAC電源が必要です"
+        },
+        {
+          "option": "バッテリーレス動作のみ"
+        }
+      ]
+    },
+    {
+      "question": "Zigbee ネットワークにおける「コーディネーター」の役割は何ですか?",
+      "options": [
+        {
+          "option": "データストレージのみ"
+        },
+        {
+          "option": "電源管理"
+        },
+        {
+          "option": "信号増幅のみ"
+        },
+        {
+          "option": "ネットワークのセットアップと管理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Zigbee と Z-Wave の主な違いは次のうちどれですか?",
+      "options": [
+        {
+          "option": "低消費電力"
+        },
+        {
+          "option": "メッシュ機能"
+        },
+        {
+          "option": "動作周波数",
+          "is_answer": true
+        },
+        {
+          "option": "ネットワークトポロジ"
+        }
+      ]
+    },
+    {
+      "question": "Z-Wave ネットワークで許可される最大ホップ数はどれくらいですか?",
+      "options": [
+        {
+          "option": "25"
+        },
+        {
+          "option": "4",
+          "is_answer": true
+        },
+        {
+          "option": "無制限"
+        },
+        {
+          "option": "10"
+        }
+      ]
+    },
+    {
+      "question": "2.4 GHz Wi-Fi ルーターからの干渉を受ける可能性が高いテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "赤外線"
+        },
+        {
+          "option": "ジグビー",
+          "is_answer": true
+        },
+        {
+          "option": "Bluetooth 低エネルギー"
+        },
+        {
+          "option": "Z-ウェーブ"
+        }
+      ]
+    },
+    {
+      "question": "スマート ホームにおけるメッシュ ネットワークの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ビデオストリーミングの改善"
+        },
+        {
+          "option": "装置コストの削減"
+        },
+        {
+          "option": "インターネット速度を上げる"
+        },
+        {
+          "option": "航続距離と信頼性の拡大",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Zigbee のどのデバイス タイプがネットワークを拡張するリピーターとして機能しますか?",
+      "options": [
+        {
+          "option": "ゲートウェイ"
+        },
+        {
+          "option": "エンドデバイス"
+        },
+        {
+          "option": "ルーター",
+          "is_answer": true
+        },
+        {
+          "option": "コーディネーター"
+        }
+      ]
+    },
+    {
+      "question": "Z-Wave は米国ではどの周波数帯で運用されていますか?",
+      "options": [
+        {
+          "option": "908.42MHz",
+          "is_answer": true
+        },
+        {
+          "option": "433MHz"
+        },
+        {
+          "option": "868MHz"
+        },
+        {
+          "option": "2.4GHz"
+        }
+      ]
+    },
+    {
+      "question": "Zigbee の一般的なデータ レートはどれくらいですか?",
+      "options": [
+        {
+          "option": "250kbps",
+          "is_answer": true
+        },
+        {
+          "option": "50Mbps"
+        },
+        {
+          "option": "1Gbps"
+        },
+        {
+          "option": "10Mbps"
+        }
+      ]
+    },
+    {
+      "question": "厳格な相互運用性認証で知られているプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "Wi-Fi"
+        },
+        {
+          "option": "Z-ウェーブ",
+          "is_answer": true
+        },
+        {
+          "option": "ジグビー"
+        },
+        {
+          "option": "ブルートゥース"
+        }
+      ]
+    },
+    {
+      "question": "1 つの Z-Wave ネットワークでサポートできるデバイスの最大数はいくつですか?",
+      "options": [
+        {
+          "option": "500"
+        },
+        {
+          "option": "1000"
+        },
+        {
+          "option": "100"
+        },
+        {
+          "option": "232",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Zigbee と Z-Wave に共通のアプリケーションは次のうちどれですか?",
+      "options": [
+        {
+          "option": "高解像度ビデオストリーミング"
+        },
+        {
+          "option": "クラウドコンピューティング"
+        },
+        {
+          "option": "大きなファイルの転送"
+        },
+        {
+          "option": "スマート照明",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ワイヤレス ネットワーキングにおける「メッシュ」という用語は何を意味しますか?",
+      "options": [
+        {
+          "option": "一度に通話できるデバイスは 1 つだけです"
+        },
+        {
+          "option": "すべてのデバイスが 1 つのルーターに接続されます"
+        },
+        {
+          "option": "デバイスは相互にデータを中継します",
+          "is_answer": true
+        },
+        {
+          "option": "データは衛星経由で送信されます"
+        }
+      ]
+    },
+    {
+      "question": "Zigbee は世界的な互換性を確保するためにどの周波数帯域を使用していますか?",
+      "options": [
+        {
+          "option": "433MHz"
+        },
+        {
+          "option": "900MHz"
+        },
+        {
+          "option": "5GHz"
+        },
+        {
+          "option": "2.4GHz",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IoT における制約のあるデバイスとネットワーク向けに特別に設計されたプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "FTP"
+        },
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "CoAP",
+          "is_answer": true
+        },
+        {
+          "option": "Webソケット"
+        }
+      ]
+    },
+    {
+      "question": "CoAP は主にどのトランスポート層プロトコルを使用しますか?",
+      "options": [
+        {
+          "option": "TCP"
+        },
+        {
+          "option": "UDP",
+          "is_answer": true
+        },
+        {
+          "option": "ICMP"
+        },
+        {
+          "option": "SCTP"
+        }
+      ]
+    },
+    {
+      "question": "リアルタイム テレメトリにおける HTTP に対する WebSocket の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "ステートレス接続"
+        },
+        {
+          "option": "全二重通信",
+          "is_answer": true
+        },
+        {
+          "option": "UDPベースの送信"
+        },
+        {
+          "option": "ヘッダーのオーバーヘッドの削減"
+        }
+      ]
+    },
+    {
+      "question": "IoT 用の HTTP に代わる RESTful なプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "AMQP"
+        },
+        {
+          "option": "CoAP",
+          "is_answer": true
+        },
+        {
+          "option": "XMPP"
+        },
+        {
+          "option": "MQTT"
+        }
+      ]
+    },
+    {
+      "question": "WebSocket はどのような種類の通信を提供しますか?",
+      "options": [
+        {
+          "option": "半二重"
+        },
+        {
+          "option": "ブロードキャストのみ"
+        },
+        {
+          "option": "シンプレックス"
+        },
+        {
+          "option": "全二重",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CoAP はリソースを識別するために次のどれを使用しますか?",
+      "options": [
+        {
+          "option": "ポート番号"
+        },
+        {
+          "option": "URI",
+          "is_answer": true
+        },
+        {
+          "option": "IPアドレス"
+        },
+        {
+          "option": "MACアドレス"
+        }
+      ]
+    },
+    {
+      "question": "接続を確立するためにハンドシェイク プロセスが必要なプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "DTLS 上の CoAP"
+        },
+        {
+          "option": "CoAP"
+        },
+        {
+          "option": "Webソケット",
+          "is_answer": true
+        },
+        {
+          "option": "UDP"
+        }
+      ]
+    },
+    {
+      "question": "暗号化されていない CoAP 通信のデフォルトのポートは何ですか?",
+      "options": [
+        {
+          "option": "443"
+        },
+        {
+          "option": "5683",
+          "is_answer": true
+        },
+        {
+          "option": "80"
+        },
+        {
+          "option": "8080"
+        }
+      ]
+    },
+    {
+      "question": "Web ブラウザが IoT ゲートウェイからリアルタイム更新を受信するのに最も適したプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "FTP"
+        },
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "CoAP"
+        },
+        {
+          "option": "Webソケット",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CoAP メッセージは次のどのタイプに分類されますか?",
+      "options": [
+        {
+          "option": "リクエスト、レスポンス、エラー、ステータス"
+        },
+        {
+          "option": "TCP、UDP、IP、イーサネット"
+        },
+        {
+          "option": "確認可能、確認不可、確認、リセット",
+          "is_answer": true
+        },
+        {
+          "option": "ヘッダー、本文、フッター、メタデータ"
+        }
+      ]
+    },
+    {
+      "question": "CoAP の「確認可能」メッセージ タイプの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ペイロードを暗号化するには"
+        },
+        {
+          "option": "データをブロードキャストするには"
+        },
+        {
+          "option": "確実にお届けするために",
+          "is_answer": true
+        },
+        {
+          "option": "消費電力を抑えるには"
+        }
+      ]
+    },
+    {
+      "question": "TCP プロトコルの上に構築されているプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "Webソケット",
+          "is_answer": true
+        },
+        {
+          "option": "SNMP"
+        },
+        {
+          "option": "UDP"
+        },
+        {
+          "option": "CoAP"
+        }
+      ]
+    },
+    {
+      "question": "CoAP では、「Observe」オプションによりクライアントは何を行うことができますか?",
+      "options": [
+        {
+          "option": "大きなファイルを送信する"
+        },
+        {
+          "option": "非同期通知を受信する",
+          "is_answer": true
+        },
+        {
+          "option": "接続を終了する"
+        },
+        {
+          "option": "サーバーIPを変更する"
+        }
+      ]
+    },
+    {
+      "question": "低電力デバイス向けに設計された CoAP の重要な機能は次のうちどれですか?",
+      "options": [
+        {
+          "option": "帯域幅の使用量が多い"
+        },
+        {
+          "option": "常時接続"
+        },
+        {
+          "option": "複雑なハンドシェイク"
+        },
+        {
+          "option": "小さいヘッダー サイズ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サーバーがダウンした場合、WebSocket 接続はどうなりますか?",
+      "options": [
+        {
+          "option": "通知なしで無期限に再試行されます"
+        },
+        {
+          "option": "CoAPに切り替わります"
+        },
+        {
+          "option": "自動的にHTTPに切り替わります"
+        },
+        {
+          "option": "接続が閉じられています",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "接続を WebSocket にアップグレードするために HTTP で一般的に使用されるヘッダーはどれですか?",
+      "options": [
+        {
+          "option": "接続"
+        },
+        {
+          "option": "コンテンツタイプ"
+        },
+        {
+          "option": "アップグレード",
+          "is_answer": true
+        },
+        {
+          "option": "認可"
+        }
+      ]
+    },
+    {
+      "question": "CoAP はどのアーキテクチャ スタイルに基づいていますか?",
+      "options": [
+        {
+          "option": "ピアツーピア"
+        },
+        {
+          "option": "休息",
+          "is_answer": true
+        },
+        {
+          "option": "石鹸"
+        },
+        {
+          "option": "RPC"
+        }
+      ]
+    },
+    {
+      "question": "CoAP に UDP を使用する利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "保証されたパケット順序"
+        },
+        {
+          "option": "高い信頼性"
+        },
+        {
+          "option": "オーバーヘッドの削減",
+          "is_answer": true
+        },
+        {
+          "option": "フロー制御"
+        }
+      ]
+    },
+    {
+      "question": "IoT における WebSocket の主な使用例は何ですか?",
+      "options": [
+        {
+          "option": "デバイスのスリープモード管理"
+        },
+        {
+          "option": "低電力センサーデータ送信"
+        },
+        {
+          "option": "衛星経由のファームウェア更新"
+        },
+        {
+          "option": "リアルタイムのダッシュボード更新",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "暗号化を提供するために CoAP でよく使用されるセキュリティ プロトコルはどれですか?",
+      "options": [
+        {
+          "option": "IPsec"
+        },
+        {
+          "option": "SSL"
+        },
+        {
+          "option": "DTLS",
+          "is_answer": true
+        },
+        {
+          "option": "TLS"
+        }
+      ]
+    },
+    {
+      "question": "屋内への極めて深い浸透力で知られるセルラー IoT テクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "5G NR"
+        },
+        {
+          "option": "NB-IoT",
+          "is_answer": true
+        },
+        {
+          "option": "LoRaWAN"
+        },
+        {
+          "option": "LTE-M"
+        }
+      ]
+    },
+    {
+      "question": "音声機能 (VoLTE) をサポートするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "LTE-M",
+          "is_answer": true
+        },
+        {
+          "option": "ロラ"
+        },
+        {
+          "option": "シグフォックス"
+        },
+        {
+          "option": "NB-IoT"
+        }
+      ]
+    },
+    {
+      "question": "NB-IoT および LTE-M で使用される主なスペクトル タイプは何ですか?",
+      "options": [
+        {
+          "option": "無許可"
+        },
+        {
+          "option": "ライセンス済み",
+          "is_answer": true
+        },
+        {
+          "option": "衛星"
+        },
+        {
+          "option": "赤外線"
+        }
+      ]
+    },
+    {
+      "question": "NB-IoT と比較してより高い帯域幅を提供するテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "NB-IoT"
+        },
+        {
+          "option": "無重力"
+        },
+        {
+          "option": "LTE-M",
+          "is_answer": true
+        },
+        {
+          "option": "シグフォックス"
+        }
+      ]
+    },
+    {
+      "question": "LTE-M の「M」は何の略ですか?",
+      "options": [
+        {
+          "option": "モデム"
+        },
+        {
+          "option": "モバイル"
+        },
+        {
+          "option": "機械",
+          "is_answer": true
+        },
+        {
+          "option": "メッシュ"
+        }
+      ]
+    },
+    {
+      "question": "モビリティとハンドオーバーにはどのテクノロジーが適していますか?",
+      "options": [
+        {
+          "option": "ロラ"
+        },
+        {
+          "option": "シグフォックス"
+        },
+        {
+          "option": "LTE-M",
+          "is_answer": true
+        },
+        {
+          "option": "NB-IoT"
+        }
+      ]
+    },
+    {
+      "question": "NB-IoT は主にどのタイプのアプリケーション向けに設計されていますか?",
+      "options": [
+        {
+          "option": "リアルタイムゲーム"
+        },
+        {
+          "option": "低スループット、固定",
+          "is_answer": true
+        },
+        {
+          "option": "ハイスピードビデオ"
+        },
+        {
+          "option": "音声通話"
+        }
+      ]
+    },
+    {
+      "question": "NB-IoT 通信事業者の一般的な帯域幅はどれくらいですか?",
+      "options": [
+        {
+          "option": "20MHz"
+        },
+        {
+          "option": "5MHz"
+        },
+        {
+          "option": "180kHz",
+          "is_answer": true
+        },
+        {
+          "option": "1.4MHz"
+        }
+      ]
+    },
+    {
+      "question": "NB-IoT に対する LTE-M の主な利点はどの機能ですか?",
+      "options": [
+        {
+          "option": "待ち時間の短縮",
+          "is_answer": true
+        },
+        {
+          "option": "屋内のカバレッジが向上"
+        },
+        {
+          "option": "消費電力の低減"
+        },
+        {
+          "option": "低コスト"
+        }
+      ]
+    },
+    {
+      "question": "NB-IoT を導入した 3GPP リリースはどれですか?",
+      "options": [
+        {
+          "option": "リリース 15"
+        },
+        {
+          "option": "リリース8"
+        },
+        {
+          "option": "リリース10"
+        },
+        {
+          "option": "リリース 13",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IoT にライセンスされたスペクトルを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "干渉の減少",
+          "is_answer": true
+        },
+        {
+          "option": "無料アクセス"
+        },
+        {
+          "option": "規制なし"
+        },
+        {
+          "option": "無制限の帯域幅"
+        }
+      ]
+    },
+    {
+      "question": "NB-IoT の一般的な使用例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "高速インターネット"
+        },
+        {
+          "option": "ビデオストリーミング"
+        },
+        {
+          "option": "音声通信"
+        },
+        {
+          "option": "スマート水道メーター",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LTE-M は何という名前でも知られていますか?",
+      "options": [
+        {
+          "option": "猫-M1",
+          "is_answer": true
+        },
+        {
+          "option": "カテゴリー4"
+        },
+        {
+          "option": "猫-0"
+        },
+        {
+          "option": "猫-NB1"
+        }
+      ]
+    },
+    {
+      "question": "ファームウェアの無線アップデート (FOTA) にはどのテクノロジーが適していますか?",
+      "options": [
+        {
+          "option": "シグフォックス"
+        },
+        {
+          "option": "NB-IoT"
+        },
+        {
+          "option": "ロラ"
+        },
+        {
+          "option": "LTE-M",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NB-IoTの最大データレートはどれくらいですか?",
+      "options": [
+        {
+          "option": "～250kbps",
+          "is_answer": true
+        },
+        {
+          "option": "1Mbps"
+        },
+        {
+          "option": "100Mbps"
+        },
+        {
+          "option": "10Mbps"
+        }
+      ]
+    },
+    {
+      "question": "NB-IoT と LTE-M を標準化しているのはどの組織ですか?",
+      "options": [
+        {
+          "option": "IEEE"
+        },
+        {
+          "option": "3GPP",
+          "is_answer": true
+        },
+        {
+          "option": "ITU"
+        },
+        {
+          "option": "IETF"
+        }
+      ]
+    },
+    {
+      "question": "NB-IoT は LTE-M のような完全なモビリティをサポートしますか?",
+      "options": [
+        {
+          "option": "はい"
+        },
+        {
+          "option": "いいえ",
+          "is_answer": true
+        },
+        {
+          "option": "5Gのみ"
+        },
+        {
+          "option": "4Gのみ"
+        }
+      ]
+    },
+    {
+      "question": "非常に小さなデータ パケットに対して電力効率が高いのはどのテクノロジーですか?",
+      "options": [
+        {
+          "option": "ブルートゥース"
+        },
+        {
+          "option": "LTE-M"
+        },
+        {
+          "option": "NB-IoT",
+          "is_answer": true
+        },
+        {
+          "option": "Wi-Fi"
+        }
+      ]
+    },
+    {
+      "question": "NB-IoT の一般的な導入モードは何ですか?",
+      "options": [
+        {
+          "option": "Wi-Fiのみ"
+        },
+        {
+          "option": "Bluetoothのみ"
+        },
+        {
+          "option": "衛星のみ"
+        },
+        {
+          "option": "インバンド、ガードバンド、スタンドアロン",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "シームレスなローミングを可能にするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "シグフォックス"
+        },
+        {
+          "option": "LTE-M",
+          "is_answer": true
+        },
+        {
+          "option": "NB-IoT"
+        },
+        {
+          "option": "ロラ"
+        }
+      ]
+    },
+    {
+      "question": "LoRa は長距離通信を実現するためにどのような変調技術を使用していますか?",
+      "options": [
+        {
+          "option": "チャープスペクトル拡散",
+          "is_answer": true
+        },
+        {
+          "option": "周波数ホッピング スペクトラム拡散"
+        },
+        {
+          "option": "直交振幅変調"
+        },
+        {
+          "option": "直交周波数分割多重化"
+        }
+      ]
+    },
+    {
+      "question": "田舎における LoRa の一般的な最大範囲はどれくらいですか?",
+      "options": [
+        {
+          "option": "50km"
+        },
+        {
+          "option": "500メートル"
+        },
+        {
+          "option": "2km"
+        },
+        {
+          "option": "15km",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LoRaWAN は主に OSI モデルのどの層で動作しますか?",
+      "options": [
+        {
+          "option": "データリンク層",
+          "is_answer": true
+        },
+        {
+          "option": "物理層"
+        },
+        {
+          "option": "ネットワーク層"
+        },
+        {
+          "option": "アプリケーション層"
+        }
+      ]
+    },
+    {
+      "question": "消費電力に関する LoRaWAN の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "複数年のバッテリー寿命",
+          "is_answer": true
+        },
+        {
+          "option": "太陽光発電のみで動作します"
+        },
+        {
+          "option": "高い消費電力"
+        },
+        {
+          "option": "常時電源が必要"
+        }
+      ]
+    },
+    {
+      "question": "LoRaWAN ネットワークでは、エンドデバイスとネットワーク サーバー間の透過的なブリッジとして機能するデバイスはどれですか?",
+      "options": [
+        {
+          "option": "スイッチ"
+        },
+        {
+          "option": "リピータ"
+        },
+        {
+          "option": "ゲートウェイ",
+          "is_answer": true
+        },
+        {
+          "option": "ルーター"
+        }
+      ]
+    },
+    {
+      "question": "LoRaWAN ネットワークではどのトポロジが使用されますか?",
+      "options": [
+        {
+          "option": "メッシュ"
+        },
+        {
+          "option": "星の中の星",
+          "is_answer": true
+        },
+        {
+          "option": "ポイントツーポイント"
+        },
+        {
+          "option": "リング"
+        }
+      ]
+    },
+    {
+      "question": "LoRaWAN プロトコルの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "グローバルセルラー通信"
+        },
+        {
+          "option": "低電力広域ネットワーク",
+          "is_answer": true
+        },
+        {
+          "option": "高速ビデオストリーミング"
+        },
+        {
+          "option": "短距離パーソナルエリアネットワーキング"
+        }
+      ]
+    },
+    {
+      "question": "LoRaWAN の「WAN」は何を表しますか?",
+      "options": [
+        {
+          "option": "ワイヤレスエリアネットワーク"
+        },
+        {
+          "option": "広域ネットワーク",
+          "is_answer": true
+        },
+        {
+          "option": "無線アクセスノード"
+        },
+        {
+          "option": "ワイドアクセスネットワーク"
+        }
+      ]
+    },
+    {
+      "question": "ヨーロッパではどの周波数帯が LoRa に一般的に使用されていますか?",
+      "options": [
+        {
+          "option": "868MHz",
+          "is_answer": true
+        },
+        {
+          "option": "915MHz"
+        },
+        {
+          "option": "433MHz"
+        },
+        {
+          "option": "2.4GHz"
+        }
+      ]
+    },
+    {
+      "question": "LoRa で Chirp Spread Spectrum (CSS) を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "高い干渉耐性",
+          "is_answer": true
+        },
+        {
+          "option": "低遅延"
+        },
+        {
+          "option": "高いデータレート"
+        },
+        {
+          "option": "高帯域幅"
+        }
+      ]
+    },
+    {
+      "question": "LoRaWAN のどのデバイス クラスが最も電力効率が良いですか?",
+      "options": [
+        {
+          "option": "クラスA",
+          "is_answer": true
+        },
+        {
+          "option": "クラスD"
+        },
+        {
+          "option": "クラスC"
+        },
+        {
+          "option": "クラスB"
+        }
+      ]
+    },
+    {
+      "question": "LoRaWAN アーキテクチャにおけるネットワーク サーバーの役割は何ですか?",
+      "options": [
+        {
+          "option": "物理ハードウェアの保管"
+        },
+        {
+          "option": "ネットワークとデータ重複排除の管理",
+          "is_answer": true
+        },
+        {
+          "option": "エンドデバイスへの電力供給"
+        },
+        {
+          "option": "電波の発生"
+        }
+      ]
+    },
+    {
+      "question": "LoRaWAN データ伝送の特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "低いデータレート",
+          "is_answer": true
+        },
+        {
+          "option": "高いデータレート"
+        },
+        {
+          "option": "リアルタイムビデオのサポート"
+        },
+        {
+          "option": "常時ストリーミング"
+        }
+      ]
+    },
+    {
+      "question": "LoRaWAN の主なセキュリティ機能は何ですか?",
+      "options": [
+        {
+          "option": "WPA2"
+        },
+        {
+          "option": "暗号化なし"
+        },
+        {
+          "option": "SSL/TLS"
+        },
+        {
+          "option": "AES-128暗号化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LoRa の「Spreading Factor」の目的は何ですか?",
+      "options": [
+        {
+          "option": "周波数帯域を下げる"
+        },
+        {
+          "option": "バッテリー電圧の変更"
+        },
+        {
+          "option": "通信範囲とデータレートのトレードオフ",
+          "is_answer": true
+        },
+        {
+          "option": "物理的なサイズを大きくする"
+        }
+      ]
+    },
+    {
+      "question": "継続的なリスニング (遅延なし) が可能な LoRaWAN クラスはどれですか?",
+      "options": [
+        {
+          "option": "クラスA"
+        },
+        {
+          "option": "クラスB"
+        },
+        {
+          "option": "クラスD"
+        },
+        {
+          "option": "クラスC",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LoRaWAN のエンドデバイスの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "インターネットトラフィックのルーティング"
+        },
+        {
+          "option": "データのセンシングと送信",
+          "is_answer": true
+        },
+        {
+          "option": "ネットワーク全体の管理"
+        },
+        {
+          "option": "クラウドストレージの提供"
+        }
+      ]
+    },
+    {
+      "question": "LoRaWAN における ADR とは何の略ですか?",
+      "options": [
+        {
+          "option": "自動デバイス応答"
+        },
+        {
+          "option": "適応型データレート",
+          "is_answer": true
+        },
+        {
+          "option": "高度なデータルーティング"
+        },
+        {
+          "option": "アクティブなデータ範囲"
+        }
+      ]
+    },
+    {
+      "question": "LoRaWAN 標準を管理しているのはどの組織ですか?",
+      "options": [
+        {
+          "option": "LoRa アライアンス",
+          "is_answer": true
+        },
+        {
+          "option": "ITU"
+        },
+        {
+          "option": "IEEE"
+        },
+        {
+          "option": "IETF"
+        }
+      ]
+    },
+    {
+      "question": "LoRaWAN スター トポロジの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "範囲の縮小"
+        },
+        {
+          "option": "メッシュネットワーク機能"
+        },
+        {
+          "option": "バッテリー効率とシンプルさ",
+          "is_answer": true
+        },
+        {
+          "option": "高速データ転送"
+        }
+      ]
+    },
+    {
+      "question": "クラシック Bluetooth と比較した Bluetooth Low Energy (BLE) の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "より長い射程"
+        },
+        {
+          "option": "より高い周波数"
+        },
+        {
+          "option": "より高いデータ転送速度"
+        },
+        {
+          "option": "超低消費電力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Bluetooth メッシュが通信に使用するトポロジはどれですか?",
+      "options": [
+        {
+          "option": "多対多",
+          "is_answer": true
+        },
+        {
+          "option": "木"
+        },
+        {
+          "option": "スター"
+        },
+        {
+          "option": "ポイントツーポイント"
+        }
+      ]
+    },
+    {
+      "question": "iBeacon テクノロジーの主な使用例は何ですか?",
+      "options": [
+        {
+          "option": "高速ファイル転送"
+        },
+        {
+          "option": "インターネットルーティング"
+        },
+        {
+          "option": "オーディオストリーミング"
+        },
+        {
+          "option": "近接追跡",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Bluetooth メッシュにおける「ノード」とは何ですか?",
+      "options": [
+        {
+          "option": "物理ケーブル"
+        },
+        {
+          "option": "クラウドデータベース"
+        },
+        {
+          "option": "中央サーバー"
+        },
+        {
+          "option": "メッセージを送受信できるデバイス",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "BLE はどの周波数帯域で動作しますか?",
+      "options": [
+        {
+          "option": "2.4GHz ISM帯域",
+          "is_answer": true
+        },
+        {
+          "option": "5GHz帯"
+        },
+        {
+          "option": "900MHz帯"
+        },
+        {
+          "option": "60GHz帯"
+        }
+      ]
+    },
+    {
+      "question": "BLE における「広告」の目的は何ですか?",
+      "options": [
+        {
+          "option": "近くのデバイスにプレゼンスをブロードキャストするには",
+          "is_answer": true
+        },
+        {
+          "option": "データを暗号化するには"
+        },
+        {
+          "option": "範囲を広げるには"
+        },
+        {
+          "option": "バッテリーを充電するには"
+        }
+      ]
+    },
+    {
+      "question": "Bluetooth メッシュ ネットワークでサポートされるノードの最大数はどれくらいですか?",
+      "options": [
+        {
+          "option": "256"
+        },
+        {
+          "option": "1,000"
+        },
+        {
+          "option": "32,767",
+          "is_answer": true
+        },
+        {
+          "option": "10,000"
+        }
+      ]
+    },
+    {
+      "question": "Bluetooth メッシュが単一の無線リンクを超えて範囲を拡張できるのはどのメカニズムですか?",
+      "options": [
+        {
+          "option": "ポイントツーポイント"
+        },
+        {
+          "option": "中継",
+          "is_answer": true
+        },
+        {
+          "option": "放送"
+        },
+        {
+          "option": "直接接続"
+        }
+      ]
+    },
+    {
+      "question": "Bluetooth メッシュにおける「フレンド」ノードの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "低電力ノードのメッセージの保存",
+          "is_answer": true
+        },
+        {
+          "option": "ゲートウェイとして機能する"
+        },
+        {
+          "option": "放送広告"
+        },
+        {
+          "option": "セキュリティキーの管理"
+        }
+      ]
+    },
+    {
+      "question": "Bluetooth メッシュで必須のセキュリティ機能はどれですか?",
+      "options": [
+        {
+          "option": "暗号化と認証",
+          "is_answer": true
+        },
+        {
+          "option": "パスワード保護のみ"
+        },
+        {
+          "option": "物理的なアクセスのみ"
+        },
+        {
+          "option": "セキュリティなし"
+        }
+      ]
+    },
+    {
+      "question": "Bluetooth メッシュの「低電力ノード」(LPN) とは何ですか?",
+      "options": [
+        {
+          "option": "常に電源に接続されているノード"
+        },
+        {
+          "option": "ルーターとして機能するノード"
+        },
+        {
+          "option": "高い処理能力を持つノード"
+        },
+        {
+          "option": "バッテリーを節約するためにスリープするノード",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "BLE の標準データ レートはどれくらいですか?",
+      "options": [
+        {
+          "option": "1Mbpsまたは2Mbps",
+          "is_answer": true
+        },
+        {
+          "option": "100Mbps"
+        },
+        {
+          "option": "500Kbps"
+        },
+        {
+          "option": "10Mbps"
+        }
+      ]
+    },
+    {
+      "question": "Bluetooth メッシュにおける「マネージド フラッド」アプローチの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "高帯域幅"
+        },
+        {
+          "option": "信頼性とシンプルさ",
+          "is_answer": true
+        },
+        {
+          "option": "セキュリティなし"
+        },
+        {
+          "option": "低遅延"
+        }
+      ]
+    },
+    {
+      "question": "BLE での接続の開始はどのデバイス ロールが担当しますか?",
+      "options": [
+        {
+          "option": "オブザーバー"
+        },
+        {
+          "option": "放送局"
+        },
+        {
+          "option": "中央",
+          "is_answer": true
+        },
+        {
+          "option": "周辺機器"
+        }
+      ]
+    },
+    {
+      "question": "Bluetooth メッシュの「プロビジョナー」とは何ですか?",
+      "options": [
+        {
+          "option": "データを保存するノード"
+        },
+        {
+          "option": "ネットワークに新しいノードを追加するデバイス",
+          "is_answer": true
+        },
+        {
+          "option": "電池式センサー"
+        },
+        {
+          "option": "クラウドサーバー"
+        }
+      ]
+    },
+    {
+      "question": "ウェアラブルに対する BLE の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "急速充電"
+        },
+        {
+          "option": "耐水性"
+        },
+        {
+          "option": "長いバッテリー寿命",
+          "is_answer": true
+        },
+        {
+          "option": "高い画面解像度"
+        }
+      ]
+    },
+    {
+      "question": "Bluetooth メッシュの「モデル」とは何ですか?",
+      "options": [
+        {
+          "option": "機能の定義 (例: 照明スイッチ)",
+          "is_answer": true
+        },
+        {
+          "option": "ネットワークケーブル"
+        },
+        {
+          "option": "物理デバイス"
+        },
+        {
+          "option": "セキュリティキー"
+        }
+      ]
+    },
+    {
+      "question": "BLE の「GATT」プロファイルの目的は何ですか?",
+      "options": [
+        {
+          "option": "物理層伝送"
+        },
+        {
+          "option": "無線周波数チューニング"
+        },
+        {
+          "option": "データ交換方法の定義",
+          "is_answer": true
+        },
+        {
+          "option": "バッテリー管理"
+        }
+      ]
+    },
+    {
+      "question": "Bluetooth メッシュの典型的なアプリケーションは次のうちどれですか?",
+      "options": [
+        {
+          "option": "大きなファイルの転送"
+        },
+        {
+          "option": "スマート照明システム",
+          "is_answer": true
+        },
+        {
+          "option": "高解像度ビデオストリーミング"
+        },
+        {
+          "option": "インターネットの閲覧"
+        }
+      ]
+    },
+    {
+      "question": "BLE における「オブザーバー」の役割は何ですか?",
+      "options": [
+        {
+          "option": "メッシュネットワークの作成"
+        },
+        {
+          "option": "アドバタイズパケットをリッスンする",
+          "is_answer": true
+        },
+        {
+          "option": "データを中央に送信する"
+        },
+        {
+          "option": "デバイスの充電"
+        }
+      ]
+    },
+    {
+      "question": "遅延に関する IoT におけるエッジ コンピューティングの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "データをソースに近い位置で処理することでレイテンシを短縮",
+          "is_answer": true
+        },
+        {
+          "option": "クラウド処理と比較して遅延が長い"
+        },
+        {
+          "option": "複雑なルーティングによる遅延の増加"
+        },
+        {
+          "option": "すべてのネットワーク接続の排除"
+        }
+      ]
+    },
+    {
+      "question": "エッジ コンピューティングにおける IoT ゲートウェイの役割を最もよく説明しているものは次のうちどれですか?",
+      "options": [
+        {
+          "option": "すべての履歴データを無期限に保存する"
+        },
+        {
+          "option": "テレメトリデータをローカルでフィルタリングおよび分析する",
+          "is_answer": true
+        },
+        {
+          "option": "クラウド ストレージの必要性を完全に置き換える"
+        },
+        {
+          "option": "センサーの主電源として機能"
+        }
+      ]
+    },
+    {
+      "question": "エッジ コンピューティングは IoT システムの帯域幅使用にどのような影響を与えますか?",
+      "options": [
+        {
+          "option": "帯域幅の使用量には影響しません"
+        },
+        {
+          "option": "生データを継続的に送信することで帯域幅を増加させます"
+        },
+        {
+          "option": "処理されたデータのみをクラウドに送信することで帯域幅を削減します",
+          "is_answer": true
+        },
+        {
+          "option": "すべてのデバイスに専用の高帯域幅ファイバー回線が必要です"
+        }
+      ]
+    },
+    {
+      "question": "クラウド コンピューティングとエッジ コンピューティングの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "エッジは長期保存に使用され、クラウドはリアルタイムに使用されます。"
+        },
+        {
+          "option": "クラウドは集中型ですが、エッジは分散型です",
+          "is_answer": true
+        },
+        {
+          "option": "クラウドは常にエッジよりも高速です"
+        },
+        {
+          "option": "クラウドはIoTデバイスをサポートしていません"
+        }
+      ]
+    },
+    {
+      "question": "組織はなぜ工場現場にクラウド コンピューティングではなくエッジ コンピューティングを選択するのでしょうか?",
+      "options": [
+        {
+          "option": "重要な機械に対するリアルタイムの応答を確保するため",
+          "is_answer": true
+        },
+        {
+          "option": "システムをインターネット接続に依存させるには"
+        },
+        {
+          "option": "データ通信コストを上げるため"
+        },
+        {
+          "option": "ローカルハードウェアの使用を避けるには"
+        }
+      ]
+    },
+    {
+      "question": "エッジ コンピューティング処理に最適なデータの種類はどれですか?",
+      "options": [
+        {
+          "option": "ユーザーデータベースの大規模バックアップ"
+        },
+        {
+          "option": "即時対応が必要な時間に敏感なテレメトリ データ",
+          "is_answer": true
+        },
+        {
+          "option": "膨大な並列処理能力を必要とするデータ"
+        },
+        {
+          "option": "長期的な傾向分析のための履歴データ"
+        }
+      ]
+    },
+    {
+      "question": "エッジ コンピューティングの潜在的なセキュリティ リスクは何ですか?",
+      "options": [
+        {
+          "option": "クラウドストレージに暗号化がない"
+        },
+        {
+          "option": "ソフトウェアをリモートで更新できない"
+        },
+        {
+          "option": "クラウドにおける集中的な脆弱性"
+        },
+        {
+          "option": "エッジデバイスにおける物理的な攻撃対象領域の増加",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "エッジとクラウドのハイブリッド モデルでは、通常、何がクラウドに送信されますか?",
+      "options": [
+        {
+          "option": "エラーログのみ"
+        },
+        {
+          "option": "すべての生のセンサー読み取り値"
+        },
+        {
+          "option": "すべてが端に留まるため、何もありません"
+        },
+        {
+          "option": "集約された洞察と長期データ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "エッジ コンピューティングに対するクラウド コンピューティングの主な利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "ローカルの機密データのプライバシーを向上"
+        },
+        {
+          "option": "事実上無制限のストレージとコンピューティング能力",
+          "is_answer": true
+        },
+        {
+          "option": "インターネットアクセスは不要です"
+        },
+        {
+          "option": "ローカルデバイスのレイテンシの短縮"
+        }
+      ]
+    },
+    {
+      "question": "エッジ コンピューティングにおける「フィルタリング」の役割は何ですか?",
+      "options": [
+        {
+          "option": "アナログ信号をデジタル信号に変換する"
+        },
+        {
+          "option": "クラウドに送信されるデータ量の増加"
+        },
+        {
+          "option": "安全な転送のためのデータの暗号化"
+        },
+        {
+          "option": "送信前にノイズや無関係なデータを除去",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "エッジ コンピューティングを最もよく活用するのはどのシナリオですか?",
+      "options": [
+        {
+          "option": "大規模なソフトウェア パッチのダウンロード"
+        },
+        {
+          "option": "グローバルサーバーから映画をストリーミングする"
+        },
+        {
+          "option": "自動運転車が瞬時に意思決定を行う",
+          "is_answer": true
+        },
+        {
+          "option": "個人ブログサイトの更新"
+        }
+      ]
+    },
+    {
+      "question": "Edge 対応 IoT システムでインターネット接続が失われた場合はどうなりますか?",
+      "options": [
+        {
+          "option": "システムはローカルで機能し続けます",
+          "is_answer": true
+        },
+        {
+          "option": "センサーがデータの収集を停止する"
+        },
+        {
+          "option": "システム全体が即座にシャットダウンします"
+        },
+        {
+          "option": "データは永久に失われます"
+        }
+      ]
+    },
+    {
+      "question": "通常、エッジ処理を担当するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "IoTゲートウェイまたはエッジサーバー",
+          "is_answer": true
+        },
+        {
+          "option": "インターネットサービスプロバイダー"
+        },
+        {
+          "option": "クラウドデータセンター"
+        },
+        {
+          "option": "エンドユーザーのスマートフォン"
+        }
+      ]
+    },
+    {
+      "question": "帯域幅コストを削減するためにエッジ コンピューティングを使用する主な理由は何ですか?",
+      "options": [
+        {
+          "option": "より高価なネットワーク ハードウェアの使用"
+        },
+        {
+          "option": "すべての生データをクラウドに送信する"
+        },
+        {
+          "option": "クラウドサブスクリプション数の増加"
+        },
+        {
+          "option": "必要なデータのみをクラウドに送信",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "エッジ コンピューティングの実装における課題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "すべてのデータを簡単に一元管理できる"
+        },
+        {
+          "option": "ソフトウェア開発ツールの不足"
+        },
+        {
+          "option": "エッジで電力を無制限に利用可能"
+        },
+        {
+          "option": "分散ハードウェアの管理と更新",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "エッジ コンピューティングは IoT におけるプライバシーをどのように向上させますか?",
+      "options": [
+        {
+          "option": "データを公開して誰でも見られるようにすることで、"
+        },
+        {
+          "option": "パブリック クラウド ストレージのみを使用する"
+        },
+        {
+          "option": "すべてのデータをすぐに削除することで、"
+        },
+        {
+          "option": "機密データをクラウドに送信せずにローカルに保管することで、",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "エッジ コンピューティングとクラウド コンピューティングの関係は何ですか?",
+      "options": [
+        {
+          "option": "これらは相互に排他的であり、共存することはできません"
+        },
+        {
+          "option": "エッジ コンピューティングはクラウド コンピューティングのサブセットです"
+        },
+        {
+          "option": "クラウド コンピューティングはエッジ コンピューティングのサブセットです"
+        },
+        {
+          "option": "これらは補完的であり、連携して動作することがよくあります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "エッジ コンピューティングの低遅延から最も恩恵を受けるのはどの業界ですか?",
+      "options": [
+        {
+          "option": "ソーシャルメディアコンテンツの配信"
+        },
+        {
+          "option": "電子メールマーケティングサービス"
+        },
+        {
+          "option": "オンライン小売ショッピング"
+        },
+        {
+          "option": "ヘルスケア (例: 遠隔手術)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IoT エッジ コンピューティングにおける「ゲートウェイ」とは何ですか?",
+      "options": [
+        {
+          "option": "ウェブサイトをデザインするためのソフトウェア"
+        },
+        {
+          "option": "高速インターネットケーブル"
+        },
+        {
+          "option": "ローカルセンサーをクラウドに接続するデバイス",
+          "is_answer": true
+        },
+        {
+          "option": "クラウドストレージサーバーの一種"
+        }
+      ]
+    },
+    {
+      "question": "エッジ コンピューティングの特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "遠隔地データセンターでの集中処理"
+        },
+        {
+          "option": "単一の中央サーバーへの依存"
+        },
+        {
+          "option": "すべてのデバイスに無制限の電力供給"
+        },
+        {
+          "option": "データソース近くの分散処理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "シスコ アーキテクチャにおけるフォグ コンピューティングの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "エッジデバイスとクラウド間のローカライズされた処理を提供するため",
+          "is_answer": true
+        },
+        {
+          "option": "クラウドを完全に置き換えるには"
+        },
+        {
+          "option": "データ送信の遅延を増やすには"
+        },
+        {
+          "option": "すべてのデータをセンサーに永続的に保存するには"
+        }
+      ]
+    },
+    {
+      "question": "レイテンシに関するフォグ コンピューティングの主な利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "余分なホップによる遅延の増加"
+        },
+        {
+          "option": "クラウドストレージの完全な削除"
+        },
+        {
+          "option": "データをソースに近い位置で処理することでレイテンシを短縮",
+          "is_answer": true
+        },
+        {
+          "option": "ネットワーク帯域幅の必要性の排除"
+        }
+      ]
+    },
+    {
+      "question": "フォグ コンピューティングは通常、ネットワーク トポロジ内のどこに存在しますか?",
+      "options": [
+        {
+          "option": "エンドユーザーのモバイルデバイス内のみ"
+        },
+        {
+          "option": "エッジセンサーと集中型クラウドの間",
+          "is_answer": true
+        },
+        {
+          "option": "インターネットバックボーン上に直接"
+        },
+        {
+          "option": "クラウドデータセンターのコア内部"
+        }
+      ]
+    },
+    {
+      "question": "フォグ コンピューティングにおけるローカライズされた分析の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "エッジデバイスのインターネット接続を無効にするには"
+        },
+        {
+          "option": "センサーから送信される前にすべてのデータを暗号化するには"
+        },
+        {
+          "option": "クラウドサーバーの負荷を高めるには"
+        },
+        {
+          "option": "すべてのデータをクラウドに送信せずにリアルタイムの意思決定を行うには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "フォグ コンピューティングの分散型の性質を表す用語はどれですか?",
+      "options": [
+        {
+          "option": "集中処理装置"
+        },
+        {
+          "option": "地理的に分散したノード",
+          "is_answer": true
+        },
+        {
+          "option": "単一点障害アーキテクチャ"
+        },
+        {
+          "option": "静的なクラウド専用インフラストラクチャ"
+        }
+      ]
+    },
+    {
+      "question": "フォグ コンピューティングはネットワーク帯域幅の使用にどのような影響を与えますか?",
+      "options": [
+        {
+          "option": "帯域幅の使用量が大幅に増加します"
+        },
+        {
+          "option": "すべてのデバイスに専用の光ファイバー回線が必要です"
+        },
+        {
+          "option": "帯域幅の使用量には影響しません"
+        },
+        {
+          "option": "エッジでデータをフィルタリングすることで帯域幅の使用量を削減します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "フォグ コンピューティングの典型的なアプリケーションは次のうちどれですか?",
+      "options": [
+        {
+          "option": "ソーシャルメディアデータベースの一元管理"
+        },
+        {
+          "option": "履歴データの長期アーカイブ"
+        },
+        {
+          "option": "給与計算システムのバッチ処理"
+        },
+        {
+          "option": "スマート信号機システム",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "フォグコンピューティングとIoTの関係は何ですか?",
+      "options": [
+        {
+          "option": "IoT デバイスはフォグ コンピューティングと互換性がありません"
+        },
+        {
+          "option": "IoT はフォグ コンピューティングのサブセットです"
+        },
+        {
+          "option": "フォグ コンピューティングは IoT センサーの必要性を置き換えます"
+        },
+        {
+          "option": "フォグ コンピューティングは IoT デバイスに処理能力を提供します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "セキュリティがフォグ コンピューティングの重要な側面であるのはなぜですか?",
+      "options": [
+        {
+          "option": "データは複数の分散した場所で処理されるため",
+          "is_answer": true
+        },
+        {
+          "option": "ファイアウォールが不要になるため"
+        },
+        {
+          "option": "サイバー攻撃を受けにくいため"
+        },
+        {
+          "option": "パブリックネットワーク上でのみ実行されるため"
+        }
+      ]
+    },
+    {
+      "question": "フォグ コンピューティング ノードの特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "電源は必要ありません"
+        },
+        {
+          "option": "彼らはいつも一つの部屋にいます"
+        },
+        {
+          "option": "地理的に分散している",
+          "is_answer": true
+        },
+        {
+          "option": "無限のストレージ容量を持っています"
+        }
+      ]
+    },
+    {
+      "question": "クラウド接続が失われた場合、Fog Computing のデータはどうなりますか?",
+      "options": [
+        {
+          "option": "システムが手動モードに切り替わります"
+        },
+        {
+          "option": "データは完全に削除されます"
+        },
+        {
+          "option": "すべての操作が即座に停止します"
+        },
+        {
+          "option": "フォグ ノードはローカルでデータを処理し続けます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "フォグ コンピューティングはどのレイヤーと呼ばれることが多いですか?",
+      "options": [
+        {
+          "option": "雲層"
+        },
+        {
+          "option": "物理層"
+        },
+        {
+          "option": "アプリケーション層"
+        },
+        {
+          "option": "中間層",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "エッジ コンピューティングとフォグ コンピューティングの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "エッジ コンピューティングは常にクラウドベースです"
+        },
+        {
+          "option": "フォグ ノードはより強力で、複数のエッジ デバイスを処理できます",
+          "is_answer": true
+        },
+        {
+          "option": "フォグコンピューティングはハードウェアを一切使用しません"
+        },
+        {
+          "option": "それらの間に違いはありません"
+        }
+      ]
+    },
+    {
+      "question": "フォグ コンピューティングの実装における課題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "クラウドストレージ容量が多すぎる"
+        },
+        {
+          "option": "インターネット接続の欠如"
+        },
+        {
+          "option": "多数の分散ノードの管理",
+          "is_answer": true
+        },
+        {
+          "option": "クラウドサーバーのコストが高い"
+        }
+      ]
+    },
+    {
+      "question": "フォグ コンピューティングはモビリティをどのようにサポートしますか?",
+      "options": [
+        {
+          "option": "ノードが移動中にデータを処理できるようにすることで、",
+          "is_answer": true
+        },
+        {
+          "option": "すべてのデータをクラウドに強制的に送信することで、"
+        },
+        {
+          "option": "デバイスを静止状態に保つことを要求することにより"
+        },
+        {
+          "option": "ワイヤレス接続を無効にすることで"
+        }
+      ]
+    },
+    {
+      "question": "フォグ コンピューティングにおける仮想化の役割は何ですか?",
+      "options": [
+        {
+          "option": "オペレーティング システムの必要性をなくすには"
+        },
+        {
+          "option": "単一のフォグ ノードで複数のアプリケーションを実行するには",
+          "is_answer": true
+        },
+        {
+          "option": "ハードウェアの物理サイズを増やすには"
+        },
+        {
+          "option": "ソフトウェアのアップデートを防ぐには"
+        }
+      ]
+    },
+    {
+      "question": "Fog 環境での通信にはどのプロトコルが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "SMTPのみ"
+        },
+        {
+          "option": "FTPのみ"
+        },
+        {
+          "option": "HTTPのみ"
+        },
+        {
+          "option": "MQTT",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「フォグノード」とは何ですか?",
+      "options": [
+        {
+          "option": "コンピューティング、ストレージ、およびネットワーキング サービスを実行するデバイス",
+          "is_answer": true
+        },
+        {
+          "option": "専用のインターネットケーブル"
+        },
+        {
+          "option": "ソフトウェアのみのファイアウォール"
+        },
+        {
+          "option": "クラウドサーバーの一種"
+        }
+      ]
+    },
+    {
+      "question": "フォグ コンピューティングはどのように信頼性を向上させますか?",
+      "options": [
+        {
+          "option": "デバイス間の距離を広げることで"
+        },
+        {
+          "option": "すべてのバックアップ システムを削除することにより、"
+        },
+        {
+          "option": "中央クラウドに障害が発生した場合にローカル処理を提供することにより、",
+          "is_answer": true
+        },
+        {
+          "option": "単一サーバーのみに依存する"
+        }
+      ]
+    },
+    {
+      "question": "産業オートメーションにおけるフォグ コンピューティングの主な目標は何ですか?",
+      "options": [
+        {
+          "option": "すべての人間のオペレーターをロボットに置き換える"
+        },
+        {
+          "option": "すべてのデータをクラウドに無期限に保存するには"
+        },
+        {
+          "option": "機械のリアルタイム制御を可能にする",
+          "is_answer": true
+        },
+        {
+          "option": "センサーデータの遅延を増やすには"
+        }
+      ]
+    },
+    {
+      "question": "インダストリー 4.0 における予知保全の主な目標は何ですか?",
+      "options": [
+        {
+          "option": "機器の故障を事前に予測する",
+          "is_answer": true
+        },
+        {
+          "option": "肉体労働の要件を増やすには"
+        },
+        {
+          "option": "電気の必要性をなくすために"
+        },
+        {
+          "option": "毎年すべての機械を交換する"
+        }
+      ]
+    },
+    {
+      "question": "スマートファクトリーにおけるM2M通信に不可欠なテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "産業用IoTセンサー",
+          "is_answer": true
+        },
+        {
+          "option": "アナログ電話回線"
+        },
+        {
+          "option": "紙ベースのログ"
+        },
+        {
+          "option": "手動データ入力"
+        }
+      ]
+    },
+    {
+      "question": "振動分析は IIoT 対応機械で何を検出しますか?",
+      "options": [
+        {
+          "option": "マシンの色"
+        },
+        {
+          "option": "周囲の室温"
+        },
+        {
+          "option": "オペレーターの心拍数"
+        },
+        {
+          "option": "機械的磨耗",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "物理マシンとデジタル ネットワークの統合を表す用語はどれですか?",
+      "options": [
+        {
+          "option": "アナログ統合"
+        },
+        {
+          "option": "手動自動化"
+        },
+        {
+          "option": "オフライン製造"
+        },
+        {
+          "option": "サイバーフィジカルシステム",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "予知保全における音響解析の役割は何ですか?",
+      "options": [
+        {
+          "option": "工場音楽の録音"
+        },
+        {
+          "option": "故障を示す異音の検出",
+          "is_answer": true
+        },
+        {
+          "option": "光の強さを測定する"
+        },
+        {
+          "option": "従業員の勤怠状況の追跡"
+        }
+      ]
+    },
+    {
+      "question": "インダストリー 4.0 における「デジタル ツイン」とは何ですか?",
+      "options": [
+        {
+          "option": "物理資産の仮想レプリカ",
+          "is_answer": true
+        },
+        {
+          "option": "バックアップ発電機"
+        },
+        {
+          "option": "双発ロボット"
+        },
+        {
+          "option": "複製された工場の建物"
+        }
+      ]
+    },
+    {
+      "question": "IIoT ではどの通信プロトコルが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "郵便"
+        },
+        {
+          "option": "モールス信号"
+        },
+        {
+          "option": "MQTT",
+          "is_answer": true
+        },
+        {
+          "option": "ファックス"
+        }
+      ]
+    },
+    {
+      "question": "スマートファクトリーにおけるリアルタイムデータ監視の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "エネルギー消費量の増加"
+        },
+        {
+          "option": "事務処理の増加"
+        },
+        {
+          "option": "即時の意思決定",
+          "is_answer": true
+        },
+        {
+          "option": "生産速度が遅い"
+        }
+      ]
+    },
+    {
+      "question": "「IIoT」とは何の略ですか?",
+      "options": [
+        {
+          "option": "産業用モノのインターネット",
+          "is_answer": true
+        },
+        {
+          "option": "国際工具研究所"
+        },
+        {
+          "option": "電気通信の産業統合"
+        },
+        {
+          "option": "技術の内部投入"
+        }
+      ]
+    },
+    {
+      "question": "IIoT でマシンからデータを収集するために使用されるコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "センサー",
+          "is_answer": true
+        },
+        {
+          "option": "手動スイッチ"
+        },
+        {
+          "option": "機械式レバー"
+        },
+        {
+          "option": "紙のフォーム"
+        }
+      ]
+    },
+    {
+      "question": "M2M通信の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "人間の介入の削減",
+          "is_answer": true
+        },
+        {
+          "option": "手動エラーの増加"
+        },
+        {
+          "option": "運用コストの増加"
+        },
+        {
+          "option": "応答時間が遅い"
+        }
+      ]
+    },
+    {
+      "question": "インダストリー 4.0 では、「クラウド コンピューティング」は何を提供しますか?",
+      "options": [
+        {
+          "option": "スケーラブルなデータのストレージと処理",
+          "is_answer": true
+        },
+        {
+          "option": "物理的な保管キャビネット"
+        },
+        {
+          "option": "ローカルハードドライブストレージのみ"
+        },
+        {
+          "option": "手動ファイリングシステム"
+        }
+      ]
+    },
+    {
+      "question": "IIoT におけるエッジ コンピューティングの目的は何ですか?",
+      "options": [
+        {
+          "option": "ソースに近いデータを処理する",
+          "is_answer": true
+        },
+        {
+          "option": "インターネットの代替"
+        },
+        {
+          "option": "すべてのデータを遠くのサーバーに送信する"
+        },
+        {
+          "option": "すべてのセンサーデータを無視する"
+        }
+      ]
+    },
+    {
+      "question": "スマート ファクトリーの重要な機能は次のうちどれですか?",
+      "options": [
+        {
+          "option": "手動組立ラインのみ"
+        },
+        {
+          "option": "データの不足"
+        },
+        {
+          "option": "相互接続性",
+          "is_answer": true
+        },
+        {
+          "option": "マシンの隔離"
+        }
+      ]
+    },
+    {
+      "question": "「ビッグデータ」分析は IIoT で何に役立ちますか?",
+      "options": [
+        {
+          "option": "機械騒音の増加"
+        },
+        {
+          "option": "すべての履歴記録を削除する"
+        },
+        {
+          "option": "パターンと傾向の特定",
+          "is_answer": true
+        },
+        {
+          "option": "インターネット速度の低下"
+        }
+      ]
+    },
+    {
+      "question": "IIoT ネットワークを保護するためによく使用されるテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "公開パスワード"
+        },
+        {
+          "option": "セキュリティなし"
+        },
+        {
+          "option": "暗号化",
+          "is_answer": true
+        },
+        {
+          "option": "オープンWi-Fi"
+        }
+      ]
+    },
+    {
+      "question": "工場における PLC の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "製造プロセスの管理",
+          "is_answer": true
+        },
+        {
+          "option": "工場の床の掃除"
+        },
+        {
+          "option": "事務用品の注文"
+        },
+        {
+          "option": "従業員の給与管理"
+        }
+      ]
+    },
+    {
+      "question": "IIoT は工場の安全性をどのように向上させますか?",
+      "options": [
+        {
+          "option": "機械の速度を上げることで"
+        },
+        {
+          "option": "すべての安全ガードを取り外すことによって"
+        },
+        {
+          "option": "メンテナンス警告を無視することにより"
+        },
+        {
+          "option": "危険な状況を監視することにより",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IIoT でワイヤレス センサーを使用する利点は何ですか?",
+      "options": [
+        {
+          "option": "配線の複雑さの増加"
+        },
+        {
+          "option": "簡単な設置と柔軟性",
+          "is_answer": true
+        },
+        {
+          "option": "データ範囲が限られている"
+        },
+        {
+          "option": "ケーブルコストが高くなる"
+        }
+      ]
+    },
+    {
+      "question": "インダストリー 4.0 の実装にとって課題となるのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "無制限の予算"
+        },
+        {
+          "option": "電気が多すぎる"
+        },
+        {
+          "option": "サイバーセキュリティの脅威",
+          "is_answer": true
+        },
+        {
+          "option": "機械の不足"
+        }
+      ]
+    },
+    {
+      "question": "エンジニアリングにおけるデジタル ツインの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "物理ハードウェアを完全に交換するには"
+        },
+        {
+          "option": "リアルタイム更新せずに履歴データを保存するには"
+        },
+        {
+          "option": "物理的資産のパフォーマンスをシミュレートおよび予測するには",
+          "is_answer": true
+        },
+        {
+          "option": "マーケティング用の静的 3D モデルとして機能する"
+        }
+      ]
+    },
+    {
+      "question": "リアルタイム データをデジタル ツインに提供するために不可欠なテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "ブロックチェーン"
+        },
+        {
+          "option": "IoTセンサー",
+          "is_answer": true
+        },
+        {
+          "option": "クラウドストレージのみ"
+        },
+        {
+          "option": "仮想現実"
+        }
+      ]
+    },
+    {
+      "question": "インフラストラクチャのコンテキストでは、橋のデジタル ツインは何を識別するのに役立ちますか?",
+      "options": [
+        {
+          "option": "近くを歩いている歩行者の数"
+        },
+        {
+          "option": "橋の美的色彩"
+        },
+        {
+          "option": "構造疲労とメンテナンスの必要性",
+          "is_answer": true
+        },
+        {
+          "option": "歴史的な建設コスト"
+        }
+      ]
+    },
+    {
+      "question": "ジェット エンジンにデジタル ツインを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "故障を防ぐ予知保全",
+          "is_answer": true
+        },
+        {
+          "option": "エンジンの物理的形状の変更"
+        },
+        {
+          "option": "エンジンの軽量化"
+        },
+        {
+          "option": "燃料容量の増加"
+        }
+      ]
+    },
+    {
+      "question": "デジタルツインの特徴はどのデータループですか?",
+      "options": [
+        {
+          "option": "デジタルモデルへの手動データ入力"
+        },
+        {
+          "option": "物理的な資産をデジタル モデルに戻したり、戻したり",
+          "is_answer": true
+        },
+        {
+          "option": "デジタルモデルから物理的資産のみへ"
+        },
+        {
+          "option": "静的画像から物理的アセットへ"
+        }
+      ]
+    },
+    {
+      "question": "AI はデジタルツインテクノロジーにおいてどのような役割を果たしますか?",
+      "options": [
+        {
+          "option": "IoTセンサーへの電力供給"
+        },
+        {
+          "option": "初期の 3D CAD 設計の作成"
+        },
+        {
+          "option": "物理資産の交換"
+        },
+        {
+          "option": "センサーデータを分析して将来の状態を予測する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "デジタル ツインは標準の 3D モデルとどう違うのですか?",
+      "options": [
+        {
+          "option": "作成後は更新できません"
+        },
+        {
+          "option": "それは単なる視覚的表現です"
+        },
+        {
+          "option": "静的レンダリングのみに使用されます"
+        },
+        {
+          "option": "動的でリアルタイム データに接続されています",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "風力タービン向けのデジタルツインから最も恩恵を受けるのはどの業界部門ですか?",
+      "options": [
+        {
+          "option": "小売"
+        },
+        {
+          "option": "農業"
+        },
+        {
+          "option": "再生可能エネルギー",
+          "is_answer": true
+        },
+        {
+          "option": "テキスタイル"
+        }
+      ]
+    },
+    {
+      "question": "都市計画におけるデジタルツインの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "建物の数を減らす"
+        },
+        {
+          "option": "天気パターンの変更"
+        },
+        {
+          "option": "交通と公共施設の流れのシミュレーション",
+          "is_answer": true
+        },
+        {
+          "option": "人口密度の増加"
+        }
+      ]
+    },
+    {
+      "question": "デジタル ツイン データ ストリームのコンテキストにおける「レイテンシー」とは何を指しますか?",
+      "options": [
+        {
+          "option": "センサーの物理的なサイズ"
+        },
+        {
+          "option": "3Dモデルの解像度"
+        },
+        {
+          "option": "ソフトウェアライセンスの費用"
+        },
+        {
+          "option": "物理的なイベントとデジタル更新の間の遅延",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "デジタルツインの実装における共通の課題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "電力不足"
+        },
+        {
+          "option": "データのセキュリティと統合の複雑さ",
+          "is_answer": true
+        },
+        {
+          "option": "コンピューターの不在"
+        },
+        {
+          "option": "世界的にインターネットアクセスが不足している"
+        }
+      ]
+    },
+    {
+      "question": "デジタルツインに関連する「デジタルスレッド」とは何ですか?",
+      "options": [
+        {
+          "option": "ライフサイクル全体にわたってデータをリンクするコミュニケーション フレームワーク",
+          "is_answer": true
+        },
+        {
+          "option": "3Dプリント素材の一種"
+        },
+        {
+          "option": "センサーを接続する物理的なワイヤー"
+        },
+        {
+          "option": "ユーザーインターフェースのソフトウェアコード"
+        }
+      ]
+    },
+    {
+      "question": "デジタルツインは製造における安全性をどのように向上させることができるのでしょうか?",
+      "options": [
+        {
+          "option": "危険なシナリオをリスクなしでシミュレーションすることにより、",
+          "is_answer": true
+        },
+        {
+          "option": "人間の労働者をすべて排除することで、"
+        },
+        {
+          "option": "電力の必要性を減らすことで"
+        },
+        {
+          "option": "機械の速度を上げることで"
+        }
+      ]
+    },
+    {
+      "question": "デジタルツインにおけるクラウドコンピューティングの役割は何ですか?",
+      "options": [
+        {
+          "option": "物理資産の交換"
+        },
+        {
+          "option": "大量のセンサーデータの保存と処理",
+          "is_answer": true
+        },
+        {
+          "option": "物理的な電源の提供"
+        },
+        {
+          "option": "物理ハードウェアの作成"
+        }
+      ]
+    },
+    {
+      "question": "建築設計においてデジタル ツインから恩恵を受けるエンジニアリング分野はどれですか?",
+      "options": [
+        {
+          "option": "化学工学"
+        },
+        {
+          "option": "ソフトウェアエンジニアリング"
+        },
+        {
+          "option": "遺伝子工学"
+        },
+        {
+          "option": "土木工学",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "デジタル ツインを使用すると、エンジニアは物理的な資産を構築する前に何ができるようになりますか?",
+      "options": [
+        {
+          "option": "建設段階をスキップする"
+        },
+        {
+          "option": "設計を仮想的にテストして最適化する",
+          "is_answer": true
+        },
+        {
+          "option": "材料の品質を下げる"
+        },
+        {
+          "option": "安全規制を無視する"
+        }
+      ]
+    },
+    {
+      "question": "「デジタルツインインスタンス」とは何ですか?",
+      "options": [
+        {
+          "option": "コンピュータウイルスの一種"
+        },
+        {
+          "option": "マーケティングパンフレット"
+        },
+        {
+          "option": "単一の物理資産の特定の仮想レプリカ",
+          "is_answer": true
+        },
+        {
+          "option": "すべてのマシン用の汎用テンプレート"
+        }
+      ]
+    },
+    {
+      "question": "デジタル ツイン システムの重要なコンポーネントは次のうちどれですか?",
+      "options": [
+        {
+          "option": "物理的なハンマー"
+        },
+        {
+          "option": "紙の設計図"
+        },
+        {
+          "option": "手動スイッチ"
+        },
+        {
+          "option": "データ分析エンジン",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "デジタルツインは環境の持続可能性にどのように役立ちますか?",
+      "options": [
+        {
+          "option": "エネルギー消費を最適化し、廃棄物を削減することで",
+          "is_answer": true
+        },
+        {
+          "option": "二酸化炭素排出量を無視することで"
+        },
+        {
+          "option": "化石燃料の使用を増やすことで"
+        },
+        {
+          "option": "森林伐採を促進することで"
+        }
+      ]
+    },
+    {
+      "question": "デジタルツインによって実現される「予知保全」の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "機械が壊れるのを待っている"
+        },
+        {
+          "option": "修理費の増加"
+        },
+        {
+          "option": "ダウンタイムが発生する前に問題を修正する",
+          "is_answer": true
+        },
+        {
+          "option": "パーツをランダムに交換する"
+        }
+      ]
+    },
+    {
+      "question": "スマート グリッドにおける AMI の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "ユーティリティとメーター間の双方向通信",
+          "is_answer": true
+        },
+        {
+          "option": "総消費量のみを測定する"
+        },
+        {
+          "option": "電気を蓄える"
+        },
+        {
+          "option": "手動検針"
+        }
+      ]
+    },
+    {
+      "question": "スマートメーターの長距離無線通信に一般的に使用されている技術はどれですか?",
+      "options": [
+        {
+          "option": "ブルートゥース"
+        },
+        {
+          "option": "赤外線"
+        },
+        {
+          "option": "RF メッシュまたはセルラー (LTE/NB-IoT)",
+          "is_answer": true
+        },
+        {
+          "option": "衛星のみ"
+        }
+      ]
+    },
+    {
+      "question": "使用時間 (ToU) 料金の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "総エネルギーコストの増加"
+        },
+        {
+          "option": "オフピーク時間帯のエネルギー使用の促進",
+          "is_answer": true
+        },
+        {
+          "option": "電気の必要性をなくす"
+        },
+        {
+          "option": "メーター精度の低下"
+        }
+      ]
+    },
+    {
+      "question": "スマート水道メーターは公共事業の管理にどのように役立ちますか?",
+      "options": [
+        {
+          "option": "水圧の上昇"
+        },
+        {
+          "option": "水をろ過する"
+        },
+        {
+          "option": "漏洩と不正使用の検出",
+          "is_answer": true
+        },
+        {
+          "option": "水を貯める"
+        }
+      ]
+    },
+    {
+      "question": "AMI における「ヘッドエンド システム」(HES) という用語は何を指しますか?",
+      "options": [
+        {
+          "option": "発電所"
+        },
+        {
+          "option": "メーターとの通信を管理するソフトウェア",
+          "is_answer": true
+        },
+        {
+          "option": "お客様の家電製品"
+        },
+        {
+          "option": "メーター上の物理的な表示"
+        }
+      ]
+    },
+    {
+      "question": "「スマート メーター データ管理システム」(MDMS) は何に使用されますか?",
+      "options": [
+        {
+          "option": "発電する"
+        },
+        {
+          "option": "物理メーターの修理"
+        },
+        {
+          "option": "顧客への手動請求"
+        },
+        {
+          "option": "大量のメーターデータの処理と保存",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "スマート メーターが遠隔で電源を切断できるようにするコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "内部切断スイッチ",
+          "is_answer": true
+        },
+        {
+          "option": "外部ヒューズ"
+        },
+        {
+          "option": "変電所のサーキットブレーカー"
+        },
+        {
+          "option": "変圧器"
+        }
+      ]
+    },
+    {
+      "question": "スマートメーターにおける「負荷プロファイリング」の目的は何ですか?",
+      "options": [
+        {
+          "option": "顧客数の削減"
+        },
+        {
+          "option": "電圧を上げる"
+        },
+        {
+          "option": "時間の経過に伴うエネルギー消費パターンの分析",
+          "is_answer": true
+        },
+        {
+          "option": "メーターの色の変更"
+        }
+      ]
+    },
+    {
+      "question": "AMI ネットワークの「ゲートウェイ」とは何ですか?",
+      "options": [
+        {
+          "option": "メーターからのデータを集約し、中央サーバーに送信するデバイス",
+          "is_answer": true
+        },
+        {
+          "option": "電球の一種"
+        },
+        {
+          "option": "手動スイッチ"
+        },
+        {
+          "option": "電源ケーブル"
+        }
+      ]
+    },
+    {
+      "question": "最新のスマート メーターの重要なセキュリティ機能は次のうちどれですか?",
+      "options": [
+        {
+          "option": "データの暗号化",
+          "is_answer": true
+        },
+        {
+          "option": "アナログダイヤル"
+        },
+        {
+          "option": "アクセスポートを開く"
+        },
+        {
+          "option": "手動リセットボタン"
+        }
+      ]
+    },
+    {
+      "question": "スマートメーターの「改ざん検知」とは何ですか?",
+      "options": [
+        {
+          "option": "温度を測定する"
+        },
+        {
+          "option": "水質のチェック"
+        },
+        {
+          "option": "誰かがメーターを開けたりバイパスしようとした場合に公共施設に警告する",
+          "is_answer": true
+        },
+        {
+          "option": "請求書の計算"
+        }
+      ]
+    },
+    {
+      "question": "「デマンドレスポンス」プログラムの利点は何ですか?",
+      "options": [
+        {
+          "option": "グリッドのピーク負荷を軽減する",
+          "is_answer": true
+        },
+        {
+          "option": "電気料金の値上がり"
+        },
+        {
+          "option": "メーターが重くなる"
+        },
+        {
+          "option": "全ての電源供給を停止する"
+        }
+      ]
+    },
+    {
+      "question": "ローカルのスマートメーターのデータ交換によく使用される通信プロトコルはどれですか?",
+      "options": [
+        {
+          "option": "HTTPのみ"
+        },
+        {
+          "option": "アナログラジオ"
+        },
+        {
+          "option": "DLMS/COSEM",
+          "is_answer": true
+        },
+        {
+          "option": "モールス信号"
+        }
+      ]
+    },
+    {
+      "question": "スマートメーターの文脈における「相互運用性」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "水専用メーター"
+        },
+        {
+          "option": "異なるブランドのメーターが同じシステム内で連携して動作する",
+          "is_answer": true
+        },
+        {
+          "option": "通信できないメーター"
+        },
+        {
+          "option": "1 つのブランドでのみ機能するメーター"
+        }
+      ]
+    },
+    {
+      "question": "AMI システムの「コンセントレーター」の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "発電する"
+        },
+        {
+          "option": "複数のメーターからデータを収集し、ヘッドエンドに送信する",
+          "is_answer": true
+        },
+        {
+          "option": "請求書を表示する"
+        },
+        {
+          "option": "水流の測定"
+        }
+      ]
+    },
+    {
+      "question": "環境に対するスマートメーターの利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "エネルギー効率の向上による二酸化炭素排出量の削減",
+          "is_answer": true
+        },
+        {
+          "option": "水の消費量が増える"
+        },
+        {
+          "option": "さらなる騒音公害"
+        },
+        {
+          "option": "プラスチック廃棄物の増加"
+        }
+      ]
+    },
+    {
+      "question": "スマートメーターの「ファームウェア」とは何ですか？",
+      "options": [
+        {
+          "option": "ガラスカバー"
+        },
+        {
+          "option": "物理的な筐体"
+        },
+        {
+          "option": "メーターのハードウェアに組み込まれたソフトウェア",
+          "is_answer": true
+        },
+        {
+          "option": "バッテリー"
+        }
+      ]
+    },
+    {
+      "question": "AMI は停止管理にどのように役立ちますか?",
+      "options": [
+        {
+          "option": "停電を無視する"
+        },
+        {
+          "option": "停電回数の増加"
+        },
+        {
+          "option": "停電のリアルタイム通知の提供",
+          "is_answer": true
+        },
+        {
+          "option": "停止ごとに手動検査が必要"
+        }
+      ]
+    },
+    {
+      "question": "「スマートメータリングハブ」の役割とは何ですか？",
+      "options": [
+        {
+          "option": "さまざまなスマート ホーム デバイスをユーティリティ ネットワークに接続する",
+          "is_answer": true
+        },
+        {
+          "option": "メーターの掃除"
+        },
+        {
+          "option": "水を貯める"
+        },
+        {
+          "option": "発電する"
+        }
+      ]
+    },
+    {
+      "question": "手動検針と比較した自動検針 (AMR) の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "運用コストが高くなる"
+        },
+        {
+          "option": "人的ミスの排除と効率の向上",
+          "is_answer": true
+        },
+        {
+          "option": "肉体労働の増加"
+        },
+        {
+          "option": "データ収集が遅い"
+        }
+      ]
+    },
+    {
+      "question": "土壌中の体積水分含有量の測定に主に使用されるセンサーはどれですか?",
+      "options": [
+        {
+          "option": "土壌水分センサー",
+          "is_answer": true
+        },
+        {
+          "option": "日射計"
+        },
+        {
+          "option": "バロメーター"
+        },
+        {
+          "option": "風速計"
+        }
+      ]
+    },
+    {
+      "question": "自動点滴灌漑ソレノイドの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "センサーデータに基づいて水流を制御するには",
+          "is_answer": true
+        },
+        {
+          "option": "作物の病気を検出するには"
+        },
+        {
+          "option": "風速を測定するには"
+        },
+        {
+          "option": "土壌のpHレベルを監視するには"
+        }
+      ]
+    },
+    {
+      "question": "作物の健康状態を空から監視するドローンで一般的に使用されているテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "断熱性"
+        },
+        {
+          "option": "無線周波数妨害"
+        },
+        {
+          "option": "ソナーマッピング"
+        },
+        {
+          "option": "マルチスペクトルイメージング",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "微気候気象観測所は現場で何を測定しますか?",
+      "options": [
+        {
+          "option": "現地の温度、湿度、降雨量",
+          "is_answer": true
+        },
+        {
+          "option": "地下深部の鉱床"
+        },
+        {
+          "option": "世界の株式市場の動向"
+        },
+        {
+          "option": "衛星の軌道速度"
+        }
+      ]
+    },
+    {
+      "question": "精密農業において、NPK センサーの目的は何ですか?",
+      "options": [
+        {
+          "option": "風向を測るには"
+        },
+        {
+          "option": "トラクターの動きを追跡するには"
+        },
+        {
+          "option": "害虫の侵入を発見するには"
+        },
+        {
+          "option": "窒素、リン、カリウムのレベルを測定するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "低電力、長距離 IoT 農業センサーに広く使用されている通信プロトコルはどれですか?",
+      "options": [
+        {
+          "option": "HDMI"
+        },
+        {
+          "option": "LoRaWAN",
+          "is_answer": true
+        },
+        {
+          "option": "ブルートゥース"
+        },
+        {
+          "option": "USB"
+        }
+      ]
+    },
+    {
+      "question": "農業にIoTを活用するとどんなメリットがあるのでしょうか？",
+      "options": [
+        {
+          "option": "リソース使用量の最適化と収量の増加",
+          "is_answer": true
+        },
+        {
+          "option": "作物の品種の減少"
+        },
+        {
+          "option": "化学肥料の使用量が増える"
+        },
+        {
+          "option": "肉体労働要件の増加"
+        }
+      ]
+    },
+    {
+      "question": "自動灌漑システムの「頭脳」として機能するコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "マイコンまたはPLC",
+          "is_answer": true
+        },
+        {
+          "option": "ウォーターポンプ"
+        },
+        {
+          "option": "ソーラーパネル"
+        },
+        {
+          "option": "バッテリー"
+        }
+      ]
+    },
+    {
+      "question": "スマート農業における葉濡れセンサーの役割は何ですか?",
+      "options": [
+        {
+          "option": "土壌の酸性度を検出するには"
+        },
+        {
+          "option": "土壌の深さを測定するには"
+        },
+        {
+          "option": "動物の動きを追跡するには"
+        },
+        {
+          "option": "真菌性疾患の発生を予測するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ドローンは農薬の精密散布をどのように支援するのでしょうか?",
+      "options": [
+        {
+          "option": "治療が必要な特定の領域をターゲットにすることで",
+          "is_answer": true
+        },
+        {
+          "option": "水の必要性を置き換えることによって"
+        },
+        {
+          "option": "作物を冷却することで"
+        },
+        {
+          "option": "圃場全体に均一に散布することで"
+        }
+      ]
+    },
+    {
+      "question": "スマート ファームにおける日射計の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "土壌水分を測定するには"
+        },
+        {
+          "option": "風速を測定するには"
+        },
+        {
+          "option": "日射量を測定するには",
+          "is_answer": true
+        },
+        {
+          "option": "空気圧を測定するには"
+        }
+      ]
+    },
+    {
+      "question": "農家が自分の畑を遠隔から見ることを可能にするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "ラジオ放送"
+        },
+        {
+          "option": "衛星画像とIoTダッシュボード",
+          "is_answer": true
+        },
+        {
+          "option": "手作業による現場検査"
+        },
+        {
+          "option": "物理的な紙の地図"
+        }
+      ]
+    },
+    {
+      "question": "手動灌漑と比較した自動灌漑の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "人件費が高い"
+        },
+        {
+          "option": "水の節約と効率化",
+          "is_answer": true
+        },
+        {
+          "option": "応答時間が遅い"
+        },
+        {
+          "option": "水の無駄の増加"
+        }
+      ]
+    },
+    {
+      "question": "EC (電気伝導率) センサーは土壌中で何を測定しますか?",
+      "options": [
+        {
+          "option": "地温"
+        },
+        {
+          "option": "土の色"
+        },
+        {
+          "option": "土壌塩分濃度",
+          "is_answer": true
+        },
+        {
+          "option": "土壌の深さ"
+        }
+      ]
+    },
+    {
+      "question": "スマート温室の重要なコンポーネントは次のうちどれですか?",
+      "options": [
+        {
+          "option": "従来の石炭暖房"
+        },
+        {
+          "option": "手動じょうろ"
+        },
+        {
+          "option": "手動換気窓"
+        },
+        {
+          "option": "自動温度調節システム",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "精密農業における GPS 対応トラクターの目的は何ですか?",
+      "options": [
+        {
+          "option": "正確な経路計画を確保し、重複を減らすため",
+          "is_answer": true
+        },
+        {
+          "option": "燃料消費量を増やすには"
+        },
+        {
+          "option": "土壌の色を監視するには"
+        },
+        {
+          "option": "農家のために音楽を演奏する"
+        }
+      ]
+    },
+    {
+      "question": "可変レート技術 (VRT) の主な目標は何ですか?",
+      "options": [
+        {
+          "option": "肥料などの投入物をさまざまな割合で適用するには",
+          "is_answer": true
+        },
+        {
+          "option": "太陽光を必要としないようにするには"
+        },
+        {
+          "option": "トラクターの速度を上げるには"
+        },
+        {
+          "option": "作物の栽培数を減らすには"
+        }
+      ]
+    },
+    {
+      "question": "畑の害虫の存在を検出するためにどのセンサーが使用されますか?",
+      "options": [
+        {
+          "option": "バロメーター"
+        },
+        {
+          "option": "土壌水分センサー"
+        },
+        {
+          "option": "音響または画像ベースの害虫センサー",
+          "is_answer": true
+        },
+        {
+          "option": "日射計"
+        }
+      ]
+    },
+    {
+      "question": "スマート農業におけるクラウドベースのプラットフォームの機能は何ですか?",
+      "options": [
+        {
+          "option": "肉体労働を提供するため"
+        },
+        {
+          "option": "農業データを保存および分析するため",
+          "is_answer": true
+        },
+        {
+          "option": "農作物を市場で売るには"
+        },
+        {
+          "option": "植物に物理的に水をやるには"
+        }
+      ]
+    },
+    {
+      "question": "精密農業においてデータ接続が重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "農場をモダンに見せるには"
+        },
+        {
+          "option": "種の必要性を減らすには"
+        },
+        {
+          "option": "リアルタイムの監視と意思決定を可能にするため",
+          "is_answer": true
+        },
+        {
+          "option": "装備の重量を増やすには"
+        }
+      ]
+    },
+    {
+      "question": "スマート信号機システムで道路カメラセンサーを使用する主な目的は何ですか?",
+      "options": [
+        {
+          "option": "リアルタイムの交通の流れに基づいて信号のタイミングを動的に調整するには",
+          "is_answer": true
+        },
+        {
+          "option": "ドライバーに広告を表示するため"
+        },
+        {
+          "option": "発券のためにすべての車両の速度を記録するため"
+        },
+        {
+          "option": "道路上の気象状況を監視するには"
+        }
+      ]
+    },
+    {
+      "question": "スマートパーキングセンサーは都市の渋滞を緩和するのにどのように役立ちますか?",
+      "options": [
+        {
+          "option": "市内で許可される車の台数を制限することにより、"
+        },
+        {
+          "option": "ピーク時間帯に道路を封鎖することで、"
+        },
+        {
+          "option": "駐車料金を上げることで"
+        },
+        {
+          "option": "ドライバーを空いている駐車スペースに直接誘導することにより、",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "公共交通機関の車両をリアルタイムで追跡するために通常どのようなテクノロジーが使用されますか?",
+      "options": [
+        {
+          "option": "無線周波数識別のみ"
+        },
+        {
+          "option": "手動紙ログ"
+        },
+        {
+          "option": "GPS および携帯電話データ送信",
+          "is_answer": true
+        },
+        {
+          "option": "データリンクのない衛星画像"
+        }
+      ]
+    },
+    {
+      "question": "高度道路交通システム (ITS) の主な利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "交通効率の向上と移動時間の短縮",
+          "is_answer": true
+        },
+        {
+          "option": "車両の維持費が高くなる"
+        },
+        {
+          "option": "燃料消費量の増加"
+        },
+        {
+          "option": "交通事故が多発する"
+        }
+      ]
+    },
+    {
+      "question": "スマートシティの交通管理における「ビッグデータ」の役割は何ですか?",
+      "options": [
+        {
+          "option": "履歴データとリアルタイムデータを分析してトラフィックパターンを予測する",
+          "is_answer": true
+        },
+        {
+          "option": "街路灯用の発電"
+        },
+        {
+          "option": "ドライバーの個人写真の保存"
+        },
+        {
+          "option": "交通警察官の交代"
+        }
+      ]
+    },
+    {
+      "question": "動的な信号機のタイミングは二酸化炭素排出量にどのような影響を与えるのでしょうか?",
+      "options": [
+        {
+          "option": "より多くの交通渋滞を引き起こすことで排出量が増加します"
+        },
+        {
+          "option": "車両のアイドリング時間を最小限に抑えることで排出ガスを削減します",
+          "is_answer": true
+        },
+        {
+          "option": "排出量には影響しない"
+        },
+        {
+          "option": "車の走行速度が上がることで排出量が増加します"
+        }
+      ]
+    },
+    {
+      "question": "スマートパーキングにおける「IoT」センサーとは何ですか?",
+      "options": [
+        {
+          "option": "駐車場の空気の質を測定するセンサー"
+        },
+        {
+          "option": "駐車中の車を撮影するカメラ"
+        },
+        {
+          "option": "駐車スペースが占有されているか空いているかを検出する装置",
+          "is_answer": true
+        },
+        {
+          "option": "駐車料金を自動で精算する装置"
+        }
+      ]
+    },
+    {
+      "question": "接続された公共交通機関の追跡に一般的に使用される通信テクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "Bluetooth 短距離のみ"
+        },
+        {
+          "option": "赤外線信号"
+        },
+        {
+          "option": "アナログ電波"
+        },
+        {
+          "option": "4G/5Gセルラーネットワーク",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "リアルタイムの交通情報を通勤者に提供するメリットは何ですか?",
+      "options": [
+        {
+          "option": "通勤者に自家用車の使用を強制する"
+        },
+        {
+          "option": "通勤者がより効率的に旅行を計画できるようになります",
+          "is_answer": true
+        },
+        {
+          "option": "そうなるとバスの料金が高くなります"
+        },
+        {
+          "option": "バス停での待ち時間が長くなる"
+        }
+      ]
+    },
+    {
+      "question": "スマート交通システムは救急車などの緊急車両をどのように処理するのでしょうか?",
+      "options": [
+        {
+          "option": "すべてのトラフィックを無期限に停止することで"
+        },
+        {
+          "option": "正常な流れを維持するためにそれらを無視することによって"
+        },
+        {
+          "option": "交差点では優先的に青信号を与えることで、",
+          "is_answer": true
+        },
+        {
+          "option": "別のルートに送ることで"
+        }
+      ]
+    },
+    {
+      "question": "高度道路交通システムの主な目標は何ですか?",
+      "options": [
+        {
+          "option": "駐車を難しくするには"
+        },
+        {
+          "option": "信号機の数を増やすには"
+        },
+        {
+          "option": "交通の流れを最適化し、安全性を向上させるため",
+          "is_answer": true
+        },
+        {
+          "option": "公共バスの本数を減らすために"
+        }
+      ]
+    },
+    {
+      "question": "駐車場での車両の存在を検出するのに最も効果的なセンサーのタイプはどれですか?",
+      "options": [
+        {
+          "option": "光量センサー"
+        },
+        {
+          "option": "温度センサー"
+        },
+        {
+          "option": "湿度センサー"
+        },
+        {
+          "option": "超音波または磁気センサー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "スマートシティにおける「V2I」通信とは何ですか?",
+      "options": [
+        {
+          "option": "ビデオからインターネットへの通信"
+        },
+        {
+          "option": "音声から情報への通信"
+        },
+        {
+          "option": "車車間通信"
+        },
+        {
+          "option": "車載通信",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "スマート交通管理は環境の持続可能性にどのように貢献しますか?",
+      "options": [
+        {
+          "option": "道端にもっと木を植えることで"
+        },
+        {
+          "option": "交通の流れを最適化することで車両の排出ガスを削減する",
+          "is_answer": true
+        },
+        {
+          "option": "全てのガソリン車を禁止することで、"
+        },
+        {
+          "option": "信号機の数を増やすことで"
+        }
+      ]
+    },
+    {
+      "question": "接続された公共交通機関の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "より頻繁な故障"
+        },
+        {
+          "option": "騒音公害の増加"
+        },
+        {
+          "option": "乗客の航空券の価格が高くなる"
+        },
+        {
+          "option": "信頼性の向上と到着時間の予測可能性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "通常、スマート トラフィック監視に使用されないデータ ソースはどれですか?",
+      "options": [
+        {
+          "option": "ソーシャルメディアのゴシップ",
+          "is_answer": true
+        },
+        {
+          "option": "路側カメラのフィード"
+        },
+        {
+          "option": "誘導ループセンサー"
+        },
+        {
+          "option": "車両からのGPSデータ"
+        }
+      ]
+    },
+    {
+      "question": "交通信号システムが「適応型」になると何が起こるでしょうか?",
+      "options": [
+        {
+          "option": "信号を変更するには人間のオペレーターが必要です"
+        },
+        {
+          "option": "昼間のみ稼働します"
+        },
+        {
+          "option": "交通状況に関係なく、固定タイマーで動作します"
+        },
+        {
+          "option": "現在の交通需要に基づいてタイミングを変更します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "スマートシティ交通におけるクラウドコンピューティングの役割は何ですか?",
+      "options": [
+        {
+          "option": "膨大な交通データの処理と保存",
+          "is_answer": true
+        },
+        {
+          "option": "道路上の交通を物理的に誘導する"
+        },
+        {
+          "option": "バスチケットの印刷"
+        },
+        {
+          "option": "ポットホールを自動的に修復する"
+        }
+      ]
+    },
+    {
+      "question": "スマート交通システムにおいて「遅延」が重要な要素であるのはなぜですか?",
+      "options": [
+        {
+          "option": "待ち時間が長いため電力の節約に役立ちます"
+        },
+        {
+          "option": "待ち時間が長いとシステムの安全性が高まります"
+        },
+        {
+          "option": "スマート システムでは遅延は重要ではありません"
+        },
+        {
+          "option": "リアルタイムの意思決定には低遅延が必要",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "集中型交通管制センターの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "都市全体の交通を一元管理・調整",
+          "is_answer": true
+        },
+        {
+          "option": "交通信号の制御が低下する"
+        },
+        {
+          "option": "電気代が高くつく"
+        },
+        {
+          "option": "交通渋滞の増加"
+        }
+      ]
+    },
+    {
+      "question": "ヘルスケアの文脈における「IoMT」の頭字語は何を表しますか?",
+      "options": [
+        {
+          "option": "国際医療遠隔測定機構"
+        },
+        {
+          "option": "医療モノのインターネット",
+          "is_answer": true
+        },
+        {
+          "option": "統合されたオンライン医療ツール"
+        },
+        {
+          "option": "医療技術の社内業務"
+        }
+      ]
+    },
+    {
+      "question": "継続的な心拍リズムのモニタリングと医師へのデータ送信に主に使用されるデバイスはどれですか?",
+      "options": [
+        {
+          "option": "スマート温度計"
+        },
+        {
+          "option": "デジタル血圧計カフ"
+        },
+        {
+          "option": "ウェアラブル心電図モニター",
+          "is_answer": true
+        },
+        {
+          "option": "パルスオキシメーター"
+        }
+      ]
+    },
+    {
+      "question": "スマートインスリンペンの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "物理的な転倒の検出"
+        },
+        {
+          "option": "血中酸素濃度の測定"
+        },
+        {
+          "option": "インスリンの投与量とタイミングの追跡",
+          "is_answer": true
+        },
+        {
+          "option": "睡眠パターンのモニタリング"
+        }
+      ]
+    },
+    {
+      "question": "高齢患者向けの転倒検知警報ビーコンにはどの技術が一般的に使用されていますか?",
+      "options": [
+        {
+          "option": "超音波センサー"
+        },
+        {
+          "option": "赤外線カメラ"
+        },
+        {
+          "option": "気圧センサー"
+        },
+        {
+          "option": "加速度計とジャイロスコープ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "遠隔患者監視 (RPM) の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "患者データの精度の低下"
+        },
+        {
+          "option": "医療機器の価格が高くなる"
+        },
+        {
+          "option": "病院への通院の増加"
+        },
+        {
+          "option": "再入院率の低下",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "短距離 IoMT ウェアラブル デバイスに最も一般的に使用される無線通信プロトコルはどれですか?",
+      "options": [
+        {
+          "option": "光ファイバーケーブル"
+        },
+        {
+          "option": "Bluetooth 低エネルギー (BLE)",
+          "is_answer": true
+        },
+        {
+          "option": "衛星通信"
+        },
+        {
+          "option": "高周波電波"
+        }
+      ]
+    },
+    {
+      "question": "IoMT システムにおける「ドクター ダッシュボード」の役割は何ですか?",
+      "options": [
+        {
+          "option": "患者のバイタルとアラートを視覚化",
+          "is_answer": true
+        },
+        {
+          "option": "理学療法演習の提供"
+        },
+        {
+          "option": "医療機器の製造"
+        },
+        {
+          "option": "患者の病歴を紙ファイルに保存する"
+        }
+      ]
+    },
+    {
+      "question": "IoMT デバイスにとって最も重要なセキュリティ上の懸念はどれですか?",
+      "options": [
+        {
+          "option": "画面の明るさ"
+        },
+        {
+          "option": "デバイスの色"
+        },
+        {
+          "option": "データプライバシーとサイバーセキュリティ",
+          "is_answer": true
+        },
+        {
+          "option": "バッテリー重量"
+        }
+      ]
+    },
+    {
+      "question": "パルスオキシメーターは何を測定しますか?",
+      "options": [
+        {
+          "option": "呼吸数"
+        },
+        {
+          "option": "体温"
+        },
+        {
+          "option": "血糖値"
+        },
+        {
+          "option": "血液中の酸素飽和度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "スマート ピル ボトルの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "身体活動の追跡"
+        },
+        {
+          "option": "服薬遵守のモニタリング",
+          "is_answer": true
+        },
+        {
+          "option": "心臓不整脈の検出"
+        },
+        {
+          "option": "血圧の測定"
+        }
+      ]
+    },
+    {
+      "question": "大量の IoMT データを処理するために不可欠なクラウドベースのテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "ビッグデータ分析",
+          "is_answer": true
+        },
+        {
+          "option": "手動データ入力"
+        },
+        {
+          "option": "アナログ信号処理"
+        },
+        {
+          "option": "ローカルハードドライブストレージ"
+        }
+      ]
+    },
+    {
+      "question": "遠隔患者モニタリングにおける「ゲートウェイ」とは何ですか?",
+      "options": [
+        {
+          "option": "医療用ソフトウェアの一種"
+        },
+        {
+          "option": "センサーをインターネットに接続するデバイス",
+          "is_answer": true
+        },
+        {
+          "option": "病院への物理的なドア"
+        },
+        {
+          "option": "特殊な手術器具"
+        }
+      ]
+    },
+    {
+      "question": "リモート血糖モニタリングを使用して最も一般的に管理される症状はどれですか?",
+      "options": [
+        {
+          "option": "関節炎"
+        },
+        {
+          "option": "糖尿病",
+          "is_answer": true
+        },
+        {
+          "option": "喘息"
+        },
+        {
+          "option": "緑内障"
+        }
+      ]
+    },
+    {
+      "question": "IoMT におけるリアルタイム データ送信の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "よりシンプルなユーザーインターフェース"
+        },
+        {
+          "option": "バッテリー寿命の延長"
+        },
+        {
+          "option": "装置コストの削減"
+        },
+        {
+          "option": "即時臨床介入",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ウェアラブルフィットネストラッカーの身体活動レベルを追跡するために使用されるセンサーはどれですか?",
+      "options": [
+        {
+          "option": "加速度計",
+          "is_answer": true
+        },
+        {
+          "option": "バロメーター"
+        },
+        {
+          "option": "湿度計"
+        },
+        {
+          "option": "温度計"
+        }
+      ]
+    },
+    {
+      "question": "IoMT 対応スマート スケールの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "体重と体組成のモニタリング",
+          "is_answer": true
+        },
+        {
+          "option": "インスリン摂取量の追跡"
+        },
+        {
+          "option": "血圧の測定"
+        },
+        {
+          "option": "転倒の検知"
+        }
+      ]
+    },
+    {
+      "question": "IoMT の広範な導入にとって課題となるのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "異なるシステム間の相互運用性",
+          "is_answer": true
+        },
+        {
+          "option": "医者が多すぎる"
+        },
+        {
+          "option": "過剰な患者プライバシー"
+        },
+        {
+          "option": "電力不足"
+        }
+      ]
+    },
+    {
+      "question": "IoMT における人工知能 (AI) の役割は何ですか?",
+      "options": [
+        {
+          "option": "ハードウェアの製造"
+        },
+        {
+          "option": "医師の必要性を置き換える"
+        },
+        {
+          "option": "医療機器の洗浄"
+        },
+        {
+          "option": "パターンを分析して健康事象を予測する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "血圧を遠隔監視するために使用されるデバイスはどれですか?",
+      "options": [
+        {
+          "option": "デジタル血圧計",
+          "is_answer": true
+        },
+        {
+          "option": "スマート聴診器"
+        },
+        {
+          "option": "スマートウォッチ"
+        },
+        {
+          "option": "パルスオキシメーター"
+        }
+      ]
+    },
+    {
+      "question": "IoMT と電子医療記録 (EHR) を統合する主な目標は何ですか?",
+      "options": [
+        {
+          "option": "システムをより複雑にする"
+        },
+        {
+          "option": "紙使用量の増加"
+        },
+        {
+          "option": "シームレスなデータフローと臨床意思決定のサポート",
+          "is_answer": true
+        },
+        {
+          "option": "患者数の削減"
+        }
+      ]
+    },
+    {
+      "question": "Thread はアドレス指定にどのネットワーク層プロトコルを使用しますか?",
+      "options": [
+        {
+          "option": "IPv4"
+        },
+        {
+          "option": "Bluetooth 低エネルギー"
+        },
+        {
+          "option": "IPv6",
+          "is_answer": true
+        },
+        {
+          "option": "Zigbee IP"
+        }
+      ]
+    },
+    {
+      "question": "Thread のメッシュ アーキテクチャの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "高い消費電力"
+        },
+        {
+          "option": "単一障害点がない",
+          "is_answer": true
+        },
+        {
+          "option": "中央ハブが必要です"
+        },
+        {
+          "option": "限られたデバイス範囲"
+        }
+      ]
+    },
+    {
+      "question": "Thread ネットワーク内のどの役割がネットワーク構成の管理を担当しますか?",
+      "options": [
+        {
+          "option": "エンドデバイス"
+        },
+        {
+          "option": "スリーピーエンドデバイス"
+        },
+        {
+          "option": "リーダー",
+          "is_answer": true
+        },
+        {
+          "option": "ルーターに適したエンドデバイス"
+        }
+      ]
+    },
+    {
+      "question": "スレッド リーダー デバイスに障害が発生した場合はどうなりますか?",
+      "options": [
+        {
+          "option": "ネットワークがシャットダウンします"
+        },
+        {
+          "option": "新しいリーダーは自動的に選出されます",
+          "is_answer": true
+        },
+        {
+          "option": "手動リセットが必要です"
+        },
+        {
+          "option": "ネットワークが静的になる"
+        }
+      ]
+    },
+    {
+      "question": "Thread はどの無線周波数規格で動作しますか?",
+      "options": [
+        {
+          "option": "IEEE 802.11ac"
+        },
+        {
+          "option": "LoRaWAN"
+        },
+        {
+          "option": "Bluetooth 5.0"
+        },
+        {
+          "option": "IEEE 802.15.4",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Thread ネットワークの「スリーピー エンド デバイス」とは何ですか?",
+      "options": [
+        {
+          "option": "ネットワークに参加できないデバイス"
+        },
+        {
+          "option": "エネルギーを節約するためにスリープするバッテリー駆動のデバイス",
+          "is_answer": true
+        },
+        {
+          "option": "常にオフラインのデバイス"
+        },
+        {
+          "option": "ルーターが故障している"
+        }
+      ]
+    },
+    {
+      "question": "スレッドコミッショニングプロセスの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "すべてのデバイスのファームウェアをアップデートする"
+        },
+        {
+          "option": "新しいデバイスをネットワークに安全に追加する",
+          "is_answer": true
+        },
+        {
+          "option": "データトラフィックの監視"
+        },
+        {
+          "option": "ネットワークパスワードのリセット"
+        }
+      ]
+    },
+    {
+      "question": "Thread ネットワークが壊れたリンクを自動的に修復できるようにする機能はどれですか?",
+      "options": [
+        {
+          "option": "静的アドレス指定"
+        },
+        {
+          "option": "集中管理"
+        },
+        {
+          "option": "手動ルーティング"
+        },
+        {
+          "option": "自己修復",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Thread は通信中のセキュリティをどのように確保しますか?",
+      "options": [
+        {
+          "option": "暗号化なし"
+        },
+        {
+          "option": "公開鍵のみ"
+        },
+        {
+          "option": "AES-128暗号化",
+          "is_answer": true
+        },
+        {
+          "option": "基本的なパスワード保護"
+        }
+      ]
+    },
+    {
+      "question": "スレッド ネットワークのボーダー ルーターとは何ですか?",
+      "options": [
+        {
+          "option": "Thread ネットワークを Wi-Fi などの他のネットワークに接続するデバイス",
+          "is_answer": true
+        },
+        {
+          "option": "電源を管理する装置"
+        },
+        {
+          "option": "すべてのユーザーデータを保存するデバイス"
+        },
+        {
+          "option": "リピーターとしてのみ機能するデバイス"
+        }
+      ]
+    },
+    {
+      "question": "スレッドはどのアプリケーション層プロトコルと互換性を持つように設計されていますか?",
+      "options": [
+        {
+          "option": "SMTP"
+        },
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "物質",
+          "is_answer": true
+        },
+        {
+          "option": "FTP"
+        }
+      ]
+    },
+    {
+      "question": "単一のスレッド ネットワークがサポートできるデバイスの最大数はいくつですか?",
+      "options": [
+        {
+          "option": "250以上",
+          "is_answer": true
+        },
+        {
+          "option": "50"
+        },
+        {
+          "option": "10"
+        },
+        {
+          "option": "10000"
+        }
+      ]
+    },
+    {
+      "question": "スレッドのレイテンシの特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "可変遅延"
+        },
+        {
+          "option": "遅延なし"
+        },
+        {
+          "option": "高い遅延"
+        },
+        {
+          "option": "低遅延",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "スレッドネットワークにおける「ルーター」の役割は何ですか?",
+      "options": [
+        {
+          "option": "セキュリティキーのみを管理する"
+        },
+        {
+          "option": "インターネットに接続するだけ"
+        },
+        {
+          "option": "データのルーティングとネットワーク範囲の拡張",
+          "is_answer": true
+        },
+        {
+          "option": "バッテリーセーバーとしてのみ機能します"
+        }
+      ]
+    },
+    {
+      "question": "スレッド プロトコルは主にどのタイプの環境で使用されますか?",
+      "options": [
+        {
+          "option": "衛星通信"
+        },
+        {
+          "option": "広域ネットワーク"
+        },
+        {
+          "option": "スマートホーム",
+          "is_answer": true
+        },
+        {
+          "option": "携帯電話通信"
+        }
+      ]
+    },
+    {
+      "question": "Thread が機能するには中央ハブが必要ですか?",
+      "options": [
+        {
+          "option": "初期設定のみ"
+        },
+        {
+          "option": "大規模ネットワークのみ"
+        },
+        {
+          "option": "はい"
+        },
+        {
+          "option": "いいえ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Thread が IP ベースのプロトコルであることの利点は何ですか?",
+      "options": [
+        {
+          "option": "クラウドやインターネットサービスとの直接通信",
+          "is_answer": true
+        },
+        {
+          "option": "より多くの電力が必要です"
+        },
+        {
+          "option": "Wi-Fiより速い"
+        },
+        {
+          "option": "他のデバイスと互換性がありません"
+        }
+      ]
+    },
+    {
+      "question": "Thread プロトコル仕様を管理している組織はどこですか?",
+      "options": [
+        {
+          "option": "スレッドグループ",
+          "is_answer": true
+        },
+        {
+          "option": "Wi-Fi アライアンス"
+        },
+        {
+          "option": "Bluetooth SIG"
+        },
+        {
+          "option": "ジグビーアライアンス"
+        }
+      ]
+    },
+    {
+      "question": "スレッドの「パーティション」概念の目的は何ですか?",
+      "options": [
+        {
+          "option": "ネットワークをより小さな電力ゾーンに分割するには"
+        },
+        {
+          "option": "不正なアクセスをブロックするには"
+        },
+        {
+          "option": "データ転送速度を上げるには"
+        },
+        {
+          "option": "複数のネットワークが同じエリアに共存できるようにするには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Thread デバイスが「コミッショニング」されるとどうなりますか?",
+      "options": [
+        {
+          "option": "インターネットから切断されています"
+        },
+        {
+          "option": "工場出荷時設定にリセットされています"
+        },
+        {
+          "option": "資格情報を使用してネットワークに安全に追加されます",
+          "is_answer": true
+        },
+        {
+          "option": "新しいOSにアップデートされました"
+        }
+      ]
+    },
+    {
+      "question": "Matter 標準の主な目標は何ですか?",
+      "options": [
+        {
+          "option": "デバイスを単一のエコシステムに制限するには"
+        },
+        {
+          "option": "異なるブランドのスマート ホーム デバイス間の相互運用性を可能にするため",
+          "is_answer": true
+        },
+        {
+          "option": "スマートホームハードウェアの価格を上げるため"
+        },
+        {
+          "option": "Wi-Fi をより高速な独自プロトコルに置き換えるには"
+        }
+      ]
+    },
+    {
+      "question": "Matter 標準を支持している大手テクノロジー企業はどこですか?",
+      "options": [
+        {
+          "option": "アップル、グーグル、アマゾン",
+          "is_answer": true
+        },
+        {
+          "option": "マイクロソフト、ソニー、任天堂"
+        },
+        {
+          "option": "テスラ、スペースX、リビアン"
+        },
+        {
+          "option": "Netflix、ディズニー、Hulu"
+        }
+      ]
+    },
+    {
+      "question": "Matter が主に通信に使用するネットワーキング テクノロジはどれですか?",
+      "options": [
+        {
+          "option": "Bluetooth と赤外線"
+        },
+        {
+          "option": "セルラー5Gと衛星"
+        },
+        {
+          "option": "スレッドとWi-Fi",
+          "is_answer": true
+        },
+        {
+          "option": "Zigbee と Z-Wave"
+        }
+      ]
+    },
+    {
+      "question": "Matter の文脈において、「壁に囲まれた庭園を打ち破る」とはどういう意味ですか?",
+      "options": [
+        {
+          "option": "スマートスピーカーの生産終了について"
+        },
+        {
+          "option": "家の壁を物理的に取り除く"
+        },
+        {
+          "option": "すべてのスマートデバイスをオープンソースソフトウェアにする"
+        },
+        {
+          "option": "デバイスが異なるエコシステム間で動作できるようにする",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Matter はオープンソース標準ですか?",
+      "options": [
+        {
+          "option": "いいえ、非公開の独自規格です"
+        },
+        {
+          "option": "Apple デバイスのみ"
+        },
+        {
+          "option": "はい、これはオープンソースの接続標準です",
+          "is_answer": true
+        },
+        {
+          "option": "工業用のみ"
+        }
+      ]
+    },
+    {
+      "question": "「マターコントローラー」の役割は何ですか?",
+      "options": [
+        {
+          "option": "ビデオ映像をローカルにのみ保存するには"
+        },
+        {
+          "option": "Matter 対応デバイスを管理および制御するには",
+          "is_answer": true
+        },
+        {
+          "option": "物理的な警備員として機能する"
+        },
+        {
+          "option": "家に電気を供給するには"
+        }
+      ]
+    },
+    {
+      "question": "Matter 標準を管理しているのはどの組織ですか?",
+      "options": [
+        {
+          "option": "接続標準アライアンス (CSA)",
+          "is_answer": true
+        },
+        {
+          "option": "ワールドワイドウェブコンソーシアム"
+        },
+        {
+          "option": "国際電気通信連合"
+        },
+        {
+          "option": "連邦通信委員会"
+        }
+      ]
+    },
+    {
+      "question": "Matter がローカルで機能するにはクラウド接続が必要ですか?",
+      "options": [
+        {
+          "option": "はい、常時インターネットが必要です"
+        },
+        {
+          "option": "いいえ、ローカル制御をサポートしています",
+          "is_answer": true
+        },
+        {
+          "option": "電球のみ"
+        },
+        {
+          "option": "防犯カメラのみ"
+        }
+      ]
+    },
+    {
+      "question": "Matter のコンテキストにおける「スレッド」ネットワークとは何ですか?",
+      "options": [
+        {
+          "option": "高速光ファイバーケーブルの一種"
+        },
+        {
+          "option": "低電力のメッシュ ネットワーキング プロトコル",
+          "is_answer": true
+        },
+        {
+          "option": "スマートホーム向けのソーシャルメディアプラットフォーム"
+        },
+        {
+          "option": "スマート電球のブランド"
+        }
+      ]
+    },
+    {
+      "question": "Matter デバイスは Alexa と Google Home の両方で同時に動作できますか?",
+      "options": [
+        {
+          "option": "はい、複数管理者のサポートによりこれが可能になります",
+          "is_answer": true
+        },
+        {
+          "option": "いいえ、1 つとのみペアリングする必要があります"
+        },
+        {
+          "option": "デバイスが Apple 製の場合のみ"
+        },
+        {
+          "option": "いいえ、購読が必要です"
+        }
+      ]
+    },
+    {
+      "question": "消費者にとっての Matter の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "物理的セキュリティの向上"
+        },
+        {
+          "option": "電気代の削減"
+        },
+        {
+          "option": "シンプルなセットアップとデバイスの互換性",
+          "is_answer": true
+        },
+        {
+          "option": "インターネット速度の向上"
+        }
+      ]
+    },
+    {
+      "question": "Matter は主に OSI モデルのどの層で動作しますか?",
+      "options": [
+        {
+          "option": "アプリケーション層",
+          "is_answer": true
+        },
+        {
+          "option": "データリンク層"
+        },
+        {
+          "option": "トランスポート層"
+        },
+        {
+          "option": "物理層"
+        }
+      ]
+    },
+    {
+      "question": "Matter の「複数管理」機能とは何ですか?",
+      "options": [
+        {
+          "option": "1 つの家に複数のルーターを設置可能"
+        },
+        {
+          "option": "デバイスを複数のエコシステムで制御できるようにします",
+          "is_answer": true
+        },
+        {
+          "option": "複数のブランドが同じロゴを共有できるようにする"
+        },
+        {
+          "option": "複数のユーザーが 1 つのアカウントを共有できるようにします"
+        }
+      ]
+    },
+    {
+      "question": "Matter は Bluetooth Low Energy (BLE) をサポートしていますか?",
+      "options": [
+        {
+          "option": "はい、デバイスのコミッショニングに使用されます",
+          "is_answer": true
+        },
+        {
+          "option": "いいえ、互換性がありません"
+        },
+        {
+          "option": "レガシーデバイスのみ"
+        },
+        {
+          "option": "音声ストリーミングのみ"
+        }
+      ]
+    },
+    {
+      "question": "Matter の「コミッショニング」プロセスの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "デバイスのバッテリーを充電するには"
+        },
+        {
+          "option": "デバイスを工場出荷時の設定にリセットするには"
+        },
+        {
+          "option": "デバイスのファームウェアを更新するには"
+        },
+        {
+          "option": "新しいデバイスをネットワークに安全に追加するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Matter で Thread を使用する利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "すべてのデバイスに中央ハブが必要"
+        },
+        {
+          "option": "限られた範囲"
+        },
+        {
+          "option": "自己修復メッシュネットワーク",
+          "is_answer": true
+        },
+        {
+          "option": "高い消費電力"
+        }
+      ]
+    },
+    {
+      "question": "Matter デバイスは専用のブリッジまたはハブなしで動作しますか?",
+      "options": [
+        {
+          "option": "いいえ、ブリッジは常に必要です"
+        },
+        {
+          "option": "いいえ、独自のゲートウェイが必要です"
+        },
+        {
+          "option": "イーサネット経由で接続されている場合のみ"
+        },
+        {
+          "option": "はい、Thread または Wi-Fi を直接サポートしている場合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Matter の主なセキュリティ機能は何ですか?",
+      "options": [
+        {
+          "option": "パスワードは必要ありません"
+        },
+        {
+          "option": "すべてのユーザーにオープンアクセス"
+        },
+        {
+          "option": "一般に公開されているデバイス ID"
+        },
+        {
+          "option": "認証・暗号化通信",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "どのタイプのデバイスが Matter 認定を受けることができますか?",
+      "options": [
+        {
+          "option": "ゲーム機のみ"
+        },
+        {
+          "option": "産業用ロボットのみ"
+        },
+        {
+          "option": "スマートライト、ロック、サーモスタット、センサー",
+          "is_answer": true
+        },
+        {
+          "option": "スマートフォンのみ"
+        }
+      ]
+    },
+    {
+      "question": "既存の非物質デバイスはどうなりますか?",
+      "options": [
+        {
+          "option": "彼らはすぐに仕事をやめてしまう"
+        },
+        {
+          "option": "それらは捨てられなければならない"
+        },
+        {
+          "option": "これらは自動的に Matter デバイスになります"
+        },
+        {
+          "option": "多くの場合、Matter ネットワークにブリッジできます。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Mirai ボットネットが IoT デバイスに感染するために使用した主な方法は何ですか?",
+      "options": [
+        {
+          "option": "デバイス所有者に送信されるフィッシングメール"
+        },
+        {
+          "option": "USB ポート経由の物理アクセス"
+        },
+        {
+          "option": "ブルートフォースによる弱いデフォルト認証情報",
+          "is_answer": true
+        },
+        {
+          "option": "ブラウザのゼロデイ脆弱性の悪用"
+        }
+      ]
+    },
+    {
+      "question": "2016 年に Mirai ボットネットによってハイジャックされた IoT デバイスはおよそ何台ありますか?",
+      "options": [
+        {
+          "option": "10,000"
+        },
+        {
+          "option": "300,000",
+          "is_answer": true
+        },
+        {
+          "option": "1,000,000"
+        },
+        {
+          "option": "50,000"
+        }
+      ]
+    },
+    {
+      "question": "元の Mirai ボットネットの標的となることが最も多かった IoT デバイスのタイプはどれですか?",
+      "options": [
+        {
+          "option": "スマート冷蔵庫"
+        },
+        {
+          "option": "フィットネストラッカー"
+        },
+        {
+          "option": "IPカメラ",
+          "is_answer": true
+        },
+        {
+          "option": "スマート電球"
+        }
+      ]
+    },
+    {
+      "question": "暗号化されていない IoT 通信に関連する主要なセキュリティ リスクは何ですか?",
+      "options": [
+        {
+          "option": "バッテリー消費量の増加"
+        },
+        {
+          "option": "インターネット速度が遅い"
+        },
+        {
+          "option": "盗聴とデータ傍受",
+          "is_answer": true
+        },
+        {
+          "option": "デバイスの過熱"
+        }
+      ]
+    },
+    {
+      "question": "安全なファームウェアのアップデートがないことが、IoT デバイスの重大な脆弱性となるのはなぜですか?",
+      "options": [
+        {
+          "option": "端末が重くなりすぎる"
+        },
+        {
+          "option": "デバイスが Wi-Fi に接続できなくなります"
+        },
+        {
+          "option": "画面がちらつく原因になります"
+        },
+        {
+          "option": "既知のセキュリティ上の欠陥に対するパッチは適用できません",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Mirai のようなボットネットの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ネットワークパフォーマンスの向上"
+        },
+        {
+          "option": "暗号通貨のマイニング"
+        },
+        {
+          "option": "分散型サービス拒否 (DDoS) 攻撃の開始",
+          "is_answer": true
+        },
+        {
+          "option": "個人の写真を盗む"
+        }
+      ]
+    },
+    {
+      "question": "IoT デバイスが安全でない一般的な理由は次のうちどれですか?",
+      "options": [
+        {
+          "option": "高品質のハードウェア"
+        },
+        {
+          "option": "RAMが多すぎる"
+        },
+        {
+          "option": "高度な暗号化標準"
+        },
+        {
+          "option": "ハードコードされたパスワードまたはデフォルトのパスワード",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IoT デバイスがボットネットの一部になるとどうなりますか?",
+      "options": [
+        {
+          "option": "すべてのウイルスを自動的に削除します"
+        },
+        {
+          "option": "速くなります"
+        },
+        {
+          "option": "電気を消費しなくなります"
+        },
+        {
+          "option": "攻撃者によって遠隔操作されている",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サイバー攻撃の文脈における「DDoS」は何を表しますか?",
+      "options": [
+        {
+          "option": "ダイレクト データ オペレーティング システム"
+        },
+        {
+          "option": "動的サーバー拒否"
+        },
+        {
+          "option": "デジタルデバイスのオンラインセキュリティ"
+        },
+        {
+          "option": "分散型サービス妨害",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ユーザーはどのようにして IoT デバイスのセキュリティを向上させることができるでしょうか?",
+      "options": [
+        {
+          "option": "デフォルトのパスワードを強力なものに変更する",
+          "is_answer": true
+        },
+        {
+          "option": "インターネットなしでデバイスを使用する"
+        },
+        {
+          "option": "デバイスの電源を決して切らないでください"
+        },
+        {
+          "option": "バッテリーの取り外し"
+        }
+      ]
+    },
+    {
+      "question": "Mirai によってよく悪用される「Telnet」の脆弱性とは何ですか?",
+      "options": [
+        {
+          "option": "安全なクラウドストレージサービス"
+        },
+        {
+          "option": "ファイアウォール設定ツール"
+        },
+        {
+          "option": "物理ロックの一種"
+        },
+        {
+          "option": "安全でないリモート アクセス プロトコル",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IoT メーカーがデフォルトの認証情報をそのまま使用する場合があるのはなぜですか?",
+      "options": [
+        {
+          "option": "バッテリー寿命を向上させるには"
+        },
+        {
+          "option": "端末の価格を上げるには"
+        },
+        {
+          "option": "ハッキングを防ぐには"
+        },
+        {
+          "option": "ユーザーによる初期設定を容易にするため",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ネットワーク上のボットネット攻撃の主なリスクは何ですか?",
+      "options": [
+        {
+          "option": "データストレージの増加"
+        },
+        {
+          "option": "サービスの中断とダウンタイム",
+          "is_answer": true
+        },
+        {
+          "option": "インターネット速度の向上"
+        },
+        {
+          "option": "電気代の削減"
+        }
+      ]
+    },
+    {
+      "question": "IoT セキュリティのベスト プラクティスは次のうちどれですか?",
+      "options": [
+        {
+          "option": "パスワードを公開で共有する"
+        },
+        {
+          "option": "すべてのセキュリティ設定を無効にする"
+        },
+        {
+          "option": "すべてのデバイスで同じパスワードを使用する"
+        },
+        {
+          "option": "ファームウェアを定期的に更新する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「IoT」とは何の略ですか?",
+      "options": [
+        {
+          "option": "技術の投入"
+        },
+        {
+          "option": "モノのインターネット",
+          "is_answer": true
+        },
+        {
+          "option": "内部操作ツール"
+        },
+        {
+          "option": "電気通信のインターネット"
+        }
+      ]
+    },
+    {
+      "question": "Miraiはどのようにしてこれほど急速に普及したのでしょうか？",
+      "options": [
+        {
+          "option": "インターネットをスキャンして脆弱なデバイスを探す",
+          "is_answer": true
+        },
+        {
+          "option": "ソーシャルメディアリンクを通じて拡散することにより"
+        },
+        {
+          "option": "正規のソフトウェアアップデートに隠れて"
+        },
+        {
+          "option": "物理USBドライブに感染することによって"
+        }
+      ]
+    },
+    {
+      "question": "「Credential Stuffing」攻撃とは何ですか?",
+      "options": [
+        {
+          "option": "ハードドライブ上のデータを暗号化する"
+        },
+        {
+          "option": "デバイスにメモリを追加する"
+        },
+        {
+          "option": "新しいユーザーアカウントの作成"
+        },
+        {
+          "option": "漏洩したパスワードを使用して不正アクセスを行う",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IoT デバイスが DDoS 攻撃の標的になることが多いのはなぜですか?",
+      "options": [
+        {
+          "option": "ハッキングするには高価すぎる"
+        },
+        {
+          "option": "彼らは常にオフラインです"
+        },
+        {
+          "option": "それらは多数あり、セキュリティが不十分な場合が多い",
+          "is_answer": true
+        },
+        {
+          "option": "高い処理能力を持っています"
+        }
+      ]
+    },
+    {
+      "question": "ボットネットにおける「コマンド アンド コントロール」(C2) サーバーの役割は何ですか?",
+      "options": [
+        {
+          "option": "感染したデバイスに指示を送信するには",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーの個人データを保存するため"
+        },
+        {
+          "option": "デバイスのバッテリーを充電するには"
+        },
+        {
+          "option": "インターネットアクセスを提供するため"
+        }
+      ]
+    },
+    {
+      "question": "Mirai スタイルの攻撃が成功した結果として生じるものは次のうちどれですか?",
+      "options": [
+        {
+          "option": "主要なウェブサイトがオフラインになる",
+          "is_answer": true
+        },
+        {
+          "option": "デバイスのセキュリティの向上"
+        },
+        {
+          "option": "インターネット速度の高速化"
+        },
+        {
+          "option": "ソフトウェアの自動アップデート"
+        }
+      ]
+    },
+    {
+      "question": "IoT デバイスのハードウェア信頼ルート (RoT) の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "暗号化操作と ID のための安全な基盤を提供するため",
+          "is_answer": true
+        },
+        {
+          "option": "プロセッサのクロック速度を上げるには"
+        },
+        {
+          "option": "クラウドへのワイヤレス接続を提供するには"
+        },
+        {
+          "option": "デバイスのバッテリー電力消費を管理するには"
+        }
+      ]
+    },
+    {
+      "question": "起動時に承認されたファームウェアのみが IoT デバイス上で実行されることを保証するメカニズムはどれですか?",
+      "options": [
+        {
+          "option": "公開鍵インフラストラクチャ"
+        },
+        {
+          "option": "ハードウェアセキュリティモジュール"
+        },
+        {
+          "option": "相互TLS"
+        },
+        {
+          "option": "セキュアブート",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IoT 通信で相互 TLS (mTLS) を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "クライアントとサーバーの両方が証明書を使用して相互に認証します",
+          "is_answer": true
+        },
+        {
+          "option": "データ通信速度が向上します"
+        },
+        {
+          "option": "デバイスがファイアウォール ルールをバイパスできるようになります"
+        },
+        {
+          "option": "暗号化の必要がなくなります"
+        }
+      ]
+    },
+    {
+      "question": "ハードウェア セキュリティ モジュール (HSM) は PKI でどのような役割を果たしますか?",
+      "options": [
+        {
+          "option": "暗号キーを安全に保存および管理する",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーにグラフィカル ユーザー インターフェイスを提供する"
+        },
+        {
+          "option": "デバイスの物理冷却システムの管理"
+        },
+        {
+          "option": "デバイスのストレージ容量を増やす"
+        }
+      ]
+    },
+    {
+      "question": "OTA (Over-the-Air) ファームウェア更新を暗号化することが重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "輸送中の不正な改造や改ざんを防ぐため",
+          "is_answer": true
+        },
+        {
+          "option": "ダウンロードプロセスを高速化するには"
+        },
+        {
+          "option": "アップデートファイルのサイズを小さくするには"
+        },
+        {
+          "option": "デバイスが公衆 Wi-Fi に接続できるようにするには"
+        }
+      ]
+    },
+    {
+      "question": "PKI における認証局 (CA) とは何ですか?",
+      "options": [
+        {
+          "option": "無線通信用のプロトコル"
+        },
+        {
+          "option": "ウイルスをスキャンするソフトウェア"
+        },
+        {
+          "option": "ハードウェアファイアウォールの一種"
+        },
+        {
+          "option": "身元を確認するためにデジタル証明書を発行するエンティティ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IoT のデジタル署名に一般的に使用される暗号化プリミティブはどれですか?",
+      "options": [
+        {
+          "option": "非対称暗号化 (RSA または ECC など)",
+          "is_answer": true
+        },
+        {
+          "option": "対称暗号化 (AES など)"
+        },
+        {
+          "option": "乱数生成のみ"
+        },
+        {
+          "option": "ハッシュアルゴリズムのみ"
+        }
+      ]
+    },
+    {
+      "question": "IoT エコシステムにおける「デバイス ID」の目的は何ですか?",
+      "options": [
+        {
+          "option": "デバイスの処理能力を高めるには"
+        },
+        {
+          "option": "ユーザーの物理的な位置を追跡するため"
+        },
+        {
+          "option": "デバイスを一意に識別および認証するため",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーの個人データを保存するため"
+        }
+      ]
+    },
+    {
+      "question": "デバイスの秘密キーが侵害された場合はどうなりますか?",
+      "options": [
+        {
+          "option": "デバイスはソフトウェアを自動的に更新します"
+        },
+        {
+          "option": "デバイスのバッテリー寿命が長くなります"
+        },
+        {
+          "option": "デバイスはすべての受信ネットワーク トラフィックをブロックします。"
+        },
+        {
+          "option": "デバイスの ID が攻撃者によって偽装される可能性がある",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "セキュアブートにおける「トラストアンカー」の役割は何ですか?",
+      "options": [
+        {
+          "option": "デバイスケースの物理的なロック"
+        },
+        {
+          "option": "遠隔監視用のソフトウェアアプリケーション"
+        },
+        {
+          "option": "ユーザーのパスワードを保存するクラウドサーバー"
+        },
+        {
+          "option": "ブートの次の段階を検証する不変のコードまたはハードウェア",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IoT デバイスとサーバー間の安全な通信にはどのプロトコルが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "HTTP (ハイパーテキスト転送プロトコル)"
+        },
+        {
+          "option": "Telnet"
+        },
+        {
+          "option": "TLS (トランスポート層セキュリティ)",
+          "is_answer": true
+        },
+        {
+          "option": "FTP (ファイル転送プロトコル)"
+        }
+      ]
+    },
+    {
+      "question": "証明書失効リスト (CRL) の目的は何ですか?",
+      "options": [
+        {
+          "option": "接続されているすべてのデバイスのリストを保存するには"
+        },
+        {
+          "option": "信頼されなくなった証明書をリストするには",
+          "is_answer": true
+        },
+        {
+          "option": "デバイスの電源設定を管理するには"
+        },
+        {
+          "option": "ファームウェアのアップデートの履歴を追跡するには"
+        }
+      ]
+    },
+    {
+      "question": "ハードウェア セキュリティにおける「セキュア エレメント」(SE) とは何ですか?",
+      "options": [
+        {
+          "option": "アプリケーションとデータを安全にホストできる耐タンパー性チップ",
+          "is_answer": true
+        },
+        {
+          "option": "プロセッサー用の冷却ファンの一種"
+        },
+        {
+          "option": "標準Wi-Fiアンテナ"
+        },
+        {
+          "option": "ソフトウェアベースのウイルス対策プログラム"
+        }
+      ]
+    },
+    {
+      "question": "PKI において「キーローテーション」が重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "複数のユーザーが同じキーを共有できるようにするには"
+        },
+        {
+          "option": "デバイスのメモリ使用量を削減するには"
+        },
+        {
+          "option": "デバイスの速度を上げるには"
+        },
+        {
+          "option": "キーが侵害された場合の影響を制限するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PKI における公開キーの主な機能は何ですか?",
+      "options": [
+        {
+          "option": "所有者だけが読み取れるデータを復号化するには"
+        },
+        {
+          "option": "デバイスのネットワーク接続を管理するには"
+        },
+        {
+          "option": "データの暗号化またはデジタル署名の検証のため",
+          "is_answer": true
+        },
+        {
+          "option": "デバイスのシリアル番号を保存するには"
+        }
+      ]
+    },
+    {
+      "question": "IoT ハードウェアの文脈における「耐タンパー性」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "物理的または論理的攻撃に耐えるハードウェアの能力",
+          "is_answer": true
+        },
+        {
+          "option": "複数のネットワークに接続するデバイスの機能"
+        },
+        {
+          "option": "簡単に分解できるデバイスの機能"
+        },
+        {
+          "option": "高温に耐えるデバイスの能力"
+        }
+      ]
+    },
+    {
+      "question": "IoT デバイスに対する一般的な脅威は次のうちどれですか?",
+      "options": [
+        {
+          "option": "ユーザーアカウントが多すぎます"
+        },
+        {
+          "option": "高い画面解像度"
+        },
+        {
+          "option": "ファームウェアのハイジャック",
+          "is_answer": true
+        },
+        {
+          "option": "バッテリーの過剰な充電"
+        }
+      ]
+    },
+    {
+      "question": "「デジタル署名」の目的は何ですか?",
+      "options": [
+        {
+          "option": "通信速度を上げるには"
+        },
+        {
+          "option": "ファイルサイズを圧縮するには"
+        },
+        {
+          "option": "メッセージまたはファイルの信頼性と整合性を保証するため",
+          "is_answer": true
+        },
+        {
+          "option": "メッセージの内容を非表示にするには"
+        }
+      ]
+    },
+    {
+      "question": "PKI 階層における「ルート証明書」の役割は何ですか?",
+      "options": [
+        {
+          "option": "内部通信のみに使用される証明書"
+        },
+        {
+          "option": "他の証明書を検証する最上位の証明書",
+          "is_answer": true
+        },
+        {
+          "option": "1 時間ごとに期限切れになる証明書"
+        },
+        {
+          "option": "テスト用の一時証明書"
+        }
+      ]
+    },
+    {
+      "question": "安全な OTA アップデートの主な目標は何ですか?",
+      "options": [
+        {
+          "option": "デバイスをできるだけ早く更新するには"
+        },
+        {
+          "option": "デバイス認証の必要性を回避するには"
+        },
+        {
+          "option": "検証済みで改ざんされていない更新のみがインストールされるようにするため",
+          "is_answer": true
+        },
+        {
+          "option": "ユーザーがカスタム ソフトウェアをインストールできるようにするには"
+        }
+      ]
+    },
+    {
+      "question": "高頻度の時系列データに特に最適化されているデータベースはどれですか?",
+      "options": [
+        {
+          "option": "流入DB",
+          "is_answer": true
+        },
+        {
+          "option": "モンゴDB"
+        },
+        {
+          "option": "PostgreSQL"
+        },
+        {
+          "option": "レディス"
+        }
+      ]
+    },
+    {
+      "question": "時系列データベースの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "静的構成ファイルの保存"
+        },
+        {
+          "option": "時間でインデックス付けされたデータの保存",
+          "is_answer": true
+        },
+        {
+          "option": "リレーショナル ユーザー プロファイルの保存"
+        },
+        {
+          "option": "非構造化バイナリ BLOB の保存"
+        }
+      ]
+    },
+    {
+      "question": "TimescaleDB が大規模なデータセットを効率的に処理できるようにする機能はどれですか?",
+      "options": [
+        {
+          "option": "インデックス作成"
+        },
+        {
+          "option": "キャッシング"
+        },
+        {
+          "option": "ハイパーテーブル",
+          "is_answer": true
+        },
+        {
+          "option": "シャーディング"
+        }
+      ]
+    },
+    {
+      "question": "IoT における異常検出の一般的な使用例は何ですか?",
+      "options": [
+        {
+          "option": "ユーザー認証"
+        },
+        {
+          "option": "データベースの移行"
+        },
+        {
+          "option": "ネットワークルーティング"
+        },
+        {
+          "option": "予知保全",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "時系列データにおいて、「保持ポリシー」は何を定義しますか?",
+      "options": [
+        {
+          "option": "データの暗号化方法"
+        },
+        {
+          "option": "データのクエリ方法"
+        },
+        {
+          "option": "データの圧縮方法"
+        },
+        {
+          "option": "データの保存期間",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "InfluxDB で一般的に使用されるクエリ言語はどれですか?",
+      "options": [
+        {
+          "option": "フラックス",
+          "is_answer": true
+        },
+        {
+          "option": "グラフQL"
+        },
+        {
+          "option": "SQL"
+        },
+        {
+          "option": "NoSQL"
+        }
+      ]
+    },
+    {
+      "question": "時系列データベースでのダウンサンプリングの利点は何ですか?",
+      "options": [
+        {
+          "option": "さらにセンサーを追加する"
+        },
+        {
+          "option": "データ解像度の向上"
+        },
+        {
+          "option": "ストレージ要件の削減",
+          "is_answer": true
+        },
+        {
+          "option": "書き込み速度の向上"
+        }
+      ]
+    },
+    {
+      "question": "時系列データの特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "タイムスタンプ付きのデータポイント",
+          "is_answer": true
+        },
+        {
+          "option": "ランダムに並べられたデータ"
+        },
+        {
+          "option": "無関係なデータエントリ"
+        },
+        {
+          "option": "静的データ"
+        }
+      ]
+    },
+    {
+      "question": "時系列データベースにおける「カーディナリティ」とは何を指しますか?",
+      "options": [
+        {
+          "option": "総データ量"
+        },
+        {
+          "option": "クエリ実行時間"
+        },
+        {
+          "option": "ユーザー数"
+        },
+        {
+          "option": "固有のシリーズの数",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IoT センサー データの異常検出にはどのアルゴリズムがよく使用されますか?",
+      "options": [
+        {
+          "option": "二分探索"
+        },
+        {
+          "option": "孤立の森",
+          "is_answer": true
+        },
+        {
+          "option": "バブルソート"
+        },
+        {
+          "option": "線形回帰"
+        }
+      ]
+    },
+    {
+      "question": "標準の PostgreSQL と比べた TimescaleDB の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "クラウドネイティブ"
+        },
+        {
+          "option": "オープンソース"
+        },
+        {
+          "option": "SQLをサポート"
+        },
+        {
+          "option": "時系列に最適化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IoT データをデータベースに取り込むために一般的に使用されるプロトコルはどれですか?",
+      "options": [
+        {
+          "option": "MQTT",
+          "is_answer": true
+        },
+        {
+          "option": "FTP"
+        },
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "SMTP"
+        }
+      ]
+    },
+    {
+      "question": "InfluxDB のコンテキストにおける「タグ」とは何ですか?",
+      "options": [
+        {
+          "option": "タイムスタンプ"
+        },
+        {
+          "option": "インデックス作成用のメタデータ",
+          "is_answer": true
+        },
+        {
+          "option": "実際のセンサー値"
+        },
+        {
+          "option": "データベース名"
+        }
+      ]
+    },
+    {
+      "question": "センサー データからノイズを除去するプロセスはどれですか?",
+      "options": [
+        {
+          "option": "データ複製"
+        },
+        {
+          "option": "データシャーディング"
+        },
+        {
+          "option": "データの取り込み"
+        },
+        {
+          "option": "データの平滑化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "InfluxDB の「フィールド」は何を表しますか?",
+      "options": [
+        {
+          "option": "タイムスタンプ"
+        },
+        {
+          "option": "ロケーションタグ"
+        },
+        {
+          "option": "デバイスID"
+        },
+        {
+          "option": "測定値",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "高い書き込みスループットが IoT データベースにとって重要なのはなぜですか?",
+      "options": [
+        {
+          "option": "ファイルサイズが大きい"
+        },
+        {
+          "option": "データベースのセキュリティ"
+        },
+        {
+          "option": "多数のセンサーが同時にデータを送信する",
+          "is_answer": true
+        },
+        {
+          "option": "複雑なユーザークエリ"
+        }
+      ]
+    },
+    {
+      "question": "時系列データベースは次のうちどれですか?",
+      "options": [
+        {
+          "option": "MySQL"
+        },
+        {
+          "option": "タイムスケールDB",
+          "is_answer": true
+        },
+        {
+          "option": "オラクル"
+        },
+        {
+          "option": "SQLite"
+        }
+      ]
+    },
+    {
+      "question": "IoT 分析におけるデータ視覚化の主な目標は何ですか?",
+      "options": [
+        {
+          "option": "データの暗号化"
+        },
+        {
+          "option": "生データの保存"
+        },
+        {
+          "option": "ユーザーアクセスの管理"
+        },
+        {
+          "option": "傾向とパターンの解釈",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "時系列データベースの「連続クエリ」とは何ですか?",
+      "options": [
+        {
+          "option": "ワンタイムデータエクスポート"
+        },
+        {
+          "option": "データベースバックアップタスク"
+        },
+        {
+          "option": "バックグラウンドクエリを自動的に実行する",
+          "is_answer": true
+        },
+        {
+          "option": "手動ユーザークエリ"
+        }
+      ]
+    },
+    {
+      "question": "IoT データベースのデータの老化を管理するのに役立つ機能はどれですか?",
+      "options": [
+        {
+          "option": "データのインデックス作成"
+        },
+        {
+          "option": "データのライフサイクル管理",
+          "is_answer": true
+        },
+        {
+          "option": "データの暗号化"
+        },
+        {
+          "option": "データの正規化"
+        }
+      ]
+    },
+    {
+      "question": "熱電発電機 (TEG) が熱を電気に変換するために利用する物理現象はどれですか?",
+      "options": [
+        {
+          "option": "圧電効果"
+        },
+        {
+          "option": "光起電力効果"
+        },
+        {
+          "option": "ペルチェ効果"
+        },
+        {
+          "option": "ゼーベック効果",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "圧電ハーベスタが電力を生成するために使用する主なメカニズムは何ですか?",
+      "options": [
+        {
+          "option": "電磁誘導"
+        },
+        {
+          "option": "光の吸収"
+        },
+        {
+          "option": "機械的応力/振動",
+          "is_answer": true
+        },
+        {
+          "option": "温度勾配"
+        }
+      ]
+    },
+    {
+      "question": "低照度条件下での効率のため、IoT ノードの屋内太陽電池に一般的に使用されている材料はどれですか?",
+      "options": [
+        {
+          "option": "色素増感太陽電池 (DSSC)",
+          "is_answer": true
+        },
+        {
+          "option": "テルル化カドミウム"
+        },
+        {
+          "option": "多結晶シリコン"
+        },
+        {
+          "option": "単結晶シリコン"
+        }
+      ]
+    },
+    {
+      "question": "IoT ノードでエナジーハーベスティングを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "デバイスサイズの縮小"
+        },
+        {
+          "option": "製造コストの削減"
+        },
+        {
+          "option": "データ通信速度の向上"
+        },
+        {
+          "option": "電池交換の手間が省ける",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "余剰エネルギーを貯蔵するために環境発電システムに不可欠なコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "変圧器"
+        },
+        {
+          "option": "抵抗器"
+        },
+        {
+          "option": "スーパーキャパシタまたは充電式バッテリー",
+          "is_answer": true
+        },
+        {
+          "option": "インダクタ"
+        }
+      ]
+    },
+    {
+      "question": "エナジーハーベスティングにおける電源管理集積回路 (PMIC) の役割は何ですか?",
+      "options": [
+        {
+          "option": "信号を送信する"
+        },
+        {
+          "option": "データの保存"
+        },
+        {
+          "option": "エネルギーを生成する"
+        },
+        {
+          "option": "収穫したエネルギーの調整と変換",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IoT ノードの一般的な周囲エネルギー源は次のうちどれですか?",
+      "options": [
+        {
+          "option": "無線周波数 (RF) 波",
+          "is_answer": true
+        },
+        {
+          "option": "核崩壊"
+        },
+        {
+          "option": "化学燃焼"
+        },
+        {
+          "option": "重力"
+        }
+      ]
+    },
+    {
+      "question": "振動エネルギーハーベスティングを使用する際の主な課題は何ですか?",
+      "options": [
+        {
+          "option": "インストールの複雑さ"
+        },
+        {
+          "option": "材料費が高い"
+        },
+        {
+          "option": "出力が低くて一貫性がない",
+          "is_answer": true
+        },
+        {
+          "option": "装置のサイズが大きい"
+        }
+      ]
+    },
+    {
+      "question": "ハーベスタのインピーダンスを負荷に整合させるプロセスを表す用語はどれですか?",
+      "options": [
+        {
+          "option": "電圧スケーリング"
+        },
+        {
+          "option": "電流制限"
+        },
+        {
+          "option": "インピーダンスブリッジング"
+        },
+        {
+          "option": "最大電力点追跡 (MPPT)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "単一の熱電発電素子の標準的な出力電圧範囲はどれくらいですか?",
+      "options": [
+        {
+          "option": "ミリボルト",
+          "is_answer": true
+        },
+        {
+          "option": "キロボルト"
+        },
+        {
+          "option": "メガボルト"
+        },
+        {
+          "option": "ギガボルト"
+        }
+      ]
+    },
+    {
+      "question": "自己電源型 IoT ノードの重要な要件は次のうちどれですか?",
+      "options": [
+        {
+          "option": "大容量メモリストレージ"
+        },
+        {
+          "option": "高速インターネット接続"
+        },
+        {
+          "option": "高い処理速度"
+        },
+        {
+          "option": "超低消費電力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "屋内光エネルギーハーベスティングを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "明るい環境でも安定した可用性を実現",
+          "is_answer": true
+        },
+        {
+          "option": "光は必要ありません"
+        },
+        {
+          "option": "完全な暗闇での作業"
+        },
+        {
+          "option": "高いエネルギー密度"
+        }
+      ]
+    },
+    {
+      "question": "振動ハーベスターの AC 出力を DC に変換するために使用されるデバイスはどれですか?",
+      "options": [
+        {
+          "option": "アンプ"
+        },
+        {
+          "option": "発振器"
+        },
+        {
+          "option": "インバータ"
+        },
+        {
+          "option": "整流器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "環境発電における「コールドスタート」回路の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ノイズをフィルタリングするには"
+        },
+        {
+          "option": "デバイスを冷却するには"
+        },
+        {
+          "option": "ストレージが空のときにシステムを起動するには",
+          "is_answer": true
+        },
+        {
+          "option": "電圧を上げるには"
+        }
+      ]
+    },
+    {
+      "question": "熱電発電機の性能に最も影響を与える環境要因はどれですか?",
+      "options": [
+        {
+          "option": "風速"
+        },
+        {
+          "option": "空気圧"
+        },
+        {
+          "option": "温度差",
+          "is_answer": true
+        },
+        {
+          "option": "湿度"
+        }
+      ]
+    },
+    {
+      "question": "バッテリ駆動の IoT ノードと比較した自己駆動型 IoT ノードの一般的な寿命はどれくらいですか?",
+      "options": [
+        {
+          "option": "大幅に長くなった",
+          "is_answer": true
+        },
+        {
+          "option": "まったく同じです"
+        },
+        {
+          "option": "ソフトウェアのみに依存する"
+        },
+        {
+          "option": "大幅に短縮"
+        }
+      ]
+    },
+    {
+      "question": "振動エネルギーハーベスティングの一般的な用途は次のうちどれですか?",
+      "options": [
+        {
+          "option": "街路灯の点灯"
+        },
+        {
+          "option": "電気自動車への電力供給"
+        },
+        {
+          "option": "橋梁の構造健全性モニタリング",
+          "is_answer": true
+        },
+        {
+          "option": "携帯電話の充電"
+        }
+      ]
+    },
+    {
+      "question": "環境発電回路におけるバッファの機能は何ですか?",
+      "options": [
+        {
+          "option": "データを永久に保存するには"
+        },
+        {
+          "option": "電力供給をスムーズにするには",
+          "is_answer": true
+        },
+        {
+          "option": "過熱を防ぐために"
+        },
+        {
+          "option": "周波数を上げるには"
+        }
+      ]
+    },
+    {
+      "question": "圧電エネルギーハーベスティングにとって重要な材料特性はどれですか?",
+      "options": [
+        {
+          "option": "透磁率"
+        },
+        {
+          "option": "圧電係数",
+          "is_answer": true
+        },
+        {
+          "option": "電気抵抗"
+        },
+        {
+          "option": "熱伝導率"
+        }
+      ]
+    },
+    {
+      "question": "大規模な産業用IoT向けのエナジーハーベスティングをスケールアップする際の主な課題は何ですか?",
+      "options": [
+        {
+          "option": "標準化の欠如"
+        },
+        {
+          "option": "高いメンテナンス要件"
+        },
+        {
+          "option": "Wi-Fiとの非互換性"
+        },
+        {
+          "option": "低い電力密度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ボディ エリア ネットワーク (BAN) の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "ウェアラブルデバイスを人体上または人体の周囲に接続するには",
+          "is_answer": true
+        },
+        {
+          "option": "大都市全体でデバイスを接続するには"
+        },
+        {
+          "option": "グローバル衛星インターネットを提供するため"
+        },
+        {
+          "option": "工場内で産業用ロボットを連携させるには"
+        }
+      ]
+    },
+    {
+      "question": "ウェアラブル PAN の短距離通信に最も一般的に使用されているテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "Bluetooth 低エネルギー (BLE)",
+          "is_answer": true
+        },
+        {
+          "option": "衛星アップリンク"
+        },
+        {
+          "option": "光ファイバー"
+        },
+        {
+          "option": "高周波電波"
+        }
+      ]
+    },
+    {
+      "question": "スマート ファブリック センサーは主に何を監視するように設計されていますか?",
+      "options": [
+        {
+          "option": "インターネットの閲覧履歴"
+        },
+        {
+          "option": "心拍数や動きなどの生理学的データ",
+          "is_answer": true
+        },
+        {
+          "option": "スマートフォンのバッテリー残量"
+        },
+        {
+          "option": "室温"
+        }
+      ]
+    },
+    {
+      "question": "ウェアラブルのパーソナル エリア ネットワークの中央ハブとして通常使用されるデバイスはどれですか?",
+      "options": [
+        {
+          "option": "スマートフォン",
+          "is_answer": true
+        },
+        {
+          "option": "クラウドサーバー"
+        },
+        {
+          "option": "デスクトップコンピュータ"
+        },
+        {
+          "option": "テレビ"
+        }
+      ]
+    },
+    {
+      "question": "生体認証フィードバックリングの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "ホログラフィック画像を投影する機能"
+        },
+        {
+          "option": "目立たないフォームファクターで継続的な健康状態を追跡",
+          "is_answer": true
+        },
+        {
+          "option": "高速インターネットアクセスの提供"
+        },
+        {
+          "option": "スマートフォンの必要性を完全に置き換える"
+        }
+      ]
+    },
+    {
+      "question": "ウェアラブル テクノロジーの文脈における「同期」とは何を指しますか?",
+      "options": [
+        {
+          "option": "デバイスのバッテリーを充電する"
+        },
+        {
+          "option": "ウェアラブルとスマートフォン間のデータの自動転送",
+          "is_answer": true
+        },
+        {
+          "option": "公衆Wi-Fiネットワークに接続する"
+        },
+        {
+          "option": "デバイスのファームウェアをアップデートする"
+        }
+      ]
+    },
+    {
+      "question": "ボディ エリア ネットワークにとって共通の課題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "バッテリー寿命と消費電力",
+          "is_answer": true
+        },
+        {
+          "option": "Bluetoothとの非互換性"
+        },
+        {
+          "option": "インターネットが利用できない"
+        },
+        {
+          "option": "デバイスの重量"
+        }
+      ]
+    },
+    {
+      "question": "スマート衣類における導電性糸の役割は何ですか?",
+      "options": [
+        {
+          "option": "さらなる暖かさを提供するために"
+        },
+        {
+          "option": "衣服を防水にするために"
+        },
+        {
+          "option": "美的デザインを向上させるために"
+        },
+        {
+          "option": "センサーからプロセッサーに電気信号を送信するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ウェアラブル リングで一般的に追跡される生体認証はどれですか?",
+      "options": [
+        {
+          "option": "汗による血糖値"
+        },
+        {
+          "option": "肺活量"
+        },
+        {
+          "option": "心拍数の変動",
+          "is_answer": true
+        },
+        {
+          "option": "体格指数"
+        }
+      ]
+    },
+    {
+      "question": "短距離無線データ交換に使用される主な通信規格は何ですか?",
+      "options": [
+        {
+          "option": "衛星"
+        },
+        {
+          "option": "ブルートゥース",
+          "is_answer": true
+        },
+        {
+          "option": "5Gセルラー"
+        },
+        {
+          "option": "AMラジオ"
+        }
+      ]
+    },
+    {
+      "question": "スマート ファブリックは通常どのようにセンサーを統合しますか?",
+      "options": [
+        {
+          "option": "重量のある金属クリップで取り付けられています"
+        },
+        {
+          "option": "繊維に直接織り込まれている",
+          "is_answer": true
+        },
+        {
+          "option": "表面にテープで貼り付けてあります"
+        },
+        {
+          "option": "かさばるプラスチックの箱に埋め込まれています"
+        }
+      ]
+    },
+    {
+      "question": "医療における BAN の一般的な適用は次のうちどれですか?",
+      "options": [
+        {
+          "option": "遠隔患者モニタリング",
+          "is_answer": true
+        },
+        {
+          "option": "自動手術"
+        },
+        {
+          "option": "医療記録の印刷"
+        },
+        {
+          "option": "病院ビルのセキュリティ"
+        }
+      ]
+    },
+    {
+      "question": "ウェアラブルで BLE (Bluetooth Low Energy) を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "長距離接続"
+        },
+        {
+          "option": "バッテリーなしでも動作可能"
+        },
+        {
+          "option": "最小限の消費電力",
+          "is_answer": true
+        },
+        {
+          "option": "非常に高いデータ転送速度"
+        }
+      ]
+    },
+    {
+      "question": "「パーソナル エリア ネットワーク」(PAN) は通常何をカバーしますか?",
+      "options": [
+        {
+          "option": "街全体"
+        },
+        {
+          "option": "国"
+        },
+        {
+          "option": "オフィスビル全体"
+        },
+        {
+          "option": "人のすぐ手の届く範囲",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ウェアラブル デバイスがセンサー データをローカルで処理するために不可欠なコンポーネントはどれですか?",
+      "options": [
+        {
+          "option": "高圧変圧器"
+        },
+        {
+          "option": "外部アンテナ"
+        },
+        {
+          "option": "マイクロコントローラー",
+          "is_answer": true
+        },
+        {
+          "option": "大型冷却ファン"
+        }
+      ]
+    },
+    {
+      "question": "生体フィードバック リングの加速度計の主な機能は何ですか?",
+      "options": [
+        {
+          "option": "環境光を検出するには"
+        },
+        {
+          "option": "身体活動と動きを追跡するため",
+          "is_answer": true
+        },
+        {
+          "option": "血圧を測定するには"
+        },
+        {
+          "option": "音楽ファイルを保存するには"
+        }
+      ]
+    },
+    {
+      "question": "ウェアラブル PAN によくあるセキュリティ上の懸念事項は次のうちどれですか?",
+      "options": [
+        {
+          "option": "送信中のデータ傍受",
+          "is_answer": true
+        },
+        {
+          "option": "バッテリーの充電時間"
+        },
+        {
+          "option": "デバイスの物理的重量"
+        },
+        {
+          "option": "画面の明るさ"
+        }
+      ]
+    },
+    {
+      "question": "ウェアラブルエコシステムにおけるスマートフォンアプリの目的は何ですか?",
+      "options": [
+        {
+          "option": "ウェアラブルによって収集されたデータを視覚化および分析するため",
+          "is_answer": true
+        },
+        {
+          "option": "ウェアラブルのセンサーを交換するには"
+        },
+        {
+          "option": "ウェアラブルの電源として機能する"
+        },
+        {
+          "option": "ウェアラブルに物理的保護を提供するため"
+        }
+      ]
+    },
+    {
+      "question": "スマートファブリックを快適にするために一般的に使用される素材はどれですか?",
+      "options": [
+        {
+          "option": "厚いガラス板"
+        },
+        {
+          "option": "硬質鋼板"
+        },
+        {
+          "option": "厚手の鉛ライニング"
+        },
+        {
+          "option": "柔軟で通気性のあるポリマー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "センサーを衣服に直接組み込む主な利点は何ですか?",
+      "options": [
+        {
+          "option": "衣服の重量が増加した"
+        },
+        {
+          "option": "毎日の校正の要件"
+        },
+        {
+          "option": "生産コストの上昇"
+        },
+        {
+          "option": "継続的で非侵入的なモニタリング",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "自律型マシン経済におけるブロックチェーンの主な役割は何ですか?",
+      "options": [
+        {
+          "option": "デバイス間の安全かつ自動化された少額決済の促進",
+          "is_answer": true
+        },
+        {
+          "option": "インターネット接続の必要性を置き換える"
+        },
+        {
+          "option": "デジタル倉庫に物理的な商品を保管する"
+        },
+        {
+          "option": "配送用ドローンの耐荷重を増やす"
+        }
+      ]
+    },
+    {
+      "question": "配送効率を最適化するためにドローンが飛行経路を調整することを表す概念はどれですか?",
+      "options": [
+        {
+          "option": "手動パイロットナビゲーション"
+        },
+        {
+          "option": "群れのインテリジェンス",
+          "is_answer": true
+        },
+        {
+          "option": "静的ルーティングプロトコル"
+        },
+        {
+          "option": "集中的なヒューマンコントロール"
+        }
+      ]
+    },
+    {
+      "question": "マシンツーマシン経済では、何が支払いトランザクションをトリガーするのでしょうか?",
+      "options": [
+        {
+          "option": "タスク完了時にスマートコントラクトが実行される",
+          "is_answer": true
+        },
+        {
+          "option": "毎月の銀行取引明細書"
+        },
+        {
+          "option": "物理的な現金交換"
+        },
+        {
+          "option": "すべてのトランザクションに対する人間の承認"
+        }
+      ]
+    },
+    {
+      "question": "IoT 物流に分散型台帳を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "中央サーバーへの依存度の増加"
+        },
+        {
+          "option": "トランザクション処理速度が遅い"
+        },
+        {
+          "option": "不変かつ透過的な監査証跡",
+          "is_answer": true
+        },
+        {
+          "option": "データ改ざんに対する高い脆弱性"
+        }
+      ]
+    },
+    {
+      "question": "自律型ドローンの群れは人間の介入なしにどのようにして衝突を回避するのでしょうか?",
+      "options": [
+        {
+          "option": "リアルタイムのセンサーデータ共有と分散アルゴリズム",
+          "is_answer": true
+        },
+        {
+          "option": "交通規制の信号待ち"
+        },
+        {
+          "option": "衛星ベースの人間のオペレーターに依存する"
+        },
+        {
+          "option": "事前にプログラムされた固定飛行経路のみ"
+        }
+      ]
+    },
+    {
+      "question": "IoT における「スマート コントラクト」とは何ですか?",
+      "options": [
+        {
+          "option": "人間の管理者が署名した法的文書"
+        },
+        {
+          "option": "IoTデバイスのソフトウェアアップデート"
+        },
+        {
+          "option": "条件が満たされたときにアクションをトリガーする自己実行コード",
+          "is_answer": true
+        },
+        {
+          "option": "安全な保管庫に保管される物理的な契約"
+        }
+      ]
+    },
+    {
+      "question": "IoT デバイスが互いの ID を安全に検証できるようにするテクノロジーはどれですか?",
+      "options": [
+        {
+          "option": "デジタル ID と暗号鍵",
+          "is_answer": true
+        },
+        {
+          "option": "共有パスワード"
+        },
+        {
+          "option": "パブリックIPアドレス"
+        },
+        {
+          "option": "物理的なIDカード"
+        }
+      ]
+    },
+    {
+      "question": "自律型マシンエコノミーの主な目標は何ですか?",
+      "options": [
+        {
+          "option": "接続するデバイスの数を減らす"
+        },
+        {
+          "option": "エネルギー消費の最大化"
+        },
+        {
+          "option": "人的労働要件の増加"
+        },
+        {
+          "option": "リソース割り当ての効率性と自律性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "集団物流における「緊急行動」とは何を指しますか?",
+      "options": [
+        {
+          "option": "ドローンの経路を修正するための人間の介入"
+        },
+        {
+          "option": "ドローンの物理的な故障"
+        },
+        {
+          "option": "単純な個別ルールから生じる複雑なパターン",
+          "is_answer": true
+        },
+        {
+          "option": "中央サーバーが原因のシステム障害"
+        }
+      ]
+    },
+    {
+      "question": "ブロックチェーンがマシン間の支払いに適していると考えられるのはなぜですか?",
+      "options": [
+        {
+          "option": "あらゆる取引に中央銀行が必要"
+        },
+        {
+          "option": "人間が操作するデバイスのみと互換性があります"
+        },
+        {
+          "option": "トラストレスなピアツーピアトランザクションを可能にします",
+          "is_answer": true
+        },
+        {
+          "option": "取引手数料が大幅に増加する"
+        }
+      ]
+    },
+    {
+      "question": "自律物流における「デジタルツイン」とは何ですか?",
+      "options": [
+        {
+          "option": "重複した支払い記録"
+        },
+        {
+          "option": "二次通信チャネル"
+        },
+        {
+          "option": "シミュレーション用の物理システムの仮想レプリカ",
+          "is_answer": true
+        },
+        {
+          "option": "保管されている予備のドローン"
+        }
+      ]
+    },
+    {
+      "question": "ドローンの群れのスケーラビリティにとって重要な要素はどれですか?",
+      "options": [
+        {
+          "option": "すべてのドローンに対する人間の集中監視"
+        },
+        {
+          "option": "各ユニットのバッテリーを手動で交換する"
+        },
+        {
+          "option": "分散型調整プロトコル",
+          "is_answer": true
+        },
+        {
+          "option": "高遅延通信ネットワーク"
+        }
+      ]
+    },
+    {
+      "question": "IoT は自律型マシンの経済においてどのような役割を果たしますか?",
+      "options": [
+        {
+          "option": "電気の必要性を置き換える"
+        },
+        {
+          "option": "意思決定のためのリアルタイムデータの提供",
+          "is_answer": true
+        },
+        {
+          "option": "ソフトウェアの必要性を排除"
+        },
+        {
+          "option": "ブロックチェーンの使用を阻止する"
+        }
+      ]
+    },
+    {
+      "question": "分散型の群れインテリジェンスの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "単一障害点への依存"
+        },
+        {
+          "option": "ユーザーにとっての複雑さの増加"
+        },
+        {
+          "option": "堅牢性と耐障害性",
+          "is_answer": true
+        },
+        {
+          "option": "応答時間が遅い"
+        }
+      ]
+    },
+    {
+      "question": "自律経済の機械は通貨をどのように処理するのでしょうか?",
+      "options": [
+        {
+          "option": "物々交換システムのみに依存する"
+        },
+        {
+          "option": "デジタルトークンまたは暗号通貨の使用",
+          "is_answer": true
+        },
+        {
+          "option": "紙の小切手を使用する"
+        },
+        {
+          "option": "現物の金の延べ棒を交換する"
+        }
+      ]
+    },
+    {
+      "question": "ブロックチェーンベースのIoTにおける「コンセンサスメカニズム」とは何ですか?",
+      "options": [
+        {
+          "option": "バッテリー寿命を延ばすためのプロトコル"
+        },
+        {
+          "option": "マシンの決定を手動で上書きする方法"
+        },
+        {
+          "option": "デバイスが台帳の状態に同意するための方法",
+          "is_answer": true
+        },
+        {
+          "option": "ハードウェア冷却システム"
+        }
+      ]
+    },
+    {
+      "question": "自律型ドローン配送にとって課題となるのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "重力の欠如"
+        },
+        {
+          "option": "規制および空域管理",
+          "is_answer": true
+        },
+        {
+          "option": "人間のパイロットが多すぎる"
+        },
+        {
+          "option": "インターネット速度が高すぎる"
+        }
+      ]
+    },
+    {
+      "question": "IoT の文脈における「M2M」は何を表しますか?",
+      "options": [
+        {
+          "option": "マシンツーマシン",
+          "is_answer": true
+        },
+        {
+          "option": "マンツーマシン"
+        },
+        {
+          "option": "モバイルからモバイル"
+        },
+        {
+          "option": "メインフレームからメインフレームへ"
+        }
+      ]
+    },
+    {
+      "question": "サプライチェーンにおける自律型物流の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "追跡における人的エラーの増加"
+        },
+        {
+          "option": "手作業による事務処理への依存度が高い"
+        },
+        {
+          "option": "運用コストの削減と速度の向上",
+          "is_answer": true
+        },
+        {
+          "option": "納期が遅い"
+        }
+      ]
+    },
+    {
+      "question": "ブロックチェーンは自律型マシン経済のセキュリティをどのように確保するのでしょうか?",
+      "options": [
+        {
+          "option": "デバイスがインターネットに接続できないようにすることで"
+        },
+        {
+          "option": "改ざん防止された分散型トランザクション記録を提供することにより",
+          "is_answer": true
+        },
+        {
+          "option": "すべてのアクションに対して人間のパスワードを要求することにより、"
+        },
+        {
+          "option": "すべてのデータを単一の中央サーバーに保存することにより、"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "単一リンクリストのノードの主コンポーネントは何ですか?",
+      "options": [
+        {
+          "option": "データとインデックス値"
+        },
+        {
+          "option": "データと前のノードへのポインタ"
+        },
+        {
+          "option": "データとサイズ変数"
+        },
+        {
+          "option": "データと次のノードへのポインタ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "単一リンクリストの先頭にノードを挿入する場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "単一リンクリストの終わりを示すために使用されるポインタはどれですか?",
+      "options": [
+        {
+          "option": "ボイド"
+        },
+        {
+          "option": "終了"
+        },
+        {
+          "option": "ゼロ"
+        },
+        {
+          "option": "NULL",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "単一リンクリスト内の特定の値を持つノードを削除するための時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "単一リンクされたリストを反復的に反転する場合の空間の複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "フロイドのサイクル発見アルゴリズムは何個のポインターを使用しますか?",
+      "options": [
+        {
+          "option": "1 つ"
+        },
+        {
+          "option": "4"
+        },
+        {
+          "option": "3"
+        },
+        {
+          "option": "2",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "フロイド周期検出では、速いポインタは遅いポインタに対してどのくらいの速度で動きますか?",
+      "options": [
+        {
+          "option": "半分の速さ"
+        },
+        {
+          "option": "同じ速度"
+        },
+        {
+          "option": "2倍の速さ",
+          "is_answer": true
+        },
+        {
+          "option": "3倍の速さ"
+        }
+      ]
+    },
+    {
+      "question": "フロイドのアルゴリズムで高速ポインタが NULL に達するとどうなりますか?",
+      "options": [
+        {
+          "option": "サイクルが検出されました"
+        },
+        {
+          "option": "メモリリーク"
+        },
+        {
+          "option": "サイクルが存在しない",
+          "is_answer": true
+        },
+        {
+          "option": "無限ループ"
+        }
+      ]
+    },
+    {
+      "question": "単一リンクリストの走査にはどのような操作が必要ですか?",
+      "options": [
+        {
+          "option": "各ノードを順番に訪問する",
+          "is_answer": true
+        },
+        {
+          "option": "ランダムアクセス"
+        },
+        {
+          "option": "インデックスによるノードへのアクセス"
+        },
+        {
+          "option": "リストの並べ替え"
+        }
+      ]
+    },
+    {
+      "question": "単一リンクリストはどのデータ構造ですか?",
+      "options": [
+        {
+          "option": "階層的"
+        },
+        {
+          "option": "グラフ"
+        },
+        {
+          "option": "リニア",
+          "is_answer": true
+        },
+        {
+          "option": "非線形"
+        }
+      ]
+    },
+    {
+      "question": "配列に対するリンク リストの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "メモリが少ない"
+        },
+        {
+          "option": "より高速なアクセス"
+        },
+        {
+          "option": "キャッシュの局所性"
+        },
+        {
+          "option": "ダイナミックサイズ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "単一リンクリストの最初のノードを削除するには、ヘッドポインタを何に更新する必要がありますか?",
+      "options": [
+        {
+          "option": "頭"
+        },
+        {
+          "option": "NULL"
+        },
+        {
+          "option": "先頭->前へ"
+        },
+        {
+          "option": "先頭→次へ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "単一リンクリストの中間要素を見つけるための時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "単一リンクリストについて正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "サイズは固定です"
+        },
+        {
+          "option": "ランダムアクセスをサポート"
+        },
+        {
+          "option": "ノードは連続したメモリに保存されます"
+        },
+        {
+          "option": "ノードは不連続なメモリに保存されます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "1 つのノードを含むリストを逆にすると、結果はどうなりますか?",
+      "options": [
+        {
+          "option": "同じリスト",
+          "is_answer": true
+        },
+        {
+          "option": "空のリスト"
+        },
+        {
+          "option": "エラー"
+        },
+        {
+          "option": "NULL"
+        }
+      ]
+    },
+    {
+      "question": "単一リンクリストでは、最初のノードへのポインタは何と呼ばれますか?",
+      "options": [
+        {
+          "option": "ルート"
+        },
+        {
+          "option": "頭",
+          "is_answer": true
+        },
+        {
+          "option": "スタート"
+        },
+        {
+          "option": "尻尾"
+        }
+      ]
+    },
+    {
+      "question": "単一リンクリスト内の要素を検索する場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "特定のノードの後にノードを挿入する場合、どのポインタの更新が必要ですか?",
+      "options": [
+        {
+          "option": "現在->次 = 新しいノード; new_node->next = 現在;"
+        },
+        {
+          "option": "現在->次 = NULL;"
+        },
+        {
+          "option": "新しいノード->次 = 現在の->次;現在->次 = 新しいノード;",
+          "is_answer": true
+        },
+        {
+          "option": "new_node->next = 頭;ヘッド = 新しいノード;"
+        }
+      ]
+    },
+    {
+      "question": "n 個のノードを持つ単一リンクリストの空間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ノード内の「次」ポインタの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "次のノードのアドレスを保存するには",
+          "is_answer": true
+        },
+        {
+          "option": "データ値を保存するには"
+        },
+        {
+          "option": "インデックスを保存するには"
+        },
+        {
+          "option": "先頭アドレスを格納するには"
+        }
+      ]
+    },
+    {
+      "question": "関数の漸近上限を提供する漸近表記はどれですか?",
+      "options": [
+        {
+          "option": "ビッグオー",
+          "is_answer": true
+        },
+        {
+          "option": "ビッグシータ"
+        },
+        {
+          "option": "リトルオー"
+        },
+        {
+          "option": "ビッグオメガ"
+        }
+      ]
+    },
+    {
+      "question": "インデックスによって配列内の要素にアクセスする場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "関数の上限と下限の両方を表す表記法はどれですか?",
+      "options": [
+        {
+          "option": "ビッグオー"
+        },
+        {
+          "option": "リトルオメガ"
+        },
+        {
+          "option": "ビッグオメガ"
+        },
+        {
+          "option": "ビッグシータ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "二分探索の最悪の場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(log n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "バブル ソートの最良のシナリオを説明しているものは次のうちどれですか?",
+      "options": [
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "○(1)"
+        }
+      ]
+    },
+    {
+      "question": "自分自身を n 回呼び出す再帰関数の空間計算量はいくらですか?",
+      "options": [
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "関数の漸近下限を提供する表記法はどれですか?",
+      "options": [
+        {
+          "option": "リトルオー"
+        },
+        {
+          "option": "ビッグシータ"
+        },
+        {
+          "option": "ビッグオー"
+        },
+        {
+          "option": "ビッグオメガ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サイズ n と m の 2 つのソートされた配列をマージする場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n*m)"
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n+m)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log(n+m))"
+        }
+      ]
+    },
+    {
+      "question": "最も成長率が高いのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(2^n)"
+        },
+        {
+          "option": "お(ん!)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "QuickSort の平均的なケース時間の複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n log n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "Big-O の表記法として正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "正確な境界を記述します"
+        },
+        {
+          "option": "最悪の場合の上限を説明します",
+          "is_answer": true
+        },
+        {
+          "option": "下限を説明します"
+        },
+        {
+          "option": "最良のケースを説明します"
+        }
+      ]
+    },
+    {
+      "question": "リンクされたリストの先頭に要素を挿入する場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "どの複雑さのクラスが「線形」とみなされますか?",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "追加のメモリを使用しないアルゴリズムの空間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "最も効率的な時間計算量は次のうちどれですか?",
+      "options": [
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "挿入ソートの最悪の場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n^2)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "最良のシナリオを説明するためにどの表記が使用されますか?",
+      "options": [
+        {
+          "option": "ビッグオー"
+        },
+        {
+          "option": "ビッグオメガ",
+          "is_answer": true
+        },
+        {
+          "option": "ビッグシータ"
+        },
+        {
+          "option": "リトルオー"
+        }
+      ]
+    },
+    {
+      "question": "ネストされたループをそれぞれ n 回実行する場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n^2)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "○(1)"
+        }
+      ]
+    },
+    {
+      "question": "対数時間計算量は次のうちどれですか?",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(log n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(2^n)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "ハッシュ テーブル内の値にアクセスする時間の計算量はどれくらいですか (平均的な場合)?",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "単一リンクリストに対する二重リンクリストの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "ポインタは必要ありません"
+        },
+        {
+          "option": "メモリ使用量の削減"
+        },
+        {
+          "option": "双方向トラバーサル",
+          "is_answer": true
+        },
+        {
+          "option": "ヘッドへの挿入が高速化"
+        }
+      ]
+    },
+    {
+      "question": "循環リンクリストでは、最後のノードの「次」ポインタは何を指していますか?",
+      "options": [
+        {
+          "option": "前のノード"
+        },
+        {
+          "option": "NULL"
+        },
+        {
+          "option": "最初のノード",
+          "is_answer": true
+        },
+        {
+          "option": "ランダムなメモリアドレス"
+        }
+      ]
+    },
+    {
+      "question": "単一リンクリストと比較して、二重リンクリストでより効率的な演算はどれですか?",
+      "options": [
+        {
+          "option": "リストを逆にする"
+        },
+        {
+          "option": "n番目の要素へのアクセス"
+        },
+        {
+          "option": "リストの長さを調べる"
+        },
+        {
+          "option": "ポインタを指定したノードの削除",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "単一リンクリストと比較した二重リンクリストのメモリオーバーヘッドはどれくらいですか?",
+      "options": [
+        {
+          "option": "記憶の半分"
+        },
+        {
+          "option": "ノードごとに 1 つの追加ポインター",
+          "is_answer": true
+        },
+        {
+          "option": "ノードごとに 2 つの追加ポインター"
+        },
+        {
+          "option": "余分なメモリはありません"
+        }
+      ]
+    },
+    {
+      "question": "ブラウザの「戻る」履歴と「進む」履歴を実装するのに最適なデータ構造はどれですか?",
+      "options": [
+        {
+          "option": "単一リンクリスト"
+        },
+        {
+          "option": "二重リンクリスト",
+          "is_answer": true
+        },
+        {
+          "option": "配列"
+        },
+        {
+          "option": "循環リンクリスト"
+        }
+      ]
+    },
+    {
+      "question": "循環リンク リスト内のノードへのポインターがある場合、そのノードを削除するための時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "循環リンク リストでは、リストが空かどうかをどのように検出できますか?",
+      "options": [
+        {
+          "option": "リストのサイズは 1"
+        },
+        {
+          "option": "頭が自分自身を指す"
+        },
+        {
+          "option": "末尾が NULL を指している"
+        },
+        {
+          "option": "ヘッドポインタがNULLです",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "循環リンク リストの一般的な用途は次のうちどれですか?",
+      "options": [
+        {
+          "option": "スタックの実装"
+        },
+        {
+          "option": "二分探索木"
+        },
+        {
+          "option": "CPUスケジューリング(ラウンドロビン)",
+          "is_answer": true
+        },
+        {
+          "option": "ハッシュテーブル"
+        }
+      ]
+    },
+    {
+      "question": "終了条件なしで循環リンク リストを走査しようとするとどうなるでしょうか?",
+      "options": [
+        {
+          "option": "自動的に止まります"
+        },
+        {
+          "option": "無限ループ",
+          "is_answer": true
+        },
+        {
+          "option": "セグメンテーション違反"
+        },
+        {
+          "option": "プログラムがすぐにクラッシュする"
+        }
+      ]
+    },
+    {
+      "question": "二重リンクリストの各ノードにポインタはいくつ必要ですか?",
+      "options": [
+        {
+          "option": "1 つ"
+        },
+        {
+          "option": "3"
+        },
+        {
+          "option": "ゼロ"
+        },
+        {
+          "option": "2",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "二重リンクリストの主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "実装が複雑"
+        },
+        {
+          "option": "より遅いトラバース"
+        },
+        {
+          "option": "後方への移動はできません"
+        },
+        {
+          "option": "メモリ消費量の増加",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "循環リンク リストは二重リンク リストを使用して実装できますか?",
+      "options": [
+        {
+          "option": "いいえ"
+        },
+        {
+          "option": "C++ のみ"
+        },
+        {
+          "option": "サイズが決まっている場合のみ"
+        },
+        {
+          "option": "はい",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "二重リンクリストノード内のどのポインタが前のノードを指しているでしょうか?",
+      "options": [
+        {
+          "option": "前のポインタ",
+          "is_answer": true
+        },
+        {
+          "option": "テールポインタ"
+        },
+        {
+          "option": "ヘッドポインタ"
+        },
+        {
+          "option": "次のポインタ"
+        }
+      ]
+    },
+    {
+      "question": "末尾ポインタを使用して循環リンク リストの先頭にノードを挿入する場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "単一リンク リストよりも循環リンク リストを使用する利点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "デバッグが簡単になります"
+        },
+        {
+          "option": "任意のノードを開始点にできます",
+          "is_answer": true
+        },
+        {
+          "option": "検索したほうが早い"
+        },
+        {
+          "option": "メモリ使用量が少なくなります"
+        }
+      ]
+    },
+    {
+      "question": "二重リンクリストでは、ヘッドノードの「prev」ポインタは何ですか?",
+      "options": [
+        {
+          "option": "NULL",
+          "is_answer": true
+        },
+        {
+          "option": "頭そのもの"
+        },
+        {
+          "option": "最後のノード"
+        },
+        {
+          "option": "2 番目のノード"
+        }
+      ]
+    },
+    {
+      "question": "単一リンクリストではサポートされていないが、二重リンクリストではサポートされている操作はどれですか?",
+      "options": [
+        {
+          "option": "逆走査",
+          "is_answer": true
+        },
+        {
+          "option": "順方向トラバーサル"
+        },
+        {
+          "option": "最後に挿入"
+        },
+        {
+          "option": "先頭の削除"
+        }
+      ]
+    },
+    {
+      "question": "循環リンク リストでテール ポインターを使用する主な理由は何ですか?",
+      "options": [
+        {
+          "option": "メモリを節約するには"
+        },
+        {
+          "option": "無限ループを避けるには"
+        },
+        {
+          "option": "削除を簡単にするには"
+        },
+        {
+          "option": "頭と尾の両方に常時アクセス可能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "繰り返し再生される音楽プレイリストにはどのデータ構造が最適ですか?",
+      "options": [
+        {
+          "option": "二重リンクリスト"
+        },
+        {
+          "option": "スタック"
+        },
+        {
+          "option": "単一リンクリスト"
+        },
+        {
+          "option": "循環リンクリスト",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "n 個のノードを持つ二重リンクリストの空間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "○(1)"
+        }
+      ]
+    },
+    {
+      "question": "インデックスによって 1D 配列内の要素にアクセスする場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "行優先の順序では、2D 配列はどのようにメモリに格納されるのでしょうか?",
+      "options": [
+        {
+          "option": "ランダムに"
+        },
+        {
+          "option": "対角線対対角線"
+        },
+        {
+          "option": "行ごとに",
+          "is_answer": true
+        },
+        {
+          "option": "列ごとに"
+        }
+      ]
+    },
+    {
+      "question": "動的配列 (ArrayList など) がその容量に達するとどうなりますか?",
+      "options": [
+        {
+          "option": "エラーがスローされます"
+        },
+        {
+          "option": "自動的にリンクリストに変換されます"
+        },
+        {
+          "option": "サイズが変更され、通常は容量が 2 倍になります",
+          "is_answer": true
+        },
+        {
+          "option": "新しい要素の受け入れを停止します"
+        }
+      ]
+    },
+    {
+      "question": "配列を k 位置ずつ回転する最も効率的な方法は次のうちどれですか?",
+      "options": [
+        {
+          "option": "反転アルゴリズム",
+          "is_answer": true
+        },
+        {
+          "option": "一時配列の使用"
+        },
+        {
+          "option": "ハッシュマップの使用"
+        },
+        {
+          "option": "要素を 1 つずつ移動する"
+        }
+      ]
+    },
+    {
+      "question": "部分配列の最大和を求めるための Kadane のアルゴリズムの時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "メモリ内では、2D 配列は通常次のように表現されます。",
+      "options": [
+        {
+          "option": "ツリー構造"
+        },
+        {
+          "option": "リンクされたリストのコレクション"
+        },
+        {
+          "option": "連続したメモリブロック",
+          "is_answer": true
+        },
+        {
+          "option": "ランダムな場所へのポインターのセット"
+        }
+      ]
+    },
+    {
+      "question": "静的配列に対する動的配列の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "アクセス時間の短縮"
+        },
+        {
+          "option": "メモリ使用量の削減"
+        },
+        {
+          "option": "動的なサイズ変更",
+          "is_answer": true
+        },
+        {
+          "option": "キャッシュの局所性の向上"
+        }
+      ]
+    },
+    {
+      "question": "最悪の場合、動的配列で O(n) 時間かかる演算はどれですか?",
+      "options": [
+        {
+          "option": "サイズの取得"
+        },
+        {
+          "option": "要素へのアクセス"
+        },
+        {
+          "option": "要素の更新"
+        },
+        {
+          "option": "冒頭に挿入",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サイズ n の配列のすべての部分配列を見つけるには、いくつの部分配列が存在しますか?",
+      "options": [
+        {
+          "option": "n(n+1)/2",
+          "is_answer": true
+        },
+        {
+          "option": "2^n"
+        },
+        {
+          "option": "n"
+        },
+        {
+          "option": "n^2"
+        }
+      ]
+    },
+    {
+      "question": "サイズ M x N の 2D 配列の空間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(M+N)"
+        },
+        {
+          "option": "O(M*N)",
+          "is_answer": true
+        },
+        {
+          "option": "お(お)"
+        },
+        {
+          "option": "O(N)"
+        }
+      ]
+    },
+    {
+      "question": "動的配列を内部的に実装するにはどのデータ構造が使用されますか?",
+      "options": [
+        {
+          "option": "スタック"
+        },
+        {
+          "option": "リンクされたリスト"
+        },
+        {
+          "option": "キュー"
+        },
+        {
+          "option": "静的配列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "C++ における 2D 配列のメモリ レイアウトは何ですか?",
+      "options": [
+        {
+          "option": "列優先"
+        },
+        {
+          "option": "常にダイナミック"
+        },
+        {
+          "option": "行優先",
+          "is_answer": true
+        },
+        {
+          "option": "コンパイラに依存する"
+        }
+      ]
+    },
+    {
+      "question": "スライディング ウィンドウ手法を使用して解決される一般的な問題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "中央値を求める"
+        },
+        {
+          "option": "行列乗算"
+        },
+        {
+          "option": "サイズ k の最大合計部分配列",
+          "is_answer": true
+        },
+        {
+          "option": "配列のソート"
+        }
+      ]
+    },
+    {
+      "question": "動的配列に要素を追加する場合の償却時間計算量はどのくらいですか?",
+      "options": [
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "配列が回転された場合、不変のままになるプロパティはどれですか?",
+      "options": [
+        {
+          "option": "最初の要素のメモリアドレス"
+        },
+        {
+          "option": "要素の相対的な順序",
+          "is_answer": true
+        },
+        {
+          "option": "要素の合計"
+        },
+        {
+          "option": "最小要素のインデックス"
+        }
+      ]
+    },
+    {
+      "question": "静的配列を使用する主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "メモリのオーバーヘッドが高い"
+        },
+        {
+          "option": "実装の複雑さ"
+        },
+        {
+          "option": "アクセスが遅い"
+        },
+        {
+          "option": "固定サイズ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "最大の合計を持つ部分配列を見つけるためにどのアルゴリズムが使用されますか?",
+      "options": [
+        {
+          "option": "ダイクストラのアルゴリズム"
+        },
+        {
+          "option": "クイックソート"
+        },
+        {
+          "option": "二分探索"
+        },
+        {
+          "option": "カダネのアルゴリズム",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "2D 配列では、A[i][j] にアクセスするには何回の乗算が必要ですか?",
+      "options": [
+        {
+          "option": "二"
+        },
+        {
+          "option": "ゼロ"
+        },
+        {
+          "option": "三つ"
+        },
+        {
+          "option": "1つ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ソートされていない配列内の要素を検索する場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "の上）",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "配列の特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "サイズは常に動的です"
+        },
+        {
+          "option": "要素は連続したメモリ位置に保存されます",
+          "is_answer": true
+        },
+        {
+          "option": "挿入は常に O(1)"
+        },
+        {
+          "option": "要素は異なるタイプでなければなりません"
+        }
+      ]
+    },
+    {
+      "question": "スタック データ構造はどの原則に従いますか?",
+      "options": [
+        {
+          "option": "LILO (後入れ後出し)"
+        },
+        {
+          "option": "LIFO (後入れ先出し)",
+          "is_answer": true
+        },
+        {
+          "option": "ランダムアクセス"
+        },
+        {
+          "option": "FIFO (先入れ先出し)"
+        }
+      ]
+    },
+    {
+      "question": "スタックの先頭に要素を追加するにはどの操作が使用されますか?",
+      "options": [
+        {
+          "option": "プッシュ",
+          "is_answer": true
+        },
+        {
+          "option": "覗く"
+        },
+        {
+          "option": "ポップ"
+        },
+        {
+          "option": "挿入"
+        }
+      ]
+    },
+    {
+      "question": "空のスタックから要素をポップしようとするとどうなるでしょうか?",
+      "options": [
+        {
+          "option": "スタックのアンダーフロー",
+          "is_answer": true
+        },
+        {
+          "option": "セグメンテーション違反"
+        },
+        {
+          "option": "スタックオーバーフロー"
+        },
+        {
+          "option": "メモリリーク"
+        }
+      ]
+    },
+    {
+      "question": "最上位の要素を削除せずに表示できる操作はどれですか?",
+      "options": [
+        {
+          "option": "プッシュ"
+        },
+        {
+          "option": "トップへ"
+        },
+        {
+          "option": "覗く",
+          "is_answer": true
+        },
+        {
+          "option": "ポップ"
+        }
+      ]
+    },
+    {
+      "question": "スタックがいっぱいで要素をプッシュしようとしたときに呼び出される条件は何ですか?",
+      "options": [
+        {
+          "option": "データオーバーフロー"
+        },
+        {
+          "option": "メモリがいっぱいです"
+        },
+        {
+          "option": "スタックオーバーフロー",
+          "is_answer": true
+        },
+        {
+          "option": "スタックのアンダーフロー"
+        }
+      ]
+    },
+    {
+      "question": "スタックのリンク リスト実装では、新しいノードはどこに挿入されますか?",
+      "options": [
+        {
+          "option": "尾部で"
+        },
+        {
+          "option": "ランダムな位置で"
+        },
+        {
+          "option": "頭のところで",
+          "is_answer": true
+        },
+        {
+          "option": "真ん中"
+        }
+      ]
+    },
+    {
+      "question": "関数呼び出しの再帰の実装に最適なデータ構造はどれですか?",
+      "options": [
+        {
+          "option": "キュー"
+        },
+        {
+          "option": "スタック",
+          "is_answer": true
+        },
+        {
+          "option": "リンクされたリスト"
+        },
+        {
+          "option": "配列"
+        }
+      ]
+    },
+    {
+      "question": "配列ベースのスタックでのプッシュ操作の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "実際のスタックの例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "曲のプレイリスト"
+        },
+        {
+          "option": "プリンターのジョブキュー"
+        },
+        {
+          "option": "皿の山",
+          "is_answer": true
+        },
+        {
+          "option": "チケット売り場に並ぶ人の列"
+        }
+      ]
+    },
+    {
+      "question": "スタックの配列実装では、どの変数が最上位要素を追跡しますか?",
+      "options": [
+        {
+          "option": "インデックス"
+        },
+        {
+          "option": "トップへ",
+          "is_answer": true
+        },
+        {
+          "option": "カウンター"
+        },
+        {
+          "option": "ポインタ"
+        }
+      ]
+    },
+    {
+      "question": "スタックに配列ではなくリンク リストを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "よりシンプルなコード"
+        },
+        {
+          "option": "ダイナミックサイズ",
+          "is_answer": true
+        },
+        {
+          "option": "メモリ使用量の削減"
+        },
+        {
+          "option": "より高速なアクセス"
+        }
+      ]
+    },
+    {
+      "question": "スタックから最上位の要素を削除する操作はどれですか?",
+      "options": [
+        {
+          "option": "削除"
+        },
+        {
+          "option": "覗く"
+        },
+        {
+          "option": "プッシュ"
+        },
+        {
+          "option": "ポップ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "リンク リスト ベースのスタックにおける Pop 操作の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "スタックの一般的なアプリケーションは次のうちどれですか?",
+      "options": [
+        {
+          "option": "式の評価",
+          "is_answer": true
+        },
+        {
+          "option": "データバッファリング"
+        },
+        {
+          "option": "ネットワークルーティング"
+        },
+        {
+          "option": "CPU スケジューリング"
+        }
+      ]
+    },
+    {
+      "question": "要素がプッシュされると、「Top」ポインタはどうなりますか?",
+      "options": [
+        {
+          "option": "増加します",
+          "is_answer": true
+        },
+        {
+          "option": "ゼロにリセットされます"
+        },
+        {
+          "option": "それは同じままです"
+        },
+        {
+          "option": "それは減少します"
+        }
+      ]
+    },
+    {
+      "question": "スタックを使用して文字列を反転するには、次のうちどれを使用しますか?",
+      "options": [
+        {
+          "option": "すべてを覗いてからすべてをプッシュする"
+        },
+        {
+          "option": "すべてプッシュしてからすべてポップ",
+          "is_answer": true
+        },
+        {
+          "option": "すべてポップしてからすべてプッシュ"
+        },
+        {
+          "option": "1 つ押して 1 つポップ"
+        }
+      ]
+    },
+    {
+      "question": "空の配列ベースのスタックの「Top」ポインターの初期値は何ですか?",
+      "options": [
+        {
+          "option": "1"
+        },
+        {
+          "option": "ヌル"
+        },
+        {
+          "option": "0"
+        },
+        {
+          "option": "-1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "テキスト エディターで「元に戻す」機能を実装するために使用されるデータ構造はどれですか?",
+      "options": [
+        {
+          "option": "キュー"
+        },
+        {
+          "option": "グラフ"
+        },
+        {
+          "option": "木"
+        },
+        {
+          "option": "スタック",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「n」個の要素を含むスタックの空間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "スタックに関して正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "ランダムアクセスが可能になります"
+        },
+        {
+          "option": "非線形データ構造です"
+        },
+        {
+          "option": "常に配列を使用して実装されます"
+        },
+        {
+          "option": "線形データ構造です",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "キューのデータ構造はどの原則に従っていますか?",
+      "options": [
+        {
+          "option": "ランダムアクセス"
+        },
+        {
+          "option": "LIFO (後入れ先出し)"
+        },
+        {
+          "option": "FIFO (先入れ先出し)",
+          "is_answer": true
+        },
+        {
+          "option": "FILO (先入れ後出し)"
+        }
+      ]
+    },
+    {
+      "question": "キューの後ろに要素を追加する操作を何と呼びますか?",
+      "options": [
+        {
+          "option": "デキュー"
+        },
+        {
+          "option": "エンキュー",
+          "is_answer": true
+        },
+        {
+          "option": "ポップ"
+        },
+        {
+          "option": "プッシュ"
+        }
+      ]
+    },
+    {
+      "question": "キューの先頭から要素を削除する操作は何と呼ばれますか?",
+      "options": [
+        {
+          "option": "エンキュー"
+        },
+        {
+          "option": "デキュー",
+          "is_answer": true
+        },
+        {
+          "option": "プッシュ"
+        },
+        {
+          "option": "ポップ"
+        }
+      ]
+    },
+    {
+      "question": "サイズ N の配列を使用して実装された循環キューで、キューがいっぱいになる条件は何ですか?",
+      "options": [
+        {
+          "option": "フロント == リア"
+        },
+        {
+          "option": "(リア + 1) % N == フロント",
+          "is_answer": true
+        },
+        {
+          "option": "リア == フロント + 1"
+        },
+        {
+          "option": "リア == N - 1"
+        }
+      ]
+    },
+    {
+      "question": "両端で挿入と削除を実行できるキューのタイプは次のうちどれですか?",
+      "options": [
+        {
+          "option": "循環キュー"
+        },
+        {
+          "option": "スタック"
+        },
+        {
+          "option": "優先キュー"
+        },
+        {
+          "option": "デケ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "標準キューでのエンキュー操作の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "循環列の場合、後列が列の最後尾に到達した場合、次にどこに移動しますか?",
+      "options": [
+        {
+          "option": "配列を展開します"
+        },
+        {
+          "option": "止まる"
+        },
+        {
+          "option": "先頭へ(インデックス0)",
+          "is_answer": true
+        },
+        {
+          "option": "エラーがスローされます"
+        }
+      ]
+    },
+    {
+      "question": "プリンター スプーラーの実装にはどのデータ構造が最適ですか?",
+      "options": [
+        {
+          "option": "木"
+        },
+        {
+          "option": "キュー",
+          "is_answer": true
+        },
+        {
+          "option": "スタック"
+        },
+        {
+          "option": "グラフ"
+        }
+      ]
+    },
+    {
+      "question": "リニア キューに対する循環キューの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "LIFOをサポート"
+        },
+        {
+          "option": "アクセス時間の短縮"
+        },
+        {
+          "option": "実装が簡単"
+        },
+        {
+          "option": "効率的なメモリ使用",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Deque では、通常サポートされない操作はどれですか?",
+      "options": [
+        {
+          "option": "前に挿入"
+        },
+        {
+          "option": "前から削除"
+        },
+        {
+          "option": "中間要素へのアクセス",
+          "is_answer": true
+        },
+        {
+          "option": "後ろに差し込みます"
+        }
+      ]
+    },
+    {
+      "question": "フロントポインタとリアポインタが等しい場合、キューはどのような状態になりますか?",
+      "options": [
+        {
+          "option": "アンダーフロー"
+        },
+        {
+          "option": "フル"
+        },
+        {
+          "option": "空 (または単一要素)",
+          "is_answer": true
+        },
+        {
+          "option": "オーバーフロー"
+        }
+      ]
+    },
+    {
+      "question": "キューの実際のアプリケーションは次のうちどれですか?",
+      "options": [
+        {
+          "option": "CPUタスクのスケジューリング",
+          "is_answer": true
+        },
+        {
+          "option": "式の評価"
+        },
+        {
+          "option": "操作を元に戻す"
+        },
+        {
+          "option": "関数呼び出しスタック"
+        }
+      ]
+    },
+    {
+      "question": "空のキューからデキューしようとするとどうなりますか?",
+      "options": [
+        {
+          "option": "オーバーフロー"
+        },
+        {
+          "option": "アンダーフロー",
+          "is_answer": true
+        },
+        {
+          "option": "メモリリーク"
+        },
+        {
+          "option": "セグメンテーション違反"
+        }
+      ]
+    },
+    {
+      "question": "Deque で、挿入を一方の端のみに制限すると、次のようになります。",
+      "options": [
+        {
+          "option": "スタック"
+        },
+        {
+          "option": "循環キュー"
+        },
+        {
+          "option": "優先キュー"
+        },
+        {
+          "option": "キュー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "サイズ N の循環キューに格納できる要素の最大数はいくつですか?",
+      "options": [
+        {
+          "option": "N+1"
+        },
+        {
+          "option": "2N"
+        },
+        {
+          "option": "N-1"
+        },
+        {
+          "option": "N",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "キューから要素を削除するにはどのポインタが使用されますか?",
+      "options": [
+        {
+          "option": "リア"
+        },
+        {
+          "option": "トップへ"
+        },
+        {
+          "option": "フロント",
+          "is_answer": true
+        },
+        {
+          "option": "ベース"
+        }
+      ]
+    },
+    {
+      "question": "キューに要素を追加するためにどのポインターが使用されますか?",
+      "options": [
+        {
+          "option": "ベース"
+        },
+        {
+          "option": "リア",
+          "is_answer": true
+        },
+        {
+          "option": "フロント"
+        },
+        {
+          "option": "トップへ"
+        }
+      ]
+    },
+    {
+      "question": "標準キューでのデキュー操作の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "Deque のタイプは次のうちどれですか?",
+      "options": [
+        {
+          "option": "スタックベースの両端キュー"
+        },
+        {
+          "option": "優先デック"
+        },
+        {
+          "option": "循環デック"
+        },
+        {
+          "option": "入力制限されたデキュー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "幅優先検索 (BFS) アルゴリズムにおけるキューの主な用途は何ですか?",
+      "options": [
+        {
+          "option": "最短パスを保存するには"
+        },
+        {
+          "option": "グラフを保存するには"
+        },
+        {
+          "option": "訪問するノードを保存するには",
+          "is_answer": true
+        },
+        {
+          "option": "訪問したノードを保存するには"
+        }
+      ]
+    },
+    {
+      "question": "バイナリ ヒープに要素を挿入する場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "の上）"
+        },
+        {
+          "option": "O(log n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "○(1)"
+        }
+      ]
+    },
+    {
+      "question": "バイナリ ヒープが満たさなければならないプロパティはどれですか?",
+      "options": [
+        {
+          "option": "完全な二分木のプロパティ",
+          "is_answer": true
+        },
+        {
+          "option": "バランスの取れた AVL ツリー プロパティ"
+        },
+        {
+          "option": "完全なバイナリ ツリー プロパティ"
+        },
+        {
+          "option": "二分探索木のプロパティ"
+        }
+      ]
+    },
+    {
+      "question": "n 個の要素の配列からヒープを構築する場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "Max-Heap 内で、最大の要素はどこにありますか?",
+      "options": [
+        {
+          "option": "リーフノードで"
+        },
+        {
+          "option": "中級レベルでは"
+        },
+        {
+          "option": "根元に",
+          "is_answer": true
+        },
+        {
+          "option": "最後の位置で"
+        }
+      ]
+    },
+    {
+      "question": "優先キューの実装にはどのデータ構造が最適ですか?",
+      "options": [
+        {
+          "option": "キュー"
+        },
+        {
+          "option": "スタック"
+        },
+        {
+          "option": "ヒープ",
+          "is_answer": true
+        },
+        {
+          "option": "リンクされたリスト"
+        }
+      ]
+    },
+    {
+      "question": "Max-Heap から最大要素を抽出する時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(log n)",
+          "is_answer": true
+        },
+        {
+          "option": "○(1)"
+        }
+      ]
+    },
+    {
+      "question": "配列に格納されたバイナリ ヒープの空間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "○(1)"
+        }
+      ]
+    },
+    {
+      "question": "ノードがインデックス i にある場合、インデックス 0 の配列の左側の子のインデックスは何ですか?",
+      "options": [
+        {
+          "option": "私+1"
+        },
+        {
+          "option": "2i-1"
+        },
+        {
+          "option": "2i+1",
+          "is_answer": true
+        },
+        {
+          "option": "2i"
+        }
+      ]
+    },
+    {
+      "question": "ヒープ ソートの最悪の場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n log n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "削除後にヒーププロパティを維持するためにどの操作が使用されますか?",
+      "options": [
+        {
+          "option": "並べ替え"
+        },
+        {
+          "option": "検索"
+        },
+        {
+          "option": "マージ"
+        },
+        {
+          "option": "ヒーピファイ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "リンク リストを使用してバイナリ ヒープを実装できますか?",
+      "options": [
+        {
+          "option": "はい、でも非効率的です",
+          "is_answer": true
+        },
+        {
+          "option": "いいえ、それは不可能です"
+        },
+        {
+          "option": "最小ヒープのみ"
+        },
+        {
+          "option": "マックスヒープのみ"
+        }
+      ]
+    },
+    {
+      "question": "n 個のノードを持つバイナリ ヒープの高さはどれくらいですか?",
+      "options": [
+        {
+          "option": "nログn"
+        },
+        {
+          "option": "n"
+        },
+        {
+          "option": "n/2"
+        },
+        {
+          "option": "ログn",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ヒープ ソートについて正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "インプレースソートアルゴリズムです",
+          "is_answer": true
+        },
+        {
+          "option": "バブルソートより遅い"
+        },
+        {
+          "option": "O(n) 個の追加スペースが必要です"
+        },
+        {
+          "option": "安定したソートアルゴリズムです"
+        }
+      ]
+    },
+    {
+      "question": "0 から始まる配列のインデックス i にあるノードの親インデックスは何ですか?",
+      "options": [
+        {
+          "option": "2i"
+        },
+        {
+          "option": "私 / 2"
+        },
+        {
+          "option": "私 - 1"
+        },
+        {
+          "option": "(i - 1) / 2",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Min-Priority Queueの実装にはどのタイプのヒープが使用されますか?",
+      "options": [
+        {
+          "option": "最小ヒープ",
+          "is_answer": true
+        },
+        {
+          "option": "最大ヒープ"
+        },
+        {
+          "option": "循環キュー"
+        },
+        {
+          "option": "二分探索木"
+        }
+      ]
+    },
+    {
+      "question": "Min-Heap 内の最小要素を見つける時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "リーフノードで「heapify」を実行すると何が起こるでしょうか?",
+      "options": [
+        {
+          "option": "ノードが削除されました"
+        },
+        {
+          "option": "何も変わらない",
+          "is_answer": true
+        },
+        {
+          "option": "ノードがルートに移動します"
+        },
+        {
+          "option": "木のバランスが崩れる"
+        }
+      ]
+    },
+    {
+      "question": "優先キューの有効な適用は次のうちどれですか?",
+      "options": [
+        {
+          "option": "関数呼び出しスタック"
+        },
+        {
+          "option": "元に戻す機能"
+        },
+        {
+          "option": "CPUタスクのスケジューリング",
+          "is_answer": true
+        },
+        {
+          "option": "ブラウザ履歴"
+        }
+      ]
+    },
+    {
+      "question": "ヒープからルートを削除するとどうなりますか?",
+      "options": [
+        {
+          "option": "木が破壊される"
+        },
+        {
+          "option": "ヒープが空になる"
+        },
+        {
+          "option": "2 番目の要素がルートになります"
+        },
+        {
+          "option": "最後の要素はルートに移動され、ヒープ化されます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ノードはバイナリ ヒープ内に子をいくつ持つことができますか?",
+      "options": [
+        {
+          "option": "無制限"
+        },
+        {
+          "option": "多くても2つまで",
+          "is_answer": true
+        },
+        {
+          "option": "ちょうど2つ"
+        },
+        {
+          "option": "多くても 1 つ"
+        }
+      ]
+    },
+    {
+      "question": "再帰関数における基本ケースの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "再帰を終了するには",
+          "is_answer": true
+        },
+        {
+          "option": "スタックの深さを増やすには"
+        },
+        {
+          "option": "大量の入力を処理するには"
+        },
+        {
+          "option": "メモリ使用量を最適化するには"
+        }
+      ]
+    },
+    {
+      "question": "再帰的な関数呼び出しを管理するためにシステムによって使用されるデータ構造はどれですか?",
+      "options": [
+        {
+          "option": "ヒープ"
+        },
+        {
+          "option": "キュー"
+        },
+        {
+          "option": "リンクされたリスト"
+        },
+        {
+          "option": "スタック",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "再帰関数に基本ケースがない場合はどうなりますか?",
+      "options": [
+        {
+          "option": "スタックオーバーフローエラー",
+          "is_answer": true
+        },
+        {
+          "option": "無限ループ"
+        },
+        {
+          "option": "コンパイルエラー"
+        },
+        {
+          "option": "メモリリーク"
+        }
+      ]
+    },
+    {
+      "question": "末尾再帰の主な利点は何ですか?",
+      "options": [
+        {
+          "option": "コンパイラの最適化によりスタック フレームを再利用できるようになります。",
+          "is_answer": true
+        },
+        {
+          "option": "無限ループを防ぎます"
+        },
+        {
+          "option": "コードを高速化します"
+        },
+        {
+          "option": "関数呼び出しの数が減ります"
+        }
+      ]
+    },
+    {
+      "question": "二分探索の漸化関係とは何ですか?",
+      "options": [
+        {
+          "option": "T(n) = T(n-1) + O(1)"
+        },
+        {
+          "option": "T(n) = T(n/2) + O(n)"
+        },
+        {
+          "option": "T(n) = T(n/2) + O(1)",
+          "is_answer": true
+        },
+        {
+          "option": "T(n) = 2T(n/2) + O(n)"
+        }
+      ]
+    },
+    {
+      "question": "二分探索はどのアルゴリズム設計パラダイムに従いますか?",
+      "options": [
+        {
+          "option": "動的プログラミング"
+        },
+        {
+          "option": "分割して征服する",
+          "is_answer": true
+        },
+        {
+          "option": "貪欲な"
+        },
+        {
+          "option": "後戻り"
+        }
+      ]
+    },
+    {
+      "question": "マスター定理 T(n) = aT(n/b) + f(n) において、「a」は何を表しますか?",
+      "options": [
+        {
+          "option": "木の深さ"
+        },
+        {
+          "option": "副問題の数",
+          "is_answer": true
+        },
+        {
+          "option": "部分問題のサイズ"
+        },
+        {
+          "option": "再帰外で行われる作業"
+        }
+      ]
+    },
+    {
+      "question": "二分探索の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(log n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "再帰の典型的な例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "階乗計算",
+          "is_answer": true
+        },
+        {
+          "option": "線形探索"
+        },
+        {
+          "option": "バブルソート"
+        },
+        {
+          "option": "行列加算"
+        }
+      ]
+    },
+    {
+      "question": "再帰関数がそれ自体を何度も呼び出すと、スタックの深さはどうなりますか?",
+      "options": [
+        {
+          "option": "メモリがなくなるまで増加します",
+          "is_answer": true
+        },
+        {
+          "option": "一定のままです"
+        },
+        {
+          "option": "減少します"
+        },
+        {
+          "option": "ゼロにリセットされます"
+        }
+      ]
+    },
+    {
+      "question": "マスター定理の「b」は何を表しますか?",
+      "options": [
+        {
+          "option": "入力サイズを割る係数",
+          "is_answer": true
+        },
+        {
+          "option": "合計再帰深さ"
+        },
+        {
+          "option": "各レベルで行われる作業"
+        },
+        {
+          "option": "副問題の数"
+        }
+      ]
+    },
+    {
+      "question": "再帰関数が正しくなるために必要な条件はどれですか?",
+      "options": [
+        {
+          "option": "グローバル変数を使用する必要があります"
+        },
+        {
+          "option": "基本ケースに到達する必要があります",
+          "is_answer": true
+        },
+        {
+          "option": "末尾再帰でなければなりません"
+        },
+        {
+          "option": "ループを使用する必要があります"
+        }
+      ]
+    },
+    {
+      "question": "自分自身を「n」回呼び出す再帰関数の空間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "再帰の欠点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "常に実行速度が遅くなる"
+        },
+        {
+          "option": "コードを書くのが難しくなる"
+        },
+        {
+          "option": "複雑な問題を解決できない"
+        },
+        {
+          "option": "スタックフレームによる高いメモリオーバーヘッド",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "基本ケースに到達する前の再帰関数呼び出しの結果は何ですか?",
+      "options": [
+        {
+          "option": "コンパイルエラー"
+        },
+        {
+          "option": "スタックオーバーフロー"
+        },
+        {
+          "option": "別の再帰呼び出し",
+          "is_answer": true
+        },
+        {
+          "option": "戻り値"
+        }
+      ]
+    },
+    {
+      "question": "通常、分割統治を使用して解決される問題はどれですか?",
+      "options": [
+        {
+          "option": "線形探索"
+        },
+        {
+          "option": "挿入ソート"
+        },
+        {
+          "option": "幅優先検索"
+        },
+        {
+          "option": "マージソート",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分割統治における「分割」ステップの目的は何ですか?",
+      "options": [
+        {
+          "option": "結果を組み合わせる"
+        },
+        {
+          "option": "問題をより小さなサブ問題に分割する",
+          "is_answer": true
+        },
+        {
+          "option": "基本ケースの解決"
+        },
+        {
+          "option": "メモリの最適化"
+        }
+      ]
+    },
+    {
+      "question": "すべての再帰関数を反復関数に変換できますか?",
+      "options": [
+        {
+          "option": "末尾再帰の場合のみ"
+        },
+        {
+          "option": "はい",
+          "is_answer": true
+        },
+        {
+          "option": "いいえ"
+        },
+        {
+          "option": "グローバル変数を使用する場合のみ"
+        }
+      ]
+    },
+    {
+      "question": "再帰と反復の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "再帰はスタックを使用し、反復はループを使用します",
+          "is_answer": true
+        },
+        {
+          "option": "反復では複雑な問題を解決できない"
+        },
+        {
+          "option": "再帰は常に高速です"
+        },
+        {
+          "option": "再帰は反復よりも多くのメモリを使用します"
+        }
+      ]
+    },
+    {
+      "question": "マスター定理は何を提供するのでしょうか?",
+      "options": [
+        {
+          "option": "基本ケースの条件"
+        },
+        {
+          "option": "再帰呼び出しの数"
+        },
+        {
+          "option": "漸化式の漸近限界",
+          "is_answer": true
+        },
+        {
+          "option": "正確なメモリ使用量"
+        }
+      ]
+    },
+    {
+      "question": "バブルソートの最悪の場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(n^2)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "どの並べ替えアルゴリズムが安定していると考えられますか?",
+      "options": [
+        {
+          "option": "挿入ソート",
+          "is_answer": true
+        },
+        {
+          "option": "クイックソート"
+        },
+        {
+          "option": "ヒープソート"
+        },
+        {
+          "option": "選択範囲の並べ替え"
+        }
+      ]
+    },
+    {
+      "question": "選択ソートの主なメカニズムは何ですか?",
+      "options": [
+        {
+          "option": "隣接する要素を交換する"
+        },
+        {
+          "option": "配列を半分に分割する"
+        },
+        {
+          "option": "ソートされたサブリストへの要素の挿入"
+        },
+        {
+          "option": "最小の要素を見つけて先頭に配置することを繰り返します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "どの並べ替えアルゴリズムがインプレース アルゴリズムですか?",
+      "options": [
+        {
+          "option": "選択範囲の並べ替え"
+        },
+        {
+          "option": "挿入ソート"
+        },
+        {
+          "option": "バブルソート"
+        },
+        {
+          "option": "上記のすべて",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "挿入ソートの最良の場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "サイズ n の配列の選択ソートでは何回のスワップが実行されますか?",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "○(1)"
+        }
+      ]
+    },
+    {
+      "question": "ほぼソートされた配列に対して最も効率的なアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "バブルソート"
+        },
+        {
+          "option": "選択範囲の並べ替え"
+        },
+        {
+          "option": "挿入ソート",
+          "is_answer": true
+        },
+        {
+          "option": "マージソート"
+        }
+      ]
+    },
+    {
+      "question": "並べ替えにおける「インプレース」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "O(log n) 個の追加スペースが必要です"
+        },
+        {
+          "option": "一定の追加スペースが必要",
+          "is_answer": true
+        },
+        {
+          "option": "O(n) 個の追加スペースが必要です"
+        },
+        {
+          "option": "メモリは必要ありません"
+        }
+      ]
+    },
+    {
+      "question": "隣接する要素を比較する並べ替えアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "バブルソート",
+          "is_answer": true
+        },
+        {
+          "option": "選択範囲の並べ替え"
+        },
+        {
+          "option": "クイックソート"
+        },
+        {
+          "option": "挿入ソート"
+        }
+      ]
+    },
+    {
+      "question": "選択並べ替えの平均時間の複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n^2)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "安定した並べ替えアルゴリズムではないものは次のうちどれですか?",
+      "options": [
+        {
+          "option": "マージソート"
+        },
+        {
+          "option": "挿入ソート"
+        },
+        {
+          "option": "バブルソート"
+        },
+        {
+          "option": "選択範囲の並べ替え",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "バブルソートでは、各パスで何が起こるのでしょうか?",
+      "options": [
+        {
+          "option": "最大の要素が正しい位置に泡立ちます",
+          "is_answer": true
+        },
+        {
+          "option": "配列が半分に分割される"
+        },
+        {
+          "option": "ピボットが選択されています"
+        },
+        {
+          "option": "最小の要素が最後に移動されます"
+        }
+      ]
+    },
+    {
+      "question": "バブルソートの空間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "一度に 1 要素ずつ並べ替えられたサブリストを構築することで機能する並べ替えアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "クイックソート"
+        },
+        {
+          "option": "選択範囲の並べ替え"
+        },
+        {
+          "option": "挿入ソート",
+          "is_answer": true
+        },
+        {
+          "option": "バブルソート"
+        }
+      ]
+    },
+    {
+      "question": "最良の場合の選択ソートの時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n^2)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "一般に、大規模なデータセットに対して最も遅いと考えられている並べ替えアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "ヒープソート"
+        },
+        {
+          "option": "クイックソート"
+        },
+        {
+          "option": "バブルソート",
+          "is_answer": true
+        },
+        {
+          "option": "マージソート"
+        }
+      ]
+    },
+    {
+      "question": "挿入ソートの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "実装が簡単で小規模なデータに対して効率的",
+          "is_answer": true
+        },
+        {
+          "option": "余分なメモリを使用しません"
+        },
+        {
+          "option": "すべてのデータセットで最速"
+        },
+        {
+          "option": "常に O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "どの並べ替えアルゴリズムが不安定ですか?",
+      "options": [
+        {
+          "option": "挿入ソート"
+        },
+        {
+          "option": "バブルソート"
+        },
+        {
+          "option": "選択範囲の並べ替え",
+          "is_answer": true
+        },
+        {
+          "option": "マージソート"
+        }
+      ]
+    },
+    {
+      "question": "最良の場合のバブル ソートの時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "他のアルゴリズムのサブルーチンとしてよく使用されるソート アルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "選択範囲の並べ替え"
+        },
+        {
+          "option": "挿入ソート",
+          "is_answer": true
+        },
+        {
+          "option": "バブルソート"
+        },
+        {
+          "option": "上記のどれでもない"
+        }
+      ]
+    },
+    {
+      "question": "マージソートの最悪の場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n log n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "一般に、クイック ソートの実際の処理速度が速いと考えられているパーティション スキームはどれですか?",
+      "options": [
+        {
+          "option": "ロムートパーティション"
+        },
+        {
+          "option": "ホアパーティション",
+          "is_answer": true
+        },
+        {
+          "option": "ミドルパーティション"
+        },
+        {
+          "option": "ランダムパーティション"
+        }
+      ]
+    },
+    {
+      "question": "マージソートのスペースの複雑さはどのくらいですか?",
+      "options": [
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "クイック ソートで、ピボットが常に最小または最大の要素である場合の最悪の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n^2)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "マージ ソートはどのアルゴリズム パラダイムに基づいていますか?",
+      "options": [
+        {
+          "option": "分割して征服する",
+          "is_answer": true
+        },
+        {
+          "option": "貪欲なアルゴリズム"
+        },
+        {
+          "option": "動的プログラミング"
+        },
+        {
+          "option": "後戻り"
+        }
+      ]
+    },
+    {
+      "question": "安定した並べ替えアルゴリズムは次のうちどれですか?",
+      "options": [
+        {
+          "option": "ヒープソート"
+        },
+        {
+          "option": "マージソート",
+          "is_answer": true
+        },
+        {
+          "option": "選択範囲の並べ替え"
+        },
+        {
+          "option": "クイックソート"
+        }
+      ]
+    },
+    {
+      "question": "クイックソートの平均ケース時間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n log n)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "配列の両端から始まる 2 つのポインターを使用するパーティション スキームはどれですか?",
+      "options": [
+        {
+          "option": "ランダムパーティション"
+        },
+        {
+          "option": "ロムートパーティション"
+        },
+        {
+          "option": "ミドルパーティション"
+        },
+        {
+          "option": "ホアパーティション",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "クイック ソートはインプレース ソート アルゴリズムですか?",
+      "options": [
+        {
+          "option": "小さな配列のみ"
+        },
+        {
+          "option": "はい",
+          "is_answer": true
+        },
+        {
+          "option": "ソートされた配列のみ"
+        },
+        {
+          "option": "いいえ"
+        }
+      ]
+    },
+    {
+      "question": "マージソートの主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "実装が複雑"
+        },
+        {
+          "option": "安定していない"
+        },
+        {
+          "option": "最悪の場合は遅くなる"
+        },
+        {
+          "option": "余分なスペースが必要",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Lomuto パーティションでは、ピボットは通常どこに配置されますか?",
+      "options": [
+        {
+          "option": "ランダムな位置で"
+        },
+        {
+          "option": "初めに"
+        },
+        {
+          "option": "配列の最後に",
+          "is_answer": true
+        },
+        {
+          "option": "真ん中"
+        }
+      ]
+    },
+    {
+      "question": "リンクされたリストにはどの並べ替えアルゴリズムが適していますか?",
+      "options": [
+        {
+          "option": "マージソート",
+          "is_answer": true
+        },
+        {
+          "option": "バブルソート"
+        },
+        {
+          "option": "クイックソート"
+        },
+        {
+          "option": "ヒープソート"
+        }
+      ]
+    },
+    {
+      "question": "クイックソートの最良の場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n log n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "分割統治アルゴリズムは次のうちどれですか?",
+      "options": [
+        {
+          "option": "バブルソート"
+        },
+        {
+          "option": "選択範囲の並べ替え"
+        },
+        {
+          "option": "挿入ソート"
+        },
+        {
+          "option": "マージソート",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "クイックソートの補助空間の複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(log n)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マージソートの各ステップで再帰呼び出しは何回行われますか?",
+      "options": [
+        {
+          "option": "1 つ"
+        },
+        {
+          "option": "4"
+        },
+        {
+          "option": "3"
+        },
+        {
+          "option": "2",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "クイック ソートで既にソートされている配列の最悪のケースを回避するピボット選択戦略はどれですか?",
+      "options": [
+        {
+          "option": "最初の要素"
+        },
+        {
+          "option": "最後の要素"
+        },
+        {
+          "option": "固定インデックス"
+        },
+        {
+          "option": "ランダムピボット",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マージ ソートは安定したアルゴリズムです。 「安定」とはどういう意味ですか?",
+      "options": [
+        {
+          "option": "一定のスペースを使用します"
+        },
+        {
+          "option": "降順に並べ替えます"
+        },
+        {
+          "option": "常に O(n log n) で実行されます"
+        },
+        {
+          "option": "等しい要素の相対的な順序を維持します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "マージソートのマージステップの時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "小さな配列の場合、一般的にどのアルゴリズムが高速ですか?",
+      "options": [
+        {
+          "option": "マージソート"
+        },
+        {
+          "option": "ヒープソート"
+        },
+        {
+          "option": "クイックソート"
+        },
+        {
+          "option": "挿入ソート",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "プログラムでコールスタックを実装するために主に使用されるデータ構造はどれですか?",
+      "options": [
+        {
+          "option": "スタック",
+          "is_answer": true
+        },
+        {
+          "option": "キュー"
+        },
+        {
+          "option": "リンクされたリスト"
+        },
+        {
+          "option": "木"
+        }
+      ]
+    },
+    {
+      "question": "中置式「A+B*C」の後置式は何ですか?",
+      "options": [
+        {
+          "option": "AB+C*"
+        },
+        {
+          "option": "ABC+*"
+        },
+        {
+          "option": "ABC*+",
+          "is_answer": true
+        },
+        {
+          "option": "A+BC*"
+        }
+      ]
+    },
+    {
+      "question": "中置式を後置式に変換するにはどのアルゴリズムが使用されますか?",
+      "options": [
+        {
+          "option": "プリムのアルゴリズム"
+        },
+        {
+          "option": "操車場のアルゴリズム",
+          "is_answer": true
+        },
+        {
+          "option": "クラスカルのアルゴリズム"
+        },
+        {
+          "option": "ダイクストラのアルゴリズム"
+        }
+      ]
+    },
+    {
+      "question": "後置式を評価するときにオペランドが見つかったらどうすればよいでしょうか?",
+      "options": [
+        {
+          "option": "印刷してください"
+        },
+        {
+          "option": "無視してください"
+        },
+        {
+          "option": "スタックから 2 つの要素をポップします"
+        },
+        {
+          "option": "スタックにプッシュします",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "スタックの有効なアプリケーションは次のうちどれですか?",
+      "options": [
+        {
+          "option": "CPU スケジューリング"
+        },
+        {
+          "option": "バランスの取れた括弧の一致",
+          "is_answer": true
+        },
+        {
+          "option": "データバッファリング"
+        },
+        {
+          "option": "ネットワークパケットルーティング"
+        }
+      ]
+    },
+    {
+      "question": "呼び出しスタックでは、各スタック フレームには通常何が含まれますか?",
+      "options": [
+        {
+          "option": "グローバル変数"
+        },
+        {
+          "option": "CPUレジスタのみ"
+        },
+        {
+          "option": "ヒープメモリ"
+        },
+        {
+          "option": "ローカル変数とリターンアドレス",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "プログラムが割り当てられたスタック メモリを超えるスタック メモリを使用した場合はどうなりますか?",
+      "options": [
+        {
+          "option": "バッファアンダーフロー"
+        },
+        {
+          "option": "メモリリーク"
+        },
+        {
+          "option": "セグメンテーション違反"
+        },
+        {
+          "option": "スタックオーバーフロー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'(A+B)*C' の後置形式は何ですか?",
+      "options": [
+        {
+          "option": "ABC+*"
+        },
+        {
+          "option": "AB+*C"
+        },
+        {
+          "option": "A+BC*"
+        },
+        {
+          "option": "AB+C*",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "スタックが空かどうかを確認するためにどのスタック操作が使用されますか?",
+      "options": [
+        {
+          "option": "isEmpty()",
+          "is_answer": true
+        },
+        {
+          "option": "isFull()"
+        },
+        {
+          "option": "ポップ()"
+        },
+        {
+          "option": "ピーク()"
+        }
+      ]
+    },
+    {
+      "question": "後置「5 3 +」を評価すると、結果はどうなりますか?",
+      "options": [
+        {
+          "option": "53"
+        },
+        {
+          "option": "15"
+        },
+        {
+          "option": "8",
+          "is_answer": true
+        },
+        {
+          "option": "2"
+        }
+      ]
+    },
+    {
+      "question": "式内のバランスのとれた括弧をチェックするのに最適なデータ構造はどれですか?",
+      "options": [
+        {
+          "option": "ハッシュテーブル"
+        },
+        {
+          "option": "配列"
+        },
+        {
+          "option": "キュー"
+        },
+        {
+          "option": "スタック",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "スタックにおける「ピーク」操作の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "スタックをクリアするには"
+        },
+        {
+          "option": "要素を上部に追加するには"
+        },
+        {
+          "option": "最上位の要素を削除するには"
+        },
+        {
+          "option": "最上位の要素を削除せずに表示するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "インフィックスからポストフィックスへの変換では、どの演算子が最も優先されますか?",
+      "options": [
+        {
+          "option": "乗算(*)"
+        },
+        {
+          "option": "べき乗(^)",
+          "is_answer": true
+        },
+        {
+          "option": "加算（＋）"
+        },
+        {
+          "option": "減算(-)"
+        }
+      ]
+    },
+    {
+      "question": "後置式「6 2 /」を評価した結果は何ですか?",
+      "options": [
+        {
+          "option": "4"
+        },
+        {
+          "option": "12"
+        },
+        {
+          "option": "3",
+          "is_answer": true
+        },
+        {
+          "option": "8"
+        }
+      ]
+    },
+    {
+      "question": "スタックはどの原則に従いますか?",
+      "options": [
+        {
+          "option": "LIFO (後入れ先出し)",
+          "is_answer": true
+        },
+        {
+          "option": "LILO (後入れ後出し)"
+        },
+        {
+          "option": "FIFO (先入れ先出し)"
+        },
+        {
+          "option": "ランダムアクセス"
+        }
+      ]
+    },
+    {
+      "question": "空のスタックからポップしようとするとどうなりますか?",
+      "options": [
+        {
+          "option": "Null ポインタ例外"
+        },
+        {
+          "option": "スタックのアンダーフロー",
+          "is_answer": true
+        },
+        {
+          "option": "スタックオーバーフロー"
+        },
+        {
+          "option": "セグメンテーション違反"
+        }
+      ]
+    },
+    {
+      "question": "後置式は次のうちどれですか?",
+      "options": [
+        {
+          "option": "A+B*C"
+        },
+        {
+          "option": "+AB"
+        },
+        {
+          "option": "A+B"
+        },
+        {
+          "option": "AB+",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "関数呼び出しにおけるスタックの役割は何ですか?",
+      "options": [
+        {
+          "option": "戻りアドレスとローカル変数の保存",
+          "is_answer": true
+        },
+        {
+          "option": "ヒープメモリの管理"
+        },
+        {
+          "option": "CPU命令の実行"
+        },
+        {
+          "option": "グローバル変数の保存"
+        }
+      ]
+    },
+    {
+      "question": "後置評価で演算子に遭遇したらどうすればよいでしょうか?",
+      "options": [
+        {
+          "option": "スタックをクリアする"
+        },
+        {
+          "option": "演算子をスタックにプッシュします"
+        },
+        {
+          "option": "2 つのオペランドをポップし、演算子を適用します",
+          "is_answer": true
+        },
+        {
+          "option": "オペレーターを無視する"
+        }
+      ]
+    },
+    {
+      "question": "スタック アプリケーションではないものは次のうちどれですか?",
+      "options": [
+        {
+          "option": "式の評価"
+        },
+        {
+          "option": "エディターの元に戻すメカニズム"
+        },
+        {
+          "option": "プロセスのスケジューリング",
+          "is_answer": true
+        },
+        {
+          "option": "関数呼び出しの管理"
+        }
+      ]
+    },
+    {
+      "question": "最悪の場合の線形探索の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "入力配列のソートが必要な検索アルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "二分探索",
+          "is_answer": true
+        },
+        {
+          "option": "逐次検索"
+        },
+        {
+          "option": "線形探索"
+        },
+        {
+          "option": "順序なし検索"
+        }
+      ]
+    },
+    {
+      "question": "配列を 3 つの部分に分割するアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "二分探索"
+        },
+        {
+          "option": "指数関数的検索"
+        },
+        {
+          "option": "線形探索"
+        },
+        {
+          "option": "三項検索",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "指数関数的検索は何とも呼ばれますか?",
+      "options": [
+        {
+          "option": "線形探索"
+        },
+        {
+          "option": "二分探索"
+        },
+        {
+          "option": "ジャンプ検索"
+        },
+        {
+          "option": "疾走する探索",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "均一に分散されたデータに最適な検索アルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "二分探索"
+        },
+        {
+          "option": "補間検索",
+          "is_answer": true
+        },
+        {
+          "option": "線形探索"
+        },
+        {
+          "option": "三項検索"
+        }
+      ]
+    },
+    {
+      "question": "均一に分散されたデータに対する内挿検索の平均時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(ログログn)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "○(1)"
+        }
+      ]
+    },
+    {
+      "question": "二分探索で探索を中止する条件は何ですか?",
+      "options": [
+        {
+          "option": "低い == 高い"
+        },
+        {
+          "option": "ミッド == キー"
+        },
+        {
+          "option": "低 > 高",
+          "is_answer": true
+        },
+        {
+          "option": "配列が空です"
+        }
+      ]
+    },
+    {
+      "question": "無制限または無限の配列での検索に効率的な検索アルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "補間検索"
+        },
+        {
+          "option": "二分探索"
+        },
+        {
+          "option": "指数関数的検索",
+          "is_answer": true
+        },
+        {
+          "option": "線形探索"
+        }
+      ]
+    },
+    {
+      "question": "線形探索の最適なケースの時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "内挿検索の最悪の場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(ログログn)"
+        },
+        {
+          "option": "○(1)"
+        }
+      ]
+    },
+    {
+      "question": "式「pos = low + [(key - arr[low]) * (high - low) / (arr[high] - arr[low])]」を使用する検索アルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "補間検索",
+          "is_answer": true
+        },
+        {
+          "option": "二分探索"
+        },
+        {
+          "option": "三項検索"
+        },
+        {
+          "option": "線形探索"
+        }
+      ]
+    },
+    {
+      "question": "三分探索では各ステップで何件の比較が行われますか?",
+      "options": [
+        {
+          "option": "2",
+          "is_answer": true
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "4"
+        },
+        {
+          "option": "3"
+        }
+      ]
+    },
+    {
+      "question": "ソートされていない配列にはどの検索アルゴリズムが適していますか?",
+      "options": [
+        {
+          "option": "線形探索",
+          "is_answer": true
+        },
+        {
+          "option": "補間検索"
+        },
+        {
+          "option": "二分探索"
+        },
+        {
+          "option": "三項検索"
+        }
+      ]
+    },
+    {
+      "question": "二分探索 (反復) の空間複雑さはどのくらいですか?",
+      "options": [
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "指数関数的検索にはどの 2 つのステップが含まれますか?",
+      "options": [
+        {
+          "option": "線形検索と並べ替え"
+        },
+        {
+          "option": "2進数と3進数"
+        },
+        {
+          "option": "範囲検索と二分探索",
+          "is_answer": true
+        },
+        {
+          "option": "補間と線形"
+        }
+      ]
+    },
+    {
+      "question": "一般に、大規模なソート済み配列の場合、二分探索よりも高速なアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "三項検索"
+        },
+        {
+          "option": "指数関数的検索"
+        },
+        {
+          "option": "補間検索",
+          "is_answer": true
+        },
+        {
+          "option": "線形探索"
+        }
+      ]
+    },
+    {
+      "question": "三分探索の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(log3 n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log2 n)"
+        },
+        {
+          "option": "O(log n^2)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "逐次検索とも呼ばれる検索アルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "三項検索"
+        },
+        {
+          "option": "二分探索"
+        },
+        {
+          "option": "補間検索"
+        },
+        {
+          "option": "線形探索",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "単一ノードの二分木の高さはどれくらいですか?",
+      "options": [
+        {
+          "option": "2"
+        },
+        {
+          "option": "0",
+          "is_answer": true
+        },
+        {
+          "option": "-1"
+        },
+        {
+          "option": "1"
+        }
+      ]
+    },
+    {
+      "question": "高さ h の完全な二分木では、ノードの総数はいくらになるでしょうか?",
+      "options": [
+        {
+          "option": "2^h - 1"
+        },
+        {
+          "option": "2^h"
+        },
+        {
+          "option": "2^(h+1) - 1",
+          "is_answer": true
+        },
+        {
+          "option": "2^(h+1)"
+        }
+      ]
+    },
+    {
+      "question": "二分木のレベル L にあるノードの最大数はいくつですか?",
+      "options": [
+        {
+          "option": "2^(L-1)"
+        },
+        {
+          "option": "L^2"
+        },
+        {
+          "option": "2^L",
+          "is_answer": true
+        },
+        {
+          "option": "2^(L+1)"
+        }
+      ]
+    },
+    {
+      "question": "すべてのノードに 0 または 2 つの子があるバイナリ ツリーは次のように呼ばれます。",
+      "options": [
+        {
+          "option": "完全な二分木"
+        },
+        {
+          "option": "完全なバイナリ ツリー",
+          "is_answer": true
+        },
+        {
+          "option": "退化した木"
+        },
+        {
+          "option": "完璧な二分木"
+        }
+      ]
+    },
+    {
+      "question": "完全な二分木では、ノードが満たされます。",
+      "options": [
+        {
+          "option": "ランダムに"
+        },
+        {
+          "option": "右側のみ"
+        },
+        {
+          "option": "左から右にレベルごとに",
+          "is_answer": true
+        },
+        {
+          "option": "左側のみ"
+        }
+      ]
+    },
+    {
+      "question": "完全な二分木における葉ノード (L) と次数 2 のノード (I) との間の関係は何ですか?",
+      "options": [
+        {
+          "option": "L = I + 1",
+          "is_answer": true
+        },
+        {
+          "option": "I = L + 1"
+        },
+        {
+          "option": "L = 私"
+        },
+        {
+          "option": "L = 2I"
+        }
+      ]
+    },
+    {
+      "question": "バイナリ ツリーのルート ノードの深さは通常、次のように定義されます。",
+      "options": [
+        {
+          "option": "-1"
+        },
+        {
+          "option": "0",
+          "is_answer": true
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "2"
+        }
+      ]
+    },
+    {
+      "question": "高さ h の完全な二分木にはリーフ ノードがいくつありますか?",
+      "options": [
+        {
+          "option": "h^2"
+        },
+        {
+          "option": "2^(h+1)"
+        },
+        {
+          "option": "2^(h-1)"
+        },
+        {
+          "option": "2^h",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "高さ h の二分木のノードの最小数はいくらですか?",
+      "options": [
+        {
+          "option": "2^h"
+        },
+        {
+          "option": "h"
+        },
+        {
+          "option": "2^h - 1"
+        },
+        {
+          "option": "h + 1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "常に完全な二分木となるツリー構造はどれですか?",
+      "options": [
+        {
+          "option": "歪んだ木"
+        },
+        {
+          "option": "完全なバイナリ ツリー"
+        },
+        {
+          "option": "完璧な二分木",
+          "is_answer": true
+        },
+        {
+          "option": "二分探索木"
+        }
+      ]
+    },
+    {
+      "question": "二分木に N 個のノードがある場合、可能な最小の高さはどれくらいですか?",
+      "options": [
+        {
+          "option": "N"
+        },
+        {
+          "option": "N-1"
+        },
+        {
+          "option": "log2(N+1) - 1",
+          "is_answer": true
+        },
+        {
+          "option": "log2(N)"
+        }
+      ]
+    },
+    {
+      "question": "すべてのレベルが完全に満たされたバイナリ ツリーは次のように呼ばれます。",
+      "options": [
+        {
+          "option": "完全なバイナリ ツリー"
+        },
+        {
+          "option": "完全な二分木"
+        },
+        {
+          "option": "バランスのとれた木"
+        },
+        {
+          "option": "完璧な二分木",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "高さ h の二分木のノードの最大数はいくつですか?",
+      "options": [
+        {
+          "option": "2^h"
+        },
+        {
+          "option": "2^(h+1) - 1",
+          "is_answer": true
+        },
+        {
+          "option": "2^(h-1)"
+        },
+        {
+          "option": "h^2"
+        }
+      ]
+    },
+    {
+      "question": "二分木では、エッジの数は常に次のようになります。",
+      "options": [
+        {
+          "option": "N - 1",
+          "is_answer": true
+        },
+        {
+          "option": "N+1"
+        },
+        {
+          "option": "N"
+        },
+        {
+          "option": "2N"
+        }
+      ]
+    },
+    {
+      "question": "ルートからリーフまでのパスが 1 つだけあるツリーは次のように呼ばれます。",
+      "options": [
+        {
+          "option": "歪んだ木",
+          "is_answer": true
+        },
+        {
+          "option": "完璧な木"
+        },
+        {
+          "option": "完全なツリー"
+        },
+        {
+          "option": "完全なツリー"
+        }
+      ]
+    },
+    {
+      "question": "最悪の場合、N 個のノードを持つ二分木の高さはいくらになりますか?",
+      "options": [
+        {
+          "option": "log2(N)"
+        },
+        {
+          "option": "N - 1",
+          "is_answer": true
+        },
+        {
+          "option": "N/2"
+        },
+        {
+          "option": "N"
+        }
+      ]
+    },
+    {
+      "question": "子のないノードは次のように呼ばれます。",
+      "options": [
+        {
+          "option": "ルートノード"
+        },
+        {
+          "option": "内部ノード"
+        },
+        {
+          "option": "親ノード"
+        },
+        {
+          "option": "リーフノード",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "二分木に 10 個のノードがある場合、辺の数はいくつになりますか?",
+      "options": [
+        {
+          "option": "10"
+        },
+        {
+          "option": "9",
+          "is_answer": true
+        },
+        {
+          "option": "5"
+        },
+        {
+          "option": "11"
+        }
+      ]
+    },
+    {
+      "question": "完全なバイナリ ツリーについて正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "バランスがとれていなければなりません"
+        },
+        {
+          "option": "すべてのノードには 1 つの子があります"
+        },
+        {
+          "option": "すべてのノードには 0 または 2 つの子があります",
+          "is_answer": true
+        },
+        {
+          "option": "すべてのノードには 2 つの子があります"
+        }
+      ]
+    },
+    {
+      "question": "高さ h (ルートは高さ 0) のバイナリ ツリー内のノードの総数は次のとおりです。",
+      "options": [
+        {
+          "option": "2^h"
+        },
+        {
+          "option": "h"
+        },
+        {
+          "option": "h + 1"
+        },
+        {
+          "option": "0 から h までの各レベルのノードの合計",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "最初にルート ノードにアクセスし、次に左右のサブツリーにアクセスするのはどのトラバーサル メソッドですか?",
+      "options": [
+        {
+          "option": "予約注文",
+          "is_answer": true
+        },
+        {
+          "option": "事後注文"
+        },
+        {
+          "option": "順番に"
+        },
+        {
+          "option": "レベル順"
+        }
+      ]
+    },
+    {
+      "question": "二分探索ツリー (BST) では、ソートされた一連の値が得られるのはどの走査ですか?",
+      "options": [
+        {
+          "option": "予約注文"
+        },
+        {
+          "option": "レベル順"
+        },
+        {
+          "option": "順番に",
+          "is_answer": true
+        },
+        {
+          "option": "事後注文"
+        }
+      ]
+    },
+    {
+      "question": "どのトラバーサルが上から下、左から右にレベルごとにノードを訪問しますか?",
+      "options": [
+        {
+          "option": "レベル順",
+          "is_answer": true
+        },
+        {
+          "option": "予約注文"
+        },
+        {
+          "option": "事後注文"
+        },
+        {
+          "option": "順番に"
+        }
+      ]
+    },
+    {
+      "question": "レベル順序トラバーサルの実装には通常どのデータ構造が使用されますか?",
+      "options": [
+        {
+          "option": "スタック"
+        },
+        {
+          "option": "リンクされたリスト"
+        },
+        {
+          "option": "キュー",
+          "is_answer": true
+        },
+        {
+          "option": "ヒープ"
+        }
+      ]
+    },
+    {
+      "question": "ポストオーダー トラバーサルでは、ルート ノードが訪問されます。",
+      "options": [
+        {
+          "option": "まず"
+        },
+        {
+          "option": "最後",
+          "is_answer": true
+        },
+        {
+          "option": "左右のサブツリーの間"
+        },
+        {
+          "option": "2番目"
+        }
+      ]
+    },
+    {
+      "question": "一意のバイナリ ツリーを再構築するには、どのペアの走査で十分ですか?",
+      "options": [
+        {
+          "option": "事前注文と事後注文"
+        },
+        {
+          "option": "レベルオーダーとプレオーダー"
+        },
+        {
+          "option": "注文と予約注文",
+          "is_answer": true
+        },
+        {
+          "option": "インオーダーとレベルオーダー"
+        }
+      ]
+    },
+    {
+      "question": "ツリー内の幅優先検索 (BFS) とも呼ばれるトラバーサルはどれですか?",
+      "options": [
+        {
+          "option": "順番に"
+        },
+        {
+          "option": "レベル順",
+          "is_answer": true
+        },
+        {
+          "option": "事後注文"
+        },
+        {
+          "option": "予約注文"
+        }
+      ]
+    },
+    {
+      "question": "事前注文トラバーサルでは、ルート ノードが訪問されます。",
+      "options": [
+        {
+          "option": "最後"
+        },
+        {
+          "option": "2番目"
+        },
+        {
+          "option": "左サブツリーの後"
+        },
+        {
+          "option": "まず",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "どのトラバーサル メソッドがスタックを暗黙的または明示的に使用しますか?",
+      "options": [
+        {
+          "option": "深さ優先検索 (DFS)",
+          "is_answer": true
+        },
+        {
+          "option": "レベル順"
+        },
+        {
+          "option": "上記のどれでもない"
+        },
+        {
+          "option": "幅優先検索"
+        }
+      ]
+    },
+    {
+      "question": "ツリーにノードが 1 つしかない場合、Preorder、Inorder、Postorder のトラバーサルは次のようになります。",
+      "options": [
+        {
+          "option": "空の"
+        },
+        {
+          "option": "違う"
+        },
+        {
+          "option": "同じ",
+          "is_answer": true
+        },
+        {
+          "option": "未定義"
+        }
+      ]
+    },
+    {
+      "question": "式ツリーの評価にはどのトラバーサルが使用されますか?",
+      "options": [
+        {
+          "option": "事後注文",
+          "is_answer": true
+        },
+        {
+          "option": "予約注文"
+        },
+        {
+          "option": "レベル順"
+        },
+        {
+          "option": "順番に"
+        }
+      ]
+    },
+    {
+      "question": "N 個のノードを持つバイナリ ツリーを走査する時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(N)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log N)"
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(N^2)"
+        }
+      ]
+    },
+    {
+      "question": "順序トラバーサルでは、ルート ノードが訪問されます。",
+      "options": [
+        {
+          "option": "まず"
+        },
+        {
+          "option": "最後"
+        },
+        {
+          "option": "左右のサブツリーの間",
+          "is_answer": true
+        },
+        {
+          "option": "左のサブツリーの前"
+        }
+      ]
+    },
+    {
+      "question": "ツリーを削除するにはどのトラバーサルが最適ですか?",
+      "options": [
+        {
+          "option": "事後注文",
+          "is_answer": true
+        },
+        {
+          "option": "予約注文"
+        },
+        {
+          "option": "順番に"
+        },
+        {
+          "option": "レベル順"
+        }
+      ]
+    },
+    {
+      "question": "ツリーのコピーを作成するにはどのトラバースが最適ですか?",
+      "options": [
+        {
+          "option": "順番に"
+        },
+        {
+          "option": "レベル順"
+        },
+        {
+          "option": "予約注文",
+          "is_answer": true
+        },
+        {
+          "option": "事後注文"
+        }
+      ]
+    },
+    {
+      "question": "バランスのとれたツリーにおける再帰的 Inorder トラバースの空間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(N^2)"
+        },
+        {
+          "option": "お(h)",
+          "is_answer": true
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(N)"
+        }
+      ]
+    },
+    {
+      "question": "完全なバイナリ ツリーでは、リーフ ノードの数は次のようになります。",
+      "options": [
+        {
+          "option": "n/2"
+        },
+        {
+          "option": "(n+1)/2",
+          "is_answer": true
+        },
+        {
+          "option": "2n"
+        },
+        {
+          "option": "n-1"
+        }
+      ]
+    },
+    {
+      "question": "ツリーの構造を階層形式で出力するにはどのトラバーサルが使用されますか?",
+      "options": [
+        {
+          "option": "レベル順",
+          "is_answer": true
+        },
+        {
+          "option": "順番に"
+        },
+        {
+          "option": "事後注文"
+        },
+        {
+          "option": "予約注文"
+        }
+      ]
+    },
+    {
+      "question": "Inorder トラバーサルのみが与えられた場合、二分木を再構築できますか?",
+      "options": [
+        {
+          "option": "完全なツリーの場合のみ"
+        },
+        {
+          "option": "はい"
+        },
+        {
+          "option": "いいえ",
+          "is_answer": true
+        },
+        {
+          "option": "BSTの場合のみ"
+        }
+      ]
+    },
+    {
+      "question": "どのトラバースが左のサブツリーを訪問し、次に右のサブツリーを訪問し、最後にルートを訪問しますか?",
+      "options": [
+        {
+          "option": "順番に"
+        },
+        {
+          "option": "予約注文"
+        },
+        {
+          "option": "事後注文",
+          "is_answer": true
+        },
+        {
+          "option": "レベル順"
+        }
+      ]
+    },
+    {
+      "question": "入力値 k の範囲が O(n) の場合、カウンティング ソートの時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(k log n)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "デフォルトで安定している並べ替えアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "クイックソート"
+        },
+        {
+          "option": "カウンティングソート",
+          "is_answer": true
+        },
+        {
+          "option": "選択範囲の並べ替え"
+        },
+        {
+          "option": "ヒープソート"
+        }
+      ]
+    },
+    {
+      "question": "基数ソートは、キーが次の場合に最適に機能します。",
+      "options": [
+        {
+          "option": "固定桁数の整数",
+          "is_answer": true
+        },
+        {
+          "option": "任意の長さの文字列"
+        },
+        {
+          "option": "複雑な比較ロジックを持つオブジェクト"
+        },
+        {
+          "option": "高精度の浮動小数点数"
+        }
+      ]
+    },
+    {
+      "question": "カウンティングソートを使用するための主な要件は何ですか?",
+      "options": [
+        {
+          "option": "入力値は特定の範囲内にある必要があります",
+          "is_answer": true
+        },
+        {
+          "option": "入力は浮動小数点数でなければなりません"
+        },
+        {
+          "option": "入力はすでにソートされている必要があります"
+        },
+        {
+          "option": "入力はリンクされたリストである必要があります"
+        }
+      ]
+    },
+    {
+      "question": "バケット ソートは、次の場合に最も効率的です。",
+      "options": [
+        {
+          "option": "入力サイズが非常に小さい"
+        },
+        {
+          "option": "入力には負の数値のみが含まれます"
+        },
+        {
+          "option": "入力が大きく偏っている"
+        },
+        {
+          "option": "入力は範囲全体に均一に分散されます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "カウンティングソートの空間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n + k)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(k)"
+        }
+      ]
+    },
+    {
+      "question": "基数ソートはどのような順序で数字を処理しますか?",
+      "options": [
+        {
+          "option": "ランダムな順序"
+        },
+        {
+          "option": "中桁が最初"
+        },
+        {
+          "option": "最上位桁から最下位桁まで"
+        },
+        {
+          "option": "最下位桁から最上位桁まで",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "非比較並べ替えアルゴリズムは次のうちどれですか?",
+      "options": [
+        {
+          "option": "挿入ソート"
+        },
+        {
+          "option": "基数ソート",
+          "is_answer": true
+        },
+        {
+          "option": "マージソート"
+        },
+        {
+          "option": "シェルソート"
+        }
+      ]
+    },
+    {
+      "question": "バケットソートの平均時間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n + k)",
+          "is_answer": true
+        },
+        {
+          "option": "O(k log k)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "カウンティング ソートが広範囲の入力値に適していないのはなぜですか?",
+      "options": [
+        {
+          "option": "count 配列に過剰なメモリが必要です",
+          "is_answer": true
+        },
+        {
+          "option": "O(n log n)より遅くなる"
+        },
+        {
+          "option": "負の数は扱えません"
+        },
+        {
+          "option": "安定した種類ではありません"
+        }
+      ]
+    },
+    {
+      "question": "Radix Sort では、通常、どのソート アルゴリズムがサブルーチンとして使用されますか?",
+      "options": [
+        {
+          "option": "選択範囲の並べ替え"
+        },
+        {
+          "option": "バブルソート"
+        },
+        {
+          "option": "クイックソート"
+        },
+        {
+          "option": "カウンティングソート",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分布が非常に不均一な場合、バケット ソートはどうなりますか?",
+      "options": [
+        {
+          "option": "複雑さは O(n^2) に低下します",
+          "is_answer": true
+        },
+        {
+          "option": "並べ替えに失敗します"
+        },
+        {
+          "option": "メモリ使用量が少なくなります"
+        },
+        {
+          "option": "速くなります"
+        }
+      ]
+    },
+    {
+      "question": "基数ソートの要件は次のうちどれですか?",
+      "options": [
+        {
+          "option": "キーは一意である必要があります"
+        },
+        {
+          "option": "キーは浮動小数点である必要があります"
+        },
+        {
+          "option": "キーには一貫した表現が必要です",
+          "is_answer": true
+        },
+        {
+          "option": "キーは文字列のみである必要があります"
+        }
+      ]
+    },
+    {
+      "question": "カウンティング ソートは次の例です。",
+      "options": [
+        {
+          "option": "インプレース並べ替え"
+        },
+        {
+          "option": "整数ソート",
+          "is_answer": true
+        },
+        {
+          "option": "分割して征服する"
+        },
+        {
+          "option": "比較ベースの並べ替え"
+        }
+      ]
+    },
+    {
+      "question": "基数ソートの最悪の場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(d * (n + k))",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "バケットソートでは、バケットの目的は何ですか?",
+      "options": [
+        {
+          "option": "元の配列を保存するには"
+        },
+        {
+          "option": "要素の頻度をカウントするには"
+        },
+        {
+          "option": "入力をより小さな範囲に分割するには",
+          "is_answer": true
+        },
+        {
+          "option": "要素を逆順に並べ替えるには"
+        }
+      ]
+    },
+    {
+      "question": "安定していない並べ替えアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "マージソート"
+        },
+        {
+          "option": "挿入ソート"
+        },
+        {
+          "option": "カウンティングソート"
+        },
+        {
+          "option": "ヒープソート",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "カウンティングソートの「k」の値は何ですか?",
+      "options": [
+        {
+          "option": "入力値の範囲",
+          "is_answer": true
+        },
+        {
+          "option": "バケットの数"
+        },
+        {
+          "option": "桁数"
+        },
+        {
+          "option": "要素の数"
+        }
+      ]
+    },
+    {
+      "question": "基数ソートは浮動小数点数に使用できますか?",
+      "options": [
+        {
+          "option": "はい、適切な変換を行った上で",
+          "is_answer": true
+        },
+        {
+          "option": "小さい場合のみ"
+        },
+        {
+          "option": "いいえ、整数に対してのみ機能します"
+        },
+        {
+          "option": "マイナスの場合のみ"
+        }
+      ]
+    },
+    {
+      "question": "固定長の文字列のソートに最適な非比較ソートはどれですか?",
+      "options": [
+        {
+          "option": "バケットソート"
+        },
+        {
+          "option": "カウンティングソート"
+        },
+        {
+          "option": "基数ソート",
+          "is_answer": true
+        },
+        {
+          "option": "クイックソート"
+        }
+      ]
+    },
+    {
+      "question": "ハッシュ関数の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "セキュリティのためにデータを暗号化するには"
+        },
+        {
+          "option": "大きなデータセットを小さなテーブルインデックスにマップするには",
+          "is_answer": true
+        },
+        {
+          "option": "データを損失なく圧縮するには"
+        },
+        {
+          "option": "データを昇順に並べ替えるには"
+        }
+      ]
+    },
+    {
+      "question": "各インデックスでリンクされたリストを使用する衝突解決手法はどれですか?",
+      "options": [
+        {
+          "option": "二次プロービング"
+        },
+        {
+          "option": "ダブルハッシュ"
+        },
+        {
+          "option": "個別のチェーニング",
+          "is_answer": true
+        },
+        {
+          "option": "リニアプロービング"
+        }
+      ]
+    },
+    {
+      "question": "リニアプロービングの主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "プライマリクラスタリング",
+          "is_answer": true
+        },
+        {
+          "option": "メモリオーバーフロー"
+        },
+        {
+          "option": "二次クラスタリング"
+        },
+        {
+          "option": "高い計算コスト"
+        }
+      ]
+    },
+    {
+      "question": "二次プローブでは、プローブ間の間隔は次のように決定されます。",
+      "options": [
+        {
+          "option": "乱数発生器"
+        },
+        {
+          "option": "定数値"
+        },
+        {
+          "option": "一次関数"
+        },
+        {
+          "option": "二次多項式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ダブルハッシュの公式は何ですか?",
+      "options": [
+        {
+          "option": "(ハッシュ1(キー) + i) % サイズ"
+        },
+        {
+          "option": "(ハッシュ1(キー) + i^2) % サイズ"
+        },
+        {
+          "option": "(ハッシュ 1(キー) + i * ハッシュ 2(キー)) % サイズ",
+          "is_answer": true
+        },
+        {
+          "option": "(hash1(key) * i) % サイズ"
+        }
+      ]
+    },
+    {
+      "question": "オープン アドレッシング手法は次のうちどれですか?",
+      "options": [
+        {
+          "option": "リニアプロービング",
+          "is_answer": true
+        },
+        {
+          "option": "バケットのハッシュ化"
+        },
+        {
+          "option": "個別のチェーニング"
+        },
+        {
+          "option": "リンクリストのハッシュ化"
+        }
+      ]
+    },
+    {
+      "question": "ハッシュテーブルの負荷率とは何ですか?",
+      "options": [
+        {
+          "option": "要素数 / テーブルサイズ",
+          "is_answer": true
+        },
+        {
+          "option": "コリジョン数 / テーブルサイズ"
+        },
+        {
+          "option": "テーブルサイズ / 要素数"
+        },
+        {
+          "option": "テーブルサイズ / コリジョン数"
+        }
+      ]
+    },
+    {
+      "question": "一次クラスタリングを排除する技術はどれですか?",
+      "options": [
+        {
+          "option": "個別のチェーニング"
+        },
+        {
+          "option": "ダブルハッシュ",
+          "is_answer": true
+        },
+        {
+          "option": "二次プロービング"
+        },
+        {
+          "option": "リニアプロービング"
+        }
+      ]
+    },
+    {
+      "question": "負荷率がハッシュ テーブルのしきい値を超えるとどうなりますか?",
+      "options": [
+        {
+          "option": "オーバーフロー"
+        },
+        {
+          "option": "衝突"
+        },
+        {
+          "option": "焼き直し",
+          "is_answer": true
+        },
+        {
+          "option": "削除"
+        }
+      ]
+    },
+    {
+      "question": "キーをテーブルインデックスにマッピングするために一般的に使用される関数はどれですか?",
+      "options": [
+        {
+          "option": "ビットごとの OR"
+        },
+        {
+          "option": "引き算"
+        },
+        {
+          "option": "追加"
+        },
+        {
+          "option": "モジュロ演算子",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ハッシュ テーブル内の検索の時間の複雑さは平均どのくらいですか?",
+      "options": [
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "○(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "ハッシュ テーブル内の検索の最悪の場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "衝突解決戦略は次のうちどれですか?",
+      "options": [
+        {
+          "option": "クイックソート"
+        },
+        {
+          "option": "二分探索"
+        },
+        {
+          "option": "オープンアドレッシング",
+          "is_answer": true
+        },
+        {
+          "option": "マージソート"
+        }
+      ]
+    },
+    {
+      "question": "個別のチェーンでは、衝突する要素を格納するために通常どのような構造が使用されますか?",
+      "options": [
+        {
+          "option": "キュー"
+        },
+        {
+          "option": "配列"
+        },
+        {
+          "option": "スタック"
+        },
+        {
+          "option": "リンクされたリスト",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "優れたハッシュ関数を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "ソートの高速化"
+        },
+        {
+          "option": "セキュリティの強化"
+        },
+        {
+          "option": "メモリ使用量の削減"
+        },
+        {
+          "option": "キーの均一な配布",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "どのプローブ方法が二次クラスタリングの影響を受けやすいですか?",
+      "options": [
+        {
+          "option": "リニアプロービング"
+        },
+        {
+          "option": "二次プロービング",
+          "is_answer": true
+        },
+        {
+          "option": "ダブルハッシュ"
+        },
+        {
+          "option": "個別のチェーニング"
+        }
+      ]
+    },
+    {
+      "question": "ダブルハッシュにおける 2 番目のハッシュ関数の目的は何ですか?",
+      "options": [
+        {
+          "option": "キーを並べ替えるには"
+        },
+        {
+          "option": "キーを圧縮するには"
+        },
+        {
+          "option": "初期インデックスを計算するには"
+        },
+        {
+          "option": "ステップ サイズを決定するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "個別のチェーンを使用する場合、負荷率が非常に高い場合はどうなりますか?",
+      "options": [
+        {
+          "option": "検索時間が増加する",
+          "is_answer": true
+        },
+        {
+          "option": "メモリが解放される"
+        },
+        {
+          "option": "テーブルサイズが縮小します"
+        },
+        {
+          "option": "衝突が減少する"
+        }
+      ]
+    },
+    {
+      "question": "オープンアドレッシングの欠点は次のうちどれですか?",
+      "options": [
+        {
+          "option": "鍵のサイズが制限されている"
+        },
+        {
+          "option": "遅い検索"
+        },
+        {
+          "option": "追加のメモリが必要です"
+        },
+        {
+          "option": "削除は難しい",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "焼き直しの結果は何ですか？",
+      "options": [
+        {
+          "option": "キーが再マッピングされた大きなテーブル",
+          "is_answer": true
+        },
+        {
+          "option": "小さめのテーブル"
+        },
+        {
+          "option": "削除されたキー"
+        },
+        {
+          "option": "ソートされたキー"
+        }
+      ]
+    },
+    {
+      "question": "二分探索木 (BST) の主な特性は何ですか?",
+      "options": [
+        {
+          "option": "親 < 左の子 < 右の子"
+        },
+        {
+          "option": "すべてのノードには最大 2 つの子があります"
+        },
+        {
+          "option": "右の子 < 親 < 左の子"
+        },
+        {
+          "option": "左の子 < 親 < 右の子",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "バランスの取れた BST でノードを検索する時間の計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(log n)",
+          "is_answer": true
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "BST 内の 2 つの子を持つノードを削除する場合、通常、ノードを置き換えるために何が使用されますか?",
+      "options": [
+        {
+          "option": "右のサブツリー内の最小のノード"
+        },
+        {
+          "option": "後継者または先行者の順序",
+          "is_answer": true
+        },
+        {
+          "option": "左側のサブツリーの最大のノード"
+        },
+        {
+          "option": "ルートノード"
+        }
+      ]
+    },
+    {
+      "question": "BST の順序トラバースとは常に何ですか?",
+      "options": [
+        {
+          "option": "降順に並べ替えます"
+        },
+        {
+          "option": "ランダムな順序"
+        },
+        {
+          "option": "昇順に並べ替えます",
+          "is_answer": true
+        },
+        {
+          "option": "レベルの順序"
+        }
+      ]
+    },
+    {
+      "question": "BST では、正しいサブツリーを持つノードの順序後続ノードはどこにありますか?",
+      "options": [
+        {
+          "option": "ノードの親"
+        },
+        {
+          "option": "右のサブツリーのルート"
+        },
+        {
+          "option": "右のサブツリーの左端のノード",
+          "is_answer": true
+        },
+        {
+          "option": "左のサブツリーの右端のノード"
+        }
+      ]
+    },
+    {
+      "question": "標準 BST にすでに存在する値を挿入するとどうなりますか?",
+      "options": [
+        {
+          "option": "右の子として挿入されます"
+        },
+        {
+          "option": "左の子として挿入されます"
+        },
+        {
+          "option": "ツリーのバランスが再調整されました"
+        },
+        {
+          "option": "通常は無視されるかカウンターによって処理されます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "歪んだ BST での検索の最悪の場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(log n)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "BST のリーフ ノードを削除するには、何をする必要がありますか?",
+      "options": [
+        {
+          "option": "後継品と交換してください"
+        },
+        {
+          "option": "そのノードへの親のポインタを null に設定します。",
+          "is_answer": true
+        },
+        {
+          "option": "ルートを削除する"
+        },
+        {
+          "option": "ツリーを回転させます"
+        }
+      ]
+    },
+    {
+      "question": "どの走査方法が左、ルート、右の順序でノードを訪問しますか?",
+      "options": [
+        {
+          "option": "順番に",
+          "is_answer": true
+        },
+        {
+          "option": "レベル順"
+        },
+        {
+          "option": "事後注文"
+        },
+        {
+          "option": "予約注文"
+        }
+      ]
+    },
+    {
+      "question": "二分探索ツリー内でノードが持つことができる子の最大数はいくつですか?",
+      "options": [
+        {
+          "option": "無制限"
+        },
+        {
+          "option": "3"
+        },
+        {
+          "option": "2",
+          "is_answer": true
+        },
+        {
+          "option": "1"
+        }
+      ]
+    },
+    {
+      "question": "ノードに子が 1 つしかない場合、そのノードは BST からどのように削除されますか?",
+      "options": [
+        {
+          "option": "削除できません"
+        },
+        {
+          "option": "ノードを null に設定します"
+        },
+        {
+          "option": "親と置き換えます"
+        },
+        {
+          "option": "ノードをその子に置き換えます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ノードの順序の先行者とは何ですか?",
+      "options": [
+        {
+          "option": "ノードの親"
+        },
+        {
+          "option": "ノードの値より小さい最大値",
+          "is_answer": true
+        },
+        {
+          "option": "木の根元"
+        },
+        {
+          "option": "ノードの値より大きい最小値"
+        }
+      ]
+    },
+    {
+      "question": "BST について正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "効率的な検索が可能になります",
+          "is_answer": true
+        },
+        {
+          "option": "高さは log n でなければなりません"
+        },
+        {
+          "option": "重複した値を含めることはできません"
+        },
+        {
+          "option": "それは常に完全な二分木です"
+        }
+      ]
+    },
+    {
+      "question": "単一ノードの BST の高さはどれくらいですか?",
+      "options": [
+        {
+          "option": "2"
+        },
+        {
+          "option": "0",
+          "is_answer": true
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "未定義"
+        }
+      ]
+    },
+    {
+      "question": "BST では、ルートより小さい値はどこに格納されますか?",
+      "options": [
+        {
+          "option": "ルートと同じレベル"
+        },
+        {
+          "option": "左側のサブツリーで",
+          "is_answer": true
+        },
+        {
+          "option": "右側のサブツリーで"
+        },
+        {
+          "option": "保管できません"
+        }
+      ]
+    },
+    {
+      "question": "検索にリンク リストではなく BST を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "キャッシュの局所性の向上"
+        },
+        {
+          "option": "実装が簡単"
+        },
+        {
+          "option": "メモリ使用量の削減"
+        },
+        {
+          "option": "検索時間の短縮",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "BST のルートを削除した場合、BST プロパティを維持するには何をする必要がありますか?",
+      "options": [
+        {
+          "option": "順序の後続または前任者と置換する",
+          "is_answer": true
+        },
+        {
+          "option": "ツリー全体を削除する"
+        },
+        {
+          "option": "木は修復できない"
+        },
+        {
+          "option": "任意のノードを新しいルートとして選択します"
+        }
+      ]
+    },
+    {
+      "question": "BST のどの操作で最小値を見つける必要がありますか?",
+      "options": [
+        {
+          "option": "順序の後継者を見つける",
+          "is_answer": true
+        },
+        {
+          "option": "特定の値の検索"
+        },
+        {
+          "option": "新しいノードの挿入"
+        },
+        {
+          "option": "ルートを削除する"
+        }
+      ]
+    },
+    {
+      "question": "要素 1、2、3 をこの順序で空の BST に挿入すると、結果はどうなりますか?",
+      "options": [
+        {
+          "option": "右に傾いた木",
+          "is_answer": true
+        },
+        {
+          "option": "バランスの取れた木"
+        },
+        {
+          "option": "完全な二分木"
+        },
+        {
+          "option": "左に傾いた木"
+        }
+      ]
+    },
+    {
+      "question": "バランスの取れた BST にノードを挿入する場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(log n)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "次数 m の B ツリーでは、ノードが持つことができる子の最大数はいくつですか?",
+      "options": [
+        {
+          "option": "メートル",
+          "is_answer": true
+        },
+        {
+          "option": "m-1"
+        },
+        {
+          "option": "2m"
+        },
+        {
+          "option": "m/2"
+        }
+      ]
+    },
+    {
+      "question": "データ ストレージに関して B+ ツリーと B-ツリーを区別するプロパティはどれですか?",
+      "options": [
+        {
+          "option": "B+ ツリーには内部ノードがありません"
+        },
+        {
+          "option": "B+ ツリーはバイナリ ツリーです"
+        },
+        {
+          "option": "すべてのデータはリーフ ノードに保存されます",
+          "is_answer": true
+        },
+        {
+          "option": "B ツリーは範囲クエリをサポートしていません"
+        }
+      ]
+    },
+    {
+      "question": "文字列検索に Trie を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "ハッシュ テーブルよりもメモリの使用量が少なくなります。"
+        },
+        {
+          "option": "重複キーを自動的にサポートします"
+        },
+        {
+          "option": "時間計算量は文字列の長さに比例します",
+          "is_answer": true
+        },
+        {
+          "option": "常にバランスが取れている"
+        }
+      ]
+    },
+    {
+      "question": "B+ ツリーでは、通常、リーフ ノードはどのようにリンクされますか?",
+      "options": [
+        {
+          "option": "リンクされていません"
+        },
+        {
+          "option": "リンクリストの使用",
+          "is_answer": true
+        },
+        {
+          "option": "親ノードへのポインタの使用"
+        },
+        {
+          "option": "循環キューの使用"
+        }
+      ]
+    },
+    {
+      "question": "B ツリー内のノードが最大容量を超えるとどうなりますか?",
+      "options": [
+        {
+          "option": "木が建て直される"
+        },
+        {
+          "option": "ツリーがリンクリストになる"
+        },
+        {
+          "option": "ノードが分割される",
+          "is_answer": true
+        },
+        {
+          "option": "ノードが削除されました"
+        }
+      ]
+    },
+    {
+      "question": "オートコンプリート機能の実装に最も適したデータ構造はどれですか?",
+      "options": [
+        {
+          "option": "二分探索木"
+        },
+        {
+          "option": "トライ",
+          "is_answer": true
+        },
+        {
+          "option": "キュー"
+        },
+        {
+          "option": "スタック"
+        }
+      ]
+    },
+    {
+      "question": "B ツリーでは、キーはどこに保存されますか?",
+      "options": [
+        {
+          "option": "リーフノードのみ"
+        },
+        {
+          "option": "親ノードのみ"
+        },
+        {
+          "option": "ルートノード内のみ"
+        },
+        {
+          "option": "内部ノードとリーフノードの両方で",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "n 個のキーと最小次数 t を持つ B ツリーの高さはいくらですか?",
+      "options": [
+        {
+          "option": "O(t^n)"
+        },
+        {
+          "option": "O(log_t n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "データベースのインデックス作成に B-Tree よりも B+ Tree が好まれるのはなぜですか?",
+      "options": [
+        {
+          "option": "使用するディスク容量が少なくなります"
+        },
+        {
+          "option": "リンクされたリーフノードによる範囲クエリの高速化",
+          "is_answer": true
+        },
+        {
+          "option": "より高速な単一キー検索をサポートします"
+        },
+        {
+          "option": "実装が簡単です"
+        }
+      ]
+    },
+    {
+      "question": "トライの各エッジは何を表しますか?",
+      "options": [
+        {
+          "option": "数値"
+        },
+        {
+          "option": "メモリアドレスへのポインタ"
+        },
+        {
+          "option": "完全な言葉"
+        },
+        {
+          "option": "キャラクター",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "次数 m の B ツリー内の非ルート ノードの子の最小数はいくらですか?",
+      "options": [
+        {
+          "option": "1"
+        },
+        {
+          "option": "m/2"
+        },
+        {
+          "option": "天井(m/2)",
+          "is_answer": true
+        },
+        {
+          "option": "m-1"
+        }
+      ]
+    },
+    {
+      "question": "標準のトライではどの操作が効率的ではありませんか?",
+      "options": [
+        {
+          "option": "特定のサフィックスを持つすべてのキーの検索",
+          "is_answer": true
+        },
+        {
+          "option": "削除"
+        },
+        {
+          "option": "挿入"
+        },
+        {
+          "option": "前方一致検索"
+        }
+      ]
+    },
+    {
+      "question": "データベース システムにおける B ツリーの主な目的は何ですか?",
+      "options": [
+        {
+          "option": "データを暗号化するには"
+        },
+        {
+          "option": "RAM内のデータを並べ替えるには"
+        },
+        {
+          "option": "ディスク I/O 操作を最小限にするには",
+          "is_answer": true
+        },
+        {
+          "option": "データを圧縮するには"
+        }
+      ]
+    },
+    {
+      "question": "Trie では、単語の終わりをどのようにマークするのでしょうか?",
+      "options": [
+        {
+          "option": "ブール値フラグの使用",
+          "is_answer": true
+        },
+        {
+          "option": "ノードを削除することで"
+        },
+        {
+          "option": "特殊文字を追加することで"
+        },
+        {
+          "option": "nullを指すことで"
+        }
+      ]
+    },
+    {
+      "question": "B ツリー内のキーを検索する時間の計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(log n)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "B ツリーについて正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "重複したキーを保存することはできません"
+        },
+        {
+          "option": "これらはメモリ内ストレージのみに使用されます"
+        },
+        {
+          "option": "すべてのリーフ ノードは同じレベルにあります",
+          "is_answer": true
+        },
+        {
+          "option": "それらは常にバイナリです"
+        }
+      ]
+    },
+    {
+      "question": "トライの空間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(アルファベットのサイズ * キーの長さ * キーの数)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log n)"
+        }
+      ]
+    },
+    {
+      "question": "B+ ツリーでは、内部ノードには次のものが含まれます。",
+      "options": [
+        {
+          "option": "他の内部ノードのみへのポインター"
+        },
+        {
+          "option": "何もない"
+        },
+        {
+          "option": "実際のデータ記録"
+        },
+        {
+          "option": "ルーティング用のキーのみ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "プレフィックスベースの検索に最適な構造はどれですか?",
+      "options": [
+        {
+          "option": "トライ",
+          "is_answer": true
+        },
+        {
+          "option": "ハッシュテーブル"
+        },
+        {
+          "option": "B ツリー"
+        },
+        {
+          "option": "リンクされたリスト"
+        }
+      ]
+    },
+    {
+      "question": "B ツリーで次数「m」を増やすとどのような影響がありますか?",
+      "options": [
+        {
+          "option": "木の高さを低くします",
+          "is_answer": true
+        },
+        {
+          "option": "木の高さを高くします"
+        },
+        {
+          "option": "検索が遅くなる"
+        },
+        {
+          "option": "メモリ使用量が少なくなる"
+        }
+      ]
+    },
+    {
+      "question": "無向グラフでは、頂点 u と頂点 v の間のエッジはどのように表現されるのでしょうか?",
+      "options": [
+        {
+          "option": "順序ペア (u, v) として"
+        },
+        {
+          "option": "重み付き行列 [u, v] として"
+        },
+        {
+          "option": "有向ベクトル [u, v] として"
+        },
+        {
+          "option": "順序のないペア {u, v} として",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "V 頂点を持つグラフの隣接行列の空間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(V + E)"
+        },
+        {
+          "option": "O(V)"
+        },
+        {
+          "option": "O(V^2)",
+          "is_answer": true
+        },
+        {
+          "option": "O(E^2)"
+        }
+      ]
+    },
+    {
+      "question": "有向グラフでは、すべての頂点の入次数の合計は次と等しくなります。",
+      "options": [
+        {
+          "option": "ゼロ"
+        },
+        {
+          "option": "エッジの総数",
+          "is_answer": true
+        },
+        {
+          "option": "辺の正方形"
+        },
+        {
+          "option": "頂点の数"
+        }
+      ]
+    },
+    {
+      "question": "スパース グラフではどの表現がより効率的ですか?",
+      "options": [
+        {
+          "option": "隣接リスト",
+          "is_answer": true
+        },
+        {
+          "option": "隣接行列"
+        },
+        {
+          "option": "発生率マトリックス"
+        },
+        {
+          "option": "エッジリスト"
+        }
+      ]
+    },
+    {
+      "question": "無向グラフの頂点の次数は何ですか?",
+      "options": [
+        {
+          "option": "接続されている頂点の数"
+        },
+        {
+          "option": "そこから始まるパスの数"
+        },
+        {
+          "option": "それに付随するエッジの数",
+          "is_answer": true
+        },
+        {
+          "option": "通過するサイクル数"
+        }
+      ]
+    },
+    {
+      "question": "隣接行列で、A[i][j] の値 1 は何を表しますか?",
+      "options": [
+        {
+          "option": "エッジの重みは 1"
+        },
+        {
+          "option": "エッジが存在しない"
+        },
+        {
+          "option": "頂点 i はそれ自体に接続されています"
+        },
+        {
+          "option": "i から j までエッジが存在します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "グラフの自己ループとは何ですか?",
+      "options": [
+        {
+          "option": "2 つの異なる頂点を接続するエッジ"
+        },
+        {
+          "option": "原点に戻る道"
+        },
+        {
+          "option": "頂点をそれ自体に接続するエッジ",
+          "is_answer": true
+        },
+        {
+          "option": "エッジのない頂点"
+        }
+      ]
+    },
+    {
+      "question": "重み付きグラフでは、隣接行列には通常何が格納されますか?",
+      "options": [
+        {
+          "option": "次の頂点のインデックス"
+        },
+        {
+          "option": "エッジの重さ",
+          "is_answer": true
+        },
+        {
+          "option": "頂点の次数"
+        },
+        {
+          "option": "ブール値 (0 または 1)"
+        }
+      ]
+    },
+    {
+      "question": "n 個の頂点を持つ完全なグラフについて正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "個別の頂点のすべてのペアはエッジによって接続されます",
+          "is_answer": true
+        },
+        {
+          "option": "ちょうど n 個のエッジがあります"
+        },
+        {
+          "option": "2 つの頂点が接続されていません"
+        },
+        {
+          "option": "常に有向グラフです"
+        }
+      ]
+    },
+    {
+      "question": "n 個の頂点を持つ無向グラフのエッジの最大数はいくつですか?",
+      "options": [
+        {
+          "option": "n(n-1)"
+        },
+        {
+          "option": "n(n-1)/2",
+          "is_answer": true
+        },
+        {
+          "option": "n^2"
+        },
+        {
+          "option": "n-1"
+        }
+      ]
+    },
+    {
+      "question": "隣接リストでは、リンクされたリストの各ノードは何を表しますか?",
+      "options": [
+        {
+          "option": "グラフの重み"
+        },
+        {
+          "option": "隣接する頂点",
+          "is_answer": true
+        },
+        {
+          "option": "頂点の総数"
+        },
+        {
+          "option": "頂点の次数"
+        }
+      ]
+    },
+    {
+      "question": "無向グラフのすべての頂点の次数の合計はいくらですか?",
+      "options": [
+        {
+          "option": "エッジの数が 2 倍",
+          "is_answer": true
+        },
+        {
+          "option": "エッジの数に等しい"
+        },
+        {
+          "option": "エッジの数が半分"
+        },
+        {
+          "option": "辺の数の二乗"
+        }
+      ]
+    },
+    {
+      "question": "2 つの頂点間にエッジが存在するかどうかを確認するために O(1) の時間計算量を許容できるグラフ表現はどれですか?",
+      "options": [
+        {
+          "option": "リンクされたリスト"
+        },
+        {
+          "option": "隣接リスト"
+        },
+        {
+          "option": "隣接行列",
+          "is_answer": true
+        },
+        {
+          "option": "エッジリスト"
+        }
+      ]
+    },
+    {
+      "question": "「簡易グラフ」とは何ですか?",
+      "options": [
+        {
+          "option": "自己ループも多重エッジも持たないグラフ",
+          "is_answer": true
+        },
+        {
+          "option": "完全に接続されたグラフ"
+        },
+        {
+          "option": "重みのないグラフ"
+        },
+        {
+          "option": "頂点が 1 つだけあるグラフ"
+        }
+      ]
+    },
+    {
+      "question": "有向グラフでは、頂点の出次数は何ですか?",
+      "options": [
+        {
+          "option": "頂点に接続されているエッジの総数"
+        },
+        {
+          "option": "頂点から始まるエッジの数",
+          "is_answer": true
+        },
+        {
+          "option": "出ていくエッジの重み"
+        },
+        {
+          "option": "頂点を指すエッジの数"
+        }
+      ]
+    },
+    {
+      "question": "グラフ内のパスとは何ですか?",
+      "options": [
+        {
+          "option": "エッジで接続された一連の頂点",
+          "is_answer": true
+        },
+        {
+          "option": "エッジのない頂点のセット"
+        },
+        {
+          "option": "エッジの行列表現"
+        },
+        {
+          "option": "ループのある単一の頂点"
+        }
+      ]
+    },
+    {
+      "question": "有向グラフの隣接リストについて正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "重み付きグラフを表すことはできません"
+        },
+        {
+          "option": "常に正方行列です"
+        },
+        {
+          "option": "受信エッジと送信エッジの両方を保存します"
+        },
+        {
+          "option": "各頂点の出射エッジのみを保存します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "接続グラフとは何ですか?",
+      "options": [
+        {
+          "option": "すべての頂点の次数が 1 であるグラフ"
+        },
+        {
+          "option": "単線のグラフ"
+        },
+        {
+          "option": "すべての頂点のペアの間にパスがあるグラフ",
+          "is_answer": true
+        },
+        {
+          "option": "エッジのないグラフ"
+        }
+      ]
+    },
+    {
+      "question": "グラフに V 個の頂点と E 個のエッジがある場合、隣接リストの空間複雑さはいくらですか?",
+      "options": [
+        {
+          "option": "O(V^2)"
+        },
+        {
+          "option": "O(V)"
+        },
+        {
+          "option": "O(エ)"
+        },
+        {
+          "option": "O(V + E)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "有向グラフの頂点の次数は何ですか?",
+      "options": [
+        {
+          "option": "出次数のみ"
+        },
+        {
+          "option": "インディグリーのみ"
+        },
+        {
+          "option": "セルフループ数"
+        },
+        {
+          "option": "入次数と出次数の合計",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "幅優先検索 (BFS) の実装に主に使用されるデータ構造はどれですか?",
+      "options": [
+        {
+          "option": "グラフ"
+        },
+        {
+          "option": "木"
+        },
+        {
+          "option": "キュー",
+          "is_answer": true
+        },
+        {
+          "option": "スタック"
+        }
+      ]
+    },
+    {
+      "question": "深さ優先検索 (DFS) を反復的に実装するために通常どのデータ構造が使用されますか?",
+      "options": [
+        {
+          "option": "キュー"
+        },
+        {
+          "option": "ヒープ"
+        },
+        {
+          "option": "リンクされたリスト"
+        },
+        {
+          "option": "スタック",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "V 頂点と E エッジを持つグラフにおける BFS の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(V^2)"
+        },
+        {
+          "option": "O(E^2)"
+        },
+        {
+          "option": "O(V + E)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V * E)"
+        }
+      ]
+    },
+    {
+      "question": "DFS では、ノードを再帰的に探索するためにどのアプローチが一般的に使用されますか?",
+      "options": [
+        {
+          "option": "ハッシュマップ"
+        },
+        {
+          "option": "関数呼び出しスタック",
+          "is_answer": true
+        },
+        {
+          "option": "優先キュー"
+        },
+        {
+          "option": "キュー"
+        }
+      ]
+    },
+    {
+      "question": "重み付けされていないグラフで最短パスを見つけるには、どのトラバーサル アルゴリズムが最適ですか?",
+      "options": [
+        {
+          "option": "DFS"
+        },
+        {
+          "option": "プリムの"
+        },
+        {
+          "option": "BFS",
+          "is_answer": true
+        },
+        {
+          "option": "ディクストラ"
+        }
+      ]
+    },
+    {
+      "question": "最悪の場合の BFS のスペースの複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(エ)"
+        },
+        {
+          "option": "O(log V)"
+        },
+        {
+          "option": "O(V)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V * E)"
+        }
+      ]
+    },
+    {
+      "question": "どの走査方法がノードをレベルごとに訪問しますか?",
+      "options": [
+        {
+          "option": "DFS"
+        },
+        {
+          "option": "順番に"
+        },
+        {
+          "option": "注文後"
+        },
+        {
+          "option": "BFS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "無向グラフで連結成分を見つけるには、どのアルゴリズムを使用できますか?",
+      "options": [
+        {
+          "option": "クイックソート"
+        },
+        {
+          "option": "二分探索"
+        },
+        {
+          "option": "DFS または BFS",
+          "is_answer": true
+        },
+        {
+          "option": "マージソート"
+        }
+      ]
+    },
+    {
+      "question": "メモリ使用量に関する BFS と DFS の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "BFS は常に高速です"
+        },
+        {
+          "option": "DFS は幅の広いグラフに対してより多くのメモリを使用します"
+        },
+        {
+          "option": "DFS は常に高速です"
+        },
+        {
+          "option": "BFS は幅の広いグラフに対してより多くのメモリを使用します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DFS トラバーサルにおいて、ノードに未訪問の隣接ノードがない場合はどうなりますか?",
+      "options": [
+        {
+          "option": "再起動"
+        },
+        {
+          "option": "終了"
+        },
+        {
+          "option": "スキップ"
+        },
+        {
+          "option": "バックトラック",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "BFS について正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "可能な限り深くまで入ります"
+        },
+        {
+          "option": "グラフには適さない"
+        },
+        {
+          "option": "再帰を使用します"
+        },
+        {
+          "option": "次の深さに移動する前に、現在の深さですべての近隣を探索します。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DFS の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(V + E)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V^2)"
+        },
+        {
+          "option": "O(V * E)"
+        },
+        {
+          "option": "O(log V)"
+        }
+      ]
+    },
+    {
+      "question": "グラフ内のサイクルを検出するにはどのアルゴリズムが適していますか?",
+      "options": [
+        {
+          "option": "二分探索"
+        },
+        {
+          "option": "線形探索"
+        },
+        {
+          "option": "BFS"
+        },
+        {
+          "option": "DFS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "グラフ走査における「訪問済み」配列の目的は何ですか?",
+      "options": [
+        {
+          "option": "エッジを数えるには"
+        },
+        {
+          "option": "ノード値を保存するには"
+        },
+        {
+          "option": "グラフを並べ替えるには"
+        },
+        {
+          "option": "無限ループを防ぐには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "BFS は有向グラフで使用できますか?",
+      "options": [
+        {
+          "option": "いいえ"
+        },
+        {
+          "option": "はい",
+          "is_answer": true
+        },
+        {
+          "option": "それが木である場合に限り、"
+        },
+        {
+          "option": "非周期の場合のみ"
+        }
+      ]
+    },
+    {
+      "question": "非常に深いグラフの場合、どの走査がよりメモリ効率がよいでしょうか?",
+      "options": [
+        {
+          "option": "どちらでもない"
+        },
+        {
+          "option": "どちらも等しい"
+        },
+        {
+          "option": "DFS"
+        },
+        {
+          "option": "BFS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ツリー上の DFS トラバーサルの結果は何ですか?",
+      "options": [
+        {
+          "option": "レベル順"
+        },
+        {
+          "option": "事前注文、注文中、または注文後",
+          "is_answer": true
+        },
+        {
+          "option": "ランダムな順序"
+        },
+        {
+          "option": "並べ替えられた順序"
+        }
+      ]
+    },
+    {
+      "question": "BFS でアクセスされるノードを追跡するためにどのデータ構造が使用されますか?",
+      "options": [
+        {
+          "option": "キュー",
+          "is_answer": true
+        },
+        {
+          "option": "スタック"
+        },
+        {
+          "option": "優先キュー"
+        },
+        {
+          "option": "配列"
+        }
+      ]
+    },
+    {
+      "question": "切断されたグラフで BFS を実行するとどうなりますか?",
+      "options": [
+        {
+          "option": "すべてのノードを訪問します"
+        },
+        {
+          "option": "クラッシュする"
+        },
+        {
+          "option": "無限ループに入ってしまいます"
+        },
+        {
+          "option": "開始コンポーネント内のノードのみを訪問します",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "トポロジカルソートではどのトラバーサルがよく使用されますか?",
+      "options": [
+        {
+          "option": "ヒープソート"
+        },
+        {
+          "option": "二分探索"
+        },
+        {
+          "option": "DFS",
+          "is_answer": true
+        },
+        {
+          "option": "BFS"
+        }
+      ]
+    },
+    {
+      "question": "バイナリ ヒープを使用したダイクストラ アルゴリズムの時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O((V+E) log V)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V^2)"
+        },
+        {
+          "option": "O(V log V)"
+        },
+        {
+          "option": "O(EログE)"
+        }
+      ]
+    },
+    {
+      "question": "グラフ内の負の重みサイクルを検出できるアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "ベルマン・フォード",
+          "is_answer": true
+        },
+        {
+          "option": "ディクストラ"
+        },
+        {
+          "option": "フロイド・ウォーシャル"
+        },
+        {
+          "option": "プリムの"
+        }
+      ]
+    },
+    {
+      "question": "フロイド・ウォーシャルアルゴリズムの時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(V^3)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V^2)"
+        },
+        {
+          "option": "O(V*E)"
+        },
+        {
+          "option": "O(V^2 log V)"
+        }
+      ]
+    },
+    {
+      "question": "グラフに次のものが含まれる場合、ダイクストラのアルゴリズムは失敗します。",
+      "options": [
+        {
+          "option": "サイクル"
+        },
+        {
+          "option": "複数のエッジ"
+        },
+        {
+          "option": "接続されていないコンポーネント"
+        },
+        {
+          "option": "負のエッジの重み",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Bellman-Ford アルゴリズムはすべてのエッジを何回緩和しますか?",
+      "options": [
+        {
+          "option": "V-1",
+          "is_answer": true
+        },
+        {
+          "option": "E"
+        },
+        {
+          "option": "V+E"
+        },
+        {
+          "option": "V"
+        }
+      ]
+    },
+    {
+      "question": "全ペア最短経路問題に最も適したアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "フロイド・ウォーシャル",
+          "is_answer": true
+        },
+        {
+          "option": "ベルマン・フォード"
+        },
+        {
+          "option": "BFS"
+        },
+        {
+          "option": "ディクストラ"
+        }
+      ]
+    },
+    {
+      "question": "フロイド・ウォーシャルアルゴリズムの空間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(V^2)",
+          "is_answer": true
+        },
+        {
+          "option": "O(エ)"
+        },
+        {
+          "option": "O(V)"
+        },
+        {
+          "option": "O(V^3)"
+        }
+      ]
+    },
+    {
+      "question": "ダイクストラのアルゴリズムでは、最短距離ノードを抽出するために通常どのようなデータ構造が使用されますか?",
+      "options": [
+        {
+          "option": "リンクされたリスト"
+        },
+        {
+          "option": "キュー"
+        },
+        {
+          "option": "スタック"
+        },
+        {
+          "option": "優先キュー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Bellman-Ford アルゴリズムの時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(V*E)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V^2)"
+        },
+        {
+          "option": "O(V^3)"
+        },
+        {
+          "option": "O(E log V)"
+        }
+      ]
+    },
+    {
+      "question": "Floyd-Warshall アルゴリズムではどのテクニックが使用されていますか?",
+      "options": [
+        {
+          "option": "後戻り"
+        },
+        {
+          "option": "貪欲な"
+        },
+        {
+          "option": "動的プログラミング",
+          "is_answer": true
+        },
+        {
+          "option": "分割して征服する"
+        }
+      ]
+    },
+    {
+      "question": "ダイクストラのアルゴリズムはどのパラダイムに基づいていますか?",
+      "options": [
+        {
+          "option": "動的プログラミング"
+        },
+        {
+          "option": "分割して征服する"
+        },
+        {
+          "option": "ブルートフォース"
+        },
+        {
+          "option": "貪欲な",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "グラフに負の重みサイクルがない場合、Bellman-Ford は次の最短経路を正しく見つけます。",
+      "options": [
+        {
+          "option": "O(E log V)"
+        },
+        {
+          "option": "O(V^3)"
+        },
+        {
+          "option": "O(V^2)"
+        },
+        {
+          "option": "O(V*E)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ベルマン・フォードに対するダイクストラの主な利点は何ですか?",
+      "options": [
+        {
+          "option": "負のサイクルに対処する"
+        },
+        {
+          "option": "メモリ使用量の削減"
+        },
+        {
+          "option": "実行時間の短縮",
+          "is_answer": true
+        },
+        {
+          "option": "よりシンプルな実装"
+        }
+      ]
+    },
+    {
+      "question": "Floyd-Warshall では、距離行列は次のように初期化されます。",
+      "options": [
+        {
+          "option": "全員ゼロ"
+        },
+        {
+          "option": "非エッジの場合は無限大",
+          "is_answer": true
+        },
+        {
+          "option": "ワン・フォー・オール"
+        },
+        {
+          "option": "負の無限大"
+        }
+      ]
+    },
+    {
+      "question": "スパースグラフではどのアルゴリズムが最も効率的ですか?",
+      "options": [
+        {
+          "option": "ディクストラ",
+          "is_answer": true
+        },
+        {
+          "option": "ベルマン・フォード"
+        },
+        {
+          "option": "フロイド・ウォーシャル"
+        },
+        {
+          "option": "行列乗算"
+        }
+      ]
+    },
+    {
+      "question": "負のエッジを持つグラフでダイクストラを実行するとどうなるでしょうか?",
+      "options": [
+        {
+          "option": "周期を検知してくれる"
+        },
+        {
+          "option": "より速く実行されます"
+        },
+        {
+          "option": "必ずクラッシュするよ"
+        },
+        {
+          "option": "誤った結果が生じる可能性があります",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Floyd-Warshall アルゴリズムを使用して、以下を見つけることができます。",
+      "options": [
+        {
+          "option": "最小スパニングツリー"
+        },
+        {
+          "option": "トポロジカルソート"
+        },
+        {
+          "option": "推移閉包",
+          "is_answer": true
+        },
+        {
+          "option": "最大流量"
+        }
+      ]
+    },
+    {
+      "question": "Bellman-Ford では、V-1 反復後にノードまでの距離が減少すると、次のことを示します。",
+      "options": [
+        {
+          "option": "マイナスの体重サイクル",
+          "is_answer": true
+        },
+        {
+          "option": "アルゴリズムエラー"
+        },
+        {
+          "option": "最適なパスが見つかりました"
+        },
+        {
+          "option": "切り離されたグラフ"
+        }
+      ]
+    },
+    {
+      "question": "DAG 内の最短パスを見つけるにはどのアルゴリズムが適していますか?",
+      "options": [
+        {
+          "option": "フロイド・ウォーシャル"
+        },
+        {
+          "option": "ベルマン・フォード"
+        },
+        {
+          "option": "トポロジカルソートベースのアプローチ",
+          "is_answer": true
+        },
+        {
+          "option": "ディクストラ"
+        }
+      ]
+    },
+    {
+      "question": "ダイクストラのアルゴリズムが正しく機能するための主な制約は何ですか?",
+      "options": [
+        {
+          "option": "有向グラフ"
+        },
+        {
+          "option": "サイクルなし"
+        },
+        {
+          "option": "負でないエッジの重み",
+          "is_answer": true
+        },
+        {
+          "option": "接続されたグラフ"
+        }
+      ]
+    },
+    {
+      "question": "n 個のノードを持つ AVL ツリーの最大の高さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(log n)",
+          "is_answer": true
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "AVL ツリーでは、ノードのバランス係数の範囲はどれくらいですか?",
+      "options": [
+        {
+          "option": "0、1"
+        },
+        {
+          "option": "-2、-1、0、1、2"
+        },
+        {
+          "option": "-1、0、1",
+          "is_answer": true
+        },
+        {
+          "option": "-1、0"
+        }
+      ]
+    },
+    {
+      "question": "ノードが左側の子の左側のサブツリーに挿入される場合、どの回転が必要ですか?",
+      "options": [
+        {
+          "option": "右回転",
+          "is_answer": true
+        },
+        {
+          "option": "左回転"
+        },
+        {
+          "option": "左右回転"
+        },
+        {
+          "option": "左右回転"
+        }
+      ]
+    },
+    {
+      "question": "赤黒ツリーのルート ノードの色は何ですか?",
+      "options": [
+        {
+          "option": "上記のどれでもない"
+        },
+        {
+          "option": "ブラック",
+          "is_answer": true
+        },
+        {
+          "option": "赤"
+        },
+        {
+          "option": "赤か黒のどちらか"
+        }
+      ]
+    },
+    {
+      "question": "AVL ツリーの LR (左右) の不均衡にはどの回転が使用されますか?",
+      "options": [
+        {
+          "option": "単一の右回転"
+        },
+        {
+          "option": "単一の左回転"
+        },
+        {
+          "option": "子で左回転、次に親で右回転",
+          "is_answer": true
+        },
+        {
+          "option": "子で右回転、次に親で左回転"
+        }
+      ]
+    },
+    {
+      "question": "赤黒ツリーでは、赤いノードに関するプロパティは何ですか?",
+      "options": [
+        {
+          "option": "赤いノードには黒い子が必要です"
+        },
+        {
+          "option": "赤色のノードはリーフ ノードである必要があります"
+        },
+        {
+          "option": "赤いノードは黒い子を持つことができません"
+        },
+        {
+          "option": "赤いノードは赤い子を持つことができません",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AVL ツリー内での検索の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(log n)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ルートからヌル ノードまでのすべてのパスに、赤黒ツリー内の同じ数の黒ノードがあることを保証するプロパティはどれですか?",
+      "options": [
+        {
+          "option": "黒高特性",
+          "is_answer": true
+        },
+        {
+          "option": "ルートノードのプロパティ"
+        },
+        {
+          "option": "レッドノードプロパティ"
+        },
+        {
+          "option": "リーフノードのプロパティ"
+        }
+      ]
+    },
+    {
+      "question": "AVL ツリーで削除が成功した後、ノードのバランス係数はどうなりますか?",
+      "options": [
+        {
+          "option": "無効となります"
+        },
+        {
+          "option": "一定のままです"
+        },
+        {
+          "option": "変更される可能性があり、リバランスが必要になります",
+          "is_answer": true
+        },
+        {
+          "option": "必ずゼロになる"
+        }
+      ]
+    },
+    {
+      "question": "赤黒ツリーでは、葉のノードは何とみなされますか?",
+      "options": [
+        {
+          "option": "黒の NIL ノード",
+          "is_answer": true
+        },
+        {
+          "option": "赤いノード"
+        },
+        {
+          "option": "ルートノード"
+        },
+        {
+          "option": "空のノード"
+        }
+      ]
+    },
+    {
+      "question": "AVL ツリーで RL (Right-Left) の不均衡が発生した場合、どの回転が実行されますか?",
+      "options": [
+        {
+          "option": "子で左回転、次に親で右回転"
+        },
+        {
+          "option": "単一の左回転"
+        },
+        {
+          "option": "単一の右回転"
+        },
+        {
+          "option": "子で右回転、次に親で左回転",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AVL ツリーと比べて Red-Black ツリーを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "メモリ使用量の削減"
+        },
+        {
+          "option": "挿入および削除時の回転の減少",
+          "is_answer": true
+        },
+        {
+          "option": "よりシンプルな実装"
+        },
+        {
+          "option": "検索時間の短縮"
+        }
+      ]
+    },
+    {
+      "question": "ノードのバランス係数は何として定義されますか?",
+      "options": [
+        {
+          "option": "左のノードの合計 - 右のノードの合計"
+        },
+        {
+          "option": "高さ(左のサブツリー) + 高さ(右のサブツリー)"
+        },
+        {
+          "option": "高さ(右のサブツリー) - 高さ(左のサブツリー)"
+        },
+        {
+          "option": "高さ(左のサブツリー) - 高さ(右のサブツリー)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "赤黒ツリーで、ノードが赤の場合、その親は何でなければなりませんか?",
+      "options": [
+        {
+          "option": "ブラック",
+          "is_answer": true
+        },
+        {
+          "option": "赤か黒のどちらか"
+        },
+        {
+          "option": "赤"
+        },
+        {
+          "option": "ヌル"
+        }
+      ]
+    },
+    {
+      "question": "AVL ツリーへの挿入の最悪の場合の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(log n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "自己平衡型二分探索木は次のうちどれですか?",
+      "options": [
+        {
+          "option": "トライ"
+        },
+        {
+          "option": "B ツリー"
+        },
+        {
+          "option": "バイナリ ヒープ"
+        },
+        {
+          "option": "AVL ツリー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AVL ツリー内でノードが持つことができる子の最大数は何ですか?",
+      "options": [
+        {
+          "option": "4"
+        },
+        {
+          "option": "3"
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "2",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "赤黒ツリーでは、NIL ノードの色は何色ですか?",
+      "options": [
+        {
+          "option": "赤"
+        },
+        {
+          "option": "ホワイト"
+        },
+        {
+          "option": "ブラック",
+          "is_answer": true
+        },
+        {
+          "option": "透明"
+        }
+      ]
+    },
+    {
+      "question": "AVL ツリーで右回転はいつ実行されますか?",
+      "options": [
+        {
+          "option": "右のサブツリーが重すぎる場合"
+        },
+        {
+          "option": "左側のサブツリーが重すぎる場合",
+          "is_answer": true
+        },
+        {
+          "option": "木のバランスが取れているとき"
+        },
+        {
+          "option": "ルートがnullの場合"
+        }
+      ]
+    },
+    {
+      "question": "優先キューを効率的に実装するにはどのデータ構造が使用されますか?",
+      "options": [
+        {
+          "option": "配列"
+        },
+        {
+          "option": "リンクされたリスト"
+        },
+        {
+          "option": "スタック"
+        },
+        {
+          "option": "ヒープ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "パス圧縮とランクによる結合を備えた DSU を使用した Kruskal のアルゴリズムの時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(V + E)"
+        },
+        {
+          "option": "O(E log V)"
+        },
+        {
+          "option": "O(EログE)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V^2)"
+        }
+      ]
+    },
+    {
+      "question": "最小重みエッジを効率的に選択するために、Prim のアルゴリズムで主に使用されるデータ構造はどれですか?",
+      "options": [
+        {
+          "option": "リンクされたリスト"
+        },
+        {
+          "option": "優先キュー",
+          "is_answer": true
+        },
+        {
+          "option": "スタック"
+        },
+        {
+          "option": "キュー"
+        }
+      ]
+    },
+    {
+      "question": "クラスカルのアルゴリズムでは、Disjoint Set Union (DSU) データ構造の目的は何ですか?",
+      "options": [
+        {
+          "option": "パスの長さを計算するには"
+        },
+        {
+          "option": "頂点を保存するには"
+        },
+        {
+          "option": "エッジを並べ替えるには"
+        },
+        {
+          "option": "周期を検出するには",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "バイナリ ヒープを使用した Prim のアルゴリズムの時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(E + V log V)"
+        },
+        {
+          "option": "O(V log V)"
+        },
+        {
+          "option": "O(E log V)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V^2)"
+        }
+      ]
+    },
+    {
+      "question": "MST を見つけるために、スパース グラフに一般的に好まれるアルゴリズムはどれですか?",
+      "options": [
+        {
+          "option": "クラスカルのアルゴリズム",
+          "is_answer": true
+        },
+        {
+          "option": "フロイド・ウォーシャル"
+        },
+        {
+          "option": "ベルマン・フォード"
+        },
+        {
+          "option": "プリムのアルゴリズム"
+        }
+      ]
+    },
+    {
+      "question": "クラスカルのアルゴリズムで既に同じセット内にある 2 つの頂点を接続するエッジを追加するとどうなるでしょうか?",
+      "options": [
+        {
+          "option": "2 つのコンポーネントをマージします"
+        },
+        {
+          "option": "MSTに追加されました"
+        },
+        {
+          "option": "MST 重みを更新します"
+        },
+        {
+          "option": "サイクルが作成され、無視されます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Prim のアルゴリズムはどのアルゴリズム パラダイムに基づいていますか?",
+      "options": [
+        {
+          "option": "分割して征服する"
+        },
+        {
+          "option": "動的プログラミング"
+        },
+        {
+          "option": "貪欲なアプローチ",
+          "is_answer": true
+        },
+        {
+          "option": "後戻り"
+        }
+      ]
+    },
+    {
+      "question": "DSU では、「パス圧縮」の最適化は何を行いますか?",
+      "options": [
+        {
+          "option": "木の高さを高くします"
+        },
+        {
+          "option": "エッジの数を減らします"
+        },
+        {
+          "option": "エッジを並べ替えます"
+        },
+        {
+          "option": "ツリー構造を平坦化する",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "V 頂点を持つグラフの MST の結果は何ですか?",
+      "options": [
+        {
+          "option": "V-1 エッジを持つツリー",
+          "is_answer": true
+        },
+        {
+          "option": "V エッジの木"
+        },
+        {
+          "option": "V+1 エッジを持つグラフ"
+        },
+        {
+          "option": "切り離されたグラフ"
+        }
+      ]
+    },
+    {
+      "question": "クラスカルのアルゴリズムについて正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "密なグラフでは Prim よりも遅い"
+        },
+        {
+          "option": "頂点で動作します"
+        },
+        {
+          "option": "エッジでも機能します",
+          "is_answer": true
+        },
+        {
+          "option": "有向グラフでのみ機能します"
+        }
+      ]
+    },
+    {
+      "question": "DSU で「ランク別ユニオン」を使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "メモリ使用量を削減します"
+        },
+        {
+          "option": "エッジソートを高速化します"
+        },
+        {
+          "option": "ノードを並べ替えます"
+        },
+        {
+          "option": "樹高を低く抑えます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "グラフに同じ最小重みを持つ複数のエッジがある場合、いくつの MST を含めることができますか?",
+      "options": [
+        {
+          "option": "おそらく 1 つ以上",
+          "is_answer": true
+        },
+        {
+          "option": "まさに 1 つ"
+        },
+        {
+          "option": "ゼロ"
+        },
+        {
+          "option": "2つだけ"
+        }
+      ]
+    },
+    {
+      "question": "Prim のアルゴリズムは以下から始まります。",
+      "options": [
+        {
+          "option": "最大次数の頂点"
+        },
+        {
+          "option": "グラフのルート"
+        },
+        {
+          "option": "最小重量のエッジ"
+        },
+        {
+          "option": "任意の頂点",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "クラスカルのアルゴリズムの空間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(V + E)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log V)"
+        },
+        {
+          "option": "○(1)"
+        },
+        {
+          "option": "O(V^2)"
+        }
+      ]
+    },
+    {
+      "question": "DSU の標準操作ではない操作はどれですか?",
+      "options": [
+        {
+          "option": "メイクセット"
+        },
+        {
+          "option": "ユニオン"
+        },
+        {
+          "option": "探す"
+        },
+        {
+          "option": "削除",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Prim のアルゴリズムでは、優先キューには何が格納されますか?",
+      "options": [
+        {
+          "option": "隣接マトリックス全体"
+        },
+        {
+          "option": "頂点のみ"
+        },
+        {
+          "option": "(重み、頂点) ペア",
+          "is_answer": true
+        },
+        {
+          "option": "エッジウェイトのみ"
+        }
+      ]
+    },
+    {
+      "question": "Kruskal のアルゴリズムは、次の方法でエッジを並べ替えるので効率的です。",
+      "options": [
+        {
+          "option": "到着時間"
+        },
+        {
+          "option": "学位"
+        },
+        {
+          "option": "重量",
+          "is_answer": true
+        },
+        {
+          "option": "頂点インデックス"
+        }
+      ]
+    },
+    {
+      "question": "Prim のアルゴリズムは負のエッジの重みを持つグラフでも機能しますか?",
+      "options": [
+        {
+          "option": "はい",
+          "is_answer": true
+        },
+        {
+          "option": "グラフが接続されている場合のみ"
+        },
+        {
+          "option": "グラフが非循環の場合のみ"
+        },
+        {
+          "option": "いいえ"
+        }
+      ]
+    },
+    {
+      "question": "DSU の「検索」操作の目的は何ですか?",
+      "options": [
+        {
+          "option": "MST 重量を見つけるには"
+        },
+        {
+          "option": "エッジの数を求めるには"
+        },
+        {
+          "option": "集合の代表を見つけるには",
+          "is_answer": true
+        },
+        {
+          "option": "最短経路を見つけるには"
+        }
+      ]
+    },
+    {
+      "question": "MST が存在するための要件は次のうちどれですか?",
+      "options": [
+        {
+          "option": "グラフは二部構成でなければなりません"
+        },
+        {
+          "option": "グラフは接続されている必要があります",
+          "is_answer": true
+        },
+        {
+          "option": "グラフにはサイクルがあってはなりません"
+        },
+        {
+          "option": "グラフは方向を指定する必要があります"
+        }
+      ]
+    },
+    {
+      "question": "アクティビティ選択問題の主な目的は何ですか?",
+      "options": [
+        {
+          "option": "アクティビティに費やす合計時間を最小限に抑えるには"
+        },
+        {
+          "option": "重複しないアクティビティの最大数を選択するには",
+          "is_answer": true
+        },
+        {
+          "option": "最も利益の高いアクティビティを選択するには"
+        },
+        {
+          "option": "最長期間のアクティビティを選択するには"
+        }
+      ]
+    },
+    {
+      "question": "ハフマンコーディングを効率的に実装するには、どのデータ構造が一般的に使用されますか?",
+      "options": [
+        {
+          "option": "キュー"
+        },
+        {
+          "option": "スタック"
+        },
+        {
+          "option": "リンクされたリスト"
+        },
+        {
+          "option": "優先キュー",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分数ナップサック問題における貪欲な選択基準は何ですか?",
+      "options": [
+        {
+          "option": "最高の価値重量比",
+          "is_answer": true
+        },
+        {
+          "option": "最高値"
+        },
+        {
+          "option": "最低重量"
+        },
+        {
+          "option": "最小の価値重量比"
+        }
+      ]
+    },
+    {
+      "question": "貪欲アルゴリズムを使用して解決するには、問題がどのような特性を持っていなければなりませんか?",
+      "options": [
+        {
+          "option": "貪欲な選択特性と最適な部分構造",
+          "is_answer": true
+        },
+        {
+          "option": "動的プログラミングのプロパティ"
+        },
+        {
+          "option": "バックトラッキングプロパティ"
+        },
+        {
+          "option": "財産を分割して征服する"
+        }
+      ]
+    },
+    {
+      "question": "ハフマン符号化はどのタイプのアルゴリズムの一例ですか?",
+      "options": [
+        {
+          "option": "分割して征服する"
+        },
+        {
+          "option": "貪欲なアルゴリズム",
+          "is_answer": true
+        },
+        {
+          "option": "ブルートフォース"
+        },
+        {
+          "option": "動的プログラミング"
+        }
+      ]
+    },
+    {
+      "question": "ソート後の貪欲なアプローチを使用したアクティビティ選択問題の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "○(1)"
+        }
+      ]
+    },
+    {
+      "question": "フラクショナル ナップサック問題について正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "最適なソリューションを得るには動的プログラミングが必要です"
+        },
+        {
+          "option": "貪欲なアプローチを使用して最適に解決できる",
+          "is_answer": true
+        },
+        {
+          "option": "重みが分数の場合は解けません"
+        },
+        {
+          "option": "NP困難問題です"
+        }
+      ]
+    },
+    {
+      "question": "ハフマンコーディングでは、リーフノードは何を表しますか?",
+      "options": [
+        {
+          "option": "周波数"
+        },
+        {
+          "option": "キャラクター",
+          "is_answer": true
+        },
+        {
+          "option": "バイナリコード"
+        },
+        {
+          "option": "内部ノード"
+        }
+      ]
+    },
+    {
+      "question": "「Greedy Choice プロパティ」とは次のことを意味します。",
+      "options": [
+        {
+          "option": "局所的な最適値を選択することで、全体的な最適値に到達できます。",
+          "is_answer": true
+        },
+        {
+          "option": "問題は逆に解決しなければなりません"
+        },
+        {
+          "option": "考えられる解決策をすべて確認する必要があります"
+        },
+        {
+          "option": "最後のステップのみを考慮します"
+        }
+      ]
+    },
+    {
+      "question": "0/1 ナップサックとフラクショナル ナップサックの主な違いは何ですか?",
+      "options": [
+        {
+          "option": "分数ナップザックには再帰が必要です"
+        },
+        {
+          "option": "0/1 ナップザックの方が解決しやすい"
+        },
+        {
+          "option": "違いはありません"
+        },
+        {
+          "option": "端数では項目の一部を取得できます",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "最適なプレフィックス コードを構築するためにどのアルゴリズムが使用されますか?",
+      "options": [
+        {
+          "option": "ダイクストラのアルゴリズム"
+        },
+        {
+          "option": "プリムのアルゴリズム"
+        },
+        {
+          "option": "ハフマンコーディング",
+          "is_answer": true
+        },
+        {
+          "option": "クラスカルのアルゴリズム"
+        }
+      ]
+    },
+    {
+      "question": "アクティビティ選択問題に対する貪欲な戦略とは何ですか?",
+      "options": [
+        {
+          "option": "持続時間が最も短いアクティビティを選択してください"
+        },
+        {
+          "option": "最も早く終了するアクティビティを選択してください",
+          "is_answer": true
+        },
+        {
+          "option": "最も早く開始するアクティビティを選択してください"
+        },
+        {
+          "option": "最長期間のアクティビティを選択してください"
+        }
+      ]
+    },
+    {
+      "question": "ハフマンコーディングでは、文字のコードの長さは次のように決定されます。",
+      "options": [
+        {
+          "option": "その周波数"
+        },
+        {
+          "option": "ハフマンツリーの深さ",
+          "is_answer": true
+        },
+        {
+          "option": "総文字数"
+        },
+        {
+          "option": "アルファベット順"
+        }
+      ]
+    },
+    {
+      "question": "貪欲なアルゴリズムは一般的に次のとおりです。",
+      "options": [
+        {
+          "option": "動的プログラミングより高速",
+          "is_answer": true
+        },
+        {
+          "option": "動的プログラミングより遅い"
+        },
+        {
+          "option": "バックトラッキングよりも多くのメモリが必要"
+        },
+        {
+          "option": "あらゆる問題に対して常に最適な解決策を導き出す"
+        }
+      ]
+    },
+    {
+      "question": "貪欲なアルゴリズムの典型的な例は次のうちどれですか?",
+      "options": [
+        {
+          "option": "フィボナッチ数列"
+        },
+        {
+          "option": "ハノイの塔"
+        },
+        {
+          "option": "ディクストラの最短道",
+          "is_answer": true
+        },
+        {
+          "option": "マージソート"
+        }
+      ]
+    },
+    {
+      "question": "貪欲アルゴリズムを使用する主な利点は何ですか?",
+      "options": [
+        {
+          "option": "すべての NP 完全問題を解く能力"
+        },
+        {
+          "option": "メモリ使用量が少ない"
+        },
+        {
+          "option": "グローバルな最適性を保証"
+        },
+        {
+          "option": "効率性とシンプルさ",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ハフマンコーディングの文脈において、「最適な部分構造」とは何ですか?",
+      "options": [
+        {
+          "option": "すべてのリーフ ノードは同じレベルにある必要があります"
+        },
+        {
+          "option": "ルートは最小の周波数を持つ必要があります"
+        },
+        {
+          "option": "最適なツリーは最適なサブツリーから構築されます",
+          "is_answer": true
+        },
+        {
+          "option": "木のバランスが取れていなければなりません"
+        }
+      ]
+    },
+    {
+      "question": "変化をもたらす問題を解決するための貪欲なアプローチは次のうちどれですか?",
+      "options": [
+        {
+          "option": "ランダムにコインを選ぶ"
+        },
+        {
+          "option": "常に最大額面のコインを選択してください",
+          "is_answer": true
+        },
+        {
+          "option": "最小額面のコインを選ぶ"
+        },
+        {
+          "option": "動的プログラミングを使用する"
+        }
+      ]
+    },
+    {
+      "question": "貪欲なアルゴリズムに貪欲な選択のプロパティがない場合はどうなりますか?",
+      "options": [
+        {
+          "option": "最適な解決策が得られない可能性があります",
+          "is_answer": true
+        },
+        {
+          "option": "より速く実行されます"
+        },
+        {
+          "option": "必ず失敗するよ"
+        },
+        {
+          "option": "動的計画法の問題になります"
+        }
+      ]
+    },
+    {
+      "question": "最小スパニング ツリーを見つけるために使用される貪欲なアルゴリズムは次のうちどれですか?",
+      "options": [
+        {
+          "option": "クラスカルのアルゴリズム",
+          "is_answer": true
+        },
+        {
+          "option": "ベルマン・フォードアルゴリズム"
+        },
+        {
+          "option": "ダイクストラのアルゴリズム"
+        },
+        {
+          "option": "フロイド・ウォーシャルアルゴリズム"
+        }
+      ]
+    },
+    {
+      "question": "動的プログラミングを適用できるために問題が持つ必要のある 2 つの中心的な特性は何ですか?",
+      "options": [
+        {
+          "option": "バックトラッキングとメモ化"
+        },
+        {
+          "option": "貪欲な選択特性と最適な部分構造"
+        },
+        {
+          "option": "分割統治と再帰"
+        },
+        {
+          "option": "最適な部分構造と重複する部分問題",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "動的プログラミングの文脈において、表作成とメモ化の主な違いは何ですか?",
+      "options": [
+        {
+          "option": "表作成では再帰が使用されますが、メモ化ではループが使用されます。"
+        },
+        {
+          "option": "それらの間に違いはありません"
+        },
+        {
+          "option": "集計はトップダウンですが、メモ化はボトムアップです"
+        },
+        {
+          "option": "集計はボトムアップですが、メモ化はトップダウンです",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "N 項目と容量 W の動的計画法を使用した標準的な 0/1 ナップザック問題の時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(N * W)",
+          "is_answer": true
+        },
+        {
+          "option": "O(2^N)"
+        },
+        {
+          "option": "O(N + W)"
+        },
+        {
+          "option": "O(N^2)"
+        }
+      ]
+    },
+    {
+      "question": "次の問題のうち、最長共通部分列 (LCS) アプリケーションの典型的な例はどれですか?",
+      "options": [
+        {
+          "option": "整数の配列をソートする"
+        },
+        {
+          "option": "2 つの DNA 配列の比較",
+          "is_answer": true
+        },
+        {
+          "option": "文字列のすべての順列を生成する"
+        },
+        {
+          "option": "グラフ内の最短経路を見つける"
+        }
+      ]
+    },
+    {
+      "question": "2D テーブルを使用した標準的な 0/1 ナップザック問題の空間複雑さはどれくらいですか?",
+      "options": [
+        {
+          "option": "O(N * W)",
+          "is_answer": true
+        },
+        {
+          "option": "O(N)"
+        },
+        {
+          "option": "O(W)"
+        },
+        {
+          "option": "O(N + W)"
+        }
+      ]
+    },
+    {
+      "question": "動的プログラミングにおける「最適な部分構造」とは何を意味しますか?",
+      "options": [
+        {
+          "option": "問題は独立した部分問題に分割することで解決できます"
+        },
+        {
+          "option": "この問題には貪欲な選択の性質があります"
+        },
+        {
+          "option": "問題に対する最適な解決策には、その部分問題に対する最適な解決策が含まれています",
+          "is_answer": true
+        },
+        {
+          "option": "この問題は再帰のみを使用して解決できます"
+        }
+      ]
+    },
+    {
+      "question": "動的プログラミングの表作成にはどのデータ構造が一般的に使用されますか?",
+      "options": [
+        {
+          "option": "配列またはテーブル",
+          "is_answer": true
+        },
+        {
+          "option": "スタック"
+        },
+        {
+          "option": "リンクされたリスト"
+        },
+        {
+          "option": "キュー"
+        }
+      ]
+    },
+    {
+      "question": "長さ M と N の 2 つの文字列の LCS を求める時間計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(M + N)"
+        },
+        {
+          "option": "O(log(M * N))"
+        },
+        {
+          "option": "O(M * N)",
+          "is_answer": true
+        },
+        {
+          "option": "O(M^2 * N^2)"
+        }
+      ]
+    },
+    {
+      "question": "部分問題が重複している問題では、動的プログラミングが単純な再帰よりも効率的であるのはなぜですか?",
+      "options": [
+        {
+          "option": "同じ部分問題の再計算を回避します",
+          "is_answer": true
+        },
+        {
+          "option": "メモリ使用量が少なくなります"
+        },
+        {
+          "option": "実装が簡単です"
+        },
+        {
+          "option": "再帰をまったく使用しません"
+        }
+      ]
+    },
+    {
+      "question": "0/1 ナップザック問題で、dp[i][w] の値は何を表しますか?",
+      "options": [
+        {
+          "option": "i 番目のアイテムの重量"
+        },
+        {
+          "option": "ナップサックを埋める方法の数"
+        },
+        {
+          "option": "i アイテムの最小重量"
+        },
+        {
+          "option": "i個のアイテムと容量wの最大値",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "メモ化アプローチの特徴は次のうちどれですか?",
+      "options": [
+        {
+          "option": "反復的なアプローチ"
+        },
+        {
+          "option": "非再帰的アプローチ"
+        },
+        {
+          "option": "トップダウンアプローチ",
+          "is_answer": true
+        },
+        {
+          "option": "ボトムアップアプローチ"
+        }
+      ]
+    },
+    {
+      "question": "動的プログラミングの主な目標は何ですか?",
+      "options": [
+        {
+          "option": "考えられるすべての解決策を見つけるには"
+        },
+        {
+          "option": "変数の数を減らすには"
+        },
+        {
+          "option": "部分問題の結果を保存してソリューションを最適化するには",
+          "is_answer": true
+        },
+        {
+          "option": "CPUの速度を上げるには"
+        }
+      ]
+    },
+    {
+      "question": "問題に重複する部分問題がない場合、どの手法がより適していますか?",
+      "options": [
+        {
+          "option": "集計"
+        },
+        {
+          "option": "メモ化"
+        },
+        {
+          "option": "分割して征服する",
+          "is_answer": true
+        },
+        {
+          "option": "動的プログラミング"
+        }
+      ]
+    },
+    {
+      "question": "LCS では、文字が一致する場合、漸化関係は何ですか?",
+      "options": [
+        {
+          "option": "LCS(i-1, j)"
+        },
+        {
+          "option": "LCS(i-1、j-1)"
+        },
+        {
+          "option": "1 + LCS(i-1, j-1)",
+          "is_answer": true
+        },
+        {
+          "option": "LCS(i, j-1)"
+        }
+      ]
+    },
+    {
+      "question": "0/1 ナップザック問題について正しいのは次のうちどれですか?",
+      "options": [
+        {
+          "option": "アイテムはさらに細かく分割できる"
+        },
+        {
+          "option": "各アイテムは取得することも放置することもできます",
+          "is_answer": true
+        },
+        {
+          "option": "シンプルな貪欲アルゴリズムを使用して解決できます"
+        },
+        {
+          "option": "項目の順序が重要です"
+        }
+      ]
+    },
+    {
+      "question": "メモ化の主な欠点は何ですか?",
+      "options": [
+        {
+          "option": "集計より遅い"
+        },
+        {
+          "option": "表作成よりも多くのメモリを使用します"
+        },
+        {
+          "option": "再帰の深さの制限 (スタック オーバーフロー)",
+          "is_answer": true
+        },
+        {
+          "option": "複雑な問題は解決できない"
+        }
+      ]
+    },
+    {
+      "question": "再帰のオーバーヘッドを回避したい場合、一般的にどのアプローチが推奨されますか?",
+      "options": [
+        {
+          "option": "後戻り"
+        },
+        {
+          "option": "集計",
+          "is_answer": true
+        },
+        {
+          "option": "分割して征服する"
+        },
+        {
+          "option": "メモ化"
+        }
+      ]
+    },
+    {
+      "question": "LCS のコンテキストでは、dp[i][j] の値は何を表しますか?",
+      "options": [
+        {
+          "option": "最後の一致のインデックス"
+        },
+        {
+          "option": "キャラクター自体"
+        },
+        {
+          "option": "文字列 A の最初の i 文字と文字列 B の最初の j 文字の LCS の長さ",
+          "is_answer": true
+        },
+        {
+          "option": "共通文字の総数"
+        }
+      ]
+    },
+    {
+      "question": "古典的な動的計画法の問題は次のうちどれですか?",
+      "options": [
+        {
+          "option": "二分探索"
+        },
+        {
+          "option": "フィボナッチ数列",
+          "is_answer": true
+        },
+        {
+          "option": "幅優先検索"
+        },
+        {
+          "option": "クイックソート"
+        }
+      ]
+    },
+    {
+      "question": "バランスの取れた二分探索木 (BST) で要素を検索する時間の計算量はどれくらいですか?",
+      "options": [
+        {
+          "option": "O(log n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "○(1)"
+        }
+      ]
+    },
+    {
+      "question": "非負のエッジ重みを持つグラフ内の最短パスを見つけるために通常どのアルゴリズムが使用されますか?",
+      "options": [
+        {
+          "option": "ベルマン・フォードアルゴリズム"
+        },
+        {
+          "option": "フロイド・ウォーシャルアルゴリズム"
+        },
+        {
+          "option": "ダイクストラのアルゴリズム",
+          "is_answer": true
+        },
+        {
+          "option": "プリムのアルゴリズム"
+        }
+      ]
+    },
+    {
+      "question": "赤黒ツリーでは、n 個のノードを持つツリーの最大高さはいくらですか?",
+      "options": [
+        {
+          "option": "n ログ(n)"
+        },
+        {
+          "option": "2log(n+1)",
+          "is_answer": true
+        },
+        {
+          "option": "ログ(n)"
+        },
+        {
+          "option": "n"
+        }
+      ]
+    }
+  ]
+}
