@@ -1,0 +1,2125 @@
+{
+  "updatedAt": "2026-10-18",
+  "subjects": [
+    {
+      "id": 1,
+      "name": "적성",
+      "slug": "aptitude",
+      "path": "subjects/aptitude/",
+      "sub_subjects_length": 13,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 1,
+          "subject_id": 1,
+          "name": "평균",
+          "slug": "average",
+          "path": "subjects/aptitude/average/average_ko.json",
+          "isActive": true,
+          "emoji": "⚖️"
+        },
+        {
+          "id": 2,
+          "subject_id": 1,
+          "name": "데이터 해석",
+          "slug": "data-interpretation",
+          "path": "subjects/aptitude/data-interpretation/data-interpretation_ko.json",
+          "isActive": true,
+          "emoji": "📊"
+        },
+        {
+          "id": 3,
+          "subject_id": 1,
+          "name": "데이터 충분성",
+          "slug": "data-sufficiency",
+          "path": "subjects/aptitude/data-sufficiency/data-sufficiency_ko.json",
+          "isActive": true,
+          "emoji": "✅"
+        },
+        {
+          "id": 4,
+          "subject_id": 1,
+          "name": "수치 능력",
+          "slug": "numerical-ability",
+          "path": "subjects/aptitude/numerical-ability/numerical-ability_ko.json",
+          "isActive": true,
+          "emoji": "🔢"
+        },
+        {
+          "id": 5,
+          "subject_id": 1,
+          "name": "백분율",
+          "slug": "percentage",
+          "path": "subjects/aptitude/percentage/percentage_ko.json",
+          "isActive": true,
+          "emoji": "📉"
+        },
+        {
+          "id": 6,
+          "subject_id": 1,
+          "name": "순열과 조합",
+          "slug": "permutation-and-combination",
+          "path": "subjects/aptitude/permutation-and-combination/permutation-and-combination_ko.json",
+          "isActive": true,
+          "emoji": "🎲"
+        },
+        {
+          "id": 7,
+          "subject_id": 1,
+          "name": "확률",
+          "slug": "probability",
+          "path": "subjects/aptitude/probability/probability_ko.json",
+          "isActive": true,
+          "emoji": "🎯"
+        },
+        {
+          "id": 8,
+          "subject_id": 1,
+          "name": "이익과 손실",
+          "slug": "profit-and-loss",
+          "path": "subjects/aptitude/profit-and-loss/profit-and-loss_ko.json",
+          "isActive": true,
+          "emoji": "💰"
+        },
+        {
+          "id": 9,
+          "subject_id": 1,
+          "name": "양적 적성",
+          "slug": "quantitative-aptitude",
+          "path": "subjects/aptitude/quantitative-aptitude/quantitative-aptitude_ko.json",
+          "isActive": true,
+          "emoji": "📏"
+        },
+        {
+          "id": 10,
+          "subject_id": 1,
+          "name": "비율과 비율",
+          "slug": "ratio-and-proportion",
+          "path": "subjects/aptitude/ratio-and-proportion/ratio-and-proportion_ko.json",
+          "isActive": true,
+          "emoji": "⚖️"
+        },
+        {
+          "id": 11,
+          "subject_id": 1,
+          "name": "단순이자 및 복리이자",
+          "slug": "simple-and-compound-interest",
+          "path": "subjects/aptitude/simple-and-compound-interest/simple-and-compound-interest_ko.json",
+          "isActive": true,
+          "emoji": "🏦"
+        },
+        {
+          "id": 12,
+          "subject_id": 1,
+          "name": "시간과 거리",
+          "slug": "time-and-distance",
+          "path": "subjects/aptitude/time-and-distance/time-and-distance_ko.json",
+          "isActive": true,
+          "emoji": "⏱️"
+        },
+        {
+          "id": 13,
+          "subject_id": 1,
+          "name": "시간과 일",
+          "slug": "time-and-work",
+          "path": "subjects/aptitude/time-and-work/time-and-work_ko.json",
+          "isActive": true,
+          "emoji": "⏳"
+        }
+      ],
+      "emoji": "🧠"
+    },
+    {
+      "id": 2,
+      "name": "예술과 문화",
+      "slug": "arts-and-culture",
+      "path": "subjects/arts-and-culture/",
+      "sub_subjects_length": 14,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 14,
+          "subject_id": 2,
+          "name": "건축",
+          "slug": "architecture",
+          "path": "subjects/arts-and-culture/architecture/architecture_ko.json",
+          "isActive": true,
+          "emoji": "🏛️"
+        },
+        {
+          "id": 15,
+          "subject_id": 2,
+          "name": "시네마",
+          "slug": "cinema",
+          "path": "subjects/arts-and-culture/cinema/cinema_ko.json",
+          "isActive": true,
+          "emoji": "🎬"
+        },
+        {
+          "id": 16,
+          "subject_id": 2,
+          "name": "고전무용",
+          "slug": "classical-dance",
+          "path": "subjects/arts-and-culture/classical-dance/classical-dance_ko.json",
+          "isActive": true,
+          "emoji": "🩰"
+        },
+        {
+          "id": 17,
+          "subject_id": 2,
+          "name": "문화유산",
+          "slug": "cultural-heritage",
+          "path": "subjects/arts-and-culture/cultural-heritage/cultural-heritage_ko.json",
+          "isActive": true,
+          "emoji": "🛕"
+        },
+        {
+          "id": 18,
+          "subject_id": 2,
+          "name": "축제",
+          "slug": "festivals",
+          "path": "subjects/arts-and-culture/festivals/festivals_ko.json",
+          "isActive": true,
+          "emoji": "🎉"
+        },
+        {
+          "id": 19,
+          "subject_id": 2,
+          "name": "민속무용",
+          "slug": "folk-dance",
+          "path": "subjects/arts-and-culture/folk-dance/folk-dance_ko.json",
+          "isActive": true,
+          "emoji": "💃"
+        },
+        {
+          "id": 20,
+          "subject_id": 2,
+          "name": "음악",
+          "slug": "music",
+          "path": "subjects/arts-and-culture/music/music_ko.json",
+          "isActive": true,
+          "emoji": "🎵"
+        },
+        {
+          "id": 21,
+          "subject_id": 2,
+          "name": "악기",
+          "slug": "musical-instruments",
+          "path": "subjects/arts-and-culture/musical-instruments/musical-instruments_ko.json",
+          "isActive": true,
+          "emoji": "🎸"
+        },
+        {
+          "id": 22,
+          "subject_id": 2,
+          "name": "그림",
+          "slug": "paintings",
+          "path": "subjects/arts-and-culture/paintings/paintings_ko.json",
+          "isActive": true,
+          "emoji": "🖼️"
+        },
+        {
+          "id": 23,
+          "subject_id": 2,
+          "name": "조각품",
+          "slug": "sculpture",
+          "path": "subjects/arts-and-culture/sculpture/sculpture_ko.json",
+          "isActive": true,
+          "emoji": "🗿"
+        },
+        {
+          "id": 24,
+          "subject_id": 2,
+          "name": "극장",
+          "slug": "theater",
+          "path": "subjects/arts-and-culture/theater/theater_ko.json",
+          "isActive": true,
+          "emoji": "🎭"
+        },
+        {
+          "id": 25,
+          "subject_id": 2,
+          "name": "세계 예술",
+          "slug": "world-art",
+          "path": "subjects/arts-and-culture/world-art/world-art_ko.json",
+          "isActive": true,
+          "emoji": "🎨"
+        },
+        {
+          "id": 26,
+          "subject_id": 2,
+          "name": "세계문화",
+          "slug": "world-culture",
+          "path": "subjects/arts-and-culture/world-culture/world-culture_ko.json",
+          "isActive": true,
+          "emoji": "🎪"
+        },
+        {
+          "id": 27,
+          "subject_id": 2,
+          "name": "세계문학",
+          "slug": "world-literature",
+          "path": "subjects/arts-and-culture/world-literature/world-literature_ko.json",
+          "isActive": true,
+          "emoji": "📚"
+        }
+      ],
+      "emoji": "🎨"
+    },
+    {
+      "id": 3,
+      "name": "컴퓨터",
+      "slug": "computer",
+      "path": "subjects/computer/",
+      "sub_subjects_length": 16,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 28,
+          "subject_id": 3,
+          "name": "인공지능",
+          "slug": "artificial-intelligence",
+          "path": "subjects/computer/artificial-intelligence/artificial-intelligence_ko.json",
+          "isActive": true,
+          "emoji": "🤖"
+        },
+        {
+          "id": 29,
+          "subject_id": 3,
+          "name": "클라우드 컴퓨팅",
+          "slug": "cloud-computing",
+          "path": "subjects/computer/cloud-computing/cloud-computing_ko.json",
+          "isActive": true,
+          "emoji": "☁️"
+        },
+        {
+          "id": 30,
+          "subject_id": 3,
+          "name": "컴퓨터 기초",
+          "slug": "computer-fundamentals",
+          "path": "subjects/computer/computer-fundamentals/computer-fundamentals_ko.json",
+          "isActive": true,
+          "emoji": "🖥️"
+        },
+        {
+          "id": 31,
+          "subject_id": 3,
+          "name": "컴퓨터 일반 지식",
+          "slug": "computer-general-knowledge",
+          "path": "subjects/computer/computer-general-knowledge/computer-general-knowledge_ko.json",
+          "isActive": true,
+          "emoji": "💾"
+        },
+        {
+          "id": 32,
+          "subject_id": 3,
+          "name": "컴퓨터 하드웨어",
+          "slug": "computer-hardware",
+          "path": "subjects/computer/computer-hardware/computer-hardware_ko.json",
+          "isActive": true,
+          "emoji": "🖲️"
+        },
+        {
+          "id": 33,
+          "subject_id": 3,
+          "name": "컴퓨터 역사",
+          "slug": "computer-history",
+          "path": "subjects/computer/computer-history/computer-history_ko.json",
+          "isActive": true,
+          "emoji": "📼"
+        },
+        {
+          "id": 34,
+          "subject_id": 3,
+          "name": "컴퓨터 네트워크",
+          "slug": "computer-networks",
+          "path": "subjects/computer/computer-networks/computer-networks_ko.json",
+          "isActive": true,
+          "emoji": "🌐"
+        },
+        {
+          "id": 35,
+          "subject_id": 3,
+          "name": "컴퓨터 소프트웨어",
+          "slug": "computer-software",
+          "path": "subjects/computer/computer-software/computer-software_ko.json",
+          "isActive": true,
+          "emoji": "⚙️"
+        },
+        {
+          "id": 36,
+          "subject_id": 3,
+          "name": "사이버 보안",
+          "slug": "cyber-security",
+          "path": "subjects/computer/cyber-security/cyber-security_ko.json",
+          "isActive": true,
+          "emoji": "🔒"
+        },
+        {
+          "id": 37,
+          "subject_id": 3,
+          "name": "데이터 구조 및 알고리즘",
+          "slug": "data-structures-and-algorithms",
+          "path": "subjects/computer/data-structures-and-algorithms/data-structures-and-algorithms_ko.json",
+          "isActive": true,
+          "emoji": "🌳"
+        },
+        {
+          "id": 38,
+          "subject_id": 3,
+          "name": "데이터베이스",
+          "slug": "database",
+          "path": "subjects/computer/database/database_ko.json",
+          "isActive": true,
+          "emoji": "🗄️"
+        },
+        {
+          "id": 39,
+          "subject_id": 3,
+          "name": "정보 기술",
+          "slug": "information-technology",
+          "path": "subjects/computer/information-technology/information-technology_ko.json",
+          "isActive": true,
+          "emoji": "📱"
+        },
+        {
+          "id": 40,
+          "subject_id": 3,
+          "name": "인터넷과 웹",
+          "slug": "internet-and-web",
+          "path": "subjects/computer/internet-and-web/internet-and-web_ko.json",
+          "isActive": true,
+          "emoji": "🕸️"
+        },
+        {
+          "id": 41,
+          "subject_id": 3,
+          "name": "기계 학습",
+          "slug": "machine-learning",
+          "path": "subjects/computer/machine-learning/machine-learning_ko.json",
+          "isActive": true,
+          "emoji": "🧠"
+        },
+        {
+          "id": 42,
+          "subject_id": 3,
+          "name": "운영 체제",
+          "slug": "operating-systems",
+          "path": "subjects/computer/operating-systems/operating-systems_ko.json",
+          "isActive": true,
+          "emoji": "💻"
+        },
+        {
+          "id": 43,
+          "subject_id": 3,
+          "name": "프로그래밍",
+          "slug": "programming",
+          "path": "subjects/computer/programming/programming_ko.json",
+          "isActive": true,
+          "emoji": "⌨️"
+        }
+      ],
+      "emoji": "💻"
+    },
+    {
+      "id": 4,
+      "name": "경제학",
+      "slug": "economics",
+      "path": "subjects/economics/",
+      "sub_subjects_length": 12,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 44,
+          "subject_id": 4,
+          "name": "은행 업무",
+          "slug": "banking",
+          "path": "subjects/economics/banking/banking_ko.json",
+          "isActive": true,
+          "emoji": "🏦"
+        },
+        {
+          "id": 45,
+          "subject_id": 4,
+          "name": "비즈니스 및 상업",
+          "slug": "business-and-commerce",
+          "path": "subjects/economics/business-and-commerce/business-and-commerce_ko.json",
+          "isActive": true,
+          "emoji": "💼"
+        },
+        {
+          "id": 46,
+          "subject_id": 4,
+          "name": "경제학 기초",
+          "slug": "economics-fundamentals",
+          "path": "subjects/economics/economics-fundamentals/economics-fundamentals_ko.json",
+          "isActive": true,
+          "emoji": "🪙"
+        },
+        {
+          "id": 47,
+          "subject_id": 4,
+          "name": "금융시장",
+          "slug": "financial-markets",
+          "path": "subjects/economics/financial-markets/financial-markets_ko.json",
+          "isActive": true,
+          "emoji": "📉"
+        },
+        {
+          "id": 48,
+          "subject_id": 4,
+          "name": "GDP 및 경제 지표",
+          "slug": "gdp-and-economic-indicators",
+          "path": "subjects/economics/gdp-and-economic-indicators/gdp-and-economic-indicators_ko.json",
+          "isActive": true,
+          "emoji": "📊"
+        },
+        {
+          "id": 49,
+          "subject_id": 4,
+          "name": "글로벌 경제",
+          "slug": "global-economy",
+          "path": "subjects/economics/global-economy/global-economy_ko.json",
+          "isActive": true,
+          "emoji": "🌐"
+        },
+        {
+          "id": 50,
+          "subject_id": 4,
+          "name": "인플레이션",
+          "slug": "inflation",
+          "path": "subjects/economics/inflation/inflation_ko.json",
+          "isActive": true,
+          "emoji": "🎈"
+        },
+        {
+          "id": 51,
+          "subject_id": 4,
+          "name": "국제 무역",
+          "slug": "international-trade",
+          "path": "subjects/economics/international-trade/international-trade_ko.json",
+          "isActive": true,
+          "emoji": "🚢"
+        },
+        {
+          "id": 52,
+          "subject_id": 4,
+          "name": "투자 기초",
+          "slug": "investment-fundamentals",
+          "path": "subjects/economics/investment-fundamentals/investment-fundamentals_ko.json",
+          "isActive": true,
+          "emoji": "💎"
+        },
+        {
+          "id": 53,
+          "subject_id": 4,
+          "name": "돈과 화폐",
+          "slug": "money-and-currency",
+          "path": "subjects/economics/money-and-currency/money-and-currency_ko.json",
+          "isActive": true,
+          "emoji": "💵"
+        },
+        {
+          "id": 54,
+          "subject_id": 4,
+          "name": "개인 금융",
+          "slug": "personal-finance",
+          "path": "subjects/economics/personal-finance/personal-finance_ko.json",
+          "isActive": true,
+          "emoji": "💳"
+        },
+        {
+          "id": 55,
+          "subject_id": 4,
+          "name": "수요와 공급",
+          "slug": "supply-and-demand",
+          "path": "subjects/economics/supply-and-demand/supply-and-demand_ko.json",
+          "isActive": true,
+          "emoji": "⚖️"
+        }
+      ],
+      "emoji": "📈"
+    },
+    {
+      "id": 5,
+      "name": "환경",
+      "slug": "environment",
+      "path": "subjects/environment/",
+      "sub_subjects_length": 12,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 56,
+          "subject_id": 5,
+          "name": "생물다양성",
+          "slug": "biodiversity",
+          "path": "subjects/environment/biodiversity/biodiversity_ko.json",
+          "isActive": true,
+          "emoji": "🦋"
+        },
+        {
+          "id": 57,
+          "subject_id": 5,
+          "name": "기후 변화",
+          "slug": "climate-change",
+          "path": "subjects/environment/climate-change/climate-change_ko.json",
+          "isActive": true,
+          "emoji": "🌡️"
+        },
+        {
+          "id": 58,
+          "subject_id": 5,
+          "name": "보존",
+          "slug": "conservation",
+          "path": "subjects/environment/conservation/conservation_ko.json",
+          "isActive": true,
+          "emoji": "🌲"
+        },
+        {
+          "id": 59,
+          "subject_id": 5,
+          "name": "생태학",
+          "slug": "ecology",
+          "path": "subjects/environment/ecology/ecology_ko.json",
+          "isActive": true,
+          "emoji": "🍀"
+        },
+        {
+          "id": 60,
+          "subject_id": 5,
+          "name": "생태계",
+          "slug": "ecosystems",
+          "path": "subjects/environment/ecosystems/ecosystems_ko.json",
+          "isActive": true,
+          "emoji": "🌿"
+        },
+        {
+          "id": 61,
+          "subject_id": 5,
+          "name": "숲",
+          "slug": "forests",
+          "path": "subjects/environment/forests/forests_ko.json",
+          "isActive": true,
+          "emoji": "🌳"
+        },
+        {
+          "id": 62,
+          "subject_id": 5,
+          "name": "지구 온난화",
+          "slug": "global-warming",
+          "path": "subjects/environment/global-warming/global-warming_ko.json",
+          "isActive": true,
+          "emoji": "☀️"
+        },
+        {
+          "id": 63,
+          "subject_id": 5,
+          "name": "자연재해",
+          "slug": "natural-disasters",
+          "path": "subjects/environment/natural-disasters/natural-disasters_ko.json",
+          "isActive": true,
+          "emoji": "🌪️"
+        },
+        {
+          "id": 64,
+          "subject_id": 5,
+          "name": "오염",
+          "slug": "pollution",
+          "path": "subjects/environment/pollution/pollution_ko.json",
+          "isActive": true,
+          "emoji": "🏭"
+        },
+        {
+          "id": 65,
+          "subject_id": 5,
+          "name": "재생에너지",
+          "slug": "renewable-energy",
+          "path": "subjects/environment/renewable-energy/renewable-energy_ko.json",
+          "isActive": true,
+          "emoji": "⚡"
+        },
+        {
+          "id": 66,
+          "subject_id": 5,
+          "name": "지속 가능한 개발",
+          "slug": "sustainable-development",
+          "path": "subjects/environment/sustainable-development/sustainable-development_ko.json",
+          "isActive": true,
+          "emoji": "♻️"
+        },
+        {
+          "id": 67,
+          "subject_id": 5,
+          "name": "야생동물",
+          "slug": "wildlife",
+          "path": "subjects/environment/wildlife/wildlife_ko.json",
+          "isActive": true,
+          "emoji": "🐅"
+        }
+      ],
+      "emoji": "🌱"
+    },
+    {
+      "id": 6,
+      "name": "일반 지식",
+      "slug": "general-knowledge",
+      "path": "subjects/general-knowledge/",
+      "sub_subjects_length": 13,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 68,
+          "subject_id": 6,
+          "name": "수상 및 영예",
+          "slug": "awards-and-honors",
+          "path": "subjects/general-knowledge/awards-and-honors/awards-and-honors_ko.json",
+          "isActive": true,
+          "emoji": "🏅"
+        },
+        {
+          "id": 69,
+          "subject_id": 6,
+          "name": "책과 작가",
+          "slug": "books-and-authors",
+          "path": "subjects/general-knowledge/books-and-authors/books-and-authors_ko.json",
+          "isActive": true,
+          "emoji": "📖"
+        },
+        {
+          "id": 70,
+          "subject_id": 6,
+          "name": "국가와 수도",
+          "slug": "countries-and-capitals",
+          "path": "subjects/general-knowledge/countries-and-capitals/countries-and-capitals_ko.json",
+          "isActive": true,
+          "emoji": "🚩"
+        },
+        {
+          "id": 71,
+          "subject_id": 6,
+          "name": "통화",
+          "slug": "currencies",
+          "path": "subjects/general-knowledge/currencies/currencies_ko.json",
+          "isActive": true,
+          "emoji": "🪙"
+        },
+        {
+          "id": 72,
+          "subject_id": 6,
+          "name": "시사",
+          "slug": "current-affairs",
+          "path": "subjects/general-knowledge/current-affairs/current-affairs_ko.json",
+          "isActive": true,
+          "emoji": "📰"
+        },
+        {
+          "id": 73,
+          "subject_id": 6,
+          "name": "유명한 인물",
+          "slug": "famous-personalities",
+          "path": "subjects/general-knowledge/famous-personalities/famous-personalities_ko.json",
+          "isActive": true,
+          "emoji": "⭐"
+        },
+        {
+          "id": 74,
+          "subject_id": 6,
+          "name": "유명한 장소",
+          "slug": "famous-places",
+          "path": "subjects/general-knowledge/famous-places/famous-places_ko.json",
+          "isActive": true,
+          "emoji": "🗽"
+        },
+        {
+          "id": 75,
+          "subject_id": 6,
+          "name": "역사적 사건",
+          "slug": "historical-events",
+          "path": "subjects/general-knowledge/historical-events/historical-events_ko.json",
+          "isActive": true,
+          "emoji": "📅"
+        },
+        {
+          "id": 76,
+          "subject_id": 6,
+          "name": "중요한 날",
+          "slug": "important-days",
+          "path": "subjects/general-knowledge/important-days/important-days_ko.json",
+          "isActive": true,
+          "emoji": "🗓️"
+        },
+        {
+          "id": 77,
+          "subject_id": 6,
+          "name": "국제기구",
+          "slug": "international-organizations",
+          "path": "subjects/general-knowledge/international-organizations/international-organizations_ko.json",
+          "isActive": true,
+          "emoji": "🌐"
+        },
+        {
+          "id": 78,
+          "subject_id": 6,
+          "name": "발명과 발견",
+          "slug": "inventions-and-discoveries",
+          "path": "subjects/general-knowledge/inventions-and-discoveries/inventions-and-discoveries_ko.json",
+          "isActive": true,
+          "emoji": "💡"
+        },
+        {
+          "id": 79,
+          "subject_id": 6,
+          "name": "세계 일반 지식",
+          "slug": "world-general-knowledge",
+          "path": "subjects/general-knowledge/world-general-knowledge/world-general-knowledge_ko.json",
+          "isActive": true,
+          "emoji": "🔍"
+        },
+        {
+          "id": 80,
+          "subject_id": 6,
+          "name": "세계 기록",
+          "slug": "world-records",
+          "path": "subjects/general-knowledge/world-records/world-records_ko.json",
+          "isActive": true,
+          "emoji": "🎖️"
+        }
+      ],
+      "emoji": "💡"
+    },
+    {
+      "id": 7,
+      "name": "지리",
+      "slug": "geography",
+      "path": "subjects/geography/",
+      "sub_subjects_length": 13,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 81,
+          "subject_id": 7,
+          "name": "농업",
+          "slug": "agriculture",
+          "path": "subjects/geography/agriculture/agriculture_ko.json",
+          "isActive": true,
+          "emoji": "🌾"
+        },
+        {
+          "id": 82,
+          "subject_id": 7,
+          "name": "기후",
+          "slug": "climate",
+          "path": "subjects/geography/climate/climate_ko.json",
+          "isActive": true,
+          "emoji": "⛅"
+        },
+        {
+          "id": 83,
+          "subject_id": 7,
+          "name": "대륙과 해양",
+          "slug": "continents-and-oceans",
+          "path": "subjects/geography/continents-and-oceans/continents-and-oceans_ko.json",
+          "isActive": true,
+          "emoji": "🌊"
+        },
+        {
+          "id": 84,
+          "subject_id": 7,
+          "name": "국가 및 위치",
+          "slug": "countries-and-locations",
+          "path": "subjects/geography/countries-and-locations/countries-and-locations_ko.json",
+          "isActive": true,
+          "emoji": "🗺️"
+        },
+        {
+          "id": 85,
+          "subject_id": 7,
+          "name": "지형",
+          "slug": "landforms",
+          "path": "subjects/geography/landforms/landforms_ko.json",
+          "isActive": true,
+          "emoji": "🏜️"
+        },
+        {
+          "id": 86,
+          "subject_id": 7,
+          "name": "지도 및 지도 제작",
+          "slug": "maps-and-cartography",
+          "path": "subjects/geography/maps-and-cartography/maps-and-cartography_ko.json",
+          "isActive": true,
+          "emoji": "🧭"
+        },
+        {
+          "id": 87,
+          "subject_id": 7,
+          "name": "산과 봉우리",
+          "slug": "mountains-and-peaks",
+          "path": "subjects/geography/mountains-and-peaks/mountains-and-peaks_ko.json",
+          "isActive": true,
+          "emoji": "🏔️"
+        },
+        {
+          "id": 88,
+          "subject_id": 7,
+          "name": "자연재해",
+          "slug": "natural-disasters",
+          "path": "subjects/geography/natural-disasters/natural-disasters_ko.json",
+          "isActive": true,
+          "emoji": "🌋"
+        },
+        {
+          "id": 89,
+          "subject_id": 7,
+          "name": "천연자원",
+          "slug": "natural-resources",
+          "path": "subjects/geography/natural-resources/natural-resources_ko.json",
+          "isActive": true,
+          "emoji": "🛢️"
+        },
+        {
+          "id": 90,
+          "subject_id": 7,
+          "name": "인구 및 인구통계",
+          "slug": "population-and-demographics",
+          "path": "subjects/geography/population-and-demographics/population-and-demographics_ko.json",
+          "isActive": true,
+          "emoji": "👥"
+        },
+        {
+          "id": 91,
+          "subject_id": 7,
+          "name": "강과 호수",
+          "slug": "rivers-and-lakes",
+          "path": "subjects/geography/rivers-and-lakes/rivers-and-lakes_ko.json",
+          "isActive": true,
+          "emoji": "🏞️"
+        },
+        {
+          "id": 92,
+          "subject_id": 7,
+          "name": "날씨",
+          "slug": "weather",
+          "path": "subjects/geography/weather/weather_ko.json",
+          "isActive": true,
+          "emoji": "🌧️"
+        },
+        {
+          "id": 93,
+          "subject_id": 7,
+          "name": "세계지리",
+          "slug": "world-geography",
+          "path": "subjects/geography/world-geography/world-geography_ko.json",
+          "isActive": true,
+          "emoji": "🌎"
+        }
+      ],
+      "emoji": "🌍"
+    },
+    {
+      "id": 8,
+      "name": "건강과 의학",
+      "slug": "health-and-medicine",
+      "path": "subjects/health-and-medicine/",
+      "sub_subjects_length": 12,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 94,
+          "subject_id": 8,
+          "name": "해부학",
+          "slug": "anatomy",
+          "path": "subjects/health-and-medicine/anatomy/anatomy_ko.json",
+          "isActive": true,
+          "emoji": "🫀"
+        },
+        {
+          "id": 95,
+          "subject_id": 8,
+          "name": "질병",
+          "slug": "diseases",
+          "path": "subjects/health-and-medicine/diseases/diseases_ko.json",
+          "isActive": true,
+          "emoji": "🦠"
+        },
+        {
+          "id": 96,
+          "subject_id": 8,
+          "name": "응급처치",
+          "slug": "first-aid",
+          "path": "subjects/health-and-medicine/first-aid/first-aid_ko.json",
+          "isActive": true,
+          "emoji": "🩹"
+        },
+        {
+          "id": 97,
+          "subject_id": 8,
+          "name": "건강 및 피트니스",
+          "slug": "health-and-fitness",
+          "path": "subjects/health-and-medicine/health-and-fitness/health-and-fitness_ko.json",
+          "isActive": true,
+          "emoji": "🏋️"
+        },
+        {
+          "id": 98,
+          "subject_id": 8,
+          "name": "인체",
+          "slug": "human-body",
+          "path": "subjects/health-and-medicine/human-body/human-body_ko.json",
+          "isActive": true,
+          "emoji": "🦴"
+        },
+        {
+          "id": 99,
+          "subject_id": 8,
+          "name": "병력",
+          "slug": "medical-history",
+          "path": "subjects/health-and-medicine/medical-history/medical-history_ko.json",
+          "isActive": true,
+          "emoji": "🩸"
+        },
+        {
+          "id": 100,
+          "subject_id": 8,
+          "name": "의학",
+          "slug": "medical-science",
+          "path": "subjects/health-and-medicine/medical-science/medical-science_ko.json",
+          "isActive": true,
+          "emoji": "💉"
+        },
+        {
+          "id": 101,
+          "subject_id": 8,
+          "name": "정신 건강",
+          "slug": "mental-health",
+          "path": "subjects/health-and-medicine/mental-health/mental-health_ko.json",
+          "isActive": true,
+          "emoji": "🧠"
+        },
+        {
+          "id": 102,
+          "subject_id": 8,
+          "name": "영양",
+          "slug": "nutrition",
+          "path": "subjects/health-and-medicine/nutrition/nutrition_ko.json",
+          "isActive": true,
+          "emoji": "🍏"
+        },
+        {
+          "id": 103,
+          "subject_id": 8,
+          "name": "약리학",
+          "slug": "pharmacology",
+          "path": "subjects/health-and-medicine/pharmacology/pharmacology_ko.json",
+          "isActive": true,
+          "emoji": "💊"
+        },
+        {
+          "id": 104,
+          "subject_id": 8,
+          "name": "공중 보건",
+          "slug": "public-health",
+          "path": "subjects/health-and-medicine/public-health/public-health_ko.json",
+          "isActive": true,
+          "emoji": "😷"
+        },
+        {
+          "id": 105,
+          "subject_id": 8,
+          "name": "비타민과 미네랄",
+          "slug": "vitamins-and-minerals",
+          "path": "subjects/health-and-medicine/vitamins-and-minerals/vitamins-and-minerals_ko.json",
+          "isActive": true,
+          "emoji": "🍊"
+        }
+      ],
+      "emoji": "🩺"
+    },
+    {
+      "id": 9,
+      "name": "역사",
+      "slug": "history",
+      "path": "subjects/history/",
+      "sub_subjects_length": 12,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 106,
+          "subject_id": 9,
+          "name": "고대 문명",
+          "slug": "ancient-civilizations",
+          "path": "subjects/history/ancient-civilizations/ancient-civilizations_ko.json",
+          "isActive": true,
+          "emoji": "🏺"
+        },
+        {
+          "id": 107,
+          "subject_id": 9,
+          "name": "고대사",
+          "slug": "ancient-history",
+          "path": "subjects/history/ancient-history/ancient-history_ko.json",
+          "isActive": true,
+          "emoji": "📜"
+        },
+        {
+          "id": 108,
+          "subject_id": 9,
+          "name": "고고학",
+          "slug": "archaeology",
+          "path": "subjects/history/archaeology/archaeology_ko.json",
+          "isActive": true,
+          "emoji": "⛏️"
+        },
+        {
+          "id": 109,
+          "subject_id": 9,
+          "name": "제국과 왕조",
+          "slug": "empires-and-dynasties",
+          "path": "subjects/history/empires-and-dynasties/empires-and-dynasties_ko.json",
+          "isActive": true,
+          "emoji": "👑"
+        },
+        {
+          "id": 110,
+          "subject_id": 9,
+          "name": "역사적 사건",
+          "slug": "historical-events",
+          "path": "subjects/history/historical-events/historical-events_ko.json",
+          "isActive": true,
+          "emoji": "🗓️"
+        },
+        {
+          "id": 111,
+          "subject_id": 9,
+          "name": "역사적 인물",
+          "slug": "historical-personalities",
+          "path": "subjects/history/historical-personalities/historical-personalities_ko.json",
+          "isActive": true,
+          "emoji": "👤"
+        },
+        {
+          "id": 112,
+          "subject_id": 9,
+          "name": "문명의 역사",
+          "slug": "history-of-civilization",
+          "path": "subjects/history/history-of-civilization/history-of-civilization_ko.json",
+          "isActive": true,
+          "emoji": "🏰"
+        },
+        {
+          "id": 113,
+          "subject_id": 9,
+          "name": "중요한 전투",
+          "slug": "important-battles",
+          "path": "subjects/history/important-battles/important-battles_ko.json",
+          "isActive": true,
+          "emoji": "⚔️"
+        },
+        {
+          "id": 114,
+          "subject_id": 9,
+          "name": "중세 역사",
+          "slug": "medieval-history",
+          "path": "subjects/history/medieval-history/medieval-history_ko.json",
+          "isActive": true,
+          "emoji": "🛡️"
+        },
+        {
+          "id": 115,
+          "subject_id": 9,
+          "name": "현대사",
+          "slug": "modern-history",
+          "path": "subjects/history/modern-history/modern-history_ko.json",
+          "isActive": true,
+          "emoji": "⏰"
+        },
+        {
+          "id": 116,
+          "subject_id": 9,
+          "name": "세계사",
+          "slug": "world-history",
+          "path": "subjects/history/world-history/world-history_ko.json",
+          "isActive": true,
+          "emoji": "⌛"
+        },
+        {
+          "id": 117,
+          "subject_id": 9,
+          "name": "세계 대전",
+          "slug": "world-wars",
+          "path": "subjects/history/world-wars/world-wars_ko.json",
+          "isActive": true,
+          "emoji": "💣"
+        }
+      ],
+      "emoji": "🏛️"
+    },
+    {
+      "id": 10,
+      "name": "수학",
+      "slug": "mathematics",
+      "path": "subjects/mathematics/",
+      "sub_subjects_length": 16,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 118,
+          "subject_id": 10,
+          "name": "대수학",
+          "slug": "algebra",
+          "path": "subjects/mathematics/algebra/algebra_ko.json",
+          "isActive": true,
+          "emoji": "✖️"
+        },
+        {
+          "id": 119,
+          "subject_id": 10,
+          "name": "산술",
+          "slug": "arithmetic",
+          "path": "subjects/mathematics/arithmetic/arithmetic_ko.json",
+          "isActive": true,
+          "emoji": "➕"
+        },
+        {
+          "id": 120,
+          "subject_id": 10,
+          "name": "기초수학",
+          "slug": "basic-mathematics",
+          "path": "subjects/mathematics/basic-mathematics/basic-mathematics_ko.json",
+          "isActive": true,
+          "emoji": "📐"
+        },
+        {
+          "id": 121,
+          "subject_id": 10,
+          "name": "기하학",
+          "slug": "geometry",
+          "path": "subjects/mathematics/geometry/geometry_ko.json",
+          "isActive": true,
+          "emoji": "📏"
+        },
+        {
+          "id": 122,
+          "subject_id": 10,
+          "name": "측정",
+          "slug": "mensuration",
+          "path": "subjects/mathematics/mensuration/mensuration_ko.json",
+          "isActive": true,
+          "emoji": "📐"
+        },
+        {
+          "id": 123,
+          "subject_id": 10,
+          "name": "숫자 체계",
+          "slug": "number-system",
+          "path": "subjects/mathematics/number-system/number-system_ko.json",
+          "isActive": true,
+          "emoji": "🔟"
+        },
+        {
+          "id": 124,
+          "subject_id": 10,
+          "name": "백분율",
+          "slug": "percentage",
+          "path": "subjects/mathematics/percentage/percentage_ko.json",
+          "isActive": true,
+          "emoji": "🔣"
+        },
+        {
+          "id": 125,
+          "subject_id": 10,
+          "name": "순열과 조합",
+          "slug": "permutation-and-combination",
+          "path": "subjects/mathematics/permutation-and-combination/permutation-and-combination_ko.json",
+          "isActive": true,
+          "emoji": "🎲"
+        },
+        {
+          "id": 126,
+          "subject_id": 10,
+          "name": "확률",
+          "slug": "probability",
+          "path": "subjects/mathematics/probability/probability_ko.json",
+          "isActive": true,
+          "emoji": "🪄"
+        },
+        {
+          "id": 127,
+          "subject_id": 10,
+          "name": "이익과 손실",
+          "slug": "profit-and-loss",
+          "path": "subjects/mathematics/profit-and-loss/profit-and-loss_ko.json",
+          "isActive": true,
+          "emoji": "📈"
+        },
+        {
+          "id": 128,
+          "subject_id": 10,
+          "name": "비율과 비율",
+          "slug": "ratio-and-proportion",
+          "path": "subjects/mathematics/ratio-and-proportion/ratio-and-proportion_ko.json",
+          "isActive": true,
+          "emoji": "⚖️"
+        },
+        {
+          "id": 129,
+          "subject_id": 10,
+          "name": "단순이자 및 복리이자",
+          "slug": "simple-and-compound-interest",
+          "path": "subjects/mathematics/simple-and-compound-interest/simple-and-compound-interest_ko.json",
+          "isActive": true,
+          "emoji": "🪙"
+        },
+        {
+          "id": 130,
+          "subject_id": 10,
+          "name": "속도 시간과 거리",
+          "slug": "speed-time-and-distance",
+          "path": "subjects/mathematics/speed-time-and-distance/speed-time-and-distance_ko.json",
+          "isActive": true,
+          "emoji": "⏱️"
+        },
+        {
+          "id": 131,
+          "subject_id": 10,
+          "name": "통계",
+          "slug": "statistics",
+          "path": "subjects/mathematics/statistics/statistics_ko.json",
+          "isActive": true,
+          "emoji": "📊"
+        },
+        {
+          "id": 132,
+          "subject_id": 10,
+          "name": "시간과 일",
+          "slug": "time-and-work",
+          "path": "subjects/mathematics/time-and-work/time-and-work_ko.json",
+          "isActive": true,
+          "emoji": "⏲️"
+        },
+        {
+          "id": 133,
+          "subject_id": 10,
+          "name": "삼각법",
+          "slug": "trigonometry",
+          "path": "subjects/mathematics/trigonometry/trigonometry_ko.json",
+          "isActive": true,
+          "emoji": "📐"
+        }
+      ],
+      "emoji": "📐"
+    },
+    {
+      "id": 11,
+      "name": "추론",
+      "slug": "reasoning",
+      "path": "subjects/reasoning/",
+      "sub_subjects_length": 15,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 134,
+          "subject_id": 11,
+          "name": "알파벳 시리즈",
+          "slug": "alphabet-series",
+          "path": "subjects/reasoning/alphabet-series/alphabet-series_ko.json",
+          "isActive": true,
+          "emoji": "🔤"
+        },
+        {
+          "id": 135,
+          "subject_id": 11,
+          "name": "비유",
+          "slug": "analogy",
+          "path": "subjects/reasoning/analogy/analogy_ko.json",
+          "isActive": true,
+          "emoji": "✨"
+        },
+        {
+          "id": 136,
+          "subject_id": 11,
+          "name": "혈연관계",
+          "slug": "blood-relations",
+          "path": "subjects/reasoning/blood-relations/blood-relations_ko.json",
+          "isActive": true,
+          "emoji": "🤝"
+        },
+        {
+          "id": 137,
+          "subject_id": 11,
+          "name": "분류",
+          "slug": "classification",
+          "path": "subjects/reasoning/classification/classification_ko.json",
+          "isActive": true,
+          "emoji": "🗃️"
+        },
+        {
+          "id": 138,
+          "subject_id": 11,
+          "name": "코딩 및 디코딩",
+          "slug": "coding-and-decoding",
+          "path": "subjects/reasoning/coding-and-decoding/coding-and-decoding_ko.json",
+          "isActive": true,
+          "emoji": "🔐"
+        },
+        {
+          "id": 139,
+          "subject_id": 11,
+          "name": "방향감각",
+          "slug": "direction-sense",
+          "path": "subjects/reasoning/direction-sense/direction-sense_ko.json",
+          "isActive": true,
+          "emoji": "🧭"
+        },
+        {
+          "id": 140,
+          "subject_id": 11,
+          "name": "논리적 추론",
+          "slug": "logical-reasoning",
+          "path": "subjects/reasoning/logical-reasoning/logical-reasoning_ko.json",
+          "isActive": true,
+          "emoji": "🧠"
+        },
+        {
+          "id": 141,
+          "subject_id": 11,
+          "name": "비언어적 추론",
+          "slug": "non-verbal-reasoning",
+          "path": "subjects/reasoning/non-verbal-reasoning/non-verbal-reasoning_ko.json",
+          "isActive": true,
+          "emoji": "👁️"
+        },
+        {
+          "id": 142,
+          "subject_id": 11,
+          "name": "숫자 시리즈",
+          "slug": "number-series",
+          "path": "subjects/reasoning/number-series/number-series_ko.json",
+          "isActive": true,
+          "emoji": "🔢"
+        },
+        {
+          "id": 143,
+          "subject_id": 11,
+          "name": "패턴 인식",
+          "slug": "pattern-recognition",
+          "path": "subjects/reasoning/pattern-recognition/pattern-recognition_ko.json",
+          "isActive": true,
+          "emoji": "🎯"
+        },
+        {
+          "id": 144,
+          "subject_id": 11,
+          "name": "퍼즐",
+          "slug": "puzzles",
+          "path": "subjects/reasoning/puzzles/puzzles_ko.json",
+          "isActive": true,
+          "emoji": "🧩"
+        },
+        {
+          "id": 145,
+          "subject_id": 11,
+          "name": "좌석 배치",
+          "slug": "seating-arrangement",
+          "path": "subjects/reasoning/seating-arrangement/seating-arrangement_ko.json",
+          "isActive": true,
+          "emoji": "🪑"
+        },
+        {
+          "id": 146,
+          "subject_id": 11,
+          "name": "진술 및 결론",
+          "slug": "statement-and-conclusion",
+          "path": "subjects/reasoning/statement-and-conclusion/statement-and-conclusion_ko.json",
+          "isActive": true,
+          "emoji": "📝"
+        },
+        {
+          "id": 147,
+          "subject_id": 11,
+          "name": "삼단논법",
+          "slug": "syllogism",
+          "path": "subjects/reasoning/syllogism/syllogism_ko.json",
+          "isActive": true,
+          "emoji": "💭"
+        },
+        {
+          "id": 148,
+          "subject_id": 11,
+          "name": "언어적 추론",
+          "slug": "verbal-reasoning",
+          "path": "subjects/reasoning/verbal-reasoning/verbal-reasoning_ko.json",
+          "isActive": true,
+          "emoji": "💬"
+        }
+      ],
+      "emoji": "🧩"
+    },
+    {
+      "id": 12,
+      "name": "과학",
+      "slug": "science",
+      "path": "subjects/science/",
+      "sub_subjects_length": 13,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 149,
+          "subject_id": 12,
+          "name": "천문학",
+          "slug": "astronomy",
+          "path": "subjects/science/astronomy/astronomy_ko.json",
+          "isActive": true,
+          "emoji": "🔭"
+        },
+        {
+          "id": 150,
+          "subject_id": 12,
+          "name": "생물학",
+          "slug": "biology",
+          "path": "subjects/science/biology/biology_ko.json",
+          "isActive": true,
+          "emoji": "🧬"
+        },
+        {
+          "id": 151,
+          "subject_id": 12,
+          "name": "식물학",
+          "slug": "botany",
+          "path": "subjects/science/botany/botany_ko.json",
+          "isActive": true,
+          "emoji": "🌺"
+        },
+        {
+          "id": 152,
+          "subject_id": 12,
+          "name": "화학",
+          "slug": "chemistry",
+          "path": "subjects/science/chemistry/chemistry_ko.json",
+          "isActive": true,
+          "emoji": "🧪"
+        },
+        {
+          "id": 153,
+          "subject_id": 12,
+          "name": "지구과학",
+          "slug": "earth-science",
+          "path": "subjects/science/earth-science/earth-science_ko.json",
+          "isActive": true,
+          "emoji": "🌋"
+        },
+        {
+          "id": 154,
+          "subject_id": 12,
+          "name": "환경과학",
+          "slug": "environmental-science",
+          "path": "subjects/science/environmental-science/environmental-science_ko.json",
+          "isActive": true,
+          "emoji": "🌿"
+        },
+        {
+          "id": 155,
+          "subject_id": 12,
+          "name": "일반과학",
+          "slug": "general-science",
+          "path": "subjects/science/general-science/general-science_ko.json",
+          "isActive": true,
+          "emoji": "⚗️"
+        },
+        {
+          "id": 156,
+          "subject_id": 12,
+          "name": "유전학",
+          "slug": "genetics",
+          "path": "subjects/science/genetics/genetics_ko.json",
+          "isActive": true,
+          "emoji": "🧬"
+        },
+        {
+          "id": 157,
+          "subject_id": 12,
+          "name": "인간 생물학",
+          "slug": "human-biology",
+          "path": "subjects/science/human-biology/human-biology_ko.json",
+          "isActive": true,
+          "emoji": "🫁"
+        },
+        {
+          "id": 158,
+          "subject_id": 12,
+          "name": "미생물학",
+          "slug": "microbiology",
+          "path": "subjects/science/microbiology/microbiology_ko.json",
+          "isActive": true,
+          "emoji": "🦠"
+        },
+        {
+          "id": 159,
+          "subject_id": 12,
+          "name": "물리학",
+          "slug": "physics",
+          "path": "subjects/science/physics/physics_ko.json",
+          "isActive": true,
+          "emoji": "🧲"
+        },
+        {
+          "id": 160,
+          "subject_id": 12,
+          "name": "과학 기술",
+          "slug": "science-and-technology",
+          "path": "subjects/science/science-and-technology/science-and-technology_ko.json",
+          "isActive": true,
+          "emoji": "⚙️"
+        },
+        {
+          "id": 161,
+          "subject_id": 12,
+          "name": "동물학",
+          "slug": "zoology",
+          "path": "subjects/science/zoology/zoology_ko.json",
+          "isActive": true,
+          "emoji": "🦁"
+        }
+      ],
+      "emoji": "🔬"
+    },
+    {
+      "id": 13,
+      "name": "우주와 천문학",
+      "slug": "space-and-astronomy",
+      "path": "subjects/space-and-astronomy/",
+      "sub_subjects_length": 13,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 162,
+          "subject_id": 13,
+          "name": "천문학의 역사",
+          "slug": "astronomy-history",
+          "path": "subjects/space-and-astronomy/astronomy-history/astronomy-history_ko.json",
+          "isActive": true,
+          "emoji": "🔭"
+        },
+        {
+          "id": 163,
+          "subject_id": 13,
+          "name": "블랙홀",
+          "slug": "black-holes",
+          "path": "subjects/space-and-astronomy/black-holes/black-holes_ko.json",
+          "isActive": true,
+          "emoji": "🕳️"
+        },
+        {
+          "id": 164,
+          "subject_id": 13,
+          "name": "우주론",
+          "slug": "cosmology",
+          "path": "subjects/space-and-astronomy/cosmology/cosmology_ko.json",
+          "isActive": true,
+          "emoji": "🌌"
+        },
+        {
+          "id": 165,
+          "subject_id": 13,
+          "name": "은하계",
+          "slug": "galaxies",
+          "path": "subjects/space-and-astronomy/galaxies/galaxies_ko.json",
+          "isActive": true,
+          "emoji": "🌟"
+        },
+        {
+          "id": 166,
+          "subject_id": 13,
+          "name": "행성",
+          "slug": "planets",
+          "path": "subjects/space-and-astronomy/planets/planets_ko.json",
+          "isActive": true,
+          "emoji": "🪐"
+        },
+        {
+          "id": 167,
+          "subject_id": 13,
+          "name": "위성",
+          "slug": "satellites",
+          "path": "subjects/space-and-astronomy/satellites/satellites_ko.json",
+          "isActive": true,
+          "emoji": "🛰️"
+        },
+        {
+          "id": 168,
+          "subject_id": 13,
+          "name": "태양계",
+          "slug": "solar-system",
+          "path": "subjects/space-and-astronomy/solar-system/solar-system_ko.json",
+          "isActive": true,
+          "emoji": "☀️"
+        },
+        {
+          "id": 169,
+          "subject_id": 13,
+          "name": "우주 기관",
+          "slug": "space-agencies",
+          "path": "subjects/space-and-astronomy/space-agencies/space-agencies_ko.json",
+          "isActive": true,
+          "emoji": "🛸"
+        },
+        {
+          "id": 170,
+          "subject_id": 13,
+          "name": "우주 탐험",
+          "slug": "space-exploration",
+          "path": "subjects/space-and-astronomy/space-exploration/space-exploration_ko.json",
+          "isActive": true,
+          "emoji": "🚀"
+        },
+        {
+          "id": 171,
+          "subject_id": 13,
+          "name": "우주 임무",
+          "slug": "space-missions",
+          "path": "subjects/space-and-astronomy/space-missions/space-missions_ko.json",
+          "isActive": true,
+          "emoji": "👨‍🚀"
+        },
+        {
+          "id": 172,
+          "subject_id": 13,
+          "name": "우주 과학자",
+          "slug": "space-scientists",
+          "path": "subjects/space-and-astronomy/space-scientists/space-scientists_ko.json",
+          "isActive": true,
+          "emoji": "🔭"
+        },
+        {
+          "id": 173,
+          "subject_id": 13,
+          "name": "별",
+          "slug": "stars",
+          "path": "subjects/space-and-astronomy/stars/stars_ko.json",
+          "isActive": true,
+          "emoji": "⭐"
+        },
+        {
+          "id": 174,
+          "subject_id": 13,
+          "name": "우주",
+          "slug": "universe",
+          "path": "subjects/space-and-astronomy/universe/universe_ko.json",
+          "isActive": true,
+          "emoji": "🌠"
+        }
+      ],
+      "emoji": "🪐"
+    },
+    {
+      "id": 14,
+      "name": "스포츠",
+      "slug": "sports",
+      "path": "subjects/sports/",
+      "sub_subjects_length": 15,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 175,
+          "subject_id": 14,
+          "name": "육상",
+          "slug": "athletics",
+          "path": "subjects/sports/athletics/athletics_ko.json",
+          "isActive": true,
+          "emoji": "👟"
+        },
+        {
+          "id": 176,
+          "subject_id": 14,
+          "name": "배드민턴",
+          "slug": "badminton",
+          "path": "subjects/sports/badminton/badminton_ko.json",
+          "isActive": true,
+          "emoji": "🏸"
+        },
+        {
+          "id": 177,
+          "subject_id": 14,
+          "name": "농구",
+          "slug": "basketball",
+          "path": "subjects/sports/basketball/basketball_ko.json",
+          "isActive": true,
+          "emoji": "🏀"
+        },
+        {
+          "id": 178,
+          "subject_id": 14,
+          "name": "체스",
+          "slug": "chess",
+          "path": "subjects/sports/chess/chess_ko.json",
+          "isActive": true,
+          "emoji": "♟️"
+        },
+        {
+          "id": 179,
+          "subject_id": 14,
+          "name": "크리켓",
+          "slug": "cricket",
+          "path": "subjects/sports/cricket/cricket_ko.json",
+          "isActive": true,
+          "emoji": "🏏"
+        },
+        {
+          "id": 180,
+          "subject_id": 14,
+          "name": "익스트림 스포츠",
+          "slug": "extreme-sports",
+          "path": "subjects/sports/extreme-sports/extreme-sports_ko.json",
+          "isActive": true,
+          "emoji": "🪂"
+        },
+        {
+          "id": 181,
+          "subject_id": 14,
+          "name": "축구",
+          "slug": "football",
+          "path": "subjects/sports/football/football_ko.json",
+          "isActive": true,
+          "emoji": "⚽"
+        },
+        {
+          "id": 182,
+          "subject_id": 14,
+          "name": "포뮬러 1",
+          "slug": "formula-1",
+          "path": "subjects/sports/formula-1/formula-1_ko.json",
+          "isActive": true,
+          "emoji": "🏎️"
+        },
+        {
+          "id": 183,
+          "subject_id": 14,
+          "name": "하키",
+          "slug": "hockey",
+          "path": "subjects/sports/hockey/hockey_ko.json",
+          "isActive": true,
+          "emoji": "🏒"
+        },
+        {
+          "id": 184,
+          "subject_id": 14,
+          "name": "올림픽",
+          "slug": "olympics",
+          "path": "subjects/sports/olympics/olympics_ko.json",
+          "isActive": true,
+          "emoji": "🥇"
+        },
+        {
+          "id": 185,
+          "subject_id": 14,
+          "name": "스포츠 인물",
+          "slug": "sports-personalities",
+          "path": "subjects/sports/sports-personalities/sports-personalities_ko.json",
+          "isActive": true,
+          "emoji": "🏃"
+        },
+        {
+          "id": 186,
+          "subject_id": 14,
+          "name": "스포츠 기록",
+          "slug": "sports-records",
+          "path": "subjects/sports/sports-records/sports-records_ko.json",
+          "isActive": true,
+          "emoji": "⏱️"
+        },
+        {
+          "id": 187,
+          "subject_id": 14,
+          "name": "스포츠 규칙",
+          "slug": "sports-rules",
+          "path": "subjects/sports/sports-rules/sports-rules_ko.json",
+          "isActive": true,
+          "emoji": "📋"
+        },
+        {
+          "id": 188,
+          "subject_id": 14,
+          "name": "테니스",
+          "slug": "tennis",
+          "path": "subjects/sports/tennis/tennis_ko.json",
+          "isActive": true,
+          "emoji": "🎾"
+        },
+        {
+          "id": 189,
+          "subject_id": 14,
+          "name": "토너먼트 및 컵",
+          "slug": "tournaments-and-cups",
+          "path": "subjects/sports/tournaments-and-cups/tournaments-and-cups_ko.json",
+          "isActive": true,
+          "emoji": "🏆"
+        }
+      ],
+      "emoji": "🏆"
+    },
+    {
+      "id": 15,
+      "name": "기술",
+      "slug": "technology",
+      "path": "subjects/technology/",
+      "sub_subjects_length": 14,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 190,
+          "subject_id": 15,
+          "name": "3D 프린팅",
+          "slug": "3d-printing",
+          "path": "subjects/technology/3d-printing/3d-printing_ko.json",
+          "isActive": true,
+          "emoji": "🖨️"
+        },
+        {
+          "id": 191,
+          "subject_id": 15,
+          "name": "인공지능",
+          "slug": "artificial-intelligence",
+          "path": "subjects/technology/artificial-intelligence/artificial-intelligence_ko.json",
+          "isActive": true,
+          "emoji": "🤖"
+        },
+        {
+          "id": 192,
+          "subject_id": 15,
+          "name": "증강현실",
+          "slug": "augmented-reality",
+          "path": "subjects/technology/augmented-reality/augmented-reality_ko.json",
+          "isActive": true,
+          "emoji": "🥽"
+        },
+        {
+          "id": 193,
+          "subject_id": 15,
+          "name": "생명공학",
+          "slug": "biotechnology",
+          "path": "subjects/technology/biotechnology/biotechnology_ko.json",
+          "isActive": true,
+          "emoji": "🧬"
+        },
+        {
+          "id": 194,
+          "subject_id": 15,
+          "name": "블록체인",
+          "slug": "blockchain",
+          "path": "subjects/technology/blockchain/blockchain_ko.json",
+          "isActive": true,
+          "emoji": "🔗"
+        },
+        {
+          "id": 195,
+          "subject_id": 15,
+          "name": "사이버 보안",
+          "slug": "cyber-security",
+          "path": "subjects/technology/cyber-security/cyber-security_ko.json",
+          "isActive": true,
+          "emoji": "🛡️"
+        },
+        {
+          "id": 196,
+          "subject_id": 15,
+          "name": "전기 자동차",
+          "slug": "electric-vehicles",
+          "path": "subjects/technology/electric-vehicles/electric-vehicles_ko.json",
+          "isActive": true,
+          "emoji": "🔋"
+        },
+        {
+          "id": 197,
+          "subject_id": 15,
+          "name": "신흥 기술",
+          "slug": "emerging-technology",
+          "path": "subjects/technology/emerging-technology/emerging-technology_ko.json",
+          "isActive": true,
+          "emoji": "✨"
+        },
+        {
+          "id": 198,
+          "subject_id": 15,
+          "name": "가젯",
+          "slug": "gadgets",
+          "path": "subjects/technology/gadgets/gadgets_ko.json",
+          "isActive": true,
+          "emoji": "⌚"
+        },
+        {
+          "id": 199,
+          "subject_id": 15,
+          "name": "사물 인터넷",
+          "slug": "internet-of-things",
+          "path": "subjects/technology/internet-of-things/internet-of-things_ko.json",
+          "isActive": true,
+          "emoji": "📶"
+        },
+        {
+          "id": 200,
+          "subject_id": 15,
+          "name": "로봇공학",
+          "slug": "robotics",
+          "path": "subjects/technology/robotics/robotics_ko.json",
+          "isActive": true,
+          "emoji": "🦾"
+        },
+        {
+          "id": 201,
+          "subject_id": 15,
+          "name": "스마트폰",
+          "slug": "smartphones",
+          "path": "subjects/technology/smartphones/smartphones_ko.json",
+          "isActive": true,
+          "emoji": "📱"
+        },
+        {
+          "id": 202,
+          "subject_id": 15,
+          "name": "우주기술",
+          "slug": "space-technology",
+          "path": "subjects/technology/space-technology/space-technology_ko.json",
+          "isActive": true,
+          "emoji": "📡"
+        },
+        {
+          "id": 203,
+          "subject_id": 15,
+          "name": "가상 현실",
+          "slug": "virtual-reality",
+          "path": "subjects/technology/virtual-reality/virtual-reality_ko.json",
+          "isActive": true,
+          "emoji": "🎮"
+        }
+      ],
+      "emoji": "🤖"
+    },
+    {
+      "id": 16,
+      "name": "차량 및 운송수단",
+      "slug": "vehicles-and-transport",
+      "path": "subjects/vehicles-and-transport/",
+      "sub_subjects_length": 13,
+      "isActive": true,
+      "sub_subjects": [
+        {
+          "id": 204,
+          "subject_id": 16,
+          "name": "항공기",
+          "slug": "aircraft",
+          "path": "subjects/vehicles-and-transport/aircraft/aircraft_ko.json",
+          "isActive": true,
+          "emoji": "✈️"
+        },
+        {
+          "id": 205,
+          "subject_id": 16,
+          "name": "자동차",
+          "slug": "automobiles",
+          "path": "subjects/vehicles-and-transport/automobiles/automobiles_ko.json",
+          "isActive": true,
+          "emoji": "🚙"
+        },
+        {
+          "id": 206,
+          "subject_id": 16,
+          "name": "자동차 기술",
+          "slug": "automotive-technology",
+          "path": "subjects/vehicles-and-transport/automotive-technology/automotive-technology_ko.json",
+          "isActive": true,
+          "emoji": "⚙️"
+        },
+        {
+          "id": 207,
+          "subject_id": 16,
+          "name": "항공",
+          "slug": "aviation",
+          "path": "subjects/vehicles-and-transport/aviation/aviation_ko.json",
+          "isActive": true,
+          "emoji": "🛩️"
+        },
+        {
+          "id": 208,
+          "subject_id": 16,
+          "name": "자동차",
+          "slug": "cars",
+          "path": "subjects/vehicles-and-transport/cars/cars_ko.json",
+          "isActive": true,
+          "emoji": "🚕"
+        },
+        {
+          "id": 209,
+          "subject_id": 16,
+          "name": "전기 자동차",
+          "slug": "electric-vehicles",
+          "path": "subjects/vehicles-and-transport/electric-vehicles/electric-vehicles_ko.json",
+          "isActive": true,
+          "emoji": "🔋"
+        },
+        {
+          "id": 210,
+          "subject_id": 16,
+          "name": "유명한 차량",
+          "slug": "famous-vehicles",
+          "path": "subjects/vehicles-and-transport/famous-vehicles/famous-vehicles_ko.json",
+          "isActive": true,
+          "emoji": "🚒"
+        },
+        {
+          "id": 211,
+          "subject_id": 16,
+          "name": "오토바이",
+          "slug": "motorcycles",
+          "path": "subjects/vehicles-and-transport/motorcycles/motorcycles_ko.json",
+          "isActive": true,
+          "emoji": "🏍️"
+        },
+        {
+          "id": 212,
+          "subject_id": 16,
+          "name": "철도",
+          "slug": "railways",
+          "path": "subjects/vehicles-and-transport/railways/railways_ko.json",
+          "isActive": true,
+          "emoji": "🚂"
+        },
+        {
+          "id": 213,
+          "subject_id": 16,
+          "name": "도로 운송",
+          "slug": "road-transport",
+          "path": "subjects/vehicles-and-transport/road-transport/road-transport_ko.json",
+          "isActive": true,
+          "emoji": "🚌"
+        },
+        {
+          "id": 214,
+          "subject_id": 16,
+          "name": "선박 및 보트",
+          "slug": "ships-and-boats",
+          "path": "subjects/vehicles-and-transport/ships-and-boats/ships-and-boats_ko.json",
+          "isActive": true,
+          "emoji": "🚢"
+        },
+        {
+          "id": 215,
+          "subject_id": 16,
+          "name": "교통 및 도로 안전",
+          "slug": "traffic-and-road-safety",
+          "path": "subjects/vehicles-and-transport/traffic-and-road-safety/traffic-and-road-safety_ko.json",
+          "isActive": true,
+          "emoji": "🚦"
+        },
+        {
+          "id": 216,
+          "subject_id": 16,
+          "name": "운송 역사",
+          "slug": "transport-history",
+          "path": "subjects/vehicles-and-transport/transport-history/transport-history_ko.json",
+          "isActive": true,
+          "emoji": "🛴"
+        }
+      ],
+      "emoji": "🚗"
+    }
+  ]
+}

@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "서버 리소스를 고갈시키기 위해 TCP 3방향 핸드셰이크 프로세스를 악용하는 공격은 무엇입니까?",
+      "options": [
+        {
+          "option": "ARP 중독"
+        },
+        {
+          "option": "UDP 플러드"
+        },
+        {
+          "option": "DNS 스푸핑"
+        },
+        {
+          "option": "SYN 홍수",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DoS 공격의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "DNS 레코드를 수정하려면"
+        },
+        {
+          "option": "암호화된 트래픽을 가로채려면"
+        },
+        {
+          "option": "합법적인 사용자가 네트워크나 서비스를 사용할 수 없도록 하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "민감한 사용자 자격 증명을 훔치려면"
+        }
+      ]
+    },
+    {
+      "question": "UDP Flood 공격에 주로 사용되는 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "TCP"
+        },
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "ICMP"
+        },
+        {
+          "option": "UDP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARP Poisoning에서는 데이터를 가로채기 위해 어떤 기술이 사용됩니까?",
+      "options": [
+        {
+          "option": "ICMP 패킷으로 네트워크를 넘치게 함"
+        },
+        {
+          "option": "DNS 캐시 오버로드"
+        },
+        {
+          "option": "공격자의 MAC 주소와 IP를 연결하기 위해 위조된 ARP 메시지를 보냅니다.",
+          "is_answer": true
+        },
+        {
+          "option": "ISP의 라우팅 테이블 수정"
+        }
+      ]
+    },
+    {
+      "question": "SYN Flood 공격을 완화하는 데 도움이 되는 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "방화벽 필터링"
+        },
+        {
+          "option": "UDP 비활성화"
+        },
+        {
+          "option": "RAM 늘리기"
+        },
+        {
+          "option": "SYN 쿠키",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "MitM(Man-in-the-Middle) 공격의 주요 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "공격자가 대상 서버를 충돌시킵니다."
+        },
+        {
+          "option": "공격자는 소스 IP 주소를 스푸핑합니다."
+        },
+        {
+          "option": "공격자는 네트워크에 트래픽을 넘치게 합니다."
+        },
+        {
+          "option": "공격자는 두 당사자 간의 통신을 비밀리에 중계하고 변경 가능성이 있습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DNS 스푸핑에는 다음이 포함됩니다.",
+      "options": [
+        {
+          "option": "물리적 케이블 가로채기"
+        },
+        {
+          "option": "요청으로 DNS 서버를 넘치게 함"
+        },
+        {
+          "option": "DNS 데이터를 손상시켜 트래픽을 악성 웹사이트로 리디렉션",
+          "is_answer": true
+        },
+        {
+          "option": "라우터의 MAC 주소 변경"
+        }
+      ]
+    },
+    {
+      "question": "IP 스푸핑이란 무엇입니까?",
+      "options": [
+        {
+          "option": "IP 패킷 암호화"
+        },
+        {
+          "option": "로컬 머신의 IP 주소 변경"
+        },
+        {
+          "option": "신원을 숨기거나 가장하기 위해 수정된 소스 주소로 IP 패킷 생성",
+          "is_answer": true
+        },
+        {
+          "option": "모든 수신 IP 트래픽 차단"
+        }
+      ]
+    },
+    {
+      "question": "ARP Poisoning과 같은 네트워크 공격을 수행하는 데 일반적으로 사용되는 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "에터캡",
+          "is_answer": true
+        },
+        {
+          "option": "엔맵"
+        },
+        {
+          "option": "와이어샤크"
+        },
+        {
+          "option": "핑"
+        }
+      ]
+    },
+    {
+      "question": "DDoS(분산 서비스 거부) 공격은 DoS 공격과 어떻게 다릅니까?",
+      "options": [
+        {
+          "option": "DDoS는 합법입니다"
+        },
+        {
+          "option": "DDoS는 IP 주소를 사용하지 않습니다."
+        },
+        {
+          "option": "DDoS는 손상된 여러 시스템을 사용하여 공격을 시작합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "DDoS는 웹사이트에 대해서만 사용됩니다."
+        }
+      ]
+    },
+    {
+      "question": "IP 스푸핑에 대해 어떤 방어가 효과적인가요?",
+      "options": [
+        {
+          "option": "DNS 비활성화"
+        },
+        {
+          "option": "간단한 허브 사용"
+        },
+        {
+          "option": "고정 IP 주소만 사용"
+        },
+        {
+          "option": "수신 및 송신 필터링",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SYN Flood의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "서버의 데이터베이스를 암호화하려면"
+        },
+        {
+          "option": "방화벽 규칙을 우회하려면"
+        },
+        {
+          "option": "사용자 비밀번호를 훔치려면"
+        },
+        {
+          "option": "대상 서버의 연결 대기열을 소진하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "인증이 부족하여 ARP 중독에 취약한 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "TLS"
+        },
+        {
+          "option": "HTTPS"
+        },
+        {
+          "option": "ARP",
+          "is_answer": true
+        },
+        {
+          "option": "SSH"
+        }
+      ]
+    },
+    {
+      "question": "MitM 공격에 대한 일반적인 완화 전략은 무엇입니까?",
+      "options": [
+        {
+          "option": "바이러스 백신 소프트웨어 비활성화"
+        },
+        {
+          "option": "HTTPS 대신 HTTP 사용"
+        },
+        {
+          "option": "공용 Wi-Fi 사용"
+        },
+        {
+          "option": "HTTPS/TLS와 같은 암호화된 프로토콜 사용",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "UDP Flood에서 공격자의 IP가 종종 스푸핑되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "피해자가 공격자의 실제 IP를 차단하는 것을 방지하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "공격 속도를 높이려면"
+        },
+        {
+          "option": "ISP의 인증을 우회하려면"
+        },
+        {
+          "option": "UDP 패킷을 암호화하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 DoS 공격의 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "피싱"
+        },
+        {
+          "option": "죽음의 핑",
+          "is_answer": true
+        },
+        {
+          "option": "교차 사이트 스크립팅"
+        },
+        {
+          "option": "SQL 주입"
+        }
+      ]
+    },
+    {
+      "question": "DNSSEC는 무엇을 방지하는 것을 목표로 합니까?",
+      "options": [
+        {
+          "option": "네트워크 정체"
+        },
+        {
+          "option": "승인되지 않은 물리적 접근"
+        },
+        {
+          "option": "하드웨어 오류"
+        },
+        {
+          "option": "DNS 스푸핑 및 캐시 중독",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARP 중독의 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "서버 과열"
+        },
+        {
+          "option": "인터넷 연결 끊김"
+        },
+        {
+          "option": "교통 차단 및 데이터 도난",
+          "is_answer": true
+        },
+        {
+          "option": "대기 시간 증가"
+        }
+      ]
+    },
+    {
+      "question": "ARP 중독에서 가장 일반적으로 표적이 되는 네트워크 장치는 무엇입니까?",
+      "options": [
+        {
+          "option": "로드 밸런서"
+        },
+        {
+          "option": "방화벽"
+        },
+        {
+          "option": "라우터"
+        },
+        {
+          "option": "스위치",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DDoS 공격과 관련하여 '봇넷'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "공격자가 제어하는 손상된 컴퓨터의 네트워크",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크용 보안 소프트웨어"
+        },
+        {
+          "option": "방화벽의 일종"
+        },
+        {
+          "option": "보안 통신을 위한 프로토콜"
+        }
+      ]
+    },
+    {
+      "question": "CIA 삼원칙 중 승인된 개인만 민감한 데이터에 접근할 수 있도록 보장하는 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "기밀성",
+          "is_answer": true
+        },
+        {
+          "option": "가용성"
+        },
+        {
+          "option": "부인방지"
+        },
+        {
+          "option": "무결성"
+        }
+      ]
+    },
+    {
+      "question": "데이터의 무단 수정을 방지하는 보안 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "무결성",
+          "is_answer": true
+        },
+        {
+          "option": "진정성"
+        },
+        {
+          "option": "가용성"
+        },
+        {
+          "option": "기밀성"
+        }
+      ]
+    },
+    {
+      "question": "CIA 삼위일체의 '가용성' 원칙은 주로 무엇에 중점을 두나요?",
+      "options": [
+        {
+          "option": "승인되지 않은 사용자로부터 데이터를 비밀로 유지"
+        },
+        {
+          "option": "사용자의 신원 확인"
+        },
+        {
+          "option": "데이터가 변조되지 않았는지 확인"
+        },
+        {
+          "option": "필요할 때 시스템과 데이터에 액세스할 수 있도록 보장",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "보낸 사람이 메시지를 보냈다는 사실을 부인할 수 없도록 보장하는 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "무결성"
+        },
+        {
+          "option": "승인"
+        },
+        {
+          "option": "부인방지",
+          "is_answer": true
+        },
+        {
+          "option": "기밀성"
+        }
+      ]
+    },
+    {
+      "question": "사용자, 장치 또는 시스템의 신원을 확인하는 프로세스는 무엇입니까?",
+      "options": [
+        {
+          "option": "암호화"
+        },
+        {
+          "option": "인증",
+          "is_answer": true
+        },
+        {
+          "option": "승인"
+        },
+        {
+          "option": "해싱"
+        }
+      ]
+    },
+    {
+      "question": "정보보안에서 '인증'의 주된 목적은 무엇인가요?",
+      "options": [
+        {
+          "option": "사용자가 누구인지 확인"
+        },
+        {
+          "option": "시스템 다운타임 방지"
+        },
+        {
+          "option": "인증된 사용자가 수행할 수 있는 작업 결정",
+          "is_answer": true
+        },
+        {
+          "option": "데이터의 비공개 유지 보장"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 '무결성'에 대한 일반적인 위협은 무엇입니까?",
+      "options": [
+        {
+          "option": "사회 공학"
+        },
+        {
+          "option": "도청"
+        },
+        {
+          "option": "서비스 거부 공격"
+        },
+        {
+          "option": "무단 데이터 수정",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "전송 중인 데이터의 기밀성을 보장하기 위해 어떤 메커니즘이 사용됩니까?",
+      "options": [
+        {
+          "option": "디지털 서명"
+        },
+        {
+          "option": "방화벽"
+        },
+        {
+          "option": "암호화",
+          "is_answer": true
+        },
+        {
+          "option": "해싱"
+        }
+      ]
+    },
+    {
+      "question": "보안 원칙에서 '진위성'이란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "권한 부여"
+        },
+        {
+          "option": "데이터를 숨긴 상태로 유지"
+        },
+        {
+          "option": "데이터 또는 신원의 출처 및 진위 여부 확인",
+          "is_answer": true
+        },
+        {
+          "option": "시스템 가동 시간 보장"
+        }
+      ]
+    },
+    {
+      "question": "어떤 공격이 주로 시스템의 '가용성'을 표적으로 삼습니까?",
+      "options": [
+        {
+          "option": "DDoS 공격",
+          "is_answer": true
+        },
+        {
+          "option": "피싱"
+        },
+        {
+          "option": "중간자 공격"
+        },
+        {
+          "option": "SQL 주입"
+        }
+      ]
+    },
+    {
+      "question": "디지털 서명을 사용하는 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "시스템 속도 증가"
+        },
+        {
+          "option": "부인 방지 및 무결성 보장",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 비밀번호 관리"
+        },
+        {
+          "option": "기밀 보장"
+        }
+      ]
+    },
+    {
+      "question": "권한이 없는 사용자가 개인 파일을 읽는 경우 어떤 보안 원칙을 위반합니까?",
+      "options": [
+        {
+          "option": "기밀성",
+          "is_answer": true
+        },
+        {
+          "option": "부인방지"
+        },
+        {
+          "option": "가용성"
+        },
+        {
+          "option": "무결성"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 인증 요소의 예는 무엇입니까?",
+      "options": [
+        {
+          "option": "비밀번호",
+          "is_answer": true
+        },
+        {
+          "option": "액세스 제어 목록"
+        },
+        {
+          "option": "암호화 키"
+        },
+        {
+          "option": "방화벽 규칙"
+        }
+      ]
+    },
+    {
+      "question": "데이터 무결성에서 해싱의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터를 암호화하려면"
+        },
+        {
+          "option": "데이터 액세스 속도를 높이려면"
+        },
+        {
+          "option": "데이터에 대한 무단 변경을 탐지하려면",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 신원을 숨기려면"
+        }
+      ]
+    },
+    {
+      "question": "승인된 사용자만 데이터를 수정할 수 있도록 보장하는 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "인증"
+        },
+        {
+          "option": "기밀성"
+        },
+        {
+          "option": "승인",
+          "is_answer": true
+        },
+        {
+          "option": "가용성"
+        }
+      ]
+    },
+    {
+      "question": "CIA 트라이어드에서 방화벽의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "부인방지 보장"
+        },
+        {
+          "option": "사용자 신원 확인"
+        },
+        {
+          "option": "저장된 모든 데이터 암호화"
+        },
+        {
+          "option": "가용성 및 기밀성 보호",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 '가용성' 원칙을 위반하는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "무단 데이터 액세스"
+        },
+        {
+          "option": "정전으로 인한 시스템 충돌",
+          "is_answer": true
+        },
+        {
+          "option": "공격자에 의한 데이터 변조"
+        },
+        {
+          "option": "신원 도용"
+        }
+      ]
+    },
+    {
+      "question": "개체가 자신이 주장하는 사람임을 보장하는 개념은 무엇입니까?",
+      "options": [
+        {
+          "option": "인증",
+          "is_answer": true
+        },
+        {
+          "option": "기밀성"
+        },
+        {
+          "option": "승인"
+        },
+        {
+          "option": "무결성"
+        }
+      ]
+    },
+    {
+      "question": "'부인방지'의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "무단 접근 방지"
+        },
+        {
+          "option": "데이터의 출처 및 무결성 증명 제공",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 트래픽 암호화"
+        },
+        {
+          "option": "시스템 속도 보장"
+        }
+      ]
+    },
+    {
+      "question": "ACL(액세스 제어 목록) 사용과 가장 직접적으로 관련된 보안 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "부인방지"
+        },
+        {
+          "option": "기밀성"
+        },
+        {
+          "option": "가용성"
+        },
+        {
+          "option": "승인",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "특히 CEO나 CFO와 같은 고위 임원을 표적으로 삼는 피싱 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "비싱"
+        },
+        {
+          "option": "스피어피싱"
+        },
+        {
+          "option": "포경",
+          "is_answer": true
+        },
+        {
+          "option": "스미싱"
+        }
+      ]
+    },
+    {
+      "question": "사용자를 속이기 위해 SMS 메시지를 사용하는 사회 공학 공격에 대한 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "미끼"
+        },
+        {
+          "option": "피싱"
+        },
+        {
+          "option": "스미싱",
+          "is_answer": true
+        },
+        {
+          "option": "뒤따라가기"
+        }
+      ]
+    },
+    {
+      "question": "승인되지 않은 사람이 제한된 구역으로 승인된 사람을 따라가는 것과 관련된 공격은 무엇입니까?",
+      "options": [
+        {
+          "option": "포경"
+        },
+        {
+          "option": "프리텍스팅"
+        },
+        {
+          "option": "미끼"
+        },
+        {
+          "option": "뒤따라가기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "미끼 공격의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "임의의 사용자에게 대량 이메일을 보내려면"
+        },
+        {
+          "option": "물리적 또는 디지털 인센티브를 통해 피해자가 맬웨어를 다운로드하도록 유인합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "직원을 팔로우하여 물리적 접근 권한을 얻으려면"
+        },
+        {
+          "option": "음성 통화를 통해 자격 증명을 훔치려면"
+        }
+      ]
+    },
+    {
+      "question": "특정 개인이나 조직을 대상으로 하는 피싱 공격이란 무엇입니까?",
+      "options": [
+        {
+          "option": "포경"
+        },
+        {
+          "option": "스피어피싱",
+          "is_answer": true
+        },
+        {
+          "option": "비싱"
+        },
+        {
+          "option": "스미싱"
+        }
+      ]
+    },
+    {
+      "question": "피해자를 조작하여 정보를 유출하도록 조작된 시나리오를 만드는 공격은 무엇입니까?",
+      "options": [
+        {
+          "option": "미끼"
+        },
+        {
+          "option": "프리텍스팅",
+          "is_answer": true
+        },
+        {
+          "option": "스미싱"
+        },
+        {
+          "option": "뒤따라가기"
+        }
+      ]
+    },
+    {
+      "question": "Vishing은 주로 어떤 매체를 사용하는 사회 공학의 한 형태입니까?",
+      "options": [
+        {
+          "option": "물리적 매체"
+        },
+        {
+          "option": "SMS"
+        },
+        {
+          "option": "이메일"
+        },
+        {
+          "option": "음성통화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "피싱 이메일의 주요 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "은행으로부터의 합법적인 의사소통"
+        },
+        {
+          "option": "소프트웨어 업데이트 요청"
+        },
+        {
+          "option": "민감한 데이터를 훔치도록 설계된 사기성 링크 또는 첨부 파일",
+          "is_answer": true
+        },
+        {
+          "option": "성공적인 로그인에 대한 알림"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 미끼에 사용되는 일반적인 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "누군가를 따라 안전한 건물로 들어가다"
+        },
+        {
+          "option": "감염된 USB 드라이브를 공공장소에 방치하는 행위",
+          "is_answer": true
+        },
+        {
+          "option": "이메일로 가짜 송장 보내기"
+        },
+        {
+          "option": "IT 지원인 척 직원에게 전화하기"
+        }
+      ]
+    },
+    {
+      "question": "테일게이팅에 대한 일차적인 방어책은 무엇입니까?",
+      "options": [
+        {
+          "option": "바이러스 백신 소프트웨어 설치"
+        },
+        {
+          "option": "강력한 비밀번호 사용"
+        },
+        {
+          "option": "모든 데이터 암호화"
+        },
+        {
+          "option": "보안 인식 교육 및 접근 제어 시스템",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "신뢰를 얻기 위해 공격자가 다른 사람인 것처럼 가장하는 사회 공학 공격은 무엇입니까?",
+      "options": [
+        {
+          "option": "미끼"
+        },
+        {
+          "option": "뒤따라가기"
+        },
+        {
+          "option": "스미싱"
+        },
+        {
+          "option": "프리텍스팅",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "음성통신을 이용한 피싱공격이란?",
+      "options": [
+        {
+          "option": "스미싱"
+        },
+        {
+          "option": "프리텍스팅"
+        },
+        {
+          "option": "포경"
+        },
+        {
+          "option": "비싱",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 피싱 시도를 나타내는 일반적인 지표는 무엇입니까?",
+      "options": [
+        {
+          "option": "긴급하거나 위협적인 언어",
+          "is_answer": true
+        },
+        {
+          "option": "귀하의 이름을 사용한 맞춤형 인사말"
+        },
+        {
+          "option": "회사 공식 홈페이지 링크"
+        },
+        {
+          "option": "전문적인 브랜딩과 올바른 문법"
+        }
+      ]
+    },
+    {
+      "question": "피싱과 스피어 피싱의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "스피어 피싱은 특정 개인이나 집단을 대상으로 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "스피어 피싱은 고위 경영진에게만 해당됩니다."
+        },
+        {
+          "option": "피싱은 불법이고 스피어피싱은 불법입니다"
+        },
+        {
+          "option": "전화피싱, 이메일 스피어피싱 등이 대표적이다."
+        }
+      ]
+    },
+    {
+      "question": "공격자가 맬웨어에 감염된 장치를 피해자가 찾을 가능성이 있는 위치에 두는 것과 관련된 공격은 무엇입니까?",
+      "options": [
+        {
+          "option": "비싱"
+        },
+        {
+          "option": "미끼",
+          "is_answer": true
+        },
+        {
+          "option": "프리텍스팅"
+        },
+        {
+          "option": "뒤따라가기"
+        }
+      ]
+    },
+    {
+      "question": "프리텍스팅 공격의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "민감한 정보를 제공하도록 피해자를 조작하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "대규모 그룹에 스팸 이메일을 보내려면"
+        },
+        {
+          "option": "건물에 물리적으로 접근하려면"
+        },
+        {
+          "option": "컴퓨터에 악성코드를 설치하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 비싱에 사용되는 일반적인 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "VoIP를 사용하여 발신자 ID 스푸핑",
+          "is_answer": true
+        },
+        {
+          "option": "악성 SMS 링크 보내기"
+        },
+        {
+          "option": "주차장에 USB 드라이브를 남겨두는 행위"
+        },
+        {
+          "option": "직원을 따라 사무실로 들어옴"
+        }
+      ]
+    },
+    {
+      "question": "스미싱을 방지하는 가장 좋은 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "보낸 사람을 확인하기 위해 항상 답장을 보내세요."
+        },
+        {
+          "option": "모든 사람과 전화번호를 공유하세요"
+        },
+        {
+          "option": "SMS를 통해 전송된 모든 첨부파일을 다운로드하세요."
+        },
+        {
+          "option": "모르는 번호의 링크는 클릭하지 마세요",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "흔히 '피기백'이라고 불리는 공격은 무엇입니까?",
+      "options": [
+        {
+          "option": "프리텍스팅"
+        },
+        {
+          "option": "포경"
+        },
+        {
+          "option": "미끼"
+        },
+        {
+          "option": "뒤따라가기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "포경이 위험한 형태의 피싱으로 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "특별한 기술이 필요하지 않습니다."
+        },
+        {
+          "option": "중요한 데이터에 액세스할 수 있는 고부가가치 개인을 대상으로 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "가정 사용자만을 대상으로 합니다."
+        },
+        {
+          "option": "일반 피싱보다 수행하기 쉽습니다."
+        }
+      ]
+    },
+    {
+      "question": "64비트 블록 크기와 최대 448비트의 키 길이를 사용하는 대칭 암호화 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "AES"
+        },
+        {
+          "option": "DES"
+        },
+        {
+          "option": "RC4"
+        },
+        {
+          "option": "복어",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RC4 스트림 암호화와 관련된 주요 취약점은 무엇입니까?",
+      "options": [
+        {
+          "option": "키 순환 부족"
+        },
+        {
+          "option": "높은 계산 오버헤드"
+        },
+        {
+          "option": "편향된 키스트림 출력",
+          "is_answer": true
+        },
+        {
+          "option": "작은 블록 크기"
+        }
+      ]
+    },
+    {
+      "question": "기밀성과 신뢰성을 모두 제공하는 블록 암호화 작동 모드는 무엇입니까?",
+      "options": [
+        {
+          "option": "CBC"
+        },
+        {
+          "option": "CTR"
+        },
+        {
+          "option": "GCM",
+          "is_answer": true
+        },
+        {
+          "option": "ECB"
+        }
+      ]
+    },
+    {
+      "question": "암호화 프로세스 중에 AES-128은 몇 라운드를 수행합니까?",
+      "options": [
+        {
+          "option": "10",
+          "is_answer": true
+        },
+        {
+          "option": "12"
+        },
+        {
+          "option": "16"
+        },
+        {
+          "option": "14"
+        }
+      ]
+    },
+    {
+      "question": "세 개의 서로 다른 키를 사용할 때 3DES(Triple DES)의 유효 키 길이는 얼마입니까?",
+      "options": [
+        {
+          "option": "128비트"
+        },
+        {
+          "option": "112비트",
+          "is_answer": true
+        },
+        {
+          "option": "168비트"
+        },
+        {
+          "option": "56비트"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 CBC(Cipher Block Chaining) 모드의 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "초기화 벡터가 필요하지 않습니다."
+        },
+        {
+          "option": "병렬화 가능"
+        },
+        {
+          "option": "각 블록은 이전 암호문 블록에 따라 달라집니다.",
+          "is_answer": true
+        },
+        {
+          "option": "스트림 암호 모드입니다."
+        }
+      ]
+    },
+    {
+      "question": "AES 알고리즘에서 사용되는 블록 크기는 얼마입니까?",
+      "options": [
+        {
+          "option": "64비트"
+        },
+        {
+          "option": "192비트"
+        },
+        {
+          "option": "128비트",
+          "is_answer": true
+        },
+        {
+          "option": "256비트"
+        }
+      ]
+    },
+    {
+      "question": "키 길이가 짧기 때문에 원래 DES 알고리즘에 대해 가장 효과적인 공격은 무엇입니까?",
+      "options": [
+        {
+          "option": "사전 공격"
+        },
+        {
+          "option": "중간자 공격"
+        },
+        {
+          "option": "재생 공격"
+        },
+        {
+          "option": "무차별 공격",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AES-256은 몇 라운드를 수행합니까?",
+      "options": [
+        {
+          "option": "14",
+          "is_answer": true
+        },
+        {
+          "option": "16"
+        },
+        {
+          "option": "10"
+        },
+        {
+          "option": "12"
+        }
+      ]
+    },
+    {
+      "question": "CBC 모드에서 초기화 벡터(IV)의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "키 길이를 늘리려면"
+        },
+        {
+          "option": "동일한 평문이 서로 다른 암호문을 생성하도록 보장",
+          "is_answer": true
+        },
+        {
+          "option": "보낸 사람을 인증하려면"
+        },
+        {
+          "option": "데이터를 압축하려면"
+        }
+      ]
+    },
+    {
+      "question": "소프트웨어 구현에서 매우 빠른 것으로 알려진 대칭 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "3DES"
+        },
+        {
+          "option": "DES"
+        },
+        {
+          "option": "AES-256"
+        },
+        {
+          "option": "복어",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AES-192의 키 길이는 얼마입니까?",
+      "options": [
+        {
+          "option": "128비트"
+        },
+        {
+          "option": "64비트"
+        },
+        {
+          "option": "192비트",
+          "is_answer": true
+        },
+        {
+          "option": "256비트"
+        }
+      ]
+    },
+    {
+      "question": "블록 암호를 스트림 암호로 바꾸는 작동 모드는 무엇입니까?",
+      "options": [
+        {
+          "option": "ECB"
+        },
+        {
+          "option": "GCM"
+        },
+        {
+          "option": "CTR(카운터)",
+          "is_answer": true
+        },
+        {
+          "option": "CBC"
+        }
+      ]
+    },
+    {
+      "question": "ECB(Electronic Codebook) 모드의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "너무 많은 메모리가 필요합니다."
+        },
+        {
+          "option": "일반 텍스트의 패턴을 드러냅니다.",
+          "is_answer": true
+        },
+        {
+          "option": "대칭 모드가 아닙니다."
+        },
+        {
+          "option": "너무 느리다"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 스트림 암호는 무엇입니까?",
+      "options": [
+        {
+          "option": "3DES"
+        },
+        {
+          "option": "RC4",
+          "is_answer": true
+        },
+        {
+          "option": "AES"
+        },
+        {
+          "option": "DES"
+        }
+      ]
+    },
+    {
+      "question": "'EDE'(암호화-복호화-암호화) 옵션을 사용하는 3DES에서는 몇 개의 키가 사용됩니까?",
+      "options": [
+        {
+          "option": "4개"
+        },
+        {
+          "option": "5개"
+        },
+        {
+          "option": "단 하나"
+        },
+        {
+          "option": "둘 또는 셋",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AES의 이전 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "복어"
+        },
+        {
+          "option": "RSA"
+        },
+        {
+          "option": "RC4"
+        },
+        {
+          "option": "DES",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GCM의 'G'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "글로벌"
+        },
+        {
+          "option": "일반"
+        },
+        {
+          "option": "그룹"
+        },
+        {
+          "option": "갈루아",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "대칭 암호화에서 발신자와 수신자의 기본 요구 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "동일한 비밀 키를 공유해야 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "공개 키 인프라를 사용해야 합니다."
+        },
+        {
+          "option": "서로 다른 키를 사용해야 합니다."
+        },
+        {
+          "option": "해시 함수를 사용해야 합니다."
+        }
+      ]
+    },
+    {
+      "question": "확산 부족으로 인해 대부분의 애플리케이션에서 안전하지 않은 것으로 간주되는 작동 모드는 무엇입니까?",
+      "options": [
+        {
+          "option": "GCM"
+        },
+        {
+          "option": "ECB",
+          "is_answer": true
+        },
+        {
+          "option": "CTR"
+        },
+        {
+          "option": "CBC"
+        }
+      ]
+    },
+    {
+      "question": "OS 명령에 사용되는 특수 요소의 부적절한 무력화와 관련된 OWASP 상위 10개 범주는 무엇입니까?",
+      "options": [
+        {
+          "option": "암호화 실패"
+        },
+        {
+          "option": "주입",
+          "is_answer": true
+        },
+        {
+          "option": "보안 구성 오류"
+        },
+        {
+          "option": "손상된 액세스 제어"
+        }
+      ]
+    },
+    {
+      "question": "Blind SQL 주입 공격의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터베이스 응답을 관찰하여 데이터를 추론하려면",
+          "is_answer": true
+        },
+        {
+          "option": "전체 데이터베이스를 삭제하려면"
+        },
+        {
+          "option": "인증을 완전히 우회하려면"
+        },
+        {
+          "option": "관리 셸 액세스 권한을 얻으려면"
+        }
+      ]
+    },
+    {
+      "question": "CSRF(교차 사이트 요청 위조)에 가장 효과적인 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "안티-CSRF 토큰",
+          "is_answer": true
+        },
+        {
+          "option": "강력한 비밀번호 정책"
+        },
+        {
+          "option": "HTTPS 암호화"
+        },
+        {
+          "option": "입력 검증"
+        }
+      ]
+    },
+    {
+      "question": "Stored XSS 공격에는 무엇이 포함됩니까?",
+      "options": [
+        {
+          "option": "웹 서버에서 스크립트 반영"
+        },
+        {
+          "option": "브라우저 취약점 악용"
+        },
+        {
+          "option": "대상 서버에 영구 저장되는 악성 스크립트 주입",
+          "is_answer": true
+        },
+        {
+          "option": "이메일을 통해 악성 링크 보내기"
+        }
+      ]
+    },
+    {
+      "question": "SSRF(서버측 요청 위조)와 관련된 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리 오버플로로 인해 웹 서버가 충돌합니다."
+        },
+        {
+          "option": "데이터베이스가 직접 삭제됩니다."
+        },
+        {
+          "option": "서버가 의도하지 않은 위치에 강제로 요청을 하게 됨",
+          "is_answer": true
+        },
+        {
+          "option": "사용자의 세션 쿠키가 도난당했습니다."
+        }
+      ]
+    },
+    {
+      "question": "스크립트를 로드할 수 있는 위치를 제한하여 반사 XSS를 방지하는 데 도움이 되는 HTTP 헤더는 무엇입니까?",
+      "options": [
+        {
+          "option": "X-프레임 옵션"
+        },
+        {
+          "option": "액세스 제어-허용-원본"
+        },
+        {
+          "option": "콘텐츠 보안 정책",
+          "is_answer": true
+        },
+        {
+          "option": "엄격한 운송 보안"
+        }
+      ]
+    },
+    {
+      "question": "SQL 주입을 방지하기 위해 매개변수화된 쿼리의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터베이스 연결을 암호화하려면"
+        },
+        {
+          "option": "사용자 입력을 실행 코드가 아닌 데이터로 처리하려면",
+          "is_answer": true
+        },
+        {
+          "option": "데이터베이스 쿼리 수를 제한하려면"
+        },
+        {
+          "option": "사용자의 IP 주소를 확인하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 CSRF를 완화하는 일반적인 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "JavaScript 비활성화"
+        },
+        {
+          "option": "서버 RAM 늘리기"
+        },
+        {
+          "option": "HTTP 기본 인증 사용"
+        },
+        {
+          "option": "SameSite 쿠키 속성 사용",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "저장된 XSS와 반사 XSS의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "Reflected XSS에는 데이터베이스가 필요합니다."
+        },
+        {
+          "option": "저장된 XSS는 관리자에게만 영향을 미칩니다"
+        },
+        {
+          "option": "Stored XSS는 서버에 저장되지만 Reflected XSS는 서버에 저장되지 않습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "반사된 XSS는 저장된 XSS보다 더 위험합니다."
+        }
+      ]
+    },
+    {
+      "question": "애플리케이션이 적절한 유효성 검사 없이 새 웹 페이지에 신뢰할 수 없는 데이터를 포함할 때 발생하는 취약점은 무엇입니까?",
+      "options": [
+        {
+          "option": "손상된 액세스 제어"
+        },
+        {
+          "option": "XSS(교차 사이트 스크립팅)",
+          "is_answer": true
+        },
+        {
+          "option": "SSRF"
+        },
+        {
+          "option": "SQL 주입"
+        }
+      ]
+    },
+    {
+      "question": "손상된 액세스 제어의 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "브라우저 비호환성"
+        },
+        {
+          "option": "무단으로 정보를 공개하거나 수정하는 행위",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 대기 시간 증가"
+        },
+        {
+          "option": "서버 성능 저하"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 SQL 주입을 테스트하는 일반적인 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "댓글의 소스 코드 분석"
+        },
+        {
+          "option": "열린 포트 검색 중"
+        },
+        {
+          "option": "서버 CPU 사용량 확인"
+        },
+        {
+          "option": "입력 필드에 작은따옴표(') 입력",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "쿠키의 'SameSite' 속성은 무엇을 방지하는 데 도움이 됩니까?",
+      "options": [
+        {
+          "option": "무차별 공격"
+        },
+        {
+          "option": "SQL 주입"
+        },
+        {
+          "option": "CSRF 공격",
+          "is_answer": true
+        },
+        {
+          "option": "XSS 공격"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 SSRF 공격 대상의 예는 무엇입니까?",
+      "options": [
+        {
+          "option": "내부 클라우드 메타데이터 서비스",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 프로필 사진"
+        },
+        {
+          "option": "정적 CSS 파일"
+        },
+        {
+          "option": "공개적으로 액세스 가능한 이미지"
+        }
+      ]
+    },
+    {
+      "question": "입력 삭제의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 입력에서 위험한 문자를 제거하거나 인코딩하려면",
+          "is_answer": true
+        },
+        {
+          "option": "사용자의 비밀번호를 암호화하려면"
+        },
+        {
+          "option": "저장하기 전에 데이터를 압축하려면"
+        },
+        {
+          "option": "데이터베이스 쿼리 속도를 높이려면"
+        }
+      ]
+    },
+    {
+      "question": "알려진 취약점이 있는 구성 요소 사용과 같은 취약점을 다루는 OWASP 범주는 무엇입니까?",
+      "options": [
+        {
+          "option": "손상된 액세스 제어"
+        },
+        {
+          "option": "취약하고 오래된 구성 요소",
+          "is_answer": true
+        },
+        {
+          "option": "주입"
+        },
+        {
+          "option": "보안 구성 오류"
+        }
+      ]
+    },
+    {
+      "question": "XSS에 대한 기본 방어는 무엇입니까?",
+      "options": [
+        {
+          "option": "쿠키 비활성화"
+        },
+        {
+          "option": "서버 RAM 제한"
+        },
+        {
+          "option": "복잡한 비밀번호 사용"
+        },
+        {
+          "option": "상황 인식 출력 인코딩",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SSRF 공격에서 공격자는 무엇에 액세스하려고 합니까?",
+      "options": [
+        {
+          "option": "사용자의 로컬 브라우저 캐시"
+        },
+        {
+          "option": "사용자의 개인 이메일 계정"
+        },
+        {
+          "option": "공개사이트 홈페이지"
+        },
+        {
+          "option": "대중에게 공개되지 않는 내부 자원",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 성공적인 SQL 주입의 일반적인 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리 사용량 감소"
+        },
+        {
+          "option": "서버 속도 향상"
+        },
+        {
+          "option": "무단 데이터 추출",
+          "is_answer": true
+        },
+        {
+          "option": "데이터베이스 보안 향상"
+        }
+      ]
+    },
+    {
+      "question": "웹 애플리케이션 방화벽(WAF)의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 데이터베이스 비밀번호를 관리하려면"
+        },
+        {
+          "option": "CPU 처리 능력을 높이려면"
+        },
+        {
+          "option": "하드 드라이브를 암호화하려면"
+        },
+        {
+          "option": "웹 애플리케이션과 주고받는 HTTP 트래픽을 필터링하고 모니터링하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "복제 및 확산을 위해 호스트 파일이 필요한 악성 코드 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "루트킷"
+        },
+        {
+          "option": "벌레"
+        },
+        {
+          "option": "바이러스",
+          "is_answer": true
+        },
+        {
+          "option": "트로이 목마"
+        }
+      ]
+    },
+    {
+      "question": "컴퓨터 웜의 주요 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "실행하려면 사용자 상호 작용이 필요합니다."
+        },
+        {
+          "option": "호스트 없이 자체 복제",
+          "is_answer": true
+        },
+        {
+          "option": "원치 않는 광고를 표시합니다"
+        },
+        {
+          "option": "결제를 위해 사용자 파일을 암호화합니다."
+        }
+      ]
+    },
+    {
+      "question": "합법적인 소프트웨어로 위장하여 사용자를 속이는 악성 코드는 무엇입니까?",
+      "options": [
+        {
+          "option": "스파이웨어"
+        },
+        {
+          "option": "트로이 목마",
+          "is_answer": true
+        },
+        {
+          "option": "논리 폭탄"
+        },
+        {
+          "option": "애드웨어"
+        }
+      ]
+    },
+    {
+      "question": "랜섬웨어의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "팝업 광고 표시"
+        },
+        {
+          "option": "데이터 암호화로 돈 갈취",
+          "is_answer": true
+        },
+        {
+          "option": "관리 액세스 권한 얻기"
+        },
+        {
+          "option": "로그인 자격 증명 도용"
+        }
+      ]
+    },
+    {
+      "question": "사용자 활동을 비밀리에 모니터링하도록 설계된 악성 코드는 무엇입니까?",
+      "options": [
+        {
+          "option": "루트킷"
+        },
+        {
+          "option": "벌레"
+        },
+        {
+          "option": "바이러스"
+        },
+        {
+          "option": "스파이웨어",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "애드웨어의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "시스템 로그 삭제"
+        },
+        {
+          "option": "원치 않는 광고 표시",
+          "is_answer": true
+        },
+        {
+          "option": "시스템 파일 암호화"
+        },
+        {
+          "option": "비밀번호 도용"
+        }
+      ]
+    },
+    {
+      "question": "시스템의 존재를 숨기면서 시스템에 대한 무단 관리 액세스를 제공하는 악성 코드는 무엇입니까?",
+      "options": [
+        {
+          "option": "바이러스"
+        },
+        {
+          "option": "트로이 목마"
+        },
+        {
+          "option": "루트킷",
+          "is_answer": true
+        },
+        {
+          "option": "벌레"
+        }
+      ]
+    },
+    {
+      "question": "키로거는 무엇을 기록합니까?",
+      "options": [
+        {
+          "option": "네트워크 트래픽"
+        },
+        {
+          "option": "키보드의 키 입력",
+          "is_answer": true
+        },
+        {
+          "option": "마우스 움직임"
+        },
+        {
+          "option": "시스템 온도"
+        }
+      ]
+    },
+    {
+      "question": "논리폭탄이란 무엇인가?",
+      "options": [
+        {
+          "option": "광고를 표시하는 소프트웨어"
+        },
+        {
+          "option": "자신을 복제하는 프로그램"
+        },
+        {
+          "option": "브라우저 쿠키를 훔치는 도구"
+        },
+        {
+          "option": "특정 조건에서 실행되는 악성코드",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 악성코드가 확산되는 일반적인 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "시스템 업데이트"
+        },
+        {
+          "option": "BIOS 설정"
+        },
+        {
+          "option": "이메일 첨부",
+          "is_answer": true
+        },
+        {
+          "option": "하드웨어 업그레이드"
+        }
+      ]
+    },
+    {
+      "question": "바이러스와 웜의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "웜은 복제할 수 없습니다."
+        },
+        {
+          "option": "벌레는 언제나 더 위험하다"
+        },
+        {
+          "option": "바이러스에는 숙주가 필요하지만 웜에는 숙주가 필요하지 않습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "바이러스는 항상 악의적이다"
+        }
+      ]
+    },
+    {
+      "question": "파일을 암호화하고 지불을 요구하도록 특별히 설계된 악성 코드 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "랜섬웨어",
+          "is_answer": true
+        },
+        {
+          "option": "루트킷"
+        },
+        {
+          "option": "애드웨어"
+        },
+        {
+          "option": "스파이웨어"
+        }
+      ]
+    },
+    {
+      "question": "악성코드에서 백도어의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "컴퓨터 속도를 높이려면"
+        },
+        {
+          "option": "원격 액세스에 대한 인증을 우회하려면",
+          "is_answer": true
+        },
+        {
+          "option": "시스템 보안을 향상시키기 위해"
+        },
+        {
+          "option": "임시 파일을 삭제하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 맬웨어 감염의 일반적인 증상은 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리 수명 향상"
+        },
+        {
+          "option": "더 빠른 인터넷 속도"
+        },
+        {
+          "option": "더 선명한 디스플레이"
+        },
+        {
+          "option": "시스템 속도 저하 및 충돌",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "악성코드와 관련하여 '드롭퍼(dropper)'란 무엇입니까?",
+      "options": [
+        {
+          "option": "방화벽의 일종"
+        },
+        {
+          "option": "안전한 암호화 알고리즘"
+        },
+        {
+          "option": "바이러스를 치료하는 도구"
+        },
+        {
+          "option": "다른 악성코드를 설치하는 프로그램",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "봇넷을 생성하는 데 자주 사용되는 악성 코드는 무엇입니까?",
+      "options": [
+        {
+          "option": "애드웨어"
+        },
+        {
+          "option": "키로거"
+        },
+        {
+          "option": "벌레",
+          "is_answer": true
+        },
+        {
+          "option": "논리 폭탄"
+        }
+      ]
+    },
+    {
+      "question": "불법 복제 소프트웨어 사용으로 인한 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "법적 보호"
+        },
+        {
+          "option": "악성코드 감염확률 높음",
+          "is_answer": true
+        },
+        {
+          "option": "더 나은 성능"
+        },
+        {
+          "option": "무료 기술 지원"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 악성 코드를 전달하는 데 사용되는 사회 공학의 한 형태는 무엇입니까?",
+      "options": [
+        {
+          "option": "암호화"
+        },
+        {
+          "option": "디버깅"
+        },
+        {
+          "option": "피싱",
+          "is_answer": true
+        },
+        {
+          "option": "압축"
+        }
+      ]
+    },
+    {
+      "question": "바이러스 백신 프로그램은 주로 무엇을 수행합니까?",
+      "options": [
+        {
+          "option": "네트워크 대역폭을 관리합니다."
+        },
+        {
+          "option": "하드 드라이브를 암호화합니다."
+        },
+        {
+          "option": "CPU 속도 증가"
+        },
+        {
+          "option": "악성코드 탐지 및 제거",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "악성코드 분석에서 샌드박스의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "모든 인터넷 트래픽을 차단하려면"
+        },
+        {
+          "option": "운영 체제 속도를 높이려면"
+        },
+        {
+          "option": "악성코드를 안전하게 실행하고 관찰하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "파일을 영구적으로 삭제하려면"
+        }
+      ]
+    },
+    {
+      "question": "RSA 알고리즘 보안의 기초를 형성하는 수학적 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "타원 곡선 이산 로그"
+        },
+        {
+          "option": "정수 인수분해",
+          "is_answer": true
+        },
+        {
+          "option": "부분합 문제"
+        },
+        {
+          "option": "이산대수 문제"
+        }
+      ]
+    },
+    {
+      "question": "Diffie-Hellman 키 교환 프로토콜의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "안전하지 않은 채널을 통해 공유 비밀을 설정하려면",
+          "is_answer": true
+        },
+        {
+          "option": "사용자의 신원을 인증하려면"
+        },
+        {
+          "option": "디지털 서명을 제공하려면"
+        },
+        {
+          "option": "대용량 데이터를 암호화하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 RSA에 비해 ECC의 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "대용량 데이터의 암호화 속도가 빨라짐"
+        },
+        {
+          "option": "동등한 보안을 위한 더 작은 키 크기",
+          "is_answer": true
+        },
+        {
+          "option": "더 간단한 수학적 구현"
+        },
+        {
+          "option": "양자 컴퓨팅에 대한 저항"
+        }
+      ]
+    },
+    {
+      "question": "비대칭 암호화 시스템에서 공개키는 어떤 용도로 사용되나요?",
+      "options": [
+        {
+          "option": "암호 해독 및 디지털 서명"
+        },
+        {
+          "option": "개인 키 저장"
+        },
+        {
+          "option": "암호화 및 서명 확인",
+          "is_answer": true
+        },
+        {
+          "option": "키 생성만"
+        }
+      ]
+    },
+    {
+      "question": "암호화보다는 디지털 서명에 주로 사용되는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "엘가말"
+        },
+        {
+          "option": "RSA"
+        },
+        {
+          "option": "DSA",
+          "is_answer": true
+        },
+        {
+          "option": "ECC"
+        }
+      ]
+    },
+    {
+      "question": "비대칭 시스템에서 개인 키가 손상되면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "알고리즘이 유효하지 않게 됨"
+        },
+        {
+          "option": "데이터는 암호화된 상태로 유지됩니다"
+        },
+        {
+          "option": "전체 통신의 보안이 상실되었습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "공개 키만 변경하면 됩니다."
+        }
+      ]
+    },
+    {
+      "question": "ECC의 기초는 어떤 수학적 개념입니까?",
+      "options": [
+        {
+          "option": "곱셈 그룹의 이산 로그"
+        },
+        {
+          "option": "유한 필드에 대한 타원 곡선의 대수적 구조",
+          "is_answer": true
+        },
+        {
+          "option": "소수 분해"
+        },
+        {
+          "option": "모듈러 지수화"
+        }
+      ]
+    },
+    {
+      "question": "공개 키 인프라에서 인증 기관(CA)의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자의 비밀번호를 저장하려면"
+        },
+        {
+          "option": "데이터 전송을 암호화하려면"
+        },
+        {
+          "option": "공개 키를 확인하고 ID에 바인딩하려면",
+          "is_answer": true
+        },
+        {
+          "option": "사용자를 위한 개인 키를 생성하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 비대칭 암호화와 함께 자주 사용되는 대칭 암호화 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "AES",
+          "is_answer": true
+        },
+        {
+          "option": "ECC"
+        },
+        {
+          "option": "RSA"
+        },
+        {
+          "option": "디피-헬먼"
+        }
+      ]
+    },
+    {
+      "question": "인증 없는 Diffie-Hellman 키 교환의 주요 취약점은 무엇입니까?",
+      "options": [
+        {
+          "option": "SQL 주입"
+        },
+        {
+          "option": "사전 공격"
+        },
+        {
+          "option": "무차별 공격"
+        },
+        {
+          "option": "중간자 공격",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RSA에서 공개 키와 개인 키의 관계는 무엇입니까?",
+      "options": [
+        {
+          "option": "그들은 수학적으로 연결되어 있습니다",
+          "is_answer": true
+        },
+        {
+          "option": "그들은 동일하다"
+        },
+        {
+          "option": "그들은 완전히 독립적이다"
+        },
+        {
+          "option": "하나는 다른 것의 반대이다"
+        }
+      ]
+    },
+    {
+      "question": "디지털 서명의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "전송 속도를 높이려면"
+        },
+        {
+          "option": "메시지 내용을 숨기려면"
+        },
+        {
+          "option": "데이터를 압축하려면"
+        },
+        {
+          "option": "진정성과 완전성을 보장하기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Diffie-Hellman 교환에서 공개적으로 공유되는 매개변수는 무엇입니까?",
+      "options": [
+        {
+          "option": "프라임 모듈러스 및 생성기",
+          "is_answer": true
+        },
+        {
+          "option": "세션 키"
+        },
+        {
+          "option": "마지막 공유 비밀"
+        },
+        {
+          "option": "양 당사자의 개인 키"
+        }
+      ]
+    },
+    {
+      "question": "하이브리드 암호화 시스템을 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "키의 필요성 제거"
+        },
+        {
+          "option": "암호문의 크기 줄이기"
+        },
+        {
+          "option": "키 길이 늘리기"
+        },
+        {
+          "option": "대칭의 속도와 비대칭의 보안 결합",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 디지털 서명의 표준은 무엇입니까?",
+      "options": [
+        {
+          "option": "DSA",
+          "is_answer": true
+        },
+        {
+          "option": "AES"
+        },
+        {
+          "option": "디피-헬먼"
+        },
+        {
+          "option": "DES"
+        }
+      ]
+    },
+    {
+      "question": "디지털 서명에서 해시 함수의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "메시지를 암호화하려면"
+        },
+        {
+          "option": "메시지의 고정 크기 다이제스트를 생성하려면",
+          "is_answer": true
+        },
+        {
+          "option": "개인 키를 생성하려면"
+        },
+        {
+          "option": "저장을 위해 메시지를 압축하려면"
+        }
+      ]
+    },
+    {
+      "question": "모바일 장치에서 ECC가 RSA보다 더 효율적이라고 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "더 높은 메모리 사용량"
+        },
+        {
+          "option": "낮은 계산 오버헤드",
+          "is_answer": true
+        },
+        {
+          "option": "더 큰 키 크기"
+        },
+        {
+          "option": "더 많은 전력이 필요함"
+        }
+      ]
+    },
+    {
+      "question": "RSA에서 '모듈러스'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "개인키입니다"
+        },
+        {
+          "option": "메시지를 직접 암호화하는 데 사용됩니다."
+        },
+        {
+          "option": "키 공간의 크기를 정의합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "비밀번호 역할을 합니다."
+        }
+      ]
+    },
+    {
+      "question": "공개 키로 암호화된 메시지를 해독하는 데 사용되는 키는 무엇입니까?",
+      "options": [
+        {
+          "option": "동일한 공개 키"
+        },
+        {
+          "option": "보낸 사람의 공개 키"
+        },
+        {
+          "option": "대칭 세션 키"
+        },
+        {
+          "option": "해당 개인 키",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "암호화 해시 함수의 주요 보안 속성은 무엇입니까?",
+      "options": [
+        {
+          "option": "공개 키 접근성"
+        },
+        {
+          "option": "충돌 저항",
+          "is_answer": true
+        },
+        {
+          "option": "가역성"
+        },
+        {
+          "option": "키 기반 암호화"
+        }
+      ]
+    },
+    {
+      "question": "동일한 해시 출력을 생성하는 두 개의 서로 다른 입력을 찾는 것이 계산상 불가능하다는 것을 보장하는 암호화 해시 함수의 속성은 무엇입니까?",
+      "options": [
+        {
+          "option": "충돌 저항",
+          "is_answer": true
+        },
+        {
+          "option": "사전 이미지 저항"
+        },
+        {
+          "option": "눈사태 효과"
+        },
+        {
+          "option": "두 번째 사전 이미지 저항"
+        }
+      ]
+    },
+    {
+      "question": "비밀번호를 해싱하기 전에 비밀번호에 '소금'을 추가하는 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터 무결성을 보장하려면"
+        },
+        {
+          "option": "해시 길이를 늘리려면"
+        },
+        {
+          "option": "해싱 프로세스 속도를 높이려면"
+        },
+        {
+          "option": "레인보우 테이블 공격을 방지하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 충돌 취약성으로 인해 암호화된 것으로 간주되는 해시 함수는 무엇입니까?",
+      "options": [
+        {
+          "option": "MD5",
+          "is_answer": true
+        },
+        {
+          "option": "SHA-256"
+        },
+        {
+          "option": "블레이크2"
+        },
+        {
+          "option": "SHA-3"
+        }
+      ]
+    },
+    {
+      "question": "암호화 보안과 관련하여 HMAC는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "해시 기반 메시지 인증 코드",
+          "is_answer": true
+        },
+        {
+          "option": "해시 기반 메시지 알고리즘 코드"
+        },
+        {
+          "option": "해시 기반 메시지 액세스 제어"
+        },
+        {
+          "option": "해시 기반 메모리 인증 코드"
+        }
+      ]
+    },
+    {
+      "question": "SHA-2 제품군에 속하는 해시 함수는 무엇입니까?",
+      "options": [
+        {
+          "option": "MD5"
+        },
+        {
+          "option": "RIPEMD-160"
+        },
+        {
+          "option": "SHA-256",
+          "is_answer": true
+        },
+        {
+          "option": "SHA-1"
+        }
+      ]
+    },
+    {
+      "question": "레인보우 테이블은 주로 어떤 용도로 사용되나요?",
+      "options": [
+        {
+          "option": "암호화된 데이터 저장"
+        },
+        {
+          "option": "암호화 해시 반전",
+          "is_answer": true
+        },
+        {
+          "option": "난수 생성"
+        },
+        {
+          "option": "대용량 파일 압축"
+        }
+      ]
+    },
+    {
+      "question": "입력의 작은 변화로 인해 해시 출력이 크게 달라지는 것을 보장하는 속성은 무엇입니까?",
+      "options": [
+        {
+          "option": "고정 출력 길이"
+        },
+        {
+          "option": "눈사태 효과",
+          "is_answer": true
+        },
+        {
+          "option": "충돌 저항"
+        },
+        {
+          "option": "사전 이미지 저항"
+        }
+      ]
+    },
+    {
+      "question": "SHA-3는 어떤 구성을 기반으로 합니까?",
+      "options": [
+        {
+          "option": "치환-순열 네트워크"
+        },
+        {
+          "option": "스폰지 건설",
+          "is_answer": true
+        },
+        {
+          "option": "Merkle-Damgard 구조"
+        },
+        {
+          "option": "파이스텔 네트워크"
+        }
+      ]
+    },
+    {
+      "question": "해시 함수와 함께 솔트를 사용할 때의 주요 보안 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "레인보우 테이블과 같은 사전 계산된 공격을 효과적이지 않게 만듭니다.",
+          "is_answer": true
+        },
+        {
+          "option": "해싱 속도가 빨라집니다."
+        },
+        {
+          "option": "해시 출력을 더 짧게 만듭니다."
+        },
+        {
+          "option": "더 쉽게 암호를 해독할 수 있습니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 보안 암호화 해시 함수의 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "결정론적",
+          "is_answer": true
+        },
+        {
+          "option": "가변 출력 길이"
+        },
+        {
+          "option": "리버시블"
+        },
+        {
+          "option": "키에 따른 출력"
+        }
+      ]
+    },
+    {
+      "question": "SHA-256의 출력 길이는 얼마입니까?",
+      "options": [
+        {
+          "option": "256비트",
+          "is_answer": true
+        },
+        {
+          "option": "160비트"
+        },
+        {
+          "option": "512비트"
+        },
+        {
+          "option": "128비트"
+        }
+      ]
+    },
+    {
+      "question": "해시의 원래 입력을 찾기 위해 가능한 모든 조합을 시도하는 공격은 무엇입니까?",
+      "options": [
+        {
+          "option": "충돌 공격"
+        },
+        {
+          "option": "무차별 공격",
+          "is_answer": true
+        },
+        {
+          "option": "레인보우 테이블 공격"
+        },
+        {
+          "option": "사전 공격"
+        }
+      ]
+    },
+    {
+      "question": "SHA-1이 디지털 서명에 안전하지 않은 것으로 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "충돌 공격에 취약함",
+          "is_answer": true
+        },
+        {
+          "option": "너무 느리다"
+        },
+        {
+          "option": "비밀 키가 필요합니다"
+        },
+        {
+          "option": "너무 큰 출력이 생성됩니다."
+        }
+      ]
+    },
+    {
+      "question": "메시지 인증 코드(MAC)의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터를 압축하려면"
+        },
+        {
+          "option": "메시지를 암호화하려면"
+        },
+        {
+          "option": "공개 키를 생성하려면"
+        },
+        {
+          "option": "무결성과 신뢰성을 모두 확인하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 암호화 해시 함수의 일반적인 사용 사례는 무엇입니까?",
+      "options": [
+        {
+          "option": "이미지 렌더링"
+        },
+        {
+          "option": "네트워크 라우팅"
+        },
+        {
+          "option": "비밀번호 저장",
+          "is_answer": true
+        },
+        {
+          "option": "데이터 압축"
+        }
+      ]
+    },
+    {
+      "question": "두 개의 서로 다른 입력이 동일한 해시 출력을 생성하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "해시가 잘못되었습니다."
+        },
+        {
+          "option": "시스템이 충돌합니다"
+        },
+        {
+          "option": "암호화 실패"
+        },
+        {
+          "option": "충돌이 발생함",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "길이 확장 공격에 강한 것으로 알려진 해시 함수는 무엇입니까?",
+      "options": [
+        {
+          "option": "SHA-256"
+        },
+        {
+          "option": "SHA-3",
+          "is_answer": true
+        },
+        {
+          "option": "SHA-1"
+        },
+        {
+          "option": "MD5"
+        }
+      ]
+    },
+    {
+      "question": "해시 함수에서 '눈사태 효과'의 주요 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "해시 크기를 줄이려면"
+        },
+        {
+          "option": "작은 입력 변화로 인해 큰 출력 변화가 발생하도록 보장",
+          "is_answer": true
+        },
+        {
+          "option": "해시 함수를 더 빠르게 만들려면"
+        },
+        {
+          "option": "해시를 쉽게 되돌릴 수 있도록"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 보안 해시 함수에 대한 요구 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "사전 이미지 저항",
+          "is_answer": true
+        },
+        {
+          "option": "가변 출력 크기"
+        },
+        {
+          "option": "쉬운 가역성"
+        },
+        {
+          "option": "낮은 계산 복잡성"
+        }
+      ]
+    },
+    {
+      "question": "해시 함수와 암호화 알고리즘의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "해시 함수는 키를 사용합니다"
+        },
+        {
+          "option": "암호화가 더 안전합니다"
+        },
+        {
+          "option": "해시 함수는 단방향이고 암호화는 양방향입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "해시 함수가 더 빠릅니다."
+        }
+      ]
+    },
+    {
+      "question": "X.509 인증서의 어떤 필드가 인증서가 발급된 엔터티를 식별합니까?",
+      "options": [
+        {
+          "option": "유효성"
+        },
+        {
+          "option": "서명 알고리즘"
+        },
+        {
+          "option": "발급자"
+        },
+        {
+          "option": "주제",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PKI에서 CA(인증 기관)의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "디지털 인증서 발급 및 서명",
+          "is_answer": true
+        },
+        {
+          "option": "사용자를 위한 대칭 키 생성"
+        },
+        {
+          "option": "하드웨어 방화벽 관리"
+        },
+        {
+          "option": "사용자 비밀번호 암호화"
+        }
+      ]
+    },
+    {
+      "question": "PKI와 관련하여 CRL은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "인증서 등록 로그"
+        },
+        {
+          "option": "중앙 집중식 해지 계층"
+        },
+        {
+          "option": "암호화 복구 링크"
+        },
+        {
+          "option": "인증서 해지 목록",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "인증서 폐기 상태를 실시간으로 확인하는 데 사용되는 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "SNMP"
+        },
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "LDAP"
+        },
+        {
+          "option": "OCSP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "TLS 핸드셰이크 중에 'Client Hello' 메시지의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "핸드셰이크를 시작하고 암호 제품군을 제안하려면",
+          "is_answer": true
+        },
+        {
+          "option": "서버의 신원을 확인하려면"
+        },
+        {
+          "option": "연결을 종료하려면"
+        },
+        {
+          "option": "암호화된 데이터를 보내려면"
+        }
+      ]
+    },
+    {
+      "question": "X.509 인증서에서 '발급자' 필드의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "인증서에 서명한 CA를 식별하려면",
+          "is_answer": true
+        },
+        {
+          "option": "인증서 소유자를 식별하려면"
+        },
+        {
+          "option": "만료 날짜를 지정하려면"
+        },
+        {
+          "option": "공개 키 알고리즘을 정의하려면"
+        }
+      ]
+    },
+    {
+      "question": "디지털 인증서에 서명하는 데 사용되는 암호화 기본 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "해싱만"
+        },
+        {
+          "option": "대칭 암호화"
+        },
+        {
+          "option": "디지털 서명",
+          "is_answer": true
+        },
+        {
+          "option": "스테가노그래피"
+        }
+      ]
+    },
+    {
+      "question": "CRL보다 OCSP를 사용하면 얻을 수 있는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 나은 암호화 강도"
+        },
+        {
+          "option": "실시간 상태 확인",
+          "is_answer": true
+        },
+        {
+          "option": "더 작은 인증서 크기"
+        },
+        {
+          "option": "CA가 필요하지 않습니다"
+        }
+      ]
+    },
+    {
+      "question": "TLS 핸드셰이크에서 서버는 자신의 신원을 증명하기 위해 클라이언트에 무엇을 보냅니까?",
+      "options": [
+        {
+          "option": "디지털 인증서",
+          "is_answer": true
+        },
+        {
+          "option": "개인 키"
+        },
+        {
+          "option": "루트 비밀번호"
+        },
+        {
+          "option": "세션 토큰"
+        }
+      ]
+    },
+    {
+      "question": "루트 CA의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "자체 인증서 및 트러스트 앵커에 서명하려면",
+          "is_answer": true
+        },
+        {
+          "option": "데이터베이스 파일을 암호화하려면"
+        },
+        {
+          "option": "인터넷 접속을 제공하기 위해"
+        },
+        {
+          "option": "사용자 비밀번호를 관리하려면"
+        }
+      ]
+    },
+    {
+      "question": "인증서의 디지털 서명에 일반적으로 사용되는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "복어"
+        },
+        {
+          "option": "AES"
+        },
+        {
+          "option": "DES"
+        },
+        {
+          "option": "RSA",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "인증서가 취소되면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "CRL에 추가됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "서버에서 삭제됩니다"
+        },
+        {
+          "option": "루트 인증서가 됩니다."
+        },
+        {
+          "option": "자동으로 갱신됩니다"
+        }
+      ]
+    },
+    {
+      "question": "인증서에서 '유효기간'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "암호화 강도를 지정하려면"
+        },
+        {
+          "option": "신뢰의 시작 및 종료 날짜를 정의하려면",
+          "is_answer": true
+        },
+        {
+          "option": "서버 IP를 식별하려면"
+        },
+        {
+          "option": "승인된 사용자를 나열하려면"
+        }
+      ]
+    },
+    {
+      "question": "TLS 핸드셰이크 중 클라이언트와 서버가 암호화 키에 동의하는 부분은 무엇입니까?",
+      "options": [
+        {
+          "option": "종료"
+        },
+        {
+          "option": "안녕하세요 교환"
+        },
+        {
+          "option": "키 교환",
+          "is_answer": true
+        },
+        {
+          "option": "인증서 교환"
+        }
+      ]
+    },
+    {
+      "question": "'자체 서명 인증서'란 무엇입니까?",
+      "options": [
+        {
+          "option": "공용 CA에서 서명한 인증서"
+        },
+        {
+          "option": "법인 자체가 서명한 인증서",
+          "is_answer": true
+        },
+        {
+          "option": "서명이 없는 인증서"
+        },
+        {
+          "option": "테스트용으로만 사용되는 인증서"
+        }
+      ]
+    },
+    {
+      "question": "TLS 프로토콜의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 계정 관리"
+        },
+        {
+          "option": "데이터 패킷 압축"
+        },
+        {
+          "option": "네트워크를 통한 보안 통신",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 속도 증가"
+        }
+      ]
+    },
+    {
+      "question": "PKI의 '신뢰 앵커'란 무엇입니까?",
+      "options": [
+        {
+          "option": "신뢰할 수 있는 루트 인증서",
+          "is_answer": true
+        },
+        {
+          "option": "임시 세션 키"
+        },
+        {
+          "option": "취소된 인증서"
+        },
+        {
+          "option": "클라이언트측 방화벽"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 디지털 인증서의 일반적인 형식은 무엇입니까?",
+      "options": [
+        {
+          "option": "EXE"
+        },
+        {
+          "option": "DLL"
+        },
+        {
+          "option": "PEM",
+          "is_answer": true
+        },
+        {
+          "option": "ISO"
+        }
+      ]
+    },
+    {
+      "question": "인증서의 '공개 키'를 통해 다른 사람은 무엇을 할 수 있나요?",
+      "options": [
+        {
+          "option": "서버의 루트 디렉터리에 액세스"
+        },
+        {
+          "option": "디지털 서명 확인",
+          "is_answer": true
+        },
+        {
+          "option": "개인 키 복호화"
+        },
+        {
+          "option": "인증서 내용 수정"
+        }
+      ]
+    },
+    {
+      "question": "X.509 인증서에서 '서명' 필드의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자의 비밀번호를 저장하려면"
+        },
+        {
+          "option": "인증서의 무결성과 신뢰성을 보장하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "사용자의 데이터를 암호화하려면"
+        },
+        {
+          "option": "하드웨어 공급업체를 식별하려면"
+        }
+      ]
+    },
+    {
+      "question": "조직 내 사용자의 역할에 따라 권한을 할당하는 액세스 제어 모델은 무엇입니까?",
+      "options": [
+        {
+          "option": "역할 기반 액세스 제어(RBAC)",
+          "is_answer": true
+        },
+        {
+          "option": "속성 기반 액세스 제어(ABAC)"
+        },
+        {
+          "option": "임의 액세스 제어(DAC)"
+        },
+        {
+          "option": "강제 액세스 제어(MAC)"
+        }
+      ]
+    },
+    {
+      "question": "MAC(Mandatory Access Control)에서는 누가 액세스 권한을 결정합니까?",
+      "options": [
+        {
+          "option": "데이터 소유자"
+        },
+        {
+          "option": "시스템 정책/관리자",
+          "is_answer": true
+        },
+        {
+          "option": "최종 사용자"
+        },
+        {
+          "option": "애플리케이션 개발자"
+        }
+      ]
+    },
+    {
+      "question": "'당신 자신'으로 간주되는 인증 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "보안 토큰"
+        },
+        {
+          "option": "비밀번호"
+        },
+        {
+          "option": "생체 인식",
+          "is_answer": true
+        },
+        {
+          "option": "핀"
+        }
+      ]
+    },
+    {
+      "question": "SSO(Single Sign-On)의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "단일 애플리케이션에 대한 액세스 제한"
+        },
+        {
+          "option": "사용자가 하나의 자격 증명 세트로 여러 시스템에 액세스할 수 있도록 허용",
+          "is_answer": true
+        },
+        {
+          "option": "비밀번호의 복잡성 증가"
+        },
+        {
+          "option": "저장 데이터 암호화"
+        }
+      ]
+    },
+    {
+      "question": "액세스 권한을 부여하기 위해 환경 조건과 사용자 속성을 사용하는 액세스 제어 모델은 무엇입니까?",
+      "options": [
+        {
+          "option": "속성 기반 액세스 제어(ABAC)",
+          "is_answer": true
+        },
+        {
+          "option": "임의 액세스 제어(DAC)"
+        },
+        {
+          "option": "역할 기반 액세스 제어(RBAC)"
+        },
+        {
+          "option": "강제 액세스 제어(MAC)"
+        }
+      ]
+    },
+    {
+      "question": "DAC(임의적 액세스 제어)에서는 리소스에 대한 액세스 권한을 부여할 권한이 있는 사람은 누구입니까?",
+      "options": [
+        {
+          "option": "보안 담당자"
+        },
+        {
+          "option": "리소스의 소유자",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 관리자"
+        },
+        {
+          "option": "시스템 관리자"
+        }
+      ]
+    },
+    {
+      "question": "MFA(Multi-Factor Authentication)의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "비밀번호의 필요성 제거"
+        },
+        {
+          "option": "서버 부하 감소"
+        },
+        {
+          "option": "로그인 속도 향상"
+        },
+        {
+          "option": "단순한 비밀번호 이상의 보안 계층 추가",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 일반적인 생체인증 방식은 무엇입니까?",
+      "options": [
+        {
+          "option": "일회용 비밀번호(OTP)"
+        },
+        {
+          "option": "비밀번호 복잡성"
+        },
+        {
+          "option": "보안 질문"
+        },
+        {
+          "option": "지문 스캐닝",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "접근 제어에서 '최소 권한' 원칙은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "연공서열에 따라 액세스 권한을 부여해야 합니다."
+        },
+        {
+          "option": "사용자는 업무를 수행하는 데 필요한 최소한의 액세스 권한만 가져야 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "비밀번호는 매주 변경되어야 합니다"
+        },
+        {
+          "option": "사용자는 모든 시스템 파일에 접근할 수 있어야 합니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 '당신이 가지고 있는 물건' 인증의 예는 무엇입니까?",
+      "options": [
+        {
+          "option": "망막 스캔"
+        },
+        {
+          "option": "비밀번호"
+        },
+        {
+          "option": "음성인식"
+        },
+        {
+          "option": "스마트 카드",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "비밀번호 저장 측면에서 '소금'이란 무엇인가요?",
+      "options": [
+        {
+          "option": "비밀번호 길이에 대한 보안 정책"
+        },
+        {
+          "option": "암호화 알고리즘의 일종"
+        },
+        {
+          "option": "해싱 전에 비밀번호에 무작위 데이터가 추가됨",
+          "is_answer": true
+        },
+        {
+          "option": "비밀번호를 재설정하는 방법"
+        }
+      ]
+    },
+    {
+      "question": "임시 코드를 생성하기 위해 물리적 토큰을 사용하는 인증 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 토큰",
+          "is_answer": true
+        },
+        {
+          "option": "싱글 사인온(SSO)"
+        },
+        {
+          "option": "생체 인식"
+        },
+        {
+          "option": "지식기반 인증"
+        }
+      ]
+    },
+    {
+      "question": "기본 비밀번호 사용으로 인한 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "공격자가 쉽게 추측하거나 알 수 있음",
+          "is_answer": true
+        },
+        {
+          "option": "MFA와 호환되지 않습니다."
+        },
+        {
+          "option": "기억하기엔 너무 길어"
+        },
+        {
+          "option": "자주 업데이트가 필요합니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 '알고 있는 것' 인증 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "스마트 카드"
+        },
+        {
+          "option": "얼굴 인식"
+        },
+        {
+          "option": "지문"
+        },
+        {
+          "option": "핀",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "인증에서 '재생 공격'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "생체정보를 훔치는 행위"
+        },
+        {
+          "option": "방화벽 우회"
+        },
+        {
+          "option": "무차별 대입을 이용해 비밀번호 추측하기"
+        },
+        {
+          "option": "유효한 인증 데이터를 가로채서 다시 보내기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'알아야 할 사항'으로 자주 설명되는 액세스 제어 모델은 무엇입니까?",
+      "options": [
+        {
+          "option": "임의 액세스 제어(DAC)"
+        },
+        {
+          "option": "속성 기반 액세스 제어(ABAC)"
+        },
+        {
+          "option": "역할 기반 액세스 제어(RBAC)"
+        },
+        {
+          "option": "강제 액세스 제어(MAC)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SSO에서 ID 공급자(IdP)의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 비밀번호를 일반 텍스트로 저장"
+        },
+        {
+          "option": "네트워크 트래픽 관리"
+        },
+        {
+          "option": "하드 드라이브 암호화"
+        },
+        {
+          "option": "사용자 인증 및 토큰 발급",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "생체 인증의 단점은 다음 중 무엇입니까?",
+      "options": [
+        {
+          "option": "사용하기 너무 느리네요"
+        },
+        {
+          "option": "전혀 안전하지 않습니다"
+        },
+        {
+          "option": "로그인할 때마다 비밀번호가 필요합니다."
+        },
+        {
+          "option": "생체인식 데이터는 손상되면 쉽게 변경할 수 없습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'계정 잠금' 정책의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "비활성 사용자 계정을 삭제하려면"
+        },
+        {
+          "option": "특정 IP 주소에 대한 액세스를 제한하려면"
+        },
+        {
+          "option": "시도 실패 후 계정을 잠가서 무차별 대입 공격을 방지하려면",
+          "is_answer": true
+        },
+        {
+          "option": "사용자에게 비밀번호를 변경하도록 강제하려면"
+        }
+      ]
+    },
+    {
+      "question": "SSO 구현에 일반적으로 사용되는 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "SMTP"
+        },
+        {
+          "option": "FTP"
+        },
+        {
+          "option": "SAML(보안 주장 마크업 언어)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "필터링 결정을 내리기 위해 활성 연결 상태를 검사하는 방화벽 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "상태 저장 검사 방화벽",
+          "is_answer": true
+        },
+        {
+          "option": "패킷 필터링 방화벽"
+        },
+        {
+          "option": "애플리케이션 계층 방화벽"
+        },
+        {
+          "option": "프록시 방화벽"
+        }
+      ]
+    },
+    {
+      "question": "IDS와 IPS의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "IDS는 하드웨어 기반, IPS는 소프트웨어 기반"
+        },
+        {
+          "option": "기능상의 차이는 없습니다"
+        },
+        {
+          "option": "IPS는 공격을 적극적으로 차단할 수 있지만 IDS는 공격만 탐지합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "IPS는 내부망 전용, IDS는 외부망용"
+        }
+      ]
+    },
+    {
+      "question": "DMZ(비무장지대)의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "기본 방화벽 역할을 하려면"
+        },
+        {
+          "option": "내부 네트워크에서 공용 서비스를 격리하려면",
+          "is_answer": true
+        },
+        {
+          "option": "암호화된 백업을 저장하려면"
+        },
+        {
+          "option": "인터넷 속도를 높이려면"
+        }
+      ]
+    },
+    {
+      "question": "공격자를 유인하고 연구하기 위해 인터넷에 노출되도록 특별히 설계된 장치는 무엇입니까?",
+      "options": [
+        {
+          "option": "스위치"
+        },
+        {
+          "option": "라우터"
+        },
+        {
+          "option": "요새 호스트"
+        },
+        {
+          "option": "허니팟",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Bastion 호스트란 무엇입니까?",
+      "options": [
+        {
+          "option": "악성코드의 일종"
+        },
+        {
+          "option": "신뢰할 수 없는 네트워크에 노출된 강화된 서버",
+          "is_answer": true
+        },
+        {
+          "option": "무선 액세스 포인트"
+        },
+        {
+          "option": "네트워크 케이블 유형"
+        }
+      ]
+    },
+    {
+      "question": "애플리케이션 계층(계층 7)에서 주로 작동하는 방화벽 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "패킷 필터링 방화벽"
+        },
+        {
+          "option": "회로 수준 게이트웨이"
+        },
+        {
+          "option": "상태 저장 검사 방화벽"
+        },
+        {
+          "option": "WAF(웹 애플리케이션 방화벽)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "기본 패킷 필터링 방화벽의 주요 제한 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "RAM이 너무 많이 필요합니다."
+        },
+        {
+          "option": "너무 느리다"
+        },
+        {
+          "option": "IP 주소를 차단할 수 없습니다."
+        },
+        {
+          "option": "페이로드나 연결 상태를 검사하지 않습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SQL 주입 공격으로부터 보호하는 데 가장 적합한 보안 조치는 무엇입니까?",
+      "options": [
+        {
+          "option": "패킷 필터링"
+        },
+        {
+          "option": "허니팟"
+        },
+        {
+          "option": "IDS"
+        },
+        {
+          "option": "WAF",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IDS(침입탐지시스템)의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "의심스러운 활동이 있는지 네트워크 트래픽을 모니터링하려면",
+          "is_answer": true
+        },
+        {
+          "option": "들어오는 모든 트래픽을 차단하려면"
+        },
+        {
+          "option": "모든 데이터 패킷을 암호화하려면"
+        },
+        {
+          "option": "방화벽을 교체하려면"
+        }
+      ]
+    },
+    {
+      "question": "Bastion 호스트는 일반적으로 네트워크 아키텍처에서 어디에 위치합니까?",
+      "options": [
+        {
+          "option": "내부 방화벽 뒤에"
+        },
+        {
+          "option": "내부 데이터베이스 서버 내부"
+        },
+        {
+          "option": "DMZ에서는",
+          "is_answer": true
+        },
+        {
+          "option": "사용자의 로컬 컴퓨터에서"
+        }
+      ]
+    },
+    {
+      "question": "IDS의 맥락에서 '오탐지'란 무엇입니까?",
+      "options": [
+        {
+          "option": "성공적인 해킹"
+        },
+        {
+          "option": "시스템 충돌"
+        },
+        {
+          "option": "시스템에서 악성 트래픽을 무시함"
+        },
+        {
+          "option": "악성으로 표시된 합법적인 트래픽",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 수동적 보안 방어에 해당하는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "방화벽"
+        },
+        {
+          "option": "WAF"
+        },
+        {
+          "option": "IPS"
+        },
+        {
+          "option": "IDS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'고상호작용' 허니팟의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "단순히 트래픽을 차단하려면"
+        },
+        {
+          "option": "복잡한 공격자의 행동을 포착할 수 있는 현실적인 환경을 제공하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "라우터 역할을 하려면"
+        },
+        {
+          "option": "사용자 비밀번호를 저장하려면"
+        }
+      ]
+    },
+    {
+      "question": "IP, 포트 등 사전 정의된 규칙을 기반으로 트래픽을 허용하는 방화벽 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "암호화"
+        },
+        {
+          "option": "심층 패킷 검사"
+        },
+        {
+          "option": "패킷 필터링",
+          "is_answer": true
+        },
+        {
+          "option": "로드 밸런싱"
+        }
+      ]
+    },
+    {
+      "question": "잘못 구성된 DMZ의 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "내부 네트워크 노출",
+          "is_answer": true
+        },
+        {
+          "option": "느린 인터넷 속도"
+        },
+        {
+          "option": "대기 시간 증가"
+        },
+        {
+          "option": "데이터 백업 손실"
+        }
+      ]
+    },
+    {
+      "question": "Bastion 호스트를 안전하게 관리하기 위해 일반적으로 사용되는 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "텔넷"
+        },
+        {
+          "option": "SSH",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "FTP"
+        }
+      ]
+    },
+    {
+      "question": "WAF는 구체적으로 무엇으로부터 보호합니까?",
+      "options": [
+        {
+          "option": "정전"
+        },
+        {
+          "option": "네트워크 케이블 손상"
+        },
+        {
+          "option": "물리적 하드웨어 도난"
+        },
+        {
+          "option": "XSS 및 SQLi와 같은 웹 애플리케이션 취약점",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "상태 저장 방화벽에서 '상태 테이블'은 어떤 용도로 사용되나요?",
+      "options": [
+        {
+          "option": "활성 연결 추적",
+          "is_answer": true
+        },
+        {
+          "option": "시스템 오류 로깅"
+        },
+        {
+          "option": "웹페이지 캐싱"
+        },
+        {
+          "option": "사용자 비밀번호 저장"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Bastion 호스트의 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "가능한 모든 애플리케이션 실행"
+        },
+        {
+          "option": "열려 있는 포트의 최대 수"
+        },
+        {
+          "option": "공격 표면을 줄이기 위해 최소한의 서비스 설치",
+          "is_answer": true
+        },
+        {
+          "option": "방화벽 보호 없음"
+        }
+      ]
+    },
+    {
+      "question": "네트워크 기반 IDS와 호스트 기반 IDS의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "차이가 없습니다"
+        },
+        {
+          "option": "네트워크 기반이 더 빠릅니다."
+        },
+        {
+          "option": "네트워크 기반은 트래픽을 모니터링하고, 호스트 기반은 시스템 로그/파일을 모니터링합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "호스트 기반이 더 저렴합니다."
+        }
+      ]
+    },
+    {
+      "question": "Noise 프로토콜 프레임워크를 사용하는 고성능 및 최신 코드베이스로 유명한 VPN 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "와이어가드",
+          "is_answer": true
+        },
+        {
+          "option": "IPsec"
+        },
+        {
+          "option": "PPTP"
+        },
+        {
+          "option": "오픈VPN"
+        }
+      ]
+    },
+    {
+      "question": "웹 서버와 브라우저 간의 데이터 전송을 보호하기 위해 TLS/SSL을 사용하는 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "HTTPS",
+          "is_answer": true
+        },
+        {
+          "option": "FTPS"
+        },
+        {
+          "option": "SFTP"
+        },
+        {
+          "option": "SSH"
+        }
+      ]
+    },
+    {
+      "question": "SSH(Secure Shell)의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "FTP를 통한 파일 전송"
+        },
+        {
+          "option": "VPN 터널 생성"
+        },
+        {
+          "option": "웹페이지 암호화"
+        },
+        {
+          "option": "안전한 원격 로그인 및 명령 실행",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SSH 연결을 통해 파일 전송 기능을 제공하는 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "HTTPS"
+        },
+        {
+          "option": "FTPS"
+        },
+        {
+          "option": "SCP"
+        },
+        {
+          "option": "SFTP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IPsec은 OSI 모델의 어느 계층에서 주로 작동합니까?",
+      "options": [
+        {
+          "option": "애플리케이션 계층"
+        },
+        {
+          "option": "네트워크 계층",
+          "is_answer": true
+        },
+        {
+          "option": "전송 계층"
+        },
+        {
+          "option": "데이터링크 계층"
+        }
+      ]
+    },
+    {
+      "question": "TLS/SSL 암호화를 사용하여 FTP 트래픽을 보호하는 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "FTPS",
+          "is_answer": true
+        },
+        {
+          "option": "SFTP"
+        },
+        {
+          "option": "HTTPS"
+        },
+        {
+          "option": "SSH"
+        }
+      ]
+    },
+    {
+      "question": "OpenVPN은 일반적으로 암호화 기능을 위해 어떤 라이브러리를 사용합니까?",
+      "options": [
+        {
+          "option": "리브레SSL"
+        },
+        {
+          "option": "지루한SSL"
+        },
+        {
+          "option": "OpenSSL",
+          "is_answer": true
+        },
+        {
+          "option": "그누TLS"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 OpenVPN에 비해 WireGuard의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 많은 CPU 리소스를 사용합니다."
+        },
+        {
+          "option": "더 많은 레거시 프로토콜 지원"
+        },
+        {
+          "option": "더 작은 코드베이스와 더 빠른 성능",
+          "is_answer": true
+        },
+        {
+          "option": "구성의 복잡성 증가"
+        }
+      ]
+    },
+    {
+      "question": "HTTPS의 'S'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "보안",
+          "is_answer": true
+        },
+        {
+          "option": "소켓"
+        },
+        {
+          "option": "표준"
+        },
+        {
+          "option": "시스템"
+        }
+      ]
+    },
+    {
+      "question": "강력한 인증 메커니즘으로 인해 사이트 간 VPN에 자주 사용되는 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "IPsec",
+          "is_answer": true
+        },
+        {
+          "option": "와이어가드"
+        },
+        {
+          "option": "PPTP"
+        },
+        {
+          "option": "L2TP"
+        }
+      ]
+    },
+    {
+      "question": "SSL의 후속 암호화 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "TLS",
+          "is_answer": true
+        },
+        {
+          "option": "SSH"
+        },
+        {
+          "option": "IPsec"
+        },
+        {
+          "option": "IKEv2"
+        }
+      ]
+    },
+    {
+      "question": "SSH에서 서버의 신원을 확인하는 데 무엇이 사용됩니까?",
+      "options": [
+        {
+          "option": "호스트 키",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 비밀번호"
+        },
+        {
+          "option": "IP 주소"
+        },
+        {
+          "option": "디지털 인증서"
+        }
+      ]
+    },
+    {
+      "question": "안전하지 않은 것으로 간주되어 VPN 연결에 피해야 하는 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "PPTP",
+          "is_answer": true
+        },
+        {
+          "option": "IPsec"
+        },
+        {
+          "option": "와이어가드"
+        },
+        {
+          "option": "오픈VPN"
+        }
+      ]
+    },
+    {
+      "question": "SFTP의 기본 포트는 무엇입니까?",
+      "options": [
+        {
+          "option": "80"
+        },
+        {
+          "option": "443"
+        },
+        {
+          "option": "22",
+          "is_answer": true
+        },
+        {
+          "option": "21"
+        }
+      ]
+    },
+    {
+      "question": "UDP 및 TCP 전송 모드를 모두 지원하는 VPN 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "와이어가드"
+        },
+        {
+          "option": "PPTP"
+        },
+        {
+          "option": "오픈VPN",
+          "is_answer": true
+        },
+        {
+          "option": "IPsec"
+        }
+      ]
+    },
+    {
+      "question": "IPsec에서 IKEv2 프로토콜의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "패킷 라우팅"
+        },
+        {
+          "option": "사용자 인증"
+        },
+        {
+          "option": "키교환 및 보안연계 관리",
+          "is_answer": true
+        },
+        {
+          "option": "데이터 암호화"
+        }
+      ]
+    },
+    {
+      "question": "웹 트래픽을 보호하는 데 사용되며 인증 기관의 인증서가 필요한 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "HTTPS",
+          "is_answer": true
+        },
+        {
+          "option": "SFTP"
+        },
+        {
+          "option": "FTPS"
+        },
+        {
+          "option": "SSH"
+        }
+      ]
+    },
+    {
+      "question": "보안 프로토콜에서 'PFS(Perfect Forward Secrecy)'는 무엇을 제공합니까?",
+      "options": [
+        {
+          "option": "CPU 사용량 감소"
+        },
+        {
+          "option": "더 빠른 데이터 전송"
+        },
+        {
+          "option": "단순화된 키 관리"
+        },
+        {
+          "option": "개인 키가 도난당하더라도 세션 키가 손상되지 않도록 보장합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Linux 커널에 통합되도록 특별히 설계된 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "IPsec"
+        },
+        {
+          "option": "와이어가드",
+          "is_answer": true
+        },
+        {
+          "option": "PPTP"
+        },
+        {
+          "option": "오픈VPN"
+        }
+      ]
+    },
+    {
+      "question": "SFTP와 FTPS의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "SFTP는 FTPS보다 빠릅니다."
+        },
+        {
+          "option": "SFTP를 사용하려면 더 많은 포트를 열어야 합니다."
+        },
+        {
+          "option": "SFTP는 SSH를 사용하고, FTPS는 SSL/TLS를 사용합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "FTPS는 SFTP보다 더 안전합니다."
+        }
+      ]
+    },
+    {
+      "question": "사고 대응 수명주기 중 어떤 단계에 기준선을 설정하고 도구가 준비되었는지 확인하는 작업이 포함됩니까?",
+      "options": [
+        {
+          "option": "탐지"
+        },
+        {
+          "option": "회복"
+        },
+        {
+          "option": "준비",
+          "is_answer": true
+        },
+        {
+          "option": "격리"
+        }
+      ]
+    },
+    {
+      "question": "디지털 포렌식에서 CoC를 유지하는 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "복구 프로세스 속도를 높이려면"
+        },
+        {
+          "option": "법정에서 증거의 무결성과 증거능력을 보장하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "수집된 데이터를 암호화하려면"
+        },
+        {
+          "option": "공격자의 IP 주소를 식별하기 위해"
+        }
+      ]
+    },
+    {
+      "question": "메모리 포렌식에서는 어떤 유형의 데이터가 분석되나요?",
+      "options": [
+        {
+          "option": "하드 드라이브 데이터"
+        },
+        {
+          "option": "네트워크 트래픽 로그"
+        },
+        {
+          "option": "휘발성 데이터(RAM)",
+          "is_answer": true
+        },
+        {
+          "option": "백업 테이프"
+        }
+      ]
+    },
+    {
+      "question": "추가 확산을 방지하기 위해 영향을 받은 시스템을 네트워크에서 격리하는 것과 관련된 격리 전략은 무엇입니까?",
+      "options": [
+        {
+          "option": "네트워크 격리",
+          "is_answer": true
+        },
+        {
+          "option": "데이터 삭제"
+        },
+        {
+          "option": "시스템 종료"
+        },
+        {
+          "option": "패치"
+        }
+      ]
+    },
+    {
+      "question": "NIST에 따른 사고 대응 프로세스의 첫 번째 단계는 무엇입니까?",
+      "options": [
+        {
+          "option": "격리"
+        },
+        {
+          "option": "준비",
+          "is_answer": true
+        },
+        {
+          "option": "신분증"
+        },
+        {
+          "option": "근절"
+        }
+      ]
+    },
+    {
+      "question": "법의학에서 메모리 획득에 일반적으로 사용되는 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "메타스플로잇"
+        },
+        {
+          "option": "엔맵"
+        },
+        {
+          "option": "와이어샤크"
+        },
+        {
+          "option": "FTK 이미저",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "근절 단계의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "사건 문서화"
+        },
+        {
+          "option": "백업에서 시스템 복원"
+        },
+        {
+          "option": "당국에 통보"
+        },
+        {
+          "option": "사건의 근본 원인 제거",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 휘발성 데이터 원본은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드디스크"
+        },
+        {
+          "option": "CD롬"
+        },
+        {
+          "option": "램",
+          "is_answer": true
+        },
+        {
+          "option": "USB 플래시 드라이브"
+        }
+      ]
+    },
+    {
+      "question": "사고 대응 프로세스에서 '배운 교훈'은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "사건 발생 후 모든 증거 삭제"
+        },
+        {
+          "option": "새 방화벽 규칙 만들기"
+        },
+        {
+          "option": "향후 대응 개선을 위한 사고 후 검토",
+          "is_answer": true
+        },
+        {
+          "option": "새로운 소프트웨어에 대한 직원 교육"
+        }
+      ]
+    },
+    {
+      "question": "메모리 포렌식에서 활성 네트워크 연결을 보는 데 자주 사용되는 명령은 무엇입니까?",
+      "options": [
+        {
+          "option": "IP구성"
+        },
+        {
+          "option": "핑"
+        },
+        {
+          "option": "트레이서트"
+        },
+        {
+          "option": "netstat",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "디지털 포렌식에서 해시 값의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터를 암호화하려면"
+        },
+        {
+          "option": "데이터 무결성을 확인하려면",
+          "is_answer": true
+        },
+        {
+          "option": "데이터를 압축하려면"
+        },
+        {
+          "option": "사용자를 식별하려면"
+        }
+      ]
+    },
+    {
+      "question": "시스템을 정상 작동 상태로 복원하는 단계는 무엇입니까?",
+      "options": [
+        {
+          "option": "회복",
+          "is_answer": true
+        },
+        {
+          "option": "격리"
+        },
+        {
+          "option": "탐지"
+        },
+        {
+          "option": "준비"
+        }
+      ]
+    },
+    {
+      "question": "'데드박스' 포렌식 접근 방식이란 무엇입니까?",
+      "options": [
+        {
+          "option": "전원이 꺼진 시스템의 스토리지 분석",
+          "is_answer": true
+        },
+        {
+          "option": "라이브 메모리 분석"
+        },
+        {
+          "option": "클라우드 로그 분석"
+        },
+        {
+          "option": "네트워크 트래픽 분석"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 메모리 포렌식을 시작하기 전 중요한 단계는 무엇입니까?",
+      "options": [
+        {
+          "option": "임시 파일 삭제"
+        },
+        {
+          "option": "시스템이 재부팅되지 않았는지 확인",
+          "is_answer": true
+        },
+        {
+          "option": "시스템 비밀번호 변경"
+        },
+        {
+          "option": "OS 업데이트"
+        }
+      ]
+    },
+    {
+      "question": "탐지 단계의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "악성 코드 제거"
+        },
+        {
+          "option": "데이터 복원 중"
+        },
+        {
+          "option": "향후 공격 방지"
+        },
+        {
+          "option": "사건이 발생했는지 확인",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "증거의 이동과 처리를 추적하는 문서는 무엇입니까?",
+      "options": [
+        {
+          "option": "사고 보고서"
+        },
+        {
+          "option": "관리 연속성 양식",
+          "is_answer": true
+        },
+        {
+          "option": "시스템 로그"
+        },
+        {
+          "option": "정책 매뉴얼"
+        }
+      ]
+    },
+    {
+      "question": "실시간 법의학 수행의 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "디스크 암호화"
+        },
+        {
+          "option": "네트워크 속도 증가"
+        },
+        {
+          "option": "시스템 상태 변경",
+          "is_answer": true
+        },
+        {
+          "option": "데이터 손실"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 봉쇄 조치의 예는 무엇입니까?",
+      "options": [
+        {
+          "option": "바이러스 백신 소프트웨어 설치"
+        },
+        {
+          "option": "데이터 백업 중"
+        },
+        {
+          "option": "사건 보고서 작성"
+        },
+        {
+          "option": "네트워크에서 손상된 서버 연결 끊기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "법의학에서 쓰기 차단기의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "증거 드라이브에 데이터가 기록되는 것을 방지하려면",
+          "is_answer": true
+        },
+        {
+          "option": "증거를 암호화하려면"
+        },
+        {
+          "option": "데이터 전송 속도를 높이려면"
+        },
+        {
+          "option": "악성 파일을 삭제하려면"
+        }
+      ]
+    },
+    {
+      "question": "박멸 단계 다음에는 어떤 단계가 있나요?",
+      "options": [
+        {
+          "option": "준비"
+        },
+        {
+          "option": "격리"
+        },
+        {
+          "option": "회복",
+          "is_answer": true
+        },
+        {
+          "option": "탐지"
+        }
+      ]
+    },
+    {
+      "question": "침투 테스트의 어떤 단계에 대상 시스템에 대한 정보 수집이 포함됩니까?",
+      "options": [
+        {
+          "option": "정찰",
+          "is_answer": true
+        },
+        {
+          "option": "착취"
+        },
+        {
+          "option": "보고"
+        },
+        {
+          "option": "착취 후"
+        }
+      ]
+    },
+    {
+      "question": "TCP SYN 스캔에는 어떤 Nmap 플래그가 사용됩니까?",
+      "options": [
+        {
+          "option": "-sT"
+        },
+        {
+          "option": "-sU"
+        },
+        {
+          "option": "-sS",
+          "is_answer": true
+        },
+        {
+          "option": "-sA"
+        }
+      ]
+    },
+    {
+      "question": "보안 평가에 Nessus를 사용하는 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "개발 활용"
+        },
+        {
+          "option": "취약점 스캔",
+          "is_answer": true
+        },
+        {
+          "option": "비밀번호 크래킹"
+        },
+        {
+          "option": "네트워크 스니핑"
+        }
+      ]
+    },
+    {
+      "question": "원격 대상에 대한 공격 코드를 개발하고 실행하는 데 널리 사용되는 프레임워크는 무엇입니까?",
+      "options": [
+        {
+          "option": "와이어샤크"
+        },
+        {
+          "option": "버프 스위트"
+        },
+        {
+          "option": "메타스플로잇",
+          "is_answer": true
+        },
+        {
+          "option": "존 더 리퍼"
+        }
+      ]
+    },
+    {
+      "question": "사이버 보안의 맥락에서 VAPT는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "가상 애플리케이션 침투 테스트"
+        },
+        {
+          "option": "취약점 평가 및 침투 테스트",
+          "is_answer": true
+        },
+        {
+          "option": "취약점 감사 및 정책 테스트"
+        },
+        {
+          "option": "바이러스 분석 및 보호 테스트"
+        }
+      ]
+    },
+    {
+      "question": "'반개방' 스캔으로 알려진 Nmap 스캔 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "TCP 연결 스캔"
+        },
+        {
+          "option": "UDP 스캔"
+        },
+        {
+          "option": "핀 스캔"
+        },
+        {
+          "option": "SYN 스캔",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Metasploit에서 '페이로드'란 무엇입니까?",
+      "options": [
+        {
+          "option": "악용 후 대상 시스템에서 실행되는 코드",
+          "is_answer": true
+        },
+        {
+          "option": "익스플로잇 모듈 자체"
+        },
+        {
+          "option": "네트워크 스캐닝 도구"
+        },
+        {
+          "option": "취약점 데이터베이스"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 수동 정찰 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "취약점 스캔"
+        },
+        {
+          "option": "포트 스캐닝"
+        },
+        {
+          "option": "WHOIS 조회",
+          "is_answer": true
+        },
+        {
+          "option": "배너 잡기"
+        }
+      ]
+    },
+    {
+      "question": "'이용 후' 단계의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "액세스를 유지하고 민감한 데이터를 수집하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "열린 포트를 식별하려면"
+        },
+        {
+          "option": "최종 보고서를 작성하려면"
+        },
+        {
+          "option": "취약점을 검색하려면"
+        }
+      ]
+    },
+    {
+      "question": "대상의 OS를 감지하는 데 사용되는 Nmap의 명령은 무엇입니까?",
+      "options": [
+        {
+          "option": "-오",
+          "is_answer": true
+        },
+        {
+          "option": "-sV"
+        },
+        {
+          "option": "-p"
+        },
+        {
+          "option": "-A"
+        }
+      ]
+    },
+    {
+      "question": "취약점 스캔에서 '오탐지'란 무엇입니까?",
+      "options": [
+        {
+          "option": "놓친 취약점"
+        },
+        {
+          "option": "성공적인 익스플로잇"
+        },
+        {
+          "option": "실제로 존재하지 않는 취약점이 보고되었습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 연결 오류"
+        }
+      ]
+    },
+    {
+      "question": "웹 애플리케이션 취약점 스캔에 주로 사용되는 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "버프 스위트",
+          "is_answer": true
+        },
+        {
+          "option": "엔맵"
+        },
+        {
+          "option": "메타스플로잇"
+        },
+        {
+          "option": "와이어샤크"
+        }
+      ]
+    },
+    {
+      "question": "침투 테스트의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "모든 버그를 즉시 수정하려면"
+        },
+        {
+          "option": "네트워크 트래픽을 모니터링하려면"
+        },
+        {
+          "option": "보안 취약점을 식별하고 입증하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "바이러스 백신 소프트웨어를 설치하려면"
+        }
+      ]
+    },
+    {
+      "question": "Nmap 플래그 '-sV'는 무엇을 수행합니까?",
+      "options": [
+        {
+          "option": "TCP SYN 스캔"
+        },
+        {
+          "option": "서비스 버전 감지",
+          "is_answer": true
+        },
+        {
+          "option": "공격적인 스캔"
+        },
+        {
+          "option": "OS 감지"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 VAPT 프로세스의 일반적인 단계는 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 설치"
+        },
+        {
+          "option": "보고",
+          "is_answer": true
+        },
+        {
+          "option": "마케팅"
+        },
+        {
+          "option": "소프트웨어 개발"
+        }
+      ]
+    },
+    {
+      "question": "Metasploit의 '미터프리터(Meterpreter)'란 무엇인가요?",
+      "options": [
+        {
+          "option": "대화형 셸 액세스를 제공하는 고급 페이로드",
+          "is_answer": true
+        },
+        {
+          "option": "취약점 데이터베이스"
+        },
+        {
+          "option": "방화벽 우회 도구"
+        },
+        {
+          "option": "네트워크 스캐너"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 적극적인 정찰 활동의 예는 무엇입니까?",
+      "options": [
+        {
+          "option": "소셜 미디어 연구"
+        },
+        {
+          "option": "공개 기록 검색"
+        },
+        {
+          "option": "포트 스캐닝",
+          "is_answer": true
+        },
+        {
+          "option": "DNS 로그 분석"
+        }
+      ]
+    },
+    {
+      "question": "'배너 잡기' 기술의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "시스템 로그를 삭제하려면"
+        },
+        {
+          "option": "비밀번호를 해독하려면"
+        },
+        {
+          "option": "포트에서 실행 중인 서비스 및 버전을 식별하려면",
+          "is_answer": true
+        },
+        {
+          "option": "데이터를 암호화하려면"
+        }
+      ]
+    },
+    {
+      "question": "VAPT 계약에서 '취약성 평가' 이후에는 어떤 단계가 진행되나요?",
+      "options": [
+        {
+          "option": "침투 테스트",
+          "is_answer": true
+        },
+        {
+          "option": "기획"
+        },
+        {
+          "option": "보고"
+        },
+        {
+          "option": "정찰"
+        }
+      ]
+    },
+    {
+      "question": "Nessus와 같은 취약점 스캐너의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "무차별 공격을 수행하려면"
+        },
+        {
+          "option": "시스템의 알려진 보안 결함을 식별하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 트래픽을 숨기려면"
+        },
+        {
+          "option": "악성코드를 생성하려면"
+        }
+      ]
+    },
+    {
+      "question": "EDR 솔루션의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "지능형 위협에 대한 지속적인 모니터링 및 대응",
+          "is_answer": true
+        },
+        {
+          "option": "하드 드라이브 데이터 암호화"
+        },
+        {
+          "option": "사용자 비밀번호 정책 관리"
+        },
+        {
+          "option": "들어오는 모든 네트워크 트래픽 차단"
+        }
+      ]
+    },
+    {
+      "question": "바이러스 백신 소프트웨어는 서명이 아닌 코드 동작을 분석하여 맬웨어를 탐지하는 데 어떤 기술을 사용합니까?",
+      "options": [
+        {
+          "option": "경험적 분석",
+          "is_answer": true
+        },
+        {
+          "option": "정적 분석"
+        },
+        {
+          "option": "시그니처 기반 탐지"
+        },
+        {
+          "option": "네트워크 세분화"
+        }
+      ]
+    },
+    {
+      "question": "맬웨어 분석에 샌드박스를 사용하면 얻을 수 있는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "시스템 로그 자동 삭제"
+        },
+        {
+          "option": "방화벽 규칙 우회"
+        },
+        {
+          "option": "CPU 성능 향상"
+        },
+        {
+          "option": "격리된 환경에서 의심파일 실행",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 호스트 강화의 핵심 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "불필요한 서비스 및 포트 비활성화",
+          "is_answer": true
+        },
+        {
+          "option": "관리 자격 증명 공유"
+        },
+        {
+          "option": "RAM 용량 늘리기"
+        },
+        {
+          "option": "추가 브라우저 확장 설치"
+        }
+      ]
+    },
+    {
+      "question": "호스트 기반 방화벽의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "디스크의 바이러스 검사"
+        },
+        {
+          "option": "사용자 액세스 권한 관리"
+        },
+        {
+          "option": "네트워크 대역폭 사용량 모니터링"
+        },
+        {
+          "option": "특정 장치에 들어오고 나가는 트래픽 제어",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "엔드포인트 보안에 패치 관리가 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "인터넷 연결 속도를 높여줍니다."
+        },
+        {
+          "option": "공격자가 악용하는 알려진 취약점을 수정합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "OS의 미학을 향상시킵니다."
+        },
+        {
+          "option": "하드웨어 고장을 방지합니다."
+        }
+      ]
+    },
+    {
+      "question": "바이러스 백신 탐지와 관련하여 '오탐지'는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "합법적인 소프트웨어가 악성으로 잘못 식별됨",
+          "is_answer": true
+        },
+        {
+          "option": "검사 중에 시스템이 충돌했습니다"
+        },
+        {
+          "option": "바이러스 백신이 실제 바이러스를 탐지하지 못했습니다."
+        },
+        {
+          "option": "바이러스가 성공적으로 차단되었습니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 장치 경화를 위한 일반적인 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "최소 권한 원칙 적용",
+          "is_answer": true
+        },
+        {
+          "option": "여러 바이러스 백신 프로그램 설치"
+        },
+        {
+          "option": "모든 보안 업데이트 비활성화"
+        },
+        {
+          "option": "기본 관리자 비밀번호 사용"
+        }
+      ]
+    },
+    {
+      "question": "EDR의 '롤백' 기능의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "바이러스 백신 데이터베이스 업데이트"
+        },
+        {
+          "option": "공장 이미지에서 OS 복원"
+        },
+        {
+          "option": "브라우저 캐시 지우기"
+        },
+        {
+          "option": "악성 코드로 인한 시스템 변경 사항 되돌리기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 엔드포인트를 패치하지 않을 경우 발생할 수 있는 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "제로데이 공격에 대한 취약성 증가",
+          "is_answer": true
+        },
+        {
+          "option": "향상된 네트워크 연결"
+        },
+        {
+          "option": "낮은 전력 소비"
+        },
+        {
+          "option": "더욱 빨라진 시스템 부팅 시간"
+        }
+      ]
+    },
+    {
+      "question": "엔드포인트 에이전트의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "장치의 물리적 RAM 늘리기"
+        },
+        {
+          "option": "로컬 Wi-Fi 라우터 관리"
+        },
+        {
+          "option": "원격 측정 데이터를 수집하여 중앙 서버에 보고",
+          "is_answer": true
+        },
+        {
+          "option": "사용자의 이메일 암호화"
+        }
+      ]
+    },
+    {
+      "question": "샌드박싱의 맥락에서 '폭발'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "파일에서 알려진 서명 검색"
+        },
+        {
+          "option": "의심스러운 파일을 실행하여 동작 관찰",
+          "is_answer": true
+        },
+        {
+          "option": "안전한 저장을 위해 파일 암호화"
+        },
+        {
+          "option": "하드 드라이브에서 파일 삭제"
+        }
+      ]
+    },
+    {
+      "question": "엔드포인트에서 실행될 수 있는 소프트웨어를 제한하는 보안 조치는 무엇입니까?",
+      "options": [
+        {
+          "option": "네트워크 모니터링"
+        },
+        {
+          "option": "애플리케이션 화이트리스트",
+          "is_answer": true
+        },
+        {
+          "option": "비밀번호 교체"
+        },
+        {
+          "option": "디스크 암호화"
+        }
+      ]
+    },
+    {
+      "question": "호스트 기반 침입 탐지 시스템(HIDS)의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "외부 네트워크 트래픽 차단"
+        },
+        {
+          "option": "하드 드라이브의 파일 암호화"
+        },
+        {
+          "option": "손상 징후가 있는지 내부 시스템 활동 모니터링",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 로그인 세션 관리"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 엔드포인트 강화에 대한 모범 사례는 무엇입니까?",
+      "options": [
+        {
+          "option": "루트 비밀번호 공유"
+        },
+        {
+          "option": "방화벽 비활성화"
+        },
+        {
+          "option": "사용 가능한 모든 소프트웨어 설치"
+        },
+        {
+          "option": "USB와 같이 사용하지 않는 하드웨어 포트 비활성화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "시그니처 기반 바이러스 백신의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "파일 해시를 알려진 악성코드 데이터베이스와 비교",
+          "is_answer": true
+        },
+        {
+          "option": "이상 징후에 대한 시스템 메모리 모니터링"
+        },
+        {
+          "option": "네트워크 포트 차단"
+        },
+        {
+          "option": "코드 실행 흐름 분석"
+        }
+      ]
+    },
+    {
+      "question": "기업 네트워크의 '엔드포인트'란 무엇입니까?",
+      "options": [
+        {
+          "option": "노트북이나 서버 등 네트워크에 연결되는 모든 장치",
+          "is_answer": true
+        },
+        {
+          "option": "물리적 네트워크 케이블"
+        },
+        {
+          "option": "메인 서버실"
+        },
+        {
+          "option": "인터넷 서비스 제공업체"
+        }
+      ]
+    },
+    {
+      "question": "호스트에서 불필요한 서비스를 비활성화하는 것이 왜 중요한가요?",
+      "options": [
+        {
+          "option": "마우스의 배터리 수명을 늘리려면"
+        },
+        {
+          "option": "화면 해상도를 높이려면"
+        },
+        {
+          "option": "공격 표면을 줄이기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "바탕화면 배경화면을 변경하려면"
+        }
+      ]
+    },
+    {
+      "question": "규칙과 일치하지 않는 트래픽을 발견하면 호스트 방화벽은 어떻게 합니까?",
+      "options": [
+        {
+          "option": "사용자에게 권한을 요청합니다."
+        },
+        {
+          "option": "일반적으로 기본적으로 트래픽을 삭제합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "트래픽을 기록하고 전달합니다."
+        },
+        {
+          "option": "트래픽을 허용합니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 최신 EDR의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "물리적 하드웨어 수리"
+        },
+        {
+          "option": "프린터 대기열 관리"
+        },
+        {
+          "option": "자동화된 사고 조사 및 해결",
+          "is_answer": true
+        },
+        {
+          "option": "수동 디스크 포맷"
+        }
+      ]
+    },
+    {
+      "question": "초기 경보 분류 및 기본 사고 조사를 주로 담당하는 SOC 계층은 무엇입니까?",
+      "options": [
+        {
+          "option": "1등급",
+          "is_answer": true
+        },
+        {
+          "option": "3단계"
+        },
+        {
+          "option": "2단계"
+        },
+        {
+          "option": "CISO 사무실"
+        }
+      ]
+    },
+    {
+      "question": "SOC 환경에서 SIEM 시스템의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "소프트웨어 개발"
+        },
+        {
+          "option": "물리적 접근 통제"
+        },
+        {
+          "option": "하드웨어 방화벽 관리"
+        },
+        {
+          "option": "로그 집계 및 상관관계",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "중앙 로그 서버에 이벤트 메시지를 보내는 데 일반적으로 사용되는 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "FTP"
+        },
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "시스템로그",
+          "is_answer": true
+        },
+        {
+          "option": "SMTP"
+        }
+      ]
+    },
+    {
+      "question": "Splunk에서 데이터 검색 및 분석에 사용되는 기본 언어는 무엇입니까?",
+      "options": [
+        {
+          "option": "SPL",
+          "is_answer": true
+        },
+        {
+          "option": "파이썬"
+        },
+        {
+          "option": "SQL"
+        },
+        {
+          "option": "자바"
+        }
+      ]
+    },
+    {
+      "question": "SIEM에서 '경고 상관관계'는 무엇을 달성합니까?",
+      "options": [
+        {
+          "option": "관련 이벤트를 연결하여 패턴 식별",
+          "is_answer": true
+        },
+        {
+          "option": "로그 파일 압축"
+        },
+        {
+          "option": "중복 로그 삭제"
+        },
+        {
+          "option": "네트워크 트래픽 암호화"
+        }
+      ]
+    },
+    {
+      "question": "엔드포인트로부터의 데이터 수집을 담당하는 Elastic Security의 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "엘라스틱서치"
+        },
+        {
+          "option": "탄성 에이전트",
+          "is_answer": true
+        },
+        {
+          "option": "로그스태시"
+        },
+        {
+          "option": "키바나"
+        }
+      ]
+    },
+    {
+      "question": "Tier 3 SOC 분석가의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "비밀번호 재설정"
+        },
+        {
+          "option": "초기 경보 모니터링"
+        },
+        {
+          "option": "심층 포렌식 분석 및 위협 사냥",
+          "is_answer": true
+        },
+        {
+          "option": "기본 티켓 라우팅"
+        }
+      ]
+    },
+    {
+      "question": "다양한 소스의 로그를 공통 형식으로 정규화하는 프로세스를 설명하는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "압축"
+        },
+        {
+          "option": "해싱"
+        },
+        {
+          "option": "암호화"
+        },
+        {
+          "option": "정규화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SOC 운영에서 '오탐지'란 무엇입니까?",
+      "options": [
+        {
+          "option": "시스템 충돌"
+        },
+        {
+          "option": "양성 활동을 악성 활동으로 잘못 식별하는 경고",
+          "is_answer": true
+        },
+        {
+          "option": "놓친 악의적인 이벤트"
+        },
+        {
+          "option": "성공적인 사이버 공격"
+        }
+      ]
+    },
+    {
+      "question": "Elastic Stack의 데이터 시각화에 일반적으로 사용되는 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "로그스태시"
+        },
+        {
+          "option": "비트"
+        },
+        {
+          "option": "키바나",
+          "is_answer": true
+        },
+        {
+          "option": "엘라스틱서치"
+        }
+      ]
+    },
+    {
+      "question": "SOC의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "사무실 네트워크 하드웨어 유지 관리"
+        },
+        {
+          "option": "새로운 소프트웨어 애플리케이션 개발"
+        },
+        {
+          "option": "사이버 보안 사고 감지, 분석, 대응",
+          "is_answer": true
+        },
+        {
+          "option": "직원 급여 관리"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 SIEM의 공통 로그 소스는 무엇입니까?",
+      "options": [
+        {
+          "option": "청사진 구축"
+        },
+        {
+          "option": "사무용 가구"
+        },
+        {
+          "option": "커피 머신 로그"
+        },
+        {
+          "option": "방화벽 로그",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'위협 사냥'에는 어떤 내용이 포함되나요?",
+      "options": [
+        {
+          "option": "알림이 실행되기를 기다리는 중"
+        },
+        {
+          "option": "데이터 백업 중"
+        },
+        {
+          "option": "바이러스 백신 소프트웨어 업데이트"
+        },
+        {
+          "option": "감지되지 않은 위협을 사전에 검색",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SIEM '파서'의 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "오래된 로그 삭제"
+        },
+        {
+          "option": "원시 로그 문자열에서 의미 있는 데이터 추출",
+          "is_answer": true
+        },
+        {
+          "option": "저장을 위한 데이터 암호화"
+        },
+        {
+          "option": "관리자에게 이메일 보내기"
+        }
+      ]
+    },
+    {
+      "question": "Elastic Stack의 어떤 구성 요소가 인덱싱된 데이터를 저장합니까?",
+      "options": [
+        {
+          "option": "비트"
+        },
+        {
+          "option": "로그스태시"
+        },
+        {
+          "option": "키바나"
+        },
+        {
+          "option": "엘라스틱서치",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SOC 운영에서 '플레이북'이란 무엇인가요?",
+      "options": [
+        {
+          "option": "특정 사건을 처리하기 위한 일련의 절차",
+          "is_answer": true
+        },
+        {
+          "option": "직원 이름 목록"
+        },
+        {
+          "option": "네트워크 다이어그램"
+        },
+        {
+          "option": "소프트웨어 설치 안내서"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 일반적인 SIEM 배포 모델은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 전용"
+        },
+        {
+          "option": "수동 기반"
+        },
+        {
+          "option": "종이 기반"
+        },
+        {
+          "option": "클라우드 기반",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "로그 보존 정책의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "규정 준수 및 분석을 위해 로그가 저장되는 기간 정의",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 속도 증가"
+        },
+        {
+          "option": "사용자 인터페이스 개선"
+        },
+        {
+          "option": "네트워크 대기 시간 감소"
+        }
+      ]
+    },
+    {
+      "question": "SOC 운영에서 '거짓음성'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "잘못된 경보"
+        },
+        {
+          "option": "성공적인 로그인"
+        },
+        {
+          "option": "시스템 업데이트"
+        },
+        {
+          "option": "감지되지 않는 악의적인 이벤트",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "syslog 메시지의 보안 전송에 사용되는 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "TLS를 통한 Syslog",
+          "is_answer": true
+        },
+        {
+          "option": "FTP"
+        },
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "일반 텍스트 Syslog"
+        }
+      ]
+    },
+    {
+      "question": "공유 책임 모델에서 IaaS 환경에서 게스트 운영 체제 보안을 담당하는 사람은 누구입니까?",
+      "options": [
+        {
+          "option": "네트워크 관리자"
+        },
+        {
+          "option": "고객",
+          "is_answer": true
+        },
+        {
+          "option": "책임 공유 감사관"
+        },
+        {
+          "option": "클라우드 서비스 제공업체"
+        }
+      ]
+    },
+    {
+      "question": "보안 정책을 시행하기 위해 클라우드 서비스 사용자와 클라우드 애플리케이션 사이의 문지기 역할을 하는 보안 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "방화벽"
+        },
+        {
+          "option": "IDS"
+        },
+        {
+          "option": "CASB",
+          "is_answer": true
+        },
+        {
+          "option": "바이러스 백신"
+        }
+      ]
+    },
+    {
+      "question": "제로 트러스트 아키텍처의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "내부 네트워크를 신뢰하고 외부를 확인하세요."
+        },
+        {
+          "option": "신뢰하되 확인하라"
+        },
+        {
+          "option": "절대 믿지 말고 항상 확인하라",
+          "is_answer": true
+        },
+        {
+          "option": "경계에서만 확인"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 클라우드 구성 오류의 일반적인 원인은 무엇입니까?",
+      "options": [
+        {
+          "option": "다단계 인증"
+        },
+        {
+          "option": "강력한 IAM 정책"
+        },
+        {
+          "option": "암호화된 저장 데이터"
+        },
+        {
+          "option": "공개적으로 액세스 가능한 스토리지 버킷",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SaaS 모델에서 고객이 주로 보안을 담당하는 계층은 무엇입니까?",
+      "options": [
+        {
+          "option": "네트워크 인프라"
+        },
+        {
+          "option": "물리적 서버"
+        },
+        {
+          "option": "애플리케이션 런타임"
+        },
+        {
+          "option": "데이터 및 사용자 액세스",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IAM 정책의 '최소 권한' 원칙은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "연공서열에 따라 액세스 권한 부여"
+        },
+        {
+          "option": "필요한 최소한의 접근권한만 부여",
+          "is_answer": true
+        },
+        {
+          "option": "전체 관리 액세스 권한 부여"
+        },
+        {
+          "option": "모든 사용자에게 액세스 권한 부여"
+        }
+      ]
+    },
+    {
+      "question": "클라우드 관리 콘솔에 대한 무단 액세스에 대해 가장 효과적인 보안 제어는 무엇입니까?",
+      "options": [
+        {
+          "option": "다단계 인증(MFA)",
+          "is_answer": true
+        },
+        {
+          "option": "VPN"
+        },
+        {
+          "option": "IP 화이트리스트"
+        },
+        {
+          "option": "강력한 비밀번호"
+        }
+      ]
+    },
+    {
+      "question": "IAM 정책의 기본 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "클라우드 데이터베이스 백업"
+        },
+        {
+          "option": "네트워크 트래픽 모니터링"
+        },
+        {
+          "option": "사용자 및 리소스에 대한 권한 정의",
+          "is_answer": true
+        },
+        {
+          "option": "저장 데이터 암호화"
+        }
+      ]
+    },
+    {
+      "question": "PaaS에서 기본 운영 체제 패치를 담당하는 사람은 누구입니까?",
+      "options": [
+        {
+          "option": "최종 사용자"
+        },
+        {
+          "option": "고객"
+        },
+        {
+          "option": "보안 감사관"
+        },
+        {
+          "option": "클라우드 서비스 제공업체",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "취약한 자격 증명으로 인해 공격자가 클라우드 환경에 액세스하는 것과 관련된 클라우드 보안 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "SQL 주입"
+        },
+        {
+          "option": "계정 탈취",
+          "is_answer": true
+        },
+        {
+          "option": "교차 사이트 스크립팅"
+        },
+        {
+          "option": "DDoS 공격"
+        }
+      ]
+    },
+    {
+      "question": "클라우드 컴퓨팅의 'Shadow IT' 위험이란 무엇입니까?",
+      "options": [
+        {
+          "option": "직원의 승인되지 않은 클라우드 서비스 사용",
+          "is_answer": true
+        },
+        {
+          "option": "암호화되지 않은 데이터 전송"
+        },
+        {
+          "option": "방화벽 규칙 부족"
+        },
+        {
+          "option": "클라우드 스토리지에 숨겨진 악성코드"
+        }
+      ]
+    },
+    {
+      "question": "제로 트러스트의 어떤 구성 요소가 사용자와 장치의 신원 확인에 중점을 두고 있나요?",
+      "options": [
+        {
+          "option": "데이터 암호화"
+        },
+        {
+          "option": "IAM(ID 및 액세스 관리)",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 분할"
+        },
+        {
+          "option": "물리적 보안"
+        }
+      ]
+    },
+    {
+      "question": "클라우드 암호화의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "보관 비용 절감"
+        },
+        {
+          "option": "데이터 기밀성 보호",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 속도 증가"
+        },
+        {
+          "option": "애플리케이션 성능 향상"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 CASB를 구현하면 어떤 이점이 있나요?",
+      "options": [
+        {
+          "option": "제한된 인터넷 접속"
+        },
+        {
+          "option": "네트워크 연결 속도 저하"
+        },
+        {
+          "option": "하드웨어 비용 증가"
+        },
+        {
+          "option": "클라우드 사용량에 대한 가시성",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "클라우드 보안에서 '미사용 데이터'란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "물리적 또는 가상 디스크에 저장된 데이터",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크를 통해 전송되는 데이터"
+        },
+        {
+          "option": "전송 중인 데이터"
+        },
+        {
+          "option": "현재 CPU에서 처리 중인 데이터"
+        }
+      ]
+    },
+    {
+      "question": "침해를 방지하기 위해 네트워크를 더 작은 세그먼트로 나누는 것과 관련된 보안 관행은 무엇입니까?",
+      "options": [
+        {
+          "option": "네트워크 분할",
+          "is_answer": true
+        },
+        {
+          "option": "클라우드 버스팅"
+        },
+        {
+          "option": "데이터 마스킹"
+        },
+        {
+          "option": "로드 밸런싱"
+        }
+      ]
+    },
+    {
+      "question": "기본 클라우드 구성을 사용할 때의 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "공격에 대한 취약성 증가",
+          "is_answer": true
+        },
+        {
+          "option": "더 나은 확장성"
+        },
+        {
+          "option": "유지 관리 비용 절감"
+        },
+        {
+          "option": "더 높은 성능"
+        }
+      ]
+    },
+    {
+      "question": "리소스에 대한 임시 액세스를 허용하는 IAM 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "공유 비밀번호"
+        },
+        {
+          "option": "영구 루트 액세스"
+        },
+        {
+          "option": "공용 IP 할당"
+        },
+        {
+          "option": "만료가 있는 역할 기반 액세스",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSPM(클라우드 보안 상태 관리) 도구의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "클라우드 구성 오류 식별 및 해결",
+          "is_answer": true
+        },
+        {
+          "option": "직원 급여 관리"
+        },
+        {
+          "option": "웹사이트 UI 디자인"
+        },
+        {
+          "option": "CPU 사용량 최적화"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 제로 트러스트 전략의 핵심 구성요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "방화벽 비활성화"
+        },
+        {
+          "option": "모든 내부 트래픽 신뢰"
+        },
+        {
+          "option": "지속적인 모니터링 및 검증",
+          "is_answer": true
+        },
+        {
+          "option": "모든 서비스에 단일 비밀번호 사용"
+        }
+      ]
+    },
+    {
+      "question": "사용자가 자신의 직무를 수행하는 데 필요한 최소한의 액세스 수준만 가져야 한다고 규정하는 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "심층 방어"
+        },
+        {
+          "option": "모호함을 통한 보안"
+        },
+        {
+          "option": "최소 권한 원칙",
+          "is_answer": true
+        },
+        {
+          "option": "직무 분리"
+        }
+      ]
+    },
+    {
+      "question": "제한된 리소스 세트로 프로그램을 제한하기 위해 프로필을 사용하는 Linux 보안 모듈은 무엇입니까?",
+      "options": [
+        {
+          "option": "iptables"
+        },
+        {
+          "option": "앱아머",
+          "is_answer": true
+        },
+        {
+          "option": "SELinux"
+        },
+        {
+          "option": "팸"
+        }
+      ]
+    },
+    {
+      "question": "Linux 시스템에서 SELinux의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "임의 접근 제어"
+        },
+        {
+          "option": "사용자 인증"
+        },
+        {
+          "option": "필수 접근 통제",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 패킷 필터링"
+        }
+      ]
+    },
+    {
+      "question": "분실 또는 도난당한 드라이브의 데이터를 보호하기 위해 전체 볼륨 암호화를 제공하는 Windows 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "EFS"
+        },
+        {
+          "option": "BitLocker",
+          "is_answer": true
+        },
+        {
+          "option": "앱락커"
+        },
+        {
+          "option": "윈도우 디펜더"
+        }
+      ]
+    },
+    {
+      "question": "Linux 파일 권한에서 'x' 권한은 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "읽다"
+        },
+        {
+          "option": "삭제"
+        },
+        {
+          "option": "쓰기"
+        },
+        {
+          "option": "실행",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "악성 소프트웨어가 시스템에서 실행되는 것을 방지하도록 설계된 Windows Defender 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "Windows Defender 애플리케이션 가드"
+        },
+        {
+          "option": "Windows Defender 바이러스 백신",
+          "is_answer": true
+        },
+        {
+          "option": "Windows Defender 방화벽"
+        },
+        {
+          "option": "Windows Defender 스마트스크린"
+        }
+      ]
+    },
+    {
+      "question": "시스템 보안에서 DAC와 MAC의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 기반 및 그룹 기반 제어"
+        },
+        {
+          "option": "소유자 기반 및 정책 기반 제어",
+          "is_answer": true
+        },
+        {
+          "option": "하드웨어 대 소프트웨어 제어"
+        },
+        {
+          "option": "네트워크 대 로컬 제어"
+        }
+      ]
+    },
+    {
+      "question": "파일 권한을 변경하기 위해 Linux에서 어떤 명령이 사용됩니까?",
+      "options": [
+        {
+          "option": "비밀번호"
+        },
+        {
+          "option": "chgrp"
+        },
+        {
+          "option": "chown"
+        },
+        {
+          "option": "chmod",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'chmod 755' 명령은 파일 소유자에게 무엇을 부여합니까?",
+      "options": [
+        {
+          "option": "읽기 및 쓰기 전용"
+        },
+        {
+          "option": "읽기 및 실행만 가능"
+        },
+        {
+          "option": "읽기, 쓰기 및 실행",
+          "is_answer": true
+        },
+        {
+          "option": "실행만"
+        }
+      ]
+    },
+    {
+      "question": "권한이 없는 사용자가 신원을 확인하여 파일에 액세스하는 것을 방지하는 보안 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "인증",
+          "is_answer": true
+        },
+        {
+          "option": "감사"
+        },
+        {
+          "option": "경화"
+        },
+        {
+          "option": "암호화"
+        }
+      ]
+    },
+    {
+      "question": "시스템 강화에서 'chroot' 감옥의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 비밀번호 관리"
+        },
+        {
+          "option": "루트 디렉터리 암호화"
+        },
+        {
+          "option": "시스템의 나머지 부분에서 프로세스 격리",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 액세스 제한"
+        }
+      ]
+    },
+    {
+      "question": "로컬 보안 정책 및 사용자 권한을 관리하는 데 사용되는 Windows 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "secpol.msc",
+          "is_answer": true
+        },
+        {
+          "option": "등록"
+        },
+        {
+          "option": "작업 관리자"
+        },
+        {
+          "option": "msconfig"
+        }
+      ]
+    },
+    {
+      "question": "시스템 강화의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 인터페이스 개선"
+        },
+        {
+          "option": "소프트웨어 업데이트 자동화"
+        },
+        {
+          "option": "시스템 성능 향상"
+        },
+        {
+          "option": "공격 표면 감소",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Linux에서 사용자 계정 정보와 비밀번호(해시)를 저장하는 파일은 무엇입니까?",
+      "options": [
+        {
+          "option": "/etc/그룹"
+        },
+        {
+          "option": "/etc/호스트"
+        },
+        {
+          "option": "/etc/shadow",
+          "is_answer": true
+        },
+        {
+          "option": "/etc/passwd"
+        }
+      ]
+    },
+    {
+      "question": "Linux 디렉토리에서 '고정 비트' 권한은 무엇을 합니까?",
+      "options": [
+        {
+          "option": "디렉터리 내용을 암호화합니다."
+        },
+        {
+          "option": "디렉토리를 읽기 전용으로 만듭니다"
+        },
+        {
+          "option": "사용자가 자신이 소유하지 않은 파일을 삭제하는 것을 방지합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "루트만 파일을 실행할 수 있도록 허용"
+        }
+      ]
+    },
+    {
+      "question": "신뢰할 수 없는 웹 사이트를 격리하기 위해 가상화를 사용하는 Windows Defender 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "익스플로잇 가드"
+        },
+        {
+          "option": "공격 표면 감소"
+        },
+        {
+          "option": "크리덴셜 가드"
+        },
+        {
+          "option": "애플리케이션 가드",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Linux에서 'sudo' 명령의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "슈퍼유저 권한으로 명령 실행",
+          "is_answer": true
+        },
+        {
+          "option": "다른 사용자로 전환"
+        },
+        {
+          "option": "사용자 비밀번호 변경"
+        },
+        {
+          "option": "디렉터리 내용 나열"
+        }
+      ]
+    },
+    {
+      "question": "BitLocker는 주로 어떤 유형의 공격으로부터 보호합니까?",
+      "options": [
+        {
+          "option": "물리적 데이터 도난",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 스니핑"
+        },
+        {
+          "option": "피싱"
+        },
+        {
+          "option": "SQL 주입"
+        }
+      ]
+    },
+    {
+      "question": "시스템 보안에서 방화벽의 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드 드라이브 암호화"
+        },
+        {
+          "option": "바이러스 검사"
+        },
+        {
+          "option": "사용자 권한 관리"
+        },
+        {
+          "option": "규칙을 기반으로 네트워크 트래픽 필터링",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'sudo' 명령을 사용할 수 있는 사용자를 제어하는 Linux 파일은 무엇입니까?",
+      "options": [
+        {
+          "option": "/etc/shadow"
+        },
+        {
+          "option": "/etc/passwd"
+        },
+        {
+          "option": "/etc/sudoers",
+          "is_answer": true
+        },
+        {
+          "option": "/etc/그룹"
+        }
+      ]
+    },
+    {
+      "question": "공격자가 충분한 IV(초기화 벡터)를 캡처하여 암호화 키를 복구할 수 있게 하는 WEP의 취약점은 무엇입니까?",
+      "options": [
+        {
+          "option": "SSID 방송 부족"
+        },
+        {
+          "option": "작은 IV 공간 및 정적 키 사용",
+          "is_answer": true
+        },
+        {
+          "option": "약한 비밀번호 해싱"
+        },
+        {
+          "option": "AES 암호화 부족"
+        }
+      ]
+    },
+    {
+      "question": "WPA3의 SAE(동시 인증) 핸드셰이크의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "오프라인 사전 공격으로부터 보호하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "데이터 전송 속도를 높이려면"
+        },
+        {
+          "option": "SSID의 필요성을 대체하려면"
+        },
+        {
+          "option": "개방형 네트워크가 암호화를 우회하도록 허용하려면"
+        }
+      ]
+    },
+    {
+      "question": "무선 네트워킹의 'Evil Twin' 공격이란 무엇입니까?",
+      "options": [
+        {
+          "option": "로드 밸런싱에 사용되는 보조 라우터"
+        },
+        {
+          "option": "무선 네트워크 카드를 감염시키는 악성코드"
+        },
+        {
+          "option": "합법적인 것처럼 보이는 사기성 Wi-Fi 액세스 포인트",
+          "is_answer": true
+        },
+        {
+          "option": "악성 AP의 신호 강도를 높이는 기술"
+        }
+      ]
+    },
+    {
+      "question": "중앙 집중식 인증을 제공하기 위해 WPA2-Enterprise에서 어떤 프로토콜이 사용됩니까?",
+      "options": [
+        {
+          "option": "TKIP"
+        },
+        {
+          "option": "WPS"
+        },
+        {
+          "option": "WEP"
+        },
+        {
+          "option": "802.1X/EAP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "인증 해제 공격의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "라우터의 하드웨어를 훔치려면"
+        },
+        {
+          "option": "네트워크 대역폭을 늘리려면"
+        },
+        {
+          "option": "액세스 포인트에서 클라이언트 연결을 끊으려면",
+          "is_answer": true
+        },
+        {
+          "option": "방화벽 설정을 우회하려면"
+        }
+      ]
+    },
+    {
+      "question": "Rogue AP와 Evil Twin의 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "그들 사이에는 차이가 없습니다"
+        },
+        {
+          "option": "Rogue AP는 네트워크에 연결된 승인되지 않은 장치인 반면, Evil Twin은 합법적인 장치를 모방합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "Rogue AP는 WPA3를 사용하고 Evil Twin은 WEP를 사용합니다."
+        },
+        {
+          "option": "Rogue AP는 항상 Evil Twin보다 빠릅니다."
+        }
+      ]
+    },
+    {
+      "question": "WPA2는 주로 어떤 암호화 알고리즘을 사용합니까?",
+      "options": [
+        {
+          "option": "AES-CCMP",
+          "is_answer": true
+        },
+        {
+          "option": "TKIP"
+        },
+        {
+          "option": "RC4"
+        },
+        {
+          "option": "DES"
+        }
+      ]
+    },
+    {
+      "question": "WPA2에서 4방향 핸드셰이크의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "SSID를 모든 장치에 브로드캐스트하려면"
+        },
+        {
+          "option": "데이터 전송을 위한 암호화 키를 파생하려면",
+          "is_answer": true
+        },
+        {
+          "option": "라우터를 공장 설정으로 재설정하려면"
+        },
+        {
+          "option": "액세스 포인트의 펌웨어를 업데이트하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 WPA-TKIP의 알려진 약점은 무엇입니까?",
+      "options": [
+        {
+          "option": "RAM이 너무 많이 필요합니다."
+        },
+        {
+          "option": "마이클 공격에 취약함",
+          "is_answer": true
+        },
+        {
+          "option": "5GHz 대역과 호환되지 않습니다."
+        },
+        {
+          "option": "WPA2를 지원하지 않습니다"
+        }
+      ]
+    },
+    {
+      "question": "WPA3의 'PMF(Protected Management Frames)' 기능은 무엇을 방지합니까?",
+      "options": [
+        {
+          "option": "인증 해제 및 연결 해제 공격",
+          "is_answer": true
+        },
+        {
+          "option": "무단 펌웨어 업데이트"
+        },
+        {
+          "option": "SSID 스푸핑"
+        },
+        {
+          "option": "MAC 주소 복제"
+        }
+      ]
+    },
+    {
+      "question": "WPA2-Enterprise에서 RADIUS 서버의 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "클라이언트를 위한 DHCP 서버 역할을 하려면"
+        },
+        {
+          "option": "사용자의 브라우저 기록을 저장하려면"
+        },
+        {
+          "option": "액세스 포인트의 인증 요청을 처리하려면",
+          "is_answer": true
+        },
+        {
+          "option": "무선 신호를 암호화하려면"
+        }
+      ]
+    },
+    {
+      "question": "WPA2에 비해 WPA3의 주요 보안 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "무차별 대입 공격에 대한 강력한 암호화 및 보호 기능",
+          "is_answer": true
+        },
+        {
+          "option": "낮은 전력 소비"
+        },
+        {
+          "option": "구형 장치와의 호환성 향상"
+        },
+        {
+          "option": "더 빠른 인터넷 속도"
+        }
+      ]
+    },
+    {
+      "question": "공격자가 사용자의 연결을 끊기 위해 스푸핑된 관리 프레임을 보내는 공격과 관련된 공격은 무엇입니까?",
+      "options": [
+        {
+          "option": "SQL 주입"
+        },
+        {
+          "option": "인증 해제 공격",
+          "is_answer": true
+        },
+        {
+          "option": "피싱"
+        },
+        {
+          "option": "중간자 공격"
+        }
+      ]
+    },
+    {
+      "question": "WPS(Wi-Fi Protected Setup)의 주요 취약점은 무엇입니까?",
+      "options": [
+        {
+          "option": "PIN 기반 무차별 공격",
+          "is_answer": true
+        },
+        {
+          "option": "암호화 부족"
+        },
+        {
+          "option": "WPA2와의 비호환성"
+        },
+        {
+          "option": "느린 연결 속도"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 WPA3-Enterprise의 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "2.4GHz 네트워크에서만 작동합니다."
+        },
+        {
+          "option": "모든 사용자에게 물리적 키가 필요합니다."
+        },
+        {
+          "option": "레거시 지원을 위해 WEP를 사용합니다."
+        },
+        {
+          "option": "192비트 보안 제품군 옵션",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "기업 환경에서 '불량 AP'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "백업 라우터 역할을 하려면"
+        },
+        {
+          "option": "네트워크 트래픽을 모니터링하려면"
+        },
+        {
+          "option": "무단 네트워크 액세스를 제공하려면",
+          "is_answer": true
+        },
+        {
+          "option": "신호 범위를 개선하려면"
+        }
+      ]
+    },
+    {
+      "question": "심각한 보안 결함으로 인해 WEP를 대체한 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "WPA3"
+        },
+        {
+          "option": "802.11i"
+        },
+        {
+          "option": "WPA2"
+        },
+        {
+          "option": "WPA",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WEP에서 IV(초기화 벡터)의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터 전송 속도를 높이려면"
+        },
+        {
+          "option": "라우터 모델을 식별하려면"
+        },
+        {
+          "option": "사용자 권한을 관리하려면"
+        },
+        {
+          "option": "각 패킷에 고유한 암호화 키가 있는지 확인하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WPA3의 'Forward Secrecy'는 무엇을 보장합니까?",
+      "options": [
+        {
+          "option": "물리적 하드웨어 변조 방지"
+        },
+        {
+          "option": "SSID 암호화"
+        },
+        {
+          "option": "손상된 세션 키는 과거 트래픽을 공개하지 않습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "더 빠른 인증"
+        }
+      ]
+    },
+    {
+      "question": "인증 해제 공격을 수행하는 데 일반적으로 사용되는 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "와이어샤크"
+        },
+        {
+          "option": "메타스플로잇"
+        },
+        {
+          "option": "엔맵"
+        },
+        {
+          "option": "에어크랙-ng",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "소프트웨어 개발 수명주기에서 DevSecOps를 구현하는 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "필요한 개발자 수 감소"
+        },
+        {
+          "option": "하드웨어 제조 속도 향상"
+        },
+        {
+          "option": "전체 개발 프로세스에 걸쳐 보안 관행 통합",
+          "is_answer": true
+        },
+        {
+          "option": "서버 배포 자동화"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 SQL 삽입을 방지하기 위한 입력 유효성 검사에 대한 모범 사례는 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 입력을 SQL 문자열에 직접 연결"
+        },
+        {
+          "option": "매개변수화된 쿼리 또는 준비된 문 사용",
+          "is_answer": true
+        },
+        {
+          "option": "모든 특수 문자 허용"
+        },
+        {
+          "option": "클라이언트측 검증만 사용"
+        }
+      ]
+    },
+    {
+      "question": "SAST와 DAST의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "SAST는 실행 중인 애플리케이션을 테스트하고 DAST는 소스 코드를 분석합니다."
+        },
+        {
+          "option": "SAST와 DAST 사이에는 차이가 없습니다"
+        },
+        {
+          "option": "SAST는 실행하지 않고 소스 코드를 분석하고, DAST는 실행 중인 애플리케이션을 테스트합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "SAST는 클라우드 전용이고 DAST는 로컬 머신용입니다."
+        }
+      ]
+    },
+    {
+      "question": "종속성 검색에서 SCA(소프트웨어 구성 분석)의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "애플리케이션을 위한 새 코드 작성"
+        },
+        {
+          "option": "소스 코드 파일 암호화"
+        },
+        {
+          "option": "오픈 소스 라이브러리의 알려진 취약점 식별",
+          "is_answer": true
+        },
+        {
+          "option": "데이터베이스 성능 테스트"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 부적절한 입력 유효성 검사로 인해 나타나는 일반적인 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU 속도 증가"
+        },
+        {
+          "option": "향상된 메모리 관리"
+        },
+        {
+          "option": "더 빠른 네트워크 연결"
+        },
+        {
+          "option": "XSS(교차 사이트 스크립팅)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DevSecOps의 맥락에서 '왼쪽으로 이동'은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "배포 후 보안에만 집중"
+        },
+        {
+          "option": "보안 테스트를 프로젝트 마지막으로 이동"
+        },
+        {
+          "option": "개발 수명주기 초기에 보안 테스트 이동",
+          "is_answer": true
+        },
+        {
+          "option": "보안 테스트를 완전히 제거"
+        }
+      ]
+    },
+    {
+      "question": "SAST에 일반적으로 사용되는 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "버프 스위트"
+        },
+        {
+          "option": "OWASP ZAP"
+        },
+        {
+          "option": "셀레늄"
+        },
+        {
+          "option": "소나큐브",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "자동화된 종속성 검색을 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "단위 테스트의 필요성 감소"
+        },
+        {
+          "option": "코드 작성 속도 향상"
+        },
+        {
+          "option": "애플리케이션 크기 늘리기"
+        },
+        {
+          "option": "오래되었거나 취약한 타사 구성 요소 감지",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 DAST 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "체크막스"
+        },
+        {
+          "option": "소나큐브"
+        },
+        {
+          "option": "강화하다"
+        },
+        {
+          "option": "OWASP ZAP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "시큐어코딩에서 '최소 권한의 원칙'이 왜 중요한가요?",
+      "options": [
+        {
+          "option": "구성 요소가 손상된 경우 손상을 제한합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "데이터베이스 스키마를 단순화합니다."
+        },
+        {
+          "option": "코드 실행 속도가 빨라집니다"
+        },
+        {
+          "option": "사용되는 메모리 양을 줄입니다."
+        }
+      ]
+    },
+    {
+      "question": "SAST의 맥락에서 거짓양성(false positive)이란 무엇입니까?",
+      "options": [
+        {
+          "option": "스캔 중에 도구가 충돌함"
+        },
+        {
+          "option": "문서에서 버그를 찾는 도구"
+        },
+        {
+          "option": "실제 취약점을 찾지 못하는 도구"
+        },
+        {
+          "option": "실제로 존재하지 않는 취약점을 보고하는 도구",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "액세스 제어가 손상되는 것을 방지하는 데 도움이 되는 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "모든 사용자가 관리 패널에 액세스하도록 허용"
+        },
+        {
+          "option": "모든 페이지에 단순 URL 사용"
+        },
+        {
+          "option": "모든 보안 로그 비활성화"
+        },
+        {
+          "option": "모든 요청에 대해 엄격한 승인 확인을 시행합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WAF(웹 애플리케이션 방화벽)를 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU 클럭 속도 높이기"
+        },
+        {
+          "option": "웹 애플리케이션에 대한 HTTP 트래픽 필터링 및 모니터링",
+          "is_answer": true
+        },
+        {
+          "option": "데이터베이스 파일 압축"
+        },
+        {
+          "option": "RAM에서 사용자 비밀번호 관리"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 민감한 데이터를 처리하기 위한 보안 코딩 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "삭제하지 않고 모든 사용자 입력 기록"
+        },
+        {
+          "option": "소스 코드의 API 키 하드코딩"
+        },
+        {
+          "option": "일반 텍스트로 비밀번호 저장"
+        },
+        {
+          "option": "저장 및 전송 중인 데이터 암호화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CI/CD 파이프라인에서 '비밀 스캐너'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "RAM에서 바이러스 검사"
+        },
+        {
+          "option": "실수로 커밋된 API 키 또는 비밀번호 감지",
+          "is_answer": true
+        },
+        {
+          "option": "빌드 서버의 CPU 사용량 최적화"
+        },
+        {
+          "option": "문서에서 끊어진 링크 확인"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 입력 유효성 검사로 해결되는 일반적인 취약점은 무엇입니까?",
+      "options": [
+        {
+          "option": "SQL 주입",
+          "is_answer": true
+        },
+        {
+          "option": "CPU의 버퍼 오버플로"
+        },
+        {
+          "option": "RAM 조각화"
+        },
+        {
+          "option": "하드 드라이브 오류"
+        }
+      ]
+    },
+    {
+      "question": "개발팀에서 '보안 챔피언'의 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "하드웨어 인프라 관리"
+        },
+        {
+          "option": "프로젝트의 모든 코드 작성"
+        },
+        {
+          "option": "프로젝트 관리자 교체"
+        },
+        {
+          "option": "보안팀과 개발팀 간의 가교 역할",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "소스 코드에 하드코딩된 자격 증명을 사용하지 말아야 하는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU 온도를 높입니다."
+        },
+        {
+          "option": "RAM을 너무 많이 소모합니다."
+        },
+        {
+          "option": "코드가 유출되면 쉽게 노출될 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "응용 프로그램 실행 속도를 느리게 만듭니다."
+        }
+      ]
+    },
+    {
+      "question": "'위협 모델링'의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "잠재적인 보안 위협을 조기에 식별하고 완화",
+          "is_answer": true
+        },
+        {
+          "option": "애플리케이션의 스레드 수 늘리기"
+        },
+        {
+          "option": "UI/UX 디자인 개선"
+        },
+        {
+          "option": "컴파일된 바이너리의 크기 줄이기"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 DevSecOps 문화의 핵심 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "보안에 대한 공동 책임",
+          "is_answer": true
+        },
+        {
+          "option": "보안은 보안팀의 책임일 뿐입니다."
+        },
+        {
+          "option": "마감일을 맞추기 위해 보안을 무시"
+        },
+        {
+          "option": "자동화된 테스트 방지"
+        }
+      ]
+    },
+    {
+      "question": "봇넷에서 명령 및 제어(C2) 서버의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "감염된 봇에게 지침을 보내려면",
+          "is_answer": true
+        },
+        {
+          "option": "피해자의 하드 드라이브를 암호화하려면"
+        },
+        {
+          "option": "인터넷에서 열린 포트를 검색하려면"
+        },
+        {
+          "option": "사용자에게 바이러스 백신 업데이트를 제공하기 위해"
+        }
+      ]
+    },
+    {
+      "question": "대규모 DDoS 봇넷을 생성하기 위해 IoT 장치를 표적으로 삼는 것으로 유명한 악성 코드는 무엇입니까?",
+      "options": [
+        {
+          "option": "워너크라이"
+        },
+        {
+          "option": "컨피커"
+        },
+        {
+          "option": "스턱스넷"
+        },
+        {
+          "option": "미라이",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NTP 증폭 공격은 어떻게 높은 트래픽 볼륨을 달성합니까?",
+      "options": [
+        {
+          "option": "'monlist' 명령을 활용하여 대규모 응답 전송",
+          "is_answer": true
+        },
+        {
+          "option": "다수의 감염된 휴대폰을 사용하여"
+        },
+        {
+          "option": "NTP 서버의 데이터베이스를 암호화하여"
+        },
+        {
+          "option": "SYN 패킷으로 서버를 가득 채움으로써"
+        }
+      ]
+    },
+    {
+      "question": "네트워크 보안 측면에서 '봇'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "공격자가 원격으로 제어하는 손상된 컴퓨터",
+          "is_answer": true
+        },
+        {
+          "option": "인터넷 속도를 높이는 데 사용되는 하드웨어 장치"
+        },
+        {
+          "option": "방화벽 보호 소프트웨어의 일종"
+        },
+        {
+          "option": "네트워크 모니터링에 사용되는 합법적인 소프트웨어"
+        }
+      ]
+    },
+    {
+      "question": "DNS 증폭 공격에 일반적으로 악용되는 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "UDP",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP"
+        },
+        {
+          "option": "TCP"
+        },
+        {
+          "option": "FTP"
+        }
+      ]
+    },
+    {
+      "question": "DDoS 공격의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "웹사이트 콘텐츠를 수정하려면"
+        },
+        {
+          "option": "향후 액세스를 위해 백도어를 설치하려면"
+        },
+        {
+          "option": "민감한 사용자 비밀번호를 도용하려면"
+        },
+        {
+          "option": "대상 시스템의 리소스를 소진하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IoT 장치에 Mirai 봇넷이 특히 위험한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "기본 공장 자격 증명을 사용하여 액세스 권한을 얻습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "장치에 대한 물리적 접근이 필요합니다."
+        },
+        {
+          "option": "Windows 기반 장치로 제한됩니다."
+        },
+        {
+          "option": "고급 서버만 대상으로 합니다."
+        }
+      ]
+    },
+    {
+      "question": "증폭 공격에서 요청 크기와 응답 크기 사이의 관계는 무엇입니까?",
+      "options": [
+        {
+          "option": "둘 사이에는 아무런 관계가 없습니다."
+        },
+        {
+          "option": "응답 크기는 요청 크기와 같습니다."
+        },
+        {
+          "option": "응답 크기가 요청 크기보다 훨씬 큽니다.",
+          "is_answer": true
+        },
+        {
+          "option": "응답 크기가 요청 크기보다 작습니다."
+        }
+      ]
+    },
+    {
+      "question": "봇넷의 맥락에서 '좀비' 컴퓨터란 무엇입니까?",
+      "options": [
+        {
+          "option": "영구적으로 비활성화된 컴퓨터"
+        },
+        {
+          "option": "보안 연구에 사용되는 컴퓨터"
+        },
+        {
+          "option": "유지 관리를 위해 오프라인 상태인 컴퓨터"
+        },
+        {
+          "option": "봇마스터가 제어하는 감염된 컴퓨터",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 C2 서버가 위치를 숨기기 위해 사용하는 일반적인 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "고정 IP 주소 지정"
+        },
+        {
+          "option": "공개 도메인 등록"
+        },
+        {
+          "option": "직접 IP 연결"
+        },
+        {
+          "option": "패스트 플럭스 DNS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'봇넷'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "합법적인 소프트웨어 업데이트를 배포하려면"
+        },
+        {
+          "option": "ISP의 네트워크 트래픽을 관리하려면"
+        },
+        {
+          "option": "조직적인 악의적 활동을 수행하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "클라우드 스토리지 서비스를 제공하기 위해"
+        }
+      ]
+    },
+    {
+      "question": "서버에 작은 요청을 보내 피해자에게 큰 응답을 보내는 공격 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "SYN 플러드 공격"
+        },
+        {
+          "option": "증폭 공격",
+          "is_answer": true
+        },
+        {
+          "option": "SQL 주입"
+        },
+        {
+          "option": "죽음의 핑"
+        }
+      ]
+    },
+    {
+      "question": "'봇마스터'의 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "봇넷을 제어하고 관리하려면",
+          "is_answer": true
+        },
+        {
+          "option": "바이러스 백신 소프트웨어를 개발하려면"
+        },
+        {
+          "option": "피해자에게 기술 지원을 제공하기 위해"
+        },
+        {
+          "option": "ISP의 인터넷 트래픽을 모니터링하려면"
+        }
+      ]
+    },
+    {
+      "question": "DNS 증폭 공격이 효과적인 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "서버의 물리적 하드웨어를 대상으로 하기 때문에"
+        },
+        {
+          "option": "피해자가 링크를 클릭하도록 요구하기 때문에"
+        },
+        {
+          "option": "DNS 서버는 응답 크기가 매우 작기 때문에"
+        },
+        {
+          "option": "DNS 서버는 널리 사용 가능하고 UDP 쿼리에 응답하기 때문에",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DoS 공격과 비교하여 DDoS 공격의 주요 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "단일 컴퓨터로 수행됩니다."
+        },
+        {
+          "option": "네트워크 대역폭에는 영향을 미치지 않습니다."
+        },
+        {
+          "option": "공격을 시작하기 위해 여러 소스를 사용합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "항상 합법적입니다"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 봇넷이 전파되는 일반적인 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "소프트웨어 취약점 악용",
+          "is_answer": true
+        },
+        {
+          "option": "운영 체제 업데이트"
+        },
+        {
+          "option": "보안 VPN 터널 사용"
+        },
+        {
+          "option": "실제 메일 보내기"
+        }
+      ]
+    },
+    {
+      "question": "NTP의 맥락에서 'monlist' 명령은 무엇입니까?",
+      "options": [
+        {
+          "option": "시스템 시계를 업데이트하는 명령"
+        },
+        {
+          "option": "NTP 트래픽을 암호화하는 명령"
+        },
+        {
+          "option": "서버에 연결된 마지막 클라이언트 목록을 반환하는 명령",
+          "is_answer": true
+        },
+        {
+          "option": "NTP 서버를 종료하는 명령"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 봇넷 아키텍처의 핵심 구성요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "라우터"
+        },
+        {
+          "option": "방화벽"
+        },
+        {
+          "option": "C2 서버",
+          "is_answer": true
+        },
+        {
+          "option": "바이러스 백신"
+        }
+      ]
+    },
+    {
+      "question": "인터넷 인프라에 대한 봇넷의 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "향상된 데이터 암호화 표준"
+        },
+        {
+          "option": "대규모 교통 정체로 인한 서비스 중단",
+          "is_answer": true
+        },
+        {
+          "option": "스팸 이메일 감소"
+        },
+        {
+          "option": "인터넷 속도 증가"
+        }
+      ]
+    },
+    {
+      "question": "조직이 봇넷의 일부가 되지 않도록 어떻게 보호할 수 있습니까?",
+      "options": [
+        {
+          "option": "모든 인터넷 연결 비활성화"
+        },
+        {
+          "option": "더 빠른 CPU 사용"
+        },
+        {
+          "option": "소프트웨어를 최신 상태로 유지하고 강력한 비밀번호를 사용하세요.",
+          "is_answer": true
+        },
+        {
+          "option": "컴퓨터에 추가 RAM 설치"
+        }
+      ]
+    },
+    {
+      "question": "한 번에 한 사람만 입장할 수 있도록 하여 뒤따르는 것을 방지하도록 설계된 물리적 보안 통제는 무엇입니까?",
+      "options": [
+        {
+          "option": "맨트랩",
+          "is_answer": true
+        },
+        {
+          "option": "CCTV"
+        },
+        {
+          "option": "경비원"
+        },
+        {
+          "option": "생체 인식 스캐너"
+        }
+      ]
+    },
+    {
+      "question": "클린 데스크 정책의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "전력 소비를 줄이기 위해"
+        },
+        {
+          "option": "책상 위에 남겨진 민감한 정보에 대한 무단 접근을 방지하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "사무실 미학을 향상시키기 위해"
+        },
+        {
+          "option": "직원 생산성을 높이기 위해"
+        }
+      ]
+    },
+    {
+      "question": "정전기로 인한 하드웨어 손상을 방지하는 데 가장 효과적인 환경 제어는 무엇입니까?",
+      "options": [
+        {
+          "option": "HVAC 시스템"
+        },
+        {
+          "option": "서지 보호기"
+        },
+        {
+          "option": "습도 조절",
+          "is_answer": true
+        },
+        {
+          "option": "화재 진압"
+        }
+      ]
+    },
+    {
+      "question": "민감한 데이터가 포함된 종이 문서를 가장 안전하게 폐기하는 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "손으로 찢기"
+        },
+        {
+          "option": "재활용 쓰레기통"
+        },
+        {
+          "option": "표준 쓰레기통"
+        },
+        {
+          "option": "교차 파쇄",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "특정 세부 사항을 확대할 수 있는 기능으로 넓은 지역을 모니터링하는 데 가장 적합한 CCTV 카메라 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "고정 카메라"
+        },
+        {
+          "option": "총알 카메라"
+        },
+        {
+          "option": "돔 카메라"
+        },
+        {
+          "option": "PTZ 카메라",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "물리적 보안 시스템에서 출입 배지의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "인증 및 승인",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 모니터링"
+        },
+        {
+          "option": "데이터 암호화"
+        },
+        {
+          "option": "화재 감지"
+        }
+      ]
+    },
+    {
+      "question": "서버실의 온도 유지를 담당하는 환경 제어 시스템은 무엇입니까?",
+      "options": [
+        {
+          "option": "CCTV"
+        },
+        {
+          "option": "UPS"
+        },
+        {
+          "option": "공조",
+          "is_answer": true
+        },
+        {
+          "option": "화재 진압"
+        }
+      ]
+    },
+    {
+      "question": "물리적 보안의 '테일게이팅'과 관련된 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "제한 구역에 사람의 무단 진입",
+          "is_answer": true
+        },
+        {
+          "option": "하드웨어 도난"
+        },
+        {
+          "option": "정전"
+        },
+        {
+          "option": "네트워크를 통한 데이터 유출"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 서버 랙에 대한 일반적인 물리적 보안 제어는 무엇입니까?",
+      "options": [
+        {
+          "option": "모션 센서"
+        },
+        {
+          "option": "소화기"
+        },
+        {
+          "option": "보안 조명"
+        },
+        {
+          "option": "캐비닛 잠금",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "데이터 센터에서 '열기 통로'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "기술자들이 쉽게 접근할 수 있도록"
+        },
+        {
+          "option": "장비에서 뜨거운 공기를 배출하려면",
+          "is_answer": true
+        },
+        {
+          "option": "백업 테이프를 보관하려면"
+        },
+        {
+          "option": "장비에 냉각을 제공하기 위해"
+        }
+      ]
+    },
+    {
+      "question": "정전 시 임시 전력을 공급하기 위해 어떤 장치가 사용됩니까?",
+      "options": [
+        {
+          "option": "스위치"
+        },
+        {
+          "option": "방화벽"
+        },
+        {
+          "option": "공조"
+        },
+        {
+          "option": "UPS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "자기 스트라이프 카드 대신 근접 배지를 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "마모가 적음",
+          "is_answer": true
+        },
+        {
+          "option": "더 빠른 데이터 전송"
+        },
+        {
+          "option": "더 높은 저장 용량"
+        },
+        {
+          "option": "비용 절감"
+        }
+      ]
+    },
+    {
+      "question": "건물에 대한 무단 접근에 대해 가장 효과적인 물리적 보안 조치는 무엇입니까?",
+      "options": [
+        {
+          "option": "간판"
+        },
+        {
+          "option": "경비원",
+          "is_answer": true
+        },
+        {
+          "option": "CCTV"
+        },
+        {
+          "option": "조명"
+        }
+      ]
+    },
+    {
+      "question": "서버실 화재 진압 시스템의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "서버를 식히려면"
+        },
+        {
+          "option": "건물에서 대피하려면"
+        },
+        {
+          "option": "소방서에 알리기 위해"
+        },
+        {
+          "option": "장비를 손상시키지 않고 화재를 진압하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 차량 접근을 방지하기 위해 물리적 장벽을 사용하는 물리적 보안 통제는 무엇입니까?",
+      "options": [
+        {
+          "option": "깨끗한 책상 정책"
+        },
+        {
+          "option": "액세스 배지"
+        },
+        {
+          "option": "CCTV"
+        },
+        {
+          "option": "볼라드",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "보안이 철저한 시설에서 '맨트랩'의 목적은 무엇인가?",
+      "options": [
+        {
+          "option": "민감한 데이터를 저장하려면"
+        },
+        {
+          "option": "네트워크 트래픽을 모니터링하려면"
+        },
+        {
+          "option": "출입 통제 및 확인을 위해",
+          "is_answer": true
+        },
+        {
+          "option": "비상전력을 공급하기 위해"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 CCTV 배치에 대한 모범 사례는 무엇입니까?",
+      "options": [
+        {
+          "option": "태양을 가리키며"
+        },
+        {
+          "option": "모든 입구 및 출구 지점을 커버",
+          "is_answer": true
+        },
+        {
+          "option": "숨겨진 장소에만 배치"
+        },
+        {
+          "option": "천장에만 집중"
+        }
+      ]
+    },
+    {
+      "question": "'파쇄' 정책의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "종이를 재활용하려면"
+        },
+        {
+          "option": "사무실 공간을 절약하기 위해"
+        },
+        {
+          "option": "화재 안전 규정을 준수하려면"
+        },
+        {
+          "option": "민감한 정보를 복구할 수 없도록 하기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "누수로 인한 피해를 방지하기 위해 어떤 환경 제어가 사용됩니까?",
+      "options": [
+        {
+          "option": "공조"
+        },
+        {
+          "option": "CCTV"
+        },
+        {
+          "option": "물 센서",
+          "is_answer": true
+        },
+        {
+          "option": "화재 진압"
+        }
+      ]
+    },
+    {
+      "question": "비밀번호에 관한 '클린 데스크 정책'의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "비밀번호를 금고에 저장하려면"
+        },
+        {
+          "option": "스티커 메모에 비밀번호가 기록되는 것을 방지하려면",
+          "is_answer": true
+        },
+        {
+          "option": "비밀번호를 매일 변경하려면"
+        },
+        {
+          "option": "컴퓨터의 비밀번호를 암호화하려면"
+        }
+      ]
+    },
+    {
+      "question": "적절한 보안을 보장하는 방식으로 개인 데이터를 처리하도록 요구하는 GDPR 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "저장용량 제한"
+        },
+        {
+          "option": "데이터 최소화"
+        },
+        {
+          "option": "목적 제한"
+        },
+        {
+          "option": "무결성 및 기밀성",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HIPAA에서 '보안 규칙'의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "병원 직원 급여 관리"
+        },
+        {
+          "option": "공중 보건 보고"
+        },
+        {
+          "option": "전자 보호 건강 정보(ePHI) 보호",
+          "is_answer": true
+        },
+        {
+          "option": "보험료 규제"
+        }
+      ]
+    },
+    {
+      "question": "취약점 관리 프로그램 유지에 초점을 맞춘 PCI-DSS 요구 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "요구 사항 11",
+          "is_answer": true
+        },
+        {
+          "option": "요구사항 7"
+        },
+        {
+          "option": "요구사항 3"
+        },
+        {
+          "option": "요구사항 1"
+        }
+      ]
+    },
+    {
+      "question": "ISO/IEC 27001의 주요 초점은 무엇입니까?",
+      "options": [
+        {
+          "option": "환경경영"
+        },
+        {
+          "option": "산업 보건 및 안전"
+        },
+        {
+          "option": "품질경영시스템"
+        },
+        {
+          "option": "정보보호 관리체계(ISMS)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NIST 사이버보안 프레임워크(CSF) 코어의 일부가 아닌 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "보호하다"
+        },
+        {
+          "option": "식별"
+        },
+        {
+          "option": "감사",
+          "is_answer": true
+        },
+        {
+          "option": "복구"
+        }
+      ]
+    },
+    {
+      "question": "IT법 2000의 어느 조항에서 사이버 테러에 대한 처벌을 다루고 있습니까?",
+      "options": [
+        {
+          "option": "제72조"
+        },
+        {
+          "option": "제43조"
+        },
+        {
+          "option": "제66A조"
+        },
+        {
+          "option": "섹션 66F",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "특정 시점의 제어 설계 적합성에 초점을 맞춘 SOC 2 보고서 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "유형 I",
+          "is_answer": true
+        },
+        {
+          "option": "유형 II"
+        },
+        {
+          "option": "유형 III"
+        },
+        {
+          "option": "유형 IV"
+        }
+      ]
+    },
+    {
+      "question": "GDPR에 따른 '잊힐 권리'는 개인에게 무엇을 허용합니까?",
+      "options": [
+        {
+          "option": "인터넷 기록 삭제"
+        },
+        {
+          "option": "비밀번호 변경"
+        },
+        {
+          "option": "개인 데이터 삭제 요청",
+          "is_answer": true
+        },
+        {
+          "option": "정부 기록에 액세스"
+        }
+      ]
+    },
+    {
+      "question": "PCI-DSS 규정 준수를 담당하는 기관은 어디입니까?",
+      "options": [
+        {
+          "option": "경찰"
+        },
+        {
+          "option": "인터넷 서비스 제공자"
+        },
+        {
+          "option": "정부"
+        },
+        {
+          "option": "결제 카드 산업 보안 표준 협의회",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ISO 27001에서 SoA(적용성 기술서)의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "선택한 컨트롤을 나열하고 해당 컨트롤의 포함 또는 제외를 정당화하려면",
+          "is_answer": true
+        },
+        {
+          "option": "회사 예산을 정의하려면"
+        },
+        {
+          "option": "모든 직원을 나열하려면"
+        },
+        {
+          "option": "하드웨어 사양을 설명하려면"
+        }
+      ]
+    },
+    {
+      "question": "중요한 인프라의 탄력성을 유지하기 위한 적절한 활동을 개발하고 구현하는 것과 관련된 NIST CSF 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "보호하다"
+        },
+        {
+          "option": "감지"
+        },
+        {
+          "option": "식별"
+        },
+        {
+          "option": "복구",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IT법 2000에 따라 전자 기록의 법적 지위는 어떻게 됩니까?",
+      "options": [
+        {
+          "option": "종이 기록과 동일한 법적 효력을 갖습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "개인적인 용도로만 유효합니다."
+        },
+        {
+          "option": "물리적 공증이 필요합니다."
+        },
+        {
+          "option": "법적 구속력이 없습니다."
+        }
+      ]
+    },
+    {
+      "question": "SOC 2 Type II 감사의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "실제 건물 보안을 테스트하려면"
+        },
+        {
+          "option": "직원 급여를 확인하려면"
+        },
+        {
+          "option": "하드웨어 속도를 확인하려면"
+        },
+        {
+          "option": "일정 기간 동안 통제의 운영 효율성을 평가하기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 HIPAA 개인 정보 보호 규칙의 핵심 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "무제한 액세스"
+        },
+        {
+          "option": "최대 데이터 수집"
+        },
+        {
+          "option": "최소 필수 표준",
+          "is_answer": true
+        },
+        {
+          "option": "공개"
+        }
+      ]
+    },
+    {
+      "question": "GDPR에서 '데이터 컨트롤러'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "인터넷을 감시하는 정부 기관"
+        },
+        {
+          "option": "데이터를 저장하는 데 사용되는 소프트웨어"
+        },
+        {
+          "option": "개인정보 처리 목적과 수단을 결정하는 주체",
+          "is_answer": true
+        },
+        {
+          "option": "데이터를 해킹한 사람"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 PCI-DSS 규정 준수를 위한 요구 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "방화벽 구성 설치 및 유지 관리",
+          "is_answer": true
+        },
+        {
+          "option": "신용카드 번호를 일반 텍스트로 저장"
+        },
+        {
+          "option": "모든 직원과 비밀번호를 공유하세요"
+        },
+        {
+          "option": "오픈 소스 소프트웨어만 사용"
+        }
+      ]
+    },
+    {
+      "question": "인도 IT법 2000의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "인도 형법을 대체하려면"
+        },
+        {
+          "option": "IT 기업에 대한 세금을 인상하려면"
+        },
+        {
+          "option": "전자거래에 대한 법적 인정을 제공하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "모든 인터넷 사용을 금지하려면"
+        }
+      ]
+    },
+    {
+      "question": "수집, 사용, 보관 중 정보 보호와 관련된 SOC 2 신뢰 서비스 기준은 무엇입니까?",
+      "options": [
+        {
+          "option": "처리 무결성"
+        },
+        {
+          "option": "개인정보 보호",
+          "is_answer": true
+        },
+        {
+          "option": "기밀성"
+        },
+        {
+          "option": "가용성"
+        }
+      ]
+    },
+    {
+      "question": "NIST CSF '감지' 기능의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "회사 정책을 작성하려면"
+        },
+        {
+          "option": "사이버 보안 이벤트 발생을 식별하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "보안 직원을 더 고용하려면"
+        },
+        {
+          "option": "고장난 하드웨어를 고치려면"
+        }
+      ]
+    },
+    {
+      "question": "GDPR에 따라 가장 심각한 침해에 대한 최대 벌금은 얼마입니까?",
+      "options": [
+        {
+          "option": "연간 이익의 10%"
+        },
+        {
+          "option": "100만 유로"
+        },
+        {
+          "option": "50,000유로"
+        },
+        {
+          "option": "2천만 유로 또는 연간 글로벌 매출의 4%",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "록히드 마틴 사이버 킬 체인의 어느 단계에서 목표물에 무기화된 페이로드를 전달하는 작업이 포함됩니까?",
+      "options": [
+        {
+          "option": "배달",
+          "is_answer": true
+        },
+        {
+          "option": "정찰"
+        },
+        {
+          "option": "착취"
+        },
+        {
+          "option": "설치"
+        }
+      ]
+    },
+    {
+      "question": "MITRE ATT&CK 프레임워크의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "적의 전술과 기술을 문서화",
+          "is_answer": true
+        },
+        {
+          "option": "방화벽 구성 자동화"
+        },
+        {
+          "option": "네트워크 대역폭 관리"
+        },
+        {
+          "option": "민감한 데이터베이스 파일 암호화"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 기술적 침해 지표(IOC)로 간주되는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "직원 교육 일정"
+        },
+        {
+          "option": "악성 IP 주소",
+          "is_answer": true
+        },
+        {
+          "option": "사무실 평면도"
+        },
+        {
+          "option": "회사 수익 보고서"
+        }
+      ]
+    },
+    {
+      "question": "사이버 킬 체인에서 '설치'란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "피해자 시스템에 악성코드 설치",
+          "is_answer": true
+        },
+        {
+          "option": "보안 패치 설치"
+        },
+        {
+          "option": "새 서버 설정"
+        },
+        {
+          "option": "네트워크 라우터 구성"
+        }
+      ]
+    },
+    {
+      "question": "지능형 지속 위협(APT)의 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "단기적이고 시끄러운 무작위 공격"
+        },
+        {
+          "option": "장기적이고 은밀하며 표적화된 공격",
+          "is_answer": true
+        },
+        {
+          "option": "공개적으로 발표된 보안 테스트"
+        },
+        {
+          "option": "자동화된 스크립트 키디 공격"
+        }
+      ]
+    },
+    {
+      "question": "시스템에 대한 무단 액세스 권한을 얻는 것과 관련된 MITRE ATT&CK 전술은 무엇입니까?",
+      "options": [
+        {
+          "option": "지속성"
+        },
+        {
+          "option": "초기 액세스",
+          "is_answer": true
+        },
+        {
+          "option": "영향"
+        },
+        {
+          "option": "유출"
+        }
+      ]
+    },
+    {
+      "question": "사이버 공격에서 'Exfiltration'의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "대상 네트워크에서 데이터 훔치기",
+          "is_answer": true
+        },
+        {
+          "option": "취약점 스캔"
+        },
+        {
+          "option": "하드웨어 파괴"
+        },
+        {
+          "option": "백도어 설치"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 행동 IOC는 무엇입니까?",
+      "options": [
+        {
+          "option": "알려진 악성 도메인"
+        },
+        {
+          "option": "특정 파일 해시"
+        },
+        {
+          "option": "레지스트리 키 수정"
+        },
+        {
+          "option": "비정상적인 사용자 로그인 시간",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "APT의 맥락에서 '지속성'은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "모든 로그 삭제"
+        },
+        {
+          "option": "시스템 충돌"
+        },
+        {
+          "option": "시간이 지나도 시스템에 대한 액세스 유지",
+          "is_answer": true
+        },
+        {
+          "option": "몸값을 위해 파일 암호화"
+        }
+      ]
+    },
+    {
+      "question": "사이버 킬 체인의 어떤 단계가 표적에 대한 정보 수집에 중점을 두나요?",
+      "options": [
+        {
+          "option": "배달"
+        },
+        {
+          "option": "정찰",
+          "is_answer": true
+        },
+        {
+          "option": "무기화"
+        },
+        {
+          "option": "착취"
+        }
+      ]
+    },
+    {
+      "question": "APT 공격의 맥락에서 'C2' 서버란 무엇입니까?",
+      "options": [
+        {
+          "option": "클라우드 컴퓨팅 서버"
+        },
+        {
+          "option": "명령 및 제어 서버",
+          "is_answer": true
+        },
+        {
+          "option": "중앙 집중식 캐시 서버"
+        },
+        {
+          "option": "사이버 범죄 서버"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 '측면 이동'의 일반적인 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "해시 통과",
+          "is_answer": true
+        },
+        {
+          "option": "피싱"
+        },
+        {
+          "option": "DDoS"
+        },
+        {
+          "option": "SQL 주입"
+        }
+      ]
+    },
+    {
+      "question": "위협 인텔리전스의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "무작위 비밀번호 생성"
+        },
+        {
+          "option": "하드웨어 인벤토리 관리"
+        },
+        {
+          "option": "의사결정에 위협에 대한 정보 제공",
+          "is_answer": true
+        },
+        {
+          "option": "바이러스 백신 소프트웨어 교체"
+        }
+      ]
+    },
+    {
+      "question": "모바일 장치에는 어떤 MITRE ATT&CK 매트릭스가 사용됩니까?",
+      "options": [
+        {
+          "option": "ICS 매트릭스"
+        },
+        {
+          "option": "클라우드 매트릭스"
+        },
+        {
+          "option": "엔터프라이즈 매트릭스"
+        },
+        {
+          "option": "모바일 매트릭스",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "사이버 킬 체인에서 '무기화'는 무엇을 포함하나요?",
+      "options": [
+        {
+          "option": "방화벽 설치"
+        },
+        {
+          "option": "해커 훈련"
+        },
+        {
+          "option": "악성 페이로드 생성",
+          "is_answer": true
+        },
+        {
+          "option": "무기 구매"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 위협 인텔리전스의 전략적 수준은 무엇입니까?",
+      "options": [
+        {
+          "option": "악성코드 시그니처 분석"
+        },
+        {
+          "option": "경영진 보고",
+          "is_answer": true
+        },
+        {
+          "option": "IP 주소 블랙리스트"
+        },
+        {
+          "option": "네트워크 트래픽 모니터링"
+        }
+      ]
+    },
+    {
+      "question": "사이버 킬 체인에서 '목표에 대한 조치'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "공격자의 최종 목표 달성",
+          "is_answer": true
+        },
+        {
+          "option": "초기 액세스 권한 얻기"
+        },
+        {
+          "option": "초기 정찰"
+        },
+        {
+          "option": "피싱 이메일 보내기"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 위협 인텔리전스의 일반적인 소스는 무엇입니까?",
+      "options": [
+        {
+          "option": "오픈 소스 인텔리전스(OSINT)",
+          "is_answer": true
+        },
+        {
+          "option": "소셜 미디어 개인 게시물"
+        },
+        {
+          "option": "지역 일기 예보"
+        },
+        {
+          "option": "식료품점 영수증"
+        }
+      ]
+    },
+    {
+      "question": "'제로데이' 익스플로잇이란 무엇입니까?",
+      "options": [
+        {
+          "option": "네트워크 진단 도구"
+        },
+        {
+          "option": "스스로 삭제하는 바이러스"
+        },
+        {
+          "option": "비밀번호 해독 도구"
+        },
+        {
+          "option": "이전에 알려지지 않은 취약점에 대한 공격",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "공격자의 존재를 숨기는 것과 관련된 MITRE ATT&CK 전술은 무엇입니까?",
+      "options": [
+        {
+          "option": "컬렉션"
+        },
+        {
+          "option": "명령 및 제어"
+        },
+        {
+          "option": "발견"
+        },
+        {
+          "option": "방어회피",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "제로데이 취약점의 주요 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "소프트웨어 공급업체에 알려지지 않았습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "잘 문서화되어 있는 버그입니다."
+        },
+        {
+          "option": "판매업체에서 패치했습니다"
+        },
+        {
+          "option": "레거시 하드웨어에만 영향을 미칩니다."
+        }
+      ]
+    },
+    {
+      "question": "제로데이 익스플로잇을 사고 파는 기업을 설명하는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "시스템 관리자"
+        },
+        {
+          "option": "익스플로잇 브로커",
+          "is_answer": true
+        },
+        {
+          "option": "클라우드 설계자"
+        },
+        {
+          "option": "하얀 모자 해커"
+        }
+      ]
+    },
+    {
+      "question": "SolarWinds 공격은 어떤 유형의 사이버 위협을 보여주는 전형적인 예입니까?",
+      "options": [
+        {
+          "option": "공급망 공격",
+          "is_answer": true
+        },
+        {
+          "option": "피싱 공격"
+        },
+        {
+          "option": "무차별 공격"
+        },
+        {
+          "option": "DDoS 공격"
+        }
+      ]
+    },
+    {
+      "question": "AI는 어떻게 사이버 공격을 강화하나요?",
+      "options": [
+        {
+          "option": "CPU 클럭 속도를 높여서"
+        },
+        {
+          "option": "시스템 로그를 자동으로 삭제하여"
+        },
+        {
+          "option": "취약점 스캔 및 피싱을 자동화하여",
+          "is_answer": true
+        },
+        {
+          "option": "소프트웨어 업데이트를 방지하여"
+        }
+      ]
+    },
+    {
+      "question": "공급망 공격의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "신뢰할 수 있는 타사 소프트웨어를 손상시키려면",
+          "is_answer": true
+        },
+        {
+          "option": "서버를 직접 충돌시키려면"
+        },
+        {
+          "option": "네트워크 대역폭을 늘리려면"
+        },
+        {
+          "option": "물리적 하드웨어를 훔치려면"
+        }
+      ]
+    },
+    {
+      "question": "제로데이 취약점과 관련하여 '패치'란 무엇입니까?",
+      "options": [
+        {
+          "option": "소프트웨어에 새로운 기능이 추가되었습니다"
+        },
+        {
+          "option": "하드웨어 업그레이드"
+        },
+        {
+          "option": "취약점을 해결하기 위해 공급업체에서 출시한 수정 사항",
+          "is_answer": true
+        },
+        {
+          "option": "악성코드의 일종"
+        }
+      ]
+    },
+    {
+      "question": "딥페이크 피싱 콘텐츠를 생성하는 데 자주 사용되는 AI 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "생성적 적대 신경망(GAN)",
+          "is_answer": true
+        },
+        {
+          "option": "선형 회귀"
+        },
+        {
+          "option": "의사결정 트리"
+        },
+        {
+          "option": "K-평균 클러스터링"
+        }
+      ]
+    },
+    {
+      "question": "암시장에서 제로데이 익스플로잇이 높은 평가를 받는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "합법적으로 거래가 가능하기 때문에"
+        },
+        {
+          "option": "무료로 사용할 수 있기 때문에"
+        },
+        {
+          "option": "만들기가 쉽기 때문에"
+        },
+        {
+          "option": "왜냐하면 그들에 대한 기존 방어 수단이 없기 때문입니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "익스플로잇 브로커의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "바이러스 백신 소프트웨어를 제공하려면"
+        },
+        {
+          "option": "클라우드 데이터베이스를 관리하려면"
+        },
+        {
+          "option": "연구자와 구매자 사이의 중개자 역할을 수행합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "보안 소프트웨어를 설계하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AI 기반 사이버 공격과 관련된 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "느린 공격 실행"
+        },
+        {
+          "option": "피싱 정확도 감소"
+        },
+        {
+          "option": "보안 조치에 대한 신속한 적응",
+          "is_answer": true
+        },
+        {
+          "option": "낮은 침해 성공률"
+        }
+      ]
+    },
+    {
+      "question": "'취약점 공개'란 무엇입니까?",
+      "options": [
+        {
+          "option": "백도어 설치"
+        },
+        {
+          "option": "다크 웹에서 데이터 판매"
+        },
+        {
+          "option": "공급업체에 보안 결함 보고",
+          "is_answer": true
+        },
+        {
+          "option": "공개적으로 사용자 비밀번호 유출"
+        }
+      ]
+    },
+    {
+      "question": "조직은 공급망 공격을 어떻게 방어할 수 있나요?",
+      "options": [
+        {
+          "option": "소프트웨어 업데이트를 무시함으로써"
+        },
+        {
+          "option": "오픈소스 소프트웨어만을 사용하여"
+        },
+        {
+          "option": "타사 소프트웨어 및 공급업체 감사를 통해",
+          "is_answer": true
+        },
+        {
+          "option": "모든 방화벽을 비활성화하여"
+        }
+      ]
+    },
+    {
+      "question": "사이버 전쟁에서 AI의 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "전력 소비 증가"
+        },
+        {
+          "option": "공격 시 자율적인 의사결정",
+          "is_answer": true
+        },
+        {
+          "option": "레거시 시스템과의 비호환성"
+        },
+        {
+          "option": "데이터 처리 속도 저하"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 공급망 공격의 일반적인 표적은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자의 로컬 프린터"
+        },
+        {
+          "option": "컴퓨터 모니터"
+        },
+        {
+          "option": "소프트웨어 업데이트 서버",
+          "is_answer": true
+        },
+        {
+          "option": "키보드 펌웨어"
+        }
+      ]
+    },
+    {
+      "question": "'AI 중독'이란?",
+      "options": [
+        {
+          "option": "CPU 속도를 높이는 방법"
+        },
+        {
+          "option": "훈련 데이터를 조작하여 AI 모델 손상",
+          "is_answer": true
+        },
+        {
+          "option": "컴퓨터 바이러스의 일종"
+        },
+        {
+          "option": "AI를 사용하여 물 공급원을 오염시키다"
+        }
+      ]
+    },
+    {
+      "question": "해커들이 제로데이 취약점을 선호하는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "정부에서 지원해주기 때문에"
+        },
+        {
+          "option": "찾기가 쉽기 때문에"
+        },
+        {
+          "option": "전통적인 보안 조치를 우회하기 때문에",
+          "is_answer": true
+        },
+        {
+          "option": "기술이 필요하지 않기 때문에"
+        }
+      ]
+    },
+    {
+      "question": "AI 기반 위협 탐지 시스템의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "시스템에서 게임을 플레이하려면"
+        },
+        {
+          "option": "네트워크 트래픽의 이상 징후를 식별하려면",
+          "is_answer": true
+        },
+        {
+          "option": "모든 파일을 삭제하려면"
+        },
+        {
+          "option": "RAM 사용량을 늘리려면"
+        }
+      ]
+    },
+    {
+      "question": "'책임있는 공개'의 의미는 무엇입니까?",
+      "options": [
+        {
+          "option": "공개되기 전에 공급업체에 버그를 수정할 시간 제공",
+          "is_answer": true
+        },
+        {
+          "option": "익스플로잇 즉시 게시"
+        },
+        {
+          "option": "최고 입찰자에게 버그 판매"
+        },
+        {
+          "option": "보안 결함 무시"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 일반적인 AI 기반 사이버 공격 벡터는 무엇입니까?",
+      "options": [
+        {
+          "option": "수동 비밀번호 추측"
+        },
+        {
+          "option": "물리적 케이블 절단"
+        },
+        {
+          "option": "자동화된 소셜 엔지니어링",
+          "is_answer": true
+        },
+        {
+          "option": "하드웨어 구성요소 교환"
+        }
+      ]
+    },
+    {
+      "question": "동일한 해시 출력을 생성하는 두 개의 서로 다른 입력을 찾는 것과 관련된 암호화 공격은 무엇입니까?",
+      "options": [
+        {
+          "option": "레인보우 테이블 공격"
+        },
+        {
+          "option": "충돌 공격",
+          "is_answer": true
+        },
+        {
+          "option": "무차별 공격"
+        },
+        {
+          "option": "사전 공격"
+        }
+      ]
+    }
+  ]
+}

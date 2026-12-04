@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "다음 중 Java의 기본 데이터 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "배열"
+        },
+        {
+          "option": "문자열"
+        },
+        {
+          "option": "개체"
+        },
+        {
+          "option": "정수",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "참조 유형 변수가 다른 변수에 할당되면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "새로운 객체가 생성됩니다"
+        },
+        {
+          "option": "원래 변수가 삭제됩니다."
+        },
+        {
+          "option": "두 변수 모두 동일한 메모리 위치를 가리킵니다.",
+          "is_answer": true
+        },
+        {
+          "option": "값이 새 메모리 위치에 복사됩니다."
+        }
+      ]
+    },
+    {
+      "question": "'강력한 형식'으로 간주되는 프로그래밍 언어는 무엇입니까?",
+      "options": [
+        {
+          "option": "자바스크립트"
+        },
+        {
+          "option": "파이썬"
+        },
+        {
+          "option": "PHP"
+        },
+        {
+          "option": "자바",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "동적 유형 언어의 주요 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "변수 유형은 명시적으로 선언되어야 합니다."
+        },
+        {
+          "option": "변수는 유형을 변경할 수 없습니다."
+        },
+        {
+          "option": "변수 유형은 런타임에 확인됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "메모리는 컴파일 타임에 할당됩니다."
+        }
+      ]
+    },
+    {
+      "question": "메소드 내부에 선언된 변수의 범위는 무엇입니까?",
+      "options": [
+        {
+          "option": "글로벌 범위"
+        },
+        {
+          "option": "클래스 범위"
+        },
+        {
+          "option": "정적 범위"
+        },
+        {
+          "option": "로컬 범위",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "정적 타이핑에서 변수 유형은 언제 확인됩니까?",
+      "options": [
+        {
+          "option": "런타임 시"
+        },
+        {
+          "option": "링크 타임에"
+        },
+        {
+          "option": "실행 중"
+        },
+        {
+          "option": "컴파일 타임에",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 참조 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "부울"
+        },
+        {
+          "option": "정수"
+        },
+        {
+          "option": "수업",
+          "is_answer": true
+        },
+        {
+          "option": "더블"
+        }
+      ]
+    },
+    {
+      "question": "메소드 실행이 완료되면 지역 변수는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "기억 속에 남아있어요"
+        },
+        {
+          "option": "힙으로 이동됩니다"
+        },
+        {
+          "option": "파괴된다",
+          "is_answer": true
+        },
+        {
+          "option": "글로벌해진다"
+        }
+      ]
+    },
+    {
+      "question": "클래스의 모든 인스턴스에서 공유되는 변수 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "정적 변수",
+          "is_answer": true
+        },
+        {
+          "option": "지역변수"
+        },
+        {
+          "option": "인스턴스 변수"
+        },
+        {
+          "option": "매개변수 변수"
+        }
+      ]
+    },
+    {
+      "question": "기본 유형과 참조 유형의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "기본이 참조보다 큽니다."
+        },
+        {
+          "option": "참조는 항상 더 빠릅니다."
+        },
+        {
+          "option": "원시 매장 가치, 참조 매장 주소",
+          "is_answer": true
+        },
+        {
+          "option": "기본 저장소 주소, 참조 저장소 값"
+        }
+      ]
+    },
+    {
+      "question": "'약한 유형'이란 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "변수를 재할당할 수 없습니다."
+        },
+        {
+          "option": "유형은 엄격하게 적용됩니다."
+        },
+        {
+          "option": "메모리는 수동으로 관리됩니다."
+        },
+        {
+          "option": "암시적 유형 변환이 허용됩니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "여러 언어에서 상수 변수를 정의하는 데 사용되는 키워드는 무엇입니까?",
+      "options": [
+        {
+          "option": "대중"
+        },
+        {
+          "option": "무효"
+        },
+        {
+          "option": "정적"
+        },
+        {
+          "option": "최종",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "클래스 수준 변수의 범위는 무엇입니까?",
+      "options": [
+        {
+          "option": "프로그램에 대한 전역"
+        },
+        {
+          "option": "내부 메서드만"
+        },
+        {
+          "option": "전체 수업",
+          "is_answer": true
+        },
+        {
+          "option": "블록 내부에만 해당"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 동적 언어는 무엇입니까?",
+      "options": [
+        {
+          "option": "자바"
+        },
+        {
+          "option": "녹"
+        },
+        {
+          "option": "C++"
+        },
+        {
+          "option": "파이썬",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "초기화되지 않은 객체 참조의 기본값은 무엇입니까?",
+      "options": [
+        {
+          "option": "null",
+          "is_answer": true
+        },
+        {
+          "option": "0"
+        },
+        {
+          "option": "거짓"
+        },
+        {
+          "option": "정의되지 않음"
+        }
+      ]
+    },
+    {
+      "question": "프로그램의 어느 곳에서나 변수에 액세스할 수 있는 범위 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "메소드 범위"
+        },
+        {
+          "option": "글로벌 범위",
+          "is_answer": true
+        },
+        {
+          "option": "블록 범위"
+        },
+        {
+          "option": "로컬 범위"
+        }
+      ]
+    },
+    {
+      "question": "'블록 범위' 변수란 무엇입니까?",
+      "options": [
+        {
+          "option": "수업 내내 이용 가능"
+        },
+        {
+          "option": "main 메소드에서만 접근 가능"
+        },
+        {
+          "option": "전 세계적으로 접근 가능"
+        },
+        {
+          "option": "중괄호 {} 내에서만 액세스 가능",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "강력한 형식의 언어에서 문자열을 정수 변수에 할당하려고 하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "암시적 변환"
+        },
+        {
+          "option": "런타임 경고"
+        },
+        {
+          "option": "컴파일 오류",
+          "is_answer": true
+        },
+        {
+          "option": "값이 null이 됨"
+        }
+      ]
+    },
+    {
+      "question": "메소드 내부에 정의된 기본 변수를 저장하는 메모리 영역은 무엇입니까?",
+      "options": [
+        {
+          "option": "등록"
+        },
+        {
+          "option": "정적 풀"
+        },
+        {
+          "option": "힙"
+        },
+        {
+          "option": "스택",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "정적 타이핑의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "조기 오류 감지",
+          "is_answer": true
+        },
+        {
+          "option": "더 빠른 실행"
+        },
+        {
+          "option": "메모리 사용량 감소"
+        },
+        {
+          "option": "더 간단한 구문"
+        }
+      ]
+    },
+    {
+      "question": "조건에 관계없이 적어도 한 번은 실행되도록 보장되는 루프는 무엇입니까?",
+      "options": [
+        {
+          "option": "do-while 루프",
+          "is_answer": true
+        },
+        {
+          "option": "while 루프"
+        },
+        {
+          "option": "무한 루프"
+        },
+        {
+          "option": "for 루프"
+        }
+      ]
+    },
+    {
+      "question": "루프에서 'break' 문의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "루프를 즉시 종료하려면",
+          "is_answer": true
+        },
+        {
+          "option": "루프 실행을 일시 중지하려면"
+        },
+        {
+          "option": "루프를 다시 시작하려면"
+        },
+        {
+          "option": "현재 반복을 건너뛰려면"
+        }
+      ]
+    },
+    {
+      "question": "현재 반복에서 나머지 코드를 건너뛰고 다음으로 이동하는 데 사용되는 문은 무엇입니까?",
+      "options": [
+        {
+          "option": "부서지다"
+        },
+        {
+          "option": "출구"
+        },
+        {
+          "option": "반환"
+        },
+        {
+          "option": "계속하다",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "while 루프의 조건이 항상 참이면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "컴파일 오류"
+        },
+        {
+          "option": "메모리 누수"
+        },
+        {
+          "option": "무한 루프",
+          "is_answer": true
+        },
+        {
+          "option": "구문 오류"
+        }
+      ]
+    },
+    {
+      "question": "for 루프에서 처음에 한 번만 실행되는 부분은 무엇입니까?",
+      "options": [
+        {
+          "option": "증가/감소"
+        },
+        {
+          "option": "초기화",
+          "is_answer": true
+        },
+        {
+          "option": "상태"
+        },
+        {
+          "option": "루프 바디"
+        }
+      ]
+    },
+    {
+      "question": "중첩 루프란 무엇입니까?",
+      "options": [
+        {
+          "option": "끝나지 않는 루프"
+        },
+        {
+          "option": "재귀를 사용하는 루프"
+        },
+        {
+          "option": "다른 루프 내부의 루프",
+          "is_answer": true
+        },
+        {
+          "option": "여러 조건이 있는 루프"
+        }
+      ]
+    },
+    {
+      "question": "반복 횟수를 미리 알고 있는 경우 가장 적합한 루프 구조는 무엇입니까?",
+      "options": [
+        {
+          "option": "무한 루프"
+        },
+        {
+          "option": "do-while 루프"
+        },
+        {
+          "option": "while 루프"
+        },
+        {
+          "option": "for 루프",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "for 루프에서 빈 루프 본문의 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "구문 오류"
+        },
+        {
+          "option": "루프가 즉시 종료됩니다."
+        },
+        {
+          "option": "아무런 작업도 수행하지 않고 루프가 실행됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "프로그램이 충돌합니다"
+        }
+      ]
+    },
+    {
+      "question": "루프를 조기에 종료하는 데 사용되는 키워드는 무엇입니까?",
+      "options": [
+        {
+          "option": "출구"
+        },
+        {
+          "option": "계속하다"
+        },
+        {
+          "option": "휴식",
+          "is_answer": true
+        },
+        {
+          "option": "중지"
+        }
+      ]
+    },
+    {
+      "question": "중첩 루프에서 어떤 루프가 반복을 더 빨리 완료합니까?",
+      "options": [
+        {
+          "option": "내부 루프",
+          "is_answer": true
+        },
+        {
+          "option": "외부 루프"
+        },
+        {
+          "option": "둘 다 같은 속도로"
+        },
+        {
+          "option": "상태에 따라 다름"
+        }
+      ]
+    },
+    {
+      "question": "루프가 무한 루프로 간주되는 조건은 무엇입니까?",
+      "options": [
+        {
+          "option": "루프는 break 문을 사용합니다."
+        },
+        {
+          "option": "루프 조건은 결코 거짓이 되지 않습니다",
+          "is_answer": true
+        },
+        {
+          "option": "루프는 한 번만 실행됩니다."
+        },
+        {
+          "option": "루프에는 몸체가 없습니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 진입 제어 루프는 무엇입니까?",
+      "options": [
+        {
+          "option": "while 루프",
+          "is_answer": true
+        },
+        {
+          "option": "중첩 루프"
+        },
+        {
+          "option": "무한 루프"
+        },
+        {
+          "option": "do-while 루프"
+        }
+      ]
+    },
+    {
+      "question": "루프에서 'continue' 문의 효과는 무엇입니까?",
+      "options": [
+        {
+          "option": "현재 반복을 건너뛰고 다음 반복으로 이동합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "전체 루프를 종료합니다."
+        },
+        {
+          "option": "루프 실행을 일시 중지합니다."
+        },
+        {
+          "option": "루프를 처음부터 다시 시작합니다."
+        }
+      ]
+    },
+    {
+      "question": "테스트 후 루프라고도 알려진 루프는 무엇입니까?",
+      "options": [
+        {
+          "option": "for 루프"
+        },
+        {
+          "option": "중첩 루프"
+        },
+        {
+          "option": "do-while 루프",
+          "is_answer": true
+        },
+        {
+          "option": "while 루프"
+        }
+      ]
+    },
+    {
+      "question": "while 루프에서 루프 조건이 처음에 false이면 어떻게 됩니까?",
+      "options": [
+        {
+          "option": "루프는 한 번 실행됩니다."
+        },
+        {
+          "option": "구문 오류"
+        },
+        {
+          "option": "루프 본문은 실행되지 않습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "무한 루프"
+        }
+      ]
+    },
+    {
+      "question": "for 루프의 어느 부분이 루프 제어 변수를 업데이트하는 데 사용됩니까?",
+      "options": [
+        {
+          "option": "초기화"
+        },
+        {
+          "option": "상태"
+        },
+        {
+          "option": "루프 바디"
+        },
+        {
+          "option": "증가/감소",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "for 루프 안에 또 다른 for 루프가 포함될 수 있나요?",
+      "options": [
+        {
+          "option": "아니요, 허용되지 않습니다."
+        },
+        {
+          "option": "예, 이것을 중첩 루프라고 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "조건이 다른 경우에만"
+        },
+        {
+          "option": "특정 프로그래밍 언어에서만"
+        }
+      ]
+    },
+    {
+      "question": "while 루프와 do-while 루프의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "상태 확인 순서",
+          "is_answer": true
+        },
+        {
+          "option": "루프의 구문"
+        },
+        {
+          "option": "반복 횟수"
+        },
+        {
+          "option": "메모리 사용량"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 C/C++에서 무한 루프를 만드는 유효한 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "동안(거짓)"
+        },
+        {
+          "option": "for(;;)",
+          "is_answer": true
+        },
+        {
+          "option": "for(int i=0; i<10; i++)"
+        },
+        {
+          "option": "하는 동안(0)"
+        }
+      ]
+    },
+    {
+      "question": "루프에서 조건의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "루프 본문을 정의하려면"
+        },
+        {
+          "option": "루프 변수를 초기화하려면"
+        },
+        {
+          "option": "루프 카운터를 증가시키려면"
+        },
+        {
+          "option": "루프를 계속할지 아니면 종료할지 결정하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "논리 연산자에서 단락 평가의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "모든 조건을 동시에 실행하려면"
+        },
+        {
+          "option": "오류 발생 시 프로그램이 강제로 중단되도록 하려면"
+        },
+        {
+          "option": "불필요한 평가를 생략하여 성능을 향상시키기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "메모리 사용량을 늘리려면"
+        }
+      ]
+    },
+    {
+      "question": "삼항 연산자로 알려진 연산자는 무엇입니까?",
+      "options": [
+        {
+          "option": "||"
+        },
+        {
+          "option": "&&"
+        },
+        {
+          "option": "?:",
+          "is_answer": true
+        },
+        {
+          "option": "if-else"
+        }
+      ]
+    },
+    {
+      "question": "대부분의 프로그래밍 언어에서 (true || false && false)의 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "정의되지 않음"
+        },
+        {
+          "option": "거짓"
+        },
+        {
+          "option": "null"
+        },
+        {
+          "option": "사실",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "여러 상수 값에 대해 단일 변수를 확인하는 데 가장 적합한 제어 구조는 무엇입니까?",
+      "options": [
+        {
+          "option": "중첩 루프"
+        },
+        {
+          "option": "스위치 케이스",
+          "is_answer": true
+        },
+        {
+          "option": "삼항 연산자"
+        },
+        {
+          "option": "if-else"
+        }
+      ]
+    },
+    {
+      "question": "if-else if-else 체인에서는 몇 개의 블록이 실행됩니까?",
+      "options": [
+        {
+          "option": "모든 실제 블록"
+        },
+        {
+          "option": "정확히 하나",
+          "is_answer": true
+        },
+        {
+          "option": "블록이 하나도 없어"
+        },
+        {
+          "option": "첫 번째 블록만"
+        }
+      ]
+    },
+    {
+      "question": "삼항 연산자의 구문은 무엇입니까?",
+      "options": [
+        {
+          "option": "expr1? 조건 : expr2"
+        },
+        {
+          "option": "상태? expr1 : expr2",
+          "is_answer": true
+        },
+        {
+          "option": "if 조건이면 expr1 else expr2"
+        },
+        {
+          "option": "조건: expr1 ? expr2"
+        }
+      ]
+    },
+    {
+      "question": "C/C++에서 'if' 문의 조건이 0이면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "프로그램이 충돌합니다"
+        },
+        {
+          "option": "if 블록 내부의 코드가 실행됩니다."
+        },
+        {
+          "option": "컴파일러에서 구문 오류가 발생합니다."
+        },
+        {
+          "option": "if 블록 내부의 코드를 건너뜁니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "왼쪽이 참인 경우 오른쪽 피연산자를 건너뛰기 위해 단락을 사용하는 논리 연산자는 무엇입니까?",
+      "options": [
+        {
+          "option": "&&"
+        },
+        {
+          "option": "!"
+        },
+        {
+          "option": "||",
+          "is_answer": true
+        },
+        {
+          "option": "^"
+        }
+      ]
+    },
+    {
+      "question": "스위치 문은 모든 프로그래밍 언어의 문자열을 비교할 수 있습니까?",
+      "options": [
+        {
+          "option": "파이썬에서만"
+        },
+        {
+          "option": "아니요, 언어에 따라 다릅니다.",
+          "is_answer": true
+        },
+        {
+          "option": "응, 항상"
+        },
+        {
+          "option": "자바에서만"
+        }
+      ]
+    },
+    {
+      "question": "switch 문에서 '기본' 사례의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "스위치를 종료하려면"
+        },
+        {
+          "option": "시작점을 정의하려면"
+        },
+        {
+          "option": "오류를 처리하려면"
+        },
+        {
+          "option": "다른 케이스와 일치하지 않는 케이스를 처리하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 if-else 조건을 작성하는 유효한 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "if {x > 0} ... 그렇지 않으면 ..."
+        },
+        {
+          "option": "x > 0이면 { ... }"
+        },
+        {
+          "option": "if (x > 0) [ ... ]"
+        },
+        {
+          "option": "if (x > 0) { ... } else { ... }",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "단락으로 인한 (false && true) 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "사실"
+        },
+        {
+          "option": "오류"
+        },
+        {
+          "option": "null"
+        },
+        {
+          "option": "거짓",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "삼항 연산자에서 조건이 거짓이면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "두 번째 표현식이 평가됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "아무 일도 일어나지 않는다"
+        },
+        {
+          "option": "프로그램이 중지됩니다."
+        },
+        {
+          "option": "첫 번째 표현식이 평가됩니다."
+        }
+      ]
+    },
+    {
+      "question": "'else' 블록 없이 'if' 문이 존재할 수 있나요?",
+      "options": [
+        {
+          "option": "예",
+          "is_answer": true
+        },
+        {
+          "option": "특정 언어로만"
+        },
+        {
+          "option": "루프 안에 있는 경우에만"
+        },
+        {
+          "option": "아니요"
+        }
+      ]
+    },
+    {
+      "question": "여러 if-else 문에 비해 switch 문을 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "항상 더 안전합니다"
+        },
+        {
+          "option": "많은 이산 값에 대한 가독성 향상",
+          "is_answer": true
+        },
+        {
+          "option": "메모리 사용량 감소"
+        },
+        {
+          "option": "모든 경우에 더 빠른 실행 속도"
+        }
+      ]
+    },
+    {
+      "question": "불평등을 확인하는 데 어떤 연산자가 사용됩니까?",
+      "options": [
+        {
+          "option": "!=",
+          "is_answer": true
+        },
+        {
+          "option": "<>"
+        },
+        {
+          "option": "=="
+        },
+        {
+          "option": "==="
+        }
+      ]
+    },
+    {
+      "question": "두 피연산자가 모두 참인 경우 '&&' 연산자는 무엇을 반환합니까?",
+      "options": [
+        {
+          "option": "사실",
+          "is_answer": true
+        },
+        {
+          "option": "거짓"
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "0"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 논리적 NOT 연산자는 무엇입니까?",
+      "options": [
+        {
+          "option": "&&"
+        },
+        {
+          "option": "||"
+        },
+        {
+          "option": "~"
+        },
+        {
+          "option": "!",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "부울 컨텍스트에서 (true && false)의 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "null"
+        },
+        {
+          "option": "정의되지 않음"
+        },
+        {
+          "option": "사실"
+        },
+        {
+          "option": "거짓",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "프로그램이 일련의 명령문을 통해 결과를 달성해야 하는 '방법'을 설명하는 데 초점을 맞춘 프로그래밍 패러다임은 무엇입니까?",
+      "options": [
+        {
+          "option": "논리"
+        },
+        {
+          "option": "필수",
+          "is_answer": true
+        },
+        {
+          "option": "기능성"
+        },
+        {
+          "option": "선언적"
+        }
+      ]
+    },
+    {
+      "question": "제어 흐름을 명시적으로 나열하지 않고 프로그램이 수행해야 하는 '무엇'이라는 개념을 기반으로 하는 패러다임은 무엇입니까?",
+      "options": [
+        {
+          "option": "필수"
+        },
+        {
+          "option": "절차적"
+        },
+        {
+          "option": "객체지향"
+        },
+        {
+          "option": "선언적",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "어떤 패러다임이 코드를 프로시저나 서브루틴이라는 재사용 가능한 블록으로 구성합니까?",
+      "options": [
+        {
+          "option": "선언적"
+        },
+        {
+          "option": "기능성"
+        },
+        {
+          "option": "절차적",
+          "is_answer": true
+        },
+        {
+          "option": "논리"
+        }
+      ]
+    },
+    {
+      "question": "객체 지향 프로그래밍(OOP)은 주로 다음 중 어떤 개념을 기반으로 합니까?",
+      "options": [
+        {
+          "option": "순수 기능"
+        },
+        {
+          "option": "순차적 진술"
+        },
+        {
+          "option": "클래스와 객체",
+          "is_answer": true
+        },
+        {
+          "option": "논리적 사실"
+        }
+      ]
+    },
+    {
+      "question": "함수형 프로그래밍은 계산을 무엇에 대한 평가로 취급합니까?",
+      "options": [
+        {
+          "option": "수학 함수",
+          "is_answer": true
+        },
+        {
+          "option": "변경 가능한 상태 변경"
+        },
+        {
+          "option": "논리적 쿼리"
+        },
+        {
+          "option": "절차적 호출"
+        }
+      ]
+    },
+    {
+      "question": "문제 영역에 대한 사실과 규칙을 표현하기 위해 형식 논리를 사용하는 패러다임은 무엇입니까?",
+      "options": [
+        {
+          "option": "객체 지향 프로그래밍"
+        },
+        {
+          "option": "논리 프로그래밍",
+          "is_answer": true
+        },
+        {
+          "option": "절차적 프로그래밍"
+        },
+        {
+          "option": "명령형 프로그래밍"
+        }
+      ]
+    },
+    {
+      "question": "OOP에서 내부 구현 세부 사항을 외부 세계로부터 숨기는 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "다형성"
+        },
+        {
+          "option": "상속"
+        },
+        {
+          "option": "캡슐화",
+          "is_answer": true
+        },
+        {
+          "option": "추상화"
+        }
+      ]
+    },
+    {
+      "question": "상태 및 변경 가능한 데이터 변경을 방지하는 패러다임은 무엇입니까?",
+      "options": [
+        {
+          "option": "필수"
+        },
+        {
+          "option": "절차적"
+        },
+        {
+          "option": "기능성",
+          "is_answer": true
+        },
+        {
+          "option": "객체지향"
+        }
+      ]
+    },
+    {
+      "question": "절차적 패러다임의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "수학적 표현 평가"
+        },
+        {
+          "option": "동작으로 객체 정의"
+        },
+        {
+          "option": "논리적 제약 조건 선언"
+        },
+        {
+          "option": "프로그램을 모듈식 프로시저로 나누기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "클래스가 OOP의 다른 클래스에서 속성을 파생할 수 있도록 하는 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "상속",
+          "is_answer": true
+        },
+        {
+          "option": "추상화"
+        },
+        {
+          "option": "캡슐화"
+        },
+        {
+          "option": "다형성"
+        }
+      ]
+    },
+    {
+      "question": "논리 프로그래밍은 어떤 프로그래밍 언어와 가장 일반적으로 연관되어 있습니까?",
+      "options": [
+        {
+          "option": "자바"
+        },
+        {
+          "option": "프롤로그",
+          "is_answer": true
+        },
+        {
+          "option": "C"
+        },
+        {
+          "option": "파이썬"
+        }
+      ]
+    },
+    {
+      "question": "객체를 상위 클래스의 인스턴스로 처리할 수 있는 패러다임은 무엇입니까?",
+      "options": [
+        {
+          "option": "상속"
+        },
+        {
+          "option": "캡슐화"
+        },
+        {
+          "option": "추상화"
+        },
+        {
+          "option": "다형성",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "함수형 프로그래밍에서 '일급 함수'란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "함수는 어셈블리로 작성되어야 합니다."
+        },
+        {
+          "option": "함수는 수학적 계산에만 사용됩니다."
+        },
+        {
+          "option": "함수를 인수로 전달할 수 있음",
+          "is_answer": true
+        },
+        {
+          "option": "함수는 값을 반환할 수 없습니다."
+        }
+      ]
+    },
+    {
+      "question": "부작용이 없는 기능을 사용하는 것이 특징인 패러다임은 무엇입니까?",
+      "options": [
+        {
+          "option": "절차적"
+        },
+        {
+          "option": "논리"
+        },
+        {
+          "option": "기능성",
+          "is_answer": true
+        },
+        {
+          "option": "필수"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 명령형 프로그래밍의 핵심 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "변경 가능한 데이터 방지"
+        },
+        {
+          "option": "할당을 통해 프로그램 상태 변경",
+          "is_answer": true
+        },
+        {
+          "option": "논리적 관계에 집중"
+        },
+        {
+          "option": "선언적 규칙 사용"
+        }
+      ]
+    },
+    {
+      "question": "선언적 패러다임을 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "명시적 제어 흐름 관리"
+        },
+        {
+          "option": "더 높은 수준의 추상화",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 레지스터에 대한 직접 제어"
+        },
+        {
+          "option": "수동 메모리 관리"
+        }
+      ]
+    },
+    {
+      "question": "데이터베이스 쿼리와 전문가 시스템에 가장 적합한 패러다임은 무엇입니까?",
+      "options": [
+        {
+          "option": "객체 지향 프로그래밍"
+        },
+        {
+          "option": "명령형 프로그래밍"
+        },
+        {
+          "option": "절차적 프로그래밍"
+        },
+        {
+          "option": "논리 프로그래밍",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "OOP에서 서로 다른 클래스가 동일한 메서드 호출에 응답하는 능력을 나타내는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "캡슐화"
+        },
+        {
+          "option": "추상화"
+        },
+        {
+          "option": "상속"
+        },
+        {
+          "option": "다형성",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'시스템 상태를 정의하는 프로그래밍'으로 자주 설명되는 패러다임은 무엇입니까?",
+      "options": [
+        {
+          "option": "절차적"
+        },
+        {
+          "option": "필수"
+        },
+        {
+          "option": "객체지향"
+        },
+        {
+          "option": "선언적",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 절차적 프로그래밍의 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "하향식 디자인",
+          "is_answer": true
+        },
+        {
+          "option": "논리적 추론"
+        },
+        {
+          "option": "데이터 중심 설계"
+        },
+        {
+          "option": "불변 상태"
+        }
+      ]
+    },
+    {
+      "question": "매개변수와 인수의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "그것들은 동일한 용어입니다"
+        },
+        {
+          "option": "매개변수는 함수 정의의 변수이고 인수는 함수에 전달된 값입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "매개변수는 C++에서 사용되며, Python에서는 인수가 사용됩니다."
+        },
+        {
+          "option": "매개변수는 값이고, 인수는 변수입니다."
+        }
+      ]
+    },
+    {
+      "question": "'값에 의한 전달'에서 원래 변수는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "원래 변수가 업데이트됩니다."
+        },
+        {
+          "option": "원래 변수는 변경되지 않고 그대로 유지됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "원래 변수가 힙으로 이동됩니다."
+        },
+        {
+          "option": "원래 변수가 삭제됩니다."
+        }
+      ]
+    },
+    {
+      "question": "함수가 전달된 원래 변수를 수정하도록 허용하는 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "참조로 전달",
+          "is_answer": true
+        },
+        {
+          "option": "상수로 전달"
+        },
+        {
+          "option": "값으로 전달"
+        },
+        {
+          "option": "왕복으로 통과"
+        }
+      ]
+    },
+    {
+      "question": "함수 오버로딩이란 무엇입니까?",
+      "options": [
+        {
+          "option": "이름은 같지만 매개변수가 다른 여러 함수",
+          "is_answer": true
+        },
+        {
+          "option": "여러 값을 반환하는 함수"
+        },
+        {
+          "option": "이름은 다르지만 매개변수는 동일한 여러 함수"
+        },
+        {
+          "option": "자신을 호출하는 함수"
+        }
+      ]
+    },
+    {
+      "question": "함수에서 return 문의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "콘솔에 출력을 인쇄하려면"
+        },
+        {
+          "option": "새 변수를 정의하려면"
+        },
+        {
+          "option": "호출자에게 값을 다시 보내려면",
+          "is_answer": true
+        },
+        {
+          "option": "프로그램을 종료하려면"
+        }
+      ]
+    },
+    {
+      "question": "C++에서 참조에 의한 전달은 일반적으로 어떻게 구현됩니까?",
+      "options": [
+        {
+          "option": "화살표(->) 연산자 사용"
+        },
+        {
+          "option": "점(.) 연산자 사용"
+        },
+        {
+          "option": "앰퍼샌드(&) 연산자 사용",
+          "is_answer": true
+        },
+        {
+          "option": "별표(*) 연산자 사용"
+        }
+      ]
+    },
+    {
+      "question": "함수에 return 문이 없으면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "기본적으로 0을 반환합니다."
+        },
+        {
+          "option": "정의된 마지막 변수를 반환합니다."
+        },
+        {
+          "option": "아무것도 반환하지 않거나 무효입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "오류가 발생합니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 함수 오버로딩을 사용하는 타당한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리 사용량을 늘리려면"
+        },
+        {
+          "option": "다양한 데이터 유형에 대해 유사한 작업을 수행하려면",
+          "is_answer": true
+        },
+        {
+          "option": "코드를 읽기 어렵게 만들려면"
+        },
+        {
+          "option": "루프 사용을 방지하려면"
+        }
+      ]
+    },
+    {
+      "question": "함수가 둘 이상의 값을 반환할 수 있나요?",
+      "options": [
+        {
+          "option": "아니요, 불가능합니다"
+        },
+        {
+          "option": "파이썬에서만"
+        },
+        {
+          "option": "재귀함수인 경우에만"
+        },
+        {
+          "option": "예, 구조, 튜플 또는 배열을 사용하여",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "함수 내 매개변수의 범위는 무엇입니까?",
+      "options": [
+        {
+          "option": "다른 모든 기능에서 액세스 가능"
+        },
+        {
+          "option": "main 함수로만 접근 가능"
+        },
+        {
+          "option": "함수에 로컬",
+          "is_answer": true
+        },
+        {
+          "option": "전체 프로그램에 대한 글로벌"
+        }
+      ]
+    },
+    {
+      "question": "참조에 의한 전달의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터 수정을 방지합니다."
+        },
+        {
+          "option": "큰 객체 복사를 방지하여 효율성 향상",
+          "is_answer": true
+        },
+        {
+          "option": "작은 정수의 경우 더 빠릅니다."
+        },
+        {
+          "option": "디버그하기가 더 쉽습니다."
+        }
+      ]
+    },
+    {
+      "question": "함수 오버로딩에서 두 함수가 동일한 이름과 매개변수를 가질 수 있지만 반환 유형은 다를 수 있습니까?",
+      "options": [
+        {
+          "option": "정적일 경우에만"
+        },
+        {
+          "option": "아니요, 반환 유형은 함수 서명의 일부가 아닙니다.",
+          "is_answer": true
+        },
+        {
+          "option": "서로 다른 클래스에 속해 있는 경우에만"
+        },
+        {
+          "option": "예, 허용됩니다"
+        }
+      ]
+    },
+    {
+      "question": "호출 중에 함수에 전달된 실제 값을 설명하는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "상수"
+        },
+        {
+          "option": "변수"
+        },
+        {
+          "option": "매개변수"
+        },
+        {
+          "option": "인수",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "함수의 기본 매개변수란 무엇입니까?",
+      "options": [
+        {
+          "option": "필수 매개변수"
+        },
+        {
+          "option": "변경할 수 없는 매개변수"
+        },
+        {
+          "option": "아무것도 제공되지 않은 경우 값을 취하는 매개변수",
+          "is_answer": true
+        },
+        {
+          "option": "항상 0인 매개변수"
+        }
+      ]
+    },
+    {
+      "question": "값 전달을 사용하여 함수를 호출하면 메모리는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "데이터의 복사본이 메모리에 생성됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "기억이 지워진다"
+        },
+        {
+          "option": "변수가 CPU 레지스터로 이동됩니다."
+        },
+        {
+          "option": "원래 메모리 주소가 사용됩니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 함수 오버로딩에 대한 설명으로 옳은 것은 무엇인가요?",
+      "options": [
+        {
+          "option": "컴파일 타임 다형성의 특징입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "동일한 수의 매개변수가 필요합니다."
+        },
+        {
+          "option": "C++에서는 지원되지 않습니다."
+        },
+        {
+          "option": "런타임 다형성의 특징입니다"
+        }
+      ]
+    },
+    {
+      "question": "값을 반환하지 않는 함수의 반환 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "정수"
+        },
+        {
+          "option": "무효",
+          "is_answer": true
+        },
+        {
+          "option": "null"
+        },
+        {
+          "option": "비어 있음"
+        }
+      ]
+    },
+    {
+      "question": "참조로 전달하는 것보다 값으로 전달하는 것을 선호하는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "함수가 호출자의 변수를 수정하도록 허용하려면"
+        },
+        {
+          "option": "메모리를 절약하려면"
+        },
+        {
+          "option": "대형 구조물의 성능을 향상하려면"
+        },
+        {
+          "option": "원본 데이터를 안전하게 보호하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "함수 서명의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "반환 값만 정의하려면"
+        },
+        {
+          "option": "전역 변수를 선언하려면"
+        },
+        {
+          "option": "메모리 주소를 지정하려면"
+        },
+        {
+          "option": "이름과 매개변수로 함수를 고유하게 식별하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "함수가 다른 함수를 호출할 수 있나요?",
+      "options": [
+        {
+          "option": "재귀적인 경우에만"
+        },
+        {
+          "option": "아니요, 기능은 독립적이어야 합니다."
+        },
+        {
+          "option": "예, 이것을 중첩 함수 호출이라고 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "같은 파일에 있는 경우에만"
+        }
+      ]
+    },
+    {
+      "question": "재귀 함수에서 기본 사례의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리 사용량을 최적화하려면"
+        },
+        {
+          "option": "스택 크기를 늘리려면"
+        },
+        {
+          "option": "재귀 호출을 처리하려면"
+        },
+        {
+          "option": "재귀를 종료하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "재귀 함수에 기본 사례가 없으면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "CPU 과열"
+        },
+        {
+          "option": "메모리 할당의 무한 루프"
+        },
+        {
+          "option": "스택 오버플로 오류",
+          "is_answer": true
+        },
+        {
+          "option": "컴파일 오류"
+        }
+      ]
+    },
+    {
+      "question": "재귀 함수 호출을 관리하는 데 사용되는 데이터 구조는 무엇입니까?",
+      "options": [
+        {
+          "option": "대기열"
+        },
+        {
+          "option": "스택",
+          "is_answer": true
+        },
+        {
+          "option": "힙"
+        },
+        {
+          "option": "연결리스트"
+        }
+      ]
+    },
+    {
+      "question": "재귀의 맥락에서 스택 프레임이란 무엇입니까?",
+      "options": [
+        {
+          "option": "다음 함수에 대한 포인터"
+        },
+        {
+          "option": "지역 변수와 반환 주소를 포함하는 메모리 블록",
+          "is_answer": true
+        },
+        {
+          "option": "CPU의 하드웨어 구성 요소"
+        },
+        {
+          "option": "전역 변수 저장소"
+        }
+      ]
+    },
+    {
+      "question": "TCO(테일 콜 최적화)란 무엇입니까?",
+      "options": [
+        {
+          "option": "재발을 방지하는 방법"
+        },
+        {
+          "option": "다음 호출에 현재 스택 프레임을 재사용하는 기술",
+          "is_answer": true
+        },
+        {
+          "option": "루프에 대한 컴파일러 최적화"
+        },
+        {
+          "option": "스택 크기를 늘리는 방법"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 재귀함수의 특징은 무엇인가?",
+      "options": [
+        {
+          "option": "전역 변수만 사용합니다."
+        },
+        {
+          "option": "반복 코드보다 빠르게 실행됩니다."
+        },
+        {
+          "option": "루프로 대체할 수 없습니다."
+        },
+        {
+          "option": "그것은 스스로를 부른다",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "스택 오버플로 오류의 원인은 무엇입니까?",
+      "options": [
+        {
+          "option": "코드의 잘못된 구문"
+        },
+        {
+          "option": "스택에 할당된 메모리 제한을 초과했습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "전역 변수가 너무 많습니다."
+        },
+        {
+          "option": "CPU 캐시 미스"
+        }
+      ]
+    },
+    {
+      "question": "재귀에서 '재귀 단계'란 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리 할당 프로세스"
+        },
+        {
+          "option": "최종 반환 값"
+        },
+        {
+          "option": "함수가 수정된 인수로 자신을 호출하는 부분",
+          "is_answer": true
+        },
+        {
+          "option": "기본 사례 정의"
+        }
+      ]
+    },
+    {
+      "question": "재귀가 반복보다 메모리 효율성이 떨어지는 것으로 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "더 많은 디스크 공간이 필요하기 때문에"
+        },
+        {
+          "option": "호출할 때마다 스택에 새 프레임이 추가되기 때문입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "더 많은 CPU 사이클을 사용하기 때문에"
+        },
+        {
+          "option": "최적화가 불가능하기 때문에"
+        }
+      ]
+    },
+    {
+      "question": "자신을 무한정 호출하는 함수의 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "프로그램 종료"
+        },
+        {
+          "option": "메모리 누수"
+        },
+        {
+          "option": "CPU 사이클의 무한 루프"
+        },
+        {
+          "option": "스택 오버플로",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Tail Call Optimization에 가장 적합한 재귀 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "간접 재귀"
+        },
+        {
+          "option": "트리 재귀"
+        },
+        {
+          "option": "꼬리 재귀",
+          "is_answer": true
+        },
+        {
+          "option": "중첩 재귀"
+        }
+      ]
+    },
+    {
+      "question": "함수가 반환된 후 스택 프레임은 어떻게 되나요?",
+      "options": [
+        {
+          "option": "CPU에 의해 클리어됩니다."
+        },
+        {
+          "option": "기억 속에 남아있어요"
+        },
+        {
+          "option": "스택에서 팝됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "힙으로 이동됩니다"
+        }
+      ]
+    },
+    {
+      "question": "모든 재귀 함수를 반복 함수로 변환할 수 있나요?",
+      "options": [
+        {
+          "option": "예",
+          "is_answer": true
+        },
+        {
+          "option": "전역 변수를 사용하는 경우에만"
+        },
+        {
+          "option": "꼬리 재귀적인 경우에만"
+        },
+        {
+          "option": "아니요"
+        }
+      ]
+    },
+    {
+      "question": "간접 재귀란 무엇입니까?",
+      "options": [
+        {
+          "option": "함수 A가 자신을 호출합니다."
+        },
+        {
+          "option": "함수 A는 B를 호출하고 B는 A를 호출합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "함수 A는 B를 호출하고 B는 C를 호출합니다."
+        },
+        {
+          "option": "함수를 호출하는 루프"
+        }
+      ]
+    },
+    {
+      "question": "재귀의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 빠른 실행 속도"
+        },
+        {
+          "option": "낮은 메모리 사용량"
+        },
+        {
+          "option": "직접 하드웨어 액세스"
+        },
+        {
+          "option": "복잡한 문제를 더 작은 하위 문제로 단순화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "스택 포인터란 무엇입니까?",
+      "options": [
+        {
+          "option": "재귀 깊이를 저장하는 변수"
+        },
+        {
+          "option": "스택을 지우는 명령"
+        },
+        {
+          "option": "힙 메모리에 대한 포인터"
+        },
+        {
+          "option": "스택의 최상위 주소를 저장하는 레지스터",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 재귀의 일반적인 사용 사례는 무엇입니까?",
+      "options": [
+        {
+          "option": "간단한 산술 덧셈"
+        },
+        {
+          "option": "단일 정수 읽기"
+        },
+        {
+          "option": "트리 순회",
+          "is_answer": true
+        },
+        {
+          "option": "상수 문자열 인쇄"
+        }
+      ]
+    },
+    {
+      "question": "함수가 다른 함수를 호출하면 스택은 어떻게 되나요?",
+      "options": [
+        {
+          "option": "스택 포인터가 0으로 재설정됩니다."
+        },
+        {
+          "option": "새로운 스택 프레임이 스택에 푸시됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "스택이 지워졌습니다."
+        },
+        {
+          "option": "스택 크기가 줄어듭니다."
+        }
+      ]
+    },
+    {
+      "question": "재귀의 '깊이'는 무엇입니까?",
+      "options": [
+        {
+          "option": "프로그램이 사용하는 총 메모리"
+        },
+        {
+          "option": "함수를 실행하는데 걸리는 시간"
+        },
+        {
+          "option": "기본 사례에 도달하기 전에 이루어진 재귀 호출 수",
+          "is_answer": true
+        },
+        {
+          "option": "전달된 인수 수"
+        }
+      ]
+    },
+    {
+      "question": "재귀 함수에서 반환 주소의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "함수 이름을 식별하려면"
+        },
+        {
+          "option": "기본 사례를 가리키려면"
+        },
+        {
+          "option": "계산 결과를 저장하려면"
+        },
+        {
+          "option": "호출된 함수가 완료된 후 실행을 재개할 위치를 알기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Java에서 문자열이 불변인 주된 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "문자를 직접 수정할 수 있도록 하려면"
+        },
+        {
+          "option": "힙에서 메모리 누수를 방지하려면"
+        },
+        {
+          "option": "문자열 인터닝 및 메모리 효율성을 허용하려면",
+          "is_answer": true
+        },
+        {
+          "option": "문자열을 더 빠르게 연결하려면"
+        }
+      ]
+    },
+    {
+      "question": "문자를 표현하기 위해 가변 바이트 수를 사용하는 문자 인코딩 체계는 무엇입니까?",
+      "options": [
+        {
+          "option": "ISO-8859-1"
+        },
+        {
+          "option": "UTF-8",
+          "is_answer": true
+        },
+        {
+          "option": "UTF-32"
+        },
+        {
+          "option": "아스키"
+        }
+      ]
+    },
+    {
+      "question": "대부분의 최신 프로그래밍 언어에서 문자열을 null 값과 연결하면 어떤 결과가 나오나요?",
+      "options": [
+        {
+          "option": "문자열 'null'이 추가됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "작업 결과가 빈 문자열입니다."
+        },
+        {
+          "option": "원래 문자열은 변경되지 않고 그대로 유지됩니다."
+        },
+        {
+          "option": "NullPointerException이 발생합니다."
+        }
+      ]
+    },
+    {
+      "question": "어떤 정규식 메타문자가 문자열의 시작과 일치합니까?",
+      "options": [
+        {
+          "option": "$"
+        },
+        {
+          "option": "^",
+          "is_answer": true
+        },
+        {
+          "option": "."
+        },
+        {
+          "option": "*"
+        }
+      ]
+    },
+    {
+      "question": "표준 ASCII 문자를 나타내는 데 일반적으로 몇 비트가 사용됩니까?",
+      "options": [
+        {
+          "option": "8비트"
+        },
+        {
+          "option": "32비트"
+        },
+        {
+          "option": "7비트",
+          "is_answer": true
+        },
+        {
+          "option": "16비트"
+        }
+      ]
+    },
+    {
+      "question": "루프에서 빈번한 문자열 연결에 가장 효율적인 데이터 구조는 무엇입니까?",
+      "options": [
+        {
+          "option": "배열목록"
+        },
+        {
+          "option": "문자열"
+        },
+        {
+          "option": "스트링빌더",
+          "is_answer": true
+        },
+        {
+          "option": "링크드리스트"
+        }
+      ]
+    },
+    {
+      "question": "정규식 수량자 '+'는 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "0개 또는 1개 발생"
+        },
+        {
+          "option": "정확히 한 번 발생"
+        },
+        {
+          "option": "하나 이상의 발생",
+          "is_answer": true
+        },
+        {
+          "option": "0개 이상의 발생"
+        }
+      ]
+    },
+    {
+      "question": "문자당 정확히 32비트를 사용하는 유니코드 변환 형식은 무엇입니까?",
+      "options": [
+        {
+          "option": "UCS-2"
+        },
+        {
+          "option": "UTF-32",
+          "is_answer": true
+        },
+        {
+          "option": "UTF-16"
+        },
+        {
+          "option": "UTF-8"
+        }
+      ]
+    },
+    {
+      "question": "문자열을 변경할 수 없는 언어에서 문자열을 수정하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "수정 사항이 무시됩니다."
+        },
+        {
+          "option": "원래 문자열의 메모리 주소가 변경됩니다."
+        },
+        {
+          "option": "새로운 문자열 객체가 메모리에 생성됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "기존 문자열 객체가 업데이트됩니다."
+        }
+      ]
+    },
+    {
+      "question": "어떤 정규식 문자 클래스가 숫자와 일치합니까?",
+      "options": [
+        {
+          "option": "\\d",
+          "is_answer": true
+        },
+        {
+          "option": "\\s"
+        },
+        {
+          "option": "\\w"
+        },
+        {
+          "option": "\\D"
+        }
+      ]
+    },
+    {
+      "question": "ASCII와 유니코드의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "ASCII는 UTF-16의 하위 집합입니다."
+        },
+        {
+          "option": "유니코드는 8비트만 사용"
+        },
+        {
+          "option": "ASCII가 처리 속도가 더 빠릅니다."
+        },
+        {
+          "option": "유니코드는 훨씬 더 많은 문자 집합을 지원합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "정규식에서 점은 '.'을 의미합니다. 메타문자 일치?",
+      "options": [
+        {
+          "option": "줄 바꿈을 제외한 모든 단일 문자",
+          "is_answer": true
+        },
+        {
+          "option": "개행 문자를 포함한 모든 문자"
+        },
+        {
+          "option": "영숫자만 가능"
+        },
+        {
+          "option": "공백 문자만"
+        }
+      ]
+    },
+    {
+      "question": "문자열의 일부를 추출하는 데 일반적으로 사용되는 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "분할()"
+        },
+        {
+          "option": "슬라이스()"
+        },
+        {
+          "option": "부분()"
+        },
+        {
+          "option": "부분문자열()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "정규식에서 '이스케이프' 문자의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "메타문자를 리터럴 문자로 처리하려면",
+          "is_answer": true
+        },
+        {
+          "option": "대소문자 구분을 무시하려면"
+        },
+        {
+          "option": "새 캡처 그룹을 시작하려면"
+        },
+        {
+          "option": "정규식 패턴을 종료하려면"
+        }
+      ]
+    },
+    {
+      "question": "World Wide Web의 표준은 어떤 인코딩입니까?",
+      "options": [
+        {
+          "option": "UTF-32"
+        },
+        {
+          "option": "아스키"
+        },
+        {
+          "option": "윈도우-1252"
+        },
+        {
+          "option": "UTF-8",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Java에서 '=='를 사용하여 두 개의 동일한 문자열 리터럴을 비교한 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "True(문자열 인턴으로 인해)",
+          "is_answer": true
+        },
+        {
+          "option": "False (다른 객체이기 때문에)"
+        },
+        {
+          "option": "런타임 예외"
+        },
+        {
+          "option": "컴파일 오류"
+        }
+      ]
+    },
+    {
+      "question": "어떤 정규식 수량자가 0개 또는 1개의 항목과 일치합니까?",
+      "options": [
+        {
+          "option": "*"
+        },
+        {
+          "option": "?",
+          "is_answer": true
+        },
+        {
+          "option": "+"
+        },
+        {
+          "option": "{1}"
+        }
+      ]
+    },
+    {
+      "question": "'스트링 인턴'이라는 용어는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "문자열을 정수로 변환"
+        },
+        {
+          "option": "각 개별 문자열 값의 복사본 하나만 메모리에 저장",
+          "is_answer": true
+        },
+        {
+          "option": "공간을 절약하기 위해 문자열 압축"
+        },
+        {
+          "option": "보안을 위한 문자열 암호화"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Java의 가변 문자열 클래스는 무엇입니까?",
+      "options": [
+        {
+          "option": "StringBuffer(더 이상 사용되지 않음)"
+        },
+        {
+          "option": "문자열"
+        },
+        {
+          "option": "스트링빌더",
+          "is_answer": true
+        },
+        {
+          "option": "캐릭터"
+        }
+      ]
+    },
+    {
+      "question": "단어 경계에 대한 정규식 메타 문자는 무엇입니까?",
+      "options": [
+        {
+          "option": "\\w"
+        },
+        {
+          "option": "\\B"
+        },
+        {
+          "option": "\\s"
+        },
+        {
+          "option": "\\b",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "배열에서 0 기반 인덱싱 시스템의 주요 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리는 런타임에만 할당됩니다."
+        },
+        {
+          "option": "첫 번째 요소는 인덱스 0에서 액세스됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "첫 번째 요소는 인덱스 1에서 액세스됩니다."
+        },
+        {
+          "option": "배열 크기는 2의 거듭제곱이어야 합니다."
+        }
+      ]
+    },
+    {
+      "question": "고유한 요소만 저장하는 데 가장 적합한 데이터 구조는 무엇입니까?",
+      "options": [
+        {
+          "option": "세트",
+          "is_answer": true
+        },
+        {
+          "option": "목록"
+        },
+        {
+          "option": "배열"
+        },
+        {
+          "option": "튜플"
+        }
+      ]
+    },
+    {
+      "question": "Python에서 List와 Tuple의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "튜플은 동적 크기 조정을 지원합니다."
+        },
+        {
+          "option": "리스트는 불변이고, 튜플은 가변이다"
+        },
+        {
+          "option": "목록은 튜플보다 더 많은 메모리를 사용합니다."
+        },
+        {
+          "option": "리스트는 변경 가능하지만 튜플은 변경할 수 없습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "2D 배열에서 요소는 일반적으로 어떻게 액세스됩니까?",
+      "options": [
+        {
+          "option": "두 개의 인덱스(행과 열) 사용",
+          "is_answer": true
+        },
+        {
+          "option": "단일 인덱스 사용"
+        },
+        {
+          "option": "키-값 쌍 사용"
+        },
+        {
+          "option": "포인터 주소 사용"
+        }
+      ]
+    },
+    {
+      "question": "데이터 저장을 위해 키-값 쌍을 사용하는 컬렉션 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "사전",
+          "is_answer": true
+        },
+        {
+          "option": "튜플"
+        },
+        {
+          "option": "세트"
+        },
+        {
+          "option": "목록"
+        }
+      ]
+    },
+    {
+      "question": "동적 어레이가 용량을 초과하면 어떻게 됩니까?",
+      "options": [
+        {
+          "option": "첫 번째 요소를 자동으로 삭제합니다."
+        },
+        {
+          "option": "연결리스트로 변환됩니다."
+        },
+        {
+          "option": "더 큰 메모리 블록을 할당하고 요소를 복사합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "오류가 발생하고 중지됩니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 불변 컬렉션은 무엇인가요?",
+      "options": [
+        {
+          "option": "목록"
+        },
+        {
+          "option": "튜플",
+          "is_answer": true
+        },
+        {
+          "option": "사전"
+        },
+        {
+          "option": "세트"
+        }
+      ]
+    },
+    {
+      "question": "인덱스로 배열의 요소에 액세스하는 데 걸리는 시간 복잡도는 얼마입니까?",
+      "options": [
+        {
+          "option": "오(n^2)"
+        },
+        {
+          "option": "오(1)",
+          "is_answer": true
+        },
+        {
+          "option": "오(엔)"
+        },
+        {
+          "option": "O(로그 n)"
+        }
+      ]
+    },
+    {
+      "question": "요소의 삽입 순서를 유지하는 데이터 구조는 무엇입니까?",
+      "options": [
+        {
+          "option": "해시 테이블"
+        },
+        {
+          "option": "목록",
+          "is_answer": true
+        },
+        {
+          "option": "세트"
+        },
+        {
+          "option": "사전(이전 버전)"
+        }
+      ]
+    },
+    {
+      "question": "Set을 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "빠른 멤버십 테스트",
+          "is_answer": true
+        },
+        {
+          "option": "정렬된 순서 유지"
+        },
+        {
+          "option": "중복된 값 저장"
+        },
+        {
+          "option": "색인화된 액세스"
+        }
+      ]
+    },
+    {
+      "question": "2D 배열에서 '행 우선 순서'는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "요소를 행 단위로 메모리에 저장",
+          "is_answer": true
+        },
+        {
+          "option": "요소에 대각선으로 접근하기"
+        },
+        {
+          "option": "열별로 요소 저장"
+        },
+        {
+          "option": "행을 알파벳순으로 정렬"
+        }
+      ]
+    },
+    {
+      "question": "일반적으로 표준 세트에서 지원되지 않는 작업은 무엇입니까?",
+      "options": [
+        {
+          "option": "인덱스로 요소에 접근하기",
+          "is_answer": true
+        },
+        {
+          "option": "존재 여부 확인 중"
+        },
+        {
+          "option": "요소 제거"
+        },
+        {
+          "option": "요소 추가"
+        }
+      ]
+    },
+    {
+      "question": "중복 키가 삽입될 때 사전의 기본 동작은 무엇입니까?",
+      "options": [
+        {
+          "option": "해당 키에 대한 값 목록을 생성합니다."
+        },
+        {
+          "option": "이전 값을 새 값으로 덮어씁니다.",
+          "is_answer": true
+        },
+        {
+          "option": "새로운 키-값 쌍을 무시합니다."
+        },
+        {
+          "option": "오류가 발생합니다."
+        }
+      ]
+    },
+    {
+      "question": "양쪽 끝에서 빈번한 삽입과 삭제에 가장 효율적인 데이터 구조는 무엇입니까?",
+      "options": [
+        {
+          "option": "Deque(이중 종료 대기열)",
+          "is_answer": true
+        },
+        {
+          "option": "배열"
+        },
+        {
+          "option": "세트"
+        },
+        {
+          "option": "튜플"
+        }
+      ]
+    },
+    {
+      "question": "튜플의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "수학적 계산을 수행하려면"
+        },
+        {
+          "option": "변경 가능한 데이터를 저장하려면"
+        },
+        {
+          "option": "메모리를 수동으로 관리하려면"
+        },
+        {
+          "option": "이기종의 불변 데이터를 저장하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 동적 컬렉션은 무엇인가요?",
+      "options": [
+        {
+          "option": "문자열(일부 언어)"
+        },
+        {
+          "option": "튜플"
+        },
+        {
+          "option": "목록",
+          "is_answer": true
+        },
+        {
+          "option": "배열(고정 크기)"
+        }
+      ]
+    },
+    {
+      "question": "1D 배열의 메모리 레이아웃은 무엇입니까?",
+      "options": [
+        {
+          "option": "무작위 메모리 위치"
+        },
+        {
+          "option": "연결된 노드"
+        },
+        {
+          "option": "키-값 매핑"
+        },
+        {
+          "option": "연속된 메모리 위치",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "고유 식별자를 값에 매핑하는 데 가장 적합한 컬렉션은 무엇입니까?",
+      "options": [
+        {
+          "option": "목록"
+        },
+        {
+          "option": "사전",
+          "is_answer": true
+        },
+        {
+          "option": "세트"
+        },
+        {
+          "option": "튜플"
+        }
+      ]
+    },
+    {
+      "question": "동적 배열의 맥락에서 '동적'은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "어레이는 클라우드에 저장됩니다."
+        },
+        {
+          "option": "배열은 런타임 중에 자체적으로 크기를 조정할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "배열 요소는 항상 변경됩니다."
+        },
+        {
+          "option": "배열은 포인터만 사용합니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 세트에 대한 설명으로 옳은 것은 무엇인가요?",
+      "options": [
+        {
+          "option": "세트는 중복 요소를 허용하지 않습니다",
+          "is_answer": true
+        },
+        {
+          "option": "세트는 색인화된 액세스를 허용합니다."
+        },
+        {
+          "option": "세트는 주문된 컬렉션입니다."
+        },
+        {
+          "option": "세트는 항상 변경 가능합니다."
+        }
+      ]
+    },
+    {
+      "question": "OOP에서 수업의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "기능의 필요성을 대체하려면"
+        },
+        {
+          "option": "메모리 할당 없이 코드를 실행하려면"
+        },
+        {
+          "option": "객체 생성을 위한 청사진 역할을 하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "정적 데이터만 저장하려면"
+        }
+      ]
+    },
+    {
+      "question": "클래스의 인스턴스를 생성하는 데 사용되는 키워드는 무엇입니까?",
+      "options": [
+        {
+          "option": "인스턴스"
+        },
+        {
+          "option": "만들다"
+        },
+        {
+          "option": "창조하다"
+        },
+        {
+          "option": "새로운",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "OOP의 객체란 무엇입니까?",
+      "options": [
+        {
+          "option": "클래스의 인스턴스",
+          "is_answer": true
+        },
+        {
+          "option": "컴파일러의 일종"
+        },
+        {
+          "option": "정적 변수"
+        },
+        {
+          "option": "메소드 정의"
+        }
+      ]
+    },
+    {
+      "question": "생성자의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리에서 객체를 삭제하려면"
+        },
+        {
+          "option": "메서드에서 값을 반환하려면"
+        },
+        {
+          "option": "클래스 구조를 정의하려면"
+        },
+        {
+          "option": "객체가 생성될 때 객체를 초기화하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'this' 키워드의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "정적 변수를 선언하려면"
+        },
+        {
+          "option": "프로그램을 종료하려면"
+        },
+        {
+          "option": "상위 클래스 메서드를 호출하려면"
+        },
+        {
+          "option": "클래스의 현재 인스턴스를 참조하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "소멸자는 무엇에 사용되나요?",
+      "options": [
+        {
+          "option": "객체가 파괴될 때 리소스를 정리하려면",
+          "is_answer": true
+        },
+        {
+          "option": "클래스 필드를 초기화하려면"
+        },
+        {
+          "option": "새 객체를 생성하려면"
+        },
+        {
+          "option": "객체를 복사하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 클래스의 필드를 설명하는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "객체의 데이터를 저장하는 변수",
+          "is_answer": true
+        },
+        {
+          "option": "작업을 수행하는 함수"
+        },
+        {
+          "option": "시작 시 실행되는 코드 블록"
+        },
+        {
+          "option": "상속에 사용되는 키워드"
+        }
+      ]
+    },
+    {
+      "question": "OOP의 메소드란 무엇입니까?",
+      "options": [
+        {
+          "option": "객체의 종류"
+        },
+        {
+          "option": "클래스 내부에 정의된 변수"
+        },
+        {
+          "option": "클래스 내부에 정의된 함수",
+          "is_answer": true
+        },
+        {
+          "option": "메모리 할당 기술"
+        }
+      ]
+    },
+    {
+      "question": "클래스에 생성자가 여러 개 있을 수 있나요?",
+      "options": [
+        {
+          "option": "반환 유형이 다른 경우에만"
+        },
+        {
+          "option": "예, 생성자 오버로딩을 통해",
+          "is_answer": true
+        },
+        {
+          "option": "아니요, 하나만 허용됩니다."
+        },
+        {
+          "option": "정적일 경우에만"
+        }
+      ]
+    },
+    {
+      "question": "객체가 인스턴스화되면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "객체에 메모리가 할당됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "수업이 삭제되었습니다."
+        },
+        {
+          "option": "새로운 클래스가 생성됩니다"
+        },
+        {
+          "option": "프로그램이 종료됩니다"
+        }
+      ]
+    },
+    {
+      "question": "클래스 내에서만 필드에 액세스할 수 있도록 하는 액세스 한정자는 무엇입니까?",
+      "options": [
+        {
+          "option": "비공개",
+          "is_answer": true
+        },
+        {
+          "option": "보호됨"
+        },
+        {
+          "option": "내부"
+        },
+        {
+          "option": "대중"
+        }
+      ]
+    },
+    {
+      "question": "생성자의 기본 반환 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "클래스 유형 자체"
+        },
+        {
+          "option": "무효"
+        },
+        {
+          "option": "정수"
+        },
+        {
+          "option": "생성자에는 반환 유형이 없습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 물체의 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "상태와 행동",
+          "is_answer": true
+        },
+        {
+          "option": "유일한 방법"
+        },
+        {
+          "option": "컴파일러 설정"
+        },
+        {
+          "option": "데이터만"
+        }
+      ]
+    },
+    {
+      "question": "클래스와 객체의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "클래스는 인스턴스이고 객체는 템플릿입니다."
+        },
+        {
+          "option": "클래스는 템플릿이고 객체는 인스턴스입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "클래스는 변수, 객체는 메소드"
+        },
+        {
+          "option": "그들은 같은 것입니다"
+        }
+      ]
+    },
+    {
+      "question": "정적 필드란 무엇입니까?",
+      "options": [
+        {
+          "option": "자동으로 삭제되는 필드"
+        },
+        {
+          "option": "접근할 수 없는 필드"
+        },
+        {
+          "option": "클래스의 모든 인스턴스가 공유하는 필드",
+          "is_answer": true
+        },
+        {
+          "option": "각 객체에 고유한 필드"
+        }
+      ]
+    },
+    {
+      "question": "기본 생성자의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "복잡한 계산을 수행하려면"
+        },
+        {
+          "option": "기본값으로 객체를 초기화하려면",
+          "is_answer": true
+        },
+        {
+          "option": "모든 객체를 삭제하려면"
+        },
+        {
+          "option": "클래스 이름을 정의하려면"
+        }
+      ]
+    },
+    {
+      "question": "클래스를 정의하는 데 사용되는 키워드는 무엇입니까?",
+      "options": [
+        {
+          "option": "물체"
+        },
+        {
+          "option": "정의하다"
+        },
+        {
+          "option": "수업",
+          "is_answer": true
+        },
+        {
+          "option": "구조체"
+        }
+      ]
+    },
+    {
+      "question": "클래스의 맥락에서 캡슐화란 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터와 방법을 단일 단위로 묶음",
+          "is_answer": true
+        },
+        {
+          "option": "사용하지 않는 메모리 삭제"
+        },
+        {
+          "option": "여러 개체 만들기"
+        },
+        {
+          "option": "다른 클래스의 속성 상속"
+        }
+      ]
+    },
+    {
+      "question": "메소드가 자신이 속한 클래스의 필드에 액세스할 수 있나요?",
+      "options": [
+        {
+          "option": "아니요, 절대로"
+        },
+        {
+          "option": "정적일 경우에만"
+        },
+        {
+          "option": "응, 직접적으로",
+          "is_answer": true
+        },
+        {
+          "option": "인수로 전달되는 경우에만"
+        }
+      ]
+    },
+    {
+      "question": "메소드 내 지역 변수의 범위는 무엇입니까?",
+      "options": [
+        {
+          "option": "프로그램에 대한 전역"
+        },
+        {
+          "option": "해당 메서드 내에서만",
+          "is_answer": true
+        },
+        {
+          "option": "수업시간 내내"
+        },
+        {
+          "option": "생성자 내에서만"
+        }
+      ]
+    },
+    {
+      "question": "OOP에서 캡슐화의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "다중 상속을 허용하려면"
+        },
+        {
+          "option": "데이터와 방법을 묶고 직접 액세스를 제한하려면",
+          "is_answer": true
+        },
+        {
+          "option": "프로그램의 실행 속도를 높이려면"
+        },
+        {
+          "option": "다형성을 활성화하려면"
+        }
+      ]
+    },
+    {
+      "question": "자신의 클래스 내에서만 멤버에 액세스할 수 있도록 하는 액세스 한정자는 무엇입니까?",
+      "options": [
+        {
+          "option": "비공개",
+          "is_answer": true
+        },
+        {
+          "option": "기본값"
+        },
+        {
+          "option": "대중"
+        },
+        {
+          "option": "보호됨"
+        }
+      ]
+    },
+    {
+      "question": "Getter 및 Setter를 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 빠른 메모리 할당"
+        },
+        {
+          "option": "개인 데이터 구성원에 대한 액세스 제어",
+          "is_answer": true
+        },
+        {
+          "option": "자동 가비지 수집"
+        },
+        {
+          "option": "코드 복잡성 감소"
+        }
+      ]
+    },
+    {
+      "question": "동일한 패키지 및 서브클래스 내의 멤버에 대한 액세스를 허용하는 액세스 한정자는 무엇입니까?",
+      "options": [
+        {
+          "option": "대중"
+        },
+        {
+          "option": "비공개"
+        },
+        {
+          "option": "보호됨",
+          "is_answer": true
+        },
+        {
+          "option": "정적"
+        }
+      ]
+    },
+    {
+      "question": "OOP에서 '데이터 은닉'이란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "데이터베이스의 데이터 암호화"
+        },
+        {
+          "option": "내부 상태를 숨기고 메소드를 통한 상호작용 요구",
+          "is_answer": true
+        },
+        {
+          "option": "메모리에서 데이터 삭제"
+        },
+        {
+          "option": "모든 변수를 공개로 설정"
+        }
+      ]
+    },
+    {
+      "question": "회원이 '공개'인 경우 어디서 접근할 수 있나요?",
+      "options": [
+        {
+          "option": "프로그램의 어느 곳에서나",
+          "is_answer": true
+        },
+        {
+          "option": "동일한 패키지 내에서만 가능"
+        },
+        {
+          "option": "같은 클래스 내에서만 가능"
+        },
+        {
+          "option": "하위 클래스로만"
+        }
+      ]
+    },
+    {
+      "question": "데이터 멤버를 비공개로 유지해야 하는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "실행 파일의 크기를 줄이려면"
+        },
+        {
+          "option": "무단 수정을 방지하고 무결성을 유지하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "전역 액세스를 허용하려면"
+        },
+        {
+          "option": "코드를 더 빠르게 실행하려면"
+        }
+      ]
+    },
+    {
+      "question": "'Setter' 메소드의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "객체를 삭제하려면"
+        },
+        {
+          "option": "클래스를 초기화하려면"
+        },
+        {
+          "option": "비공개 필드의 값을 검색하려면"
+        },
+        {
+          "option": "비공개 필드의 값을 업데이트하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'Getter' 메소드의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "객체를 파괴하려면"
+        },
+        {
+          "option": "비공개 필드의 값을 수정하려면"
+        },
+        {
+          "option": "새 인스턴스를 생성하려면"
+        },
+        {
+          "option": "비공개 필드의 값을 반환하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 캡슐화의 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "버그 제거"
+        },
+        {
+          "option": "유지보수성 및 유연성 향상",
+          "is_answer": true
+        },
+        {
+          "option": "더 빠른 컴파일 시간"
+        },
+        {
+          "option": "메모리 사용량 감소"
+        }
+      ]
+    },
+    {
+      "question": "Java에서 액세스 한정자를 지정하지 않으면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "기본적으로 보호됨"
+        },
+        {
+          "option": "기본적으로 비공개로 설정되어 있습니다."
+        },
+        {
+          "option": "기본적으로 공개로 설정되어 있습니다."
+        },
+        {
+          "option": "기본값은 패키지 개인 액세스입니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "캡슐화는 흔히 다음과 같이 지칭됩니다.",
+      "options": [
+        {
+          "option": "데이터 다형성"
+        },
+        {
+          "option": "데이터 추상화"
+        },
+        {
+          "option": "데이터 숨기기",
+          "is_answer": true
+        },
+        {
+          "option": "데이터 상속"
+        }
+      ]
+    },
+    {
+      "question": "가장 제한적인 액세스 수정자는 무엇입니까?",
+      "options": [
+        {
+          "option": "비공개",
+          "is_answer": true
+        },
+        {
+          "option": "기본값"
+        },
+        {
+          "option": "보호됨"
+        },
+        {
+          "option": "대중"
+        }
+      ]
+    },
+    {
+      "question": "서브클래스에서 private 멤버에 접근할 수 있나요?",
+      "options": [
+        {
+          "option": "아니요",
+          "is_answer": true
+        },
+        {
+          "option": "정적일 경우에만"
+        },
+        {
+          "option": "예, 동일한 패키지에 들어 있는 경우"
+        },
+        {
+          "option": "응, 항상"
+        }
+      ]
+    },
+    {
+      "question": "접근 수정자를 사용하는 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리 할당을 관리하려면"
+        },
+        {
+          "option": "클래스 구조를 정의하려면"
+        },
+        {
+          "option": "CPU 사용량을 최적화하려면"
+        },
+        {
+          "option": "수업 구성원의 가시성을 제어하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 캡슐화를 사용하는 타당한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "수업을 사용하지 않으려면"
+        },
+        {
+          "option": "코드 줄 수를 늘리려면"
+        },
+        {
+          "option": "코드를 더 복잡하게 만들려면"
+        },
+        {
+          "option": "객체의 내부 상태를 보호하기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'보호된' 액세스는 무엇을 허용합니까?",
+      "options": [
+        {
+          "option": "같은 클래스 내에서만 접근 가능"
+        },
+        {
+          "option": "동일한 패키지 내에서만 액세스"
+        },
+        {
+          "option": "어디서나 액세스"
+        },
+        {
+          "option": "동일한 패키지 내에서 액세스하고 다른 패키지의 하위 클래스로 액세스",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "캡슐화는 다음 중 무엇을 달성하는 데 도움이 됩니까?",
+      "options": [
+        {
+          "option": "다중 상속"
+        },
+        {
+          "option": "동적 바인딩"
+        },
+        {
+          "option": "메모리 관리"
+        },
+        {
+          "option": "정보 숨기기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "공개 필드보다 세터가 선호되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "그들은 더 빠릅니다"
+        },
+        {
+          "option": "쓰기가 더 쉽습니다"
+        },
+        {
+          "option": "메모리를 덜 사용합니다."
+        },
+        {
+          "option": "값을 설정하기 전에 유효성 검사 논리를 허용합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "모든 수업 구성원이 공개되면 어떤 원칙을 위반합니까?",
+      "options": [
+        {
+          "option": "상속"
+        },
+        {
+          "option": "추상화"
+        },
+        {
+          "option": "캡슐화",
+          "is_answer": true
+        },
+        {
+          "option": "다형성"
+        }
+      ]
+    },
+    {
+      "question": "OOP에서 상속의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "내부 데이터를 숨기려면"
+        },
+        {
+          "option": "메서드 재정의를 방지하려면"
+        },
+        {
+          "option": "메모리 사용량을 늘리려면"
+        },
+        {
+          "option": "코드 재사용성을 높이기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "직계 상위 클래스 객체를 참조하는 데 사용되는 키워드는 무엇입니까?",
+      "options": [
+        {
+          "option": "슈퍼",
+          "is_answer": true
+        },
+        {
+          "option": "이"
+        },
+        {
+          "option": "부모"
+        },
+        {
+          "option": "베이스"
+        }
+      ]
+    },
+    {
+      "question": "다단계 상속이란 무엇입니까?",
+      "options": [
+        {
+          "option": "여러 클래스에서 상속되는 클래스"
+        },
+        {
+          "option": "부모가 없는 수업"
+        },
+        {
+          "option": "파생 클래스에서 파생된 클래스",
+          "is_answer": true
+        },
+        {
+          "option": "하나의 클래스에서 상속되는 여러 클래스"
+        }
+      ]
+    },
+    {
+      "question": "하위 클래스가 상위 클래스에 이미 정의된 메소드의 특정 구현을 제공할 수 있도록 하는 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "캡슐화"
+        },
+        {
+          "option": "메소드 재정의",
+          "is_answer": true
+        },
+        {
+          "option": "추상화"
+        },
+        {
+          "option": "메소드 오버로딩"
+        }
+      ]
+    },
+    {
+      "question": "Java에서 다른 모든 클래스의 슈퍼클래스는 무엇입니까?",
+      "options": [
+        {
+          "option": "루트"
+        },
+        {
+          "option": "시스템"
+        },
+        {
+          "option": "메인"
+        },
+        {
+          "option": "개체",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "서브클래스와 슈퍼클래스의 관계는 무엇인가요?",
+      "options": [
+        {
+          "option": "HAS-A 관계"
+        },
+        {
+          "option": "IS-A 관계",
+          "is_answer": true
+        },
+        {
+          "option": "USE-A 관계"
+        },
+        {
+          "option": "없음 관계"
+        }
+      ]
+    },
+    {
+      "question": "Java 클래스에서 직접 지원하지 않는 상속 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "단일 상속"
+        },
+        {
+          "option": "계층적 상속"
+        },
+        {
+          "option": "다단계 상속"
+        },
+        {
+          "option": "다중 상속",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "슈퍼클래스에서 메소드가 'final'로 선언되면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "비공개로만 가능합니다"
+        },
+        {
+          "option": "상속될 수 없습니다."
+        },
+        {
+          "option": "추상적이어야 합니다"
+        },
+        {
+          "option": "재정의할 수 없습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "하위 클래스에서 슈퍼클래스 생성자를 호출하는 데 사용되는 키워드는 무엇입니까?",
+      "options": [
+        {
+          "option": "이()"
+        },
+        {
+          "option": "베이스()"
+        },
+        {
+          "option": "부모()"
+        },
+        {
+          "option": "슈퍼()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "계층적 상속이란 무엇입니까?",
+      "options": [
+        {
+          "option": "하나의 슈퍼클래스에서 상속되는 여러 서브클래스",
+          "is_answer": true
+        },
+        {
+          "option": "여러 클래스에서 상속받는 하나의 클래스"
+        },
+        {
+          "option": "상속 없음"
+        },
+        {
+          "option": "상속의 사슬"
+        }
+      ]
+    },
+    {
+      "question": "슈퍼클래스의 비공개 멤버를 서브클래스에서 직접 접근할 수 있나요?",
+      "options": [
+        {
+          "option": "최종적인 경우에만"
+        },
+        {
+          "option": "예"
+        },
+        {
+          "option": "아니요",
+          "is_answer": true
+        },
+        {
+          "option": "정적인 경우에만"
+        }
+      ]
+    },
+    {
+      "question": "다른 패키지의 하위 클래스에서 멤버를 상속할 수 있는 액세스 한정자는 무엇입니까?",
+      "options": [
+        {
+          "option": "정적"
+        },
+        {
+          "option": "기본값"
+        },
+        {
+          "option": "비공개"
+        },
+        {
+          "option": "보호됨",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "메서드 재정의의 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "추상화"
+        },
+        {
+          "option": "캡슐화"
+        },
+        {
+          "option": "컴파일 타임 다형성"
+        },
+        {
+          "option": "런타임 다형성",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "상속에서 '기본 클래스'라고도 하는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "서브클래스"
+        },
+        {
+          "option": "슈퍼클래스",
+          "is_answer": true
+        },
+        {
+          "option": "파생 클래스"
+        },
+        {
+          "option": "어린이 수업"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 상속의 생성자에 대한 설명으로 옳은 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "기본 생성자만 상속됩니다."
+        },
+        {
+          "option": "생성자는 항상 상속됩니다."
+        },
+        {
+          "option": "생성자는 상속되지 않습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "공개된 경우 생성자는 상속됩니다."
+        }
+      ]
+    },
+    {
+      "question": "'super' 키워드를 사용하면 가장 큰 장점은 무엇인가요?",
+      "options": [
+        {
+          "option": "슈퍼클래스 멤버에 액세스하려면",
+          "is_answer": true
+        },
+        {
+          "option": "데이터를 숨기려면"
+        },
+        {
+          "option": "새 객체를 생성하려면"
+        },
+        {
+          "option": "인터페이스를 정의하려면"
+        }
+      ]
+    },
+    {
+      "question": "클래스가 둘 이상의 클래스에서 속성을 상속할 수 있도록 하는 개념은 무엇입니까?",
+      "options": [
+        {
+          "option": "계층적 상속"
+        },
+        {
+          "option": "다중 상속",
+          "is_answer": true
+        },
+        {
+          "option": "단일 상속"
+        },
+        {
+          "option": "다단계 상속"
+        }
+      ]
+    },
+    {
+      "question": "다른 클래스로부터 상속받은 클래스를 가리키는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "상위 클래스"
+        },
+        {
+          "option": "기본 클래스"
+        },
+        {
+          "option": "슈퍼클래스"
+        },
+        {
+          "option": "서브클래스",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "하위 클래스가 정적 메서드를 재정의할 수 있나요?",
+      "options": [
+        {
+          "option": "아니요",
+          "is_answer": true
+        },
+        {
+          "option": "공개인 경우에만"
+        },
+        {
+          "option": "최종적인 경우에만"
+        },
+        {
+          "option": "예"
+        }
+      ]
+    },
+    {
+      "question": "메서드 재정의의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "코드 보안"
+        },
+        {
+          "option": "더 빠른 실행"
+        },
+        {
+          "option": "동적 메소드 디스패치",
+          "is_answer": true
+        },
+        {
+          "option": "메모리 최적화"
+        }
+      ]
+    },
+    {
+      "question": "하위 클래스가 상위 클래스에 이미 정의된 메서드의 특정 구현을 제공할 수 있도록 하는 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "동적 바인딩"
+        },
+        {
+          "option": "메소드 오버로딩"
+        },
+        {
+          "option": "메소드 재정의",
+          "is_answer": true
+        },
+        {
+          "option": "연산자 오버로딩"
+        }
+      ]
+    },
+    {
+      "question": "추상 클래스와 인터페이스의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "추상 클래스에는 생성자가 있을 수 있지만 인터페이스에는 있을 수 없습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "추상 클래스는 다중 상속을 지원하지만 인터페이스는 지원하지 않습니다."
+        },
+        {
+          "option": "인터페이스는 항상 추상 클래스보다 빠릅니다."
+        },
+        {
+          "option": "인터페이스는 상태를 가질 수 있지만 추상 클래스는 그렇지 않습니다."
+        }
+      ]
+    },
+    {
+      "question": "메소드 오버로딩을 통해 달성되는 다형성 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "컴파일 타임 다형성",
+          "is_answer": true
+        },
+        {
+          "option": "하위 유형 다형성"
+        },
+        {
+          "option": "런타임 다형성"
+        },
+        {
+          "option": "동적 다형성"
+        }
+      ]
+    },
+    {
+      "question": "런타임에 메서드 호출을 해결하는 프로세스는 무엇입니까?",
+      "options": [
+        {
+          "option": "정적 바인딩"
+        },
+        {
+          "option": "메소드 오버로딩"
+        },
+        {
+          "option": "컴파일 타임 해상도"
+        },
+        {
+          "option": "동적 파견",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "추상 클래스를 직접 인스턴스화할 수 있나요?",
+      "options": [
+        {
+          "option": "추상 메소드가 없는 경우에만 가능합니다."
+        },
+        {
+          "option": "예, 그럴 수 있습니다."
+        },
+        {
+          "option": "공개로 표시된 경우에만 해당됩니다."
+        },
+        {
+          "option": "아니요, 그럴 수 없습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Java에서 인터페이스를 구현하는 데 사용되는 키워드는 무엇입니까?",
+      "options": [
+        {
+          "option": "연장하다"
+        },
+        {
+          "option": "구현하다",
+          "is_answer": true
+        },
+        {
+          "option": "상속하다"
+        },
+        {
+          "option": "용도"
+        }
+      ]
+    },
+    {
+      "question": "OOP에서 인터페이스의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "따라야 할 클래스에 대한 계약을 정의합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "데이터를 메모리에 저장합니다."
+        },
+        {
+          "option": "상속을 위한 기본 클래스를 제공합니다."
+        },
+        {
+          "option": "CPU 성능을 최적화합니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 런타임 다형성의 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "메소드 오버로딩"
+        },
+        {
+          "option": "연산자 오버로딩"
+        },
+        {
+          "option": "메소드 재정의",
+          "is_answer": true
+        },
+        {
+          "option": "정적 바인딩"
+        }
+      ]
+    },
+    {
+      "question": "클래스가 인터페이스를 구현하지만 모든 메서드에 대한 구현을 제공하지 않으면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "메서드는 무시됩니다."
+        },
+        {
+          "option": "코드가 컴파일되지 않습니다."
+        },
+        {
+          "option": "클래스는 abstract로 선언되어야 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "프로그램은 런타임에 충돌합니다."
+        }
+      ]
+    },
+    {
+      "question": "단일 인터페이스가 다양한 기본 형식(데이터 유형)을 나타낼 수 있도록 하는 개념은 무엇입니까?",
+      "options": [
+        {
+          "option": "다형성",
+          "is_answer": true
+        },
+        {
+          "option": "상속"
+        },
+        {
+          "option": "추상화"
+        },
+        {
+          "option": "캡슐화"
+        }
+      ]
+    },
+    {
+      "question": "Java에서 인터페이스가 다른 인터페이스를 확장할 수 있나요?",
+      "options": [
+        {
+          "option": "예, 그럴 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "아니요, 그럴 수 없습니다."
+        },
+        {
+          "option": "추상 클래스인 경우에만 가능합니다."
+        },
+        {
+          "option": "인터페이스가 비어 있는 경우에만 가능합니다."
+        }
+      ]
+    },
+    {
+      "question": "인터페이스를 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "느슨한 결합을 달성합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "메모리 사용량이 증가합니다."
+        },
+        {
+          "option": "CPU 주기를 줄입니다."
+        },
+        {
+          "option": "컴파일러 단순화."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 추상 메서드에 대한 설명으로 옳은 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "그들은 몸이 없습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "비공개여야 합니다."
+        },
+        {
+          "option": "이는 구체적인 클래스에 정의되어 있습니다."
+        },
+        {
+          "option": "정적일 수 있습니다."
+        }
+      ]
+    },
+    {
+      "question": "서로 다른 시간에 서로 다른 유형의 객체를 보유하는 변수의 능력에 대한 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "다형성",
+          "is_answer": true
+        },
+        {
+          "option": "바인딩"
+        },
+        {
+          "option": "상속"
+        },
+        {
+          "option": "캡슐화"
+        }
+      ]
+    },
+    {
+      "question": "정적 바인딩은 언제 발생합니까?",
+      "options": [
+        {
+          "option": "가비지 수집 중."
+        },
+        {
+          "option": "객체 생성 중."
+        },
+        {
+          "option": "컴파일 타임에.",
+          "is_answer": true
+        },
+        {
+          "option": "런타임에."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 인터페이스 대신 추상 클래스를 사용하는 유효한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "다중 상속을 지원하고 싶을 때."
+        },
+        {
+          "option": "메모리 사용을 피하고 싶을 때."
+        },
+        {
+          "option": "밀접하게 관련된 여러 클래스 간에 코드를 공유해야 하는 경우.",
+          "is_answer": true
+        },
+        {
+          "option": "엄격한 계약을 정의하고 싶을 때."
+        }
+      ]
+    },
+    {
+      "question": "인터페이스의 메소드에 대한 기본 액세스 한정자는 무엇입니까?",
+      "options": [
+        {
+          "option": "보호됨"
+        },
+        {
+          "option": "패키지 전용"
+        },
+        {
+          "option": "대중",
+          "is_answer": true
+        },
+        {
+          "option": "비공개"
+        }
+      ]
+    },
+    {
+      "question": "Java에서 동적 디스패치를 달성하는 데 사용되는 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "메소드 재정의",
+          "is_answer": true
+        },
+        {
+          "option": "메소드 오버로딩"
+        },
+        {
+          "option": "추상 클래스 확장"
+        },
+        {
+          "option": "인터페이스 구현"
+        }
+      ]
+    },
+    {
+      "question": "인터페이스에 필드가 포함될 수 있나요?",
+      "options": [
+        {
+          "option": "예, 비공개적이고 변경이 가능합니다."
+        },
+        {
+          "option": "아니요, 인터페이스에는 필드가 포함될 수 없습니다."
+        },
+        {
+          "option": "추상적으로 정의된 경우에만 해당됩니다."
+        },
+        {
+          "option": "예, 하지만 공개적이고, 정적이고, 최종적이어야 합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "동적 바인딩의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "실행 파일의 크기를 줄입니다."
+        },
+        {
+          "option": "런타임에 호출할 메서드 구현을 결정합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "메소드에 대한 무단 액세스를 방지합니다."
+        },
+        {
+          "option": "컴파일 중에 코드를 최적화합니다."
+        }
+      ]
+    },
+    {
+      "question": "지역 변수와 함수 호출 프레임을 저장하는 데 일반적으로 사용되는 메모리 영역은 무엇입니까?",
+      "options": [
+        {
+          "option": "힙"
+        },
+        {
+          "option": "코드 세그먼트"
+        },
+        {
+          "option": "스택",
+          "is_answer": true
+        },
+        {
+          "option": "데이터 세그먼트"
+        }
+      ]
+    },
+    {
+      "question": "힙 할당의 주요 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "범위별 자동 할당 해제"
+        },
+        {
+          "option": "LIFO 액세스 패턴"
+        },
+        {
+          "option": "런타임 시 동적 메모리 할당",
+          "is_answer": true
+        },
+        {
+          "option": "컴파일 타임에 결정되는 고정 크기"
+        }
+      ]
+    },
+    {
+      "question": "프로그램이 힙에 할당된 메모리 할당을 취소하지 못하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "매달린 포인터"
+        },
+        {
+          "option": "메모리 누수",
+          "is_answer": true
+        },
+        {
+          "option": "분할 오류"
+        },
+        {
+          "option": "스택 오버플로"
+        }
+      ]
+    },
+    {
+      "question": "매달린 포인터란 무엇입니까?",
+      "options": [
+        {
+          "option": "초기화되지 않은 포인터"
+        },
+        {
+          "option": "null 값을 가리키는 포인터"
+        },
+        {
+          "option": "할당이 취소된 메모리 위치를 가리키는 포인터",
+          "is_answer": true
+        },
+        {
+          "option": "스택 제한을 초과하는 포인터"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 스택 메모리에 대한 설명으로 옳은 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU에 의해 자동으로 관리됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "함수가 반환된 후에도 지속됩니다."
+        },
+        {
+          "option": "힙 메모리보다 느림"
+        },
+        {
+          "option": "대용량 객체 저장에 사용됩니다."
+        }
+      ]
+    },
+    {
+      "question": "메모리 관리에 대한 LIFO 원칙을 따르는 데이터 구조는 무엇입니까?",
+      "options": [
+        {
+          "option": "대기열"
+        },
+        {
+          "option": "스택",
+          "is_answer": true
+        },
+        {
+          "option": "힙"
+        },
+        {
+          "option": "연결리스트"
+        }
+      ]
+    },
+    {
+      "question": "스택 오버플로 오류의 주요 원인은 무엇입니까?",
+      "options": [
+        {
+          "option": "매달린 포인터"
+        },
+        {
+          "option": "메모리 누수"
+        },
+        {
+          "option": "과도한 힙 할당"
+        },
+        {
+          "option": "심층 또는 무한 재귀",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "C++에서 힙에 메모리를 할당하는 데 사용되는 연산자는 무엇입니까?",
+      "options": [
+        {
+          "option": "할당"
+        },
+        {
+          "option": "malloc"
+        },
+        {
+          "option": "창조하다"
+        },
+        {
+          "option": "새로운",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "일반적으로 크기가 더 큰 메모리 영역은 무엇입니까?",
+      "options": [
+        {
+          "option": "스택"
+        },
+        {
+          "option": "레지스터"
+        },
+        {
+          "option": "힙",
+          "is_answer": true
+        },
+        {
+          "option": "캐시"
+        }
+      ]
+    },
+    {
+      "question": "매달려 있는 포인터에 액세스하려고 하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "스택 정리"
+        },
+        {
+          "option": "힙 압축"
+        },
+        {
+          "option": "정의되지 않은 동작",
+          "is_answer": true
+        },
+        {
+          "option": "자동 메모리 복구"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 메모리 누수의 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "더 빠른 실행"
+        },
+        {
+          "option": "스택 공간 증가"
+        },
+        {
+          "option": "힙 조각화 감소"
+        },
+        {
+          "option": "시스템 성능 저하",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "지역 변수는 어느 메모리 세그먼트에 저장됩니까?",
+      "options": [
+        {
+          "option": "힙"
+        },
+        {
+          "option": "스택",
+          "is_answer": true
+        },
+        {
+          "option": "정적"
+        },
+        {
+          "option": "글로벌"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 힙 메모리에 대한 설명으로 옳은 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "C/C++와 같은 언어에서는 수동 관리가 필요합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "스택 메모리보다 빠르다"
+        },
+        {
+          "option": "기능이 끝나면 자동으로 지워집니다."
+        },
+        {
+          "option": "스택 크기에 따라 제한됩니다."
+        }
+      ]
+    },
+    {
+      "question": "스택 할당의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "빠른 할당 및 할당 해제",
+          "is_answer": true
+        },
+        {
+          "option": "큰 물건을 보관하는 능력"
+        },
+        {
+          "option": "크기의 유연성"
+        },
+        {
+          "option": "함수 호출 전반에 걸친 지속성"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 매달린 포인터의 일반적인 원인은 무엇입니까?",
+      "options": [
+        {
+          "option": "new를 사용하여 메모리 할당"
+        },
+        {
+          "option": "지역 변수의 주소 반환",
+          "is_answer": true
+        },
+        {
+          "option": "값으로 인수 전달"
+        },
+        {
+          "option": "전역 변수 사용"
+        }
+      ]
+    },
+    {
+      "question": "스택에 할당된 변수의 범위는 무엇입니까?",
+      "options": [
+        {
+          "option": "전체 프로그램에 대한 글로벌"
+        },
+        {
+          "option": "프로그램이 종료될 때까지"
+        },
+        {
+          "option": "모든 스레드에서 접근 가능"
+        },
+        {
+          "option": "펑션 블록에 국한됨",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "특히 힙과 관련된 메모리 관리 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "스택 오버플로"
+        },
+        {
+          "option": "메모리 조각화",
+          "is_answer": true
+        },
+        {
+          "option": "LIFO 위반"
+        },
+        {
+          "option": "함수 호출 오버헤드"
+        }
+      ]
+    },
+    {
+      "question": "'free' 또는 'delete' 키워드의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "포인터 초기화"
+        },
+        {
+          "option": "새 메모리 할당"
+        },
+        {
+          "option": "힙 메모리 할당 해제",
+          "is_answer": true
+        },
+        {
+          "option": "스택 지우기"
+        }
+      ]
+    },
+    {
+      "question": "C와 같은 언어에서 프로그래머는 어떤 메모리 유형을 관리합니까?",
+      "options": [
+        {
+          "option": "스택"
+        },
+        {
+          "option": "레지스터"
+        },
+        {
+          "option": "코드"
+        },
+        {
+          "option": "힙",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "스택 할당과 힙 할당의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "스택은 자동, 힙은 수동",
+          "is_answer": true
+        },
+        {
+          "option": "스택은 객체용, 힙은 프리미티브용"
+        },
+        {
+          "option": "스택은 수동, 힙은 자동"
+        },
+        {
+          "option": "스택은 느리고 힙은 더 빠릅니다."
+        }
+      ]
+    },
+    {
+      "question": "변수의 메모리 주소를 얻는 데 사용되는 연산자는 무엇입니까?",
+      "options": [
+        {
+          "option": "*(역참조 연산자)"
+        },
+        {
+          "option": ". (도트 연산자)"
+        },
+        {
+          "option": "&(주소 연산자)",
+          "is_answer": true
+        },
+        {
+          "option": "-> (화살표 연산자)"
+        }
+      ]
+    },
+    {
+      "question": "역참조 연산자(*)가 포인터에 적용될 때 어떤 역할을 합니까?",
+      "options": [
+        {
+          "option": "포인터에 저장된 주소의 값에 액세스합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "포인터 자체의 메모리 주소를 반환합니다."
+        },
+        {
+          "option": "포인터를 삭제합니다."
+        },
+        {
+          "option": "포인터 주소를 증가시킵니다."
+        }
+      ]
+    },
+    {
+      "question": "널 포인터의 값은 무엇입니까?",
+      "options": [
+        {
+          "option": "임의의 메모리 주소"
+        },
+        {
+          "option": "RAM의 첫 번째 바이트 주소"
+        },
+        {
+          "option": "0 또는 NULL",
+          "is_answer": true
+        },
+        {
+          "option": "스택 포인터의 주소"
+        }
+      ]
+    },
+    {
+      "question": "'p'가 정수 포인터라면 'p++'는 무엇을 합니까?",
+      "options": [
+        {
+          "option": "p가 가리키는 값을 1씩 증가시킵니다."
+        },
+        {
+          "option": "정수 크기만큼 주소를 증가시킵니다.",
+          "is_answer": true
+        },
+        {
+          "option": "컴파일 오류 발생"
+        },
+        {
+          "option": "포인터 주소를 1바이트씩 증가시킵니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 정수에 대한 포인터를 선언하는 유효한 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "ptr int *;"
+        },
+        {
+          "option": "정수 ptr;"
+        },
+        {
+          "option": "int *ptr;",
+          "is_answer": true
+        },
+        {
+          "option": "*int ptr;"
+        }
+      ]
+    },
+    {
+      "question": "64비트 시스템에서 포인터 변수의 크기는 얼마입니까?",
+      "options": [
+        {
+          "option": "2바이트"
+        },
+        {
+          "option": "8바이트",
+          "is_answer": true
+        },
+        {
+          "option": "16바이트"
+        },
+        {
+          "option": "4바이트"
+        }
+      ]
+    },
+    {
+      "question": "널 포인터를 역참조하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "0을 반환합니다."
+        },
+        {
+          "option": "기억의 시작을 가리킨다"
+        },
+        {
+          "option": "새로운 메모리를 할당합니다."
+        },
+        {
+          "option": "정의되지 않은 동작(일반적으로 충돌)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 포인터 연산에 대한 설명으로 옳은 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "포인터가 가리키는 데이터 유형에 따라 다릅니다.",
+          "is_answer": true
+        },
+        {
+          "option": "항상 바이트 단위로 수행됩니다."
+        },
+        {
+          "option": "부동 소수점 숫자에서만 작동합니다."
+        },
+        {
+          "option": "C에서는 허용되지 않습니다."
+        }
+      ]
+    },
+    {
+      "question": "'매달린 포인터'란 무엇입니까?",
+      "options": [
+        {
+          "option": "null 값을 가리키는 포인터"
+        },
+        {
+          "option": "초기화되지 않은 포인터"
+        },
+        {
+          "option": "해제된 메모리 위치를 가리키는 포인터",
+          "is_answer": true
+        },
+        {
+          "option": "너무 큰 포인터"
+        }
+      ]
+    },
+    {
+      "question": "동일한 유형의 두 포인터에 대해 뺄셈을 수행할 수 있습니까?",
+      "options": [
+        {
+          "option": "예, 그 사이의 요소 수를 제공합니다",
+          "is_answer": true
+        },
+        {
+          "option": "아니요, 불법입니다"
+        },
+        {
+          "option": "동일한 주소를 가리키는 경우에만"
+        },
+        {
+          "option": "예, 바이트 단위로 차이가 납니다"
+        }
+      ]
+    },
+    {
+      "question": "포인터에 대한 포인터란 무엇입니까?",
+      "options": [
+        {
+          "option": "다른 포인터의 주소를 저장하는 변수",
+          "is_answer": true
+        },
+        {
+          "option": "두 변수를 가리키는 포인터"
+        },
+        {
+          "option": "상수를 가리키는 포인터"
+        },
+        {
+          "option": "크기가 두 배인 포인터"
+        }
+      ]
+    },
+    {
+      "question": "상수 포인터를 선언하는 데 사용되는 키워드는 무엇입니까?",
+      "options": [
+        {
+          "option": "정적"
+        },
+        {
+          "option": "휘발성"
+        },
+        {
+          "option": "const",
+          "is_answer": true
+        },
+        {
+          "option": "외부"
+        }
+      ]
+    },
+    {
+      "question": "포인터 'p'에 정수 'n'을 더한 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "주소는 n * sizeof(type)만큼 앞으로 이동합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "주소가 n바이트 앞으로 이동합니다."
+        },
+        {
+          "option": "주소의 값이 n만큼 증가합니다."
+        },
+        {
+          "option": "포인터가 유효하지 않게 됨"
+        }
+      ]
+    },
+    {
+      "question": "포인터를 사용하여 구조체의 멤버에 액세스하는 데 사용되는 연산자는 무엇입니까?",
+      "options": [
+        {
+          "option": "."
+        },
+        {
+          "option": "&"
+        },
+        {
+          "option": "->",
+          "is_answer": true
+        },
+        {
+          "option": "::"
+        }
+      ]
+    },
+    {
+      "question": "무효 포인터란 무엇입니까?",
+      "options": [
+        {
+          "option": "함수 주소를 보유하는 포인터"
+        },
+        {
+          "option": "모든 데이터 유형을 가리킬 수 있는 포인터",
+          "is_answer": true
+        },
+        {
+          "option": "삭제된 포인터"
+        },
+        {
+          "option": "아무것도 가리키지 않는 포인터"
+        }
+      ]
+    },
+    {
+      "question": "void 포인터를 직접 역참조할 수 있나요?",
+      "options": [
+        {
+          "option": "예, 다른 포인터처럼 작동합니다"
+        },
+        {
+          "option": "아니요, 먼저 유형 캐스팅을 수행해야 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "C++에서만"
+        },
+        {
+          "option": "정수를 가리키는 경우에만"
+        }
+      ]
+    },
+    {
+      "question": "'p = &x'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "x의 주소를 포인터 p에 할당합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "x와 p를 비교합니다."
+        },
+        {
+          "option": "p의 값을 x에 복사합니다."
+        },
+        {
+          "option": "x의 값을 p에 할당합니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 유효한 포인터 초기화는 무엇입니까?",
+      "options": [
+        {
+          "option": "int *p = *x;"
+        },
+        {
+          "option": "int *p = x;"
+        },
+        {
+          "option": "int *p = &x;",
+          "is_answer": true
+        },
+        {
+          "option": "int p = &x;"
+        }
+      ]
+    },
+    {
+      "question": "C에서 포인터의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU 속도를 높이려면"
+        },
+        {
+          "option": "코드를 읽기 어렵게 만들려면"
+        },
+        {
+          "option": "동적 메모리 할당 및 효율적인 배열 처리",
+          "is_answer": true
+        },
+        {
+          "option": "변수를 완전히 바꾸려면"
+        }
+      ]
+    },
+    {
+      "question": "배열 'arr'의 첫 번째 요소의 주소는 무엇입니까?",
+      "options": [
+        {
+          "option": "도착 또는 &arr[0]",
+          "is_answer": true
+        },
+        {
+          "option": "&arr"
+        },
+        {
+          "option": "도착[0]"
+        },
+        {
+          "option": "*arr"
+        }
+      ]
+    },
+    {
+      "question": "Mark-and-Sweep 알고리즘의 어떤 단계가 루트 세트부터 시작하여 도달 가능한 모든 객체를 식별합니까?",
+      "options": [
+        {
+          "option": "스윕 단계"
+        },
+        {
+          "option": "마크 단계",
+          "is_answer": true
+        },
+        {
+          "option": "할당 단계"
+        },
+        {
+          "option": "콤팩트 단계"
+        }
+      ]
+    },
+    {
+      "question": "가비지 수집에서 참조 계산의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "순환 참조를 처리할 수 없음",
+          "is_answer": true
+        },
+        {
+          "option": "메모리 조각화"
+        },
+        {
+          "option": "느린 할당 속도"
+        },
+        {
+          "option": "높은 CPU 오버헤드"
+        }
+      ]
+    },
+    {
+      "question": "Generational GC에서 새로 생성된 객체는 일반적으로 어디에 할당되나요?",
+      "options": [
+        {
+          "option": "젊은 세대(보육원)",
+          "is_answer": true
+        },
+        {
+          "option": "영구 세대"
+        },
+        {
+          "option": "구세대(종신형)"
+        },
+        {
+          "option": "메타스페이스"
+        }
+      ]
+    },
+    {
+      "question": "C++ 메모리 관리 측면에서 RAII는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "초기화 시 런타임 액세스"
+        },
+        {
+          "option": "구현 시 읽기 액세스"
+        },
+        {
+          "option": "구현 중 리소스 할당"
+        },
+        {
+          "option": "자원 획득은 초기화입니다",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Mark-and-Sweep에서 Sweep 단계의 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "접근할 수 없는 객체로부터 메모리 회수",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 사용량 줄이기"
+        },
+        {
+          "option": "살아있는 객체 식별"
+        },
+        {
+          "option": "메모리 누수 방지"
+        }
+      ]
+    },
+    {
+      "question": "참조 횟수가 0으로 떨어지면 객체는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "다음 GC 주기로 표시됩니다."
+        },
+        {
+          "option": "수집가는 이를 무시합니다."
+        },
+        {
+          "option": "구세대로 옮겨졌네요"
+        },
+        {
+          "option": "즉시 할당 해제됩니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "세대 GC 알고리즘이 비세대 GC 알고리즘보다 성능이 더 좋은 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "그들은 CPU 사용을 피합니다"
+        },
+        {
+          "option": "대부분의 물체는 일찍 죽는다",
+          "is_answer": true
+        },
+        {
+          "option": "RAM을 덜 사용합니다."
+        },
+        {
+          "option": "루트 세트가 필요하지 않습니다."
+        }
+      ]
+    },
+    {
+      "question": "C++에서 소멸자는 언제 자동으로 호출됩니까?",
+      "options": [
+        {
+          "option": "객체가 범위를 벗어날 때",
+          "is_answer": true
+        },
+        {
+          "option": "메모리가 꽉 찼을 때"
+        },
+        {
+          "option": "CPU가 유휴 상태일 때"
+        },
+        {
+          "option": "프로그램이 시작되면"
+        }
+      ]
+    },
+    {
+      "question": "'마크' 단계의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "객체 그래프를 탐색하고 도달 가능한 객체를 표시하려면",
+          "is_answer": true
+        },
+        {
+          "option": "기억을 지우려면"
+        },
+        {
+          "option": "힙을 압축하려면"
+        },
+        {
+          "option": "참조를 계산하려면"
+        }
+      ]
+    },
+    {
+      "question": "메모리 조각화에 취약한 가비지 수집 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "GC 복사 중"
+        },
+        {
+          "option": "마크 앤 컴팩트"
+        },
+        {
+          "option": "세대별 GC"
+        },
+        {
+          "option": "표시 및 스윕",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RAII의 가장 큰 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "자동 자원 관리",
+          "is_answer": true
+        },
+        {
+          "option": "메모리 사용량 감소"
+        },
+        {
+          "option": "단순화된 구문"
+        },
+        {
+          "option": "더 빠른 실행 속도"
+        }
+      ]
+    },
+    {
+      "question": "가비지 컬렉션의 'Stop-the-world' 이벤트는 무엇인가요?",
+      "options": [
+        {
+          "option": "프로그램 종료"
+        },
+        {
+          "option": "기억 속의 충돌"
+        },
+        {
+          "option": "GC 수행을 위해 애플리케이션 스레드 일시중지",
+          "is_answer": true
+        },
+        {
+          "option": "하드웨어 오류"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 참조 카운팅에서 순환 참조를 처리하는 일반적인 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "마크 앤 스윕 콜렉터 사용"
+        },
+        {
+          "option": "약한 포인터 사용",
+          "is_answer": true
+        },
+        {
+          "option": "객체 삭제"
+        },
+        {
+          "option": "카운터 늘리기"
+        }
+      ]
+    },
+    {
+      "question": "GC에서 '컴팩트' 단계의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "모든 객체를 삭제하려면"
+        },
+        {
+          "option": "조각화를 줄이기 위해 객체를 함께 이동하려면",
+          "is_answer": true
+        },
+        {
+          "option": "개체를 새 스레드에 복사하려면"
+        },
+        {
+          "option": "메모리 크기를 늘리려면"
+        }
+      ]
+    },
+    {
+      "question": "Generational GC에서 '승격'이란 무엇인가요?",
+      "options": [
+        {
+          "option": "새 개체 만들기"
+        },
+        {
+          "option": "객체 삭제"
+        },
+        {
+          "option": "객체를 Young Generation에서 Old Generation으로 옮기기",
+          "is_answer": true
+        },
+        {
+          "option": "힙 크기 조정"
+        }
+      ]
+    },
+    {
+      "question": "RAII를 사용하는 것으로 유명한 언어는 무엇입니까?",
+      "options": [
+        {
+          "option": "파이썬"
+        },
+        {
+          "option": "자바스크립트"
+        },
+        {
+          "option": "자바"
+        },
+        {
+          "option": "C++",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "가비지 수집의 맥락에서 '루트'란 무엇입니까?",
+      "options": [
+        {
+          "option": "도달가능성 분석의 출발점",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 캐시"
+        },
+        {
+          "option": "운영 체제"
+        },
+        {
+          "option": "주요 기억"
+        }
+      ]
+    },
+    {
+      "question": "'복사' GC 알고리즘의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "두 배의 메모리 공간이 필요합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "스레드를 지원하지 않습니다."
+        },
+        {
+          "option": "매우 느립니다"
+        },
+        {
+          "option": "순환 참조를 처리할 수 없습니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 일반적인 Mark-and-Sweep 수집기의 단계가 아닌 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "청소"
+        },
+        {
+          "option": "마킹"
+        },
+        {
+          "option": "참조 카운팅",
+          "is_answer": true
+        },
+        {
+          "option": "압축"
+        }
+      ]
+    },
+    {
+      "question": "C++에서 소멸자가 예외를 throw하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "예외는 무시됩니다"
+        },
+        {
+          "option": "프로그램 종료로 이어질 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "메모리가 자동으로 해제됩니다."
+        },
+        {
+          "option": "프로그램은 정상적으로 진행됩니다"
+        }
+      ]
+    },
+    {
+      "question": "코드가 프로그래밍 언어의 문법 규칙을 위반하면 어떤 유형의 오류가 발생합니까?",
+      "options": [
+        {
+          "option": "논리 오류"
+        },
+        {
+          "option": "의미론적 오류"
+        },
+        {
+          "option": "구문 오류",
+          "is_answer": true
+        },
+        {
+          "option": "런타임 오류"
+        }
+      ]
+    },
+    {
+      "question": "예외 발생 여부에 관계없이 실행이 보장되는 try-catch 구조의 블록은 무엇입니까?",
+      "options": [
+        {
+          "option": "마침내",
+          "is_answer": true
+        },
+        {
+          "option": "시도하다"
+        },
+        {
+          "option": "잡기"
+        },
+        {
+          "option": "던져"
+        }
+      ]
+    },
+    {
+      "question": "'던지다' 또는 '올리다' 진술의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "새 변수를 정의하려면"
+        },
+        {
+          "option": "프로그램을 즉시 종료하려면"
+        },
+        {
+          "option": "기존 오류를 잡으려면"
+        },
+        {
+          "option": "예외를 명시적으로 트리거하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "0으로 나누는 등 프로그램 실행 중에 발생하는 오류는 무엇입니까?",
+      "options": [
+        {
+          "option": "컴파일 타임 오류"
+        },
+        {
+          "option": "구문 오류"
+        },
+        {
+          "option": "런타임 오류",
+          "is_answer": true
+        },
+        {
+          "option": "링커 오류"
+        }
+      ]
+    },
+    {
+      "question": "사용자 정의 예외를 만드는 주된 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "애플리케이션별 시나리오에 대한 특정 오류 정보를 제공하려면",
+          "is_answer": true
+        },
+        {
+          "option": "컴파일러 검사를 우회하려면"
+        },
+        {
+          "option": "코드를 더 빠르게 실행하려면"
+        },
+        {
+          "option": "메모리 사용량을 줄이려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 논리 오류는 무엇입니까?",
+      "options": [
+        {
+          "option": "계산에 잘못된 수식 사용",
+          "is_answer": true
+        },
+        {
+          "option": "0으로 나누기"
+        },
+        {
+          "option": "세미콜론이 누락되었습니다."
+        },
+        {
+          "option": "범위를 벗어난 배열 인덱스에 액세스"
+        }
+      ]
+    },
+    {
+      "question": "예외가 발생했지만 어떤 catch 블록에서도 포착되지 않으면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "예외는 무시됩니다"
+        },
+        {
+          "option": "프로그램이 비정상적으로 종료됩니다",
+          "is_answer": true
+        },
+        {
+          "option": "컴파일러가 자동으로 수정합니다."
+        },
+        {
+          "option": "프로그램은 정상적으로 진행됩니다"
+        }
+      ]
+    },
+    {
+      "question": "예외를 발생시킬 수 있는 코드 블록을 정의하는 데 사용되는 키워드는 무엇입니까?",
+      "options": [
+        {
+          "option": "던져"
+        },
+        {
+          "option": "잡기"
+        },
+        {
+          "option": "시도하다",
+          "is_answer": true
+        },
+        {
+          "option": "마침내"
+        }
+      ]
+    },
+    {
+      "question": "'catch' 블록의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "새로운 예외 클래스를 선언하려면"
+        },
+        {
+          "option": "강제로 오류가 발생하도록 하려면"
+        },
+        {
+          "option": "항상 실행되는 코드를 정의하려면"
+        },
+        {
+          "option": "try 블록에서 발생한 예외를 처리하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 사용자 정의 예외에 대한 설명으로 옳은 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "OS에 의해 자동으로 처리됩니다."
+        },
+        {
+          "option": "기본 예외 클래스에서 상속해야 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "수동으로 던질 수는 없습니다."
+        },
+        {
+          "option": "구문 오류에만 사용됩니다."
+        }
+      ]
+    },
+    {
+      "question": "오류와 예외의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "예외는 오류보다 더 심각합니다."
+        },
+        {
+          "option": "런타임에 오류가 발생하고 컴파일 타임에 예외가 발생합니다."
+        },
+        {
+          "option": "오류는 일반적으로 복구할 수 없지만 예외는 처리할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "차이가 없습니다"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 런타임 오류의 일반적인 원인은 무엇입니까?",
+      "options": [
+        {
+          "option": "잘못된 들여쓰기"
+        },
+        {
+          "option": "닫는 중괄호가 없습니다."
+        },
+        {
+          "option": "Null 참조에 액세스",
+          "is_answer": true
+        },
+        {
+          "option": "키워드에 오타가 있음"
+        }
+      ]
+    },
+    {
+      "question": "'finally' 블록의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "새로운 예외를 발생시키려면"
+        },
+        {
+          "option": "특정 예외를 포착하려면"
+        },
+        {
+          "option": "프로그램의 논리를 정의하려면"
+        },
+        {
+          "option": "파일이나 연결 닫기와 같은 정리 작업을 수행하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "단일 try 블록에 여러 개의 catch 블록이 있을 수 있나요?",
+      "options": [
+        {
+          "option": "아니요, 하나의 catch 블록만 허용됩니다."
+        },
+        {
+          "option": "finally 블록이 없는 경우에만"
+        },
+        {
+          "option": "예외가 동일한 유형인 경우에만"
+        },
+        {
+          "option": "예, 다양한 유형의 예외를 처리하기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 컴파일 타임 오류는 무엇입니까?",
+      "options": [
+        {
+          "option": "0으로 나누기"
+        },
+        {
+          "option": "구문 오류",
+          "is_answer": true
+        },
+        {
+          "option": "널 포인터 예외"
+        },
+        {
+          "option": "논리 오류"
+        }
+      ]
+    },
+    {
+      "question": "발생하지 않은 예외를 잡으려고 하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "finally 블록을 건너뜁니다."
+        },
+        {
+          "option": "컴파일러에서 오류가 발생합니다."
+        },
+        {
+          "option": "프로그램이 충돌합니다"
+        },
+        {
+          "option": "catch 블록은 단순히 무시됩니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "예외 처리에 대한 모범 사례는 무엇입니까?",
+      "options": [
+        {
+          "option": "일반적인 예외가 아닌 특정 예외를 포착하세요.",
+          "is_answer": true
+        },
+        {
+          "option": "단일 블록으로 모든 예외 잡기"
+        },
+        {
+          "option": "메인 메소드에서만 예외를 잡아라"
+        },
+        {
+          "option": "모든 예외 무시"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 논리 오류는 무엇입니까?",
+      "options": [
+        {
+          "option": "정의되지 않은 변수"
+        },
+        {
+          "option": "유형 불일치"
+        },
+        {
+          "option": "브래킷이 누락되었습니다."
+        },
+        {
+          "option": "무한 루프",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "catch 블록 내 'throw' 키워드의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 높은 수준의 호출자가 처리할 수 있도록 포착된 예외를 다시 발생시키려면",
+          "is_answer": true
+        },
+        {
+          "option": "프로그램을 중지하려면"
+        },
+        {
+          "option": "새로운 오류를 정의하려면"
+        },
+        {
+          "option": "기억을 지우려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 오류 유형이 아닌 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "구문 오류"
+        },
+        {
+          "option": "논리 오류"
+        },
+        {
+          "option": "런타임 오류"
+        },
+        {
+          "option": "메모리 오류",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "파일 I/O를 위해 C#에서 'using' 문을 사용하는 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "파일 핸들이 자동으로 닫히고 삭제되도록 하려면",
+          "is_answer": true
+        },
+        {
+          "option": "여러 스레드가 동시에 쓸 수 있도록 하려면"
+        },
+        {
+          "option": "파일 내용을 암호화하려면"
+        },
+        {
+          "option": "파일 읽기 속도를 높이려면"
+        }
+      ]
+    },
+    {
+      "question": "기존 콘텐츠를 덮어쓰지 않고 파일에 데이터를 쓰려면 어떤 모드를 사용해야 합니까?",
+      "options": [
+        {
+          "option": "자르기 모드"
+        },
+        {
+          "option": "추가 모드",
+          "is_answer": true
+        },
+        {
+          "option": "생성 모드"
+        },
+        {
+          "option": "쓰기 모드"
+        }
+      ]
+    },
+    {
+      "question": "BufferedStream을 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "자동으로 파일을 압축합니다."
+        },
+        {
+          "option": "파일 손상을 방지합니다"
+        },
+        {
+          "option": "I/O 작업을 그룹화하여 시스템 호출 수를 줄입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "파일의 모든 바이트에 대한 임의 액세스를 허용합니다."
+        }
+      ]
+    },
+    {
+      "question": "텍스트 파일을 한 줄씩 읽는 데 일반적으로 사용되는 클래스는 무엇입니까?",
+      "options": [
+        {
+          "option": "바이너리리더"
+        },
+        {
+          "option": "파일스트림"
+        },
+        {
+          "option": "스트림리더",
+          "is_answer": true
+        },
+        {
+          "option": "텍스트라이터"
+        }
+      ]
+    },
+    {
+      "question": "존재하지 않는 파일을 읽기 위해 열려고 하면 어떻게 됩니까?",
+      "options": [
+        {
+          "option": "새로운 빈 파일이 생성됩니다."
+        },
+        {
+          "option": "프로그램이 즉시 충돌합니다."
+        },
+        {
+          "option": "시스템이 null을 반환합니다."
+        },
+        {
+          "option": "FileNotFoundException이 발생합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 바이너리 파일에 대한 설명으로 옳은 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "파일 핸들이 필요하지 않습니다."
+        },
+        {
+          "option": "항상 텍스트 파일보다 작습니다."
+        },
+        {
+          "option": "메모장에서만 열 수 있습니다."
+        },
+        {
+          "option": "사람이 읽을 수 없는 형식의 데이터가 포함되어 있습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "파일 핸들이란 무엇입니까?",
+      "options": [
+        {
+          "option": "특정 유형의 파일 확장자"
+        },
+        {
+          "option": "OS에서 관리하는 열린 파일에 대한 추상 참조",
+          "is_answer": true
+        },
+        {
+          "option": "하드 드라이브에 부착된 물리적 핸들"
+        },
+        {
+          "option": "파일 내용을 저장하는 변수"
+        }
+      ]
+    },
+    {
+      "question": "파일에서 원시 바이트를 읽는 데 가장 적합한 스트림 클래스는 무엇입니까?",
+      "options": [
+        {
+          "option": "파일스트림",
+          "is_answer": true
+        },
+        {
+          "option": "텍스트리더"
+        },
+        {
+          "option": "문자열 판독기"
+        },
+        {
+          "option": "스트림리더"
+        }
+      ]
+    },
+    {
+      "question": "스트림 처리에서 'Flush' 메소드의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU의 메모리를 지우려면"
+        },
+        {
+          "option": "스트림을 닫으려면"
+        },
+        {
+          "option": "버퍼링된 데이터를 기본 스토리지에 강제로 쓰려면",
+          "is_answer": true
+        },
+        {
+          "option": "파일을 삭제하려면"
+        }
+      ]
+    },
+    {
+      "question": "국제 문자를 지원하기 위해 텍스트 파일에 가장 일반적으로 사용되는 인코딩은 무엇입니까?",
+      "options": [
+        {
+          "option": "바이너리"
+        },
+        {
+          "option": "아스키"
+        },
+        {
+          "option": "안시"
+        },
+        {
+          "option": "UTF-8",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "파일 I/O에서 'Seek' 메소드의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "파일 이름을 바꾸려면"
+        },
+        {
+          "option": "파일 포인터의 현재 위치를 이동하려면",
+          "is_answer": true
+        },
+        {
+          "option": "파일 권한을 변경하려면"
+        },
+        {
+          "option": "파일에서 특정 문자열을 검색하려면"
+        }
+      ]
+    },
+    {
+      "question": "파일 핸들을 필요 이상으로 오랫동안 열어 두지 말아야 하는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "다른 프로세스가 파일에 액세스하는 것을 방지할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "RAM 속도가 느려집니다."
+        },
+        {
+          "option": "파일이 자동으로 손상됩니다."
+        },
+        {
+          "option": "CPU 전력을 너무 많이 소모합니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 파일 예외를 처리하는 일반적인 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "Switch-Case 문"
+        },
+        {
+          "option": "Try-Catch 블록",
+          "is_answer": true
+        },
+        {
+          "option": "If-Else 문"
+        },
+        {
+          "option": "For 루프"
+        }
+      ]
+    },
+    {
+      "question": "컴퓨팅 맥락에서 'I/O'는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "인터넷/객체"
+        },
+        {
+          "option": "입력/출력",
+          "is_answer": true
+        },
+        {
+          "option": "내부/운영"
+        },
+        {
+          "option": "정수/연산"
+        }
+      ]
+    },
+    {
+      "question": "StreamWriter를 사용하여 파일에 문자열을 쓰는 데 사용되는 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "매장()"
+        },
+        {
+          "option": "텍스트 추가()"
+        },
+        {
+          "option": "저장()"
+        },
+        {
+          "option": "Write() 또는 WriteLine()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "파일을 열 때 파일 스트림의 기본 동작은 무엇입니까?",
+      "options": [
+        {
+          "option": "읽기 전용 액세스",
+          "is_answer": true
+        },
+        {
+          "option": "읽기-쓰기 액세스"
+        },
+        {
+          "option": "독점 액세스"
+        },
+        {
+          "option": "쓰기 전용 액세스"
+        }
+      ]
+    },
+    {
+      "question": "이진 데이터를 읽고 쓰는 데 어떤 클래스가 사용됩니까?",
+      "options": [
+        {
+          "option": "BinaryReader 및 BinaryWriter",
+          "is_answer": true
+        },
+        {
+          "option": "ByteReader 및 ByteWriter"
+        },
+        {
+          "option": "StreamReader 및 StreamWriter"
+        },
+        {
+          "option": "FileStream 및 TextWriter"
+        }
+      ]
+    },
+    {
+      "question": "파일 I/O에서 버퍼링의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "일시적으로 데이터를 메모리에 저장하여 디스크 액세스를 최소화하려면",
+          "is_answer": true
+        },
+        {
+          "option": "보안을 위해 데이터를 암호화하려면"
+        },
+        {
+          "option": "파일 구조의 형식을 지정하려면"
+        },
+        {
+          "option": "파일 크기를 늘리려면"
+        }
+      ]
+    },
+    {
+      "question": "스트림이 읽기를 지원하는지 여부를 나타내는 파일 스트림의 속성은 무엇입니까?",
+      "options": [
+        {
+          "option": "읽기 지원"
+        },
+        {
+          "option": "읽기 가능"
+        },
+        {
+          "option": "읽기 활성화됨"
+        },
+        {
+          "option": "읽기 가능",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "읽기 작업 후 파일 포인터는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "읽은 바이트 수만큼 진행됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "파일의 시작 부분으로 재설정됩니다."
+        },
+        {
+          "option": "계속 같은 위치에 있어요"
+        },
+        {
+          "option": "파일의 끝으로 이동합니다."
+        }
+      ]
+    },
+    {
+      "question": "순수함수란 무엇인가?",
+      "options": [
+        {
+          "option": "외부 상태에 의존하는 함수입니다."
+        },
+        {
+          "option": "전역 변수를 수정하는 함수입니다."
+        },
+        {
+          "option": "동일한 입력에 대해 항상 동일한 출력을 반환하고 부작용이 없는 함수입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "몸체 내부에서 I/O 작업을 수행하는 함수입니다."
+        }
+      ]
+    },
+    {
+      "question": "데이터가 생성된 후에는 수정해서는 안 된다는 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "캡슐화"
+        },
+        {
+          "option": "상속"
+        },
+        {
+          "option": "불변성",
+          "is_answer": true
+        },
+        {
+          "option": "다형성"
+        }
+      ]
+    },
+    {
+      "question": "일급 함수란 무엇입니까?",
+      "options": [
+        {
+          "option": "클래스 내부에 정의된 함수입니다."
+        },
+        {
+          "option": "변수로 처리되고 인수로 전달될 수 있는 함수입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "메인 메소드에서만 호출할 수 있는 함수입니다."
+        },
+        {
+          "option": "다른 함수를 반환할 수 없는 함수입니다."
+        }
+      ]
+    },
+    {
+      "question": "목록의 각 요소를 변환하는 데 사용되는 고차 함수는 무엇입니까?",
+      "options": [
+        {
+          "option": "필터"
+        },
+        {
+          "option": "정렬"
+        },
+        {
+          "option": "지도",
+          "is_answer": true
+        },
+        {
+          "option": "감소"
+        }
+      ]
+    },
+    {
+      "question": "람다 표현식이란 무엇입니까?",
+      "options": [
+        {
+          "option": "특정 이름과 반환 유형을 가진 함수입니다."
+        },
+        {
+          "option": "인라인으로 정의할 수 있는 익명 함수입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "어떤 인수도 취할 수 없는 함수입니다."
+        },
+        {
+          "option": "클래스에 저장되어야 하는 함수입니다."
+        }
+      ]
+    },
+    {
+      "question": "조건에 따라 목록에서 요소를 선택하는 데 사용되는 함수는 무엇입니까?",
+      "options": [
+        {
+          "option": "지도"
+        },
+        {
+          "option": "ForEach"
+        },
+        {
+          "option": "감소"
+        },
+        {
+          "option": "필터",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'Reduce' 기능의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "목록을 오름차순으로 정렬합니다."
+        },
+        {
+          "option": "목록의 모든 요소를 단일 값으로 결합합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "목록에서 요소를 제거합니다."
+        },
+        {
+          "option": "목록의 값을 두 배로 늘립니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 불변성의 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 빠른 메모리 할당."
+        },
+        {
+          "option": "더 쉬운 디버깅 및 스레드 안전성.",
+          "is_answer": true
+        },
+        {
+          "option": "자동 가비지 수집."
+        },
+        {
+          "option": "CPU 사용량이 감소했습니다."
+        }
+      ]
+    },
+    {
+      "question": "고차 함수란 무엇입니까?",
+      "options": [
+        {
+          "option": "매개변수가 없는 함수입니다."
+        },
+        {
+          "option": "모듈의 최상위 수준에서 정의되는 함수입니다."
+        },
+        {
+          "option": "자신을 재귀적으로 호출하는 함수입니다."
+        },
+        {
+          "option": "다른 함수를 인수로 사용하거나 하나를 반환하는 함수입니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "함수형 프로그래밍에서 부작용이란 무엇입니까?",
+      "options": [
+        {
+          "option": "함수의 반환 값입니다."
+        },
+        {
+          "option": "함수에 전달된 인수입니다."
+        },
+        {
+          "option": "함수 범위 밖의 상태 변경입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "함수 내부에 정의된 지역 변수입니다."
+        }
+      ]
+    },
+    {
+      "question": "함수를 변수에 할당할 수 있는 개념은 무엇입니까?",
+      "options": [
+        {
+          "option": "일류 기능",
+          "is_answer": true
+        },
+        {
+          "option": "추상화"
+        },
+        {
+          "option": "상속"
+        },
+        {
+          "option": "캡슐화"
+        }
+      ]
+    },
+    {
+      "question": "배열에서 'map'을 사용하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "배열이 문자열로 변환됩니다."
+        },
+        {
+          "option": "원래 배열이 제자리에서 수정됩니다."
+        },
+        {
+          "option": "모든 요소에 대해 함수를 호출한 결과로 새 배열이 생성됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "배열이 메모리에서 삭제됩니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 함수형 프로그래밍의 주요 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "선언적 스타일",
+          "is_answer": true
+        },
+        {
+          "option": "변경 가능한 상태를 많이 사용함"
+        },
+        {
+          "option": "명령형 스타일"
+        },
+        {
+          "option": "객체 계층에 집중"
+        }
+      ]
+    },
+    {
+      "question": "람다 표현식을 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "자동 메모리 관리."
+        },
+        {
+          "option": "비공개 클래스 멤버에 액세스할 수 있습니다."
+        },
+        {
+          "option": "표준 기능보다 성능이 뛰어납니다."
+        },
+        {
+          "option": "짧은 작업을 위한 간결하고 읽기 쉬운 코드입니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'필터' 함수는 무엇을 반환합니까?",
+      "options": [
+        {
+          "option": "일치하는 요소가 있는지 나타내는 부울 값입니다."
+        },
+        {
+          "option": "원본 컬렉션이 수정되었습니다."
+        },
+        {
+          "option": "조건을 만족하는 요소만 포함하는 새 컬렉션입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "조건을 만족하는 요소의 개수입니다."
+        }
+      ]
+    },
+    {
+      "question": "상태 공유와 변경 가능한 데이터를 방지하는 원칙은 무엇인가요?",
+      "options": [
+        {
+          "option": "캡슐화"
+        },
+        {
+          "option": "상속"
+        },
+        {
+          "option": "불변성",
+          "is_answer": true
+        },
+        {
+          "option": "다형성"
+        }
+      ]
+    },
+    {
+      "question": "함수형 프로그래밍에서 함수가 다른 함수를 반환할 수 있나요?",
+      "options": [
+        {
+          "option": "언어가 클래스를 지원하는 경우에만 가능합니다."
+        },
+        {
+          "option": "아니요, 스택 오버플로가 발생합니다."
+        },
+        {
+          "option": "아니요, 함수는 기본 값만 반환할 수 있습니다."
+        },
+        {
+          "option": "예, 이것이 고차 함수의 핵심 개념입니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "초기값이 없는 빈 목록에 'reduce'를 적용한 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "오류 또는 예외입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "널."
+        },
+        {
+          "option": "영."
+        },
+        {
+          "option": "빈 목록입니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 'map'의 일반적인 사용 사례는 무엇입니까?",
+      "options": [
+        {
+          "option": "문자열 목록을 대문자로 변환합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "목록에 있는 모든 숫자의 합을 구합니다."
+        },
+        {
+          "option": "목록에서 중복 항목을 제거합니다."
+        },
+        {
+          "option": "모든 요소가 긍정적인지 확인합니다."
+        }
+      ]
+    },
+    {
+      "question": "함수형 프로그래밍이 동시성에 좋은 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "더 많은 스레드를 사용하기 때문입니다."
+        },
+        {
+          "option": "수동 메모리 관리가 필요하기 때문입니다."
+        },
+        {
+          "option": "전역 변수를 강제로 사용하기 때문입니다."
+        },
+        {
+          "option": "불변 데이터는 경쟁 조건을 제거하기 때문입니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "실행되기 전에 고급 소스 코드를 한꺼번에 기계 코드로 변환하는 번역기는 무엇입니까?",
+      "options": [
+        {
+          "option": "어셈블러"
+        },
+        {
+          "option": "통역사"
+        },
+        {
+          "option": "컴파일러",
+          "is_answer": true
+        },
+        {
+          "option": "링커"
+        }
+      ]
+    },
+    {
+      "question": "Java 컴파일러의 기본 출력은 무엇입니까?",
+      "options": [
+        {
+          "option": "조립코드"
+        },
+        {
+          "option": "바이트코드",
+          "is_answer": true
+        },
+        {
+          "option": "소스 코드"
+        },
+        {
+          "option": "기계코드"
+        }
+      ]
+    },
+    {
+      "question": "Java 플랫폼에서 바이트코드를 실행하는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "JVM",
+          "is_answer": true
+        },
+        {
+          "option": "JIT"
+        },
+        {
+          "option": "어셈블러"
+        },
+        {
+          "option": "컴파일러"
+        }
+      ]
+    },
+    {
+      "question": "컴파일러와 관련하여 JIT는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "자바인타임"
+        },
+        {
+          "option": "공동 내부 번역가"
+        },
+        {
+          "option": "적시",
+          "is_answer": true
+        },
+        {
+          "option": "방금 통합된 도구"
+        }
+      ]
+    },
+    {
+      "question": "실행 중에 코드를 한 줄씩 처리하는 변환기는 무엇입니까?",
+      "options": [
+        {
+          "option": "어셈블러"
+        },
+        {
+          "option": "컴파일러"
+        },
+        {
+          "option": "링커"
+        },
+        {
+          "option": "통역사",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "JIT 컴파일러의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "낮은 메모리 사용량"
+        },
+        {
+          "option": "더 작은 바이너리 크기"
+        },
+        {
+          "option": "실행 속도 향상",
+          "is_answer": true
+        },
+        {
+          "option": "더 쉬운 디버깅"
+        }
+      ]
+    },
+    {
+      "question": "어셈블리 언어를 기계어 코드로 변환하는 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "로더"
+        },
+        {
+          "option": "어셈블러",
+          "is_answer": true
+        },
+        {
+          "option": "통역사"
+        },
+        {
+          "option": "컴파일러"
+        }
+      ]
+    },
+    {
+      "question": "컴파일러에 대한 입력은 무엇입니까?",
+      "options": [
+        {
+          "option": "소스 코드",
+          "is_answer": true
+        },
+        {
+          "option": "바이트코드"
+        },
+        {
+          "option": "기계코드"
+        },
+        {
+          "option": "개체 코드"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 인터프리터 언어의 특징으로 가장 거리가 먼 것은?",
+      "options": [
+        {
+          "option": "더 빠른 실행"
+        },
+        {
+          "option": "플랫폼 독립성",
+          "is_answer": true
+        },
+        {
+          "option": "직접 하드웨어 액세스"
+        },
+        {
+          "option": "정적 타이핑"
+        }
+      ]
+    },
+    {
+      "question": ".NET 프레임워크에서 CLR은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "컴파일러 언어 런타임"
+        },
+        {
+          "option": "공용 언어 런타임",
+          "is_answer": true
+        },
+        {
+          "option": "공통 논리 런타임"
+        },
+        {
+          "option": "중앙 언어 런타임"
+        }
+      ]
+    },
+    {
+      "question": "어떤 변환기가 실행 파일을 생성합니까?",
+      "options": [
+        {
+          "option": "컴파일러",
+          "is_answer": true
+        },
+        {
+          "option": "통역사"
+        },
+        {
+          "option": "어셈블러"
+        },
+        {
+          "option": "디버거"
+        }
+      ]
+    },
+    {
+      "question": "링커의 주요 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "디버깅 코드"
+        },
+        {
+          "option": "소스 코드 번역"
+        },
+        {
+          "option": "개체 파일 결합",
+          "is_answer": true
+        },
+        {
+          "option": "코드 실행"
+        }
+      ]
+    },
+    {
+      "question": "일반적으로 어떤 언어가 통역됩니까?",
+      "options": [
+        {
+          "option": "파이썬",
+          "is_answer": true
+        },
+        {
+          "option": "C"
+        },
+        {
+          "option": "녹"
+        },
+        {
+          "option": "C++"
+        }
+      ]
+    },
+    {
+      "question": "어셈블러의 출력은 무엇입니까?",
+      "options": [
+        {
+          "option": "소스 코드"
+        },
+        {
+          "option": "기계코드",
+          "is_answer": true
+        },
+        {
+          "option": "고급 코드"
+        },
+        {
+          "option": "바이트코드"
+        }
+      ]
+    },
+    {
+      "question": "바이트코드가 이식 가능한 것으로 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "모든 JVM에서 실행됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "기계어 코드입니다"
+        },
+        {
+          "option": "하드웨어로 컴파일됩니다."
+        },
+        {
+          "option": "사람이 읽을 수 있습니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 통역사의 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "연결이 필요합니다"
+        },
+        {
+          "option": "복잡한 컴파일"
+        },
+        {
+          "option": "높은 메모리 사용량"
+        },
+        {
+          "option": "실행 속도 저하",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "구문 오류를 발견하면 컴파일러는 어떻게 합니까?",
+      "options": [
+        {
+          "option": "오류를 무시합니다."
+        },
+        {
+          "option": "바이트코드로 변환"
+        },
+        {
+          "option": "오류를 보고합니다",
+          "is_answer": true
+        },
+        {
+          "option": "코드를 실행합니다"
+        }
+      ]
+    },
+    {
+      "question": "Java에서 클래스를 메모리에 로드하는 역할을 담당하는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "JIT 컴파일러"
+        },
+        {
+          "option": "어셈블러"
+        },
+        {
+          "option": "가비지 컬렉터"
+        },
+        {
+          "option": "클래스 로더",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "JVM의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "코드 암호화"
+        },
+        {
+          "option": "하드웨어 최적화"
+        },
+        {
+          "option": "메모리 관리 전용"
+        },
+        {
+          "option": "플랫폼 독립성",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 컴파일된 언어는 무엇입니까?",
+      "options": [
+        {
+          "option": "루비"
+        },
+        {
+          "option": "자바스크립트"
+        },
+        {
+          "option": "C++",
+          "is_answer": true
+        },
+        {
+          "option": "파이썬"
+        }
+      ]
+    },
+    {
+      "question": "최악의 시나리오에서 선형 검색 알고리즘의 시간 복잡도는 얼마입니까?",
+      "options": [
+        {
+          "option": "O(로그 n)"
+        },
+        {
+          "option": "오(n^2)"
+        },
+        {
+          "option": "오(1)"
+        },
+        {
+          "option": "오(엔)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "배열에서 이진 검색을 수행하려면 어떤 조건이 필수입니까?",
+      "options": [
+        {
+          "option": "배열은 비어 있어야 합니다."
+        },
+        {
+          "option": "배열에는 짝수 개의 요소가 있어야 합니다."
+        },
+        {
+          "option": "배열을 정렬해야 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "배열에는 정수만 포함되어야 합니다."
+        }
+      ]
+    },
+    {
+      "question": "Bubble Sort 알고리즘의 평균 시간 복잡도는 얼마입니까?",
+      "options": [
+        {
+          "option": "오(1)"
+        },
+        {
+          "option": "오(n^2)",
+          "is_answer": true
+        },
+        {
+          "option": "오(엔)"
+        },
+        {
+          "option": "O(n 로그 n)"
+        }
+      ]
+    },
+    {
+      "question": "정렬되지 않은 배열에서 최대값을 찾는 데 가장 효율적인 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "바이너리 검색"
+        },
+        {
+          "option": "재귀 계승"
+        },
+        {
+          "option": "선형 스캔",
+          "is_answer": true
+        },
+        {
+          "option": "버블정렬"
+        }
+      ]
+    },
+    {
+      "question": "문자열은 앞으로 읽어도 뒤로 읽어도 같은 경우 회문입니다. 이를 확인하는 가장 좋은 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "버블정렬"
+        },
+        {
+          "option": "피보나치 수열"
+        },
+        {
+          "option": "두 포인터 기술",
+          "is_answer": true
+        },
+        {
+          "option": "선형 검색"
+        }
+      ]
+    },
+    {
+      "question": "재귀 계승 함수의 기본 사례는 무엇입니까?",
+      "options": [
+        {
+          "option": "n = 2"
+        },
+        {
+          "option": "n = -1"
+        },
+        {
+          "option": "n = 10"
+        },
+        {
+          "option": "n = 0 또는 n = 1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "피보나치 수열에서 각 숫자는 앞의 두 숫자의 합입니다. 5번째 피보나치 수(0, 1부터 시작)는 무엇입니까?",
+      "options": [
+        {
+          "option": "2"
+        },
+        {
+          "option": "5"
+        },
+        {
+          "option": "3",
+          "is_answer": true
+        },
+        {
+          "option": "8"
+        }
+      ]
+    },
+    {
+      "question": "Bubble Sort 알고리즘의 각 단계에서는 어떤 일이 발생합니까?",
+      "options": [
+        {
+          "option": "배열은 두 부분으로 나뉩니다."
+        },
+        {
+          "option": "가장 작은 요소가 끝으로 이동됩니다."
+        },
+        {
+          "option": "배열에서 목표 값을 검색합니다."
+        },
+        {
+          "option": "순서가 잘못된 경우 인접한 요소가 교체됩니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 분할 정복 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "버블정렬"
+        },
+        {
+          "option": "선형 검색"
+        },
+        {
+          "option": "최소 발견"
+        },
+        {
+          "option": "바이너리 검색",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "단순 반복 계승 함수의 공간 복잡도는 얼마입니까?",
+      "options": [
+        {
+          "option": "오(엔)"
+        },
+        {
+          "option": "오(n^2)"
+        },
+        {
+          "option": "O(로그 n)"
+        },
+        {
+          "option": "오(1)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "정렬되지 않은 목록에 가장 적합한 검색 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "선형 검색",
+          "is_answer": true
+        },
+        {
+          "option": "보간 검색"
+        },
+        {
+          "option": "바이너리 검색"
+        },
+        {
+          "option": "지수 검색"
+        }
+      ]
+    },
+    {
+      "question": "크기가 n인 배열에서 최대 요소를 찾으려면 몇 번의 비교가 필요합니까?",
+      "options": [
+        {
+          "option": "n/2"
+        },
+        {
+          "option": "로그 n"
+        },
+        {
+          "option": "엔"
+        },
+        {
+          "option": "n-1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "대규모 데이터 세트에서 단순하지만 비효율적인 것으로 알려진 정렬 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "힙 정렬"
+        },
+        {
+          "option": "빠른 정렬"
+        },
+        {
+          "option": "병합 정렬"
+        },
+        {
+          "option": "버블정렬",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "입력 0에 대한 재귀 피보나치 함수의 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "1"
+        },
+        {
+          "option": "0",
+          "is_answer": true
+        },
+        {
+          "option": "정의되지 않음"
+        },
+        {
+          "option": "오류"
+        }
+      ]
+    },
+    {
+      "question": "이진 검색에서 대상이 중간 요소보다 작으면 다음은 어디에서 검색합니까?",
+      "options": [
+        {
+          "option": "아무데도"
+        },
+        {
+          "option": "전체 배열"
+        },
+        {
+          "option": "오른쪽 절반"
+        },
+        {
+          "option": "왼쪽 절반",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Bubble Sort 알고리즘의 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "분열시켜 정복하라"
+        },
+        {
+          "option": "안정적인 정렬",
+          "is_answer": true
+        },
+        {
+          "option": "재귀적 성격"
+        },
+        {
+          "option": "로그 시간"
+        }
+      ]
+    },
+    {
+      "question": "4의 계승은 무엇입니까?",
+      "options": [
+        {
+          "option": "24",
+          "is_answer": true
+        },
+        {
+          "option": "12"
+        },
+        {
+          "option": "16"
+        },
+        {
+          "option": "20"
+        }
+      ]
+    },
+    {
+      "question": "배열에서 최소값과 최대값을 모두 찾는 데 사용되는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "버블정렬"
+        },
+        {
+          "option": "바이너리 검색"
+        },
+        {
+          "option": "피보나치 수색"
+        },
+        {
+          "option": "선형 스캔",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "최상의 시나리오에서 이진 검색의 시간 복잡도는 얼마입니까?",
+      "options": [
+        {
+          "option": "오(n^2)"
+        },
+        {
+          "option": "O(로그 n)"
+        },
+        {
+          "option": "오(1)",
+          "is_answer": true
+        },
+        {
+          "option": "오(엔)"
+        }
+      ]
+    },
+    {
+      "question": "재귀 계승 함수를 구현하는 데 일반적으로 사용되는 데이터 구조는 무엇입니까?",
+      "options": [
+        {
+          "option": "스택",
+          "is_answer": true
+        },
+        {
+          "option": "대기열"
+        },
+        {
+          "option": "해시 테이블"
+        },
+        {
+          "option": "연결리스트"
+        }
+      ]
+    },
+    {
+      "question": "모듈형 프로그래밍의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "대규모 프로그램을 더 작고 관리 가능하며 독립적인 부분으로 나누는 것",
+          "is_answer": true
+        },
+        {
+          "option": "CPU의 실행 속도를 높이려면"
+        },
+        {
+          "option": "애플리케이션에서 사용하는 RAM의 양을 줄이려면"
+        },
+        {
+          "option": "문서화의 필요성을 없애기 위해"
+        }
+      ]
+    },
+    {
+      "question": "Python에 모듈을 포함하는 데 일반적으로 사용되는 키워드는 무엇입니까?",
+      "options": [
+        {
+          "option": "수입",
+          "is_answer": true
+        },
+        {
+          "option": "포함하다"
+        },
+        {
+          "option": "요구하다"
+        },
+        {
+          "option": "부하"
+        }
+      ]
+    },
+    {
+      "question": "프로그래밍에서 네임스페이스란 무엇입니까?",
+      "options": [
+        {
+          "option": "전역 변수를 저장하기 위한 메모리 위치"
+        },
+        {
+          "option": "코드 디버깅을 위한 도구"
+        },
+        {
+          "option": "정렬을 위한 특정 유형의 데이터 구조"
+        },
+        {
+          "option": "이름 충돌을 피하기 위해 일련의 식별자를 보유하는 컨테이너",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "모듈식 프로그래밍에서 순환 종속성은 무엇입니까?",
+      "options": [
+        {
+          "option": "두 개 이상의 모듈이 서로 직접 또는 간접적으로 의존하는 경우",
+          "is_answer": true
+        },
+        {
+          "option": "프로그램의 다른 부분에서 모듈을 사용하지 않는 경우"
+        },
+        {
+          "option": "모듈에 정의된 함수가 없는 경우"
+        },
+        {
+          "option": "모듈 자체를 가져올 때"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 코드 재사용의 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "개발 시간 단축 및 오류 최소화",
+          "is_answer": true
+        },
+        {
+          "option": "코드를 이해하기 어렵게 만든다"
+        },
+        {
+          "option": "더 많은 하드웨어 리소스 필요"
+        },
+        {
+          "option": "소스 코드의 크기를 늘립니다."
+        }
+      ]
+    },
+    {
+      "question": "모듈형 프로그래밍의 맥락에서 패키지란 무엇입니까?",
+      "options": [
+        {
+          "option": "여러 모듈과 초기화 파일이 포함된 디렉터리",
+          "is_answer": true
+        },
+        {
+          "option": "GUI 개발에만 사용되는 라이브러리"
+        },
+        {
+          "option": "하나의 함수만 포함하는 단일 파일"
+        },
+        {
+          "option": "여러 값을 저장하는 변수 유형"
+        }
+      ]
+    },
+    {
+      "question": "네임스페이스는 대규모 소프트웨어 개발에 어떻게 도움이 됩니까?",
+      "options": [
+        {
+          "option": "문서화의 필요성을 대체합니다."
+        },
+        {
+          "option": "메모리 사용량을 자동으로 최적화합니다."
+        },
+        {
+          "option": "컴파일러의 속도를 높입니다."
+        },
+        {
+          "option": "서로 다른 모듈 간의 이름 충돌을 방지합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "모듈을 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "캡슐화 및 유지 관리성",
+          "is_answer": true
+        },
+        {
+          "option": "코드의 복잡성 증가"
+        },
+        {
+          "option": "코드 줄 수를 0으로 줄이기"
+        },
+        {
+          "option": "전역 변수 사용 강제"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 순환 종속성을 처리하는 일반적인 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리 한도 늘리기"
+        },
+        {
+          "option": "모듈 중 하나 삭제"
+        },
+        {
+          "option": "공유 논리를 세 번째 모듈로 이동하기 위해 코드 리팩터링",
+          "is_answer": true
+        },
+        {
+          "option": "전역 변수만 사용"
+        }
+      ]
+    },
+    {
+      "question": "프로그램에서 'import' 문은 무엇을 합니까?",
+      "options": [
+        {
+          "option": "디스크에서 모듈을 삭제합니다."
+        },
+        {
+          "option": "모듈을 기계어 코드로 컴파일합니다."
+        },
+        {
+          "option": "모듈의 이름을 바꿉니다."
+        },
+        {
+          "option": "현재 스크립트에서 사용할 수 있는 다른 모듈의 코드를 만듭니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "모듈화가 좋은 사례로 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "코드가 절대 변경되지 않도록 보장합니다."
+        },
+        {
+          "option": "테스트가 필요하지 않습니다."
+        },
+        {
+          "option": "모든 CPU에서 프로그램이 더 빠르게 실행되도록 합니다."
+        },
+        {
+          "option": "이를 통해 팀은 프로젝트의 여러 부분을 독립적으로 작업할 수 있습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "패키지에 있는 초기화 파일(예: __init__.py)의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "프로그램의 주요 논리를 저장하려면"
+        },
+        {
+          "option": "CPU 클럭 속도를 높이려면"
+        },
+        {
+          "option": "디렉터리를 Python 패키지로 표시하려면",
+          "is_answer": true
+        },
+        {
+          "option": "임시 파일을 삭제하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 과도한 모듈화의 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "코드 재사용 감소"
+        },
+        {
+          "option": "많은 작은 파일을 관리하는 데 따른 복잡성 증가",
+          "is_answer": true
+        },
+        {
+          "option": "네임스페이스를 사용할 수 없음"
+        },
+        {
+          "option": "실행 속도가 느려짐"
+        }
+      ]
+    },
+    {
+      "question": "'모듈 가져오기 기능에서'는 무엇을 합니까?",
+      "options": [
+        {
+          "option": "모듈에서 특정 기능만 가져옵니다.",
+          "is_answer": true
+        },
+        {
+          "option": "모듈에서 함수를 삭제합니다."
+        },
+        {
+          "option": "전체 모듈을 가져옵니다."
+        },
+        {
+          "option": "모듈 이름을 바꿉니다."
+        }
+      ]
+    },
+    {
+      "question": "여러 모듈이 충돌 없이 동일한 이름을 공유할 수 있도록 하는 개념은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드코딩"
+        },
+        {
+          "option": "순환 종속성"
+        },
+        {
+          "option": "전역 변수"
+        },
+        {
+          "option": "네임스페이스",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "패키지를 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "OS의 RAM 사용량 줄이기"
+        },
+        {
+          "option": "컴파일러의 필요성 제거"
+        },
+        {
+          "option": "모듈을 계층 구조로 구성",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 코어 수 늘리기"
+        }
+      ]
+    },
+    {
+      "question": "언제 순환 종속성을 피해야 합니까?",
+      "options": [
+        {
+          "option": "항상 코드를 유지 관리하고 테스트하기 어렵게 만듭니다.",
+          "is_answer": true
+        },
+        {
+          "option": "단일 파일을 사용하는 경우"
+        },
+        {
+          "option": "실행 속도를 높이고 싶을 때"
+        },
+        {
+          "option": "프로그램 규모가 작은 경우에만"
+        }
+      ]
+    },
+    {
+      "question": "프로그래밍에서 '모듈'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터베이스 관리 시스템의 일종"
+        },
+        {
+          "option": "특정 유형의 CPU 명령어"
+        },
+        {
+          "option": "Python 정의와 명령문이 포함된 파일",
+          "is_answer": true
+        },
+        {
+          "option": "컴퓨터의 하드웨어 구성 요소"
+        }
+      ]
+    },
+    {
+      "question": "모듈성은 코드 가독성을 어떻게 향상시킵니까?",
+      "options": [
+        {
+          "option": "코드에서 모든 주석을 제거하여"
+        },
+        {
+          "option": "코드 줄 수를 늘려서"
+        },
+        {
+          "option": "간단한 인터페이스 뒤에 복잡한 구현 세부정보를 숨겨서",
+          "is_answer": true
+        },
+        {
+          "option": "더 많은 전역 변수를 사용하여"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Python에서 패키지를 관리하는 일반적인 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "RAM 최적화 프로그램"
+        },
+        {
+          "option": "핍",
+          "is_answer": true
+        },
+        {
+          "option": "네임스페이스 클리너"
+        },
+        {
+          "option": "CPU 관리자"
+        }
+      ]
+    },
+    {
+      "question": "Makefile과 같은 기본 빌드 파일을 생성하기 위해 C++ 프로젝트에 주로 사용되는 빌드 시스템은 무엇입니까?",
+      "options": [
+        {
+          "option": "메이븐"
+        },
+        {
+          "option": "핍"
+        },
+        {
+          "option": "CMake",
+          "is_answer": true
+        },
+        {
+          "option": "npm"
+        }
+      ]
+    },
+    {
+      "question": "Maven에서 프로젝트 종속성을 정의하고 구성을 빌드하는 데 사용되는 파일은 무엇입니까?",
+      "options": [
+        {
+          "option": "pom.xml",
+          "is_answer": true
+        },
+        {
+          "option": "build.gradle"
+        },
+        {
+          "option": "Cargo.toml"
+        },
+        {
+          "option": "패키지.json"
+        }
+      ]
+    },
+    {
+      "question": "Rust 프로그래밍 언어의 기본 패키지 관리자는 무엇입니까?",
+      "options": [
+        {
+          "option": "NuGet"
+        },
+        {
+          "option": "화물",
+          "is_answer": true
+        },
+        {
+          "option": "npm"
+        },
+        {
+          "option": "핍"
+        }
+      ]
+    },
+    {
+      "question": "package.json에 나열된 종속성을 설치하기 위해 npm에서 어떤 명령이 사용됩니까?",
+      "options": [
+        {
+          "option": "npm 실행"
+        },
+        {
+          "option": "npm 시작"
+        },
+        {
+          "option": "npm 설치",
+          "is_answer": true
+        },
+        {
+          "option": "npm 빌드"
+        }
+      ]
+    },
+    {
+      "question": "Gradle에서 빌드 스크립트를 작성하는 데 일반적으로 사용되는 언어는 무엇입니까?",
+      "options": [
+        {
+          "option": "HTML"
+        },
+        {
+          "option": "CSS"
+        },
+        {
+          "option": "SQL"
+        },
+        {
+          "option": "그루비",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Python용 표준 패키지 관리자는 어떤 도구인가요?",
+      "options": [
+        {
+          "option": "npm"
+        },
+        {
+          "option": "화물"
+        },
+        {
+          "option": "메이븐"
+        },
+        {
+          "option": "핍",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "make 빌드 시스템에서 'Makefile'의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "빌드 규칙 및 종속성을 정의하려면",
+          "is_answer": true
+        },
+        {
+          "option": "시스템 메모리를 관리하려면"
+        },
+        {
+          "option": "사용자 데이터를 저장하려면"
+        },
+        {
+          "option": "Python 코드를 컴파일하려면"
+        }
+      ]
+    },
+    {
+      "question": ".NET 애플리케이션에 주로 사용되는 패키지 관리자는 무엇입니까?",
+      "options": [
+        {
+          "option": "선술집"
+        },
+        {
+          "option": "핍"
+        },
+        {
+          "option": "NuGet",
+          "is_answer": true
+        },
+        {
+          "option": "npm"
+        }
+      ]
+    },
+    {
+      "question": "Dart 프로그래밍 언어의 패키지 관리자는 무엇입니까?",
+      "options": [
+        {
+          "option": "선술집",
+          "is_answer": true
+        },
+        {
+          "option": "npm"
+        },
+        {
+          "option": "화물"
+        },
+        {
+          "option": "핍"
+        }
+      ]
+    },
+    {
+      "question": "프로젝트 메타데이터와 종속성을 관리하기 위해 Cargo가 일반적으로 사용하는 파일 형식은 무엇입니까?",
+      "options": [
+        {
+          "option": "JSON"
+        },
+        {
+          "option": "XML"
+        },
+        {
+          "option": "YAML"
+        },
+        {
+          "option": "TOML",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Gradle 또는 Maven과 같은 빌드 시스템에서 '정리' 작업은 일반적으로 무엇을 수행합니까?",
+      "options": [
+        {
+          "option": "애플리케이션 배포"
+        },
+        {
+          "option": "빌드 아티팩트 및 출력 파일을 제거합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "단위 테스트 실행"
+        },
+        {
+          "option": "종속성 업데이트"
+        }
+      ]
+    },
+    {
+      "question": "컴파일 속도를 높이는 '증분 빌드' 기능으로 유명한 빌드 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "SQL"
+        },
+        {
+          "option": "CSS"
+        },
+        {
+          "option": "HTML"
+        },
+        {
+          "option": "확인",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "npm의 맥락에서 'node_modules' 폴더는 무엇에 사용됩니까?",
+      "options": [
+        {
+          "option": "설치된 패키지 종속성 저장",
+          "is_answer": true
+        },
+        {
+          "option": "빌드 로그 저장"
+        },
+        {
+          "option": "소스 코드 저장"
+        },
+        {
+          "option": "사용자 설정 저장"
+        }
+      ]
+    },
+    {
+      "question": "Android 개발의 기본 빌드 시스템은 무엇입니까?",
+      "options": [
+        {
+          "option": "메이븐"
+        },
+        {
+          "option": "그래들",
+          "is_answer": true
+        },
+        {
+          "option": "확인"
+        },
+        {
+          "option": "npm"
+        }
+      ]
+    },
+    {
+      "question": "패키지 관리자의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 드라이버 관리"
+        },
+        {
+          "option": "사용자 인터페이스 디자인"
+        },
+        {
+          "option": "소스 코드 작성"
+        },
+        {
+          "option": "소프트웨어 설치, 업그레이드, 구성 자동화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "특정 패키지를 설치하기 위해 pip에서 어떤 명령이 사용됩니까?",
+      "options": [
+        {
+          "option": "pip 다운로드 <패키지_이름>"
+        },
+        {
+          "option": "pip get <패키지_이름>"
+        },
+        {
+          "option": "pip add <패키지_이름>"
+        },
+        {
+          "option": "pip 설치 <패키지_이름>",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'잠금 파일'(예: package-lock.json 또는 Cargo.lock)의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "소스코드를 암호화하려면"
+        },
+        {
+          "option": "인터넷 연결 속도를 높이려면"
+        },
+        {
+          "option": "환경 전반에 걸쳐 일관된 종속성 버전을 보장하려면",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 비밀번호를 저장하려면"
+        }
+      ]
+    },
+    {
+      "question": "어떤 빌드 시스템이 'build.gradle' 파일을 사용합니까?",
+      "options": [
+        {
+          "option": "메이븐"
+        },
+        {
+          "option": "그래들",
+          "is_answer": true
+        },
+        {
+          "option": "확인"
+        },
+        {
+          "option": "npm"
+        }
+      ]
+    },
+    {
+      "question": "빌드 도구를 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 성능 향상"
+        },
+        {
+          "option": "코드 작성 속도 향상"
+        },
+        {
+          "option": "RAM 사용량 줄이기"
+        },
+        {
+          "option": "컴파일, 테스트 등 반복적인 작업 자동화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Java 프로젝트에 널리 사용되는 빌드 자동화 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "npm"
+        },
+        {
+          "option": "화물"
+        },
+        {
+          "option": "메이븐",
+          "is_answer": true
+        },
+        {
+          "option": "핍"
+        }
+      ]
+    },
+    {
+      "question": "함수를 입력하지 않고도 현재 줄을 실행하고 다음 줄로 이동할 수 있는 디버깅 작업은 무엇입니까?",
+      "options": [
+        {
+          "option": "이력서"
+        },
+        {
+          "option": "스텝 오버",
+          "is_answer": true
+        },
+        {
+          "option": "한 단계 더 나아가다"
+        },
+        {
+          "option": "밖으로 나가다"
+        }
+      ]
+    },
+    {
+      "question": "디버깅에서 스택 추적의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "런타임 시 변수 값을 변경하려면"
+        },
+        {
+          "option": "변수의 메모리 할당을 최적화하려면"
+        },
+        {
+          "option": "애플리케이션의 CPU 사용량을 측정하려면"
+        },
+        {
+          "option": "특정 지점으로 이어지는 일련의 함수 호출을 표시하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "진단 목적으로 자세한 정보를 기록하는 데 일반적으로 사용되는 로깅 수준은 무엇입니까?",
+      "options": [
+        {
+          "option": "정보"
+        },
+        {
+          "option": "경고"
+        },
+        {
+          "option": "디버그",
+          "is_answer": true
+        },
+        {
+          "option": "오류"
+        }
+      ]
+    },
+    {
+      "question": "프로파일러는 애플리케이션에서 주로 무엇을 측정합니까?",
+      "options": [
+        {
+          "option": "실행 시간 및 메모리 사용량과 같은 성능 지표",
+          "is_answer": true
+        },
+        {
+          "option": "데이터베이스의 보안 취약점"
+        },
+        {
+          "option": "프로젝트의 코드 줄 수"
+        },
+        {
+          "option": "소스 코드의 구문 정확성"
+        }
+      ]
+    },
+    {
+      "question": "디버깅하는 동안 'Step Into'를 사용하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "디버거는 현재 함수를 완료하고 호출자에게 반환합니다."
+        },
+        {
+          "option": "디버거가 프로그램 실행을 완전히 중지합니다."
+        },
+        {
+          "option": "디버거가 현재 함수 호출을 건너뜁니다."
+        },
+        {
+          "option": "디버거는 현재 줄에서 호출된 함수에 들어갑니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "특정 작업이 완료되지 못하게 하는 심각한 문제를 보고하려면 어떤 로깅 수준을 사용해야 합니까?",
+      "options": [
+        {
+          "option": "디버그"
+        },
+        {
+          "option": "정보"
+        },
+        {
+          "option": "오류",
+          "is_answer": true
+        },
+        {
+          "option": "추적"
+        }
+      ]
+    },
+    {
+      "question": "조건부 중단점이란 무엇입니까?",
+      "options": [
+        {
+          "option": "한 번의 적중 후에 자체적으로 삭제되는 중단점"
+        },
+        {
+          "option": "릴리스 모드에서만 작동하는 중단점"
+        },
+        {
+          "option": "적중될 때마다 프로그램을 일시 중지하는 중단점"
+        },
+        {
+          "option": "특정 표현식이 true로 평가되는 경우에만 트리거되는 중단점",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 인쇄 디버깅의 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "출력이 복잡해질 수 있으며 수동 정리가 필요합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "너무 빨라서 유용하지 않음"
+        },
+        {
+          "option": "자동으로 버그를 수정합니다."
+        },
+        {
+          "option": "특수한 하드웨어 디버거가 필요합니다."
+        }
+      ]
+    },
+    {
+      "question": "디버거에서 'Step Out'은 무엇을 합니까?",
+      "options": [
+        {
+          "option": "전체 디버깅 세션을 다시 시작합니다."
+        },
+        {
+          "option": "다음 줄에서 프로그램을 중지합니다."
+        },
+        {
+          "option": "현재 함수의 나머지 부분을 실행하고 호출자에게 반환합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "다음 함수 호출을 입력합니다."
+        }
+      ]
+    },
+    {
+      "question": "애플리케이션의 메모리 누수를 식별하는 데 가장 적합한 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "컴파일러"
+        },
+        {
+          "option": "텍스트 편집기"
+        },
+        {
+          "option": "디버거"
+        },
+        {
+          "option": "메모리 프로파일러",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "디버거에서 '감시' 창의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "실행 중 특정 변수 또는 표현식의 값을 모니터링하려면",
+          "is_answer": true
+        },
+        {
+          "option": "프로그램이 실행되는 동안 소스 코드를 변경하려면"
+        },
+        {
+          "option": "프로젝트에 설정된 모든 중단점 목록을 보려면"
+        },
+        {
+          "option": "애플리케이션의 네트워크 트래픽을 기록하려면"
+        }
+      ]
+    },
+    {
+      "question": "일반적으로 개발 중에만 유용한 하위 수준 진단 정보에 사용되는 로깅 수준은 무엇입니까?",
+      "options": [
+        {
+          "option": "경고"
+        },
+        {
+          "option": "오류"
+        },
+        {
+          "option": "정보"
+        },
+        {
+          "option": "추적",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "디버거와 프로파일러의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "디버거는 논리 오류를 찾습니다. 프로파일러는 성능을 분석합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "디버거는 프로덕션에 사용됩니다. 프로파일러는 개발에 사용됩니다."
+        },
+        {
+          "option": "그들 사이에는 차이가 없습니다"
+        },
+        {
+          "option": "디버거는 하드웨어용입니다. 프로파일러는 소프트웨어용입니다."
+        }
+      ]
+    },
+    {
+      "question": "디버거에서 '계속' 또는 '재개'는 무엇을 합니까?",
+      "options": [
+        {
+          "option": "다음 코드 줄로 이동"
+        },
+        {
+          "option": "디버거를 종료하고 애플리케이션을 닫습니다."
+        },
+        {
+          "option": "프로그램을 처음부터 다시 시작합니다."
+        },
+        {
+          "option": "다음 중단점에 도달할 때까지 프로그램 실행을 재개합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "향후 문제를 일으킬 수 있는 잠재적인 문제를 나타내는 로깅 수준은 무엇입니까?",
+      "options": [
+        {
+          "option": "치명적"
+        },
+        {
+          "option": "정보"
+        },
+        {
+          "option": "경고",
+          "is_answer": true
+        },
+        {
+          "option": "디버그"
+        }
+      ]
+    },
+    {
+      "question": "'콜스택'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "실행 중에 발생한 모든 오류에 대한 로그"
+        },
+        {
+          "option": "애플리케이션에 제공된 모든 사용자 입력 기록"
+        },
+        {
+          "option": "호출되었지만 아직 완료되지 않은 활성 서브루틴 또는 함수 목록",
+          "is_answer": true
+        },
+        {
+          "option": "현재 범위에 정의된 모든 변수 목록"
+        }
+      ]
+    },
+    {
+      "question": "디버거 대신 프로파일러를 사용하는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "성능 병목 현상과 리소스를 많이 사용하는 코드를 식별하려면",
+          "is_answer": true
+        },
+        {
+          "option": "런타임 중에 변수 값을 변경하려면"
+        },
+        {
+          "option": "코드를 한 줄씩 단계별로 실행하려면"
+        },
+        {
+          "option": "코드의 구문 오류를 수정하려면"
+        }
+      ]
+    },
+    {
+      "question": "중단점의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "모든 변수를 파일에 자동으로 기록하려면"
+        },
+        {
+          "option": "코드 실행 속도를 높이려면"
+        },
+        {
+          "option": "검사를 위해 특정 지점에서 프로그램 실행을 일시 중지하려면",
+          "is_answer": true
+        },
+        {
+          "option": "프로그램을 즉시 종료하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 일반적인 운영 정보를 제공하는 데 사용되는 일반적인 로깅 수준은 무엇입니까?",
+      "options": [
+        {
+          "option": "추적"
+        },
+        {
+          "option": "정보",
+          "is_answer": true
+        },
+        {
+          "option": "치명적"
+        },
+        {
+          "option": "디버그"
+        }
+      ]
+    },
+    {
+      "question": "'원격 디버깅'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "콘솔에 메시지를 인쇄하여 코드 디버깅"
+        },
+        {
+          "option": "다른 머신이나 환경에서 실행 중인 애플리케이션 디버깅",
+          "is_answer": true
+        },
+        {
+          "option": "이미 삭제된 디버깅 코드"
+        },
+        {
+          "option": "도구를 사용하지 않고 코드 디버깅"
+        }
+      ]
+    },
+    {
+      "question": "로컬 저장소에 변경 사항을 저장하는 데 사용되는 명령은 무엇입니까?",
+      "options": [
+        {
+          "option": "자식 추가"
+        },
+        {
+          "option": "자식 저장"
+        },
+        {
+          "option": "자식 푸시"
+        },
+        {
+          "option": "자식 커밋",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "새 분기를 만들고 즉시 전환하는 명령은 무엇입니까?",
+      "options": [
+        {
+          "option": "자식 체크 아웃 -b",
+          "is_answer": true
+        },
+        {
+          "option": "자식 지점"
+        },
+        {
+          "option": "git 스위치로"
+        },
+        {
+          "option": "자식 새 지점"
+        }
+      ]
+    },
+    {
+      "question": ".gitignore 파일의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "Git에서 특정 파일을 추적하지 않도록 제외하려면",
+          "is_answer": true
+        },
+        {
+          "option": "코드의 모든 오류를 무시하려면"
+        },
+        {
+          "option": "다른 사람으로부터 저장소를 숨기려면"
+        },
+        {
+          "option": "서버에서 파일을 삭제하려면"
+        }
+      ]
+    },
+    {
+      "question": "원격 저장소의 변경 사항을 현재 분기에 통합하는 명령은 무엇입니까?",
+      "options": [
+        {
+          "option": "자식 가져오기"
+        },
+        {
+          "option": "자식 당겨",
+          "is_answer": true
+        },
+        {
+          "option": "자식 병합"
+        },
+        {
+          "option": "자식 푸시"
+        }
+      ]
+    },
+    {
+      "question": "병합 충돌 중에는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "Git은 파일 내용의 차이를 자동으로 해결할 수 없습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "서버가 다운되었습니다"
+        },
+        {
+          "option": "코드에 구문 오류가 있습니다."
+        },
+        {
+          "option": "두 명의 사용자가 동시에 푸시됨"
+        }
+      ]
+    },
+    {
+      "question": "로컬 커밋을 원격 저장소에 업로드하는 데 사용되는 명령은 무엇입니까?",
+      "options": [
+        {
+          "option": "자식 업로드"
+        },
+        {
+          "option": "자식 푸시",
+          "is_answer": true
+        },
+        {
+          "option": "자식 동기화"
+        },
+        {
+          "option": "자식 커밋"
+        }
+      ]
+    },
+    {
+      "question": "'git merge'와 'git rebase'의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "병합은 리베이스보다 빠릅니다."
+        },
+        {
+          "option": "Rebase는 프로젝트 기록을 다시 작성하고 병합은 이를 보존합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "병합하면 새 분기가 생성됩니다."
+        },
+        {
+          "option": "리베이스는 파일을 삭제합니다"
+        }
+      ]
+    },
+    {
+      "question": "작업 디렉터리의 파일 상태를 표시하는 명령은 무엇입니까?",
+      "options": [
+        {
+          "option": "자식 상태",
+          "is_answer": true
+        },
+        {
+          "option": "자식 목록"
+        },
+        {
+          "option": "자식 로그"
+        },
+        {
+          "option": "자식 쇼"
+        }
+      ]
+    },
+    {
+      "question": "커밋 메시지를 작성하는 가장 좋은 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "숫자만 사용"
+        },
+        {
+          "option": "긴 단락을 작성하세요"
+        },
+        {
+          "option": "비워두세요"
+        },
+        {
+          "option": "간결하고 설명적인 내용을 유지하세요.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "커밋 기록을 보는 데 사용되는 명령은 무엇입니까?",
+      "options": [
+        {
+          "option": "자식 역사"
+        },
+        {
+          "option": "자식 목록"
+        },
+        {
+          "option": "자식 로그",
+          "is_answer": true
+        },
+        {
+          "option": "자식 쇼"
+        }
+      ]
+    },
+    {
+      "question": "'git add'는 무엇을 합니까?",
+      "options": [
+        {
+          "option": "변경 사항을 서버에 푸시합니다."
+        },
+        {
+          "option": "다음 커밋을 위한 단계 변경",
+          "is_answer": true
+        },
+        {
+          "option": "저장소에 변경 사항을 커밋합니다."
+        },
+        {
+          "option": "파일을 삭제합니다"
+        }
+      ]
+    },
+    {
+      "question": "지점 간을 전환하는 데 사용되는 명령은 무엇입니까?",
+      "options": [
+        {
+          "option": "자식 스위치 지점"
+        },
+        {
+          "option": "자식 체크아웃",
+          "is_answer": true
+        },
+        {
+          "option": "자식 변경"
+        },
+        {
+          "option": "자식 분기 이동"
+        }
+      ]
+    },
+    {
+      "question": "Git에서 '원격'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "인터넷이나 네트워크에서 호스팅되는 저장소 버전",
+          "is_answer": true
+        },
+        {
+          "option": "로컬 백업 폴더"
+        },
+        {
+          "option": "삭제된 브랜치"
+        },
+        {
+          "option": "임시 파일"
+        }
+      ]
+    },
+    {
+      "question": "새 저장소를 생성하는 명령은 무엇입니까?",
+      "options": [
+        {
+          "option": "자식 새로운"
+        },
+        {
+          "option": "자식 시작"
+        },
+        {
+          "option": "자식 초기화",
+          "is_answer": true
+        },
+        {
+          "option": "자식 만들기"
+        }
+      ]
+    },
+    {
+      "question": "'git Branch' 명령의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "코드를 푸시하려면"
+        },
+        {
+          "option": "저장소를 삭제하려면"
+        },
+        {
+          "option": "코드를 병합하려면"
+        },
+        {
+          "option": "지점을 나열, 생성 또는 삭제하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "작업 디렉터리의 변경 사항을 삭제하는 데 사용되는 명령은 무엇입니까?",
+      "options": [
+        {
+          "option": "자식 실행 취소"
+        },
+        {
+          "option": "자식 제거"
+        },
+        {
+          "option": "git checkout -- <파일>",
+          "is_answer": true
+        },
+        {
+          "option": "자식 삭제"
+        }
+      ]
+    },
+    {
+      "question": "Git에서 'HEAD'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "사용자의 컴퓨터"
+        },
+        {
+          "option": "현재 브랜치의 최신 커밋에 대한 참조",
+          "is_answer": true
+        },
+        {
+          "option": "메인 서버"
+        },
+        {
+          "option": "루트 디렉터리"
+        }
+      ]
+    },
+    {
+      "question": "병합하지 않고 원격에서 변경 사항을 가져오는 데 사용되는 명령은 무엇입니까?",
+      "options": [
+        {
+          "option": "자식 가져오기",
+          "is_answer": true
+        },
+        {
+          "option": "자식 동기화"
+        },
+        {
+          "option": "자식 당겨"
+        },
+        {
+          "option": "자식 업데이트"
+        }
+      ]
+    },
+    {
+      "question": "Git에서 '커밋'이란 무엇인가요?",
+      "options": [
+        {
+          "option": "특정 시점의 프로젝트 스냅샷",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 연결"
+        },
+        {
+          "option": "백업 파일"
+        },
+        {
+          "option": "지점 이름"
+        }
+      ]
+    },
+    {
+      "question": "병합 충돌을 어떻게 해결합니까?",
+      "options": [
+        {
+          "option": "자식 재설정 실행"
+        },
+        {
+          "option": "저장소 삭제"
+        },
+        {
+          "option": "컴퓨터를 다시 시작하세요"
+        },
+        {
+          "option": "충돌하는 파일을 수동으로 편집하고 커밋",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "클래스를 변경할 이유가 하나만 있어야 한다는 SOLID 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "Liskov 대체 원칙"
+        },
+        {
+          "option": "인터페이스 분리 원칙"
+        },
+        {
+          "option": "개방형/폐쇄형 원칙"
+        },
+        {
+          "option": "단일 책임 원칙",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "소프트웨어 개발에서 DRY 원칙은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "같은 말을 반복하지 마세요",
+          "is_answer": true
+        },
+        {
+          "option": "데이터 검색 수율"
+        },
+        {
+          "option": "반복해 보세요"
+        },
+        {
+          "option": "동적 자원 생산량"
+        }
+      ]
+    },
+    {
+      "question": "KISS 원칙의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "소프트웨어 구조에 대한 지식"
+        },
+        {
+          "option": "단순하고 어리석게 유지하십시오",
+          "is_answer": true
+        },
+        {
+          "option": "커널 통합 시스템 서비스"
+        },
+        {
+          "option": "인터페이스 시스템을 안전하게 유지"
+        }
+      ]
+    },
+    {
+      "question": "소프트웨어 엔터티는 확장에는 개방적이고 수정에는 폐쇄되어야 한다고 제안하는 SOLID 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "개방형/폐쇄형 원칙",
+          "is_answer": true
+        },
+        {
+          "option": "종속성 반전 원리"
+        },
+        {
+          "option": "인터페이스 분리 원칙"
+        },
+        {
+          "option": "단일 책임 원칙"
+        }
+      ]
+    },
+    {
+      "question": "코드 리팩토링의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "애플리케이션에 새로운 기능 추가"
+        },
+        {
+          "option": "보안 취약점만 수정"
+        },
+        {
+          "option": "외부 동작을 변경하지 않고 내부 구조 개선",
+          "is_answer": true
+        },
+        {
+          "option": "하드웨어 성능 최적화"
+        }
+      ]
+    },
+    {
+      "question": "애플리케이션을 중단하지 않고 상위 클래스의 객체를 하위 클래스의 객체로 교체할 수 있어야 한다는 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "Liskov 대체 원칙",
+          "is_answer": true
+        },
+        {
+          "option": "종속성 반전 원리"
+        },
+        {
+          "option": "인터페이스 분리 원칙"
+        },
+        {
+          "option": "단일 책임 원칙"
+        }
+      ]
+    },
+    {
+      "question": "'코드 냄새'란 무엇입니까?",
+      "options": [
+        {
+          "option": "컴파일을 방해하는 구문 오류"
+        },
+        {
+          "option": "서버의 하드웨어 오류"
+        },
+        {
+          "option": "일반적으로 시스템의 더 깊은 문제에 해당하는 표면 표시",
+          "is_answer": true
+        },
+        {
+          "option": "데이터베이스의 성능 병목 현상"
+        }
+      ]
+    },
+    {
+      "question": "클라이언트가 사용하지 않는 인터페이스에 의존하도록 강요해서는 안 된다고 조언하는 SOLID 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "인터페이스 분리 원칙",
+          "is_answer": true
+        },
+        {
+          "option": "종속성 반전 원리"
+        },
+        {
+          "option": "단일 책임 원칙"
+        },
+        {
+          "option": "개방형/폐쇄형 원칙"
+        }
+      ]
+    },
+    {
+      "question": "코드 검토를 수행하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "문서화의 필요성 대체"
+        },
+        {
+          "option": "코드 줄 수 늘리기"
+        },
+        {
+          "option": "단위 테스트의 필요성 감소"
+        },
+        {
+          "option": "버그 식별 및 코드 품질 개선",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 상위 수준 모듈이 하위 수준 모듈에 의존해서는 안 되고 둘 다 추상화에 의존해야 한다는 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "단일 책임 원칙"
+        },
+        {
+          "option": "Liskov 대체 원칙"
+        },
+        {
+          "option": "종속성 반전 원리",
+          "is_answer": true
+        },
+        {
+          "option": "인터페이스 분리 원칙"
+        }
+      ]
+    },
+    {
+      "question": "프로그래밍에서 '매직넘버'란 무엇인가?",
+      "options": [
+        {
+          "option": "무작위 결과를 생성하는 숫자"
+        },
+        {
+          "option": "암호화에 사용되는 상수"
+        },
+        {
+          "option": "명확한 설명 없이 하드 코딩된 숫자 값",
+          "is_answer": true
+        },
+        {
+          "option": "메모리 주소를 저장하는 변수"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 리팩토링 중에 사용되는 일반적인 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드 코딩 값"
+        },
+        {
+          "option": "복잡성 증가"
+        },
+        {
+          "option": "추출방법",
+          "is_answer": true
+        },
+        {
+          "option": "전체 프로젝트 삭제"
+        }
+      ]
+    },
+    {
+      "question": "'기술 부채'란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "새로운 하드웨어 구입 비용"
+        },
+        {
+          "option": "문서화에 소요된 시간"
+        },
+        {
+          "option": "더 나은 접근 방식 대신 이제 손쉬운 솔루션을 선택함으로써 발생하는 추가 재작업의 내재된 비용",
+          "is_answer": true
+        },
+        {
+          "option": "소프트웨어 라이센스 비용으로 인한 부채"
+        }
+      ]
+    },
+    {
+      "question": "'Dead Code'가 코드 품질에 좋지 않은 것으로 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU 실행 속도가 느려집니다."
+        },
+        {
+          "option": "유지 관리 노력과 혼란이 증가합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "보안 침해의 원인이 됩니다"
+        },
+        {
+          "option": "RAM을 너무 많이 소모합니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 클린 코드의 특징으로 가장 거리가 먼 것은?",
+      "options": [
+        {
+          "option": "매우 복잡하고 비밀스럽습니다."
+        },
+        {
+          "option": "많은 마법의 숫자가 포함되어 있습니다."
+        },
+        {
+          "option": "읽기 가능하고 유지 관리 가능",
+          "is_answer": true
+        },
+        {
+          "option": "문서가 부족함"
+        }
+      ]
+    },
+    {
+      "question": "'코드 검토' 체크리스트의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "자동화된 테스트의 필요성을 대체하려면"
+        },
+        {
+          "option": "일관성과 표준 준수를 보장하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "개발 과정을 늦추려면"
+        },
+        {
+          "option": "버그 수를 늘리려면"
+        }
+      ]
+    },
+    {
+      "question": "중복을 줄여 코드를 깔끔하게 유지하는 데 도움이 되는 방법은 무엇인가요?",
+      "options": [
+        {
+          "option": "긴밀한 결합"
+        },
+        {
+          "option": "하드코딩"
+        },
+        {
+          "option": "리팩토링",
+          "is_answer": true
+        },
+        {
+          "option": "경고 무시"
+        }
+      ]
+    },
+    {
+      "question": "소프트웨어 설계에서 'Tight Coupling'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "구성 요소가 서로 독립적인 경우"
+        },
+        {
+          "option": "구성 요소가 서로 크게 의존하는 경우",
+          "is_answer": true
+        },
+        {
+          "option": "시스템에 버그가 없을 때"
+        },
+        {
+          "option": "코드가 완벽하게 최적화된 경우"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 SOLID 원칙을 따르면 어떤 이점이 있나요?",
+      "options": [
+        {
+          "option": "더욱 쉬워진 유지 관리 및 확장성",
+          "is_answer": true
+        },
+        {
+          "option": "코드 복잡성 증가"
+        },
+        {
+          "option": "더 빠른 하드웨어 성능 저하"
+        },
+        {
+          "option": "가독성 감소"
+        }
+      ]
+    },
+    {
+      "question": "코드 품질 측면에서 '단위 테스트'의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "전체 시스템 성능 테스트"
+        },
+        {
+          "option": "하드웨어 호환성 확인"
+        },
+        {
+          "option": "개별 구성 요소가 예상대로 작동하는지 확인",
+          "is_answer": true
+        },
+        {
+          "option": "코드에 대한 문서 작성"
+        }
+      ]
+    },
+    {
+      "question": "C++에서 기본 클래스에 있는 'virtual' 키워드의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "비공개 멤버의 액세스를 제한하려면"
+        },
+        {
+          "option": "동적 다형성을 활성화하려면",
+          "is_answer": true
+        },
+        {
+          "option": "메모리 누수를 방지하려면"
+        },
+        {
+          "option": "CPU 캐시 사용량을 최적화하려면"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "자원 할당자로서 운영 체제의 주요 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "컴퓨터의 하드웨어 구성 요소 설계"
+        },
+        {
+          "option": "사용자를 위한 응용 소프트웨어 작성"
+        },
+        {
+          "option": "인터넷 브라우징 전용 플랫폼 제공"
+        },
+        {
+          "option": "CPU 시간, 메모리 공간, I/O 장치 관리",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "유사한 요구 사항을 가진 그룹의 작업을 처리하는 OS 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "분산 OS"
+        },
+        {
+          "option": "실시간 OS"
+        },
+        {
+          "option": "배치 OS",
+          "is_answer": true
+        },
+        {
+          "option": "시간 공유 OS"
+        }
+      ]
+    },
+    {
+      "question": "다중 프로그래밍 운영 체제의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 비용 절감"
+        },
+        {
+          "option": "더 빠른 인터넷 속도"
+        },
+        {
+          "option": "단순화된 사용자 인터페이스"
+        },
+        {
+          "option": "CPU 활용도 증가",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "시간 공유 OS에서 각 사용자에게 할당된 시간 조각을 가리키는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "주기"
+        },
+        {
+          "option": "버스트"
+        },
+        {
+          "option": "양자",
+          "is_answer": true
+        },
+        {
+          "option": "대기 시간"
+        }
+      ]
+    },
+    {
+      "question": "응답 시간이 중요한 시스템을 위해 설계된 OS는 무엇입니까?",
+      "options": [
+        {
+          "option": "배치 OS"
+        },
+        {
+          "option": "다중 사용자 OS"
+        },
+        {
+          "option": "단일 사용자 OS"
+        },
+        {
+          "option": "실시간 OS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "분산 운영 체제의 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "여러 작업을 관리하는 단일 CPU"
+        },
+        {
+          "option": "한 번에 하나의 프로그램만 실행"
+        },
+        {
+          "option": "로컬 머신에서만 데이터 처리"
+        },
+        {
+          "option": "네트워크를 통해 통신하는 여러 개의 독립적인 컴퓨터",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "제어 프로그램으로서 OS의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU에 전력 공급"
+        },
+        {
+          "option": "하드웨어 구성요소 생성"
+        },
+        {
+          "option": "사용자 프로그램 실행 및 I/O 작업 관리",
+          "is_answer": true
+        },
+        {
+          "option": "클라우드에만 데이터 저장"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Batch OS 환경의 전형적인 예는 무엇입니까?",
+      "options": [
+        {
+          "option": "웹 브라우저"
+        },
+        {
+          "option": "스마트폰OS"
+        },
+        {
+          "option": "급여 처리 시스템",
+          "is_answer": true
+        },
+        {
+          "option": "비디오 게임 콘솔"
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 I/O를 기다릴 때 다중 프로그래밍 OS에서 무슨 일이 발생합니까?",
+      "options": [
+        {
+          "option": "CPU가 다른 프로세스로 전환됨",
+          "is_answer": true
+        },
+        {
+          "option": "전체 시스템이 종료됩니다."
+        },
+        {
+          "option": "CPU가 유휴 상태로 유지됩니다."
+        },
+        {
+          "option": "프로세스가 종료되었습니다"
+        }
+      ]
+    },
+    {
+      "question": "여러 사용자가 동시에 시스템에 액세스할 수 있는 OS 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "단일 사용자 OS"
+        },
+        {
+          "option": "임베디드 OS"
+        },
+        {
+          "option": "시간 공유 OS",
+          "is_answer": true
+        },
+        {
+          "option": "배치 OS"
+        }
+      ]
+    },
+    {
+      "question": "하드 실시간 OS란 무엇입니까?",
+      "options": [
+        {
+          "option": "게임에만 사용되는 OS"
+        },
+        {
+          "option": "약간의 지연을 허용하는 OS"
+        },
+        {
+          "option": "배터리로 작동하는 OS"
+        },
+        {
+          "option": "기한을 놓치면 전체 시스템 오류가 발생하는 OS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "분산 OS에서 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 인터페이스 디자인"
+        },
+        {
+          "option": "높은 하드웨어 비용"
+        },
+        {
+          "option": "기억력 부족"
+        },
+        {
+          "option": "네트워크 통신 및 동기화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "OS의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU를 교체하려면"
+        },
+        {
+          "option": "하드웨어 부품을 판매하려면"
+        },
+        {
+          "option": "편리하고 효율적인 프로그램 실행을 위한 환경을 제공합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "웹 브라우저로만 작동하려면"
+        }
+      ]
+    },
+    {
+      "question": "OS의 어떤 구성 요소가 메모리 할당을 처리합니까?",
+      "options": [
+        {
+          "option": "CPU 스케줄러"
+        },
+        {
+          "option": "장치 드라이버"
+        },
+        {
+          "option": "파일 시스템"
+        },
+        {
+          "option": "메모리 관리자",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Batch OS의 주요 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "실행 중 사용자와 작업 간에 직접적인 상호 작용이 없습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "실시간 응답"
+        },
+        {
+          "option": "분산 처리"
+        },
+        {
+          "option": "높은 상호작용성"
+        }
+      ]
+    },
+    {
+      "question": "비행 제어 시스템에 가장 적합한 OS 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "다중 프로그래밍된 OS"
+        },
+        {
+          "option": "실시간 OS",
+          "is_answer": true
+        },
+        {
+          "option": "시간 공유 OS"
+        },
+        {
+          "option": "배치 OS"
+        }
+      ]
+    },
+    {
+      "question": "OS에서 CPU 스케줄러의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "디스크 공간 관리"
+        },
+        {
+          "option": "소프트웨어 설치"
+        },
+        {
+          "option": "인터넷에 연결"
+        },
+        {
+          "option": "어떤 프로세스가 다음에 CPU를 가져갈지 결정",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 분산 OS의 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 비용 절감"
+        },
+        {
+          "option": "더 빠른 단일 작업 실행"
+        },
+        {
+          "option": "리소스 공유 및 신뢰성",
+          "is_answer": true
+        },
+        {
+          "option": "보다 간단한 소프트웨어 개발"
+        }
+      ]
+    },
+    {
+      "question": "시분할 시스템의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "한 번에 한 명의 사용자만 실행하려면"
+        },
+        {
+          "option": "RAM이 필요하지 않도록"
+        },
+        {
+          "option": "일괄 처리를 극대화하려면"
+        },
+        {
+          "option": "여러 사용자의 응답 시간을 최소화하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "최신 데스크탑 컴퓨터에서 일반적으로 사용되는 OS 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "다중 프로그래밍된 OS",
+          "is_answer": true
+        },
+        {
+          "option": "배치 OS"
+        },
+        {
+          "option": "실시간 OS"
+        },
+        {
+          "option": "분산 OS"
+        }
+      ]
+    },
+    {
+      "question": "CPU의 현재 모드를 나타내는 데 사용되는 하드웨어 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "모드 비트",
+          "is_answer": true
+        },
+        {
+          "option": "프로그램 카운터"
+        },
+        {
+          "option": "스택 포인터"
+        },
+        {
+          "option": "상태 레지스터"
+        }
+      ]
+    },
+    {
+      "question": "사용자 프로그램이 시스템 호출을 실행하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "커널 모드로 전환하기 위한 트랩이 생성됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "모드 비트가 사용자 모드로 설정되었습니다."
+        },
+        {
+          "option": "프로그램이 즉시 종료됩니다"
+        },
+        {
+          "option": "CPU가 절전 모드로 들어갑니다."
+        }
+      ]
+    },
+    {
+      "question": "새로운 프로세스를 생성하는 데 사용되는 시스템 호출은 무엇입니까?",
+      "options": [
+        {
+          "option": "실행()"
+        },
+        {
+          "option": "종료()"
+        },
+        {
+          "option": "잠깐()"
+        },
+        {
+          "option": "포크()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "듀얼 모드 작동의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "여러 사용자의 로그인을 허용하려면"
+        },
+        {
+          "option": "RAM 할당을 관리하려면"
+        },
+        {
+          "option": "잘못된 사용자 프로그램으로부터 OS를 보호하려면",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 클럭 속도를 높이려면"
+        }
+      ]
+    },
+    {
+      "question": "현재 프로세스 이미지를 새 프로그램으로 대체하는 데 사용되는 시스템 호출은 무엇입니까?",
+      "options": [
+        {
+          "option": "잠깐()"
+        },
+        {
+          "option": "실행()",
+          "is_answer": true
+        },
+        {
+          "option": "포크()"
+        },
+        {
+          "option": "종료()"
+        }
+      ]
+    },
+    {
+      "question": "오류나 사용자 요청으로 인해 발생하는 소프트웨어 생성 인터럽트란 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 인터럽트"
+        },
+        {
+          "option": "컨텍스트 전환"
+        },
+        {
+          "option": "함정",
+          "is_answer": true
+        },
+        {
+          "option": "신호"
+        }
+      ]
+    },
+    {
+      "question": "CPU는 어떤 모드에서 특권 명령어를 실행할 수 있나요?",
+      "options": [
+        {
+          "option": "안전 모드"
+        },
+        {
+          "option": "인터럽트 모드"
+        },
+        {
+          "option": "사용자 모드"
+        },
+        {
+          "option": "커널 모드",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 하위 프로세스가 종료될 때까지 기다리게 하는 시스템 호출은 무엇입니까?",
+      "options": [
+        {
+          "option": "포크()"
+        },
+        {
+          "option": "종료()"
+        },
+        {
+          "option": "잠깐()",
+          "is_answer": true
+        },
+        {
+          "option": "실행()"
+        }
+      ]
+    },
+    {
+      "question": "시스템 호출이 완료되고 제어가 사용자 프로그램으로 반환되면 모드 비트는 어떻게 됩니까?",
+      "options": [
+        {
+          "option": "커널 모드로 유지됩니다"
+        },
+        {
+          "option": "커널 모드로 설정되어 있습니다"
+        },
+        {
+          "option": "사용자 모드로 설정되어 있습니다",
+          "is_answer": true
+        },
+        {
+          "option": "0으로 클리어됩니다"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 특권 명령은 무엇입니까?",
+      "options": [
+        {
+          "option": "I/O 제어",
+          "is_answer": true
+        },
+        {
+          "option": "추가"
+        },
+        {
+          "option": "곱셈"
+        },
+        {
+          "option": "논리 AND"
+        }
+      ]
+    },
+    {
+      "question": "Exit() 시스템 호출의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "프로세스를 일시 중지하려면"
+        },
+        {
+          "option": "프로세스를 종료하려면",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스를 다시 시작하려면"
+        },
+        {
+          "option": "프로세스를 시작하려면"
+        }
+      ]
+    },
+    {
+      "question": "일반적으로 커널 모드를 나타내는 모드 비트 값은 무엇입니까?",
+      "options": [
+        {
+          "option": "0",
+          "is_answer": true
+        },
+        {
+          "option": "에프"
+        },
+        {
+          "option": "2"
+        },
+        {
+          "option": "1"
+        }
+      ]
+    },
+    {
+      "question": "프로세스와 운영 체제 간의 인터페이스를 무엇이라고 합니까?",
+      "options": [
+        {
+          "option": "시스템 호출",
+          "is_answer": true
+        },
+        {
+          "option": "API"
+        },
+        {
+          "option": "하드웨어 드라이버"
+        },
+        {
+          "option": "커널"
+        }
+      ]
+    },
+    {
+      "question": "하드웨어 인터럽트가 발생하면 CPU는 무엇을 합니까?",
+      "options": [
+        {
+          "option": "인터럽트를 무시합니다"
+        },
+        {
+          "option": "사용자 모드로 전환됩니다"
+        },
+        {
+          "option": "현재 실행을 중지하고 인터럽트 핸들러로 점프합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "충돌이 발생합니다"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 시스템 호출이 아닌 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "포크()"
+        },
+        {
+          "option": "실행()"
+        },
+        {
+          "option": "프린트프()",
+          "is_answer": true
+        },
+        {
+          "option": "종료()"
+        }
+      ]
+    },
+    {
+      "question": "CPU 아키텍처에서 모드 비트의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리 주소를 저장하려면"
+        },
+        {
+          "option": "CPU 주기를 계산하려면"
+        },
+        {
+          "option": "캐시 메모리를 관리하려면"
+        },
+        {
+          "option": "사용자 모드와 커널 모드를 구별하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "사용자 프로그램이 OS로부터 서비스를 요청할 수 있도록 하는 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "인터럽트"
+        },
+        {
+          "option": "시스템 호출",
+          "is_answer": true
+        },
+        {
+          "option": "컨텍스트 전환"
+        },
+        {
+          "option": "메모리 페이징"
+        }
+      ]
+    },
+    {
+      "question": "사용자 프로그램이 특권 명령어를 실행하려고 하면 어떻게 됩니까?",
+      "options": [
+        {
+          "option": "OS에서는 이를 치명적인 오류로 처리합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "프로그램이 더 빠르게 실행됩니다."
+        },
+        {
+          "option": "CPU는 어쨌든 그것을 실행합니다."
+        },
+        {
+          "option": "모드 비트가 커널로 변경됩니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 시스템 호출에 매개변수를 전달하는 일반적인 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드 드라이브"
+        },
+        {
+          "option": "레지스터",
+          "is_answer": true
+        },
+        {
+          "option": "롬"
+        },
+        {
+          "option": "캐시"
+        }
+      ]
+    },
+    {
+      "question": "듀얼 모드 작동에서 커널의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 데이터를 저장하려면"
+        },
+        {
+          "option": "사용자 응용프로그램만 실행하려면"
+        },
+        {
+          "option": "사용자에게 GUI를 제공하려면"
+        },
+        {
+          "option": "시스템 자원을 관리하고 보호를 강화하기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "단일 주소 공간에서 장치 드라이버 및 파일 시스템을 포함한 전체 운영 체제를 실행하는 커널 아키텍처는 무엇입니까?",
+      "options": [
+        {
+          "option": "엑소커널"
+        },
+        {
+          "option": "마이크로커널"
+        },
+        {
+          "option": "모놀리식 커널",
+          "is_answer": true
+        },
+        {
+          "option": "하이브리드 커널"
+        }
+      ]
+    },
+    {
+      "question": "마이크로커널 아키텍처의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리 오버헤드 감소"
+        },
+        {
+          "option": "더 빠른 실행 속도"
+        },
+        {
+          "option": "향상된 모듈성 및 안정성",
+          "is_answer": true
+        },
+        {
+          "option": "더욱 간단한 프로세스 간 통신"
+        }
+      ]
+    },
+    {
+      "question": "하이브리드 커널의 전형적인 예인 운영 체제는 무엇입니까?",
+      "options": [
+        {
+          "option": "미닉스"
+        },
+        {
+          "option": "리눅스"
+        },
+        {
+          "option": "QNX"
+        },
+        {
+          "option": "윈도우 NT",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "마이크로커널에서 파일 시스템 및 장치 드라이버와 같은 대부분의 OS 서비스는 어디에서 실행됩니까?",
+      "options": [
+        {
+          "option": "인터럽트 핸들러"
+        },
+        {
+          "option": "사용자 공간",
+          "is_answer": true
+        },
+        {
+          "option": "하드웨어 계층"
+        },
+        {
+          "option": "커널 공간"
+        }
+      ]
+    },
+    {
+      "question": "모놀리식 커널을 사용할 때의 주요 장단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "시스템 호출에 대한 대기 시간 증가"
+        },
+        {
+          "option": "한 구성 요소의 충돌로 인해 전체 시스템이 충돌할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "제한된 하드웨어 지원"
+        },
+        {
+          "option": "IPC의 복잡성 증가"
+        }
+      ]
+    },
+    {
+      "question": "어떤 커널 아키텍처가 모놀리식 커널의 성능과 마이크로커널의 모듈성을 결합하려고 시도합니까?",
+      "options": [
+        {
+          "option": "나노커널"
+        },
+        {
+          "option": "하이브리드 커널",
+          "is_answer": true
+        },
+        {
+          "option": "모놀리식 커널"
+        },
+        {
+          "option": "엑소커널"
+        }
+      ]
+    },
+    {
+      "question": "마이크로커널에서 서비스 간 통신을 위한 기본 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "시스템 인터럽트"
+        },
+        {
+          "option": "공유 메모리"
+        },
+        {
+          "option": "직접 하드웨어 액세스"
+        },
+        {
+          "option": "프로세스 간 통신(IPC)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 잘 알려진 마이크로커널 기반 운영체제는 무엇입니까?",
+      "options": [
+        {
+          "option": "윈도우 10"
+        },
+        {
+          "option": "리눅스"
+        },
+        {
+          "option": "QNX",
+          "is_answer": true
+        },
+        {
+          "option": "FreeBSD"
+        }
+      ]
+    },
+    {
+      "question": "모놀리식 커널이 일반적으로 마이크로커널보다 빠른 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "장치 드라이버 수가 적습니다."
+        },
+        {
+          "option": "사용자와 커널 공간 간의 빈번한 컨텍스트 전환을 방지합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "RAM을 덜 사용합니다."
+        },
+        {
+          "option": "어셈블리 언어로 작성되었습니다."
+        }
+      ]
+    },
+    {
+      "question": "마이크로커널 아키텍처에서 일반적으로 커널 공간 내부에 유지되는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "파일 시스템 드라이버"
+        },
+        {
+          "option": "네트워크 스택"
+        },
+        {
+          "option": "장치 드라이버"
+        },
+        {
+          "option": "기본 IPC, 스케줄링 및 메모리 관리",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "하이브리드 커널을 설계할 때 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "모든 하드웨어 추상화 방지"
+        },
+        {
+          "option": "모든 커널 공간 코드 제거"
+        },
+        {
+          "option": "커널 크기를 0으로 줄이기"
+        },
+        {
+          "option": "성능과 모듈성의 균형",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Linux는 주로 어떤 유형의 커널로 분류됩니까?",
+      "options": [
+        {
+          "option": "마이크로커널"
+        },
+        {
+          "option": "나노커널"
+        },
+        {
+          "option": "하이브리드 커널"
+        },
+        {
+          "option": "모놀리식 커널",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 모놀리식 커널의 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "모든 OS 서비스는 동일한 주소 공간에서 실행됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "설계상 고도로 모듈화되어 있습니다."
+        },
+        {
+          "option": "메시지 전달에 크게 의존합니다."
+        },
+        {
+          "option": "서비스는 별도의 주소 공간에서 실행됩니다."
+        }
+      ]
+    },
+    {
+      "question": "운영 체제에서 커널의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 자원 관리 및 핵심 서비스 제공을 위해",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 애플리케이션을 직접 실행하려면"
+        },
+        {
+          "option": "하드 드라이브에 파일을 저장하려면"
+        },
+        {
+          "option": "그래픽 사용자 인터페이스를 제공하려면"
+        }
+      ]
+    },
+    {
+      "question": "마이크로커널에서 장치 드라이버가 충돌하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "CPU가 명령 실행을 중지합니다."
+        },
+        {
+          "option": "드라이버 프로세스만 실패하고 시스템은 안정적으로 유지됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "하드웨어가 영구적으로 손상되었습니다."
+        },
+        {
+          "option": "전체 운영 체제가 충돌합니다."
+        }
+      ]
+    },
+    {
+      "question": "확장성이 뛰어나고 모듈화된 것으로 알려진 커널 아키텍처는 무엇입니까?",
+      "options": [
+        {
+          "option": "마이크로커널",
+          "is_answer": true
+        },
+        {
+          "option": "엑소커널"
+        },
+        {
+          "option": "모놀리식 커널"
+        },
+        {
+          "option": "하이브리드 커널"
+        }
+      ]
+    },
+    {
+      "question": "마이크로커널의 성능 오버헤드의 주된 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "빈번한 컨텍스트 전환 및 메시지 전달",
+          "is_answer": true
+        },
+        {
+          "option": "큰 커널 크기"
+        },
+        {
+          "option": "하드웨어 지원 부족"
+        },
+        {
+          "option": "과도한 메모리 사용량"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 하이브리드 커널 운영 체제는 무엇입니까?",
+      "options": [
+        {
+          "option": "미닉스"
+        },
+        {
+          "option": "QNX"
+        },
+        {
+          "option": "L4"
+        },
+        {
+          "option": "macOS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "커널에서 스케줄러의 주요 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "네트워크 패킷을 처리하려면"
+        },
+        {
+          "option": "애플리케이션에 RAM을 할당하려면"
+        },
+        {
+          "option": "파일 권한을 관리하려면"
+        },
+        {
+          "option": "CPU에서 어떤 프로세스가 실행되는지 결정하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "모놀리식 커널에서는 서로 다른 구성 요소가 어떻게 통신합니까?",
+      "options": [
+        {
+          "option": "공유 메모리를 통해서만"
+        },
+        {
+          "option": "직접 함수 호출을 통해",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 소켓을 통해"
+        },
+        {
+          "option": "메시지 전달을 통해"
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 현재 CPU에 의해 실행되고 있음을 나타내는 프로세스 상태는 무엇입니까?",
+      "options": [
+        {
+          "option": "준비"
+        },
+        {
+          "option": "대기 중"
+        },
+        {
+          "option": "새로운"
+        },
+        {
+          "option": "달리기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "프로세스 제어 블록(PCB)의 어느 필드가 다음에 실행될 명령어의 주소를 저장합니까?",
+      "options": [
+        {
+          "option": "스택 포인터"
+        },
+        {
+          "option": "CPU 레지스터"
+        },
+        {
+          "option": "프로그램 카운터",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스 ID"
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 I/O 작업이 완료되기를 기다리고 있을 때 그 상태는 무엇입니까?",
+      "options": [
+        {
+          "option": "준비"
+        },
+        {
+          "option": "종료됨"
+        },
+        {
+          "option": "대기 중",
+          "is_answer": true
+        },
+        {
+          "option": "달리기"
+        }
+      ]
+    },
+    {
+      "question": "PCB에서 프로세스 ID(PID)의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "프로세스를 고유하게 식별하려면",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스 우선순위를 저장하려면"
+        },
+        {
+          "option": "파일 권한을 관리하려면"
+        },
+        {
+          "option": "메모리 사용량을 추적하려면"
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 생성된 후 즉시 어떤 상태에 들어가나요?",
+      "options": [
+        {
+          "option": "대기 중"
+        },
+        {
+          "option": "새로운",
+          "is_answer": true
+        },
+        {
+          "option": "달리기"
+        },
+        {
+          "option": "준비"
+        }
+      ]
+    },
+    {
+      "question": "PCB의 '레지스터' 필드에는 어떤 정보가 저장됩니까?",
+      "options": [
+        {
+          "option": "메모리 한도"
+        },
+        {
+          "option": "프로세스 우선순위"
+        },
+        {
+          "option": "CPU 레지스터 내용",
+          "is_answer": true
+        },
+        {
+          "option": "열린 파일 목록"
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 실행을 마치면 어떤 상태로 이동합니까?",
+      "options": [
+        {
+          "option": "대기 중"
+        },
+        {
+          "option": "준비"
+        },
+        {
+          "option": "종료됨",
+          "is_answer": true
+        },
+        {
+          "option": "새로운"
+        }
+      ]
+    },
+    {
+      "question": "프로세스를 준비 상태에서 실행 상태로 전환하는 역할을 담당하는 OS 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "인터럽트 핸들러"
+        },
+        {
+          "option": "메모리 관리자"
+        },
+        {
+          "option": "파일 시스템"
+        },
+        {
+          "option": "CPU 스케줄러",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PCB 트랙의 '파일 열기' 필드는 무엇을 추적합니까?",
+      "options": [
+        {
+          "option": "현재 프로세스에서 액세스하는 파일",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 프로필 파일"
+        },
+        {
+          "option": "디스크의 총 파일 수"
+        },
+        {
+          "option": "시스템 구성 파일"
+        }
+      ]
+    },
+    {
+      "question": "'Ready' 상태의 프로세스는 다음을 기다리고 있습니다.",
+      "options": [
+        {
+          "option": "I/O 완료"
+        },
+        {
+          "option": "CPU 할당",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 입력"
+        },
+        {
+          "option": "메모리 할당"
+        }
+      ]
+    },
+    {
+      "question": "PCB의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 인터럽트를 관리하려면"
+        },
+        {
+          "option": "명령을 실행하려면"
+        },
+        {
+          "option": "사용자 데이터를 저장하려면"
+        },
+        {
+          "option": "프로세스 상태 정보를 저장하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 표준 프로세스 상태가 아닌 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "준비"
+        },
+        {
+          "option": "대기 중"
+        },
+        {
+          "option": "정지됨",
+          "is_answer": true
+        },
+        {
+          "option": "달리기"
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 OS에 의해 중단되면 다음 위치에서 이동합니다.",
+      "options": [
+        {
+          "option": "준비 대기 중"
+        },
+        {
+          "option": "기다림을 향해 달려가다"
+        },
+        {
+          "option": "준비를 위해 실행 중",
+          "is_answer": true
+        },
+        {
+          "option": "실행 준비 완료"
+        }
+      ]
+    },
+    {
+      "question": "PCB는 다음에 사용되는 데이터 구조입니다.",
+      "options": [
+        {
+          "option": "CPU"
+        },
+        {
+          "option": "운영 체제",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 애플리케이션"
+        },
+        {
+          "option": "컴파일러"
+        }
+      ]
+    },
+    {
+      "question": "PCB의 어떤 필드가 컨텍스트 전환에 도움이 됩니까?",
+      "options": [
+        {
+          "option": "우선순위"
+        },
+        {
+          "option": "레지스터",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스 ID"
+        },
+        {
+          "option": "파일 목록"
+        }
+      ]
+    },
+    {
+      "question": "다음과 같은 경우 프로세스가 '대기'에서 '준비' 상태로 전환됩니다.",
+      "options": [
+        {
+          "option": "프로세스가 생성됩니다."
+        },
+        {
+          "option": "프로세스가 종료되었습니다"
+        },
+        {
+          "option": "CPU는 무료입니다"
+        },
+        {
+          "option": "I/O 작업이 완료되었습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PCB에서 '상태' 필드의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "프로세스 이름을 저장하려면"
+        },
+        {
+          "option": "상위 PID를 저장하려면"
+        },
+        {
+          "option": "CPU 시간을 추적하려면"
+        },
+        {
+          "option": "프로세스의 현재 상태를 나타냅니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 PCB에 저장되는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "프로세스 ID"
+        },
+        {
+          "option": "프로그램 카운터"
+        },
+        {
+          "option": "CPU 레지스터"
+        },
+        {
+          "option": "위의 모든 것",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 '준비' 상태인 경우 이는 다음을 의미합니다.",
+      "options": [
+        {
+          "option": "CPU 시간을 기다리고 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "현재 실행중입니다"
+        },
+        {
+          "option": "I/O를 기다리고 있습니다."
+        },
+        {
+          "option": "끝났다"
+        }
+      ]
+    },
+    {
+      "question": "프로세스 상태 '새'는 다음을 나타냅니다.",
+      "options": [
+        {
+          "option": "실행 중인 프로세스"
+        },
+        {
+          "option": "생성되는 프로세스",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스가 완료되었습니다."
+        },
+        {
+          "option": "CPU를 기다리는 프로세스"
+        }
+      ]
+    },
+    {
+      "question": "I/O 바인딩 프로세스의 주요 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "지속적인 CPU 주의가 필요합니다."
+        },
+        {
+          "option": "계산보다 I/O에 더 많은 시간을 소비",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 버스트가 매우 길다"
+        },
+        {
+          "option": "I/O보다 계산에 더 많은 시간을 소비합니다."
+        }
+      ]
+    },
+    {
+      "question": "엄격하게 비선점적인 스케줄링 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "선착순(FCFS)",
+          "is_answer": true
+        },
+        {
+          "option": "남은 시간이 가장 짧은 것부터"
+        },
+        {
+          "option": "라운드 로빈"
+        },
+        {
+          "option": "우선순위 스케줄링(선제적)"
+        }
+      ]
+    },
+    {
+      "question": "프로세스 제출부터 완료까지의 시간을 무엇으로 정의합니까?",
+      "options": [
+        {
+          "option": "처리 시간",
+          "is_answer": true
+        },
+        {
+          "option": "버스트 시간"
+        },
+        {
+          "option": "대기시간"
+        },
+        {
+          "option": "응답 시간"
+        }
+      ]
+    },
+    {
+      "question": "선점형 스케줄링에서는 언제 프로세스에서 CPU를 빼낼 수 있나요?",
+      "options": [
+        {
+          "option": "프로세스가 I/O를 요청할 때만"
+        },
+        {
+          "option": "프로세스가 차단 상태에 들어갈 때"
+        },
+        {
+          "option": "우선순위가 더 높은 프로세스가 도착할 때",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스가 완료된 경우에만"
+        }
+      ]
+    },
+    {
+      "question": "CPU 스케줄링에서 '처리량'은 무엇을 측정합니까?",
+      "options": [
+        {
+          "option": "평균 대기 시간"
+        },
+        {
+          "option": "CPU 사용률"
+        },
+        {
+          "option": "단위 시간당 완료된 프로세스 수",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스에 소요된 총 시간"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 CPU 효율성을 측정하는 방법으로 옳은 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "처리 시간"
+        },
+        {
+          "option": "대기시간"
+        },
+        {
+          "option": "CPU 활용도",
+          "is_answer": true
+        },
+        {
+          "option": "응답 시간"
+        }
+      ]
+    },
+    {
+      "question": "CPU 버스트란 무엇입니까?",
+      "options": [
+        {
+          "option": "프로세스가 I/O를 기다리는 데 소비하는 시간"
+        },
+        {
+          "option": "프로세스가 CPU에서 명령을 실행하는 데 소요되는 시간",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스가 준비 대기열에서 소비하는 시간"
+        },
+        {
+          "option": "프로세스가 시스템에 존재하는 총 시간"
+        }
+      ]
+    },
+    {
+      "question": "시간 공유 시스템을 위해 특별히 설계된 스케줄링 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "FCFS"
+        },
+        {
+          "option": "우선순위 스케줄링"
+        },
+        {
+          "option": "최단 직업 우선"
+        },
+        {
+          "option": "라운드 로빈",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FCFS 알고리즘의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "짧은 프로세스의 기아"
+        },
+        {
+          "option": "복잡한 구현"
+        },
+        {
+          "option": "호송 효과",
+          "is_answer": true
+        },
+        {
+          "option": "높은 오버헤드"
+        }
+      ]
+    },
+    {
+      "question": "비선점 스케줄링에서 프로세스는 언제 CPU를 해제합니까?",
+      "options": [
+        {
+          "option": "우선순위가 더 높은 프로세스가 도착할 때"
+        },
+        {
+          "option": "종료되거나 대기상태로 전환되는 경우에만",
+          "is_answer": true
+        },
+        {
+          "option": "I/O 작업을 수행할 때마다"
+        },
+        {
+          "option": "고정된 시간 퀀텀 이후"
+        }
+      ]
+    },
+    {
+      "question": "'응답 시간'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "I/O 작업에 소요된 시간"
+        },
+        {
+          "option": "제출부터 첫 번째 응답이 생성될 때까지의 시간",
+          "is_answer": true
+        },
+        {
+          "option": "준비 대기열에 소요된 시간"
+        },
+        {
+          "option": "프로세스를 완료하는 데 소요되는 시간"
+        }
+      ]
+    },
+    {
+      "question": "기아 상태로 이어질 수 있는 스케줄링 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "다단계 대기열"
+        },
+        {
+          "option": "FCFS"
+        },
+        {
+          "option": "라운드 로빈"
+        },
+        {
+          "option": "우선순위 스케줄링",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "라운드 로빈 스케줄링에서 시간 할당의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "I/O 바인딩된 프로세스의 우선순위를 지정하려면"
+        },
+        {
+          "option": "총 처리 시간을 늘리려면"
+        },
+        {
+          "option": "프로세스가 CPU를 보유할 수 있는 시간을 제한하려면",
+          "is_answer": true
+        },
+        {
+          "option": "컨텍스트 스위치 수를 줄이려면"
+        }
+      ]
+    },
+    {
+      "question": "'준비 대기열'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU에 의해 실행되기를 기다리는 프로세스 목록",
+          "is_answer": true
+        },
+        {
+          "option": "현재 실행 중인 프로세스 목록"
+        },
+        {
+          "option": "완료된 프로세스 목록"
+        },
+        {
+          "option": "I/O를 기다리는 프로세스 목록"
+        }
+      ]
+    },
+    {
+      "question": "대화형 시스템에서 사용자 경험을 향상시키기 위해 최소화되는 측정항목은 무엇입니까?",
+      "options": [
+        {
+          "option": "응답 시간",
+          "is_answer": true
+        },
+        {
+          "option": "버스트 시간"
+        },
+        {
+          "option": "CPU 활용도"
+        },
+        {
+          "option": "처리량"
+        }
+      ]
+    },
+    {
+      "question": "컨텍스트 전환 중에는 어떤 일이 발생합니까?",
+      "options": [
+        {
+          "option": "CPU 클럭 속도 높이기"
+        },
+        {
+          "option": "이전 프로세스의 상태를 저장하고 새 프로세스의 상태를 로드",
+          "is_answer": true
+        },
+        {
+          "option": "메모리에서 이전 프로세스 삭제"
+        },
+        {
+          "option": "I/O에서 CPU 모드로 전환"
+        }
+      ]
+    },
+    {
+      "question": "평균 대기 시간을 최소화하는 데 가장 적합한 스케줄링 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "라운드 로빈"
+        },
+        {
+          "option": "우선순위 스케줄링"
+        },
+        {
+          "option": "FCFS"
+        },
+        {
+          "option": "최단 작업 우선(SJF)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CPU 스케줄링의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "프로세스 수를 최소화하려면"
+        },
+        {
+          "option": "RAM이 필요하지 않도록"
+        },
+        {
+          "option": "I/O 작업 수를 최대화하려면"
+        },
+        {
+          "option": "CPU를 최대한 바쁘게 유지하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CPU 스케줄링에서 '대기 시간'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "제출부터 완료까지의 시간"
+        },
+        {
+          "option": "프로세스가 실행되는 데 소요되는 총 시간"
+        },
+        {
+          "option": "프로세스가 준비 대기열에서 소비한 총 시간",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스가 I/O에서 소비하는 총 시간"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 CPU 바인딩된 프로세스의 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU 버스트가 매우 짧습니다."
+        },
+        {
+          "option": "I/O를 자주 사용함"
+        },
+        {
+          "option": "빈번한 사용자 상호작용 필요"
+        },
+        {
+          "option": "CPU를 장기간 사용",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "성공적인 실행 시 fork() 시스템 호출은 상위 프로세스에서 무엇을 반환합니까?",
+      "options": [
+        {
+          "option": "상위 프로세스의 PID"
+        },
+        {
+          "option": "0"
+        },
+        {
+          "option": "새로 생성된 자식 프로세스의 PID",
+          "is_answer": true
+        },
+        {
+          "option": "-1"
+        }
+      ]
+    },
+    {
+      "question": "현재 프로세스 이미지를 새 프로세스 이미지로 바꾸는 데 사용되는 시스템 호출은 무엇입니까?",
+      "options": [
+        {
+          "option": "포크()"
+        },
+        {
+          "option": "실행()",
+          "is_answer": true
+        },
+        {
+          "option": "종료()"
+        },
+        {
+          "option": "잠깐()"
+        }
+      ]
+    },
+    {
+      "question": "좀비 프로세스란 무엇인가?",
+      "options": [
+        {
+          "option": "백그라운드에서 실행 중인 프로세스"
+        },
+        {
+          "option": "실행이 완료되었지만 여전히 프로세스 테이블에 항목이 있는 프로세스",
+          "is_answer": true
+        },
+        {
+          "option": "I/O를 기다리는 프로세스"
+        },
+        {
+          "option": "부모를 잃은 프로세스"
+        }
+      ]
+    },
+    {
+      "question": "상위 프로세스가 하위 프로세스보다 먼저 종료되면 하위 프로세스는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "좀비 프로세스가 됩니다"
+        },
+        {
+          "option": "고아 프로세스가 되어 init 프로세스에 의해 채택됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "루트 프로세스로 계속 실행됩니다."
+        },
+        {
+          "option": "즉시 종료됩니다"
+        }
+      ]
+    },
+    {
+      "question": "자식 프로세스에서 fork()의 반환 값은 무엇입니까?",
+      "options": [
+        {
+          "option": "부모의 PID"
+        },
+        {
+          "option": "아이의 PID"
+        },
+        {
+          "option": "음수 값"
+        },
+        {
+          "option": "0",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "하위 프로세스가 종료될 때까지 대기하기 위해 상위 프로세스에서 사용하는 함수는 무엇입니까?",
+      "options": [
+        {
+          "option": "잠()"
+        },
+        {
+          "option": "잠깐()",
+          "is_answer": true
+        },
+        {
+          "option": "포크()"
+        },
+        {
+          "option": "실행()"
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 exec()를 호출하면 원래 프로그램 코드는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "배경으로 이동됩니다"
+        },
+        {
+          "option": "새 코드와 병렬로 실행됩니다."
+        },
+        {
+          "option": "새로운 프로그램 코드로 완전히 대체됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "새 코드가 완료될 때까지 일시중지됩니다."
+        }
+      ]
+    },
+    {
+      "question": "Unix 계열 시스템에서 init 프로세스의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 인터럽트를 처리하려면"
+        },
+        {
+          "option": "모든 프로세스의 조상 역할을 하며 고아 프로세스를 채택합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "메모리 할당을 관리하려면"
+        },
+        {
+          "option": "CPU 작업을 예약하려면"
+        }
+      ]
+    },
+    {
+      "question": "프로세스를 종료하기 위해 일반적으로 어떤 신호가 프로세스로 전송됩니까?",
+      "options": [
+        {
+          "option": "시그스톱"
+        },
+        {
+          "option": "서명"
+        },
+        {
+          "option": "시그킬"
+        },
+        {
+          "option": "SIGTERM",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 exec()를 호출하면 파일 설명자는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "모두 자동으로 닫혀요"
+        },
+        {
+          "option": "중복되어 있습니다."
+        },
+        {
+          "option": "명시적으로 닫히지 않는 한 열린 상태로 유지됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "기본값으로 재설정됩니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 좀비 프로세스에 대한 설명으로 옳은 것은?",
+      "options": [
+        {
+          "option": "계속해서 코드를 실행합니다."
+        },
+        {
+          "option": "상당한 CPU 리소스를 소비합니다."
+        },
+        {
+          "option": "CPU나 메모리를 소비하지 않고 프로세스 테이블 항목만 소비합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "kill 명령을 사용하여 죽일 수 있습니다."
+        }
+      ]
+    },
+    {
+      "question": "부모의 주소 공간에서 fork()를 호출하면 어떤 효과가 있습니까?",
+      "options": [
+        {
+          "option": "자식은 부모의 주소 공간의 복사본을 얻습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "아이는 새로운 빈 주소 공간을 얻습니다."
+        },
+        {
+          "option": "부모의 주소 공간이 지워집니다."
+        },
+        {
+          "option": "부모와 자식은 동일한 주소 공간을 공유합니다."
+        }
+      ]
+    },
+    {
+      "question": "프로세스를 종료하는 데 사용되는 시스템 호출은 무엇입니까?",
+      "options": [
+        {
+          "option": "죽여()"
+        },
+        {
+          "option": "종료()",
+          "is_answer": true
+        },
+        {
+          "option": "중단()"
+        },
+        {
+          "option": "종료()"
+        }
+      ]
+    },
+    {
+      "question": "고아 프로세스의 상위 프로세스 ID(PPID)는 무엇입니까?",
+      "options": [
+        {
+          "option": "원래 부모의 PID"
+        },
+        {
+          "option": "0"
+        },
+        {
+          "option": "100"
+        },
+        {
+          "option": "초기화 프로세스의 PID",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "자식 프로세스가 fork() 후에 부모의 변수를 수정할 수 있습니까?",
+      "options": [
+        {
+          "option": "예, 하지만 부모가 허용하는 경우에만 해당됩니다."
+        },
+        {
+          "option": "아니요, 하위 항목은 읽기 전용이므로"
+        },
+        {
+          "option": "그래요, 같은 기억을 공유하기 때문이죠"
+        },
+        {
+          "option": "아니요, 아이에게는 자신만의 기억 사본이 있기 때문입니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "wait() 시스템 호출은 무엇을 반환합니까?",
+      "options": [
+        {
+          "option": "자녀의 종료 상태"
+        },
+        {
+          "option": "0"
+        },
+        {
+          "option": "종료된 자식 프로세스의 PID",
+          "is_answer": true
+        },
+        {
+          "option": "활동적인 어린이 수"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Unix에서 새로운 프로세스를 생성하는 일반적인 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "스폰()"
+        },
+        {
+          "option": "fork() 다음에 exec()가 옵니다.",
+          "is_answer": true
+        },
+        {
+          "option": "exec() 다음에 fork()가 옵니다."
+        },
+        {
+          "option": "create_process()"
+        }
+      ]
+    },
+    {
+      "question": "이벤트가 발생하기를 기다리는 프로세스의 상태는 무엇입니까?",
+      "options": [
+        {
+          "option": "달리기"
+        },
+        {
+          "option": "종료됨"
+        },
+        {
+          "option": "차단됨/대기 중",
+          "is_answer": true
+        },
+        {
+          "option": "준비"
+        }
+      ]
+    },
+    {
+      "question": "Exit()를 호출하면 자식 프로세스는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "즉시 좀비 프로세스가 됩니다."
+        },
+        {
+          "option": "상위 프로세스를 다시 시작합니다."
+        },
+        {
+          "option": "실행을 일시 중지합니다."
+        },
+        {
+          "option": "종료되고 종료 상태를 상위 항목으로 보냅니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "하위 프로세스가 실행되는 동안 상위 프로세스가 계속 실행될 수 있습니까?",
+      "options": [
+        {
+          "option": "아니요, 부모가 정지되었습니다."
+        },
+        {
+          "option": "자식이 스레드인 경우에만"
+        },
+        {
+          "option": "예, 동시에 실행됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "아니요, 부모는 아이를 기다려야 합니다."
+        }
+      ]
+    },
+    {
+      "question": "프로세스와 스레드의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "프로세스는 병렬로 실행될 수 없습니다."
+        },
+        {
+          "option": "프로세스에는 별도의 메모리 공간이 있는 반면 스레드는 동일한 주소 공간을 공유합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "스레드는 리소스를 공유하지 않습니다."
+        },
+        {
+          "option": "스레드는 항상 프로세스보다 무겁습니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 사용자 수준 스레드의 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "이는 사용자 수준 스레드 라이브러리에 의해 관리됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "컨텍스트 전환을 위해서는 커널 개입이 필요합니다."
+        },
+        {
+          "option": "커널 스레드보다 생성 속도가 느립니다."
+        },
+        {
+          "option": "커널에서 직접 인식됩니다."
+        }
+      ]
+    },
+    {
+      "question": "다대일 스레딩 모델에서 하나의 스레드가 차단 시스템 호출을 수행하면 어떻게 됩니까?",
+      "options": [
+        {
+          "option": "해당 특정 스레드만 차단됩니다."
+        },
+        {
+          "option": "전체 프로세스가 차단됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "커널이 다른 프로세스로 전환됩니다."
+        },
+        {
+          "option": "스레드가 새 프로세스로 이동됩니다."
+        }
+      ]
+    },
+    {
+      "question": "다중 프로세서에서 여러 스레드를 병렬로 실행할 수 있도록 하여 최고의 동시성을 제공하는 스레딩 모델은 무엇입니까?",
+      "options": [
+        {
+          "option": "다대일 모델"
+        },
+        {
+          "option": "사용자 수준 모델"
+        },
+        {
+          "option": "일대일 모델",
+          "is_answer": true
+        },
+        {
+          "option": "다대다 모델"
+        }
+      ]
+    },
+    {
+      "question": "일대일 스레딩 모델의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "구현하기가 어렵습니다."
+        },
+        {
+          "option": "동시성을 지원하지 않습니다."
+        },
+        {
+          "option": "사용자 스레드를 생성하려면 해당 커널 스레드를 생성해야 하며 이는 오버헤드가 될 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "차단 시스템 호출을 처리할 수 없습니다."
+        }
+      ]
+    },
+    {
+      "question": "많은 사용자 수준 스레드를 많은 커널 스레드에 매핑할 수 있는 모델은 무엇입니까?",
+      "options": [
+        {
+          "option": "일대일 모델"
+        },
+        {
+          "option": "일대다 모델"
+        },
+        {
+          "option": "다대다 모델",
+          "is_answer": true
+        },
+        {
+          "option": "다대일 모델"
+        }
+      ]
+    },
+    {
+      "question": "스레드 컨텍스트 스위치란 무엇입니까?",
+      "options": [
+        {
+          "option": "새 스레드를 생성합니다."
+        },
+        {
+          "option": "스레드 상태를 저장하고 복원합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "서로 다른 프로세스 간 전환."
+        },
+        {
+          "option": "스레드를 종료합니다."
+        }
+      ]
+    },
+    {
+      "question": "커널 스레드가 일반적으로 사용자 스레드보다 생성 속도가 느린 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "예약할 수 없습니다."
+        },
+        {
+          "option": "최신 CPU에서는 지원되지 않습니다."
+        },
+        {
+          "option": "커널에 대한 시스템 호출이 필요합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "그들은 더 많은 RAM을 사용합니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 동일한 프로세스의 스레드 간에 공유되는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "코드 섹션, 데이터 섹션 및 OS 리소스.",
+          "is_answer": true
+        },
+        {
+          "option": "프로그램 카운터."
+        },
+        {
+          "option": "스택과 레지스터."
+        },
+        {
+          "option": "개인 기억."
+        }
+      ]
+    },
+    {
+      "question": "다대다 모델의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "각 스레드에 전용 하드웨어를 제공합니다."
+        },
+        {
+          "option": "사용자 수준 스레드가 필요하지 않습니다."
+        },
+        {
+          "option": "구현하는 것이 가장 간단합니다."
+        },
+        {
+          "option": "너무 많은 커널 스레드로 인한 오버헤드를 피하면서 진정한 동시성을 허용합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "사용자 수준 스레드 관리를 담당하는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "스레드 라이브러리",
+          "is_answer": true
+        },
+        {
+          "option": "커널"
+        },
+        {
+          "option": "CPU 스케줄러"
+        },
+        {
+          "option": "메모리 관리자"
+        }
+      ]
+    },
+    {
+      "question": "스레드가 차단 시스템 호출을 수행하면 일대일 모델에서는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "커널이 충돌합니다."
+        },
+        {
+          "option": "전체 프로세스가 차단됩니다."
+        },
+        {
+          "option": "프로세스가 종료됩니다."
+        },
+        {
+          "option": "해당 스레드만 차단됩니다. 다른 사람들은 계속할 수 있습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 멀티스레딩의 장점이 아닌 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어에 관계없이 항상 더 빠른 실행을 보장합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "창조경제."
+        },
+        {
+          "option": "자원 공유."
+        },
+        {
+          "option": "응답성이 향상되었습니다."
+        }
+      ]
+    },
+    {
+      "question": "커널이 스레드 관리를 수행하는 모델은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 수준 모델"
+        },
+        {
+          "option": "다대일 모델"
+        },
+        {
+          "option": "라이브러리 수준 모델"
+        },
+        {
+          "option": "일대일 모델",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다대일 모델의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "다중 프로세서에서는 다중 스레드를 병렬로 실행할 수 없습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "구현하기가 너무 복잡합니다."
+        },
+        {
+          "option": "어떤 OS에서도 지원되지 않습니다."
+        },
+        {
+          "option": "너무 많은 메모리가 필요합니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 각 스레드의 개인 리소스는 무엇입니까?",
+      "options": [
+        {
+          "option": "전역 변수"
+        },
+        {
+          "option": "스택",
+          "is_answer": true
+        },
+        {
+          "option": "힙 메모리"
+        },
+        {
+          "option": "파일 설명자"
+        }
+      ]
+    },
+    {
+      "question": "스레드 스케줄러의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "스레드에 메모리를 할당합니다."
+        },
+        {
+          "option": "CPU에서 어떤 스레드가 실행되는지 결정합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "스레드를 삭제하려면."
+        },
+        {
+          "option": "새로운 프로세스를 생성합니다."
+        }
+      ]
+    },
+    {
+      "question": "커널 수준 스레드를 지원하지 않는 시스템에서 자주 사용되는 스레딩 모델은 무엇입니까?",
+      "options": [
+        {
+          "option": "하이브리드 모델"
+        },
+        {
+          "option": "일대일 모델"
+        },
+        {
+          "option": "다대일 모델",
+          "is_answer": true
+        },
+        {
+          "option": "다대다 모델"
+        }
+      ]
+    },
+    {
+      "question": "일대일 모델에 커널 스레드가 너무 많으면 어떤 영향이 있습니까?",
+      "options": [
+        {
+          "option": "CPU의 속도를 높여줍니다."
+        },
+        {
+          "option": "시스템을 더욱 안전하게 만듭니다."
+        },
+        {
+          "option": "메모리 사용량을 줄여줍니다."
+        },
+        {
+          "option": "오버헤드로 인해 시스템 성능이 저하될 수 있습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 스레드 생성에 대한 설명으로 옳은 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "스레드는 사용자 프로그램에 의해 생성될 수 없습니다."
+        },
+        {
+          "option": "스레드 생성은 일반적으로 프로세스 생성보다 빠릅니다.",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스 생성은 스레드 생성보다 빠릅니다."
+        },
+        {
+          "option": "둘 다 같은 시간이 걸립니다."
+        }
+      ]
+    },
+    {
+      "question": "비선점형이며 도착하는 순서대로 작업을 처리하는 CPU 스케줄링 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "선착순(FCFS)",
+          "is_answer": true
+        },
+        {
+          "option": "라운드 로빈"
+        },
+        {
+          "option": "우선순위 스케줄링"
+        },
+        {
+          "option": "남은 시간이 가장 짧은 것부터"
+        }
+      ]
+    },
+    {
+      "question": "평균 대기 시간을 최소화하는 데 가장 적합한 스케줄링 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "우선순위 스케줄링"
+        },
+        {
+          "option": "FCFS"
+        },
+        {
+          "option": "라운드 로빈"
+        },
+        {
+          "option": "최단 작업 우선(SJF)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SJF(Shortest Job First) 알고리즘의 선점형 버전은 무엇입니까?",
+      "options": [
+        {
+          "option": "가장 짧은 남은 시간부터(SRTF)",
+          "is_answer": true
+        },
+        {
+          "option": "라운드 로빈"
+        },
+        {
+          "option": "FCFS"
+        },
+        {
+          "option": "우선순위 스케줄링"
+        }
+      ]
+    },
+    {
+      "question": "라운드 로빈 스케줄링에서 시간 할당량이 너무 크면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "FCFS처럼 동작합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "컨텍스트 전환을 증가시킵니다."
+        },
+        {
+          "option": "SJF가 됩니다"
+        },
+        {
+          "option": "기아를 불러일으킨다"
+        }
+      ]
+    },
+    {
+      "question": "우선순위 스케줄링과 일반적으로 관련된 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "높은 오버헤드"
+        },
+        {
+          "option": "컨텍스트 전환"
+        },
+        {
+          "option": "기아",
+          "is_answer": true
+        },
+        {
+          "option": "교착상태"
+        }
+      ]
+    },
+    {
+      "question": "라운드 로빈 스케줄링의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "대기 시간 최소화"
+        },
+        {
+          "option": "시간 공유",
+          "is_answer": true
+        },
+        {
+          "option": "처리량 극대화"
+        },
+        {
+          "option": "우선실행"
+        }
+      ]
+    },
+    {
+      "question": "어떤 알고리즘이 '호송 효과'를 겪고 있습니까?",
+      "options": [
+        {
+          "option": "라운드 로빈"
+        },
+        {
+          "option": "FCFS",
+          "is_answer": true
+        },
+        {
+          "option": "SJF"
+        },
+        {
+          "option": "SRTF"
+        }
+      ]
+    },
+    {
+      "question": "SRTF에서 프로세스는 언제 선점되나요?",
+      "options": [
+        {
+          "option": "우선순위가 변경되는 경우"
+        },
+        {
+          "option": "버스트 시간이 더 짧은 새 프로세스가 도착할 때",
+          "is_answer": true
+        },
+        {
+          "option": "시간 할당량이 만료되면"
+        },
+        {
+          "option": "프로세스가 완료되면"
+        }
+      ]
+    },
+    {
+      "question": "우선순위 스케줄링의 기아 문제에 대한 해결책은 무엇입니까?",
+      "options": [
+        {
+          "option": "노화",
+          "is_answer": true
+        },
+        {
+          "option": "선점"
+        },
+        {
+          "option": "시간 분할"
+        },
+        {
+          "option": "버스트 시간 증가"
+        }
+      ]
+    },
+    {
+      "question": "대화형 시스템에 가장 적합한 스케줄링 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "라운드 로빈",
+          "is_answer": true
+        },
+        {
+          "option": "SJF"
+        },
+        {
+          "option": "FCFS"
+        },
+        {
+          "option": "우선순위"
+        }
+      ]
+    },
+    {
+      "question": "라운드 로빈의 시간 할당량이 감소함에 따라 컨텍스트 전환 오버헤드는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "증가한다",
+          "is_answer": true
+        },
+        {
+          "option": "0이 된다"
+        },
+        {
+          "option": "일정하게 유지됩니다"
+        },
+        {
+          "option": "감소한다"
+        }
+      ]
+    },
+    {
+      "question": "비선점형 스케줄링 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "우선순위(선제적)"
+        },
+        {
+          "option": "SJF(비선점형 버전)",
+          "is_answer": true
+        },
+        {
+          "option": "라운드 로빈"
+        },
+        {
+          "option": "SRTF"
+        }
+      ]
+    },
+    {
+      "question": "SJF 스케줄링의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "버스트 시간 예측이 어려움",
+          "is_answer": true
+        },
+        {
+          "option": "높은 컨텍스트 전환"
+        },
+        {
+          "option": "복잡성"
+        },
+        {
+          "option": "낮은 처리량"
+        }
+      ]
+    },
+    {
+      "question": "우선순위 스케줄링에서 낮은 숫자 값은 일반적으로 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "더 긴 버스트 시간"
+        },
+        {
+          "option": "낮은 우선순위"
+        },
+        {
+          "option": "버스트 시간 단축"
+        },
+        {
+          "option": "더 높은 우선순위",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 선점형 스케줄링 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "우선순위(비선점형)"
+        },
+        {
+          "option": "SJF(비선점형)"
+        },
+        {
+          "option": "SRTF",
+          "is_answer": true
+        },
+        {
+          "option": "FCFS"
+        }
+      ]
+    },
+    {
+      "question": "라운드 로빈에서 매우 큰 시간 할당량의 효과는 무엇입니까?",
+      "options": [
+        {
+          "option": "SJF가 됩니다"
+        },
+        {
+          "option": "SRTF가 됩니다"
+        },
+        {
+          "option": "우선순위가 됩니다"
+        },
+        {
+          "option": "FCFS가 됩니다",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "배치 시스템에 가장 적합한 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "라운드 로빈"
+        },
+        {
+          "option": "FCFS",
+          "is_answer": true
+        },
+        {
+          "option": "SRTF"
+        },
+        {
+          "option": "우선순위"
+        }
+      ]
+    },
+    {
+      "question": "'에이징' 기술은 어떤 용도로 사용되나요?",
+      "options": [
+        {
+          "option": "컨텍스트 전환을 줄이기 위해"
+        },
+        {
+          "option": "기아를 예방하려면",
+          "is_answer": true
+        },
+        {
+          "option": "처리량을 늘리려면"
+        },
+        {
+          "option": "버스트 시간을 계산하려면"
+        }
+      ]
+    },
+    {
+      "question": "시간 분할 개념을 기반으로 하는 스케줄링 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "라운드 로빈",
+          "is_answer": true
+        },
+        {
+          "option": "SJF"
+        },
+        {
+          "option": "FCFS"
+        },
+        {
+          "option": "우선순위"
+        }
+      ]
+    },
+    {
+      "question": "SRTF에서 버스트 시간이 현재 프로세스의 남은 시간과 동일한 새 프로세스가 도착하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "둘 다 동시에 실행됩니다."
+        },
+        {
+          "option": "시스템이 충돌합니다"
+        },
+        {
+          "option": "현재 프로세스가 계속됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "새로운 프로세스가 선점합니다."
+        }
+      ]
+    },
+    {
+      "question": "다중 레벨 큐 스케줄링 시스템에서 준비 큐를 분할하는 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "컨텍스트 전환의 필요성을 없애기 위해"
+        },
+        {
+          "option": "RAM 크기를 줄이려면"
+        },
+        {
+          "option": "총 CPU 코어 수를 늘리려면"
+        },
+        {
+          "option": "특정 요구 사항에 따라 프로세스를 분류합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다중 레벨 큐 시스템의 전경 큐에 일반적으로 사용되는 스케줄링 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "라운드 로빈",
+          "is_answer": true
+        },
+        {
+          "option": "우선순위 스케줄링"
+        },
+        {
+          "option": "최단 직업 우선"
+        },
+        {
+          "option": "선착순"
+        }
+      ]
+    },
+    {
+      "question": "표준 다중 레벨 대기열에 비해 다중 레벨 피드백 대기열(MLFQ)의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리를 덜 사용합니다"
+        },
+        {
+          "option": "모든 형태의 기아를 예방합니다."
+        },
+        {
+          "option": "스케줄링 알고리즘이 필요하지 않습니다."
+        },
+        {
+          "option": "행동에 따라 프로세스가 큐 사이를 이동할 수 있게 해줍니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SMP(Symmetric Multiprocessing)에서 프로세서는 어떻게 처리됩니까?",
+      "options": [
+        {
+          "option": "각 프로세서에는 자체 전용 메모리가 있습니다."
+        },
+        {
+          "option": "프로세서는 서로 통신할 수 없습니다."
+        },
+        {
+          "option": "하나의 프로세서가 다른 모든 프로세서를 제어합니다."
+        },
+        {
+          "option": "모든 프로세서는 피어이며 동일한 메모리를 공유합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AMP(Asymmetric Multiprocessing)의 특징은 무엇인가요?",
+      "options": [
+        {
+          "option": "프로세서 간에 마스터-슬레이브 관계가 존재합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "모든 프로세서는 동일한 작업을 수행합니다."
+        },
+        {
+          "option": "기억은 모두가 동등하게 공유한다"
+        },
+        {
+          "option": "모든 경우에 SMP보다 빠릅니다."
+        }
+      ]
+    },
+    {
+      "question": "MLFQ에서 CPU 시간을 너무 많이 사용하는 프로세스는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "우선순위가 낮은 큐로 이동됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "즉시 종료됩니다"
+        },
+        {
+          "option": "우선순위가 높은 큐로 이동됩니다."
+        },
+        {
+          "option": "CPU 시간이 더 많이 주어집니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 SMP 시스템의 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "단일 프로세서 오류"
+        },
+        {
+          "option": "기억력 부족"
+        },
+        {
+          "option": "캐시 일관성",
+          "is_answer": true
+        },
+        {
+          "option": "높은 소프트웨어 비용"
+        }
+      ]
+    },
+    {
+      "question": "다중 레벨 대기열 시스템에서 에이징의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "스레드 수를 줄이려면"
+        },
+        {
+          "option": "우선순위가 낮은 프로세스의 기아(starvation)를 방지하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 속도를 높이려면"
+        },
+        {
+          "option": "캐시 메모리를 지우려면"
+        }
+      ]
+    },
+    {
+      "question": "다중 레벨 큐에서 프로세스가 우선 순위가 높은 큐에 있는 경우 일반적인 실행 동작은 무엇입니까?",
+      "options": [
+        {
+          "option": "선점되는 빈도가 줄어듭니다",
+          "is_answer": true
+        },
+        {
+          "option": "우선순위가 낮은 프로세스를 기다립니다."
+        },
+        {
+          "option": "가장 긴 시간 조각을 가지고 있습니다."
+        },
+        {
+          "option": "시스템이 유휴 상태일 때만 실행됩니다."
+        }
+      ]
+    },
+    {
+      "question": "다중 레벨 대기열 시스템에서 대기열 자체를 관리하는 데 사용되는 예약 정책은 무엇입니까?",
+      "options": [
+        {
+          "option": "고정 우선순위 선점 스케줄링",
+          "is_answer": true
+        },
+        {
+          "option": "선착순"
+        },
+        {
+          "option": "남은 시간이 가장 짧은 것부터"
+        },
+        {
+          "option": "무작위 선택"
+        }
+      ]
+    },
+    {
+      "question": "작업 분배와 관련하여 SMP와 AMP의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "업무분배에는 차이가 없습니다"
+        },
+        {
+          "option": "SMP는 AMP보다 느립니다."
+        },
+        {
+          "option": "AMP는 SMP보다 RAM을 더 많이 사용합니다."
+        },
+        {
+          "option": "SMP는 작업을 동적으로 배포하는 반면 AMP는 특정 프로세서에 작업을 할당합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "MLFQ에서 우선순위가 낮은 대기열에 대해 더 짧은 시간 할당량의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "백그라운드 작업에 대한 더 빠른 컨텍스트 전환을 허용하려면",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 바인딩된 프로세스에 더 많은 시간을 제공하려면"
+        },
+        {
+          "option": "대기열 수를 줄이려면"
+        },
+        {
+          "option": "CPU 오버헤드를 늘리려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 다중 프로세서 시스템을 사용하면 어떤 이점이 있습니까?",
+      "options": [
+        {
+          "option": "하드웨어 비용 절감"
+        },
+        {
+          "option": "처리량 증가",
+          "is_answer": true
+        },
+        {
+          "option": "동기화가 필요하지 않습니다"
+        },
+        {
+          "option": "더욱 단순한 운영 체제 설계"
+        }
+      ]
+    },
+    {
+      "question": "MLFQ의 프로세스가 완료되지 않고 전체 시간 할당량을 사용하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "다시 시작됩니다"
+        },
+        {
+          "option": "시스템에서 제거됩니다."
+        },
+        {
+          "option": "다음으로 낮은 우선순위 대기열로 강등됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "다음으로 높은 우선순위 대기열로 승격됩니다."
+        }
+      ]
+    },
+    {
+      "question": "다중 레벨 큐에서 고정 우선순위 스케줄링의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "높은 복잡성"
+        },
+        {
+          "option": "우선 순위가 낮은 대기열에 대한 기아 가능성",
+          "is_answer": true
+        },
+        {
+          "option": "비효율적인 CPU 사용량"
+        },
+        {
+          "option": "컨텍스트 스위치가 너무 많습니다."
+        }
+      ]
+    },
+    {
+      "question": "실시간 애플리케이션에는 어떤 유형의 시스템이 더 적합합니까?",
+      "options": [
+        {
+          "option": "무작위 스케줄링"
+        },
+        {
+          "option": "일괄 처리"
+        },
+        {
+          "option": "우선순위가 있는 다단계 큐",
+          "is_answer": true
+        },
+        {
+          "option": "단일 큐 FCFS"
+        }
+      ]
+    },
+    {
+      "question": "다중 프로세서 시스템에서 스케줄러의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용 가능한 프로세서에 프로세스를 할당하려면",
+          "is_answer": true
+        },
+        {
+          "option": "디스크에서 파일을 삭제하려면"
+        },
+        {
+          "option": "RAM 크기를 관리하려면"
+        },
+        {
+          "option": "클럭 속도를 높이려면"
+        }
+      ]
+    },
+    {
+      "question": "MLFQ에서 프로세스를 우선순위가 더 높은 대기열로 이동하면 어떤 이점이 있나요?",
+      "options": [
+        {
+          "option": "총 프로세스 수가 증가합니다."
+        },
+        {
+          "option": "디스크 공간이 절약됩니다."
+        },
+        {
+          "option": "I/O 바인딩 프로세스의 응답 시간을 줄입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "CPU가 필요하지 않습니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 SMP의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "각 CPU에 대한 독립적인 운영 체제"
+        },
+        {
+          "option": "공유 메모리 아키텍처",
+          "is_answer": true
+        },
+        {
+          "option": "분산 메모리 아키텍처"
+        },
+        {
+          "option": "프로세서 간 통신 없음"
+        }
+      ]
+    },
+    {
+      "question": "다단계 대기열 시스템의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 설계를 단순화하려면"
+        },
+        {
+          "option": "다양한 유형의 프로세스를 구별하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 수를 늘리려면"
+        },
+        {
+          "option": "RAM의 필요성을 대체하려면"
+        }
+      ]
+    },
+    {
+      "question": "프로세스 간 데이터 복사를 방지하기 때문에 일반적으로 가장 빠른 것으로 간주되는 IPC 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "공유 메모리",
+          "is_answer": true
+        },
+        {
+          "option": "소켓"
+        },
+        {
+          "option": "메시지 대기열"
+        },
+        {
+          "option": "파이프"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 관련 프로세스 간 IPC에 사용되는 단방향 데이터 채널은 무엇입니까?",
+      "options": [
+        {
+          "option": "메시지 대기열"
+        },
+        {
+          "option": "익명 파이프",
+          "is_answer": true
+        },
+        {
+          "option": "공유 메모리"
+        },
+        {
+          "option": "소켓"
+        }
+      ]
+    },
+    {
+      "question": "네트워크를 통해 서로 다른 시스템의 프로세스 간 통신을 허용하는 IPC 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "공유 메모리"
+        },
+        {
+          "option": "파이프"
+        },
+        {
+          "option": "소켓",
+          "is_answer": true
+        },
+        {
+          "option": "신호"
+        }
+      ]
+    },
+    {
+      "question": "IPC에서 '신호'의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "스레드를 동기화하려면"
+        },
+        {
+          "option": "이벤트 진행 과정을 알리기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "대용량 데이터 블록을 전송하려면"
+        },
+        {
+          "option": "새로운 프로세스를 생성하려면"
+        }
+      ]
+    },
+    {
+      "question": "파일 시스템에서 FIFO(선입선출) 파일을 사용하는 IPC 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "명명된 파이프",
+          "is_answer": true
+        },
+        {
+          "option": "공유 메모리"
+        },
+        {
+          "option": "익명 파이프"
+        },
+        {
+          "option": "메시지 대기열"
+        }
+      ]
+    },
+    {
+      "question": "공유 메모리 IPC에서 경쟁 조건을 방지하려면 일반적으로 무엇이 필요합니까?",
+      "options": [
+        {
+          "option": "네트워크 프로토콜"
+        },
+        {
+          "option": "동기화 프리미티브(예: 세마포어)",
+          "is_answer": true
+        },
+        {
+          "option": "신호 처리기"
+        },
+        {
+          "option": "메시지 헤더"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 메시지 대기열에 대한 설명으로 옳은 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "공유 메모리가 필요합니다"
+        },
+        {
+          "option": "부모와 자식 사이에서만 작동합니다."
+        },
+        {
+          "option": "항상 동기식입니다."
+        },
+        {
+          "option": "메시지는 검색될 때까지 대기열에 저장됩니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "작은 비동기 알림을 보내는 데 가장 적합한 IPC 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "소켓"
+        },
+        {
+          "option": "공유 메모리"
+        },
+        {
+          "option": "파이프"
+        },
+        {
+          "option": "신호",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "익명 파이프의 주요 제한 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "Linux에서는 사용할 수 없습니다."
+        },
+        {
+          "option": "관련 프로세스 사이에서만 작동합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 연결이 필요합니다."
+        },
+        {
+          "option": "너무 느리다"
+        }
+      ]
+    },
+    {
+      "question": "데이터 패킷을 교환하는 구조화된 방법을 제공하는 IPC 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "공유 메모리"
+        },
+        {
+          "option": "익명 파이프"
+        },
+        {
+          "option": "신호"
+        },
+        {
+          "option": "메시지 대기열",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "공유 메모리를 사용할 때 메모리 세그먼트 생성을 담당하는 프로세스는 무엇입니까?",
+      "options": [
+        {
+          "option": "신호 처리기"
+        },
+        {
+          "option": "운영 체제 커널"
+        },
+        {
+          "option": "창작 과정",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 스케줄러"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 IPC 소켓의 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "양방향 통신을 지원합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "대용량 데이터를 처리할 수 없습니다."
+        },
+        {
+          "option": "로컬 컴퓨터로만 제한됩니다."
+        },
+        {
+          "option": "그들은 항상 연결이 없습니다"
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 빈 파이프에서 읽으려고 하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "데이터가 기록될 때까지 차단됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "가비지 데이터를 읽습니다."
+        },
+        {
+          "option": "즉시 종료됩니다"
+        },
+        {
+          "option": "오류 코드를 반환합니다."
+        }
+      ]
+    },
+    {
+      "question": "동일한 호스트의 프로세스 간 고대역폭, 저지연 데이터 전송에 가장 적합한 IPC 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "메시지 대기열"
+        },
+        {
+          "option": "신호"
+        },
+        {
+          "option": "소켓"
+        },
+        {
+          "option": "공유 메모리",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "명명된 파이프와 익명 파이프의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "명명된 파이프는 스레드에만 사용됩니다."
+        },
+        {
+          "option": "익명 파이프는 네트워킹을 지원합니다."
+        },
+        {
+          "option": "익명 파이프가 더 빠릅니다."
+        },
+        {
+          "option": "명명된 파이프가 파일 시스템에 존재합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 IPC용 신호를 사용할 때의 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "구현하기에는 너무 복잡합니다."
+        },
+        {
+          "option": "OS에서 지원되지 않습니다."
+        },
+        {
+          "option": "너무 많은 메모리가 필요합니다."
+        },
+        {
+          "option": "그들은 정보를 거의 가지고 있지 않습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IPC의 맥락에서 '세마포어'는 무엇에 사용되나요?",
+      "options": [
+        {
+          "option": "데이터 패킷 보내기"
+        },
+        {
+          "option": "네트워크 연결 만들기"
+        },
+        {
+          "option": "프로세스 종료"
+        },
+        {
+          "option": "공유 리소스에 대한 액세스 동기화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "클라이언트-서버 아키텍처에 가장 적합한 IPC 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "익명 파이프"
+        },
+        {
+          "option": "공유 메모리"
+        },
+        {
+          "option": "신호"
+        },
+        {
+          "option": "소켓",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "파이프에 비해 메시지 큐의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "RAM을 덜 사용합니다."
+        },
+        {
+          "option": "코딩하기가 더 간단합니다."
+        },
+        {
+          "option": "FIFO가 아닌 순서로 메시지를 검색할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "그들은 더 빠릅니다"
+        }
+      ]
+    },
+    {
+      "question": "여러 프로세스가 동일한 메모리 공간을 읽고 쓸 수 있도록 하는 IPC 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "메시지 대기열"
+        },
+        {
+          "option": "신호"
+        },
+        {
+          "option": "익명 파이프"
+        },
+        {
+          "option": "공유 메모리",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "중요 섹션 문제의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "프로세스 간 상호 배제를 보장하려면",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 활용도를 높이려면"
+        },
+        {
+          "option": "모든 경우에 교착상태를 방지하기 위해"
+        },
+        {
+          "option": "메모리 액세스 시간을 최소화하려면"
+        }
+      ]
+    },
+    {
+      "question": "임계 구역에 프로세스가 없는 경우 진입하려는 모든 프로세스가 무기한 지연 없이 진입할 수 있어야 하는 조건은 무엇입니까?",
+      "options": [
+        {
+          "option": "상호 배제"
+        },
+        {
+          "option": "교착상태"
+        },
+        {
+          "option": "진행상황",
+          "is_answer": true
+        },
+        {
+          "option": "제한된 대기"
+        }
+      ]
+    },
+    {
+      "question": "프로세스 동기화에서 '제한된 대기'는 무엇을 보장합니까?",
+      "options": [
+        {
+          "option": "한 번에 하나의 프로세스만 입력됩니다."
+        },
+        {
+          "option": "프로세스가 진입을 요청한 후 다른 프로세스가 진입할 수 있는 횟수에 대한 제한",
+          "is_answer": true
+        },
+        {
+          "option": "CPU는 절대 유휴 상태가 아닙니다."
+        },
+        {
+          "option": "어떤 프로세스도 영원히 기다리지 않는다는 것"
+        }
+      ]
+    },
+    {
+      "question": "Peterson의 알고리즘은 어떤 문제에 대한 고전적인 소프트웨어 기반 솔루션입니까?",
+      "options": [
+        {
+          "option": "생산자-소비자 문제"
+        },
+        {
+          "option": "리더-라이터 문제"
+        },
+        {
+          "option": "식사하는 철학자 문제"
+        },
+        {
+          "option": "두 프로세스 임계 섹션 문제",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "테스트 및 설정 명령어는 임계 섹션 문제에 대한 어떤 유형의 솔루션 예입니까?",
+      "options": [
+        {
+          "option": "소프트웨어 기반 솔루션"
+        },
+        {
+          "option": "하드웨어 기반 솔루션",
+          "is_answer": true
+        },
+        {
+          "option": "운영 체제 수준 솔루션"
+        },
+        {
+          "option": "컴파일러 기반 솔루션"
+        }
+      ]
+    },
+    {
+      "question": "Peterson의 알고리즘에서 '플래그' 배열은 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "프로세스의 전환"
+        },
+        {
+          "option": "프로세스의 우선순위"
+        },
+        {
+          "option": "대기 중인 프로세스 수"
+        },
+        {
+          "option": "프로세스가 임계 구역에 진입할 준비가 된 경우",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 임계 섹션 문제에 대한 유효한 솔루션의 요구 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "멀티스레딩 지원"
+        },
+        {
+          "option": "높은 CPU 속도"
+        },
+        {
+          "option": "대용량 메모리"
+        },
+        {
+          "option": "상호 배제",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "동기화를 위해 테스트 및 설정을 사용할 때의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "너무 느리다"
+        },
+        {
+          "option": "스레드로부터 안전하지 않습니다."
+        },
+        {
+          "option": "복잡한 하드웨어가 필요합니다"
+        },
+        {
+          "option": "제한된 대기 요구 사항을 충족하지 않습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Peterson 알고리즘의 'turn' 변수는 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "임계 구역에 들어갈 차례는 누구입니까?",
+          "is_answer": true
+        },
+        {
+          "option": "걸린 턴 수"
+        },
+        {
+          "option": "우선순위 수준"
+        },
+        {
+          "option": "프로세스 ID"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 원자적 연산은 무엇입니까?",
+      "options": [
+        {
+          "option": "루프 실행"
+        },
+        {
+          "option": "변수 할당"
+        },
+        {
+          "option": "테스트 및 설정",
+          "is_answer": true
+        },
+        {
+          "option": "함수 호출"
+        }
+      ]
+    },
+    {
+      "question": "임계 섹션 내에서 프로세스가 실패하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "중요 섹션이 자동으로 해제됩니다."
+        },
+        {
+          "option": "OS가 자동으로 프로세스를 다시 시작합니다."
+        },
+        {
+          "option": "시스템이 즉시 충돌합니다."
+        },
+        {
+          "option": "다른 프로세스는 무기한 차단될 수 있습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "상호 배제는 다음을 보장합니다.",
+      "options": [
+        {
+          "option": "CPU는 균등하게 공유됩니다."
+        },
+        {
+          "option": "어떤 프로세스도 임계 구역에 들어갈 수 없습니다"
+        },
+        {
+          "option": "모든 프로세스가 동시에 실행됩니다."
+        },
+        {
+          "option": "한 번에 하나의 프로세스만 임계 섹션에서 실행됩니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'turn' 변수와 'flag' 배열을 사용하는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "라운드 로빈"
+        },
+        {
+          "option": "피터슨의 알고리즘",
+          "is_answer": true
+        },
+        {
+          "option": "뱅커 알고리즘"
+        },
+        {
+          "option": "최단 직업 우선"
+        }
+      ]
+    },
+    {
+      "question": "잠금과 같은 동기화 기본 요소의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "전력 소비를 줄이기 위해"
+        },
+        {
+          "option": "메모리 속도를 높이려면"
+        },
+        {
+          "option": "상호 배제를 강제하려면",
+          "is_answer": true
+        },
+        {
+          "option": "파일 시스템을 관리하려면"
+        }
+      ]
+    },
+    {
+      "question": "크리티컬 섹션의 맥락에서 '진행'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "임계 구역에 프로세스가 없으면 누가 들어갈지 결정을 무기한 연기할 수 없습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "CPU는 항상 바빠야 한다"
+        },
+        {
+          "option": "프로세스는 특정 순서로 실행되어야 합니다."
+        },
+        {
+          "option": "메모리는 순차적으로 할당되어야 합니다."
+        }
+      ]
+    },
+    {
+      "question": "상호 배제를 구현하는 데 사용할 수 있는 하드웨어 명령어는 무엇입니까?",
+      "options": [
+        {
+          "option": "추가"
+        },
+        {
+          "option": "테스트 및 설정",
+          "is_answer": true
+        },
+        {
+          "option": "로드"
+        },
+        {
+          "option": "매장"
+        }
+      ]
+    },
+    {
+      "question": "'중요 섹션'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 인터럽트 핸들러"
+        },
+        {
+          "option": "우선순위가 높은 프로세스"
+        },
+        {
+          "option": "OS용으로 예약된 메모리 섹션"
+        },
+        {
+          "option": "공유 데이터에 액세스하는 코드 세그먼트",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Peterson의 알고리즘이 최신 멀티 코어 시스템에서 널리 사용되지 않는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리 순서 및 컴파일러 최적화로 인해",
+          "is_answer": true
+        },
+        {
+          "option": "단일 코어 시스템에서만 작동하기 때문입니다."
+        },
+        {
+          "option": "특허를 받았기 때문에"
+        },
+        {
+          "option": "너무 복잡하기 때문에"
+        }
+      ]
+    },
+    {
+      "question": "'교착 상태가 없는' 솔루션의 주요 요구 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "기억력은 무한해야 합니다"
+        },
+        {
+          "option": "프로세스는 절대 기다려서는 안 됩니다."
+        },
+        {
+          "option": "프로세스는 결국 임계 영역에 들어갈 수 있어야 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "CPU가 빨라야 한다"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 동기화 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리 할당"
+        },
+        {
+          "option": "정렬"
+        },
+        {
+          "option": "생산자-소비자",
+          "is_answer": true
+        },
+        {
+          "option": "검색 중"
+        }
+      ]
+    },
+    {
+      "question": "운영 체제에서 Mutex 잠금의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "공유 리소스에 대한 상호 배제를 보장하려면",
+          "is_answer": true
+        },
+        {
+          "option": "여러 프로세스를 동시에 동기화하려면"
+        },
+        {
+          "option": "CPU 스케줄링 우선순위를 높이려면"
+        },
+        {
+          "option": "사용 가능한 리소스 수를 계산하려면"
+        }
+      ]
+    },
+    {
+      "question": "세마포어의 값을 감소시키는 데 사용되는 연산은 무엇입니까?",
+      "options": [
+        {
+          "option": "대기() 또는 P()",
+          "is_answer": true
+        },
+        {
+          "option": "릴리스()"
+        },
+        {
+          "option": "신호() 또는 V()"
+        },
+        {
+          "option": "자물쇠()"
+        }
+      ]
+    },
+    {
+      "question": "상호 배제에 사용되는 이진 세마포어의 초기 값은 무엇입니까?",
+      "options": [
+        {
+          "option": "0"
+        },
+        {
+          "option": "-1"
+        },
+        {
+          "option": "2"
+        },
+        {
+          "option": "1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 세마포어의 원자 연산에 대한 설명으로 옳은 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "완료하려면 여러 CPU 주기가 필요합니다."
+        },
+        {
+          "option": "모든 스레드에 의해 중단될 수 있습니다."
+        },
+        {
+          "option": "사용자 모드에서만 사용됩니다."
+        },
+        {
+          "option": "실행 중에는 중단할 수 없습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 값이 0인 세마포에서 wait()를 실행하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "프로세스는 즉시 계속됩니다."
+        },
+        {
+          "option": "프로세스가 차단되었습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "세마포어 값이 1이 됩니다."
+        },
+        {
+          "option": "프로세스가 종료되었습니다"
+        }
+      ]
+    },
+    {
+      "question": "음수가 아닌 정수 값을 사용할 수 있는 세마포어 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "세마포어 계산",
+          "is_answer": true
+        },
+        {
+          "option": "바이너리 세마포어"
+        },
+        {
+          "option": "뮤텍스 잠금"
+        },
+        {
+          "option": "스핀록"
+        }
+      ]
+    },
+    {
+      "question": "뮤텍스와 바이너리 세마포어의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "바이너리 세마포어에는 소유자가 있지만 Mutex에는 소유자가 없습니다."
+        },
+        {
+          "option": "뮤텍스는 여러 값을 가질 수 있습니다"
+        },
+        {
+          "option": "Mutex에는 소유자가 있지만 Binary Semaphore에는 소유자가 없습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "바이너리 세마포어는 뮤텍스보다 빠릅니다."
+        }
+      ]
+    },
+    {
+      "question": "세마포어의 값을 증가시키는 데 사용되는 작업은 무엇입니까?",
+      "options": [
+        {
+          "option": "획득()"
+        },
+        {
+          "option": "대기() 또는 P()"
+        },
+        {
+          "option": "신호() 또는 V()",
+          "is_answer": true
+        },
+        {
+          "option": "자물쇠()"
+        }
+      ]
+    },
+    {
+      "question": "'스핀락'이란 무엇인가요?",
+      "options": [
+        {
+          "option": "스레드가 잠금을 확인하는 루프에서 기다리는 잠금",
+          "is_answer": true
+        },
+        {
+          "option": "값이 10인 세마포어"
+        },
+        {
+          "option": "교착상태의 일종"
+        },
+        {
+          "option": "스레드를 잠들게 하는 잠금"
+        }
+      ]
+    },
+    {
+      "question": "세마포어의 맥락에서 P() 작업에서 'P'는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "프로베렌(테스트용)",
+          "is_answer": true
+        },
+        {
+          "option": "패스"
+        },
+        {
+          "option": "우선순위"
+        },
+        {
+          "option": "프로세스"
+        }
+      ]
+    },
+    {
+      "question": "세마포어의 맥락에서 V() 작업에서 'V'는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "Verhogen(증가)",
+          "is_answer": true
+        },
+        {
+          "option": "가치"
+        },
+        {
+          "option": "확인"
+        },
+        {
+          "option": "공허"
+        }
+      ]
+    },
+    {
+      "question": "세마포어를 잘못 사용할 때 발생하는 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "교착상태",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 속도 증가"
+        },
+        {
+          "option": "더 빠른 실행"
+        },
+        {
+          "option": "메모리 최적화"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 동기화 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "세마포어",
+          "is_answer": true
+        },
+        {
+          "option": "로더"
+        },
+        {
+          "option": "컴파일러"
+        },
+        {
+          "option": "어셈블러"
+        }
+      ]
+    },
+    {
+      "question": "값이 0인 세마포에서 wait()를 실행한 후 프로세스의 상태는 무엇입니까?",
+      "options": [
+        {
+          "option": "종료된 상태"
+        },
+        {
+          "option": "준비 상태"
+        },
+        {
+          "option": "대기상태",
+          "is_answer": true
+        },
+        {
+          "option": "실행 상태"
+        }
+      ]
+    },
+    {
+      "question": "바이너리 세마포어를 뮤텍스로 사용할 수 있나요?",
+      "options": [
+        {
+          "option": "아니요"
+        },
+        {
+          "option": "사용자 모드에서만"
+        },
+        {
+          "option": "예",
+          "is_answer": true
+        },
+        {
+          "option": "커널 모드에서만"
+        }
+      ]
+    },
+    {
+      "question": "세마포어 연산에서 '원자' 속성의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "여러 스레드가 수정하도록 허용하려면"
+        },
+        {
+          "option": "메모리 사용량을 줄이려면"
+        },
+        {
+          "option": "경쟁 조건을 방지하려면",
+          "is_answer": true
+        },
+        {
+          "option": "코드를 더 빠르게 실행하려면"
+        }
+      ]
+    },
+    {
+      "question": "세마포어를 기다리고 있는 프로세스를 깨우기 위해 어떤 메커니즘이 사용됩니까?",
+      "options": [
+        {
+          "option": "신호()",
+          "is_answer": true
+        },
+        {
+          "option": "잠깐()"
+        },
+        {
+          "option": "인터럽트()"
+        },
+        {
+          "option": "자물쇠()"
+        }
+      ]
+    },
+    {
+      "question": "값이 1인 카운팅 세마포어는 무엇에 해당합니까?",
+      "options": [
+        {
+          "option": "스핀록"
+        },
+        {
+          "option": "우선순위 상속이 포함된 뮤텍스 잠금"
+        },
+        {
+          "option": "조건변수"
+        },
+        {
+          "option": "바이너리 세마포어",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 세마포어를 사용하여 해결되는 고전적인 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "검색 문제"
+        },
+        {
+          "option": "식사 철학자 문제",
+          "is_answer": true
+        },
+        {
+          "option": "그래프 순회"
+        },
+        {
+          "option": "정렬 문제"
+        }
+      ]
+    },
+    {
+      "question": "signal()이 호출되면 세마포어 값은 어떻게 되나요?",
+      "options": [
+        {
+          "option": "1씩 감소합니다."
+        },
+        {
+          "option": "변함없이 남아있어요"
+        },
+        {
+          "option": "1씩 증가합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "0이 된다"
+        }
+      ]
+    },
+    {
+      "question": "생산자-소비자 문제에서 '빈' 세마포어의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "버퍼가 가득 찼음을 알리기 위해"
+        },
+        {
+          "option": "소비자 수를 계산하려면"
+        },
+        {
+          "option": "버퍼의 빈 슬롯 수를 추적하려면",
+          "is_answer": true
+        },
+        {
+          "option": "독점 액세스를 위해 버퍼를 잠그려면"
+        }
+      ]
+    },
+    {
+      "question": "여러 프로세스 간의 리소스 경합 문제를 모델링하는 데 주로 사용되는 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "생산자-소비자 문제"
+        },
+        {
+          "option": "식사 철학자 문제",
+          "is_answer": true
+        },
+        {
+          "option": "잠자는 이발사 문제"
+        },
+        {
+          "option": "독자-작가 문제"
+        }
+      ]
+    },
+    {
+      "question": "독자-작가 문제에서 첫 번째 변형의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "작가가 독자보다 우선해야 한다"
+        },
+        {
+          "option": "독자와 작가는 동등한 접근 권한을 가져야 합니다."
+        },
+        {
+          "option": "작가가 글을 쓸 권한이 없는 한 독자를 계속 기다리게 해서는 안 됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "작가들의 기아를 막기 위해"
+        }
+      ]
+    },
+    {
+      "question": "식사 철학자 문제에서 교착상태에 빠지게 되는 조건은 무엇인가?",
+      "options": [
+        {
+          "option": "각 철학자는 동시에 왼쪽 포크를 집습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "포크는 사용할 수 없습니다."
+        },
+        {
+          "option": "한 철학자가 식사를 하고 다른 철학자는 기다리는 동안"
+        },
+        {
+          "option": "테이블이 비어 있습니다"
+        }
+      ]
+    },
+    {
+      "question": "생산자-소비자 문제에서 버퍼에 대한 상호 배제를 보장하기 위해 어떤 세마포어가 사용됩니까?",
+      "options": [
+        {
+          "option": "가득 찬"
+        },
+        {
+          "option": "뮤텍스",
+          "is_answer": true
+        },
+        {
+          "option": "비어 있음"
+        },
+        {
+          "option": "카운트"
+        }
+      ]
+    },
+    {
+      "question": "독자-작가 문제의 두 번째 변형에서 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "버퍼 오버플로"
+        },
+        {
+          "option": "교착상태"
+        },
+        {
+          "option": "작가들의 기아"
+        },
+        {
+          "option": "독자들의 기아",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "식사 철학자가 굶는 것을 방지하기 위해 어떤 메커니즘이 사용됩니까?",
+      "options": [
+        {
+          "option": "모니터 사용"
+        },
+        {
+          "option": "포크 수 늘리기"
+        },
+        {
+          "option": "인터럽트 비활성화"
+        },
+        {
+          "option": "비대칭 솔루션(홀수/짝수 선택)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "제한된 버퍼에서 버퍼가 가득 찼을 때 생산자가 항목을 추가하려고 하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "생산자가 데이터를 덮어씁니다."
+        },
+        {
+          "option": "시스템이 충돌합니다"
+        },
+        {
+          "option": "프로듀서는 기다려야 해",
+          "is_answer": true
+        },
+        {
+          "option": "소비자는 소비를 강요당한다."
+        }
+      ]
+    },
+    {
+      "question": "생산자-소비자 문제에서 '전체' 세마포어의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "버퍼를 잠그려면"
+        },
+        {
+          "option": "생산자 수를 계산하려면"
+        },
+        {
+          "option": "현재 버퍼에 있는 항목 수를 추적하려면",
+          "is_answer": true
+        },
+        {
+          "option": "버퍼가 비어 있음을 알리기 위해"
+        }
+      ]
+    },
+    {
+      "question": "독자-작가 문제를 해결하기 위해 자주 사용되는 동기화 기본 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "인터럽트"
+        },
+        {
+          "option": "전역 변수"
+        },
+        {
+          "option": "레지스터"
+        },
+        {
+          "option": "세마포어",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "식사 철학자 문제에서 포크는 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "CPU 코어"
+        },
+        {
+          "option": "공유 리소스",
+          "is_answer": true
+        },
+        {
+          "option": "메모리 주소"
+        },
+        {
+          "option": "스레드"
+        }
+      ]
+    },
+    {
+      "question": "세마포어에 비해 모니터를 사용하는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "구현이 더 쉽고 오류가 발생할 가능성이 적습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "낮은 메모리 사용량"
+        },
+        {
+          "option": "더 빠른 실행 속도"
+        },
+        {
+          "option": "더 많은 스레드 지원"
+        }
+      ]
+    },
+    {
+      "question": "독자-작가 문제에서 다음과 같은 경우 여러 독자가 동시에 읽을 수 있습니다.",
+      "options": [
+        {
+          "option": "현재 글을 쓰는 작가가 없습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "버퍼가 가득 찼습니다."
+        },
+        {
+          "option": "독자의 우선순위가 더 높습니다"
+        },
+        {
+          "option": "작가님 끝났어요"
+        }
+      ]
+    },
+    {
+      "question": "두 포크를 모두 기다리는 철학자의 상태는 어떠한가?",
+      "options": [
+        {
+          "option": "생각"
+        },
+        {
+          "option": "배고프다",
+          "is_answer": true
+        },
+        {
+          "option": "자고"
+        },
+        {
+          "option": "먹기"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 전형적인 동기화 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리 할당"
+        },
+        {
+          "option": "CPU 스케줄링"
+        },
+        {
+          "option": "디스크 포맷"
+        },
+        {
+          "option": "식사 철학자",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "생산자-소비자 문제에서 소비자가 빈 버퍼에서 읽으려고 하면 어떻게 됩니까?",
+      "options": [
+        {
+          "option": "소비자가 null을 읽습니다."
+        },
+        {
+          "option": "소비자는 기다려야 한다",
+          "is_answer": true
+        },
+        {
+          "option": "프로듀서가 방해를 받았어요"
+        },
+        {
+          "option": "버퍼가 재설정됩니다."
+        }
+      ]
+    },
+    {
+      "question": "독자-작가 문제에서 '뮤텍스' 세마포어의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "작가를 우선시하려면"
+        },
+        {
+          "option": "읽기 종료 신호를 보내려면"
+        },
+        {
+          "option": "리더 카운트 변수를 보호하려면",
+          "is_answer": true
+        },
+        {
+          "option": "여러 작성자를 허용하려면"
+        }
+      ]
+    },
+    {
+      "question": "교착 상태가 발생하는 데 필요하지 않은 조건은 무엇입니까?",
+      "options": [
+        {
+          "option": "상호 배제"
+        },
+        {
+          "option": "잡고 기다려라"
+        },
+        {
+          "option": "순환 대기"
+        },
+        {
+          "option": "선점",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "식사하는 철학자 문제에서 N명의 철학자에게는 일반적으로 몇 개의 포크가 필요합니까?",
+      "options": [
+        {
+          "option": "엔",
+          "is_answer": true
+        },
+        {
+          "option": "2N"
+        },
+        {
+          "option": "N-1"
+        },
+        {
+          "option": "N/2"
+        }
+      ]
+    },
+    {
+      "question": "운영 체제에서 동기화의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU 속도를 높이려면"
+        },
+        {
+          "option": "하드웨어 설계를 단순화하려면"
+        },
+        {
+          "option": "데이터 일관성을 보장하고 경쟁 조건을 방지하려면",
+          "is_answer": true
+        },
+        {
+          "option": "RAM 사용량을 줄이려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 교착상태에 대한 Coffman의 4가지 조건 중 하나가 아닌 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "무제한 리소스 가용성",
+          "is_answer": true
+        },
+        {
+          "option": "상호 배제"
+        },
+        {
+          "option": "순환 대기"
+        },
+        {
+          "option": "잡고 기다리세요"
+        }
+      ]
+    },
+    {
+      "question": "교착상태 상황에서 '상호 배제' 조건은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "여러 프로세스가 동시에 리소스를 공유할 수 있습니다."
+        },
+        {
+          "option": "프로세스는 언제든지 모든 리소스에 액세스할 수 있습니다."
+        },
+        {
+          "option": "하나 이상의 리소스가 공유 불가능 모드로 유지되어야 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "모든 프로세스에서 리소스를 항상 사용할 수 있습니다."
+        }
+      ]
+    },
+    {
+      "question": "RAG(자원 할당 그래프)에서 프로세스에서 리소스로의 방향성 에지는 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "프로세스가 리소스를 보유하고 있습니다."
+        },
+        {
+          "option": "프로세스가 리소스를 요청하고 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "리소스가 공개되고 있습니다."
+        },
+        {
+          "option": "리소스는 무료입니다."
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 최소한 하나의 자원을 보유하고 추가 자원을 얻기를 기다리고 있어야 한다는 조건은 무엇입니까?",
+      "options": [
+        {
+          "option": "상호 배제"
+        },
+        {
+          "option": "선점 없음"
+        },
+        {
+          "option": "잡고 기다리세요",
+          "is_answer": true
+        },
+        {
+          "option": "순환 대기"
+        }
+      ]
+    },
+    {
+      "question": "교착상태 이론에서 '선점 없음'은 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "프로세스는 서로를 선점할 수 있습니다."
+        },
+        {
+          "option": "프로세스에서 리소스를 강제로 가져올 수 없습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "OS는 항상 리소스를 회수할 수 있습니다."
+        },
+        {
+          "option": "자원은 언제든지 빼앗길 수 있습니다"
+        }
+      ]
+    },
+    {
+      "question": "자원 할당 그래프의 주기는 다음을 나타냅니다.",
+      "options": [
+        {
+          "option": "시스템은 안전하다"
+        },
+        {
+          "option": "대기 중인 프로세스가 없습니다."
+        },
+        {
+          "option": "자원이 풍부하다"
+        },
+        {
+          "option": "잠재적인 교착상태",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "P1이 P2, P2가 P3, Pn이 P1이 보유한 자원을 기다리고 있는 일련의 프로세스 {P1, P2, ..., Pn}이 존재하는 경우 어떤 조건이 충족됩니까?",
+      "options": [
+        {
+          "option": "순환 대기",
+          "is_answer": true
+        },
+        {
+          "option": "상호 배제"
+        },
+        {
+          "option": "선점 없음"
+        },
+        {
+          "option": "잡고 기다리세요"
+        }
+      ]
+    },
+    {
+      "question": "Coffman 조건의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU 속도를 높이려면"
+        },
+        {
+          "option": "모든 시스템 충돌을 방지하려면"
+        },
+        {
+          "option": "교착 상태가 발생하는 데 필요한 조건을 식별하려면",
+          "is_answer": true
+        },
+        {
+          "option": "메모리 할당을 관리하려면"
+        }
+      ]
+    },
+    {
+      "question": "자원 할당 그래프에 주기가 없는 경우:",
+      "options": [
+        {
+          "option": "시스템은 확실히 교착 상태에 있지 않습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "시스템이 교착상태에 빠졌습니다."
+        },
+        {
+          "option": "시스템이 곧 충돌할 예정입니다."
+        },
+        {
+          "option": "시스템이 과부하되었습니다"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 교착상태를 처리하기 위한 전략으로 옳은 것은?",
+      "options": [
+        {
+          "option": "교착상태 예방",
+          "is_answer": true
+        },
+        {
+          "option": "메모리 늘리기"
+        },
+        {
+          "option": "모든 프로세스 무시"
+        },
+        {
+          "option": "CPU 코어 줄이기"
+        }
+      ]
+    },
+    {
+      "question": "RAG에서 여러 인스턴스가 있는 리소스 노드는 다음과 같이 표시됩니다.",
+      "options": [
+        {
+          "option": "원"
+        },
+        {
+          "option": "삼각형"
+        },
+        {
+          "option": "내부에 점이 있는 직사각형",
+          "is_answer": true
+        },
+        {
+          "option": "점이 없는 정사각형"
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 시작 시 모든 리소스를 요청하도록 요구함으로써 피할 수 있는 조건은 무엇입니까?",
+      "options": [
+        {
+          "option": "잡고 기다리세요",
+          "is_answer": true
+        },
+        {
+          "option": "상호 배제"
+        },
+        {
+          "option": "선점 없음"
+        },
+        {
+          "option": "순환 대기"
+        }
+      ]
+    },
+    {
+      "question": "프로세스에서 리소스가 선점되면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "프로세스가 정상적으로 계속됩니다."
+        },
+        {
+          "option": "리소스가 삭제되었습니다."
+        },
+        {
+          "option": "프로세스는 리소스를 해제하고 나중에 다시 시작해야 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "시스템이 즉시 충돌합니다."
+        }
+      ]
+    },
+    {
+      "question": "'순환 대기' 조건은 다음과 같은 특별한 경우입니다.",
+      "options": [
+        {
+          "option": "자원 할당"
+        },
+        {
+          "option": "잡고 기다리세요",
+          "is_answer": true
+        },
+        {
+          "option": "선점 없음"
+        },
+        {
+          "option": "상호 배제"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 교착상태의 필요조건은 무엇인가?",
+      "options": [
+        {
+          "option": "상호 배제"
+        },
+        {
+          "option": "위의 모든 것",
+          "is_answer": true
+        },
+        {
+          "option": "순환 대기"
+        },
+        {
+          "option": "잡고 기다리세요"
+        }
+      ]
+    },
+    {
+      "question": "RAG에서 리소스에서 프로세스까지의 에지는 다음을 나타냅니다.",
+      "options": [
+        {
+          "option": "리소스가 프로세스에 할당됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "리소스는 무료입니다."
+        },
+        {
+          "option": "프로세스가 완료되었습니다."
+        },
+        {
+          "option": "프로세스가 리소스를 요청하고 있습니다."
+        }
+      ]
+    },
+    {
+      "question": "교착 상태 방지는 다음과 같은 이유로 교착 상태 회피와 다릅니다.",
+      "options": [
+        {
+          "option": "회피는 RAG를 사용하지 않습니다."
+        },
+        {
+          "option": "회피는 불가능하다"
+        },
+        {
+          "option": "예방은 리소스 할당 정책을 제한합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "예방은 언제나 빠르다"
+        }
+      ]
+    },
+    {
+      "question": "시스템에 각 리소스 유형의 인스턴스가 하나만 있는 경우 RAG의 주기는 다음과 같습니다.",
+      "options": [
+        {
+          "option": "충분조건만 있으면"
+        },
+        {
+          "option": "꼭 필요한 조건만"
+        },
+        {
+          "option": "교착상태의 필요충분조건",
+          "is_answer": true
+        },
+        {
+          "option": "교착상태와 무관"
+        }
+      ]
+    },
+    {
+      "question": "프로세스에서 자원을 빼내면 어떤 Coffman 조건이 위반됩니까?",
+      "options": [
+        {
+          "option": "선점 없음",
+          "is_answer": true
+        },
+        {
+          "option": "순환 대기"
+        },
+        {
+          "option": "상호 배제"
+        },
+        {
+          "option": "잡고 기다리세요"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 교착상태가 발생하기 위한 필요조건은 무엇인가?",
+      "options": [
+        {
+          "option": "선점"
+        },
+        {
+          "option": "순환 대기",
+          "is_answer": true
+        },
+        {
+          "option": "단일 스레드 실행"
+        },
+        {
+          "option": "무제한 리소스"
+        }
+      ]
+    },
+    {
+      "question": "뱅커 알고리즘의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "교착상태 회피",
+          "is_answer": true
+        },
+        {
+          "option": "교착상태 예방"
+        },
+        {
+          "option": "자원 할당 최적화"
+        },
+        {
+          "option": "교착 상태 감지"
+        }
+      ]
+    },
+    {
+      "question": "다음과 같은 경우 상태는 '안전'한 것으로 간주됩니다.",
+      "options": [
+        {
+          "option": "시스템은 어떤 순서로든 각 프로세스에 자원을 할당할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "모든 리소스는 무료입니다"
+        },
+        {
+          "option": "현재 실행 중인 프로세스가 없습니다."
+        },
+        {
+          "option": "CPU 사용률은 100%입니다."
+        }
+      ]
+    },
+    {
+      "question": "선점을 허용하면 교착 상태를 제거할 수 있는 조건은 무엇입니까?",
+      "options": [
+        {
+          "option": "잡고 기다리세요"
+        },
+        {
+          "option": "순환 대기"
+        },
+        {
+          "option": "상호 배제"
+        },
+        {
+          "option": "선점 없음",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "교착상태 방지와 회피의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "예방은 리소스 요청을 제한하고 회피는 동적으로 안전을 확인합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "예방하려면 더 많은 메모리가 필요합니다."
+        },
+        {
+          "option": "예방은 회피보다 빠르다"
+        },
+        {
+          "option": "현대 시스템에서는 회피가 불가능합니다."
+        }
+      ]
+    },
+    {
+      "question": "Banker's Algorithm의 맥락에서 'Need' 매트릭스는 무엇입니까?",
+      "options": [
+        {
+          "option": "할당된 리소스와 사용 가능한 리소스"
+        },
+        {
+          "option": "최대 리소스 + 사용 가능한 리소스"
+        },
+        {
+          "option": "총 자원에서 사용 가능한 자원을 뺀 값"
+        },
+        {
+          "option": "최대 리소스에서 할당된 리소스를 뺀 값",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 교착 상태 복구 전략은 무엇입니까?",
+      "options": [
+        {
+          "option": "시스템 재부팅"
+        },
+        {
+          "option": "프로세스 종료",
+          "is_answer": true
+        },
+        {
+          "option": "자원 선점"
+        },
+        {
+          "option": "위의 모든 것"
+        }
+      ]
+    },
+    {
+      "question": "시스템이 안전하지 않은 상태에 들어가면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "교착상태가 발생할 수 있음",
+          "is_answer": true
+        },
+        {
+          "option": "성능 향상"
+        },
+        {
+          "option": "시스템이 즉시 충돌합니다."
+        },
+        {
+          "option": "교착상태는 반드시 발생합니다"
+        }
+      ]
+    },
+    {
+      "question": "공유할 수 없는 리소스와 관련된 교착 상태는 무엇입니까?",
+      "options": [
+        {
+          "option": "상호 배제",
+          "is_answer": true
+        },
+        {
+          "option": "잡고 기다리세요"
+        },
+        {
+          "option": "선점 없음"
+        },
+        {
+          "option": "순환 대기"
+        }
+      ]
+    },
+    {
+      "question": "교착 상태 감지의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU 스케줄링을 최적화하려면"
+        },
+        {
+          "option": "교착상태가 발생하지 않도록"
+        },
+        {
+          "option": "메모리 용량을 늘리려면"
+        },
+        {
+          "option": "교착 상태가 발생했는지 확인하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Banker's Algorithm에서 'Available' 벡터는 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "유형별 사용 가능한 리소스 수",
+          "is_answer": true
+        },
+        {
+          "option": "시스템의 총 리소스"
+        },
+        {
+          "option": "대기 중인 프로세스 수"
+        },
+        {
+          "option": "현재 사용 중인 리소스 수"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 교착상태를 처리하는 방법으로 옳은 것은?",
+      "options": [
+        {
+          "option": "교착상태 예방"
+        },
+        {
+          "option": "교착상태 회피"
+        },
+        {
+          "option": "교착상태 무지",
+          "is_answer": true
+        },
+        {
+          "option": "위의 모든 것"
+        }
+      ]
+    },
+    {
+      "question": "'Hold and Wait' 조건은 무엇입니까?",
+      "options": [
+        {
+          "option": "프로세스는 리소스 없이 실행됩니다."
+        },
+        {
+          "option": "프로세스는 다른 프로세스를 기다리는 동안 리소스를 보유합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스가 CPU 시간을 기다립니다."
+        },
+        {
+          "option": "프로세스가 모든 리소스를 해제합니다."
+        }
+      ]
+    },
+    {
+      "question": "각 리소스 유형의 여러 인스턴스가 있는 시스템에서 교착 상태를 감지하는 데 사용되는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "대기 그래프"
+        },
+        {
+          "option": "은행원 알고리즘 변형",
+          "is_answer": true
+        },
+        {
+          "option": "우선순위 예약"
+        },
+        {
+          "option": "라운드 로빈"
+        }
+      ]
+    },
+    {
+      "question": "'대기' 그래프 사이클의 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "안전한 상태"
+        },
+        {
+          "option": "자원 부족"
+        },
+        {
+          "option": "교착상태",
+          "is_answer": true
+        },
+        {
+          "option": "처리량 증가"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Banker's Algorithm의 단점으로 가장 거리가 먼 것은?",
+      "options": [
+        {
+          "option": "메모리를 너무 적게 사용함"
+        },
+        {
+          "option": "모든 오류를 예방합니다"
+        },
+        {
+          "option": "너무 빠르다"
+        },
+        {
+          "option": "고정된 수의 프로세스가 필요합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "교착 상태에 대한 '타조 알고리즘' 접근 방식은 무엇입니까?",
+      "options": [
+        {
+          "option": "교착상태 무시",
+          "is_answer": true
+        },
+        {
+          "option": "교착상태 방지"
+        },
+        {
+          "option": "교착 상태 감지"
+        },
+        {
+          "option": "교착상태 방지"
+        }
+      ]
+    },
+    {
+      "question": "교착상태 복구에서 '선점'이란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "프로세스에서 리소스 가져오기",
+          "is_answer": true
+        },
+        {
+          "option": "더 많은 메모리 할당"
+        },
+        {
+          "option": "프로세스 종료"
+        },
+        {
+          "option": "시스템 다시 시작"
+        }
+      ]
+    },
+    {
+      "question": "교착상태에 필요하지 않은 조건은 무엇입니까?",
+      "options": [
+        {
+          "option": "잡고 기다리세요"
+        },
+        {
+          "option": "상호 배제"
+        },
+        {
+          "option": "무제한 리소스",
+          "is_answer": true
+        },
+        {
+          "option": "순환 대기"
+        }
+      ]
+    },
+    {
+      "question": "교착상태 예방의 주요 목적은 무엇인가?",
+      "options": [
+        {
+          "option": "교착 상태를 복구하려면"
+        },
+        {
+          "option": "적어도 하나의 교착 상태 조건이 유지될 수 없도록 보장합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "교착상태를 무시하려면"
+        },
+        {
+          "option": "교착상태를 빠르게 감지하려면"
+        }
+      ]
+    },
+    {
+      "question": "메모리에서 프로세스의 시작 주소를 정의하는 데 사용되는 레지스터는 무엇입니까?",
+      "options": [
+        {
+          "option": "프로그램 카운터"
+        },
+        {
+          "option": "스택 포인터"
+        },
+        {
+          "option": "기본 레지스터",
+          "is_answer": true
+        },
+        {
+          "option": "제한 레지스터"
+        }
+      ]
+    },
+    {
+      "question": "연속 메모리 할당에서 제한 레지스터는 무엇을 저장합니까?",
+      "options": [
+        {
+          "option": "프로세스의 크기",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 속도"
+        },
+        {
+          "option": "출발 주소"
+        },
+        {
+          "option": "디스크 용량"
+        }
+      ]
+    },
+    {
+      "question": "CPU는 어떤 주소를 생성합니까?",
+      "options": [
+        {
+          "option": "하드웨어 주소"
+        },
+        {
+          "option": "절대 주소"
+        },
+        {
+          "option": "실제 주소"
+        },
+        {
+          "option": "논리적 주소",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "고정 파티셔닝의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "느린 액세스 시간"
+        },
+        {
+          "option": "외부 단편화"
+        },
+        {
+          "option": "내부 단편화",
+          "is_answer": true
+        },
+        {
+          "option": "높은 비용"
+        }
+      ]
+    },
+    {
+      "question": "충분히 큰 첫 번째 구멍을 할당하는 할당 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "첫 번째 적합",
+          "is_answer": true
+        },
+        {
+          "option": "최악의 적합"
+        },
+        {
+          "option": "최적의"
+        },
+        {
+          "option": "다음 적합"
+        }
+      ]
+    },
+    {
+      "question": "충분히 큰 가장 작은 구멍을 할당하는 할당 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "최적의",
+          "is_answer": true
+        },
+        {
+          "option": "최악의 적합"
+        },
+        {
+          "option": "첫 번째 적합"
+        },
+        {
+          "option": "무작위 맞춤"
+        }
+      ]
+    },
+    {
+      "question": "사용 가능한 가장 큰 구멍을 할당하는 할당 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "퀵핏"
+        },
+        {
+          "option": "최악의 적합",
+          "is_answer": true
+        },
+        {
+          "option": "첫 번째 적합"
+        },
+        {
+          "option": "최적의"
+        }
+      ]
+    },
+    {
+      "question": "가변 분할의 주요 문제점은 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리 오버플로"
+        },
+        {
+          "option": "내부 단편화"
+        },
+        {
+          "option": "외부 단편화",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 스케줄링"
+        }
+      ]
+    },
+    {
+      "question": "메모리 장치에 표시되는 주소는 다음과 같습니다.",
+      "options": [
+        {
+          "option": "기호 주소"
+        },
+        {
+          "option": "가상 주소"
+        },
+        {
+          "option": "논리적 주소"
+        },
+        {
+          "option": "실제 주소",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "메인 메모리에서 디스크로 프로세스를 이동하는 과정을 무엇이라고 합니까?",
+      "options": [
+        {
+          "option": "세분화"
+        },
+        {
+          "option": "스와핑",
+          "is_answer": true
+        },
+        {
+          "option": "페이징"
+        },
+        {
+          "option": "캐싱"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 외부 단편화를 줄이는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "페이징"
+        },
+        {
+          "option": "세분화"
+        },
+        {
+          "option": "압축",
+          "is_answer": true
+        },
+        {
+          "option": "스와핑"
+        }
+      ]
+    },
+    {
+      "question": "연속 할당에서 메모리는 다음과 같이 나뉩니다.",
+      "options": [
+        {
+          "option": "세그먼트"
+        },
+        {
+          "option": "페이지"
+        },
+        {
+          "option": "파티션",
+          "is_answer": true
+        },
+        {
+          "option": "프레임"
+        }
+      ]
+    },
+    {
+      "question": "프로그램이 생성한 주소의 범위는 무엇입니까?",
+      "options": [
+        {
+          "option": "디스크 공간"
+        },
+        {
+          "option": "물리적 주소 공간"
+        },
+        {
+          "option": "메모리 공간"
+        },
+        {
+          "option": "논리 주소 공간",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "메모리 액세스가 유효한지 확인하는 데 사용되는 레지스터는 무엇입니까?",
+      "options": [
+        {
+          "option": "기본 레지스터"
+        },
+        {
+          "option": "누산기"
+        },
+        {
+          "option": "인덱스 레지스터"
+        },
+        {
+          "option": "제한 레지스터",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 한계를 벗어난 메모리에 액세스하려고 하면 어떻게 됩니까?",
+      "options": [
+        {
+          "option": "메모리 확장"
+        },
+        {
+          "option": "함정/오류",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스 재시작"
+        },
+        {
+          "option": "아무것도"
+        }
+      ]
+    },
+    {
+      "question": "일반적으로 가장 빠른 할당 전략은 무엇입니까?",
+      "options": [
+        {
+          "option": "무작위 맞춤"
+        },
+        {
+          "option": "최악의 적합"
+        },
+        {
+          "option": "최적의"
+        },
+        {
+          "option": "첫 번째 적합",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "메모리 사용량 측면에서 Best-fit 알고리즘의 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "작은 남은 구멍",
+          "is_answer": true
+        },
+        {
+          "option": "큰 남은 구멍"
+        },
+        {
+          "option": "무작위 구멍"
+        },
+        {
+          "option": "남은 구멍 없음"
+        }
+      ]
+    },
+    {
+      "question": "연속 메모리 할당의 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리는 페이징으로 관리됩니다."
+        },
+        {
+          "option": "프로세스는 인접하지 않은 블록에 저장됩니다."
+        },
+        {
+          "option": "프로세스가 페이지로 분할됩니다."
+        },
+        {
+          "option": "프로세스는 단일 연속 섹션을 차지합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "최악 적합 알고리즘의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "큰 남은 구멍",
+          "is_answer": true
+        },
+        {
+          "option": "작은 남은 구멍"
+        },
+        {
+          "option": "메모리 조각화"
+        },
+        {
+          "option": "높은 처리 시간"
+        }
+      ]
+    },
+    {
+      "question": "고정 파티셔닝에서 각 파티션의 크기는 다음과 같습니다.",
+      "options": [
+        {
+          "option": "변수"
+        },
+        {
+          "option": "사용자 정의"
+        },
+        {
+          "option": "동적"
+        },
+        {
+          "option": "고정",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "내부 단편화의 주요 원인은 무엇입니까?",
+      "options": [
+        {
+          "option": "할당된 메모리가 요청된 크기보다 큽니다.",
+          "is_answer": true
+        },
+        {
+          "option": "시스템의 외부 단편화"
+        },
+        {
+          "option": "비연속적인 메모리 할당"
+        },
+        {
+          "option": "메모리는 고정된 크기의 파티션으로 나누어집니다."
+        }
+      ]
+    },
+    {
+      "question": "외부 단편화를 해결하는 데 사용되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "스와핑"
+        },
+        {
+          "option": "압축",
+          "is_answer": true
+        },
+        {
+          "option": "세분화"
+        },
+        {
+          "option": "페이징"
+        }
+      ]
+    },
+    {
+      "question": "페이징에서 물리적 메모리는 다음과 같은 고정 크기 블록으로 나뉩니다.",
+      "options": [
+        {
+          "option": "페이지"
+        },
+        {
+          "option": "세그먼트"
+        },
+        {
+          "option": "프레임",
+          "is_answer": true
+        },
+        {
+          "option": "블록"
+        }
+      ]
+    },
+    {
+      "question": "페이징에서 논리 메모리는 다음과 같은 고정 크기 블록으로 나뉩니다.",
+      "options": [
+        {
+          "option": "세그먼트"
+        },
+        {
+          "option": "프레임"
+        },
+        {
+          "option": "페이지",
+          "is_answer": true
+        },
+        {
+          "option": "클러스터"
+        }
+      ]
+    },
+    {
+      "question": "페이지 테이블의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "외부 조각화를 관리하려면"
+        },
+        {
+          "option": "프로세스의 데이터를 저장하려면"
+        },
+        {
+          "option": "CPU 속도를 높이려면"
+        },
+        {
+          "option": "논리적 주소를 물리적 주소에 매핑하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 페이징에 대한 설명으로 옳은 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 전용 솔루션입니다."
+        },
+        {
+          "option": "내부 단편화를 증가시킵니다."
+        },
+        {
+          "option": "연속적인 메모리 할당이 필요합니다."
+        },
+        {
+          "option": "외부 단편화를 제거합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "페이지 크기가 너무 작으면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "메모리 액세스 속도가 빨라집니다."
+        },
+        {
+          "option": "페이지 테이블 크기 증가",
+          "is_answer": true
+        },
+        {
+          "option": "내부 단편화 증가"
+        },
+        {
+          "option": "외부 단편화 증가"
+        }
+      ]
+    },
+    {
+      "question": "압축은 다음 용도로 사용됩니다.",
+      "options": [
+        {
+          "option": "사용 가능한 메모리 구멍을 하나의 큰 블록으로 결합",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스에 메모리 할당"
+        },
+        {
+          "option": "프레임 수를 늘리세요."
+        },
+        {
+          "option": "페이지 테이블 크기 줄이기"
+        }
+      ]
+    },
+    {
+      "question": "페이징에서 페이지 크기는 다음과 같아야 합니다.",
+      "options": [
+        {
+          "option": "세그먼트의 크기"
+        },
+        {
+          "option": "RAM의 크기"
+        },
+        {
+          "option": "프레임의 크기",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스의 크기"
+        }
+      ]
+    },
+    {
+      "question": "메모리를 고정 크기 파티션으로 나눌 때 어떤 조각화가 발생합니까?",
+      "options": [
+        {
+          "option": "페이징"
+        },
+        {
+          "option": "외부 단편화"
+        },
+        {
+          "option": "압축"
+        },
+        {
+          "option": "내부 단편화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "압축의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 많은 RAM이 필요합니다."
+        },
+        {
+          "option": "시간이 많이 걸린다",
+          "is_answer": true
+        },
+        {
+          "option": "구현할 수 없습니다."
+        },
+        {
+          "option": "내부 단편화를 증가시킵니다."
+        }
+      ]
+    },
+    {
+      "question": "페이지 테이블은 다음 위치에 저장됩니다.",
+      "options": [
+        {
+          "option": "메인 메모리(RAM)",
+          "is_answer": true
+        },
+        {
+          "option": "하드디스크"
+        },
+        {
+          "option": "캐시 메모리"
+        },
+        {
+          "option": "CPU 레지스터"
+        }
+      ]
+    },
+    {
+      "question": "외부 조각화는 다음에서 발생합니다.",
+      "options": [
+        {
+          "option": "페이징"
+        },
+        {
+          "option": "가변 파티셔닝",
+          "is_answer": true
+        },
+        {
+          "option": "고정 파티셔닝"
+        },
+        {
+          "option": "세분화"
+        }
+      ]
+    },
+    {
+      "question": "프로세스 크기가 10KB이고 페이지 크기가 4KB라면 몇 페이지가 필요합니까?",
+      "options": [
+        {
+          "option": "4"
+        },
+        {
+          "option": "3",
+          "is_answer": true
+        },
+        {
+          "option": "2"
+        },
+        {
+          "option": "1"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 페이징의 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 설계 단순화"
+        },
+        {
+          "option": "내부 단편화 제거"
+        },
+        {
+          "option": "CPU 오버헤드 감소"
+        },
+        {
+          "option": "연속적인 메모리 할당이 필요하지 않습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CPU에 의해 생성된 주소는 다음과 같습니다.",
+      "options": [
+        {
+          "option": "논리적 주소",
+          "is_answer": true
+        },
+        {
+          "option": "실제 주소"
+        },
+        {
+          "option": "메모리 주소"
+        },
+        {
+          "option": "절대 주소"
+        }
+      ]
+    },
+    {
+      "question": "RAM의 실제 위치는 다음과 같습니다.",
+      "options": [
+        {
+          "option": "실제 주소",
+          "is_answer": true
+        },
+        {
+          "option": "오프셋 주소"
+        },
+        {
+          "option": "논리적 주소"
+        },
+        {
+          "option": "가상 주소"
+        }
+      ]
+    },
+    {
+      "question": "외부 단편화의 주요 원인은 무엇입니까?",
+      "options": [
+        {
+          "option": "동적 메모리 할당",
+          "is_answer": true
+        },
+        {
+          "option": "페이징"
+        },
+        {
+          "option": "세분화"
+        },
+        {
+          "option": "고정 파티셔닝"
+        }
+      ]
+    },
+    {
+      "question": "페이징에서 프로세스의 마지막 페이지로 인해 다음이 발생할 수 있습니다.",
+      "options": [
+        {
+          "option": "단편화 없음"
+        },
+        {
+          "option": "외부 단편화"
+        },
+        {
+          "option": "압축"
+        },
+        {
+          "option": "내부 단편화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 페이징의 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "페이지 테이블의 메모리 오버헤드",
+          "is_answer": true
+        },
+        {
+          "option": "외부 단편화 증가"
+        },
+        {
+          "option": "복잡한 CPU 설계"
+        },
+        {
+          "option": "느린 메모리 액세스"
+        }
+      ]
+    },
+    {
+      "question": "Belady's Anomaly로 인해 문제가 있는 페이지 교체 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "시계"
+        },
+        {
+          "option": "LRU"
+        },
+        {
+          "option": "FIFO",
+          "is_answer": true
+        },
+        {
+          "option": "최적"
+        }
+      ]
+    },
+    {
+      "question": "최적 페이지 교체 알고리즘의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "페이지 조회수 최대화"
+        },
+        {
+          "option": "구현 단순화"
+        },
+        {
+          "option": "페이지 오류 최소화",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 사용량 줄이기"
+        }
+      ]
+    },
+    {
+      "question": "가장 오랫동안 사용되지 않은 페이지를 대체하는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "최적"
+        },
+        {
+          "option": "LRU",
+          "is_answer": true
+        },
+        {
+          "option": "FIFO"
+        },
+        {
+          "option": "시계"
+        }
+      ]
+    },
+    {
+      "question": "시계 알고리즘은 어떤 알고리즘의 근사치입니까?",
+      "options": [
+        {
+          "option": "FIFO"
+        },
+        {
+          "option": "무작위"
+        },
+        {
+          "option": "LRU",
+          "is_answer": true
+        },
+        {
+          "option": "최적"
+        }
+      ]
+    },
+    {
+      "question": "Clock 알고리즘에서 '사용 비트'는 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "페이지가 더러운 경우"
+        },
+        {
+          "option": "최근에 페이지에 액세스한 경우",
+          "is_answer": true
+        },
+        {
+          "option": "페이지가 비어 있는 경우"
+        },
+        {
+          "option": "페이지가 잠겨 있는 경우"
+        }
+      ]
+    },
+    {
+      "question": "Belady's Anomaly는 페이지 프레임 수를 늘리면 다음과 같은 결과가 발생할 때 발생합니다.",
+      "options": [
+        {
+          "option": "페이지 폴트 감소"
+        },
+        {
+          "option": "CPU 충돌"
+        },
+        {
+          "option": "동일한 페이지 오류"
+        },
+        {
+          "option": "더 많은 페이지 폴트",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "페이지 교체의 '선착순'이라고도 알려진 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "시계"
+        },
+        {
+          "option": "FIFO",
+          "is_answer": true
+        },
+        {
+          "option": "LRU"
+        },
+        {
+          "option": "최적"
+        }
+      ]
+    },
+    {
+      "question": "최적의 페이지 교체 알고리즘에는 다음에 대한 지식이 필요합니다.",
+      "options": [
+        {
+          "option": "지난 페이지 참조"
+        },
+        {
+          "option": "향후 페이지 참조",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 속도"
+        },
+        {
+          "option": "현재 메모리 크기"
+        }
+      ]
+    },
+    {
+      "question": "Clock 알고리즘에서 사용 비트가 0이면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "페이지가 잠겨 있습니다."
+        },
+        {
+          "option": "포인터가 페이지를 건너뜁니다."
+        },
+        {
+          "option": "비트가 1로 설정됨"
+        },
+        {
+          "option": "페이지가 교체되었습니다",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 스택 기반 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "FIFO"
+        },
+        {
+          "option": "시계"
+        },
+        {
+          "option": "LRU",
+          "is_answer": true
+        },
+        {
+          "option": "최적"
+        }
+      ]
+    },
+    {
+      "question": "FIFO 알고리즘의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용 빈도를 무시합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "메모리를 너무 많이 사용합니다."
+        },
+        {
+          "option": "미래의 지식이 필요하다"
+        },
+        {
+          "option": "너무 복잡해요"
+        }
+      ]
+    },
+    {
+      "question": "순환 목록과 포인터를 사용하는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "최적"
+        },
+        {
+          "option": "FIFO"
+        },
+        {
+          "option": "시계",
+          "is_answer": true
+        },
+        {
+          "option": "LRU"
+        }
+      ]
+    },
+    {
+      "question": "LRU는 다음을 의미합니다.",
+      "options": [
+        {
+          "option": "가장 최근에 사용됨",
+          "is_answer": true
+        },
+        {
+          "option": "거의 사용되지 않음"
+        },
+        {
+          "option": "마지막 최근 사용"
+        },
+        {
+          "option": "최근에 사용한 것 중 가장 오래됨"
+        }
+      ]
+    },
+    {
+      "question": "실제 시스템에서 구현이 불가능한 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "LRU"
+        },
+        {
+          "option": "시계"
+        },
+        {
+          "option": "FIFO"
+        },
+        {
+          "option": "최적",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LRU에서는 페이지에 액세스하면 다음으로 이동됩니다.",
+      "options": [
+        {
+          "option": "목록의 중간"
+        },
+        {
+          "option": "디스크"
+        },
+        {
+          "option": "가장 최근에 사용한 위치",
+          "is_answer": true
+        },
+        {
+          "option": "목록의 끝"
+        }
+      ]
+    },
+    {
+      "question": "시계 알고리즘은 다음과 같이 알려져 있습니다.",
+      "options": [
+        {
+          "option": "최적 확률 알고리즘"
+        },
+        {
+          "option": "첫 번째 기회 알고리즘"
+        },
+        {
+          "option": "두 번째 기회 알고리즘",
+          "is_answer": true
+        },
+        {
+          "option": "세 번째 기회 알고리즘"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 최적 알고리즘의 속성은 무엇입니까?",
+      "options": [
+        {
+          "option": "구현이 간단함"
+        },
+        {
+          "option": "메모리를 사용하지 않음"
+        },
+        {
+          "option": "가장 높은 페이지 오류율"
+        },
+        {
+          "option": "최저 페이지 오류율",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "사용 비트가 1인 페이지를 찾으면 시계 알고리즘의 포인터는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "비트를 0으로 설정하고 다음으로 이동합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "알고리즘을 중지합니다."
+        },
+        {
+          "option": "페이지를 대체합니다."
+        },
+        {
+          "option": "페이지를 삭제합니다."
+        }
+      ]
+    },
+    {
+      "question": "'스택 속성'에 취약한 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "LRU",
+          "is_answer": true
+        },
+        {
+          "option": "FIFO"
+        },
+        {
+          "option": "시계"
+        },
+        {
+          "option": "무작위"
+        }
+      ]
+    },
+    {
+      "question": "다음과 같은 경우 페이지 교체가 필요합니다.",
+      "options": [
+        {
+          "option": "CPU가 유휴 상태입니다."
+        },
+        {
+          "option": "프로세스가 완료되었습니다."
+        },
+        {
+          "option": "디스크가 꽉 찼습니다."
+        },
+        {
+          "option": "메모리가 가득 찼습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "TLB(번역 참조 버퍼)의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "디스크 I/O 작업을 관리하려면"
+        },
+        {
+          "option": "전체 페이지 테이블을 고속 메모리에 저장하려면"
+        },
+        {
+          "option": "최근 가상-물리 주소 변환을 캐시하려면",
+          "is_answer": true
+        },
+        {
+          "option": "물리적 RAM의 크기를 늘리려면"
+        }
+      ]
+    },
+    {
+      "question": "TLB 미스 중에는 어떤 일이 발생합니까?",
+      "options": [
+        {
+          "option": "OS에 의해 프로세스가 종료됩니다."
+        },
+        {
+          "option": "CPU는 번역을 찾기 위해 메모리의 페이지 테이블에 액세스해야 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "TLB는 자동으로 지워집니다."
+        },
+        {
+          "option": "시스템이 즉시 충돌합니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 EMAT(유효 메모리 액세스 시간) 공식을 가장 잘 설명한 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "(적중률 * TLB 액세스 시간) + (미스 비율 * (TLB 액세스 시간 + 페이지 테이블 액세스 시간 + 메모리 액세스 시간))",
+          "is_answer": true
+        },
+        {
+          "option": "TLB 액세스 시간 + 메모리 액세스 시간"
+        },
+        {
+          "option": "페이지 테이블 액세스 시간 * 레벨 수"
+        },
+        {
+          "option": "메모리 액세스 시간/적중률"
+        }
+      ]
+    },
+    {
+      "question": "최신 운영 체제에서 다중 레벨 페이지 테이블을 사용하는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU 레지스터의 속도를 높이려면"
+        },
+        {
+          "option": "가상 메모리의 필요성을 없애기 위해"
+        },
+        {
+          "option": "큰 주소 공간의 페이지 테이블을 저장하는 데 필요한 메모리를 줄이기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "여러 CPU가 동일한 RAM을 공유하도록 허용하려면"
+        }
+      ]
+    },
+    {
+      "question": "TLB 히트란 무엇입니까?",
+      "options": [
+        {
+          "option": "페이지 테이블이 꽉 찼을 때"
+        },
+        {
+          "option": "CPU가 캐시에서 데이터를 찾지 못하는 경우"
+        },
+        {
+          "option": "메모리 주소가 유효하지 않은 경우"
+        },
+        {
+          "option": "필요한 페이지 테이블 항목이 TLB에서 발견된 경우",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다중 레벨 페이징 구성표에서 페이지 테이블의 각 레벨은 일반적으로 무엇을 저장합니까?",
+      "options": [
+        {
+          "option": "프로세스의 실제 데이터"
+        },
+        {
+          "option": "전체 가상 주소 공간"
+        },
+        {
+          "option": "페이지 테이블의 다음 레벨에 대한 포인터 또는 페이지 프레임 번호",
+          "is_answer": true
+        },
+        {
+          "option": "CPU의 물리적 주소"
+        }
+      ]
+    },
+    {
+      "question": "TLB 관리를 담당하는 하드웨어 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "하드 디스크 컨트롤러"
+        },
+        {
+          "option": "메모리 관리 장치(MMU)",
+          "is_answer": true
+        },
+        {
+          "option": "제어 장치(CU)"
+        },
+        {
+          "option": "산술 논리 장치(ALU)"
+        }
+      ]
+    },
+    {
+      "question": "TLB 적중률이 100%라면 EMAT는 무엇입니까?",
+      "options": [
+        {
+          "option": "TLB 액세스 시간 + 메모리 액세스 시간",
+          "is_answer": true
+        },
+        {
+          "option": "TLB 액세스 시간 + 2 * 메모리 액세스 시간"
+        },
+        {
+          "option": "2 * 메모리 액세스 시간"
+        },
+        {
+          "option": "메모리 액세스 시간"
+        }
+      ]
+    },
+    {
+      "question": "TLB를 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "실제 메모리의 총량을 증가시킵니다."
+        },
+        {
+          "option": "주소 변환에 소요되는 시간을 대폭 단축합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "메모리 조각화를 방지합니다."
+        },
+        {
+          "option": "더 빠른 디스크 액세스가 가능합니다."
+        }
+      ]
+    },
+    {
+      "question": "컨텍스트 전환 중에 TLB는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "하드 드라이브에 복사됩니다."
+        },
+        {
+          "option": "일반적으로 프로세스 ID로 플러시되거나 태그가 지정됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "변경되지 않고 모든 프로세스에서 공유됩니다."
+        },
+        {
+          "option": "다음 프로세스가 시작될 때까지 비활성화됩니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 TLB의 특징으로 가장 거리가 먼 것은?",
+      "options": [
+        {
+          "option": "연관 메모리를 사용하여 구현됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "하드디스크에 위치해있습니다"
+        },
+        {
+          "option": "램의 일부입니다"
+        },
+        {
+          "option": "메인 메모리보다 느리다"
+        }
+      ]
+    },
+    {
+      "question": "페이징 메모리 시스템에서 페이지 테이블 기본 레지스터의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "TLB 캐시를 관리합니다."
+        },
+        {
+          "option": "물리적 메모리의 크기를 저장합니다."
+        },
+        {
+          "option": "메모리에 있는 페이지 테이블의 시작 주소를 가리킨다.",
+          "is_answer": true
+        },
+        {
+          "option": "현재 실행 중인 명령을 보유합니다."
+        }
+      ]
+    },
+    {
+      "question": "단일 레벨 페이지 테이블 대신 다중 레벨 페이지 테이블을 사용하는 주된 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "전체 페이지 테이블에 연속적인 메모리 블록을 할당하지 않으려면",
+          "is_answer": true
+        },
+        {
+          "option": "페이지 폴트 수를 줄이려면"
+        },
+        {
+          "option": "TLB를 불필요하게 만들려면"
+        },
+        {
+          "option": "CPU의 클럭 속도를 높이려면"
+        }
+      ]
+    },
+    {
+      "question": "TLB 액세스에 10ns가 걸리고 메모리 액세스에 100ns가 걸린다면 적중률이 90%인 EMAT는 무엇입니까?",
+      "options": [
+        {
+          "option": "100ns"
+        },
+        {
+          "option": "120ns",
+          "is_answer": true
+        },
+        {
+          "option": "200ns"
+        },
+        {
+          "option": "110ns"
+        }
+      ]
+    },
+    {
+      "question": "페이지 테이블 항목(PTE)에는 일반적으로 무엇이 포함됩니까?",
+      "options": [
+        {
+          "option": "프레임 번호 및 상태 비트(유효/무효, 더티 등)",
+          "is_answer": true
+        },
+        {
+          "option": "페이지에 저장된 실제 데이터"
+        },
+        {
+          "option": "디스크 섹터 주소"
+        },
+        {
+          "option": "소유자의 프로세스 ID"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 높은 TLB 적중률의 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "페이지 폴트가 더 자주 발생함"
+        },
+        {
+          "option": "디스크 스와핑 증가"
+        },
+        {
+          "option": "더 높은 CPU 활용도"
+        },
+        {
+          "option": "효과적인 메모리 액세스 시간 감소",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "페이지 테이블 항목의 '더티 비트'는 무엇에 사용됩니까?",
+      "options": [
+        {
+          "option": "페이지가 현재 읽고 있는지 여부를 나타냅니다."
+        },
+        {
+          "option": "페이지가 메모리에 잠겨 있는지 여부를 나타냅니다."
+        },
+        {
+          "option": "페이지가 수정되었는지 표시하려면",
+          "is_answer": true
+        },
+        {
+          "option": "페이지가 TLB에 있는지 표시하려면"
+        }
+      ]
+    },
+    {
+      "question": "페이지 테이블 항목에서 '유효/무효' 비트의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "페이지가 읽기 전용인지 표시하려면"
+        },
+        {
+          "option": "페이지가 비어 있는지 표시하려면"
+        },
+        {
+          "option": "페이지가 커널의 일부인지 표시하려면"
+        },
+        {
+          "option": "페이지가 현재 물리적 메모리에 있는지 여부를 나타냅니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CPU는 TLB에 어떻게 액세스합니까?",
+      "options": [
+        {
+          "option": "페이지 폴트가 발생한 경우에만"
+        },
+        {
+          "option": "페이지 테이블에 액세스한 후에만"
+        },
+        {
+          "option": "하드 드라이브에 요청을 보냄으로써"
+        },
+        {
+          "option": "주소 변환 프로세스 중에 동시에",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "TLB 크기의 주요 제한 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "스레드 수에 따라 제한됩니다."
+        },
+        {
+          "option": "운영 체제 버전에 따라 제한됩니다."
+        },
+        {
+          "option": "하드웨어 비용과 전력 소비로 인해 제한됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "RAM 크기에 따라 제한됩니다."
+        }
+      ]
+    },
+    {
+      "question": "세그먼트 테이블 항목에는 주로 무엇이 포함됩니까?",
+      "options": [
+        {
+          "option": "페이지 번호 및 오프셋"
+        },
+        {
+          "option": "프로세스 ID 및 우선순위"
+        },
+        {
+          "option": "프레임 번호 및 유효 비트"
+        },
+        {
+          "option": "기본 주소 및 한도",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "분할에서 한계 레지스터의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "페이지 폴트 수를 추적하려면"
+        },
+        {
+          "option": "CPU 우선순위를 정의하려면"
+        },
+        {
+          "option": "세그먼트의 길이를 지정하려면",
+          "is_answer": true
+        },
+        {
+          "option": "시작 주소를 저장하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 페이징과 세분화의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "페이징은 가변 크기 블록을 사용합니다."
+        },
+        {
+          "option": "세분화는 사용자에게 표시되지만 페이징은 표시되지 않습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "분할에서는 고정 크기 블록을 사용합니다."
+        },
+        {
+          "option": "페이징은 사용자에게 표시되지만 분할은 표시되지 않습니다."
+        }
+      ]
+    },
+    {
+      "question": "논리 주소 오프셋이 분할 제한을 초과하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "주소가 자동으로 래핑됩니다."
+        },
+        {
+          "option": "CPU는 오프셋을 무시합니다."
+        },
+        {
+          "option": "트랩 또는 분할 오류가 발생합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "OS가 더 많은 메모리를 할당합니다."
+        }
+      ]
+    },
+    {
+      "question": "분할은 다음 중 어떤 메모리 관리 개념을 지원합니까?",
+      "options": [
+        {
+          "option": "기억의 물리적 분할"
+        },
+        {
+          "option": "하드웨어 전용 페이징"
+        },
+        {
+          "option": "메모리의 논리적 분할",
+          "is_answer": true
+        },
+        {
+          "option": "고정 파티셔닝"
+        }
+      ]
+    },
+    {
+      "question": "분할 시 외부 단편화가 발생하는 주요 원인은 무엇입니까?",
+      "options": [
+        {
+          "option": "고정 크기 페이지"
+        },
+        {
+          "option": "내부 메모리 오버헤드"
+        },
+        {
+          "option": "CPU 스케줄링"
+        },
+        {
+          "option": "가변 크기 세그먼트",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "분할 시스템에서 논리 주소는 다음으로 구성됩니다.",
+      "options": [
+        {
+          "option": "프레임 번호 및 제한"
+        },
+        {
+          "option": "페이지 번호 및 오프셋"
+        },
+        {
+          "option": "세그먼트 번호 및 오프셋",
+          "is_answer": true
+        },
+        {
+          "option": "기본 주소 및 세그먼트 ID"
+        }
+      ]
+    },
+    {
+      "question": "내부 단편화로 인해 어려움을 겪는 메모리 관리 체계는 무엇입니까?",
+      "options": [
+        {
+          "option": "동적 파티셔닝"
+        },
+        {
+          "option": "세분화"
+        },
+        {
+          "option": "스와핑"
+        },
+        {
+          "option": "페이징",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "페이징에 비해 세분화의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 빠른 메모리 액세스"
+        },
+        {
+          "option": "외부 단편화 없음"
+        },
+        {
+          "option": "하드웨어 비용 절감"
+        },
+        {
+          "option": "더 나은 데이터 구조 처리",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "세그먼트 테이블은 다음 위치에 저장됩니다.",
+      "options": [
+        {
+          "option": "CPU 레지스터"
+        },
+        {
+          "option": "하드디스크"
+        },
+        {
+          "option": "캐시 메모리"
+        },
+        {
+          "option": "메인 메모리",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "세그먼트 테이블의 위치를 가리키는 레지스터는 무엇입니까?",
+      "options": [
+        {
+          "option": "세그먼트 테이블 기본 레지스터",
+          "is_answer": true
+        },
+        {
+          "option": "프로그램 카운터"
+        },
+        {
+          "option": "페이지 테이블 기본 레지스터"
+        },
+        {
+          "option": "스택 포인터"
+        }
+      ]
+    },
+    {
+      "question": "세분화를 통해 프로그램을 다음과 같이 나눌 수 있습니다.",
+      "options": [
+        {
+          "option": "동등한 블록"
+        },
+        {
+          "option": "물리적 부문"
+        },
+        {
+          "option": "고정 크기 페이지"
+        },
+        {
+          "option": "논리 유닛",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "분할의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "고정 세그먼트 크기"
+        },
+        {
+          "option": "내부 단편화"
+        },
+        {
+          "option": "페이지 테이블의 복잡성"
+        },
+        {
+          "option": "외부 단편화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "세분화에서는 다음을 통해 보호가 구현됩니다.",
+      "options": [
+        {
+          "option": "페이지 오류 처리기 사용"
+        },
+        {
+          "option": "제한 및 액세스 비트 확인",
+          "is_answer": true
+        },
+        {
+          "option": "RAM 크기 늘리기"
+        },
+        {
+          "option": "가상 메모리 사용"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 페이징과 세분화의 공통 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "둘 다 조각화를 완전히 제거합니다."
+        },
+        {
+          "option": "둘 다 가변 크기 블록을 사용합니다."
+        },
+        {
+          "option": "둘 다 고정 크기 블록을 사용합니다."
+        },
+        {
+          "option": "둘 다 비연속적인 메모리 할당을 지원합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "분할에서 기본 레지스터의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "세그먼트 길이를 저장합니다."
+        },
+        {
+          "option": "시작 물리적 주소를 저장합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "페이지 번호를 저장합니다."
+        },
+        {
+          "option": "프로세스 상태를 저장합니다."
+        }
+      ]
+    },
+    {
+      "question": "분할은 종종 다음을 구현하는 데 사용됩니다.",
+      "options": [
+        {
+          "option": "공유 및 보호",
+          "is_answer": true
+        },
+        {
+          "option": "페이징 알고리즘"
+        },
+        {
+          "option": "CPU 스케줄링"
+        },
+        {
+          "option": "디스크 I/O"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 세분화에 대한 설명으로 옳은 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "고정 크기 메모리 블록이 필요합니다."
+        },
+        {
+          "option": "사용자에게 투명하게 표시됩니다."
+        },
+        {
+          "option": "페이징보다 빠르다"
+        },
+        {
+          "option": "프로그램에 대한 사용자의 관점을 반영합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "세그먼트 메모리 시스템에서 물리적 주소는 다음과 같이 계산됩니다.",
+      "options": [
+        {
+          "option": "베이스 - 오프셋"
+        },
+        {
+          "option": "베이스/오프셋"
+        },
+        {
+          "option": "베이스 + 오프셋",
+          "is_answer": true
+        },
+        {
+          "option": "베이스 * 오프셋"
+        }
+      ]
+    },
+    {
+      "question": "세그먼트 테이블에서 '유효 비트'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "세그먼트가 메모리에 있는지 표시하려면",
+          "is_answer": true
+        },
+        {
+          "option": "세그먼트 크기를 확인하려면"
+        },
+        {
+          "option": "세그먼트 우선순위를 저장하려면"
+        },
+        {
+          "option": "액세스 권한을 정의하려면"
+        }
+      ]
+    },
+    {
+      "question": "가상 메모리에서 요구 페이징의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "페이지에 액세스할 때만 페이지를 메모리에 로드하려면",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스의 모든 페이지를 RAM에 한 번에 로드하려면"
+        },
+        {
+          "option": "CPU 캐시 속도를 높이려면"
+        },
+        {
+          "option": "보조 스토리지의 필요성을 없애기 위해"
+        }
+      ]
+    },
+    {
+      "question": "페이지 폴트 중에는 어떤 일이 발생하나요?",
+      "options": [
+        {
+          "option": "요청한 페이지가 실제 메모리에 없습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "CPU가 잘못된 명령어를 발견했습니다."
+        },
+        {
+          "option": "시스템에 가상 주소 공간이 부족합니다."
+        },
+        {
+          "option": "페이지 테이블이 손상되었습니다"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 페이지 부재율을 설명하는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "시스템의 총 페이지 부재 수"
+        },
+        {
+          "option": "초당 교체된 페이지 수"
+        },
+        {
+          "option": "페이지 결함을 해결하는 데 걸리는 시간"
+        },
+        {
+          "option": "총 메모리 액세스에 대한 페이지 폴트 비율",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "페이지 폴트가 발생했을 때 OS의 역할은 무엇인가?",
+      "options": [
+        {
+          "option": "디스크에서 페이지를 찾아 빈 프레임에 로드합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "가상 메모리 크기 늘리기"
+        },
+        {
+          "option": "전체 RAM을 지우십시오."
+        },
+        {
+          "option": "즉시 프로세스를 종료하십시오."
+        }
+      ]
+    },
+    {
+      "question": "페이지 교체 알고리즘에서 '더티 비트'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "깨끗한 페이지를 디스크에 다시 쓰지 않으려면",
+          "is_answer": true
+        },
+        {
+          "option": "페이지 테이블 조회 속도를 높이려면"
+        },
+        {
+          "option": "페이지에 대한 무단 액세스를 방지하려면"
+        },
+        {
+          "option": "삭제할 페이지의 우선순위를 지정하려면"
+        }
+      ]
+    },
+    {
+      "question": "'페이지 프레임'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "고정된 크기의 물리적 메모리 블록",
+          "is_answer": true
+        },
+        {
+          "option": "하드 드라이브의 한 부분"
+        },
+        {
+          "option": "프로세스의 논리적 분할"
+        },
+        {
+          "option": "CPU의 레지스터"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 수요 페이징에 대한 설명으로 옳은 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "멀티 코어 프로세서에서만 사용됩니다."
+        },
+        {
+          "option": "물리적 RAM 비용이 증가합니다."
+        },
+        {
+          "option": "모든 페이지가 RAM에 있어야 합니다."
+        },
+        {
+          "option": "물리적 메모리보다 큰 프로그램을 실행할 수 있게 해줍니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "높은 페이지 오류율의 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "시스템 성능 저하(스래싱)",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 속도가 증가합니다."
+        },
+        {
+          "option": "RAM 용량이 자동으로 확장됩니다."
+        },
+        {
+          "option": "디스크 공간이 손상되었습니다"
+        }
+      ]
+    },
+    {
+      "question": "수요 페이징에서 페이지가 수정되지 않으면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "시스템 충돌이 발생합니다."
+        },
+        {
+          "option": "교체하기 전에 디스크에 기록해야 합니다."
+        },
+        {
+          "option": "디스크에 쓰지 않고 삭제할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "영원히 기억속에 잠겨있어요"
+        }
+      ]
+    },
+    {
+      "question": "가상 페이지를 물리적 프레임에 매핑하는 데 사용되는 데이터 구조는 무엇입니까?",
+      "options": [
+        {
+          "option": "스택"
+        },
+        {
+          "option": "대기열"
+        },
+        {
+          "option": "연결리스트"
+        },
+        {
+          "option": "페이지 테이블",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "가상 메모리와 관련하여 '스래싱'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "OS의 보안 침해"
+        },
+        {
+          "option": "메모리 압축의 일종"
+        },
+        {
+          "option": "RAM의 하드웨어 오류"
+        },
+        {
+          "option": "과도한 페이징 활동으로 인해 CPU 사용률이 낮아짐",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "페이지 오류가 오류로 간주되지 않는 경우는 언제입니까?",
+      "options": [
+        {
+          "option": "프로그램이 불법적인 메모리에 접근하려고 할 때"
+        },
+        {
+          "option": "디스크가 꽉 찼을 때"
+        },
+        {
+          "option": "페이지가 아직 메모리에 로드되지 않은 경우",
+          "is_answer": true
+        },
+        {
+          "option": "페이지 테이블이 꽉 찼을 때"
+        }
+      ]
+    },
+    {
+      "question": "페이지 테이블에서 '유효-무효' 비트의 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "페이지가 읽기 전용인지 확인하려면"
+        },
+        {
+          "option": "페이지가 현재 RAM에 있는지 표시하려면",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스 ID를 식별하려면"
+        },
+        {
+          "option": "페이지 액세스 시간을 추적하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 일반적인 페이지 교체 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "LRU(가장 최근에 사용됨)",
+          "is_answer": true
+        },
+        {
+          "option": "최적"
+        },
+        {
+          "option": "FIFO(선입선출)"
+        },
+        {
+          "option": "위의 모든 것"
+        }
+      ]
+    },
+    {
+      "question": "수요 페이징의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU 코어 수 증가"
+        },
+        {
+          "option": "하드 드라이브 비용 절감"
+        },
+        {
+          "option": "더 빠른 CPU 처리"
+        },
+        {
+          "option": "물리적 메모리의 효율적인 사용",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "프로세스가 메모리에 없는 페이지에 액세스하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "시스템이 재부팅됩니다"
+        },
+        {
+          "option": "CPU가 요청을 무시합니다."
+        },
+        {
+          "option": "페이지 폴트 인터럽트가 생성되었습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "프로세스가 커널에 의해 종료됩니다."
+        }
+      ]
+    },
+    {
+      "question": "성능에 '더티 비트'가 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "불필요한 디스크 쓰기를 방지합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 스케줄링에 도움이 됩니다."
+        },
+        {
+          "option": "페이지 폴트 수를 줄입니다."
+        },
+        {
+          "option": "RAM 속도가 빨라집니다."
+        }
+      ]
+    },
+    {
+      "question": "가상 메모리의 'Working Set'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "사용 가능한 모든 프레임 목록"
+        },
+        {
+          "option": "CPU 캐시의 명령어 세트"
+        },
+        {
+          "option": "현재 프로세스에서 사용 중인 페이지 모음",
+          "is_answer": true
+        },
+        {
+          "option": "하드 드라이브의 전체 크기"
+        }
+      ]
+    },
+    {
+      "question": "페이지 테이블과 페이지 폴트를 관리하는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "네트워크 인터페이스 카드"
+        },
+        {
+          "option": "하드 디스크 컨트롤러"
+        },
+        {
+          "option": "운영 체제(메모리 관리 장치)",
+          "is_answer": true
+        },
+        {
+          "option": "그래픽 처리 장치"
+        }
+      ]
+    },
+    {
+      "question": "컴퓨터 시스템에서 스래싱이 발생하는 주요 원인은 무엇입니까?",
+      "options": [
+        {
+          "option": "과도한 디스크 I/O 속도"
+        },
+        {
+          "option": "메모리 부족으로 인한 높은 페이징 활동",
+          "is_answer": true
+        },
+        {
+          "option": "준비 대기열에 프로세스가 너무 많습니다."
+        },
+        {
+          "option": "CPU가 너무 빠르다"
+        }
+      ]
+    },
+    {
+      "question": "작업 세트 모델은 어떤 원칙을 기반으로 합니까?",
+      "options": [
+        {
+          "option": "선입선출"
+        },
+        {
+          "option": "최적의 페이지 교체"
+        },
+        {
+          "option": "참조 지역성",
+          "is_answer": true
+        },
+        {
+          "option": "가장 최근에 사용됨"
+        }
+      ]
+    },
+    {
+      "question": "모든 활성 프로세스의 작업 세트 합계가 총 실제 메모리를 초과하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "스래싱 발생",
+          "is_answer": true
+        },
+        {
+          "option": "시스템 성능이 향상됩니다."
+        },
+        {
+          "option": "메모리 조각화 감소"
+        },
+        {
+          "option": "CPU 사용률 증가"
+        }
+      ]
+    },
+    {
+      "question": "페이지 오류율을 모니터링하여 스래싱을 제어하는 데 사용되는 전략은 무엇입니까?",
+      "options": [
+        {
+          "option": "라운드 로빈"
+        },
+        {
+          "option": "페이지 오류 빈도(PFF)",
+          "is_answer": true
+        },
+        {
+          "option": "작업 세트 모델"
+        },
+        {
+          "option": "가장 최근에 사용됨"
+        }
+      ]
+    },
+    {
+      "question": "'참조 지역성'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "하드디스크의 크기"
+        },
+        {
+          "option": "CPU 코어 수"
+        },
+        {
+          "option": "짧은 기간 동안 동일한 메모리 위치 집합에 액세스하는 프로세서의 경향",
+          "is_answer": true
+        },
+        {
+          "option": "RAM의 속도"
+        }
+      ]
+    },
+    {
+      "question": "Working-Set Model에서 'delta' 매개변수는 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "페이지 수"
+        },
+        {
+          "option": "CPU 클럭 속도"
+        },
+        {
+          "option": "디스크 대기 시간"
+        },
+        {
+          "option": "작업 세트 창 크기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "시스템이 스래싱될 때 다중 프로그래밍 수준을 높이면 어떤 효과가 있습니까?",
+      "options": [
+        {
+          "option": "CPU 사용률 증가"
+        },
+        {
+          "option": "메모리 접근 시간 감소"
+        },
+        {
+          "option": "처리량 증가"
+        },
+        {
+          "option": "CPU 사용률 감소",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 스래싱의 증상은 무엇입니까?",
+      "options": [
+        {
+          "option": "높은 디스크 I/O 활동",
+          "is_answer": true
+        },
+        {
+          "option": "높은 CPU 활용도"
+        },
+        {
+          "option": "낮은 CPU 사용률"
+        },
+        {
+          "option": "빠른 시스템 응답"
+        }
+      ]
+    },
+    {
+      "question": "스래싱을 어떻게 방지할 수 있나요?",
+      "options": [
+        {
+          "option": "더 빠른 하드 드라이브 사용"
+        },
+        {
+          "option": "멀티프로그래밍 수준 높이기"
+        },
+        {
+          "option": "다중 프로그래밍 정도 감소",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 속도 증가"
+        }
+      ]
+    },
+    {
+      "question": "작업 세트 모델의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "현재 프로세스에서 사용 중인 페이지 집합을 정의하려면",
+          "is_answer": true
+        },
+        {
+          "option": "디스크 속도를 높이려면"
+        },
+        {
+          "option": "프로세스 수를 최대화하려면"
+        },
+        {
+          "option": "CPU 캐시를 최소화하려면"
+        }
+      ]
+    },
+    {
+      "question": "PFF에서 페이지 오류율이 너무 높으면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "프로세스에는 더 적은 수의 프레임이 필요합니다."
+        },
+        {
+          "option": "프로세스를 종료해야 합니다."
+        },
+        {
+          "option": "CPU를 일시 중지해야 합니다."
+        },
+        {
+          "option": "프로세스에 더 많은 프레임이 필요합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "프로세스의 '작업 세트'란 무엇입니까?",
+      "options": [
+        {
+          "option": "디스크에 있는 모든 파일의 집합"
+        },
+        {
+          "option": "가장 최근의 델타 시간 단위로 참조된 페이지 모음",
+          "is_answer": true
+        },
+        {
+          "option": "실행 중인 모든 스레드 목록"
+        },
+        {
+          "option": "사용 가능한 총 메모리"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 스래싱의 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU가 유휴 상태가 됨"
+        },
+        {
+          "option": "메모리 사용량이 0이 됨"
+        },
+        {
+          "option": "시스템이 더 빨라진다"
+        },
+        {
+          "option": "시스템 처리량이 크게 감소합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "시간적 지역성은 다음을 의미합니다.",
+      "options": [
+        {
+          "option": "짧은 시간에 동일한 메모리 위치에 반복적으로 액세스",
+          "is_answer": true
+        },
+        {
+          "option": "임의의 메모리 위치에 액세스"
+        },
+        {
+          "option": "순차적인 순서로 메모리 위치에 액세스"
+        },
+        {
+          "option": "스택 메모리에만 액세스"
+        }
+      ]
+    },
+    {
+      "question": "공간적 지역성은 다음을 의미합니다.",
+      "options": [
+        {
+          "option": "다른 프로세스에서 메모리에 접근하기"
+        },
+        {
+          "option": "현재 위치 근처의 메모리 위치에 액세스",
+          "is_answer": true
+        },
+        {
+          "option": "같은 위치에 반복적으로 접근하는 경우"
+        },
+        {
+          "option": "힙에만 액세스"
+        }
+      ]
+    },
+    {
+      "question": "프로세스의 작업 세트가 메모리에 맞지 않으면 페이지 오류율은 어떻게 되나요?",
+      "options": [
+        {
+          "option": "0이 된다"
+        },
+        {
+          "option": "일정하게 유지됩니다"
+        },
+        {
+          "option": "감소한다"
+        },
+        {
+          "option": "크게 증가합니다",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PFF 알고리즘은 다음 용도로 사용됩니다.",
+      "options": [
+        {
+          "option": "스레드 예약"
+        },
+        {
+          "option": "디스크 파티션 관리"
+        },
+        {
+          "option": "CPU 속도 높이기"
+        },
+        {
+          "option": "프로세스에 할당된 프레임 수 조정",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 스래싱을 처리하기 위한 유효한 전략은 무엇입니까?",
+      "options": [
+        {
+          "option": "프로세스 수 늘리기"
+        },
+        {
+          "option": "페이지 크기 늘리기"
+        },
+        {
+          "option": "일부 프로세스를 일시 중단",
+          "is_answer": true
+        },
+        {
+          "option": "가상 메모리 비활성화"
+        }
+      ]
+    },
+    {
+      "question": "페이지 오류율이 PFF의 하한보다 낮으면 시스템은 어떻게 해야 합니까?",
+      "options": [
+        {
+          "option": "프로세스에 더 많은 프레임 추가"
+        },
+        {
+          "option": "프로세스에서 프레임 제거",
+          "is_answer": true
+        },
+        {
+          "option": "아무것도 하지 마세요"
+        },
+        {
+          "option": "프로세스 종료"
+        }
+      ]
+    },
+    {
+      "question": "참조 지역성이 존재하는 주된 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "운영 체제 스케줄링"
+        },
+        {
+          "option": "하드웨어 설계"
+        },
+        {
+          "option": "컴파일러 최적화"
+        },
+        {
+          "option": "프로그램 구조(루프, 서브루틴)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "파일을 소유한 사용자의 신원을 나타내는 파일 속성은 무엇입니까?",
+      "options": [
+        {
+          "option": "보호"
+        },
+        {
+          "option": "유형"
+        },
+        {
+          "option": "소유자",
+          "is_answer": true
+        },
+        {
+          "option": "크기"
+        }
+      ]
+    },
+    {
+      "question": "디렉토리에 새 파일을 추가하는 데 사용되는 작업은 무엇입니까?",
+      "options": [
+        {
+          "option": "삭제"
+        },
+        {
+          "option": "만들기",
+          "is_answer": true
+        },
+        {
+          "option": "쓰기"
+        },
+        {
+          "option": "읽기"
+        }
+      ]
+    },
+    {
+      "question": "어떤 순서로든 레코드를 읽을 수 있는 액세스 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "상대적인 접근"
+        },
+        {
+          "option": "색인화된 액세스"
+        },
+        {
+          "option": "순차적 접근"
+        },
+        {
+          "option": "직접 액세스",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "단일 레벨 디렉토리 구조에서 주요 제한 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "높은 메모리 사용량"
+        },
+        {
+          "option": "복잡한 구현"
+        },
+        {
+          "option": "그룹화 및 명명 충돌",
+          "is_answer": true
+        },
+        {
+          "option": "느린 액세스 속도"
+        }
+      ]
+    },
+    {
+      "question": "사용자가 자신만의 별도 디렉터리를 가질 수 있는 디렉터리 구조는 무엇입니까?",
+      "options": [
+        {
+          "option": "2레벨 디렉토리",
+          "is_answer": true
+        },
+        {
+          "option": "비순환 그래프 디렉토리"
+        },
+        {
+          "option": "트리 구조의 디렉토리"
+        },
+        {
+          "option": "단일 수준 디렉터리"
+        }
+      ]
+    },
+    {
+      "question": "트리 구조 디렉토리의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "파일 공유 없음"
+        },
+        {
+          "option": "고정 깊이"
+        },
+        {
+          "option": "간단한 구현"
+        },
+        {
+          "option": "효율적인 검색 및 그룹화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "여러 사용자가 파일을 공유할 수 있는 디렉터리 구조는 무엇입니까?",
+      "options": [
+        {
+          "option": "2레벨 디렉토리"
+        },
+        {
+          "option": "단일 수준 디렉터리"
+        },
+        {
+          "option": "비순환 그래프 디렉토리",
+          "is_answer": true
+        },
+        {
+          "option": "선형 디렉토리"
+        }
+      ]
+    },
+    {
+      "question": "파일이 마지막으로 수정된 시간을 저장하는 파일 속성은 무엇입니까?",
+      "options": [
+        {
+          "option": "크기"
+        },
+        {
+          "option": "소유자"
+        },
+        {
+          "option": "보호"
+        },
+        {
+          "option": "시간/날짜",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "비순환 그래프 디렉토리 구조의 주요 문제점은 무엇입니까?",
+      "options": [
+        {
+          "option": "매달린 포인터",
+          "is_answer": true
+        },
+        {
+          "option": "파일 공유 없음"
+        },
+        {
+          "option": "제한된 깊이"
+        },
+        {
+          "option": "고정된 파일 크기"
+        }
+      ]
+    },
+    {
+      "question": "파일 시스템에서 파일을 제거하는 데 사용되는 작업은 무엇입니까?",
+      "options": [
+        {
+          "option": "쓰기"
+        },
+        {
+          "option": "만들기"
+        },
+        {
+          "option": "삭제",
+          "is_answer": true
+        },
+        {
+          "option": "읽기"
+        }
+      ]
+    },
+    {
+      "question": "순차 접근에서는 데이터를 어떻게 읽나요?",
+      "options": [
+        {
+          "option": "색인 사용"
+        },
+        {
+          "option": "메모리 주소별"
+        },
+        {
+          "option": "무작위로"
+        },
+        {
+          "option": "하나의 기록을 잇따라",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "파일을 읽고, 쓰고, 실행할 수 있는 사람을 정의하는 속성은 무엇입니까?",
+      "options": [
+        {
+          "option": "보호",
+          "is_answer": true
+        },
+        {
+          "option": "소유자"
+        },
+        {
+          "option": "크기"
+        },
+        {
+          "option": "유형"
+        }
+      ]
+    },
+    {
+      "question": "트리 구조의 파일 시스템에서 루트 디렉터리는 무엇입니까?",
+      "options": [
+        {
+          "option": "숨겨진 디렉토리"
+        },
+        {
+          "option": "임시 디렉토리"
+        },
+        {
+          "option": "현재 디렉토리"
+        },
+        {
+          "option": "최상위 디렉토리",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "읽기/쓰기를 수행하기 전에 파일을 여는 데 사용되는 작업은 무엇입니까?",
+      "options": [
+        {
+          "option": "열기",
+          "is_answer": true
+        },
+        {
+          "option": "만들기"
+        },
+        {
+          "option": "삭제"
+        },
+        {
+          "option": "닫기"
+        }
+      ]
+    },
+    {
+      "question": "파일의 'Type' 속성은 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "파일의 위치"
+        },
+        {
+          "option": "파일 크기"
+        },
+        {
+          "option": "파일의 소유자"
+        },
+        {
+          "option": "파일의 형식",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "순환이 발생하기 쉬운 디렉터리 구조는 무엇입니까?",
+      "options": [
+        {
+          "option": "단일 레벨"
+        },
+        {
+          "option": "나무"
+        },
+        {
+          "option": "비순환 그래프",
+          "is_answer": true
+        },
+        {
+          "option": "2레벨"
+        }
+      ]
+    },
+    {
+      "question": "'닫기' 작업의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "파일을 잠그려면"
+        },
+        {
+          "option": "파일 이름을 바꾸려면"
+        },
+        {
+          "option": "파일 리소스를 해제하려면",
+          "is_answer": true
+        },
+        {
+          "option": "파일을 삭제하려면"
+        }
+      ]
+    },
+    {
+      "question": "대규모 데이터베이스에 가장 적합한 액세스 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "색인화된 액세스",
+          "is_answer": true
+        },
+        {
+          "option": "직접 액세스"
+        },
+        {
+          "option": "상대적인 접근"
+        },
+        {
+          "option": "순차적 접근"
+        }
+      ]
+    },
+    {
+      "question": "2레벨 디렉토리에서 첫 번째 레벨은 무엇입니까?",
+      "options": [
+        {
+          "option": "루트 디렉토리"
+        },
+        {
+          "option": "시스템 디렉토리"
+        },
+        {
+          "option": "마스터 파일 디렉터리",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 파일 디렉터리"
+        }
+      ]
+    },
+    {
+      "question": "파일의 총 바이트 수를 나타내는 파일 속성은 무엇입니까?",
+      "options": [
+        {
+          "option": "보호"
+        },
+        {
+          "option": "크기",
+          "is_answer": true
+        },
+        {
+          "option": "유형"
+        },
+        {
+          "option": "소유자"
+        }
+      ]
+    },
+    {
+      "question": "'엘리베이터' 알고리즘으로 알려진 디스크 스케줄링 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "씨룩"
+        },
+        {
+          "option": "스캔",
+          "is_answer": true
+        },
+        {
+          "option": "SSTF"
+        },
+        {
+          "option": "FCFS"
+        }
+      ]
+    },
+    {
+      "question": "기아 문제가 발생하는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "스캔"
+        },
+        {
+          "option": "FCFS"
+        },
+        {
+          "option": "C-스캔"
+        },
+        {
+          "option": "SSTF",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "C-SCAN에서 디스크 헤드는 한 방향으로만 이동한 후 다음을 수행합니다.",
+      "options": [
+        {
+          "option": "처음으로 다시 이동합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "즉시 방향을 바꿉니다"
+        },
+        {
+          "option": "마지막 요청에서 중지"
+        },
+        {
+          "option": "새로운 요청을 기다립니다"
+        }
+      ]
+    },
+    {
+      "question": "SCAN보다 더 균일한 대기 시간을 제공하는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "C-스캔",
+          "is_answer": true
+        },
+        {
+          "option": "FCFS"
+        },
+        {
+          "option": "봐"
+        },
+        {
+          "option": "SSTF"
+        }
+      ]
+    },
+    {
+      "question": "디스크 스케줄링 알고리즘의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "RAM 사용량 최소화"
+        },
+        {
+          "option": "탐색 시간 최소화",
+          "is_answer": true
+        },
+        {
+          "option": "디스크 용량 최대화"
+        },
+        {
+          "option": "CPU 활용도 극대화"
+        }
+      ]
+    },
+    {
+      "question": "보류 중인 요청이 없는 경우 디스크 헤드를 디스크 끝으로 이동하지 않는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "봐",
+          "is_answer": true
+        },
+        {
+          "option": "C-스캔"
+        },
+        {
+          "option": "스캔"
+        },
+        {
+          "option": "FCFS"
+        }
+      ]
+    },
+    {
+      "question": "FCFS 스케줄링은 다음과 같습니다.",
+      "options": [
+        {
+          "option": "복잡하고 효율적"
+        },
+        {
+          "option": "단순하고 공정하다",
+          "is_answer": true
+        },
+        {
+          "option": "기아에 걸리기 쉽다"
+        },
+        {
+          "option": "대규모 대기열에 가장 빠름"
+        }
+      ]
+    },
+    {
+      "question": "디스크 헤드가 원하는 실린더에 도달하는 데 걸리는 시간을 다음과 같이 부릅니다.",
+      "options": [
+        {
+          "option": "회전 대기 시간"
+        },
+        {
+          "option": "탐색 시간",
+          "is_answer": true
+        },
+        {
+          "option": "액세스 시간"
+        },
+        {
+          "option": "환승시간"
+        }
+      ]
+    },
+    {
+      "question": "SSTF 알고리즘은 다음을 사용하여 요청을 선택합니다.",
+      "options": [
+        {
+          "option": "최소 탐색 시간",
+          "is_answer": true
+        },
+        {
+          "option": "마지막 도착 시간"
+        },
+        {
+          "option": "최대 탐색 시간"
+        },
+        {
+          "option": "첫 도착 시간"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 LOOK 알고리즘의 순환 버전은 무엇입니까?",
+      "options": [
+        {
+          "option": "C-스캔"
+        },
+        {
+          "option": "스캔"
+        },
+        {
+          "option": "SSTF"
+        },
+        {
+          "option": "씨룩",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "디스크 구조에서 데이터 저장의 가장 작은 단위는 다음과 같습니다.",
+      "options": [
+        {
+          "option": "트랙"
+        },
+        {
+          "option": "클러스터"
+        },
+        {
+          "option": "부문",
+          "is_answer": true
+        },
+        {
+          "option": "실린더"
+        }
+      ]
+    },
+    {
+      "question": "탐색 시간을 최소화하는 데 가장 적합한 것으로 간주되는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "스캔"
+        },
+        {
+          "option": "SSTF",
+          "is_answer": true
+        },
+        {
+          "option": "FCFS"
+        },
+        {
+          "option": "C-스캔"
+        }
+      ]
+    },
+    {
+      "question": "SSTF의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "높은 탐색 시간"
+        },
+        {
+          "option": "기아",
+          "is_answer": true
+        },
+        {
+          "option": "복잡성"
+        },
+        {
+          "option": "비효율성"
+        }
+      ]
+    },
+    {
+      "question": "모든 플래터에서 동일한 방사형 위치에 있는 트랙 모음을 다음과 같이 부릅니다.",
+      "options": [
+        {
+          "option": "실린더",
+          "is_answer": true
+        },
+        {
+          "option": "부문"
+        },
+        {
+          "option": "블록"
+        },
+        {
+          "option": "클러스터"
+        }
+      ]
+    },
+    {
+      "question": "디스크를 순환 목록으로 처리하는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "FCFS"
+        },
+        {
+          "option": "봐"
+        },
+        {
+          "option": "C-스캔",
+          "is_answer": true
+        },
+        {
+          "option": "스캔"
+        }
+      ]
+    },
+    {
+      "question": "SCAN에서는 디스크 헤드가 디스크 끝쪽으로 이동한 후 다음을 수행합니다.",
+      "options": [
+        {
+          "option": "정류장"
+        },
+        {
+          "option": "재설정"
+        },
+        {
+          "option": "시작으로 이동"
+        },
+        {
+          "option": "방향을 반대로 바꿈",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "모든 요청에 가장 공정한 스케줄링 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "C-스캔"
+        },
+        {
+          "option": "스캔"
+        },
+        {
+          "option": "FCFS",
+          "is_answer": true
+        },
+        {
+          "option": "SSTF"
+        }
+      ]
+    },
+    {
+      "question": "'LOOK' 알고리즘은 'SCAN'과 어떻게 다릅니까?",
+      "options": [
+        {
+          "option": "대기열을 사용합니다"
+        },
+        {
+          "option": "끝까지 가지 않는다",
+          "is_answer": true
+        },
+        {
+          "option": "끝까지 간다"
+        },
+        {
+          "option": "더 빠르다"
+        }
+      ]
+    },
+    {
+      "question": "섹터가 헤드 아래에 있도록 디스크가 회전하는 데 걸리는 시간은 다음과 같습니다.",
+      "options": [
+        {
+          "option": "회전 대기 시간",
+          "is_answer": true
+        },
+        {
+          "option": "액세스 시간"
+        },
+        {
+          "option": "탐색 시간"
+        },
+        {
+          "option": "환승시간"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 디스크 스케줄링 알고리즘이 아닌 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "FIFO",
+          "is_answer": true
+        },
+        {
+          "option": "SSTF"
+        },
+        {
+          "option": "FCFS"
+        },
+        {
+          "option": "C-스캔"
+        }
+      ]
+    },
+    {
+      "question": "외부 단편화가 발생하는 파일 할당 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "Inode 기반 할당"
+        },
+        {
+          "option": "연계배분"
+        },
+        {
+          "option": "인덱스 할당"
+        },
+        {
+          "option": "연속 할당",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "연결 할당에서는 다음 블록을 가리키기 위해 각 디스크 블록에 무엇이 저장됩니까?",
+      "options": [
+        {
+          "option": "인덱스 테이블"
+        },
+        {
+          "option": "비트맵 상태"
+        },
+        {
+          "option": "전체 파일 데이터"
+        },
+        {
+          "option": "다음 블록에 대한 포인터",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "순차 액세스와 직접 액세스를 모두 효율적으로 지원하는 할당 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "인덱스 할당",
+          "is_answer": true
+        },
+        {
+          "option": "연계배분"
+        },
+        {
+          "option": "연속 할당"
+        },
+        {
+          "option": "비트맵 할당"
+        }
+      ]
+    },
+    {
+      "question": "연속 할당의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "인덱스 블록에 대한 높은 오버헤드"
+        },
+        {
+          "option": "외부 단편화",
+          "is_answer": true
+        },
+        {
+          "option": "포인터가 필요함"
+        },
+        {
+          "option": "느린 순차 액세스"
+        }
+      ]
+    },
+    {
+      "question": "inode 기반 시스템에서 파일 속성은 어디에 저장됩니까?",
+      "options": [
+        {
+          "option": "아이노드에서",
+          "is_answer": true
+        },
+        {
+          "option": "디렉토리 항목에서"
+        },
+        {
+          "option": "비트맵에서"
+        },
+        {
+          "option": "데이터 블록에서"
+        }
+      ]
+    },
+    {
+      "question": "각 블록에 대해 이진수를 사용하는 여유 공간 관리 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "연결리스트"
+        },
+        {
+          "option": "그룹화"
+        },
+        {
+          "option": "비트맵",
+          "is_answer": true
+        },
+        {
+          "option": "계산"
+        }
+      ]
+    },
+    {
+      "question": "여유 공간 관리를 위해 연결 목록을 사용할 때의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "전체 목록을 순회하는 것은 비효율적입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "높은 메모리 사용량"
+        },
+        {
+          "option": "외부 단편화"
+        },
+        {
+          "option": "제한된 파일 크기"
+        }
+      ]
+    },
+    {
+      "question": "인덱스 할당에서 파일의 모든 데이터 블록에 대한 포인터를 보유하는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "아이노드"
+        },
+        {
+          "option": "디렉토리"
+        },
+        {
+          "option": "인덱스 블록",
+          "is_answer": true
+        },
+        {
+          "option": "비트맵"
+        }
+      ]
+    },
+    {
+      "question": "고정 크기의 읽기 전용 파일에 가장 적합한 할당 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "연속 할당",
+          "is_answer": true
+        },
+        {
+          "option": "연계배분"
+        },
+        {
+          "option": "인덱스 할당"
+        },
+        {
+          "option": "동적 할당"
+        }
+      ]
+    },
+    {
+      "question": "파일이 커짐에 따라 링크 할당의 파일 액세스 시간은 어떻게 되나요?",
+      "options": [
+        {
+          "option": "0이 된다"
+        },
+        {
+          "option": "일정하게 유지됩니다"
+        },
+        {
+          "option": "감소한다"
+        },
+        {
+          "option": "증가한다",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 인덱스 할당의 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "직접 접근 불가"
+        },
+        {
+          "option": "느린 순차 액세스"
+        },
+        {
+          "option": "인덱스 블록의 낭비된 공간",
+          "is_answer": true
+        },
+        {
+          "option": "외부 단편화"
+        }
+      ]
+    },
+    {
+      "question": "비트맵에서 '0'은 일반적으로 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "할당된 블록"
+        },
+        {
+          "option": "손상된 블록"
+        },
+        {
+          "option": "무료 블록",
+          "is_answer": true
+        },
+        {
+          "option": "예약된 블록"
+        }
+      ]
+    },
+    {
+      "question": "연속된 디스크 섹터에 파일을 저장해야 하는 할당 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "아이노드 할당"
+        },
+        {
+          "option": "인덱스 할당"
+        },
+        {
+          "option": "연속 할당",
+          "is_answer": true
+        },
+        {
+          "option": "연계배분"
+        }
+      ]
+    },
+    {
+      "question": "연결 할당의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "빠른 직접 액세스"
+        },
+        {
+          "option": "고정된 파일 크기"
+        },
+        {
+          "option": "외부 단편화 없음",
+          "is_answer": true
+        },
+        {
+          "option": "낮은 오버헤드"
+        }
+      ]
+    },
+    {
+      "question": "목록에서 여유 블록을 추적하여 여유 공간을 관리하는 데 사용되는 구조는 무엇입니까?",
+      "options": [
+        {
+          "option": "비트맵"
+        },
+        {
+          "option": "연결리스트",
+          "is_answer": true
+        },
+        {
+          "option": "아이노드 테이블"
+        },
+        {
+          "option": "인덱스 테이블"
+        }
+      ]
+    },
+    {
+      "question": "Unix 계열 시스템에서 inode는 주로 어떤 용도로 사용됩니까?",
+      "options": [
+        {
+          "option": "파일 데이터 저장"
+        },
+        {
+          "option": "디렉토리 이름 저장"
+        },
+        {
+          "option": "파일 메타데이터 저장",
+          "is_answer": true
+        },
+        {
+          "option": "여유 공간 목록 저장 중"
+        }
+      ]
+    },
+    {
+      "question": "파일 증가에 가장 유연한 할당 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "고정 할당"
+        },
+        {
+          "option": "연계배분",
+          "is_answer": true
+        },
+        {
+          "option": "정적 할당"
+        },
+        {
+          "option": "연속 할당"
+        }
+      ]
+    },
+    {
+      "question": "자유 공간 관리를 위해 비트맵을 사용할 때의 주요 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "복잡한 구현"
+        },
+        {
+          "option": "느린 액세스"
+        },
+        {
+          "option": "대용량 디스크를 위한 대형 크기",
+          "is_answer": true
+        },
+        {
+          "option": "외부 단편화"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 인덱스 할당을 최적화하는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "비트맵"
+        },
+        {
+          "option": "다단계 색인",
+          "is_answer": true
+        },
+        {
+          "option": "연속 블록"
+        },
+        {
+          "option": "연결리스트"
+        }
+      ]
+    },
+    {
+      "question": "파일 할당 테이블(FAT)의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "파일 블록을 추적하려면",
+          "is_answer": true
+        },
+        {
+          "option": "파일 내용을 저장하려면"
+        },
+        {
+          "option": "사용자 권한을 관리하려면"
+        },
+        {
+          "option": "파일 이름을 저장하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 교착 상태가 발생하는 데 필요한 조건이 아닌 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "상호 배제"
+        },
+        {
+          "option": "잡고 기다려라"
+        },
+        {
+          "option": "선점",
+          "is_answer": true
+        },
+        {
+          "option": "순환 대기"
+        }
+      ]
+    },
+    {
+      "question": "가상 메모리의 맥락에서 '스래싱(Thrashing)'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "유휴 스레드를 교체하는 프로세스"
+        },
+        {
+          "option": "과도한 페이징 활동으로 인해 CPU 사용률이 낮아짐",
+          "is_answer": true
+        },
+        {
+          "option": "RAM의 하드웨어 오류"
+        },
+        {
+          "option": "커널의 보안 침해"
+        }
+      ]
+    }
+  ]
+}

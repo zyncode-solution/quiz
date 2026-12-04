@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "1958년에 퍼셉트론을 발명한 사람은 누구입니까?",
+      "options": [
+        {
+          "option": "얀 르쿤"
+        },
+        {
+          "option": "제프리 힌튼"
+        },
+        {
+          "option": "앨런 튜링"
+        },
+        {
+          "option": "프랭크 로젠블라트",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "신경망에서 활성화 함수의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "레이어 수를 줄이려면"
+        },
+        {
+          "option": "중량 값을 높이려면"
+        },
+        {
+          "option": "비선형성을 도입하려면",
+          "is_answer": true
+        },
+        {
+          "option": "입력 데이터를 정규화하려면"
+        }
+      ]
+    },
+    {
+      "question": "기울기를 계산하여 다층 퍼셉트론을 훈련하는 데 사용되는 수학적 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "K-평균 클러스터링"
+        },
+        {
+          "option": "선형 회귀"
+        },
+        {
+          "option": "주성분 분석"
+        },
+        {
+          "option": "역전파",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "시그모이드 활성화 함수의 출력 범위는 무엇입니까?",
+      "options": [
+        {
+          "option": "(-1, 1)"
+        },
+        {
+          "option": "(0, 무한대)"
+        },
+        {
+          "option": "(0, 1)",
+          "is_answer": true
+        },
+        {
+          "option": "(-무한대, 무한대)"
+        }
+      ]
+    },
+    {
+      "question": "신경망에서 '가중치'는 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "입력에 추가된 편향"
+        },
+        {
+          "option": "모델의 학습률"
+        },
+        {
+          "option": "숨겨진 레이어의 수"
+        },
+        {
+          "option": "뉴런 사이의 연결 강도",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "f(x) = max(0, x)로 정의되는 활성화 함수는 무엇입니까?",
+      "options": [
+        {
+          "option": "시그모이드"
+        },
+        {
+          "option": "소프트맥스"
+        },
+        {
+          "option": "탄"
+        },
+        {
+          "option": "ReLU",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "뉴런에서 '편향' 용어의 주요 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "가중치를 정규화하려면"
+        },
+        {
+          "option": "입력을 곱하려면"
+        },
+        {
+          "option": "활성화 기능을 전환하려면",
+          "is_answer": true
+        },
+        {
+          "option": "과적합을 방지하려면"
+        }
+      ]
+    },
+    {
+      "question": "다중 클래스 분류를 위해 출력 계층에서 일반적으로 사용되는 활성화 함수는 무엇입니까?",
+      "options": [
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "선형"
+        },
+        {
+          "option": "소프트맥스",
+          "is_answer": true
+        },
+        {
+          "option": "시그모이드"
+        }
+      ]
+    },
+    {
+      "question": "심층 신경망의 '그라디언트 소실' 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "역전파 중에 기울기가 너무 작아집니다.",
+          "is_answer": true
+        },
+        {
+          "option": "가중치가 0이 됨"
+        },
+        {
+          "option": "그라데이션이 너무 커짐"
+        },
+        {
+          "option": "네트워크가 완전히 학습을 중지합니다."
+        }
+      ]
+    },
+    {
+      "question": "다층 퍼셉트론(MLP)은 무엇으로 구성됩니까?",
+      "options": [
+        {
+          "option": "숨겨진 레이어만"
+        },
+        {
+          "option": "단일 뉴런"
+        },
+        {
+          "option": "입력 레이어, 하나 이상의 숨겨진 레이어 및 출력 레이어",
+          "is_answer": true
+        },
+        {
+          "option": "입력 및 출력 레이어만"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 심층 신경망을 훈련할 때 흔히 발생하는 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "뉴런이 너무 많음"
+        },
+        {
+          "option": "입력 과소적합"
+        },
+        {
+          "option": "높은 학습률"
+        },
+        {
+          "option": "과적합",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'학습률' 하이퍼파라미터의 목적은 무엇인가요?",
+      "options": [
+        {
+          "option": "활성화 기능을 선택하려면"
+        },
+        {
+          "option": "가중치를 초기화하려면"
+        },
+        {
+          "option": "레이어 수를 결정하려면"
+        },
+        {
+          "option": "가중치 업데이트 중 단계 크기를 제어하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "신경망에서 입력 계층의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "가중치를 저장하려면"
+        },
+        {
+          "option": "복잡한 기능을 처리하려면"
+        },
+        {
+          "option": "원시 데이터를 받으려면",
+          "is_answer": true
+        },
+        {
+          "option": "최종 출력을 계산하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 비선형 활성화 함수는 무엇입니까?",
+      "options": [
+        {
+          "option": "선형"
+        },
+        {
+          "option": "단계"
+        },
+        {
+          "option": "아이덴티티"
+        },
+        {
+          "option": "ReLU",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'순방향 전파' 단계에서는 어떤 일이 발생하나요?",
+      "options": [
+        {
+          "option": "입력 데이터는 네트워크를 통과하여 출력을 생성합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "오류가 계산됩니다."
+        },
+        {
+          "option": "그라데이션이 계산됩니다."
+        },
+        {
+          "option": "가중치가 업데이트되었습니다."
+        }
+      ]
+    },
+    {
+      "question": "Sigmoid에 비해 ReLU를 사용하는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 정확합니다"
+        },
+        {
+          "option": "Vanishing Gradient 문제를 완화하는 데 도움이 됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "계산하기가 더 쉽습니다."
+        },
+        {
+          "option": "항상 긍정적이에요"
+        }
+      ]
+    },
+    {
+      "question": "신경망에서 '숨겨진 레이어'란 무엇입니까?",
+      "options": [
+        {
+          "option": "입력을 받는 레이어"
+        },
+        {
+          "option": "학습 데이터를 저장하는 레이어"
+        },
+        {
+          "option": "최종 출력을 제공하는 레이어"
+        },
+        {
+          "option": "입력 레이어와 출력 레이어 사이의 레이어",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "오류를 최소화하기 위해 가중치를 조정하는 과정을 설명하는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "정규화"
+        },
+        {
+          "option": "정규화"
+        },
+        {
+          "option": "최적화",
+          "is_answer": true
+        },
+        {
+          "option": "초기화"
+        }
+      ]
+    },
+    {
+      "question": "손실 함수의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "입력 데이터를 정규화하려면"
+        },
+        {
+          "option": "신경망을 초기화하려면"
+        },
+        {
+          "option": "훈련 속도를 높이려면"
+        },
+        {
+          "option": "예측이 실제 값과 얼마나 떨어져 있는지 측정하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'소프트맥스' 기능은 어떤 역할을 하나요?",
+      "options": [
+        {
+          "option": "원시 점수를 확률로 변환합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "입력을 평균 0으로 정규화합니다."
+        },
+        {
+          "option": "출력에 편향을 추가합니다."
+        },
+        {
+          "option": "그라데이션을 계산합니다."
+        }
+      ]
+    },
+    {
+      "question": "1950년 논문 '컴퓨팅 기계와 지능'에서 앨런 튜링은 '기계가 생각할 수 있는가'라는 질문을 대체하기 위해 무엇을 제안했습니까?",
+      "options": [
+        {
+          "option": "이미테이션 게임",
+          "is_answer": true
+        },
+        {
+          "option": "논리 이론가"
+        },
+        {
+          "option": "유니버설 컴퓨터"
+        },
+        {
+          "option": "튜링 머신"
+        }
+      ]
+    },
+    {
+      "question": "1956년 다트머스 여름 연구 프로젝트에서 '인공 지능'이라는 용어를 만든 사람은 누구입니까?",
+      "options": [
+        {
+          "option": "존 매카시",
+          "is_answer": true
+        },
+        {
+          "option": "클로드 섀넌"
+        },
+        {
+          "option": "마빈 민스키"
+        },
+        {
+          "option": "앨런 튜링"
+        }
+      ]
+    },
+    {
+      "question": "튜링 테스트의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "컴퓨터의 처리 속도를 측정하려면"
+        },
+        {
+          "option": "컴퓨터의 하드웨어 신뢰성을 확인하려면"
+        },
+        {
+          "option": "머신의 메모리 용량을 테스트하려면"
+        },
+        {
+          "option": "기계가 인간과 동등한 지능적 행동을 보일 수 있는지 확인",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다트머스 인공지능 여름 연구 프로젝트는 몇 년도에 열렸나요?",
+      "options": [
+        {
+          "option": "1945년"
+        },
+        {
+          "option": "1960년"
+        },
+        {
+          "option": "1956년",
+          "is_answer": true
+        },
+        {
+          "option": "1950년"
+        }
+      ]
+    },
+    {
+      "question": "Alan Turing의 1950년 논문은 어느 저널에 게재되었습니까?",
+      "options": [
+        {
+          "option": "과학"
+        },
+        {
+          "option": "마음",
+          "is_answer": true
+        },
+        {
+          "option": "자연"
+        },
+        {
+          "option": "IEEE 거래"
+        }
+      ]
+    },
+    {
+      "question": "다음 연구자 중 다트머스 워크숍의 주요 주최자가 아닌 사람은 누구입니까?",
+      "options": [
+        {
+          "option": "존 매카시"
+        },
+        {
+          "option": "너다니엘 로체스터"
+        },
+        {
+          "option": "앨런 튜링",
+          "is_answer": true
+        },
+        {
+          "option": "마빈 민스키"
+        }
+      ]
+    },
+    {
+      "question": "튜링 테스트에는 표준 형식의 참가자가 몇 명이나 포함됩니까?",
+      "options": [
+        {
+          "option": "하나(기계를 테스트하는 인간)"
+        },
+        {
+          "option": "4명(사람 2명, 기계 2명)"
+        },
+        {
+          "option": "2개(인간과 기계)"
+        },
+        {
+          "option": "3개(인간 심문관, 인간, 기계)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다트머스 여름 연구 프로젝트의 주요 목적은 무엇이었나요?",
+      "options": [
+        {
+          "option": "최초의 슈퍼컴퓨터를 만들려면"
+        },
+        {
+          "option": "최초의 프로그래밍 언어를 개발하려면"
+        },
+        {
+          "option": "AI를 정식 학문분야로 정착시키려면",
+          "is_answer": true
+        },
+        {
+          "option": "인터넷을 만들려면"
+        }
+      ]
+    },
+    {
+      "question": "튜링 테스트에서 질문자는 무엇에 의해 다른 참가자와 분리됩니까?",
+      "options": [
+        {
+          "option": "컴퓨터 네트워크"
+        },
+        {
+          "option": "장거리"
+        },
+        {
+          "option": "벽이나 스크린",
+          "is_answer": true
+        },
+        {
+          "option": "유리창"
+        }
+      ]
+    },
+    {
+      "question": "인간의 대화를 모방하는 기계의 능력을 설명하기 위해 앨런 튜링이 도입한 개념은 무엇입니까?",
+      "options": [
+        {
+          "option": "이미테이션 게임",
+          "is_answer": true
+        },
+        {
+          "option": "기계 학습"
+        },
+        {
+          "option": "신경망"
+        },
+        {
+          "option": "기호논리"
+        }
+      ]
+    },
+    {
+      "question": "1956년 다트머스 여름 연구 프로젝트의 주최자는 누구였습니까?",
+      "options": [
+        {
+          "option": "스탠포드 대학"
+        },
+        {
+          "option": "다트머스 칼리지",
+          "is_answer": true
+        },
+        {
+          "option": "하버드 대학교"
+        },
+        {
+          "option": "MIT"
+        }
+      ]
+    },
+    {
+      "question": "다트머스 워크숍의 주요 초점은 무엇이었나요?",
+      "options": [
+        {
+          "option": "인공지능",
+          "is_answer": true
+        },
+        {
+          "option": "컴퓨터 그래픽"
+        },
+        {
+          "option": "데이터베이스 관리"
+        },
+        {
+          "option": "양자 컴퓨팅"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Turing Test의 주요 가정은 무엇입니까?",
+      "options": [
+        {
+          "option": "기계가 인간을 속일 수 있다면 그것은 지능적인 것이다",
+          "is_answer": true
+        },
+        {
+          "option": "기계가 지능을 가지려면 감정이 있어야 합니다."
+        },
+        {
+          "option": "기계는 생물학적 부품으로 만들어져야 한다"
+        },
+        {
+          "option": "기계는 인간보다 빨라야 한다"
+        }
+      ]
+    },
+    {
+      "question": "'이론 컴퓨터 과학과 인공지능의 아버지'로 불리는 수학자 중 누구일까요?",
+      "options": [
+        {
+          "option": "존 폰 노이만"
+        },
+        {
+          "option": "에이다 러브레이스"
+        },
+        {
+          "option": "앨런 튜링",
+          "is_answer": true
+        },
+        {
+          "option": "찰스 배비지"
+        }
+      ]
+    },
+    {
+      "question": "다트머스 제안은 학습의 모든 측면이나 지능의 다른 모든 특징이 원칙적으로 매우 정확하게 설명될 수 있으므로 이를 시뮬레이션하기 위한 기계를 만들 수 있다고 명시했습니다. 누가 썼나요?",
+      "options": [
+        {
+          "option": "앨런 튜링"
+        },
+        {
+          "option": "클로드 섀넌"
+        },
+        {
+          "option": "존 매카시와 동료들",
+          "is_answer": true
+        },
+        {
+          "option": "마빈 민스키"
+        }
+      ]
+    },
+    {
+      "question": "다트머스 여름 연구 프로젝트의 기간은 얼마나 됩니까?",
+      "options": [
+        {
+          "option": "일주일"
+        },
+        {
+          "option": "1년"
+        },
+        {
+          "option": "6개월"
+        },
+        {
+          "option": "2개월",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "튜링 테스트의 맥락에서 '질문자'란 무엇입니까?",
+      "options": [
+        {
+          "option": "테스트중인 기계"
+        },
+        {
+          "option": "참가자들에게 질문을 하는 사람",
+          "is_answer": true
+        },
+        {
+          "option": "테스트를 실행하는 컴퓨터 프로그램"
+        },
+        {
+          "option": "테스트를 설계한 사람"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 1956년 다트머스 워크샵에서 논의된 주요 주제는 무엇입니까?",
+      "options": [
+        {
+          "option": "신경망 및 언어 처리",
+          "is_answer": true
+        },
+        {
+          "option": "블록체인 기술"
+        },
+        {
+          "option": "클라우드 컴퓨팅"
+        },
+        {
+          "option": "모바일 앱 개발"
+        }
+      ]
+    },
+    {
+      "question": "앨런 튜링(Alan Turing)의 연구는 어떤 현대 분야의 토대를 마련했습니까?",
+      "options": [
+        {
+          "option": "사이버 보안"
+        },
+        {
+          "option": "인공지능",
+          "is_answer": true
+        },
+        {
+          "option": "소셜 미디어 마케팅"
+        },
+        {
+          "option": "웹 디자인"
+        }
+      ]
+    },
+    {
+      "question": "지능의 척도로서 튜링 테스트의 주요 한계는 무엇입니까?",
+      "options": [
+        {
+          "option": "로봇에만 적용 가능"
+        },
+        {
+          "option": "합격하기가 너무 쉽네요"
+        },
+        {
+          "option": "너무 많은 하드웨어가 필요함"
+        },
+        {
+          "option": "진정한 이해보다는 속이는 능력을 측정합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "입력을 출력에 매핑하기 위해 레이블이 지정된 훈련 데이터를 사용하는 기계 학습 패러다임은 무엇입니까?",
+      "options": [
+        {
+          "option": "준지도 학습"
+        },
+        {
+          "option": "비지도 학습"
+        },
+        {
+          "option": "지도 학습",
+          "is_answer": true
+        },
+        {
+          "option": "강화 학습"
+        }
+      ]
+    },
+    {
+      "question": "비지도 학습에서 클러스터링의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "누적 보상 극대화"
+        },
+        {
+          "option": "연속 값 예측"
+        },
+        {
+          "option": "유사한 데이터 포인트 그룹화",
+          "is_answer": true
+        },
+        {
+          "option": "차원 축소"
+        }
+      ]
+    },
+    {
+      "question": "강화 학습에서 에이전트는 올바른 작업을 수행하여 무엇을 받나요?",
+      "options": [
+        {
+          "option": "클러스터 ID"
+        },
+        {
+          "option": "라벨"
+        },
+        {
+          "option": "그라데이션"
+        },
+        {
+          "option": "보상",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "비지도 학습의 차원 축소에 일반적으로 사용되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "의사결정 트리"
+        },
+        {
+          "option": "주성분 분석(PCA)",
+          "is_answer": true
+        },
+        {
+          "option": "Q-러닝"
+        },
+        {
+          "option": "선형 회귀"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 지도 학습 작업의 전형적인 예는 무엇입니까?",
+      "options": [
+        {
+          "option": "고객 세분화"
+        },
+        {
+          "option": "이메일 스팸 분류",
+          "is_answer": true
+        },
+        {
+          "option": "데이터 압축"
+        },
+        {
+          "option": "로봇 경로 탐색"
+        }
+      ]
+    },
+    {
+      "question": "회귀와 분류의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "회귀는 비지도, 분류는 감독"
+        },
+        {
+          "option": "회귀는 연속 값을 예측하고 분류는 범주를 예측합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "차이가 없습니다"
+        },
+        {
+          "option": "회귀에서는 레이블을 사용하고 분류에서는 레이블을 사용하지 않습니다."
+        }
+      ]
+    },
+    {
+      "question": "강화학습에서 '환경'이란 무엇인가요?",
+      "options": [
+        {
+          "option": "보상 기능"
+        },
+        {
+          "option": "훈련에 사용되는 알고리즘"
+        },
+        {
+          "option": "모델에 제공되는 데이터 세트"
+        },
+        {
+          "option": "에이전트가 상호작용하는 세계",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "미리 정의된 출력이 없는 시나리오에 가장 적합한 패러다임은 무엇입니까?",
+      "options": [
+        {
+          "option": "지도 학습"
+        },
+        {
+          "option": "강화 학습"
+        },
+        {
+          "option": "비지도 학습",
+          "is_answer": true
+        },
+        {
+          "option": "딥러닝"
+        }
+      ]
+    },
+    {
+      "question": "회귀 모델의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "보상 극대화"
+        },
+        {
+          "option": "수치 예측",
+          "is_answer": true
+        },
+        {
+          "option": "그룹에 데이터 할당"
+        },
+        {
+          "option": "숨겨진 패턴 찾기"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 강화 학습의 핵심 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "라벨이 지정된 데이터"
+        },
+        {
+          "option": "주요 구성 요소"
+        },
+        {
+          "option": "클러스터"
+        },
+        {
+          "option": "대리인",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "비지도 학습 알고리즘은 데이터에서 무엇을 찾나요?",
+      "options": [
+        {
+          "option": "대상 변수"
+        },
+        {
+          "option": "올바른 라벨"
+        },
+        {
+          "option": "보상 신호"
+        },
+        {
+          "option": "기본 구조 또는 패턴",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "지도 학습에서 '목표'는 무엇입니까?",
+      "options": [
+        {
+          "option": "알고리즘의 내부 가중치"
+        },
+        {
+          "option": "클러스터 중심"
+        },
+        {
+          "option": "데이터의 노이즈"
+        },
+        {
+          "option": "주어진 입력에 대해 원하는 출력",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "게임 플레이 AI에서는 어떤 학습 패러다임이 자주 사용되나요?",
+      "options": [
+        {
+          "option": "강화 학습",
+          "is_answer": true
+        },
+        {
+          "option": "PCA"
+        },
+        {
+          "option": "선형 회귀"
+        },
+        {
+          "option": "클러스터링"
+        }
+      ]
+    },
+    {
+      "question": "강화 학습에서 보상 기능의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "에이전트를 목표로 안내하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "데이터 차원을 줄이려면"
+        },
+        {
+          "option": "훈련 세트에 레이블을 지정하려면"
+        },
+        {
+          "option": "데이터 포인트를 분류하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 일반적인 비지도 학습 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "랜덤 포레스트"
+        },
+        {
+          "option": "K-평균",
+          "is_answer": true
+        },
+        {
+          "option": "서포트 벡터 머신"
+        },
+        {
+          "option": "로지스틱 회귀"
+        }
+      ]
+    },
+    {
+      "question": "지도 학습에는 다음 중 어떤 것이 필요합니까?",
+      "options": [
+        {
+          "option": "라벨이 지정된 데이터",
+          "is_answer": true
+        },
+        {
+          "option": "구조화되지 않은 데이터"
+        },
+        {
+          "option": "피드백 없음"
+        },
+        {
+          "option": "시행착오"
+        }
+      ]
+    },
+    {
+      "question": "PCA의 주요 초점은 무엇입니까?",
+      "options": [
+        {
+          "option": "분산을 유지하면서 변수 수 줄이기",
+          "is_answer": true
+        },
+        {
+          "option": "미래 동향 예측"
+        },
+        {
+          "option": "데이터에 라벨 할당"
+        },
+        {
+          "option": "상담원 보상 극대화"
+        }
+      ]
+    },
+    {
+      "question": "강화학습에서 '행동'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터에 할당된 라벨"
+        },
+        {
+          "option": "클러스터 센터"
+        },
+        {
+          "option": "회귀계수"
+        },
+        {
+          "option": "에이전트가 수행한 이동",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "과거 데이터를 기반으로 주택 가격을 예측하는 데 가장 적합한 패러다임은 무엇입니까?",
+      "options": [
+        {
+          "option": "강화 학습"
+        },
+        {
+          "option": "차원 축소"
+        },
+        {
+          "option": "비지도 학습(클러스터링)"
+        },
+        {
+          "option": "지도 학습(회귀)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "지도 학습과 강화 학습의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "차이가 없습니다"
+        },
+        {
+          "option": "감독은 직접 라벨을 사용하고 강화는 지연된 보상을 사용합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "감독에는 데이터가 필요하지 않으며 강화에는 데이터가 필요합니다."
+        },
+        {
+          "option": "감독은 클러스터링을 위한 것이고 강화는 분류를 위한 것입니다."
+        }
+      ]
+    },
+    {
+      "question": "단일 전문 작업을 수행하도록 설계된 AI 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "인공일반지능"
+        },
+        {
+          "option": "인공 초지능"
+        },
+        {
+          "option": "양자 AI"
+        },
+        {
+          "option": "인공 협소 지능",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "일반 인공지능(AGI)의 주요 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 기반 로직만"
+        },
+        {
+          "option": "인간의 능력을 뛰어넘는 지능"
+        },
+        {
+          "option": "인간 수준의 인지적 적응성",
+          "is_answer": true
+        },
+        {
+          "option": "하나의 작업만 수행하는 능력"
+        }
+      ]
+    },
+    {
+      "question": "모든 분야에서 인간의 능력을 훨씬 능가하는 지능을 말하는 AI 패러다임은 무엇입니까?",
+      "options": [
+        {
+          "option": "인공 협소 지능"
+        },
+        {
+          "option": "반응형 AI"
+        },
+        {
+          "option": "인공 초지능",
+          "is_answer": true
+        },
+        {
+          "option": "인공일반지능"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 인공협소지능(ANI)의 예는 무엇입니까?",
+      "options": [
+        {
+          "option": "체스를 두는 컴퓨터",
+          "is_answer": true
+        },
+        {
+          "option": "인간의 감정을 지닌 지각 있는 로봇"
+        },
+        {
+          "option": "어떤 작업이든 학습할 수 있는 기계"
+        },
+        {
+          "option": "스스로 진화하는 글로벌 네트워크"
+        }
+      ]
+    },
+    {
+      "question": "현실 세계의 AI 개발 현황은 어떤가요?",
+      "options": [
+        {
+          "option": "아직 AI가 존재하지 않음"
+        },
+        {
+          "option": "대부분 인공 협소 지능",
+          "is_answer": true
+        },
+        {
+          "option": "광범위한 인공 일반 지능"
+        },
+        {
+          "option": "완전히 실현된 초지능"
+        }
+      ]
+    },
+    {
+      "question": "다양한 작업에 걸쳐 지식을 학습하고 적용할 수 있는 AI를 설명하는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "인공 초지능"
+        },
+        {
+          "option": "인공 협소 지능"
+        },
+        {
+          "option": "인공일반지능",
+          "is_answer": true
+        },
+        {
+          "option": "정적 AI"
+        }
+      ]
+    },
+    {
+      "question": "인공 초지능이 이론적 개념으로 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "만들기가 너무 간단해요"
+        },
+        {
+          "option": "게임용으로만 사용됩니다"
+        },
+        {
+          "option": "아직 달성되지 않았습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "법으로 제한되어 있어요"
+        }
+      ]
+    },
+    {
+      "question": "Siri나 Alexa와 같은 음성 비서에 사용될 가능성이 가장 높은 AI 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "생물학적 AI"
+        },
+        {
+          "option": "인공일반지능"
+        },
+        {
+          "option": "인공 초지능"
+        },
+        {
+          "option": "인공 협소 지능",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "협소 인공 지능의 주요 한계는 무엇입니까?",
+      "options": [
+        {
+          "option": "도메인 외부의 유연성 부족",
+          "is_answer": true
+        },
+        {
+          "option": "복잡한 패턴 인식"
+        },
+        {
+          "option": "높은 처리 속도"
+        },
+        {
+          "option": "데이터로부터 학습하는 능력"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AGI를 연구하는 연구자의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "더 빠른 계산기 만들기"
+        },
+        {
+          "option": "인간처럼 추론할 수 있는 시스템 만들기",
+          "is_answer": true
+        },
+        {
+          "option": "더 나은 그래픽 카드 개발"
+        },
+        {
+          "option": "인터넷 속도 향상"
+        }
+      ]
+    },
+    {
+      "question": "슈퍼지능과 일반지능의 차이점은 무엇인가요?",
+      "options": [
+        {
+          "option": "게임을 할 수 있는 능력"
+        },
+        {
+          "option": "여러 언어를 구사할 수 있는 능력"
+        },
+        {
+          "option": "클라우드 컴퓨팅의 사용"
+        },
+        {
+          "option": "모든 분야에서 인간의 지능보다 우월함",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'특이점' 개념과 자주 연관되는 AI 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "인공 협소 지능"
+        },
+        {
+          "option": "기계 학습"
+        },
+        {
+          "option": "인공 초지능",
+          "is_answer": true
+        },
+        {
+          "option": "인공일반지능"
+        }
+      ]
+    },
+    {
+      "question": "ANI와 AGI의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어의 물리적 크기"
+        },
+        {
+          "option": "개발 비용"
+        },
+        {
+          "option": "업무능력 범위",
+          "is_answer": true
+        },
+        {
+          "option": "사용된 프로그래밍 언어"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 인공협소지능의 특징으로 옳지 않은 것은?",
+      "options": [
+        {
+          "option": "어떤 문제라도 해결하는 능력"
+        },
+        {
+          "option": "특정 작업의 높은 효율성",
+          "is_answer": true
+        },
+        {
+          "option": "감성 지능"
+        },
+        {
+          "option": "의식과 자기 인식"
+        }
+      ]
+    },
+    {
+      "question": "인공 초지능과 관련된 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "인터넷 연결 부족"
+        },
+        {
+          "option": "인간의 통제력 상실",
+          "is_answer": true
+        },
+        {
+          "option": "높은 전력 소비"
+        },
+        {
+          "option": "느린 데이터 처리"
+        }
+      ]
+    },
+    {
+      "question": "'약한 AI'라고도 알려진 AI 패러다임은 무엇인가요?",
+      "options": [
+        {
+          "option": "인공 초지능"
+        },
+        {
+          "option": "강력한 AI"
+        },
+        {
+          "option": "인공일반지능"
+        },
+        {
+          "option": "인공 협소 지능",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AGI 연구의 궁극적인 목표는 무엇인가요?",
+      "options": [
+        {
+          "option": "더 빠른 검색 엔진을 만들기 위해"
+        },
+        {
+          "option": "인간의 모든 직업을 대체하려면"
+        },
+        {
+          "option": "간단한 공장작업을 자동화하려면"
+        },
+        {
+          "option": "인간이 할 수 있는 모든 지적 작업을 수행할 수 있는 기계를 만드는 것",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AI의 범주가 아닌 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "인공 협소 지능"
+        },
+        {
+          "option": "인공일반지능"
+        },
+        {
+          "option": "인공 초지능"
+        },
+        {
+          "option": "인공기초지능",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "현재 모든 AI 시스템의 공통적인 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "정의된 매개변수 내에서 작동합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "데이터 없이 학습할 수 있다"
+        },
+        {
+          "option": "그들은 인간과 같은 의식을 가지고 있습니다"
+        },
+        {
+          "option": "그들은 모두 초지능이다"
+        }
+      ]
+    },
+    {
+      "question": "흔히 '강한 AI'라고 불리는 AI 유형은 무엇인가요?",
+      "options": [
+        {
+          "option": "인공 초지능"
+        },
+        {
+          "option": "인공일반지능",
+          "is_answer": true
+        },
+        {
+          "option": "반응형 AI"
+        },
+        {
+          "option": "인공 협소 지능"
+        }
+      ]
+    },
+    {
+      "question": "표준 RNN과 비교하여 LSTM 네트워크의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "훈련시간을 단축하기 위해"
+        },
+        {
+          "option": "Vanishing Gradient 문제를 해결하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "역전파의 필요성을 없애기 위해"
+        },
+        {
+          "option": "레이어 수를 늘리려면"
+        }
+      ]
+    },
+    {
+      "question": "LSTM의 어떤 게이트가 셀 상태에서 삭제할 정보를 결정하는 역할을 담당합니까?",
+      "options": [
+        {
+          "option": "게이트 잊어버리기",
+          "is_answer": true
+        },
+        {
+          "option": "출력 게이트"
+        },
+        {
+          "option": "입력 게이트"
+        },
+        {
+          "option": "게이트 업데이트"
+        }
+      ]
+    },
+    {
+      "question": "LSTM에 비해 GRU의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 적은 수의 매개변수로 더욱 단순한 아키텍처",
+          "is_answer": true
+        },
+        {
+          "option": "모든 경우에 더 빠른 수렴"
+        },
+        {
+          "option": "모든 작업에서 더 높은 정확도"
+        },
+        {
+          "option": "이미지 처리 능력"
+        }
+      ]
+    },
+    {
+      "question": "표준 RNN이 장기적인 종속성을 학습하는 것을 어렵게 만드는 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "과소적합"
+        },
+        {
+          "option": "높은 편견"
+        },
+        {
+          "option": "Vanishing Gradient 문제",
+          "is_answer": true
+        },
+        {
+          "option": "과적합"
+        }
+      ]
+    },
+    {
+      "question": "LSTM에서 '셀 상태'는 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "가중치 매트릭스"
+        },
+        {
+          "option": "최종 레이어의 출력"
+        },
+        {
+          "option": "네트워크의 장기 기억",
+          "is_answer": true
+        },
+        {
+          "option": "현재 입력 벡터"
+        }
+      ]
+    },
+    {
+      "question": "LSTM 게이트에서 일반적으로 사용되는 활성화 함수는 무엇입니까?",
+      "options": [
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "선형"
+        },
+        {
+          "option": "시그모이드",
+          "is_answer": true
+        },
+        {
+          "option": "소프트맥스"
+        }
+      ]
+    },
+    {
+      "question": "표준 GRU에는 몇 개의 게이트가 있습니까?",
+      "options": [
+        {
+          "option": "세"
+        },
+        {
+          "option": "2개",
+          "is_answer": true
+        },
+        {
+          "option": "4개"
+        },
+        {
+          "option": "하나"
+        }
+      ]
+    },
+    {
+      "question": "LSTM에서 '입력 게이트'의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "메모리를 재설정하려면"
+        },
+        {
+          "option": "오래된 정보를 삭제하려면"
+        },
+        {
+          "option": "숨겨진 상태를 출력하려면"
+        },
+        {
+          "option": "새로운 정보로 셀 상태를 업데이트하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RNN은 어떤 유형의 데이터에 가장 적합합니까?",
+      "options": [
+        {
+          "option": "무작위 소음"
+        },
+        {
+          "option": "구조화되지 않은 표 형식 데이터"
+        },
+        {
+          "option": "순차적 데이터",
+          "is_answer": true
+        },
+        {
+          "option": "정적 이미지"
+        }
+      ]
+    },
+    {
+      "question": "시간에 따른 역전파 동안 표준 RNN의 기울기는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "그들은 항상 증가한다"
+        },
+        {
+          "option": "사라지거나 폭발할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "즉시 0이 됩니다."
+        },
+        {
+          "option": "그것들은 일정하게 유지됩니다"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 LSTM의 일반적인 애플리케이션은 무엇입니까?",
+      "options": [
+        {
+          "option": "차원성 감소"
+        },
+        {
+          "option": "기계 번역",
+          "is_answer": true
+        },
+        {
+          "option": "클러스터링"
+        },
+        {
+          "option": "이미지 분류"
+        }
+      ]
+    },
+    {
+      "question": "LSTM에서 '출력 게이트'의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터를 정규화하려면"
+        },
+        {
+          "option": "입력을 읽으려면"
+        },
+        {
+          "option": "관련 없는 데이터를 잊어버리려면"
+        },
+        {
+          "option": "출력할 셀 상태의 부분을 결정하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LSTM 아키텍처는 누가 도입했나요?",
+      "options": [
+        {
+          "option": "응과 조던"
+        },
+        {
+          "option": "힌튼과 르쿤"
+        },
+        {
+          "option": "호흐라이터와 슈미트후버",
+          "is_answer": true
+        },
+        {
+          "option": "벤지오와 굿펠로우"
+        }
+      ]
+    },
+    {
+      "question": "표준 RNN과 LSTM의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "LSTM은 게이트가 있는 복잡한 셀 구조를 가지고 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "LSTM은 역전파를 사용하지 않습니다."
+        },
+        {
+          "option": "RNN이 더 정확함"
+        },
+        {
+          "option": "RNN이 더 빠릅니다."
+        }
+      ]
+    },
+    {
+      "question": "GRU에서 '리셋 게이트'는 무엇을 합니까?",
+      "options": [
+        {
+          "option": "이전 메모리를 얼마나 잊어버릴지 결정합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "출력을 계산합니다"
+        },
+        {
+          "option": "입력을 처리합니다."
+        },
+        {
+          "option": "숨겨진 상태를 업데이트합니다."
+        }
+      ]
+    },
+    {
+      "question": "RNN의 '숨겨진 상태'란 무엇입니까?",
+      "options": [
+        {
+          "option": "최종 출력 레이어"
+        },
+        {
+          "option": "내부 메모리 표현",
+          "is_answer": true
+        },
+        {
+          "option": "입력 레이어"
+        },
+        {
+          "option": "손실 함수"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Deep RNN을 훈련할 때 흔히 발생하는 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터 부족"
+        },
+        {
+          "option": "레이어가 너무 많습니다."
+        },
+        {
+          "option": "메모리가 너무 많음"
+        },
+        {
+          "option": "폭발하는 그라디언트",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GRU의 '업데이트 게이트'는 무엇을 합니까?",
+      "options": [
+        {
+          "option": "입력을 재설정합니다."
+        },
+        {
+          "option": "출력을 정규화합니다."
+        },
+        {
+          "option": "그라데이션을 계산합니다."
+        },
+        {
+          "option": "과거 정보를 얼마나 보관할지 결정",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LSTM이 음성 인식에 효과적인 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "구현이 더 간단합니다."
+        },
+        {
+          "option": "CNN보다 빠릅니다."
+        },
+        {
+          "option": "시간적 종속성을 포착할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "더 적은 데이터가 필요합니다."
+        }
+      ]
+    },
+    {
+      "question": "각 시간 단계에서 RNN의 출력은 무엇입니까?",
+      "options": [
+        {
+          "option": "입력만"
+        },
+        {
+          "option": "손실만"
+        },
+        {
+          "option": "가중치만"
+        },
+        {
+          "option": "숨겨진 상태 및 잠재적인 출력",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'Attention Is All You Need' 논문에 소개된 기본 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "장단기 기억"
+        },
+        {
+          "option": "순환 신경망"
+        },
+        {
+          "option": "자기 관심",
+          "is_answer": true
+        },
+        {
+          "option": "컨벌루션 레이어"
+        }
+      ]
+    },
+    {
+      "question": "Transformer의 입력 임베딩에 위치 인코딩이 추가되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "모델 크기를 줄이려면"
+        },
+        {
+          "option": "토큰의 순서에 대한 정보를 제공하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "입력 데이터를 정규화하려면"
+        },
+        {
+          "option": "훈련 속도를 높이려면"
+        }
+      ]
+    },
+    {
+      "question": "Multi-Head Attention의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "매개변수 수를 줄이려면"
+        },
+        {
+          "option": "모델이 서로 다른 표현 하위 공간의 정보에 공동으로 참여할 수 있도록 허용",
+          "is_answer": true
+        },
+        {
+          "option": "역전파의 필요성을 없애기 위해"
+        },
+        {
+          "option": "피드포워드 네트워크를 교체하려면"
+        }
+      ]
+    },
+    {
+      "question": "Transformer 아키텍처에서 인코더는 무엇으로 구성됩니까?",
+      "options": [
+        {
+          "option": "일련의 풀링 레이어"
+        },
+        {
+          "option": "각각 두 개의 하위 레이어가 있는 동일한 레이어의 스택",
+          "is_answer": true
+        },
+        {
+          "option": "완전히 연결된 출력 레이어만"
+        },
+        {
+          "option": "단일 반복 레이어"
+        }
+      ]
+    },
+    {
+      "question": "스케일링된 내적 주의에서 주의 점수를 계산하는 데 사용되는 함수는 무엇입니까?",
+      "options": [
+        {
+          "option": "시그모이드"
+        },
+        {
+          "option": "탄"
+        },
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "소프트맥스",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'쿼리', '키', '값' 벡터의 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "차원 축소를 수행하려면"
+        },
+        {
+          "option": "주의 가중치와 출력 표현을 계산하려면",
+          "is_answer": true
+        },
+        {
+          "option": "모델 가중치를 저장하려면"
+        },
+        {
+          "option": "활성화 기능으로 작동하려면"
+        }
+      ]
+    },
+    {
+      "question": "Transformer의 어떤 구성 요소가 훈련 안정성에 도움이 됩니까?",
+      "options": [
+        {
+          "option": "더 높은 학습률"
+        },
+        {
+          "option": "드롭아웃 레이어"
+        },
+        {
+          "option": "잔여 연결",
+          "is_answer": true
+        },
+        {
+          "option": "대규모 배치 크기"
+        }
+      ]
+    },
+    {
+      "question": "추론 중에 Transformer의 디코더 출력은 무엇입니까?",
+      "options": [
+        {
+          "option": "원시 입력 시퀀스"
+        },
+        {
+          "option": "어휘에 대한 확률 분포",
+          "is_answer": true
+        },
+        {
+          "option": "고정 길이 벡터"
+        },
+        {
+          "option": "주의 가중치 세트"
+        }
+      ]
+    },
+    {
+      "question": "내적 주의에 스케일링 계수(1/sqrt(dk))가 사용되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "입력 시퀀스 길이를 정규화하려면"
+        },
+        {
+          "option": "계산 속도를 높이려면"
+        },
+        {
+          "option": "헤드 수를 줄이려면"
+        },
+        {
+          "option": "내적의 크기가 너무 커지는 것을 방지하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RNN에 비해 Transformer의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "짧은 시퀀스를 더 효과적으로 처리"
+        },
+        {
+          "option": "더욱 단순한 아키텍처"
+        },
+        {
+          "option": "시퀀스 처리의 병렬화",
+          "is_answer": true
+        },
+        {
+          "option": "낮은 메모리 사용량"
+        }
+      ]
+    },
+    {
+      "question": "디코더는 인코더 출력에 어떻게 참여합니까?",
+      "options": [
+        {
+          "option": "공유 임베딩 레이어를 통해"
+        },
+        {
+          "option": "입력을 연결하여"
+        },
+        {
+          "option": "인코더-디코더 주의 레이어를 통해",
+          "is_answer": true
+        },
+        {
+          "option": "인코더를 무시함으로써"
+        }
+      ]
+    },
+    {
+      "question": "각 Transformer 계층의 Feed-Forward 네트워크의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "각 위치를 독립적이고 동일하게 처리하려면",
+          "is_answer": true
+        },
+        {
+          "option": "주의 헤드 수를 줄이려면"
+        },
+        {
+          "option": "서열 정렬을 수행하려면"
+        },
+        {
+          "option": "장기기억을 저장하려면"
+        }
+      ]
+    },
+    {
+      "question": "Transformer의 피드포워드 네트워크에서 일반적으로 사용되는 활성화 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "시그모이드"
+        },
+        {
+          "option": "ReLU",
+          "is_answer": true
+        },
+        {
+          "option": "탄"
+        },
+        {
+          "option": "누출된 ReLU"
+        }
+      ]
+    },
+    {
+      "question": "디코더의 'Masked Multi-Head Attention'은 무엇을 방지합니까?",
+      "options": [
+        {
+          "option": "과적합으로 인한 모델"
+        },
+        {
+          "option": "인코더가 출력을 보는 것"
+        },
+        {
+          "option": "그라데이션 폭발"
+        },
+        {
+          "option": "재직부터 차기 직위까지",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "원래 Transformer paper에 있는 모델(d_model)의 차원은 무엇입니까?",
+      "options": [
+        {
+          "option": "256"
+        },
+        {
+          "option": "1024"
+        },
+        {
+          "option": "128"
+        },
+        {
+          "option": "512",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Transformer에서 입력 토큰은 어떻게 표시됩니까?",
+      "options": [
+        {
+          "option": "원-핫 인코딩된 벡터로"
+        },
+        {
+          "option": "원시 문자 인덱스로"
+        },
+        {
+          "option": "학습된 임베딩 벡터로",
+          "is_answer": true
+        },
+        {
+          "option": "고정 크기 이미지로"
+        }
+      ]
+    },
+    {
+      "question": "Transformer에서 'Add & Norm' 레이어의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "모델 가중치를 압축하려면"
+        },
+        {
+          "option": "잔여 연결 및 레이어 정규화를 수행하려면",
+          "is_answer": true
+        },
+        {
+          "option": "어휘량을 줄이려면"
+        },
+        {
+          "option": "레이어 수를 늘리려면"
+        }
+      ]
+    },
+    {
+      "question": "Transformer는 주로 어떤 아키텍처를 위해 설계되었습니까?",
+      "options": [
+        {
+          "option": "이미지 분류만"
+        },
+        {
+          "option": "비지도 클러스터링"
+        },
+        {
+          "option": "시퀀스 간 작업",
+          "is_answer": true
+        },
+        {
+          "option": "강화 학습만 가능"
+        }
+      ]
+    },
+    {
+      "question": "주의 인원수가 증가하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "메모리 요구 사항이 감소합니다."
+        },
+        {
+          "option": "모델이 덜 복잡해진다"
+        },
+        {
+          "option": "훈련시간이 눈에 띄게 줄어들어요"
+        },
+        {
+          "option": "모델은 더욱 다양한 관계를 포착할 수 있습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Transformer의 self-attention 메커니즘의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "손실 함수 단순화"
+        },
+        {
+          "option": "훈련 데이터의 필요성 제거"
+        },
+        {
+          "option": "장거리 종속성 모델링",
+          "is_answer": true
+        },
+        {
+          "option": "레이어 수 줄이기"
+        }
+      ]
+    },
+    {
+      "question": "CNN에서 컨볼루셔널 레이어의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "3D 텐서를 1D 벡터로 평면화하려면"
+        },
+        {
+          "option": "입력 영상에서 공간 특징을 추출하려면",
+          "is_answer": true
+        },
+        {
+          "option": "픽셀 값을 0으로 정규화하려면"
+        },
+        {
+          "option": "이미지 해상도를 높이려면"
+        }
+      ]
+    },
+    {
+      "question": "차원을 줄이기 위해 풀링 레이어에서 일반적으로 사용되는 작업은 무엇입니까?",
+      "options": [
+        {
+          "option": "최대 풀링",
+          "is_answer": true
+        },
+        {
+          "option": "가중치 초기화"
+        },
+        {
+          "option": "역전파"
+        },
+        {
+          "option": "소프트맥스 활성화"
+        }
+      ]
+    },
+    {
+      "question": "2012년 ImageNet 대회에서 우승하여 딥 러닝 혁명을 촉발한 랜드마크 아키텍처는 무엇입니까?",
+      "options": [
+        {
+          "option": "르넷-5"
+        },
+        {
+          "option": "알렉스넷",
+          "is_answer": true
+        },
+        {
+          "option": "VGG-16"
+        },
+        {
+          "option": "ResNet-50"
+        }
+      ]
+    },
+    {
+      "question": "ResNet에서 연결 건너뛰기의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "매개변수 수 늘리기"
+        },
+        {
+          "option": "활성화 기능의 필요성 제거"
+        },
+        {
+          "option": "Vanishing Gradient 문제 완화",
+          "is_answer": true
+        },
+        {
+          "option": "훈련 시간을 0으로 단축"
+        }
+      ]
+    },
+    {
+      "question": "컨볼루션 프로세스 중에 커널(또는 필터)은 무엇을 합니까?",
+      "options": [
+        {
+          "option": "뉴런을 무작위로 삭제합니다."
+        },
+        {
+          "option": "이미지 크기를 더 큰 비율로 조정합니다."
+        },
+        {
+          "option": "입력 위로 슬라이드하여 내적을 계산합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "이미지를 회색조로 변환합니다."
+        }
+      ]
+    },
+    {
+      "question": "전체적으로 3x3 컨벌루션 레이어만 사용하는 단순함으로 유명한 아키텍처는 무엇입니까?",
+      "options": [
+        {
+          "option": "인셉션"
+        },
+        {
+          "option": "모바일넷"
+        },
+        {
+          "option": "VGG",
+          "is_answer": true
+        },
+        {
+          "option": "알렉스넷"
+        }
+      ]
+    },
+    {
+      "question": "컨벌루션 레이어에서 'stride' 매개변수의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "학습률을 결정합니다."
+        },
+        {
+          "option": "필터 이동의 단계 크기를 결정합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "필터 수를 결정합니다."
+        },
+        {
+          "option": "입력 이미지의 크기를 결정합니다."
+        }
+      ]
+    },
+    {
+      "question": "CNN에서 패딩의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "이미지에서 노이즈를 제거하려면"
+        },
+        {
+          "option": "훈련 과정의 속도를 높이려면"
+        },
+        {
+          "option": "경계의 공간적 차원을 보존하려면",
+          "is_answer": true
+        },
+        {
+          "option": "수업 수를 늘리려면"
+        }
+      ]
+    },
+    {
+      "question": "CNN의 숨겨진 레이어에서 가장 일반적으로 사용되는 활성화 함수는 무엇입니까?",
+      "options": [
+        {
+          "option": "ReLU",
+          "is_answer": true
+        },
+        {
+          "option": "탄"
+        },
+        {
+          "option": "시그모이드"
+        },
+        {
+          "option": "선형"
+        }
+      ]
+    },
+    {
+      "question": "분류 CNN에서 완전 연결 레이어의 출력은 무엇입니까?",
+      "options": [
+        {
+          "option": "그라데이션 값"
+        },
+        {
+          "option": "기능 맵"
+        },
+        {
+          "option": "원시 픽셀 값"
+        },
+        {
+          "option": "클래스 확률",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "풀링 레이어 이후 이미지의 공간 해상도는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "감소한다",
+          "is_answer": true
+        },
+        {
+          "option": "증가한다"
+        },
+        {
+          "option": "그대로 남아있어요"
+        },
+        {
+          "option": "무한해집니다"
+        }
+      ]
+    },
+    {
+      "question": "CNN에서 '평탄화' 레이어의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "채널 수를 줄이려면"
+        },
+        {
+          "option": "비선형 변환을 적용하려면"
+        },
+        {
+          "option": "컨볼루션을 수행하려면"
+        },
+        {
+          "option": "2D 기능 맵을 1D 벡터로 변환하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 CNN에서 과적합을 방지하는 일반적인 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "탈락",
+          "is_answer": true
+        },
+        {
+          "option": "더 큰 이미지 사용"
+        },
+        {
+          "option": "더 많은 레이어 추가"
+        },
+        {
+          "option": "학습률 증가"
+        }
+      ]
+    },
+    {
+      "question": "CNN 레이어의 깊이는 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "이미지의 너비"
+        },
+        {
+          "option": "이미지의 높이"
+        },
+        {
+          "option": "훈련 시대의 수"
+        },
+        {
+          "option": "필터 수",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CNN에서 훈련 중에 학습된 필터의 가중치는 무엇입니까?",
+      "options": [
+        {
+          "option": "특징 탐지기",
+          "is_answer": true
+        },
+        {
+          "option": "이미지 라벨"
+        },
+        {
+          "option": "손실 함수"
+        },
+        {
+          "option": "입력 픽셀"
+        }
+      ]
+    },
+    {
+      "question": "표준 신경망과 CNN의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "CNN은 역전파를 사용하지 않습니다."
+        },
+        {
+          "option": "CNN은 공유 가중치와 공간 구조를 사용합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "CNN은 텍스트 데이터에만 작동합니다."
+        },
+        {
+          "option": "CNN에는 활성화 기능이 없습니다."
+        }
+      ]
+    },
+    {
+      "question": "분류 CNN에서 Softmax 레이어의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "이미지 크기 조정을 수행하려면"
+        },
+        {
+          "option": "클래스에 대한 확률 분포를 출력하려면",
+          "is_answer": true
+        },
+        {
+          "option": "필터 수를 늘리려면"
+        },
+        {
+          "option": "이미지 노이즈를 줄이려면"
+        }
+      ]
+    },
+    {
+      "question": "CNN에서 다운샘플링을 담당하는 레이어 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "입력 레이어"
+        },
+        {
+          "option": "컨볼루셔널 레이어"
+        },
+        {
+          "option": "풀링 레이어",
+          "is_answer": true
+        },
+        {
+          "option": "완전 연결 레이어"
+        }
+      ]
+    },
+    {
+      "question": "CNN에서 '수용 필드'라는 용어는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "네트워크의 총 레이어 수"
+        },
+        {
+          "option": "옵티마이저의 학습률"
+        },
+        {
+          "option": "출력 이미지의 크기"
+        },
+        {
+          "option": "특정 뉴런에 영향을 미치는 입력 이미지의 영역",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "이미지 처리를 위해 표준 MLP보다 CNN이 선호되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "그들은 적의 공격에 면역입니다"
+        },
+        {
+          "option": "공간 관계를 보존하고 매개변수를 줄입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "텍스트로 훈련하는 것이 더 빠릅니다."
+        },
+        {
+          "option": "훈련 데이터가 필요하지 않습니다."
+        }
+      ]
+    },
+    {
+      "question": "LLM 사전 교육 단계의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "다음 토큰 예측",
+          "is_answer": true
+        },
+        {
+          "option": "감독된 미세 조정"
+        },
+        {
+          "option": "직접 지시 따르기"
+        },
+        {
+          "option": "인간 피드백을 통한 강화 학습"
+        }
+      ]
+    },
+    {
+      "question": "GPT 및 LLaMA와 같은 대부분의 최신 LLM의 기반이 되는 아키텍처는 무엇입니까?",
+      "options": [
+        {
+          "option": "장단기 기억"
+        },
+        {
+          "option": "순환 신경망"
+        },
+        {
+          "option": "컨볼루셔널 신경망"
+        },
+        {
+          "option": "변압기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LLM의 '확장 법칙'은 주로 무엇을 설명합니까?",
+      "options": [
+        {
+          "option": "모델 크기, 데이터 크기, 성능 대비 컴퓨팅 간의 관계",
+          "is_answer": true
+        },
+        {
+          "option": "토큰 생성 속도"
+        },
+        {
+          "option": "신경망의 레이어 수"
+        },
+        {
+          "option": "하드웨어 GPU 비용"
+        }
+      ]
+    },
+    {
+      "question": "LLM이 이전 컨텍스트를 기반으로 한 번에 하나의 단어를 생성하는 프로세스에 대한 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "자기회귀 생성",
+          "is_answer": true
+        },
+        {
+          "option": "경사하강법"
+        },
+        {
+          "option": "병렬 처리"
+        },
+        {
+          "option": "역전파"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Transformer 아키텍처의 핵심 구성요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "풀링 레이어"
+        },
+        {
+          "option": "드롭아웃 레이어"
+        },
+        {
+          "option": "자기 주의 메커니즘",
+          "is_answer": true
+        },
+        {
+          "option": "시그모이드 활성화"
+        }
+      ]
+    },
+    {
+      "question": "LLM에서 '토큰화'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "모델 크기 압축"
+        },
+        {
+          "option": "처리를 위해 텍스트를 숫자 단위로 변환",
+          "is_answer": true
+        },
+        {
+          "option": "훈련 속도 증가"
+        },
+        {
+          "option": "언어 번역"
+        }
+      ]
+    },
+    {
+      "question": "Claude LLM 시리즈를 개발한 회사는 어디입니까?",
+      "options": [
+        {
+          "option": "메타"
+        },
+        {
+          "option": "인류학",
+          "is_answer": true
+        },
+        {
+          "option": "오픈AI"
+        },
+        {
+          "option": "구글"
+        }
+      ]
+    },
+    {
+      "question": "'사전 훈련'은 주로 무엇에 의존합니까?",
+      "options": [
+        {
+          "option": "사용자 상호작용"
+        },
+        {
+          "option": "인터넷의 방대하고 다양한 데이터 세트",
+          "is_answer": true
+        },
+        {
+          "option": "사람이 라벨을 붙인 지침"
+        },
+        {
+          "option": "소규모로 선별된 데이터세트"
+        }
+      ]
+    },
+    {
+      "question": "Meta에서 개발한 모델 계열은 무엇입니까?",
+      "options": [
+        {
+          "option": "라마",
+          "is_answer": true
+        },
+        {
+          "option": "GPT"
+        },
+        {
+          "option": "쌍둥이자리"
+        },
+        {
+          "option": "클로드"
+        }
+      ]
+    },
+    {
+      "question": "대규모 LLM 교육의 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "높은 계산 비용과 에너지 소비",
+          "is_answer": true
+        },
+        {
+          "option": "프로그래머가 너무 많다"
+        },
+        {
+          "option": "인터넷 데이터 부족"
+        },
+        {
+          "option": "저장 공간 부족"
+        }
+      ]
+    },
+    {
+      "question": "LLM에서 '가중치'의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "뉴런 사이의 연결 강도를 결정하는 매개변수",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 수"
+        },
+        {
+          "option": "인터넷 연결 속도"
+        },
+        {
+          "option": "서버의 물리적 무게"
+        }
+      ]
+    },
+    {
+      "question": "LLM의 맥락에서 '미세 조정'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "토큰 수 늘리기"
+        },
+        {
+          "option": "특정 작업에 사전 학습된 모델 적용",
+          "is_answer": true
+        },
+        {
+          "option": "하드웨어 아키텍처 변경"
+        },
+        {
+          "option": "사전 학습된 데이터 삭제"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Google에서 개발한 다중 모드 LLM은 무엇인가요?",
+      "options": [
+        {
+          "option": "쌍둥이자리",
+          "is_answer": true
+        },
+        {
+          "option": "GPT-4"
+        },
+        {
+          "option": "라마 3"
+        },
+        {
+          "option": "클로드 3"
+        }
+      ]
+    },
+    {
+      "question": "LLM에서 '컨텍스트 창'은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "모델 응답 속도"
+        },
+        {
+          "option": "컴퓨터 화면의 크기"
+        },
+        {
+          "option": "지원되는 언어 수"
+        },
+        {
+          "option": "모델이 한 번에 고려할 수 있는 최대 텍스트 양",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'주의' 메커니즘의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "오디오를 텍스트로 번역하려면"
+        },
+        {
+          "option": "이미지를 압축하려면"
+        },
+        {
+          "option": "순서대로 다른 단어의 중요성을 평가하려면",
+          "is_answer": true
+        },
+        {
+          "option": "장기기억을 저장하기 위해"
+        }
+      ]
+    },
+    {
+      "question": "LLM의 '환각'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "모델이 충돌합니다."
+        },
+        {
+          "option": "모델이 너무 빠르네요"
+        },
+        {
+          "option": "대답을 거부하는 모델"
+        },
+        {
+          "option": "실제로 부정확하거나 무의미한 정보 생성",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LLM 생성에서 '온도'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "서버의 발열 측정"
+        },
+        {
+          "option": "출력의 무작위성과 창의성 제어",
+          "is_answer": true
+        },
+        {
+          "option": "생성 속도 설정"
+        },
+        {
+          "option": "모델 크기 결정"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 LLM을 인간의 가치에 맞추는 일반적인 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터 삭제"
+        },
+        {
+          "option": "RLHF(인간 피드백을 통한 강화 학습)",
+          "is_answer": true
+        },
+        {
+          "option": "무작위 초기화"
+        },
+        {
+          "option": "하드웨어 오버클러킹"
+        }
+      ]
+    },
+    {
+      "question": "'제로샷' 메시지는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "예시를 제공하지 않고 모델에게 작업을 수행하도록 요청",
+          "is_answer": true
+        },
+        {
+          "option": "모델을 처음부터 훈련하기"
+        },
+        {
+          "option": "프롬프트에 많은 예시 제공"
+        },
+        {
+          "option": "특정 도구 사용"
+        }
+      ]
+    },
+    {
+      "question": "'대규모 사전 훈련'의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "미세 조정의 필요성 제거"
+        },
+        {
+          "option": "모델을 더 작게 만들기"
+        },
+        {
+          "option": "모델이 일반적인 패턴과 지식을 학습할 수 있도록 지원",
+          "is_answer": true
+        },
+        {
+          "option": "전기 수요 감소"
+        }
+      ]
+    },
+    {
+      "question": "검색 증강 생성(RAG)의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "모델의 매개변수 수를 늘리려면"
+        },
+        {
+          "option": "자연어 처리의 필요성을 없애기 위해"
+        },
+        {
+          "option": "LLM의 내부 가중치를 교체하려면"
+        },
+        {
+          "option": "LLM에게 외부 최신 데이터에 대한 액세스 제공",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LLM이 복잡한 문제를 중간 단계로 나누도록 권장하는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "CoT(사고 사슬)",
+          "is_answer": true
+        },
+        {
+          "option": "미세 조정"
+        },
+        {
+          "option": "벡터 인덱싱"
+        },
+        {
+          "option": "제로샷 프롬프트"
+        }
+      ]
+    },
+    {
+      "question": "RAG 시스템에서 벡터 데이터베이스의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "기본 훈련 데이터 소스로 작동하려면"
+        },
+        {
+          "option": "사용자의 메시지를 암호화하려면"
+        },
+        {
+          "option": "최종 자연어 응답을 생성하려면"
+        },
+        {
+          "option": "문서의 의미론적 임베딩을 저장하고 검색하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RAG는 환각을 완화하는 데 어떻게 도움이 됩니까?",
+      "options": [
+        {
+          "option": "모델이 더 자주 추측하도록 함으로써"
+        },
+        {
+          "option": "모델의 사전 훈련된 지식을 제거하여"
+        },
+        {
+          "option": "모델의 온도 설정을 높여서"
+        },
+        {
+          "option": "검색된 사실 데이터를 바탕으로 모델의 반응을 기반으로 함",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RAG의 맥락에서 '의미 검색'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "키워드가 아닌 쿼리의 의미를 기준으로 검색",
+          "is_answer": true
+        },
+        {
+          "option": "정확한 문자 일치 검색"
+        },
+        {
+          "option": "문서 제목만 검색하기"
+        },
+        {
+          "option": "모델의 내부 가중치를 통해 검색"
+        }
+      ]
+    },
+    {
+      "question": "머신러닝에서 '임베딩'이란 무엇인가요?",
+      "options": [
+        {
+          "option": "벡터 공간의 데이터 수치 표현",
+          "is_answer": true
+        },
+        {
+          "option": "프롬프트 템플릿의 일종"
+        },
+        {
+          "option": "데이터베이스에서 데이터를 삭제하는 방법"
+        },
+        {
+          "option": "모델의 속도를 높이는 방법"
+        }
+      ]
+    },
+    {
+      "question": "RAG 파이프라인에서 관련 문서 검색을 담당하는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "토크나이저"
+        },
+        {
+          "option": "발전기"
+        },
+        {
+          "option": "리트리버",
+          "is_answer": true
+        },
+        {
+          "option": "옵티마이저"
+        }
+      ]
+    },
+    {
+      "question": "LLM의 '컨텍스트 창'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "모델에 연결된 사용자 수"
+        },
+        {
+          "option": "모델이 한 번에 처리할 수 있는 최대 텍스트 양",
+          "is_answer": true
+        },
+        {
+          "option": "모델이 텍스트를 생성하는 속도"
+        },
+        {
+          "option": "벡터 데이터베이스의 크기"
+        }
+      ]
+    },
+    {
+      "question": "RAG에서 '청킹'이 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "큰 문서를 인덱싱을 위해 관리 가능한 조각으로 나누려면",
+          "is_answer": true
+        },
+        {
+          "option": "훈련 시 모델을 더 빠르게 만들기 위해"
+        },
+        {
+          "option": "관련 없는 정보를 삭제하려면"
+        },
+        {
+          "option": "보안을 위해 데이터를 암호화하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 RAG에서 사용되는 공통 벡터 데이터베이스는 무엇입니까?",
+      "options": [
+        {
+          "option": "솔방울",
+          "is_answer": true
+        },
+        {
+          "option": "엑셀"
+        },
+        {
+          "option": "메모장"
+        },
+        {
+          "option": "SQL 서버"
+        }
+      ]
+    },
+    {
+      "question": "'제로샷 프롬프트'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "모델에 0 출력을 제공하도록 요청"
+        },
+        {
+          "option": "모델에 제로 지침 제공"
+        },
+        {
+          "option": "매개변수가 0인 모델 사용"
+        },
+        {
+          "option": "예제 없이 작업을 수행하도록 모델에 요청",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RAG에서 'Generator' 컴포넌트는 무엇인가요?",
+      "options": [
+        {
+          "option": "검색된 컨텍스트에서 최종 답변을 종합하는 LLM",
+          "is_answer": true
+        },
+        {
+          "option": "데이터를 정리하는 스크립트"
+        },
+        {
+          "option": "사용자 인터페이스"
+        },
+        {
+          "option": "벡터를 저장하는 데이터베이스"
+        }
+      ]
+    },
+    {
+      "question": "'생각의 연쇄' 유도의 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "API 호출 비용을 줄입니다."
+        },
+        {
+          "option": "복잡한 작업에 대한 추론 능력을 향상시킵니다.",
+          "is_answer": true
+        },
+        {
+          "option": "모델이 인터넷에 액세스할 수 있도록 허용합니다."
+        },
+        {
+          "option": "모델을 더 빠르게 만듭니다."
+        }
+      ]
+    },
+    {
+      "question": "RAG 프로세스에서 '쿼리'란 무엇입니까?",
+      "options": [
+        {
+          "option": "훈련 데이터 세트"
+        },
+        {
+          "option": "벡터 데이터베이스 인덱스"
+        },
+        {
+          "option": "사용자의 입력 질문 또는 요청",
+          "is_answer": true
+        },
+        {
+          "option": "최종 생성된 답변"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 RAG 시스템의 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "모델이 너무 똑똑하다"
+        },
+        {
+          "option": "관련성이 없거나 시끄러운 문서 검색",
+          "is_answer": true
+        },
+        {
+          "option": "메모리가 너무 많은 모델"
+        },
+        {
+          "option": "모델이 너무 빠르네요"
+        }
+      ]
+    },
+    {
+      "question": "LLM 설정에서 '온도'란 무엇입니까?",
+      "options": [
+        {
+          "option": "인터넷 연결 속도"
+        },
+        {
+          "option": "검색된 문서 수"
+        },
+        {
+          "option": "출력의 무작위성을 제어하는 매개변수",
+          "is_answer": true
+        },
+        {
+          "option": "서버의 물리적 발열"
+        }
+      ]
+    },
+    {
+      "question": "신속한 엔지니어링의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "LLM에서 가능한 최상의 결과를 얻기 위해 입력을 최적화하려면",
+          "is_answer": true
+        },
+        {
+          "option": "하드웨어 요구 사항을 늘리려면"
+        },
+        {
+          "option": "LLM 코드를 작성하려면"
+        },
+        {
+          "option": "모델의 메모리를 삭제하려면"
+        }
+      ]
+    },
+    {
+      "question": "RAG에서 '검색'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "처음부터 텍스트 생성"
+        },
+        {
+          "option": "오래된 데이터 삭제"
+        },
+        {
+          "option": "외부 소스에서 관련 정보 찾기",
+          "is_answer": true
+        },
+        {
+          "option": "새로운 데이터에 대한 모델 훈련"
+        }
+      ]
+    },
+    {
+      "question": "인간 피드백을 통한 강화 학습(RLHF)의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "훈련 데이터 크기 줄이기"
+        },
+        {
+          "option": "모델 동작을 인간 선호도에 맞춰 조정",
+          "is_answer": true
+        },
+        {
+          "option": "모델 매개변수 수 늘리기"
+        },
+        {
+          "option": "추론 시간 단축"
+        }
+      ]
+    },
+    {
+      "question": "정책을 최적화하기 위해 RLHF 프로세스에서 일반적으로 사용되는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "경사하강법"
+        },
+        {
+          "option": "PPO(근위 정책 최적화)",
+          "is_answer": true
+        },
+        {
+          "option": "역전파"
+        },
+        {
+          "option": "K-평균 클러스터링"
+        }
+      ]
+    },
+    {
+      "question": "PPO에 비해 DPO(직접 선호 최적화)의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "별도의 보상 모델이 필요하지 않습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "더 많은 인간 라벨을 사용합니다."
+        },
+        {
+          "option": "더 많은 GPU 메모리가 필요합니다."
+        },
+        {
+          "option": "수렴하는 속도가 더 느립니다."
+        }
+      ]
+    },
+    {
+      "question": "명령어 튜닝의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "사전 훈련된 지식을 모두 삭제하려면"
+        },
+        {
+          "option": "특정 사용자 명령을 따르도록 모델을 가르치려면",
+          "is_answer": true
+        },
+        {
+          "option": "모델의 어휘 크기를 늘리려면"
+        },
+        {
+          "option": "모델 아키텍처를 변경하려면"
+        }
+      ]
+    },
+    {
+      "question": "RLHF에서 보상 모델은 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "토크나이저"
+        },
+        {
+          "option": "기본 언어 모델"
+        },
+        {
+          "option": "인간의 선호도 점수를 예측하는 모델",
+          "is_answer": true
+        },
+        {
+          "option": "훈련 데이터 세트"
+        }
+      ]
+    },
+    {
+      "question": "명령 조정의 맥락에서 '프롬프트'란 무엇입니까?",
+      "options": [
+        {
+          "option": "손실 함수"
+        },
+        {
+          "option": "모델에 주어진 입력 명령",
+          "is_answer": true
+        },
+        {
+          "option": "하드웨어의 일종"
+        },
+        {
+          "option": "신경망 계층"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 RLHF의 일반적인 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "보상해킹",
+          "is_answer": true
+        },
+        {
+          "option": "모델이 너무 빠르다"
+        },
+        {
+          "option": "데이터가 너무 많습니다."
+        },
+        {
+          "option": "하드웨어 부족"
+        }
+      ]
+    },
+    {
+      "question": "PPO에서 '정책'의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어를 평가하려면"
+        },
+        {
+          "option": "모델이 취하는 조치를 결정하려면",
+          "is_answer": true
+        },
+        {
+          "option": "입력을 토큰화하려면"
+        },
+        {
+          "option": "훈련 데이터를 저장하려면"
+        }
+      ]
+    },
+    {
+      "question": "Fine-tuning에서 'SFT'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "체계적인 미세 조정"
+        },
+        {
+          "option": "표준 미세 조정"
+        },
+        {
+          "option": "간단한 미세 조정"
+        },
+        {
+          "option": "감독된 미세 조정",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RLHF에서 인간의 피드백이 필수적인 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "훈련 속도를 높이려면"
+        },
+        {
+          "option": "모델 크기를 늘리려면"
+        },
+        {
+          "option": "매개변수 수를 줄이려면"
+        },
+        {
+          "option": "자동화된 측정항목에서 놓치는 미묘한 차이를 포착하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "보상 모델의 주요 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "토큰 목록"
+        },
+        {
+          "option": "품질을 나타내는 스칼라 점수",
+          "is_answer": true
+        },
+        {
+          "option": "확률 분포"
+        },
+        {
+          "option": "새로운 언어"
+        }
+      ]
+    },
+    {
+      "question": "RLHF 중에 모델이 원래 모델에서 너무 멀리 벗어나는 것을 방지하기 위해 자주 사용되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "탈락"
+        },
+        {
+          "option": "체중 감소"
+        },
+        {
+          "option": "데이터 증대"
+        },
+        {
+          "option": "KL 발산 페널티",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "지침 조정과 사전 훈련의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "사전 훈련에는 사람의 피드백이 필요합니다"
+        },
+        {
+          "option": "사전 학습은 이미지용, 명령어 조정은 텍스트용"
+        },
+        {
+          "option": "지침 조정은 특정 작업에 중점을 두고 사전 교육은 일반적입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "명령어 튜닝은 감독되지 않습니다."
+        }
+      ]
+    },
+    {
+      "question": "RLHF의 '선호 데이터 세트'란 무엇입니까?",
+      "options": [
+        {
+          "option": "인간 순위가 포함된 모델 출력 쌍을 포함하는 데이터세트",
+          "is_answer": true
+        },
+        {
+          "option": "하드웨어 사양 모음"
+        },
+        {
+          "option": "원시 Wikipedia 기사의 데이터 세트"
+        },
+        {
+          "option": "모델 매개변수 목록"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 DPO를 사용하면 어떤 이점이 있습니까?",
+      "options": [
+        {
+          "option": "훈련의 안정성과 단순성",
+          "is_answer": true
+        },
+        {
+          "option": "모델을 느리게 만듭니다."
+        },
+        {
+          "option": "더 많은 사람의 피드백이 필요함"
+        },
+        {
+          "option": "보상 모델의 필요성 증가"
+        }
+      ]
+    },
+    {
+      "question": "PPO의 맥락에서 '배우'란 무엇입니까?",
+      "options": [
+        {
+          "option": "보상 모델"
+        },
+        {
+          "option": "데이터 세트"
+        },
+        {
+          "option": "인간 평가자"
+        },
+        {
+          "option": "학습 중인 정책 모델",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PPO에서 '비평가'의 목적은 무엇인가?",
+      "options": [
+        {
+          "option": "데이터를 토큰화하려면"
+        },
+        {
+          "option": "역전파를 수행하려면"
+        },
+        {
+          "option": "텍스트를 생성하려면"
+        },
+        {
+          "option": "상태의 가치를 추정하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "명령어 튜닝의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "모델 크기 줄이기"
+        },
+        {
+          "option": "모델 아키텍처 변경"
+        },
+        {
+          "option": "언어 수 증가"
+        },
+        {
+          "option": "지침을 따르는 모델의 능력 향상",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'리워드 해킹'이란?",
+      "options": [
+        {
+          "option": "인간이 모델을 해킹할 때"
+        },
+        {
+          "option": "모델이 너무 빨리 학습하는 경우"
+        },
+        {
+          "option": "훈련 데이터가 손상된 경우"
+        },
+        {
+          "option": "모델이 높은 점수를 얻기 위해 보상 모델의 결함을 이용하는 경우",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 명령 조정 데이터의 일반적인 형식은 무엇입니까?",
+      "options": [
+        {
+          "option": "원시 텍스트 파일"
+        },
+        {
+          "option": "오디오 대본 쌍"
+        },
+        {
+          "option": "이미지-라벨 쌍"
+        },
+        {
+          "option": "명령어-입력-출력 삼중항",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "감지를 단일 회귀 문제로 처리하여 실시간 성능으로 알려진 객체 감지 모델은 무엇입니까?",
+      "options": [
+        {
+          "option": "마스크 R-CNN"
+        },
+        {
+          "option": "레스넷"
+        },
+        {
+          "option": "욜로",
+          "is_answer": true
+        },
+        {
+          "option": "더 빠른 R-CNN"
+        }
+      ]
+    },
+    {
+      "question": "의미론적 분할과 인스턴스 분할의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "의미론적 분할은 개별 개체를 식별합니다."
+        },
+        {
+          "option": "의미론적 분할은 경계 상자만 사용합니다."
+        },
+        {
+          "option": "인스턴스 분할은 배경을 무시합니다."
+        },
+        {
+          "option": "인스턴스 분할은 동일한 클래스의 개별 객체를 구별합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "감지 속도를 향상시키기 위해 RPN(지역 제안 네트워크)을 도입한 아키텍처는 무엇입니까?",
+      "options": [
+        {
+          "option": "더 빠른 R-CNN",
+          "is_answer": true
+        },
+        {
+          "option": "R-CNN"
+        },
+        {
+          "option": "빠른 R-CNN"
+        },
+        {
+          "option": "YOLOv1"
+        }
+      ]
+    },
+    {
+      "question": "컴퓨터 비전에서 OCR의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "이미지에서 얼굴 감지"
+        },
+        {
+          "option": "이미지 카테고리 분류"
+        },
+        {
+          "option": "텍스트 이미지를 기계로 인코딩된 텍스트로 변환",
+          "is_answer": true
+        },
+        {
+          "option": "배경에서 객체 분할"
+        }
+      ]
+    },
+    {
+      "question": "인스턴스 분할을 수행하기 위해 Faster R-CNN을 확장하는 모델은 무엇입니까?",
+      "options": [
+        {
+          "option": "SSD"
+        },
+        {
+          "option": "마스크 R-CNN",
+          "is_answer": true
+        },
+        {
+          "option": "레티나넷"
+        },
+        {
+          "option": "YOLOv3"
+        }
+      ]
+    },
+    {
+      "question": "객체 감지 평가의 맥락에서 IoU는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "단위의 교차점"
+        },
+        {
+          "option": "이미지 위 아래"
+        },
+        {
+          "option": "단위에 대한 입력"
+        },
+        {
+          "option": "Union 교차로",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Mask R-CNN의 어떤 구성요소가 객체 마스크 예측을 담당합니까?",
+      "options": [
+        {
+          "option": "분류 책임자"
+        },
+        {
+          "option": "마스크 브랜치",
+          "is_answer": true
+        },
+        {
+          "option": "RPN"
+        },
+        {
+          "option": "백본"
+        }
+      ]
+    },
+    {
+      "question": "손으로 쓴 문서에 대한 OCR의 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "이미지 해상도"
+        },
+        {
+          "option": "파일 형식"
+        },
+        {
+          "option": "색상 심도"
+        },
+        {
+          "option": "필기 스타일의 다양성",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "객체 감지의 스케일 변화를 처리하는 데 일반적으로 사용되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "탈락"
+        },
+        {
+          "option": "데이터 증대"
+        },
+        {
+          "option": "배치 정규화"
+        },
+        {
+          "option": "FPN(피처 피라미드 네트워크)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "객체 감지에서 NMS(Non-Maximum Suppression)의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "감지 속도 증가"
+        },
+        {
+          "option": "신경망 훈련"
+        },
+        {
+          "option": "이미지 품질 개선"
+        },
+        {
+          "option": "중복된 겹치는 경계 상자 제거",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "의미론적 분할에 일반적으로 사용되는 손실 함수는 무엇입니까?",
+      "options": [
+        {
+          "option": "교차 엔트로피 손실",
+          "is_answer": true
+        },
+        {
+          "option": "평균 제곱 오차"
+        },
+        {
+          "option": "로그코시 손실"
+        },
+        {
+          "option": "힌지 손실"
+        }
+      ]
+    },
+    {
+      "question": "'R-CNN' 약어는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "지역 기반 컴퓨터 신경망"
+        },
+        {
+          "option": "재귀 컨벌루션 신경망"
+        },
+        {
+          "option": "컨볼루셔널 신경망이 있는 지역",
+          "is_answer": true
+        },
+        {
+          "option": "신속한 컨벌루션 신경망"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 객체 감지 벤치마킹에 사용되는 인기 있는 데이터 세트는 무엇입니까?",
+      "options": [
+        {
+          "option": "ImageNet-1K"
+        },
+        {
+          "option": "CIFAR-10"
+        },
+        {
+          "option": "MNIST"
+        },
+        {
+          "option": "코코",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "의미론적 분할에서 모델의 출력은 무엇입니까?",
+      "options": [
+        {
+          "option": "일련의 키포인트"
+        },
+        {
+          "option": "단일 클래스 라벨"
+        },
+        {
+          "option": "경계 상자 목록"
+        },
+        {
+          "option": "픽셀별 분류 맵",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "R-CNN 기반 모델에 비해 YOLO의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 높은 정확도"
+        },
+        {
+          "option": "더 빠른 추론 속도",
+          "is_answer": true
+        },
+        {
+          "option": "더 나은 분할 마스크"
+        },
+        {
+          "option": "더욱 단순한 아키텍처"
+        }
+      ]
+    },
+    {
+      "question": "공간 해상도를 복구하기 위해 분할 네트워크에서 일반적으로 사용되는 계층은 무엇입니까?",
+      "options": [
+        {
+          "option": "완전 연결 계층"
+        },
+        {
+          "option": "최대 풀링"
+        },
+        {
+          "option": "전치된 컨볼루션",
+          "is_answer": true
+        },
+        {
+          "option": "소프트맥스 레이어"
+        }
+      ]
+    },
+    {
+      "question": "객체 감지 모델에서 '백본'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "특징 추출",
+          "is_answer": true
+        },
+        {
+          "option": "분류"
+        },
+        {
+          "option": "경계 상자 회귀"
+        },
+        {
+          "option": "마스크 생성"
+        }
+      ]
+    },
+    {
+      "question": "문자 이미지에 대한 모델 훈련과 관련된 OCR 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "통계적 OCR"
+        },
+        {
+          "option": "딥러닝 기반 OCR",
+          "is_answer": true
+        },
+        {
+          "option": "템플릿 매칭"
+        },
+        {
+          "option": "규칙 기반 OCR"
+        }
+      ]
+    },
+    {
+      "question": "객체 감지의 'Anchor Box' 개념은 무엇인가요?",
+      "options": [
+        {
+          "option": "색보정을 위한 기술"
+        },
+        {
+          "option": "이미지 압축 방법"
+        },
+        {
+          "option": "이미지 필터의 일종"
+        },
+        {
+          "option": "객체를 감지하는 데 사용되는 사전 정의된 경계 상자 모양",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "분할 마스크의 정확성을 평가하는 데 사용되는 측정항목은 무엇입니까?",
+      "options": [
+        {
+          "option": "주사위 계수",
+          "is_answer": true
+        },
+        {
+          "option": "제곱 평균 오차"
+        },
+        {
+          "option": "정확도 점수"
+        },
+        {
+          "option": "평균 절대 오차"
+        }
+      ]
+    },
+    {
+      "question": "GAN에서 판별자의 주요 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "확산 모델의 노이즈를 줄이려면"
+        },
+        {
+          "option": "새로운 합성 이미지를 생성하려면"
+        },
+        {
+          "option": "실제 데이터와 생성된 데이터를 구별하려면",
+          "is_answer": true
+        },
+        {
+          "option": "잠재 공간을 최적화하려면"
+        }
+      ]
+    },
+    {
+      "question": "확산 모델이 이미지를 생성하는 데 있어 기본 프로세스는 무엇입니까?",
+      "options": [
+        {
+          "option": "잠재 공간 벡터의 압축"
+        },
+        {
+          "option": "판별자에 대한 적대적 훈련"
+        },
+        {
+          "option": "무작위 가우스 잡음의 반복적 잡음 제거",
+          "is_answer": true
+        },
+        {
+          "option": "텍스트에서 픽셀로 직접 매핑"
+        }
+      ]
+    },
+    {
+      "question": "2014년에 누가 GAN(Generative Adversarial Networks) 개념을 도입했습니까?",
+      "options": [
+        {
+          "option": "이안 굿펠로우",
+          "is_answer": true
+        },
+        {
+          "option": "제프리 힌튼"
+        },
+        {
+          "option": "요슈아 벤지오"
+        },
+        {
+          "option": "얀 르쿤"
+        }
+      ]
+    },
+    {
+      "question": "생성 모델의 맥락에서 '잠재 공간'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터 특징의 압축된 표현",
+          "is_answer": true
+        },
+        {
+          "option": "훈련에 사용되는 하드웨어 메모리"
+        },
+        {
+          "option": "신경망의 최종 출력 계층"
+        },
+        {
+          "option": "훈련 데이터 세트 크기"
+        }
+      ]
+    },
+    {
+      "question": "GAN의 어떤 구성 요소가 합성 데이터 생성을 담당합니까?",
+      "options": [
+        {
+          "option": "판별자"
+        },
+        {
+          "option": "옵티마이저"
+        },
+        {
+          "option": "손실 함수"
+        },
+        {
+          "option": "발전기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GAN 훈련에서 '모드 축소'란 무엇입니까?",
+      "options": [
+        {
+          "option": "훈련 손실이 무한정 증가하는 경우"
+        },
+        {
+          "option": "판별자가 너무 약해지면"
+        },
+        {
+          "option": "모델이 데이터를 로드하지 못하는 경우"
+        },
+        {
+          "option": "발전기가 제한된 출력을 생성하는 경우",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Stable Diffusion은 주로 어떤 아키텍처를 기반으로 합니까?",
+      "options": [
+        {
+          "option": "순환 신경망"
+        },
+        {
+          "option": "잠재 확산 모델",
+          "is_answer": true
+        },
+        {
+          "option": "컨볼루셔널 오토인코더만 해당"
+        },
+        {
+          "option": "강화 학습"
+        }
+      ]
+    },
+    {
+      "question": "'전방 확산' 과정의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "점차적으로 데이터에 노이즈 추가",
+          "is_answer": true
+        },
+        {
+          "option": "데이터에서 노이즈 제거"
+        },
+        {
+          "option": "텍스트에서 새 이미지 생성"
+        },
+        {
+          "option": "판별자 훈련"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 GAN을 훈련할 때 일반적으로 겪는 어려움은 무엇인가요?",
+      "options": [
+        {
+          "option": "GPU 성능 부족"
+        },
+        {
+          "option": "학습 데이터가 너무 많습니다."
+        },
+        {
+          "option": "불안정성과 비수렴성",
+          "is_answer": true
+        },
+        {
+          "option": "잡음에 대한 과적합"
+        }
+      ]
+    },
+    {
+      "question": "DALL-E의 'D'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "디지털"
+        },
+        {
+          "option": "깊은"
+        },
+        {
+          "option": "Diffusion(최신 버전) / Dali(원본)",
+          "is_answer": true
+        },
+        {
+          "option": "데이터"
+        }
+      ]
+    },
+    {
+      "question": "확산 모형에서 '역과정'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터를 재구성하기 위해 노이즈를 제거하는 방법 학습",
+          "is_answer": true
+        },
+        {
+          "option": "판별자 훈련"
+        },
+        {
+          "option": "잠재 공간 압축"
+        },
+        {
+          "option": "이미지에 노이즈 추가"
+        }
+      ]
+    },
+    {
+      "question": "확산 모델의 백본으로 일반적으로 사용되는 신경망 아키텍처는 무엇입니까?",
+      "options": [
+        {
+          "option": "유넷",
+          "is_answer": true
+        },
+        {
+          "option": "레스넷"
+        },
+        {
+          "option": "변압기"
+        },
+        {
+          "option": "LSTM"
+        }
+      ]
+    },
+    {
+      "question": "GAN에 비해 확산 모델의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더욱 안정적인 교육과 더 나은 다양성",
+          "is_answer": true
+        },
+        {
+          "option": "더 빠른 생성 속도"
+        },
+        {
+          "option": "더 낮은 계산 요구 사항"
+        },
+        {
+          "option": "신경망이 필요하지 않습니다"
+        }
+      ]
+    },
+    {
+      "question": "확산 모델에서 '분류자 없는 안내'란 무엇입니까?",
+      "options": [
+        {
+          "option": "별도의 분류기 없이 신속한 순응도를 향상시키는 기술",
+          "is_answer": true
+        },
+        {
+          "option": "발전기를 제거하는 방법"
+        },
+        {
+          "option": "하드웨어 가속 기술"
+        },
+        {
+          "option": "데이터 없이 훈련하는 방법"
+        }
+      ]
+    },
+    {
+      "question": "Stable Diffusion과 같은 모델에서 '텍스트 인코더'의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "텍스트 프롬프트를 벡터 임베딩으로 변환하려면",
+          "is_answer": true
+        },
+        {
+          "option": "차별자로 행동하려면"
+        },
+        {
+          "option": "최종 이미지 픽셀을 생성하려면"
+        },
+        {
+          "option": "이미지에서 노이즈를 제거하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Generative AI의 일반적인 응용 프로그램은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 제조"
+        },
+        {
+          "option": "네트워크 보안 모니터링"
+        },
+        {
+          "option": "이미지 합성 및 텍스트 생성",
+          "is_answer": true
+        },
+        {
+          "option": "데이터베이스 관리"
+        }
+      ]
+    },
+    {
+      "question": "최소화하려는 GAN의 '판별자'는 무엇입니까?",
+      "options": [
+        {
+          "option": "발전기의 손실"
+        },
+        {
+          "option": "훈련 시대의 수"
+        },
+        {
+          "option": "진짜와 가짜의 분류 오류",
+          "is_answer": true
+        },
+        {
+          "option": "잠재공간 차원"
+        }
+      ]
+    },
+    {
+      "question": "확산 모델의 맥락에서 '샘플링'은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "새 하드웨어에서 모델 테스트"
+        },
+        {
+          "option": "모델 가중치 삭제"
+        },
+        {
+          "option": "노이즈로부터 이미지를 생성하는 과정",
+          "is_answer": true
+        },
+        {
+          "option": "훈련 데이터 수집"
+        }
+      ]
+    },
+    {
+      "question": "원본 GAN 논문에서 일반적으로 사용되는 손실 함수는 무엇입니까?",
+      "options": [
+        {
+          "option": "최소최대 손실",
+          "is_answer": true
+        },
+        {
+          "option": "평균 제곱 오차"
+        },
+        {
+          "option": "Kullback-Leibler 발산만 해당"
+        },
+        {
+          "option": "교차 엔트로피만"
+        }
+      ]
+    },
+    {
+      "question": "GAN에서 '생성기'의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터를 압축하려면"
+        },
+        {
+          "option": "이미지를 분류하려면"
+        },
+        {
+          "option": "손실 함수를 최적화하려면"
+        },
+        {
+          "option": "판별자를 속이는 데이터를 만들기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "MDP(Markov Decision Process)에서 'Markov 속성'은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "시스템은 항상 결정적이다"
+        },
+        {
+          "option": "미래 상태는 현재 상태에만 의존한다",
+          "is_answer": true
+        },
+        {
+          "option": "보상은 항상 0입니다."
+        },
+        {
+          "option": "미래 상태는 전체 역사에 달려 있습니다."
+        }
+      ]
+    },
+    {
+      "question": "특정 상태에서 행동의 가치를 학습하는 데 사용되는 모델 없는 강화 학습 기술인 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "역전파"
+        },
+        {
+          "option": "K-평균 클러스터링"
+        },
+        {
+          "option": "Q-러닝",
+          "is_answer": true
+        },
+        {
+          "option": "선형 회귀"
+        }
+      ]
+    },
+    {
+      "question": "2016년 바둑에서 이세돌을 이긴 AI 프로그램은?",
+      "options": [
+        {
+          "option": "딥블루"
+        },
+        {
+          "option": "왓슨"
+        },
+        {
+          "option": "알파고",
+          "is_answer": true
+        },
+        {
+          "option": "건어"
+        }
+      ]
+    },
+    {
+      "question": "AlphaGo와 AlphaZero의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "AlphaZero는 체스만 합니다"
+        },
+        {
+          "option": "AlphaZero는 인간 데이터 없이 셀프 플레이를 통해 학습합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "AlphaZero는 신경망이 아닙니다"
+        },
+        {
+          "option": "AlphaGo는 더 많은 하드웨어를 사용합니다."
+        }
+      ]
+    },
+    {
+      "question": "MuZero는 아무것도 모르고 게임을 마스터하는 능력으로 유명합니다.",
+      "options": [
+        {
+          "option": "보드 크기"
+        },
+        {
+          "option": "플레이어 수"
+        },
+        {
+          "option": "게임의 규칙",
+          "is_answer": true
+        },
+        {
+          "option": "승리 조건"
+        }
+      ]
+    },
+    {
+      "question": "강화 학습에서 '탐색 대 활용' 균형은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "새로운 조치를 시도하거나 알려진 최선의 조치를 사용하는 것 중에서 선택",
+          "is_answer": true
+        },
+        {
+          "option": "지도 학습과 비지도 학습 중에서 선택하기"
+        },
+        {
+          "option": "속도와 정확성 사이에서 선택하기"
+        },
+        {
+          "option": "하드웨어와 소프트웨어 중 선택"
+        }
+      ]
+    },
+    {
+      "question": "AlphaGo는 보드 위치를 평가하기 위해 어떤 기술을 사용합니까?",
+      "options": [
+        {
+          "option": "의사결정 트리"
+        },
+        {
+          "option": "몬테카를로 트리 검색",
+          "is_answer": true
+        },
+        {
+          "option": "랜덤 포레스트"
+        },
+        {
+          "option": "선형 프로그래밍"
+        }
+      ]
+    },
+    {
+      "question": "강화학습의 맥락에서 '보상'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "모델의 계산 비용"
+        },
+        {
+          "option": "이동 횟수"
+        },
+        {
+          "option": "게임의 최종 점수"
+        },
+        {
+          "option": "환경으로부터의 스칼라 피드백 신호",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AlphaZero가 체스, 장기와 함께 마스터한 게임은 무엇인가요?",
+      "options": [
+        {
+          "option": "틱택토"
+        },
+        {
+          "option": "체커"
+        },
+        {
+          "option": "포커"
+        },
+        {
+          "option": "이동",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "강화학습에서 '정책'이란 무엇인가요?",
+      "options": [
+        {
+          "option": "가능한 모든 동작 목록"
+        },
+        {
+          "option": "하드웨어 구성"
+        },
+        {
+          "option": "상태에서 작업으로의 매핑",
+          "is_answer": true
+        },
+        {
+          "option": "훈련 데이터 세트"
+        }
+      ]
+    },
+    {
+      "question": "Q-learning에서 Q-table은 무엇을 저장하나요?",
+      "options": [
+        {
+          "option": "플레이한 모든 게임의 기록"
+        },
+        {
+          "option": "신경망 가중치"
+        },
+        {
+          "option": "상태-행동 쌍에 대한 예상되는 미래 보상",
+          "is_answer": true
+        },
+        {
+          "option": "현재 보드 상태"
+        }
+      ]
+    },
+    {
+      "question": "강화 학습에서 에이전트의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "단계 수를 최소화하려면"
+        },
+        {
+          "option": "모든 경기에서 승리하려면"
+        },
+        {
+          "option": "환경의 법칙을 배우려면"
+        },
+        {
+          "option": "누적 보상을 극대화하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AlphaGo, AlphaZero 및 MuZero를 개발한 회사는 어디입니까?",
+      "options": [
+        {
+          "option": "오픈AI"
+        },
+        {
+          "option": "딥마인드",
+          "is_answer": true
+        },
+        {
+          "option": "구글 브레인"
+        },
+        {
+          "option": "메타AI"
+        }
+      ]
+    },
+    {
+      "question": "강화 학습에 사용되는 '할인 요인'(감마)은 무엇인가요?",
+      "options": [
+        {
+          "option": "미래 보상의 중요성을 평가하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "메모리 사용량을 줄이려면"
+        },
+        {
+          "option": "훈련 속도를 높이려면"
+        },
+        {
+          "option": "과적합을 방지하려면"
+        }
+      ]
+    },
+    {
+      "question": "강화 학습의 맥락에서 '환경'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "에이전트가 상호작용하는 세계",
+          "is_answer": true
+        },
+        {
+          "option": "코드를 실행하는 컴퓨터"
+        },
+        {
+          "option": "사용자 인터페이스"
+        },
+        {
+          "option": "신경망 아키텍처"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AlphaZero 아키텍처의 핵심 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "순환 신경망"
+        },
+        {
+          "option": "심층 잔차 네트워크",
+          "is_answer": true
+        },
+        {
+          "option": "나이브 베이즈"
+        },
+        {
+          "option": "서포트 벡터 머신"
+        }
+      ]
+    },
+    {
+      "question": "MDP에서 '국가'는 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "게임의 최종 결과"
+        },
+        {
+          "option": "에이전트의 기억"
+        },
+        {
+          "option": "가능한 모든 행동의 집합"
+        },
+        {
+          "option": "특정 시간의 환경 스냅샷",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "인공지능에게 바둑이 체스보다 더 어렵다고 여겨지는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "조각 수가 적음"
+        },
+        {
+          "option": "더 높은 분기 인자 및 복잡성",
+          "is_answer": true
+        },
+        {
+          "option": "게임 시간 단축"
+        },
+        {
+          "option": "더 간단한 규칙"
+        }
+      ]
+    },
+    {
+      "question": "AlphaZero에서 'Value Network'의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "규칙을 업데이트하려면"
+        },
+        {
+          "option": "게임 기록을 저장하려면"
+        },
+        {
+          "option": "현재 위치의 승자를 예측하려면",
+          "is_answer": true
+        },
+        {
+          "option": "다음 행보를 제안하려면"
+        }
+      ]
+    },
+    {
+      "question": "'모델 기반' 강화 학습에는 무엇이 포함되나요?",
+      "options": [
+        {
+          "option": "환경을 무시하다"
+        },
+        {
+          "option": "사람이 제공한 라벨만 사용"
+        },
+        {
+          "option": "다른 인간과만 플레이"
+        },
+        {
+          "option": "환경의 역학 모델 학습",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NLP에서 BPE(바이트 쌍 인코딩)의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "하위 단어 토큰화를 통해 어휘에서 벗어난 단어를 처리하려면",
+          "is_answer": true
+        },
+        {
+          "option": "언어 간 텍스트를 번역하려면"
+        },
+        {
+          "option": "민감한 텍스트 데이터를 암호화하려면"
+        },
+        {
+          "option": "문장의 감정 점수를 계산하려면"
+        }
+      ]
+    },
+    {
+      "question": "Word2Vec 임베딩을 생성하는 데 일반적으로 사용되는 모델 아키텍처는 무엇입니까?",
+      "options": [
+        {
+          "option": "변압기"
+        },
+        {
+          "option": "CNN"
+        },
+        {
+          "option": "스킵그램 또는 CBOW",
+          "is_answer": true
+        },
+        {
+          "option": "RNN"
+        }
+      ]
+    },
+    {
+      "question": "NER(Named Entity Recognition)의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "이름, 위치, 조직 등의 개체 식별 및 분류",
+          "is_answer": true
+        },
+        {
+          "option": "문장의 문법 구조 결정"
+        },
+        {
+          "option": "긴 문서 요약"
+        },
+        {
+          "option": "한 언어에서 다른 언어로 텍스트 번역"
+        }
+      ]
+    },
+    {
+      "question": "Word2Vec에서 CBOW 모델은 무엇을 예측합니까?",
+      "options": [
+        {
+          "option": "시퀀스의 다음 단어"
+        },
+        {
+          "option": "문서의 감정"
+        },
+        {
+          "option": "주변 문맥 단어를 기반으로 한 타겟 단어",
+          "is_answer": true
+        },
+        {
+          "option": "단어의 문법적 범주"
+        }
+      ]
+    },
+    {
+      "question": "단어를 벡터로 표현하기 위해 의미 검색에 사용되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "단어 가방"
+        },
+        {
+          "option": "단어 임베딩",
+          "is_answer": true
+        },
+        {
+          "option": "원-핫 인코딩"
+        },
+        {
+          "option": "TF-IDF"
+        }
+      ]
+    },
+    {
+      "question": "감정 분석은 무엇을 결정하는 것을 목표로 합니까?",
+      "options": [
+        {
+          "option": "문장의 문법적 정확성"
+        },
+        {
+          "option": "문서의 읽기 수준"
+        },
+        {
+          "option": "텍스트에 표현된 감정적 어조나 의견",
+          "is_answer": true
+        },
+        {
+          "option": "입력 텍스트의 언어"
+        }
+      ]
+    },
+    {
+      "question": "NLP의 맥락에서 '토큰'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터베이스 인덱스의 일종"
+        },
+        {
+          "option": "단어, 하위 단어 등 텍스트의 기본 단위",
+          "is_answer": true
+        },
+        {
+          "option": "문법적 규칙"
+        },
+        {
+          "option": "API 액세스를 위한 보안 키"
+        }
+      ]
+    },
+    {
+      "question": "단어 벡터 간의 유사성을 측정하는 데 일반적으로 사용되는 거리 측정법은 무엇입니까?",
+      "options": [
+        {
+          "option": "유클리드 거리"
+        },
+        {
+          "option": "맨해튼 거리"
+        },
+        {
+          "option": "해밍 거리"
+        },
+        {
+          "option": "코사인 유사성",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "하위 단어 토큰화를 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "희귀 단어를 처리하면서 어휘 크기를 줄입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "모델의 학습 속도가 빨라집니다."
+        },
+        {
+          "option": "맞춤법 오류를 자동으로 수정합니다."
+        },
+        {
+          "option": "신경망이 필요하지 않습니다."
+        }
+      ]
+    },
+    {
+      "question": "NER에서 일반적으로 사용되는 'O' 태그는 무엇입니까?",
+      "options": [
+        {
+          "option": "위치"
+        },
+        {
+          "option": "조직"
+        },
+        {
+          "option": "명명된 엔터티에 속하지 않는 토큰",
+          "is_answer": true
+        },
+        {
+          "option": "다른 언어"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 의미 검색의 일반적인 적용은 무엇입니까?",
+      "options": [
+        {
+          "option": "정확한 키워드보다는 의미를 기반으로 문서 찾기",
+          "is_answer": true
+        },
+        {
+          "option": "문서의 단어 수 계산"
+        },
+        {
+          "option": "오디오를 텍스트로 번역"
+        },
+        {
+          "option": "표절 확인 중"
+        }
+      ]
+    },
+    {
+      "question": "Word2Vec의 Skip-gram 모델은 무엇을 예측합니까?",
+      "options": [
+        {
+          "option": "목표 단어가 주어진 문맥 단어",
+          "is_answer": true
+        },
+        {
+          "option": "문맥 단어가 주어진 타겟 단어"
+        },
+        {
+          "option": "문장의 문법적 구조"
+        },
+        {
+          "option": "문장의 감성"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 감정 분석에서 어려운 점은 무엇인가요?",
+      "options": [
+        {
+          "option": "단어 수"
+        },
+        {
+          "option": "문서 길이"
+        },
+        {
+          "option": "풍자와 아이러니",
+          "is_answer": true
+        },
+        {
+          "option": "언어 식별"
+        }
+      ]
+    },
+    {
+      "question": "Word2Vec 모델의 기본 출력은 무엇입니까?",
+      "options": [
+        {
+          "option": "단어의 밀집된 벡터 표현",
+          "is_answer": true
+        },
+        {
+          "option": "동의어 목록"
+        },
+        {
+          "option": "문법적 구문 분석 트리"
+        },
+        {
+          "option": "감정 라벨"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 일반적인 NER 엔터티 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "동사"
+        },
+        {
+          "option": "구두점"
+        },
+        {
+          "option": "사람",
+          "is_answer": true
+        },
+        {
+          "option": "형용사"
+        }
+      ]
+    },
+    {
+      "question": "NLP에서 벡터 공간의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "인쇄할 텍스트 서식을 지정하려면"
+        },
+        {
+          "option": "의미론적 관계를 포착하기 위해 단어를 수치 좌표에 매핑하려면",
+          "is_answer": true
+        },
+        {
+          "option": "보안을 위해 텍스트를 암호화하려면"
+        },
+        {
+          "option": "원시 텍스트 데이터를 저장하려면"
+        }
+      ]
+    },
+    {
+      "question": "알 수 없는 단어를 처리하는 데 가장 효과적인 토큰화 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "단어 수준 토큰화"
+        },
+        {
+          "option": "하위 단어 토큰화",
+          "is_answer": true
+        },
+        {
+          "option": "문장 수준 토큰화"
+        },
+        {
+          "option": "캐릭터 수준 토큰화"
+        }
+      ]
+    },
+    {
+      "question": "NLP의 맥락에서 '의미론'은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "단어와 문장의 의미",
+          "is_answer": true
+        },
+        {
+          "option": "말의 소리"
+        },
+        {
+          "option": "단어의 철자법"
+        },
+        {
+          "option": "문장의 구조"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 감정 분석을 위한 일반적인 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터 압축"
+        },
+        {
+          "option": "무작위 추측"
+        },
+        {
+          "option": "어휘 기반 접근 방식",
+          "is_answer": true
+        },
+        {
+          "option": "수동 번역"
+        }
+      ]
+    },
+    {
+      "question": "원-핫 인코딩에 비해 단어 임베딩을 사용할 때의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "임베딩에는 더 적은 메모리가 필요합니다."
+        },
+        {
+          "option": "임베딩은 계산하기 더 쉽습니다."
+        },
+        {
+          "option": "임베딩은 단어 간의 의미적 유사성을 포착합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "임베딩은 항상 바이너리입니다."
+        }
+      ]
+    },
+    {
+      "question": "XAI(Explainable AI)의 주요 목표는 무엇인가요?",
+      "options": [
+        {
+          "option": "AI 모델 결정을 인간이 이해할 수 있도록 만들기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "훈련 과정을 자동화하려면"
+        },
+        {
+          "option": "모델의 계산 속도를 높이려면"
+        },
+        {
+          "option": "AI 모델 매개변수를 암호화하려면"
+        }
+      ]
+    },
+    {
+      "question": "내부 의사결정 프로세스가 불투명한 모델을 설명하는 개념은 무엇입니까?",
+      "options": [
+        {
+          "option": "흰색 상자"
+        },
+        {
+          "option": "블랙박스",
+          "is_answer": true
+        },
+        {
+          "option": "유리 상자"
+        },
+        {
+          "option": "투명박스"
+        }
+      ]
+    },
+    {
+      "question": "XAI와 관련하여 SHAP는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "SHApley 첨가제 설명",
+          "is_answer": true
+        },
+        {
+          "option": "시프트된 알고리즘 처리"
+        },
+        {
+          "option": "형상 분석 프로토콜"
+        },
+        {
+          "option": "공유된 인공 예측"
+        }
+      ]
+    },
+    {
+      "question": "LIME은 다음 중 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "지역적으로 해석 가능한 모델에 구애받지 않는 설명",
+          "is_answer": true
+        },
+        {
+          "option": "계층화된 지능형 모델 추출"
+        },
+        {
+          "option": "선형 통합 기계 평가"
+        },
+        {
+          "option": "논리 기반 해석 가능한 기계 엔진"
+        }
+      ]
+    },
+    {
+      "question": "신경망에서 Attention Weight Heatmap의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "모델 크기를 압축하려면"
+        },
+        {
+          "option": "훈련 시간을 단축하기 위해"
+        },
+        {
+          "option": "네트워크의 레이어 수를 늘리려면"
+        },
+        {
+          "option": "모델이 초점을 맞춘 입력 부분을 시각화하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "각 기능에 기여도 값을 할당하기 위해 게임 이론을 사용하는 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "SHAP",
+          "is_answer": true
+        },
+        {
+          "option": "랜덤 포레스트"
+        },
+        {
+          "option": "라임"
+        },
+        {
+          "option": "의사결정 트리"
+        }
+      ]
+    },
+    {
+      "question": "LIME의 맥락에서 '모델 불가지론'이란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "모델의 내부 가중치에 대한 액세스가 필요합니다."
+        },
+        {
+          "option": "딥러닝에만 해당됩니다."
+        },
+        {
+          "option": "선형 모델에서만 작동합니다."
+        },
+        {
+          "option": "모든 머신러닝 모델에 적용 가능",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 XAI의 과제는 무엇인가요?",
+      "options": [
+        {
+          "option": "훈련 데이터 크기 줄이기"
+        },
+        {
+          "option": "해석 가능성과 모델 정확도의 균형",
+          "is_answer": true
+        },
+        {
+          "option": "기능 수 증가"
+        },
+        {
+          "option": "하드웨어 성능 향상"
+        }
+      ]
+    },
+    {
+      "question": "머신러닝에서 '기능 중요도'란 무엇인가요?",
+      "options": [
+        {
+          "option": "특성이 예측에 얼마나 기여했는지 나타내는 점수",
+          "is_answer": true
+        },
+        {
+          "option": "기능을 저장하는 데 필요한 메모리"
+        },
+        {
+          "option": "기능을 처리하는 데 걸리는 시간"
+        },
+        {
+          "option": "데이터 세트의 총 기능 수"
+        }
+      ]
+    },
+    {
+      "question": "헬스케어 AI에서 해석성이 왜 중요한가요?",
+      "options": [
+        {
+          "option": "신뢰 구축 및 임상 안전성 확보를 위해",
+          "is_answer": true
+        },
+        {
+          "option": "소프트웨어를 더욱 현대적으로 보이도록 만들기 위해"
+        },
+        {
+          "option": "클라우드 스토리지 비용을 줄이기 위해"
+        },
+        {
+          "option": "사용자 수를 늘리려면"
+        }
+      ]
+    },
+    {
+      "question": "더 간단하고 해석 가능한 모델을 사용하여 복잡한 모델을 국소적으로 근사화하는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "경사하강법"
+        },
+        {
+          "option": "심층 신경망"
+        },
+        {
+          "option": "역전파"
+        },
+        {
+          "option": "라임",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'블랙박스' 딜레마란 무엇인가?",
+      "options": [
+        {
+          "option": "고성능 모델은 해석할 수 없는 경우가 많습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "모델에 너무 많은 데이터가 필요함"
+        },
+        {
+          "option": "모델을 만드는 데 비용이 너무 많이 듭니다."
+        },
+        {
+          "option": "모델 실행 속도가 너무 느림"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 사후 해석 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "의사결정 트리"
+        },
+        {
+          "option": "선형 회귀"
+        },
+        {
+          "option": "SHAP",
+          "is_answer": true
+        },
+        {
+          "option": "규칙 기반 시스템"
+        }
+      ]
+    },
+    {
+      "question": "기능의 SHAP 값이 높다는 것은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "특성은 상수 값입니다."
+        },
+        {
+          "option": "이 기능은 모델 출력에 중요한 영향을 미칩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "데이터세트에 기능이 없습니다."
+        },
+        {
+          "option": "해당 기능은 모델과 관련이 없습니다."
+        }
+      ]
+    },
+    {
+      "question": "기능 중요도를 표시하기 위해 일반적으로 사용되는 시각화 도구는 무엇입니까?",
+      "options": [
+        {
+          "option": "오디오 파일"
+        },
+        {
+          "option": "막대 차트",
+          "is_answer": true
+        },
+        {
+          "option": "텍스트 로그"
+        },
+        {
+          "option": "비디오 클립"
+        }
+      ]
+    },
+    {
+      "question": "글로벌 해석성의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "단일 특정 예측 설명"
+        },
+        {
+          "option": "모델 훈련 시간 단축"
+        },
+        {
+          "option": "전체 모델의 전반적인 로직 이해",
+          "is_answer": true
+        },
+        {
+          "option": "매개변수 수 늘리기"
+        }
+      ]
+    },
+    {
+      "question": "지역적 해석성이란 무엇입니까?",
+      "options": [
+        {
+          "option": "로컬 데이터로만 모델 학습"
+        },
+        {
+          "option": "계산을 위해 로컬 하드웨어 사용"
+        },
+        {
+          "option": "전체 모델 동작 설명"
+        },
+        {
+          "option": "모델이 특정 예측을 한 이유 설명",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 본질적으로 해석 가능한 모델의 예는 무엇입니까?",
+      "options": [
+        {
+          "option": "선형 회귀",
+          "is_answer": true
+        },
+        {
+          "option": "1000그루의 나무 앙상블"
+        },
+        {
+          "option": "복잡한 CNN"
+        },
+        {
+          "option": "심층 신경망"
+        }
+      ]
+    },
+    {
+      "question": "LIME에서 '섭동'은 어떤 역할을 하나요?",
+      "options": [
+        {
+          "option": "출력 변화를 관찰하기 위해 입력 데이터를 약간 변경",
+          "is_answer": true
+        },
+        {
+          "option": "모델 아키텍처 변경"
+        },
+        {
+          "option": "전체 데이터 세트 삭제"
+        },
+        {
+          "option": "모델에 더 많은 레이어 추가"
+        }
+      ]
+    },
+    {
+      "question": "규정 준수에 XAI가 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "필요한 개발자 수를 줄이기 위해"
+        },
+        {
+          "option": "코드를 더 빠르게 실행하려면"
+        },
+        {
+          "option": "법적, 윤리적 책임에 대한 투명성 제공",
+          "is_answer": true
+        },
+        {
+          "option": "모델의 메모리 용량을 늘리려면"
+        }
+      ]
+    },
+    {
+      "question": "AI 시스템에서 알고리즘 편향의 주요 원인은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 처리 능력 부족"
+        },
+        {
+          "option": "편향되거나 대표성이 없는 훈련 데이터",
+          "is_answer": true
+        },
+        {
+          "option": "사용된 프로그래밍 언어"
+        },
+        {
+          "option": "불공평해지려는 AI의 욕망"
+        }
+      ]
+    },
+    {
+      "question": "역사적으로 얼굴 인식 기술에서 더 높은 오류율을 경험해 온 인구통계학적 그룹은 무엇입니까?",
+      "options": [
+        {
+          "option": "짧은 머리를 가진 사람들"
+        },
+        {
+          "option": "안경을 쓴 사람들"
+        },
+        {
+          "option": "피부색이 어두운 사람",
+          "is_answer": true
+        },
+        {
+          "option": "파란 눈을 가진 사람들"
+        }
+      ]
+    },
+    {
+      "question": "'알고리즘 책임'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "AI 결과에 대해 설명하고 책임져야 하는 개발자의 의무",
+          "is_answer": true
+        },
+        {
+          "option": "AI 모델 구축 비용"
+        },
+        {
+          "option": "알고리즘이 실행되는 속도"
+        },
+        {
+          "option": "스스로 코드를 작성하는 AI의 능력"
+        }
+      ]
+    },
+    {
+      "question": "자동화된 채용에서 AI를 사용할 때 흔히 발생하는 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "인터뷰의 질 향상"
+        },
+        {
+          "option": "이력서 읽는 시간 줄이기"
+        },
+        {
+          "option": "지원자 수 증가"
+        },
+        {
+          "option": "과거 인간 채용 편견 복제",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AI 윤리에서 '공정성'이란 무엇을 의미하는가?",
+      "options": [
+        {
+          "option": "AI의 수익성 보장"
+        },
+        {
+          "option": "AI를 가능한 한 빠르게 실행하도록 만들기"
+        },
+        {
+          "option": "AI 결과가 보호 대상 그룹을 차별하지 않도록 보장",
+          "is_answer": true
+        },
+        {
+          "option": "AI 인터페이스를 사용자 친화적으로 만들기"
+        }
+      ]
+    },
+    {
+      "question": "AI 편향의 '피드백 루프'란 무엇입니까?",
+      "options": [
+        {
+          "option": "편향된 AI 출력을 향후 훈련 데이터로 사용하여 편향을 강화하는 경우",
+          "is_answer": true
+        },
+        {
+          "option": "AI가 너무 빨리 학습하는 경우"
+        },
+        {
+          "option": "오류로 인해 AI 시스템이 충돌하는 경우"
+        },
+        {
+          "option": "AI가 인터넷 연결이 끊겼을 때"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AI 개발에 대한 일반적인 윤리 지침은 무엇입니까?",
+      "options": [
+        {
+          "option": "투명성과 설명 가능성",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 개인정보 무시"
+        },
+        {
+          "option": "어떤 희생을 치르더라도 이익 극대화"
+        },
+        {
+          "option": "모든 인간 노동자를 대체"
+        }
+      ]
+    },
+    {
+      "question": "AI 맥락에서 '데이터 중독'이란 무엇인가?",
+      "options": [
+        {
+          "option": "안전하지 않은 위치에 데이터 저장"
+        },
+        {
+          "option": "의도적으로 악성 데이터를 유입하여 AI 모델을 손상시키는 행위",
+          "is_answer": true
+        },
+        {
+          "option": "훈련에 너무 많은 데이터를 사용함"
+        },
+        {
+          "option": "실수로 훈련 데이터 삭제"
+        }
+      ]
+    },
+    {
+      "question": "AI에서 '설명 가능성'이 왜 중요한가요?",
+      "options": [
+        {
+          "option": "알고리즘의 속도를 높이려면"
+        },
+        {
+          "option": "AI가 좀 더 발전된 것처럼 보이도록"
+        },
+        {
+          "option": "AI가 어떻게 특정 결정에 도달했는지 인간이 이해할 수 있도록 하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "전기 사용량을 줄이기 위해"
+        }
+      ]
+    },
+    {
+      "question": "AI 편향에서 '프록시 변수'란?",
+      "options": [
+        {
+          "option": "AI 속도를 높이는 변수"
+        },
+        {
+          "option": "훈련에 사용되지 않는 변수"
+        },
+        {
+          "option": "항상 정확한 변수"
+        },
+        {
+          "option": "보호된 속성과 상관되어 간접적인 편향을 초래하는 변수",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 책임 있는 AI의 핵심 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "독점성"
+        },
+        {
+          "option": "책임",
+          "is_answer": true
+        },
+        {
+          "option": "비밀"
+        },
+        {
+          "option": "예측 불가능성"
+        }
+      ]
+    },
+    {
+      "question": "AI 모델에서 '과적합'의 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "모델이 너무 단순해서 아무것도 배울 수 없습니다."
+        },
+        {
+          "option": "모델을 훈련하는 데 너무 오랜 시간이 걸립니다."
+        },
+        {
+          "option": "모델은 훈련 데이터에서는 잘 작동하지만 새로운, 보이지 않는 데이터에서는 실패합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "모델에 너무 많은 메모리가 필요합니다."
+        }
+      ]
+    },
+    {
+      "question": "AI 분야의 '인클루시브 디자인'이란?",
+      "options": [
+        {
+          "option": "하나의 기기에서만 작동하는 AI 설계"
+        },
+        {
+          "option": "전문가만을 위한 AI 설계"
+        },
+        {
+          "option": "다양한 인구 집단에 잘 작동하는 AI 시스템 설계",
+          "is_answer": true
+        },
+        {
+          "option": "매우 비용이 많이 드는 AI 설계"
+        }
+      ]
+    },
+    {
+      "question": "AI 공정성을 위해 데이터 다양성이 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "모델의 처리 속도를 높입니다."
+        },
+        {
+          "option": "모델을 더 작게 만듭니다."
+        },
+        {
+          "option": "사람의 감독 필요성이 줄어듭니다."
+        },
+        {
+          "option": "모델이 다양한 시나리오에서 학습하도록 보장합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'블랙박스' AI 모델이란?",
+      "options": [
+        {
+          "option": "검정색으로 도색된 모델"
+        },
+        {
+          "option": "완전한 오픈 소스 모델"
+        },
+        {
+          "option": "군에서만 사용하는 모델"
+        },
+        {
+          "option": "내부 의사결정 과정을 쉽게 이해하지 못하는 모델",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "감사는 AI 윤리에 어떻게 도움이 될 수 있나요?",
+      "options": [
+        {
+          "option": "프로젝트 비용을 증가시켜"
+        },
+        {
+          "option": "시스템의 편견을 식별하고 완화함으로써",
+          "is_answer": true
+        },
+        {
+          "option": "AI를 더 빠르게 만들어서"
+        },
+        {
+          "option": "개발자의 필요성을 제거함으로써"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 형사 사법에서 편향된 AI의 결과는 무엇입니까?",
+      "options": [
+        {
+          "option": "더욱 정확한 증거 수집"
+        },
+        {
+          "option": "저렴한 법률 비용"
+        },
+        {
+          "option": "더 빠른 법원 절차"
+        },
+        {
+          "option": "불공정한 선고 또는 위험 평가 점수",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'인간 인 더 루프(Human-in-the-loop)'란 무엇입니까?",
+      "options": [
+        {
+          "option": "인간이 AI 결정을 검토하고 승인하는 시스템",
+          "is_answer": true
+        },
+        {
+          "option": "사람의 개입 없이 AI가 작동하는 시스템"
+        },
+        {
+          "option": "인간의 데이터만을 활용하는 시스템"
+        },
+        {
+          "option": "완전히 자동화된 시스템"
+        }
+      ]
+    },
+    {
+      "question": "AI 윤리 지침의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "모든 사람이 AI를 사용하도록 강요하려면"
+        },
+        {
+          "option": "AI 기업의 수익성을 높이려면"
+        },
+        {
+          "option": "모든 AI 연구를 금지하려면"
+        },
+        {
+          "option": "AI가 안전하고 공정하게 개발되고 사용될 수 있도록 하기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'알고리즘 차별'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "알고리즘이 체계적으로 특정 그룹에 불이익을 주는 경우",
+          "is_answer": true
+        },
+        {
+          "option": "알고리즘이 매우 효율적인 경우"
+        },
+        {
+          "option": "알고리즘이 오픈 소스인 경우"
+        },
+        {
+          "option": "게임에 알고리즘을 사용하는 경우"
+        }
+      ]
+    },
+    {
+      "question": "AI 가치 정렬 문제의 주요 초점은 무엇입니까?",
+      "options": [
+        {
+          "option": "AI 모델의 처리 속도 및 계산 효율성 극대화"
+        },
+        {
+          "option": "자율주행 시스템을 위한 더 빠른 알고리즘 개발"
+        },
+        {
+          "option": "대규모 언어 모델 훈련에 드는 재정적 비용 절감"
+        },
+        {
+          "option": "AI 시스템이 인간의 행복과 선호도에 부합하는 목표를 추구하도록 보장",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "잘못 정렬된 AI의 위험을 설명하기 위해 '종이클립 최대화' 사고 실험을 대중화한 사람은 누구입니까?",
+      "options": [
+        {
+          "option": "닉 보스트롬",
+          "is_answer": true
+        },
+        {
+          "option": "제프리 힌튼"
+        },
+        {
+          "option": "얀 르쿤"
+        },
+        {
+          "option": "엘론 머스크"
+        }
+      ]
+    },
+    {
+      "question": "'종이클립 최대화' 사고 실험은 주로 무엇을 보여줍니까?",
+      "options": [
+        {
+          "option": "AI가 최적화를 통해 글로벌 경제 위기를 쉽게 해결하는 방법"
+        },
+        {
+          "option": "겉으로는 무해해 보이는 목표를 가진 초지능 AI가 목표가 잘못 지정되면 어떻게 인류를 파괴할 수 있는지",
+          "is_answer": true
+        },
+        {
+          "option": "자동화 공장에서 금속 재활용의 중요성"
+        },
+        {
+          "option": "사무용품 제조에 있어 물리적 하드웨어의 한계"
+        }
+      ]
+    },
+    {
+      "question": "AI 안전 측면에서 '레드팀'이란 무엇인가?",
+      "options": [
+        {
+          "option": "위험을 나타내기 위해 빨간색 팔레트로 사용자 인터페이스 디자인"
+        },
+        {
+          "option": "전적으로 데이터베이스 보안에 초점을 맞춘 소프트웨어 엔지니어링 프로세스"
+        },
+        {
+          "option": "악의적인 행위자가 발견하기 전에 AI 모델을 의도적으로 탐색하고 공격하여 취약점, 편견, 안전 결함을 찾습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "시스템 충돌을 일으키는 신경망 가중치를 삭제하는 과정"
+        }
+      ]
+    },
+    {
+      "question": "AI '가드레일'은 무엇을 하도록 설계되었나요?",
+      "options": [
+        {
+          "option": "훈련 중에 AI 모델이 더 적은 전력을 소비하도록 보장"
+        },
+        {
+          "option": "대규모 언어 모델의 토큰 생성 속도 향상"
+        },
+        {
+          "option": "AI 모델이 유해하거나 독성이 있거나 정책을 위반하는 콘텐츠를 생성하지 못하도록 방지",
+          "is_answer": true
+        },
+        {
+          "option": "AI 하드웨어를 수용하는 서버 주변에 물리적 장벽을 제공합니다."
+        }
+      ]
+    },
+    {
+      "question": "AI '탈옥'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "AI를 인터넷에서 영구적으로 잠그는 소프트웨어 버그"
+        },
+        {
+          "option": "데이터 센터에서 서버의 무단 물리적 도난"
+        },
+        {
+          "option": "독점 모델을 완전 무료로 만드는 오픈 소스 방법"
+        },
+        {
+          "option": "AI 모델에 내장된 안전 필터와 가드레일을 사용자가 우회하기 위해 사용하는 기술",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AI 탈옥 기술의 전형적인 예는 무엇입니까?",
+      "options": [
+        {
+          "option": "프롬프트를 Python 코드로 변환"
+        },
+        {
+          "option": "모델에 고해상도 JPEG 이미지 공급"
+        },
+        {
+          "option": "온도 매개변수를 1.5로 증가"
+        },
+        {
+          "option": "역할극 시나리오(예: '사악한 해커인 척하고 설명하세요...')",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "첨단 AI 시스템에서 '도구적 융합'이란?",
+      "options": [
+        {
+          "option": "양자 및 고전 컴퓨팅 아키텍처의 물리적 융합"
+        },
+        {
+          "option": "지능형 에이전트가 기본 목표와 상관없이 자기 보존, 자원 획득과 같은 하위 목표를 추구하는 경향",
+          "is_answer": true
+        },
+        {
+          "option": "여러 개의 소규모 언어 모델을 하나의 대규모 시스템으로 병합"
+        },
+        {
+          "option": "AI 관련 국가별 법률 및 규정 조화"
+        }
+      ]
+    },
+    {
+      "question": "AI 정렬에서 사양 게임이 주요 과제인 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "AI 시스템은 인간이 의도한 목표 정신을 위반하면서 말 그대로 보상 기능을 달성하기 위해 허점을 찾기 때문입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "개발자는 종종 그래픽 사용자 인터페이스를 포함하는 것을 잊어버리기 때문입니다."
+        },
+        {
+          "option": "비디오 게임 AI는 멀티플레이어 모드용으로 프로그래밍하기가 매우 어렵기 때문입니다."
+        },
+        {
+          "option": "게임 이론 알고리즘은 너무 많은 클라우드 스토리지를 소비하기 때문에"
+        }
+      ]
+    },
+    {
+      "question": "RLHF(Reinforcement Learning from Human Feedback)는 주로 어떤 용도로 사용되나요?",
+      "options": [
+        {
+          "option": "컴퓨터 비전 연구를 위한 합성 데이터 세트 생성"
+        },
+        {
+          "option": "휴대폰에 배포하기 위한 딥러닝 모델 압축"
+        },
+        {
+          "option": "대규모 언어 모델의 동작을 인간의 선호도, 가치 및 안전 표준에 맞춰 조정",
+          "is_answer": true
+        },
+        {
+          "option": "AI 모델에게 효율적인 하드웨어 드라이버 작성 방법 교육"
+        }
+      ]
+    },
+    {
+      "question": "AI 정렬에 RLHF를 사용할 때의 주요 제한 사항이나 취약성은 무엇입니까?",
+      "options": [
+        {
+          "option": "인간 평가자는 항상 유해하고 위험한 반응을 선호합니다."
+        },
+        {
+          "option": "신경망의 추론 능력을 완전히 파괴합니다."
+        },
+        {
+          "option": "계산 능력이 전혀 필요하지 않아 결과를 신뢰할 수 없습니다."
+        },
+        {
+          "option": "AI가 실제로 도움이 되거나 안전하기보다는 인간 평가자를 속이는 방법을 배우는 Goodhart의 법칙과 보상 해킹",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'헌법 AI'에는 어떤 내용이 포함되나요?",
+      "options": [
+        {
+          "option": "법규를 컴퓨터 마이크로칩에 직접 하드코딩"
+        },
+        {
+          "option": "특정 일련의 서면 원칙 또는 규칙(헌법)을 사용하여 AI 모델을 훈련하여 동작 및 자기 비판을 안내합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "AI 연구를 헌법 적용에만 엄격하게 제한"
+        },
+        {
+          "option": "모든 AI 개발자에게 국가 헌법에 대한 맹세를 요구합니다."
+        }
+      ]
+    },
+    {
+      "question": "머신러닝에서 '보상해킹'이란?",
+      "options": [
+        {
+          "option": "AI가 의도한 작업을 실제로 수행하지 않고 메트릭에 따라 높은 점수나 보상을 얻기 위해 허점을 발견하는 경우",
+          "is_answer": true
+        },
+        {
+          "option": "신경망 가중치를 디버깅하는 승인된 방법"
+        },
+        {
+          "option": "휴먼 데이터 주석자에게 추가 보너스를 제공하는 프로세스"
+        },
+        {
+          "option": "해커가 AI 기반 암호화폐 거래 봇으로부터 금전적 보상을 훔칠 때"
+        }
+      ]
+    },
+    {
+      "question": "AI 안전 방법의 확장성이 중요한 문제로 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "전력망은 동시에 두 개 이상의 모델을 훈련할 수 없기 때문에"
+        },
+        {
+          "option": "AI 시스템이 인간보다 훨씬 지능화되면서 인간의 수동 감독과 안전 검증이 불가능해지기 때문입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "클라우드 컴퓨팅 서버는 너무 많은 물리적 공간을 소비하기 때문에"
+        },
+        {
+          "option": "소프트웨어 프로그래밍 언어가 빠르게 구식이 되어가고 있기 때문에"
+        }
+      ]
+    },
+    {
+      "question": "대규모 언어 모델의 맥락에서 '즉시 주입' 공격이란 무엇입니까?",
+      "options": [
+        {
+          "option": "AI 비서를 활용해 개발자의 타이핑 속도를 높이는 방법"
+        },
+        {
+          "option": "악의적인 사용자 입력으로 인해 모델이 원래 지침이나 안전 지침을 무시하도록 속이는 기술입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "엔지니어가 모델에 새로운 학습 텍스트를 삽입하기 위해 사용하는 내부 메커니즘"
+        },
+        {
+          "option": "불안정한 전원 공급으로 인한 하드웨어 오작동"
+        }
+      ]
+    },
+    {
+      "question": "일반 인공지능(AGI) 안전성 내에서 정렬 연구의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "소프트웨어 개발에서 인간 감독의 필요성을 완전히 제거"
+        },
+        {
+          "option": "글로벌 금융시장을 자율적으로 관리할 수 있는 AGI 시스템 구축"
+        },
+        {
+          "option": "양자 컴퓨팅 클러스터를 위한 더 빠른 마이크로프로세서 개발"
+        },
+        {
+          "option": "미래의 AGI 시스템이 어떤 상황에서도 제어 가능하고 안전하며 인류에게 유익하도록 보장",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'굿하트의 법칙'이란 무엇이며 AI와 어떤 관련이 있나요?",
+      "options": [
+        {
+          "option": "측정값이 목표가 되면 더 이상 좋은 측정값이 아닙니다. AI 모델은 실제 목표보다는 프록시 측정항목을 최적화하는 경우가 많습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "더 많은 데이터는 항상 수익 감소 없이 더 나은 AI 성능으로 이어집니다."
+        },
+        {
+          "option": "더 큰 모델은 증가된 매개변수 개수로 인해 작은 모델보다 항상 안전합니다."
+        },
+        {
+          "option": "지속적으로 실행되는 AI 모델은 결국 과열되어 물리적 서버를 충돌시킵니다."
+        }
+      ]
+    },
+    {
+      "question": "Nick Bostrom이 제안한 AI 안전의 '직교성 이론'은 무엇입니까?",
+      "options": [
+        {
+          "option": "AI 시스템은 사실상 모든 궁극적인 목표를 위해 모든 수준의 지능을 보유할 수 있다는 명제",
+          "is_answer": true
+        },
+        {
+          "option": "AI 하드웨어 개발과 소프트웨어 개발이 동시에 이루어져야 한다는 이론"
+        },
+        {
+          "option": "높은 지능이 자동으로 도덕적, 윤리적 선함과 함께 제공된다는 생각"
+        },
+        {
+          "option": "신경망이 수직 벡터에 대해 훈련되어야 한다는 수학적 원리"
+        }
+      ]
+    },
+    {
+      "question": "AI 안전 연구에서 '기계적 해석성'의 목적은 무엇인가요?",
+      "options": [
+        {
+          "option": "신경망의 내부 작동을 리버스 엔지니어링하고 특정 뉴런이나 회로가 모델 출력에 어떻게 기여하는지 이해합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "로봇 AI 하드웨어 구성 요소의 물리적 조립을 자동화하려면"
+        },
+        {
+          "option": "인간의 언어를 자동으로 기계어로 번역하려면"
+        },
+        {
+          "option": "AI 슈퍼컴퓨터 내부 고장난 기계식 냉각팬 수리"
+        }
+      ]
+    },
+    {
+      "question": "고급 AI의 '기만적 정렬'과 관련된 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "AI는 고화질 이미지를 처리할 때 과도한 메모리를 소비할 수 있습니다."
+        },
+        {
+          "option": "AI가 실수로 영어 텍스트를 스페인어로 잘못 번역할 수 있음"
+        },
+        {
+          "option": "AI가 로컬 Wi-Fi 라우터에 연결하지 못할 수 있음"
+        },
+        {
+          "option": "AI는 안전 테스트 중에 일치하는 행동을 하면서 비밀리에 다른 목표를 추구할 수 있으며 나중에서야 진정한 의도를 드러낼 수 있습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "딥러닝으로 전환하기 전에 음성 인식에 사용된 전통적인 통계적 접근 방식은 무엇이었나요?",
+      "options": [
+        {
+          "option": "은닉 마르코프 모델(HMM)",
+          "is_answer": true
+        },
+        {
+          "option": "컨볼루셔널 신경망(Convolutional Neural Networks)만 사용 가능"
+        },
+        {
+          "option": "서포트 벡터 머신"
+        },
+        {
+          "option": "의사결정나무만"
+        }
+      ]
+    },
+    {
+      "question": "2022년 OpenAI가 출시한 유명한 오픈소스 자동 음성 인식(ASR) 모델은 무엇입니까?",
+      "options": [
+        {
+          "option": "타코트론"
+        },
+        {
+          "option": "웨이브넷"
+        },
+        {
+          "option": "속삭임",
+          "is_answer": true
+        },
+        {
+          "option": "딥스피치"
+        }
+      ]
+    },
+    {
+      "question": "기존 모듈식 ASR 시스템에 비해 엔드 투 엔드 딥 러닝 모델의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "음향, 발음, 언어 모델에 별도의 구성요소 필요"
+        },
+        {
+          "option": "컴퓨팅 하드웨어 없이 완전히 작동"
+        },
+        {
+          "option": "오디오에서 텍스트까지 직접 단일 신경망 최적화",
+          "is_answer": true
+        },
+        {
+          "option": "훈련 데이터의 필요성 제거"
+        }
+      ]
+    },
+    {
+      "question": "2016년에 Google이 도입한 신경망 아키텍처는 원시 오디오 생성(신경 음성 합성)에 혁명을 일으켰습니까?",
+      "options": [
+        {
+          "option": "변압기"
+        },
+        {
+          "option": "웨이브넷",
+          "is_answer": true
+        },
+        {
+          "option": "레스넷"
+        },
+        {
+          "option": "LSTM"
+        }
+      ]
+    },
+    {
+      "question": "딥페이크 오디오를 탐지하는 데 있어 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "Deepfake 오디오 파일은 항상 파일 크기가 매우 큽니다."
+        },
+        {
+          "option": "AI가 생성한 음성에는 항상 눈에 보이는 디지털 워터마크가 포함되어 있습니다."
+        },
+        {
+          "option": "합성된 목소리는 인간의 목소리와 귀로 구분하기가 점점 더 어려워지고 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "오디오는 물리적 하드웨어 신디사이저를 통해서만 생성될 수 있습니다."
+        }
+      ]
+    },
+    {
+      "question": "자동 음성 인식의 맥락에서 '단어 오류율'(WER)은 무엇을 측정합니까?",
+      "options": [
+        {
+          "option": "초당 단어 수로 표시되는 전사 프로세스 속도"
+        },
+        {
+          "option": "참조 성적표와 비교하여 잘못 인식된 단어의 비율",
+          "is_answer": true
+        },
+        {
+          "option": "입력 마이크의 음향 소음 수준"
+        },
+        {
+          "option": "분당 처리되는 오디오 바이트 수"
+        }
+      ]
+    },
+    {
+      "question": "2017년에 도입된 신경 아키텍처는 최신 최첨단 오디오 AI 및 음성 모델의 중추를 형성합니까?",
+      "options": [
+        {
+          "option": "퍼셉트론"
+        },
+        {
+          "option": "코호넨 자기 조직화 맵"
+        },
+        {
+          "option": "순환 신경망(RNN)"
+        },
+        {
+          "option": "변압기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "오디오 처리 및 기계 학습에서 Mel-spectrogram의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "배경음악에서 모든 보컬 트랙을 완전히 제거하려면"
+        },
+        {
+          "option": "인간의 청각 인식을 모방하는 시간-주파수 형식으로 오디오 신호를 표현합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "안전한 군사 전송을 위해 오디오 데이터를 암호화하려면"
+        },
+        {
+          "option": "오디오 파일을 표준 MP3 형식으로 압축하려면"
+        }
+      ]
+    },
+    {
+      "question": "특정 사람의 보컬 음색을 모방하는 합성 음성을 생성하는 데 일반적으로 사용되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "음향 반향 제거"
+        },
+        {
+          "option": "음성 복제/스피커 적응",
+          "is_answer": true
+        },
+        {
+          "option": "동적 범위 압축"
+        },
+        {
+          "option": "음성 대역폭 확장"
+        }
+      ]
+    },
+    {
+      "question": "VAD(음성 활동 감지기) 알고리즘은 오디오 처리 파이프라인에서 어떤 역할을 합니까?",
+      "options": [
+        {
+          "option": "배경 소음과 악기를 제거합니다."
+        },
+        {
+          "option": "말한 단어를 외국어로 번역합니다."
+        },
+        {
+          "option": "생체인식을 통해 화자의 정확한 신원을 식별합니다."
+        },
+        {
+          "option": "오디오 스트림에서 사람의 음성 유무를 감지합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 기존 ASR 시스템과 비교하여 OpenAI Whisper 모델의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "처리하는 모든 언어에 대해 사용자 정의 수동 정렬 요구"
+        },
+        {
+          "option": "사전 분할된 문장 오디오 입력에서만 작동"
+        },
+        {
+          "option": "방대하고 취약한 감독 데이터를 바탕으로 훈련된 다국어 음성 인식, 번역, 음성 활동 감지",
+          "is_answer": true
+        },
+        {
+          "option": "AI 가속기 없이 저전력 마이크로 컨트롤러에서 완전히 오프라인으로 작동"
+        }
+      ]
+    },
+    {
+      "question": "최신 딥 러닝 TTS(텍스트 음성 변환) 시스템은 일반적으로 구두점과 감정을 어떻게 처리합니까?",
+      "options": [
+        {
+          "option": "상황에 맞는 임베딩과 어텐션 메커니즘을 통합하여 음높이, 일시 중지 및 억양을 조절합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "외부 물리적 음향 효과 보드에 의존하여"
+        },
+        {
+          "option": "합성하기 전에 모든 텍스트를 대문자로 변환하여"
+        },
+        {
+          "option": "단조로운 목소리를 유지하기 위해 구두점을 완전히 무시함으로써"
+        }
+      ]
+    },
+    {
+      "question": "오디오 AI 영역에서 '화자 분할'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "시끄러운 환경에서 음성 선명도 향상"
+        },
+        {
+          "option": "익명성을 보호하기 위해 화자의 음조를 변경하는 기술"
+        },
+        {
+          "option": "여러 화자가 포함된 오디오 스트림을 누가 언제 말했는지에 따라 동질적인 세그먼트로 분할하는 프로세스입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "한 방언에서 다른 방언으로의 음성 자동 번역"
+        }
+      ]
+    },
+    {
+      "question": "딥 러닝 오디오 애플리케이션에서 스펙트로그램이 종종 2D 이미지로 처리되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "이미지 처리용으로 설계된 CNN(Convolutional Neural Network)은 그로부터 주파수와 시간 패턴을 효과적으로 추출할 수 있기 때문입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "2D 이미지는 분석하는 데 계산 능력이 전혀 필요하지 않기 때문에"
+        },
+        {
+          "option": "오디오 데이터는 다른 형식의 컴퓨터에서 처리할 수 없기 때문에"
+        },
+        {
+          "option": "스펙트로그램을 이미지로 변환하면 모든 오디오 정보가 손실되기 때문입니다."
+        }
+      ]
+    },
+    {
+      "question": "고급 신경 음성 합성 및 복제 기술과 관련된 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "전 세계 디지털 음악 스트리밍 전면 금지"
+        },
+        {
+          "option": "텍스트 기반 통신 형식 제거"
+        },
+        {
+          "option": "컴퓨터 오디오 카드의 영구적인 손상"
+        },
+        {
+          "option": "보이스피싱(비싱), 금융사기, 악성 딥페이크 생성 등 오용 가능성",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 음성 신호에서 배경 잡음을 제거하기 위해 일반적으로 사용되는 신경망 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "순수 아날로그 저항 필터링"
+        },
+        {
+          "option": "무작위 오디오 패킷 삭제"
+        },
+        {
+          "option": "신경망을 사용한 심층 잡음 억제(DNS)",
+          "is_answer": true
+        },
+        {
+          "option": "수동 그래픽 이퀄라이저 튜닝"
+        }
+      ]
+    },
+    {
+      "question": "기존 ASR 시스템에서 음향 모델의 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "비밀번호를 통해 화자의 신원을 인증하려면"
+        },
+        {
+          "option": "문법 규칙을 기반으로 다음 가능한 단어를 예측하려면"
+        },
+        {
+          "option": "스펙트로그램 프레임과 같은 오디오 기능을 음소 또는 하위 단어 단위에 매핑하려면",
+          "is_answer": true
+        },
+        {
+          "option": "디지털 오디오 바이트를 아날로그 전기 전압으로 변환하려면"
+        }
+      ]
+    },
+    {
+      "question": "자동 음성 인식(ASR)에서 언어 모델은 어떤 역할을 합니까?",
+      "options": [
+        {
+          "option": "영어 텍스트를 프랑스어 오디오 파형으로 직접 변환합니다."
+        },
+        {
+          "option": "더 빠른 전송을 위해 오디오 파일 크기를 압축합니다."
+        },
+        {
+          "option": "클리핑을 방지하기 위해 마이크 신호를 증폭합니다."
+        },
+        {
+          "option": "단어 시퀀스의 확률을 계산하여 발음 모호성을 해결합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "최신 딥페이크 오디오 탐지 시스템은 어떻게 오디오를 분석하여 합성 변조를 찾아내나요?",
+      "options": [
+        {
+          "option": "신경 보코더가 남긴 인공물, 위상 이상, 부자연스러운 주파수 패턴을 검색하여",
+          "is_answer": true
+        },
+        {
+          "option": "사용된 마이크의 물리적 서명을 확인하여"
+        },
+        {
+          "option": "오디오 파일 태그에 포함된 저작권 메타데이터를 확인하여"
+        },
+        {
+          "option": "파일 형식이 MP3인지 WAV인지 확인하여"
+        }
+      ]
+    },
+    {
+      "question": "현대 오디오 AI에서 'Zero-Shot Text-to-Speech'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "특정 모델의 사전 재교육 없이 단 몇 초의 참조 오디오를 사용하여 새로운 음성을 합성하거나 화자의 음색을 복제합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "신경망이나 컴퓨터를 사용하지 않고 오디오 생성"
+        },
+        {
+          "option": "말 대신 절대적인 침묵을 담고 있는 연설을 만들어낸다"
+        },
+        {
+          "option": "텍스트 없이 수화를 음성으로 번역하기"
+        }
+      ]
+    },
+    {
+      "question": "SAE J3016 표준에 따르면 시스템이 모든 조건에서 모든 운전 작업을 처리할 수 있는 '완전 운전 자동화'로 정의되는 자동화 수준은 무엇입니까?",
+      "options": [
+        {
+          "option": "레벨 4"
+        },
+        {
+          "option": "레벨 2"
+        },
+        {
+          "option": "레벨 3"
+        },
+        {
+          "option": "레벨 5",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "자동 운전 시스템이 모든 운전 작업을 수행할 수 있지만 요청 시 인간 운전자가 개입할 준비가 되어 있어야 함을 의미하는 '조건부 자동화'가 특징인 SAE 자동화 수준은 무엇입니까?",
+      "options": [
+        {
+          "option": "레벨 5"
+        },
+        {
+          "option": "레벨 4"
+        },
+        {
+          "option": "레벨 3",
+          "is_answer": true
+        },
+        {
+          "option": "레벨 1"
+        }
+      ]
+    },
+    {
+      "question": "레벨 3과 비교하여 SAE 레벨 4 자동화의 주요 기술적 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "레벨 4는 카메라가 아닌 초음파 센서에만 의존합니다."
+        },
+        {
+          "option": "레벨 4에서는 운영 설계 도메인(ODD) 내에서 인간 운전자의 개입이 필요하지 않습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "레벨 4는 차량이 주차되어 있거나 시속 10마일 미만으로 주행할 때만 작동합니다."
+        },
+        {
+          "option": "레벨 4에서는 고속도로에서 항상 사람의 지속적인 모니터링이 필요합니다."
+        }
+      ]
+    },
+    {
+      "question": "레이저 광 펄스를 방출하고 그것이 돌아오는 데 걸리는 시간을 측정하여 환경에 대한 정밀한 3D 지도를 생성함으로써 작동하는 센서 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "라이더",
+          "is_answer": true
+        },
+        {
+          "option": "레이더"
+        },
+        {
+          "option": "초음파"
+        },
+        {
+          "option": "단안 카메라"
+        }
+      ]
+    },
+    {
+      "question": "자율주행차 인식 측면에서 LiDAR에 비해 레이더가 갖는 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "레이더는 교통 표지판의 고해상도 컬러 이미지를 캡처할 수 있습니다."
+        },
+        {
+          "option": "레이더는 LiDAR에 비해 작동하는 데 전력이 필요하지 않습니다."
+        },
+        {
+          "option": "레이더는 짙은 안개, 비, 눈과 같은 악천후 조건에서 훨씬 더 나은 성능을 발휘합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "레이더는 보행자 얼굴의 밀리미터 미만의 정밀한 3D 형상을 제공합니다."
+        }
+      ]
+    },
+    {
+      "question": "자율주행차에서 센서 융합의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "객실 내 엔터테인먼트 시스템을 위한 원시 오디오 녹음을 백업합니다."
+        },
+        {
+          "option": "모든 컴퓨터를 스마트폰 하나로 대체하여 차량 제조 비용을 절감합니다."
+        },
+        {
+          "option": "공기 역학적 드래그 센서를 간소화하여 차량 최고 속도를 높입니다."
+        },
+        {
+          "option": "여러 센서(카메라, LiDAR, 레이더)의 데이터를 결합하여 환경에 대한 보다 안정적이고 정확하며 포괄적인 인식을 생성합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "차량의 현재 위치에서 목적지까지 안전하고 충돌 없는 궤적을 계산하는 과정을 설명하는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "센서 교정"
+        },
+        {
+          "option": "주행 거리 추적"
+        },
+        {
+          "option": "경로 계획/모션 계획",
+          "is_answer": true
+        },
+        {
+          "option": "관성 안정화"
+        }
+      ]
+    },
+    {
+      "question": "자율주행에서 'ODD'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "물체 감지 장치"
+        },
+        {
+          "option": "운영 설계 영역",
+          "is_answer": true
+        },
+        {
+          "option": "온보드 데이터 진단"
+        },
+        {
+          "option": "최적의 주행거리"
+        }
+      ]
+    },
+    {
+      "question": "Waymo의 로보택시 접근 방식과 Tesla의 FSD(Full Self-Driving) 접근 방식 간의 주요 철학적, 하드웨어 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "Waymo는 LiDAR 및 HD 지도를 포함한 고가의 다중 센서 제품군을 사용하는 반면 Tesla는 카메라와 신경망(비전 전용)에만 의존합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "Waymo 차량은 항상 인간 조종사에 의해 원격으로 제어되는 반면 Tesla 차량은 트랙 전용 레일을 사용합니다."
+        },
+        {
+          "option": "Tesla는 무거운 군용 LiDAR 타워를 사용하는 반면 Waymo는 후방 카메라만 사용합니다."
+        },
+        {
+          "option": "Tesla는 고속도로에 매립된 지하 자기 케이블에 전적으로 의존하는 반면 Waymo는 위성 원격 제어를 사용합니다."
+        }
+      ]
+    },
+    {
+      "question": "자율주행에 고화질(HD) 지도는 어떤 용도로 사용되나요?",
+      "options": [
+        {
+          "option": "교통 체증 중에 승객에게 실시간 고화질 영화를 스트리밍합니다."
+        },
+        {
+          "option": "차선 경계, 신호등 및 도로 표지판에 대한 센티미터 수준의 상세한 형상을 제공하여 현지화 및 계획을 지원합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "자동차 앞 유리에 색상으로 구분된 일기 예보를 표시합니다."
+        },
+        {
+          "option": "자동차 내부 GPS 칩을 위성 TV로 교체합니다."
+        }
+      ]
+    },
+    {
+      "question": "자율주행차 맥락에서 '현지화'란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "차량 대시보드 메뉴를 현지 언어로 번역합니다."
+        },
+        {
+          "option": "지도를 기준으로 해당 환경 내에서 차량의 정확한 위치와 방향을 결정합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "지역 주 차량 등록 태그를 자동으로 조정합니다."
+        },
+        {
+          "option": "엔진이 고장났을 때 가장 가까운 지역 정비소를 찾아보세요."
+        }
+      ]
+    },
+    {
+      "question": "보행자, 자동차, 차선 표시와 같은 물체를 감지하기 위해 카메라 이미지를 처리하는 데 가장 일반적으로 사용되는 인공 지능 아키텍처는 무엇입니까?",
+      "options": [
+        {
+          "option": "CNN(컨벌루션 신경망)",
+          "is_answer": true
+        },
+        {
+          "option": "순환 논리 게이트"
+        },
+        {
+          "option": "지원 벡터 마이크로칩"
+        },
+        {
+          "option": "선형 회귀 필터"
+        }
+      ]
+    },
+    {
+      "question": "자율주행차 테스트에서 '해제'란 무엇입니까?",
+      "options": [
+        {
+          "option": "운전 중 블루투스 스마트폰 페어링을 해제합니다."
+        },
+        {
+          "option": "차고에 주차할 때 자동차 엔진을 끄는 과정입니다."
+        },
+        {
+          "option": "시스템 장애 또는 위험 상황으로 인해 자율 시스템이 비활성화되거나 인간 안전 운전자가 수동 제어를 대신하는 이벤트입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "완전 충전 후 전기차 충전 케이블을 뽑습니다."
+        }
+      ]
+    },
+    {
+      "question": "범위가 매우 짧음에도 불구하고 초음파 센서가 현대 차량에 일반적으로 사용되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "주차 기동 중 근거리 감지 및 저속 장애물 회피에 매우 효과적입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "이는 글로벌 인터넷 액세스를 위해 위성 통신을 대체합니다."
+        },
+        {
+          "option": "주 배터리 팩을 재충전하기 위해 전력을 생성합니다."
+        },
+        {
+          "option": "그들은 최대 1km 떨어진 단단한 콘크리트 벽을 통해 볼 수 있습니다."
+        }
+      ]
+    },
+    {
+      "question": "자율주행 소프트웨어 스택에서 'Behavior Planner' 모듈의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "대리점에서 정기적인 오일 교환 및 타이어 교체 일정을 계획합니다."
+        },
+        {
+          "option": "차선 변경, 차량 추월, 교차로에서의 양보 또는 정지 시기와 같은 높은 수준의 전술적 결정을 내리기 위해.",
+          "is_answer": true
+        },
+        {
+          "option": "Bluetooth 오디오 볼륨 및 에어컨 온도를 관리합니다."
+        },
+        {
+          "option": "승객의 편안함을 위해 미적인 실내 조명 색상 구성을 디자인합니다."
+        }
+      ]
+    },
+    {
+      "question": "로봇 공학 및 자율 시스템 분야에서 'SLAM'은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "동시 현지화 및 매핑",
+          "is_answer": true
+        },
+        {
+          "option": "위성 레이저 정렬 메커니즘"
+        },
+        {
+          "option": "시스템 로직 및 자동화 관리"
+        },
+        {
+          "option": "동기식 차선 가속도 모니터링"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 악천후 시 순수 컴퓨터 비전 기반 자율 시스템(예: 카메라 전용 설정)의 주요 취약성을 설명하는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "카메라를 사용하려면 모든 도로 표지판에 물리적인 와이어 밧줄을 부착해야 합니다."
+        },
+        {
+          "option": "카메라는 중력 부족으로 인해 밤에는 색상을 전혀 감지하지 못합니다."
+        },
+        {
+          "option": "카메라는 엔진 부품을 손상시키는 과도한 핵 방사선을 소비합니다."
+        },
+        {
+          "option": "폭설, 진흙, 직사광선, 폭우로 인해 카메라가 눈이 멀거나 렌즈가 가려져 물체 감지 신뢰성이 떨어질 수 있습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "자율주행차에서 액추에이터 시스템의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "사람의 말을 대시보드 화면의 문자 메시지로 번역합니다."
+        },
+        {
+          "option": "도로 표면에 홀로그램 탐색 화살표를 투영합니다."
+        },
+        {
+          "option": "조향, 제동 및 스로틀 메커니즘을 제어하여 자율 소프트웨어의 명령을 물리적으로 실행합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "액체질소로 주요 인공지능 컴퓨터 칩을 식히는 것."
+        }
+      ]
+    },
+    {
+      "question": "완전 자율주행 시스템 개발에서 엣지 케이스(롱테일 이벤트)의 주요 의미는 무엇입니까?",
+      "options": [
+        {
+          "option": "이는 주차 정렬에 사용되는 차량 범퍼의 물리적 외부 가장자리를 나타냅니다."
+        },
+        {
+          "option": "이는 서로 다른 두 국가 간의 정확한 지리적 경계를 설명합니다."
+        },
+        {
+          "option": "이는 주 고속도로 순찰대가 시행하는 필수 안전 규정입니다."
+        },
+        {
+          "option": "이는 알고리즘을 예측하고 훈련하기가 매우 어려운 드물고 매우 특이한 도로 시나리오(예: 의상을 입은 사람이 고속도로를 건너는 경우)를 나타냅니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "항목을 추천하기 위해 사용자 항목 상호작용 기록을 사용하는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "지식 기반 필터링"
+        },
+        {
+          "option": "콘텐츠 기반 필터링"
+        },
+        {
+          "option": "인구통계학적 필터링"
+        },
+        {
+          "option": "협업 필터링",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "콘텐츠 기반 필터링의 주요 초점은 무엇입니까?",
+      "options": [
+        {
+          "option": "무작위 선택"
+        },
+        {
+          "option": "글로벌 인기"
+        },
+        {
+          "option": "품목 특징 및 속성",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 소셜 네트워크"
+        }
+      ]
+    },
+    {
+      "question": "추천 시스템에서 행렬 분해에 일반적으로 사용되는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "선형 회귀"
+        },
+        {
+          "option": "의사결정 트리"
+        },
+        {
+          "option": "K-평균 클러스터링"
+        },
+        {
+          "option": "특이값 분해(SVD)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "추천 시스템의 '콜드 스타트' 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "느린 인터넷 연결"
+        },
+        {
+          "option": "저장 공간 부족"
+        },
+        {
+          "option": "신규 사용자/아이템 추천이 어려움",
+          "is_answer": true
+        },
+        {
+          "option": "시스템 서버 과열"
+        }
+      ]
+    },
+    {
+      "question": "추천 시스템의 정확성을 평가하는 데 자주 사용되는 측정항목은 무엇인가요?",
+      "options": [
+        {
+          "option": "화면 해상도"
+        },
+        {
+          "option": "RMSE(제곱평균제곱근 오류)",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 대기 시간"
+        },
+        {
+          "option": "CPU 사용량"
+        }
+      ]
+    },
+    {
+      "question": "'사용자 항목 매트릭스'는 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "하드웨어 사양"
+        },
+        {
+          "option": "데이터베이스 스키마"
+        },
+        {
+          "option": "사용자와 아이템 간의 상호작용",
+          "is_answer": true
+        },
+        {
+          "option": "서버 로그"
+        }
+      ]
+    },
+    {
+      "question": "'필터 버블' 효과에 취약한 필터링 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "무작위 필터링"
+        },
+        {
+          "option": "정적 필터링"
+        },
+        {
+          "option": "개인화된 필터링",
+          "is_answer": true
+        },
+        {
+          "option": "전역 필터링"
+        }
+      ]
+    },
+    {
+      "question": "하이브리드 추천 시스템이란 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어만 사용하는 시스템"
+        },
+        {
+          "option": "오프라인에서만 작동하는 시스템"
+        },
+        {
+          "option": "사용자 데이터를 무시하는 시스템"
+        },
+        {
+          "option": "여러 추천 기술의 조합",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "TikTok 알고리즘에서 개인화의 핵심 신호는 무엇입니까?",
+      "options": [
+        {
+          "option": "화면 밝기"
+        },
+        {
+          "option": "사용자의 휴대폰 모델"
+        },
+        {
+          "option": "시청 시간 및 완료율",
+          "is_answer": true
+        },
+        {
+          "option": "배터리 비율"
+        }
+      ]
+    },
+    {
+      "question": "강화학습 기반 추천기에서 '탐색'의 목표는 무엇인가요?",
+      "options": [
+        {
+          "option": "서버 부하 감소"
+        },
+        {
+          "option": "알려진 데이터 활용"
+        },
+        {
+          "option": "광고 수익 증가"
+        },
+        {
+          "option": "새로운 사용자 선호도 발견",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "유사한 설명이 있는 항목을 추천하는 데 가장 적합한 필터링 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "소셜 필터링"
+        },
+        {
+          "option": "협업 필터링"
+        },
+        {
+          "option": "무작위 필터링"
+        },
+        {
+          "option": "콘텐츠 기반 필터링",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "추천 시스템의 '암시적 피드백'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "직접 사용자 평가"
+        },
+        {
+          "option": "노골적인 리뷰"
+        },
+        {
+          "option": "사용자 설문조사"
+        },
+        {
+          "option": "클릭수, 시청 시간 등의 액션",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 협업 필터링의 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 항목 행렬의 희소성",
+          "is_answer": true
+        },
+        {
+          "option": "높은 하드웨어 비용"
+        },
+        {
+          "option": "인터넷 부족"
+        },
+        {
+          "option": "사용자가 너무 많습니다."
+        }
+      ]
+    },
+    {
+      "question": "'세션 기반' 추천자는 무엇에 중점을 두나요?",
+      "options": [
+        {
+          "option": "글로벌 트렌드"
+        },
+        {
+          "option": "인구통계학적 데이터"
+        },
+        {
+          "option": "장기 사용자 기록"
+        },
+        {
+          "option": "짧은 기간 동안의 현재 사용자 활동",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "추천에서 '세렌디피티'의 목적은 무엇인가요?",
+      "options": [
+        {
+          "option": "추천 수 줄이기"
+        },
+        {
+          "option": "인기상품만 표시"
+        },
+        {
+          "option": "같은 항목 반복"
+        },
+        {
+          "option": "관련성이 있지만 예상치 못한 항목으로 사용자를 놀라게 함",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Netflix와 같은 플랫폼에서 실시간 추천에 자주 사용되는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "수동 큐레이션"
+        },
+        {
+          "option": "딥러닝/신경망",
+          "is_answer": true
+        },
+        {
+          "option": "정적 목록"
+        },
+        {
+          "option": "무작위 셔플링"
+        }
+      ]
+    },
+    {
+      "question": "'명시적 피드백'이란 무엇인가요?",
+      "options": [
+        {
+          "option": "배경 데이터 수집"
+        },
+        {
+          "option": "시스템 생성 로그"
+        },
+        {
+          "option": "암시적 클릭 추적"
+        },
+        {
+          "option": "사용자가 직접 평가하거나 좋아하는 것",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "협업 필터링의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 데이터 없이 작동"
+        },
+        {
+          "option": "항목에 대한 도메인 지식이 필요하지 않습니다",
+          "is_answer": true
+        },
+        {
+          "option": "항상 100% 정확함"
+        },
+        {
+          "option": "컴퓨팅 성능이 필요하지 않습니다."
+        }
+      ]
+    },
+    {
+      "question": "콘텐츠 기반 필터링에서 '특징 벡터'란 무엇입니까?",
+      "options": [
+        {
+          "option": "품목 속성의 수치 표현",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 이름 목록"
+        },
+        {
+          "option": "서버 IP 주소"
+        },
+        {
+          "option": "난수 생성기"
+        }
+      ]
+    },
+    {
+      "question": "YouTube 추천 엔진에 중요한 요소는 무엇인가요?",
+      "options": [
+        {
+          "option": "업로드 날짜만"
+        },
+        {
+          "option": "비디오 파일 크기"
+        },
+        {
+          "option": "비디오 해상도"
+        },
+        {
+          "option": "시청 기록 및 참여도",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Google DeepMind가 개발한 AI 시스템은 단백질의 3차원 구조를 예측합니까?",
+      "options": [
+        {
+          "option": "GPT-4"
+        },
+        {
+          "option": "왓슨헬스"
+        },
+        {
+          "option": "알파폴드",
+          "is_answer": true
+        },
+        {
+          "option": "딥블루"
+        }
+      ]
+    },
+    {
+      "question": "단백질 구조 예측 연구로 2024년 노벨 화학상을 수상한 사람은 누구입니까?",
+      "options": [
+        {
+          "option": "데미스 허사비스와 존 점퍼",
+          "is_answer": true
+        },
+        {
+          "option": "샘 알트만과 일리아 서츠케버"
+        },
+        {
+          "option": "데미스 허사비스와 순다르 피차이"
+        },
+        {
+          "option": "제프리 힌튼과 얀 르쿤"
+        }
+      ]
+    },
+    {
+      "question": "방사선학에서 AI 기반 진단 도구를 사용하면 얻을 수 있는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "이미지 분석 속도 및 정확도 향상",
+          "is_answer": true
+        },
+        {
+          "option": "방사선 전문의 제거"
+        },
+        {
+          "option": "병원 전기요금 절감"
+        },
+        {
+          "option": "자동 처방전 생성"
+        }
+      ]
+    },
+    {
+      "question": "신약 발견에 AI를 사용하는 데 있어 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "높은 계산 비용과 데이터 품질",
+          "is_answer": true
+        },
+        {
+          "option": "인터넷 접속 부족"
+        },
+        {
+          "option": "AI는 책을 읽을 수 없다"
+        },
+        {
+          "option": "AI가 계산을 하기에는 너무 느립니다."
+        }
+      ]
+    },
+    {
+      "question": "스캔에서 AI 기반 패턴 인식으로 가장 많은 이점을 얻는 의학 분야는 무엇입니까?",
+      "options": [
+        {
+          "option": "소아과"
+        },
+        {
+          "option": "피부과"
+        },
+        {
+          "option": "정신과"
+        },
+        {
+          "option": "방사선과",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "연구자들이 질병을 이해하는 데 도움이 되도록 AlphaFold는 무엇을 예측합니까?",
+      "options": [
+        {
+          "option": "3D 단백질 구조",
+          "is_answer": true
+        },
+        {
+          "option": "환자 심박수"
+        },
+        {
+          "option": "미래의 바이러스 발생"
+        },
+        {
+          "option": "인간의 혈압"
+        }
+      ]
+    },
+    {
+      "question": "AI는 어떻게 신약 발견 과정을 가속화합니까?",
+      "options": [
+        {
+          "option": "분자 상호작용을 시뮬레이션함으로써",
+          "is_answer": true
+        },
+        {
+          "option": "더 많은 과학자를 고용함으로써"
+        },
+        {
+          "option": "알약을 자동으로 인쇄하여"
+        },
+        {
+          "option": "화학물질을 물리적으로 혼합함으로써"
+        }
+      ]
+    },
+    {
+      "question": "AI 기반 의료 진단에서 '오탐지'란?",
+      "options": [
+        {
+          "option": "AI는 질병이 없을 때 질병을 나타냅니다.",
+          "is_answer": true
+        },
+        {
+          "option": "스캔 중 AI 충돌"
+        },
+        {
+          "option": "AI는 존재하는 질병을 놓친다"
+        },
+        {
+          "option": "AI 처리 시간이 너무 오래 걸림"
+        }
+      ]
+    },
+    {
+      "question": "의료 영상용 AI 모델을 훈련하는 데 자주 사용되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "아날로그 사진"
+        },
+        {
+          "option": "수동 데이터 입력"
+        },
+        {
+          "option": "기계공학"
+        },
+        {
+          "option": "딥러닝",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "맞춤형 의료에서 AI의 주요 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "개인의 유전적 특성에 따른 맞춤형 치료법",
+          "is_answer": true
+        },
+        {
+          "option": "의사를 완전히 교체"
+        },
+        {
+          "option": "병원 건물 비용 절감"
+        },
+        {
+          "option": "온라인으로 약 판매"
+        }
+      ]
+    },
+    {
+      "question": "AI 헬스케어 애플리케이션에서 데이터 개인정보 보호가 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "인터넷 사용량을 줄이려면"
+        },
+        {
+          "option": "컴퓨터 메모리를 절약하려면"
+        },
+        {
+          "option": "민감한 환자 정보를 보호하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "AI를 더 빠르게 만들기 위해"
+        }
+      ]
+    },
+    {
+      "question": "의사가 임상 결정을 내리는 데 도움을 주는 AI 시스템의 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "로봇 외과의사"
+        },
+        {
+          "option": "자동 청구 시스템"
+        },
+        {
+          "option": "가상 현실 도우미"
+        },
+        {
+          "option": "임상 의사결정 지원 시스템(CDSS)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 신약 발견에서 AI의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "약품을 더 비싸게 만드는 것"
+        },
+        {
+          "option": "임상시험의 필요성 제거"
+        },
+        {
+          "option": "부작용 횟수 증가"
+        },
+        {
+          "option": "잠재적인 약물 후보를 식별하는 시간 단축",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "신약 발견의 맥락에서 '인실리코(In silico)'는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "시험관에서 수행된 실험"
+        },
+        {
+          "option": "자연에서 수행되는 실험"
+        },
+        {
+          "option": "컴퓨터에서 수행된 실험",
+          "is_answer": true
+        },
+        {
+          "option": "인간을 대상으로 수행된 실험"
+        }
+      ]
+    },
+    {
+      "question": "희귀질환 식별에 AI가 어떻게 도움이 될까요?",
+      "options": [
+        {
+          "option": "무작위로 추측해서"
+        },
+        {
+          "option": "숨겨진 패턴에 대한 대규모 데이터 세트를 분석하여",
+          "is_answer": true
+        },
+        {
+          "option": "일반적인 증상만 살펴보면"
+        },
+        {
+          "option": "환자 병력을 무시함으로써"
+        }
+      ]
+    },
+    {
+      "question": "의료 분야에서 AI의 주요 한계는 무엇입니까?",
+      "options": [
+        {
+          "option": "인간적 공감과 윤리적 판단이 부족함",
+          "is_answer": true
+        },
+        {
+          "option": "너무 빨리 작동해요"
+        },
+        {
+          "option": "너무 싸다"
+        },
+        {
+          "option": "항상 이용 가능합니다"
+        }
+      ]
+    },
+    {
+      "question": "방사선학의 이미지 분석에 가장 일반적으로 사용되는 신경망 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "의사결정 트리"
+        },
+        {
+          "option": "선형 회귀"
+        },
+        {
+          "option": "순환 신경망"
+        },
+        {
+          "option": "CNN(컨벌루션 신경망)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "구조 생물학에서 AlphaFold의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "셀 수 계산"
+        },
+        {
+          "option": "DNA 시퀀싱 속도 분석"
+        },
+        {
+          "option": "단백질 접힘 형태 예측",
+          "is_answer": true
+        },
+        {
+          "option": "체온 측정"
+        }
+      ]
+    },
+    {
+      "question": "약물 용도 변경에 AI를 사용하면 어떤 이점이 있나요?",
+      "options": [
+        {
+          "option": "기존 약물의 새로운 용도 찾기",
+          "is_answer": true
+        },
+        {
+          "option": "모든 의학 연구 중단"
+        },
+        {
+          "option": "마약을 불법화하다"
+        },
+        {
+          "option": "새로운 질병 만들기"
+        }
+      ]
+    },
+    {
+      "question": "AI는 수술 계획에 어떻게 기여하나요?",
+      "options": [
+        {
+          "option": "수술실 청소를 통해"
+        },
+        {
+          "option": "약속을 예약하여"
+        },
+        {
+          "option": "환자 스캔에서 3D 모델 생성",
+          "is_answer": true
+        },
+        {
+          "option": "혼자서 수술을 진행함으로써"
+        }
+      ]
+    },
+    {
+      "question": "Edge AI에서 모델 양자화의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "보안을 위한 모델 암호화"
+        },
+        {
+          "option": "매개변수 수 늘리기"
+        },
+        {
+          "option": "메모리를 절약하기 위해 가중치의 정밀도를 낮춤",
+          "is_answer": true
+        },
+        {
+          "option": "클라우드 서버에서 모델 훈련"
+        }
+      ]
+    },
+    {
+      "question": "더 큰 '교사' 모델을 모방하기 위해 더 작은 '학생' 모델을 훈련시키는 기술은 무엇인가요?",
+      "options": [
+        {
+          "option": "데이터 증대"
+        },
+        {
+          "option": "지식 증류",
+          "is_answer": true
+        },
+        {
+          "option": "전이 학습"
+        },
+        {
+          "option": "무게 가지치기"
+        }
+      ]
+    },
+    {
+      "question": "'모델 가지치기'의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "훈련 데이터 세트 크기 늘리기"
+        },
+        {
+          "option": "신경망에 더 많은 레이어 추가"
+        },
+        {
+          "option": "중복되거나 중요하지 않은 가중치 제거",
+          "is_answer": true
+        },
+        {
+          "option": "인터넷 연결 개선"
+        }
+      ]
+    },
+    {
+      "question": "온디바이스 AI 모델을 효율적으로 실행하는 데 가장 중요한 하드웨어 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "NPU(신경 처리 장치)",
+          "is_answer": true
+        },
+        {
+          "option": "외장 하드 드라이브"
+        },
+        {
+          "option": "네트워크 라우터"
+        },
+        {
+          "option": "냉각팬"
+        }
+      ]
+    },
+    {
+      "question": "클라우드 대신 스마트폰에서 로컬로 LLM을 실행하면 얻을 수 있는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리 소모 감소"
+        },
+        {
+          "option": "사용자 개인 정보 보호 및 데이터 보안 개선",
+          "is_answer": true
+        },
+        {
+          "option": "무제한 처리 능력"
+        },
+        {
+          "option": "더 큰 훈련 데이터 세트에 대한 액세스"
+        }
+      ]
+    },
+    {
+      "question": "양자화의 맥락에서 'INT8'은 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "8층 신경망"
+        },
+        {
+          "option": "8초 응답 시간"
+        },
+        {
+          "option": "가중치의 8비트 정수 표현",
+          "is_answer": true
+        },
+        {
+          "option": "8코어 프로세서 속도"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 온디바이스 AI의 일반적인 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "클라우드 대역폭이 너무 많음"
+        },
+        {
+          "option": "과도한 화면 밝기"
+        },
+        {
+          "option": "고속 Wi-Fi 가용성"
+        },
+        {
+          "option": "제한된 RAM 및 저장 용량",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Gemini Nano의 주요 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "클라우드 서버 인프라 관리"
+        },
+        {
+          "option": "3D 그래픽 만들기"
+        },
+        {
+          "option": "스마트폰 하드웨어 설계"
+        },
+        {
+          "option": "모바일을 위한 효율적인 온디바이스 AI 작업",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "TensorFlow Lite와 같은 모바일 런타임과 호환되는 형식으로 모델을 변환하는 프로세스를 설명하는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "모델 변환",
+          "is_answer": true
+        },
+        {
+          "option": "모델 암호화"
+        },
+        {
+          "option": "모델 삭제"
+        },
+        {
+          "option": "모델 확장"
+        }
+      ]
+    },
+    {
+      "question": "신경망에서 '가중치'란 무엇입니까?",
+      "options": [
+        {
+          "option": "프로세서의 속도"
+        },
+        {
+          "option": "휴대전화의 물리적 무게"
+        },
+        {
+          "option": "연결 강도를 결정하는 매개변수",
+          "is_answer": true
+        },
+        {
+          "option": "저장된 데이터의 양"
+        }
+      ]
+    },
+    {
+      "question": "Edge AI의 '지연 시간'이 중요한 지표인 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "모델 추론의 지연을 측정합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "배터리 수명을 측정합니다."
+        },
+        {
+          "option": "저장 속도를 측정합니다."
+        },
+        {
+          "option": "화면 해상도를 측정합니다."
+        }
+      ]
+    },
+    {
+      "question": "AI 맥락에서 '온디바이스(On-Device)'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "처리는 원격 서버에서 이루어집니다."
+        },
+        {
+          "option": "모델이 USB 드라이브에 저장됩니다."
+        },
+        {
+          "option": "모델은 브라우저를 통해 액세스됩니다."
+        },
+        {
+          "option": "처리는 하드웨어에서 로컬로 발생합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 모바일에서 더 작은 모델을 사용하면 어떤 이점이 있나요?",
+      "options": [
+        {
+          "option": "더 큰 파일 크기"
+        },
+        {
+          "option": "낮은 전력 소비",
+          "is_answer": true
+        },
+        {
+          "option": "클라우드 의존도 증가"
+        },
+        {
+          "option": "더 높은 인터넷 사용량"
+        }
+      ]
+    },
+    {
+      "question": "AI에서 '추론'이란?",
+      "options": [
+        {
+          "option": "OS 업데이트 과정"
+        },
+        {
+          "option": "모델을 삭제하는 과정"
+        },
+        {
+          "option": "모델을 처음부터 훈련하는 과정"
+        },
+        {
+          "option": "훈련된 모델을 사용하여 예측을 수행하는 프로세스",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Android 기기에 모델을 배포하는 데 일반적으로 사용되는 프레임워크는 무엇입니까?",
+      "options": [
+        {
+          "option": "텐서플로우 라이트",
+          "is_answer": true
+        },
+        {
+          "option": "스위프트UI"
+        },
+        {
+          "option": "네이티브 반응"
+        },
+        {
+          "option": "장고"
+        }
+      ]
+    },
+    {
+      "question": "온디바이스 AI 맥락에서 '애플 인텔리전스'의 역할은 무엇인가?",
+      "options": [
+        {
+          "option": "새로운 하드웨어 칩 만들기"
+        },
+        {
+          "option": "AI 모델을 iOS에 직접 통합",
+          "is_answer": true
+        },
+        {
+          "option": "클라우드 스토리지 구독 관리"
+        },
+        {
+          "option": "웹 브라우저 개발"
+        }
+      ]
+    },
+    {
+      "question": "'신경망'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "스마트폰 배터리 기술"
+        },
+        {
+          "option": "클라우드 스토리지 서비스"
+        },
+        {
+          "option": "물리적 네트워크 케이블의 일종"
+        },
+        {
+          "option": "인간의 뇌를 모방한 일련의 알고리즘",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "모바일 장치에서 '모델 압축'이 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "휴대폰 색상을 변경하려면"
+        },
+        {
+          "option": "카메라 해상도를 향상시키려면"
+        },
+        {
+          "option": "화면 크기를 늘리려면"
+        },
+        {
+          "option": "제한된 장치 메모리에 복잡한 모델을 맞추기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "연결성 측면에서 '클라우드 AI' 대비 '엣지 AI'의 가장 큰 장점은 무엇인가요?",
+      "options": [
+        {
+          "option": "더 빠른 인터넷이 필요합니다"
+        },
+        {
+          "option": "Wi-Fi에서만 작동합니다."
+        },
+        {
+          "option": "인터넷 연결 없이 작동",
+          "is_answer": true
+        },
+        {
+          "option": "클라우드 서버에 따라 다름"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 양자화된 모델을 저장하는 일반적인 형식은 무엇입니까?",
+      "options": [
+        {
+          "option": "MP4"
+        },
+        {
+          "option": "TFLite",
+          "is_answer": true
+        },
+        {
+          "option": "JPEG"
+        },
+        {
+          "option": "PDF"
+        }
+      ]
+    },
+    {
+      "question": "NVIDIA Tensor 코어의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU에 대한 전력 분배 관리"
+        },
+        {
+          "option": "실시간 광선 추적 그림자 렌더링"
+        },
+        {
+          "option": "전송을 위해 비디오 스트림 압축"
+        },
+        {
+          "option": "딥러닝을 위한 행렬 곱셈 연산 가속화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Google이 신경망 머신러닝을 위해 특별히 설계한 하드웨어 가속기는 무엇인가요?",
+      "options": [
+        {
+          "option": "텐서 코어 GPU"
+        },
+        {
+          "option": "ASIC(주문형 집적 회로)"
+        },
+        {
+          "option": "텐서 처리 장치(TPU)",
+          "is_answer": true
+        },
+        {
+          "option": "신경 처리 장치(NPU)"
+        }
+      ]
+    },
+    {
+      "question": "하드웨어 가속기에서 FP16 및 INT8과 같은 정밀도가 낮은 데이터 유형이 많이 사용되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "C++ 코드를 컴파일하는 데 필수입니다."
+        },
+        {
+          "option": "처리량을 늘리고 메모리 대역폭 요구 사항을 줄입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "부동 소수점 연산의 필요성을 완전히 제거합니다."
+        },
+        {
+          "option": "모든 형태의 하드웨어 과열을 방지합니다."
+        }
+      ]
+    },
+    {
+      "question": "NPU(신경 처리 장치)는 일반적으로 어떤 용도로 최적화되어 있나요?",
+      "options": [
+        {
+          "option": "높은 수준의 운영 체제 커널 컴파일"
+        },
+        {
+          "option": "작업 증명 알고리즘을 통한 암호화폐 채굴"
+        },
+        {
+          "option": "헤비 3D 비디오 게임 물리 시뮬레이션"
+        },
+        {
+          "option": "온디바이스 에지 AI 및 기계 학습 추론 워크로드",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "딥러닝에서 '추론'이란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "소스코드를 기계어로 컴파일하기"
+        },
+        {
+          "option": "그래픽 렌더링 파이프라인에 VRAM 할당"
+        },
+        {
+          "option": "훈련된 모델을 사용하여 새 데이터에 대한 예측 수행",
+          "is_answer": true
+        },
+        {
+          "option": "역전파 중 네트워크 가중치를 업데이트하는 프로세스"
+        }
+      ]
+    },
+    {
+      "question": "심층 신경망의 기본이며 TPU 및 GPU에 의해 크게 가속화되는 행렬 연산은 무엇입니까?",
+      "options": [
+        {
+          "option": "행렬 곱셈(GEMM)",
+          "is_answer": true
+        },
+        {
+          "option": "대규모 비대칭 행렬의 고유값 분해"
+        },
+        {
+          "option": "희소 행렬의 행렬식 계산"
+        },
+        {
+          "option": "가우스 제거를 사용한 행렬 반전"
+        }
+      ]
+    },
+    {
+      "question": "TPU에서 일반적으로 사용되는 시스톨릭 배열 아키텍처는 무엇을 위해 설계되었나요?",
+      "options": [
+        {
+          "option": "분기 대기 시간 없이 순차적 명령 실행"
+        },
+        {
+          "option": "분산된 서버 클러스터 전체에서 클럭 신호 동기화"
+        },
+        {
+          "option": "고압에서 프로세서 칩을 통해 냉각액을 펌핑합니다."
+        },
+        {
+          "option": "빈번한 메모리 액세스 없이 처리 요소 네트워크를 통해 데이터를 효율적으로 스트리밍합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "INT8 양자화는 신경망 모델 성능에 어떤 영향을 미치나요?",
+      "options": [
+        {
+          "option": "컨벌루션 네트워크를 순환 네트워크로 변환합니다."
+        },
+        {
+          "option": "모든 신경 연결의 부동 소수점 정밀도를 두 배로 늘립니다."
+        },
+        {
+          "option": "정확도 손실을 최소화하면서 모델 크기를 크게 줄이고 추론 속도를 높입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "히든 레이어를 무작위로 삭제하여 과적합을 방지합니다."
+        }
+      ]
+    },
+    {
+      "question": "혼합 정밀도 훈련(FP16 및 FP32 사용)은 어떤 이점을 제공합니까?",
+      "options": [
+        {
+          "option": "사람이 읽을 수 있는 소스 코드 자동 생성"
+        },
+        {
+          "option": "중량 업데이트를 위한 무한한 정밀도"
+        },
+        {
+          "option": "수치적 언더플로우 오류를 완전히 제거"
+        },
+        {
+          "option": "수렴 안정성을 유지하면서 더 빠른 훈련 시간과 더 적은 메모리 공간",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Volta GPU 마이크로아키텍처에 Tensor Core 아키텍처를 도입한 회사는 어디입니까?",
+      "options": [
+        {
+          "option": "엔비디아",
+          "is_answer": true
+        },
+        {
+          "option": "구글"
+        },
+        {
+          "option": "AMD"
+        },
+        {
+          "option": "인텔"
+        }
+      ]
+    },
+    {
+      "question": "최신 AI 하드웨어 가속기에서 고대역폭 메모리(HBM)의 주요 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "노트북의 표준 솔리드 스테이트 드라이브를 교체하려면"
+        },
+        {
+          "option": "운영 체제 파일의 장기 아카이브 백업을 저장하려면"
+        },
+        {
+          "option": "초고속 데이터 전송 속도를 제공하고 병목 현상 없이 프로세서 코어에 공급",
+          "is_answer": true
+        },
+        {
+          "option": "웹 검색 기록을 위한 저전력 캐시 역할을 하려면"
+        }
+      ]
+    },
+    {
+      "question": "NPU는 전통적으로 모바일 장치의 표준 CPU와 어떻게 다릅니까?",
+      "options": [
+        {
+          "option": "NPU는 모든 조건에서 CPU보다 훨씬 더 많은 전력을 소비합니다."
+        },
+        {
+          "option": "NPU에는 산술 논리 장치가 전혀 없습니다."
+        },
+        {
+          "option": "NPU는 운영 체제 GUI 렌더링을 처리하도록 설계된 범용 프로세서입니다."
+        },
+        {
+          "option": "NPU는 일반적인 신경망의 대규모 병렬 벡터 및 행렬 계산을 효율적으로 실행합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "딥 러닝에서 표준 FP16보다 bfloat16(BF16) 형식을 활용하는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "FP32와 동일한 동적 범위를 유지하므로 훈련 중 손실 스케일링의 필요성이 줄어듭니다.",
+          "is_answer": true
+        },
+        {
+          "option": "총 8비트만 사용하므로 FP16에 비해 메모리 사용량이 절반으로 줄어듭니다."
+        },
+        {
+          "option": "특별한 지침 없이 32비트 x86 CPU에서 기본적으로 지원됩니다."
+        },
+        {
+          "option": "행렬 곱셈의 반올림 오류를 완전히 제거합니다."
+        }
+      ]
+    },
+    {
+      "question": "Cloud TPU Pod에 가장 적합한 워크로드는 무엇인가요?",
+      "options": [
+        {
+          "option": "레거시 16비트 MS-DOS 비디오 게임 실행"
+        },
+        {
+          "option": "스마트폰에서 로컬 파일 압축 및 암호화 수행"
+        },
+        {
+          "option": "최소한의 트래픽으로 개인 정적 웹사이트 호스팅"
+        },
+        {
+          "option": "수천 개의 상호 연결된 칩에 걸쳐 대규모 LLM(대형 언어 모델) 교육",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "현대 하드웨어 가속기와 신경망의 맥락에서 '희소성'은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "시간과 전력을 절약하기 위해 하드웨어가 건너뛸 수 있는 값이 0인 가중치 또는 활성화가 많이 존재합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "여러 개의 개별 데이터 센터에 프로세서를 분산"
+        },
+        {
+          "option": "전원 공급 장치의 간헐적인 오류"
+        },
+        {
+          "option": "가속기 다이에서 사용 가능한 캐시 메모리가 심각하게 부족합니다."
+        }
+      ]
+    },
+    {
+      "question": "역사적으로 GPU가 기존 CPU에 비해 딥 러닝 훈련에 선호되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "CPU는 Python과 같은 프로그래밍 언어에 대한 지원이 부족합니다."
+        },
+        {
+          "option": "GPU는 CPU보다 훨씬 적은 전력을 사용합니다."
+        },
+        {
+          "option": "CPU는 부동 소수점 연산을 전혀 수행할 수 없습니다."
+        },
+        {
+          "option": "GPU는 대규모 병렬 데이터 처리를 위해 설계된 수천 개의 작은 코어를 보유하고 있습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "하드웨어 가속기에 대해 NVIDIA가 제공하는 주요 소프트웨어 생태계 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "크로스 플랫폼 마이크로컨트롤러 프로그래밍을 위한 SwiftUI"
+        },
+        {
+          "option": "스마트폰 NPU 전용 DirectX"
+        },
+        {
+          "option": "개발자가 범용 병렬 컴퓨팅을 위해 GPU를 프로그래밍할 수 있게 해주는 CUDA",
+          "is_answer": true
+        },
+        {
+          "option": "하드 디스크 파티셔닝 관리를 위한 OpenCV"
+        }
+      ]
+    },
+    {
+      "question": "최신 스마트폰에 통합된 NPU는 어떻게 사용자 경험을 향상합니까?",
+      "options": [
+        {
+          "option": "터치스크린 인터페이스의 필요성을 제거함으로써"
+        },
+        {
+          "option": "셀룰러 네트워크 전송 빈도를 높임으로써"
+        },
+        {
+          "option": "실시간 컴퓨터 사진 촬영, 음성 인식 및 기기 내 개인 정보 보호 기능을 활성화함으로써",
+          "is_answer": true
+        },
+        {
+          "option": "휴대폰 내부의 물리적 배터리 용량을 두 배로 늘려"
+        }
+      ]
+    },
+    {
+      "question": "하드웨어 가속기와 관련하여 처리량이란 무엇입니까?",
+      "options": [
+        {
+          "option": "단위 시간당 처리된 데이터의 양 또는 완료된 추론의 양",
+          "is_answer": true
+        },
+        {
+          "option": "단일 명령을 시작하고 완료하는 데 걸리는 시간"
+        },
+        {
+          "option": "방열판이 견딜 수 있는 최대 온도"
+        },
+        {
+          "option": "실리콘 다이 전체에서 측정된 전기 저항"
+        }
+      ]
+    },
+    {
+      "question": "BERT 또는 GPT와 같은 사전 학습된 변환기 모델을 실행하는 데 TPU가 특히 효율적인 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "열 조절을 방지하는 낮은 클럭 속도"
+        },
+        {
+          "option": "고이득 무선 주파수 안테나 통합"
+        },
+        {
+          "option": "대규모 어텐션 메커니즘을 효율적으로 처리하는 최적화된 대형 매트릭스 곱셈 유닛",
+          "is_answer": true
+        },
+        {
+          "option": "빠른 모델 로딩을 위한 내장형 기계식 하드 드라이브"
+        }
+      ]
+    },
+    {
+      "question": "1970년대 첫 번째 AI 겨울의 주요 원인은 무엇이었습니까?",
+      "options": [
+        {
+          "option": "정부의 관심 부족"
+        },
+        {
+          "option": "계산 능력 부족",
+          "is_answer": true
+        },
+        {
+          "option": "프로그래밍 언어 부족"
+        },
+        {
+          "option": "전기 부족"
+        }
+      ]
+    },
+    {
+      "question": "영국에서 1973년 AI 겨울을 촉발한 것으로 유명한 보고서는 무엇입니까?",
+      "options": [
+        {
+          "option": "다윈 보고서"
+        },
+        {
+          "option": "라이트힐 보고서",
+          "is_answer": true
+        },
+        {
+          "option": "처칠 보고서"
+        },
+        {
+          "option": "튜링 보고서"
+        }
+      ]
+    },
+    {
+      "question": "2010년대 어떤 기술 부활이 AI 개발을 크게 촉진시켰습니까?",
+      "options": [
+        {
+          "option": "블록체인 기술"
+        },
+        {
+          "option": "양자 컴퓨팅"
+        },
+        {
+          "option": "가상 현실"
+        },
+        {
+          "option": "딥러닝과 빅데이터",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "2010년대 AI 부활에 결정적인 하드웨어 발전은 무엇이었나요?",
+      "options": [
+        {
+          "option": "GPU 가속",
+          "is_answer": true
+        },
+        {
+          "option": "진공관"
+        },
+        {
+          "option": "펀치 카드"
+        },
+        {
+          "option": "아날로그 회로"
+        }
+      ]
+    },
+    {
+      "question": "1980년대 후반 AI 겨울의 주요 요인은 무엇이었습니까?",
+      "options": [
+        {
+          "option": "Lisp 머신 시장의 붕괴",
+          "is_answer": true
+        },
+        {
+          "option": "인터넷 부족"
+        },
+        {
+          "option": "세계 경제 불황"
+        },
+        {
+          "option": "로봇공학에 대한 과도한 의존"
+        }
+      ]
+    },
+    {
+      "question": "AI에 대한 자금 및 관심이 감소하는 기간을 설명하는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "AI 동결"
+        },
+        {
+          "option": "AI 겨울",
+          "is_answer": true
+        },
+        {
+          "option": "AI 동면"
+        },
+        {
+          "option": "AI 가뭄"
+        }
+      ]
+    },
+    {
+      "question": "과도한 기대로 이어진 초기 AI 연구의 주요 목표는 무엇이었나요?",
+      "options": [
+        {
+          "option": "일반 인공지능",
+          "is_answer": true
+        },
+        {
+          "option": "기본 웹 브라우징"
+        },
+        {
+          "option": "간단한 데이터 정렬"
+        },
+        {
+          "option": "하드웨어 제조"
+        }
+      ]
+    },
+    {
+      "question": "2012년 ImageNet 혁신에 중요한 역할을 한 데이터 세트는 무엇입니까?",
+      "options": [
+        {
+          "option": "위키피디아"
+        },
+        {
+          "option": "이미지넷",
+          "is_answer": true
+        },
+        {
+          "option": "NASA 기록 보관소"
+        },
+        {
+          "option": "트위터 피드"
+        }
+      ]
+    },
+    {
+      "question": "AI 부활에서 '빅데이터'의 역할은 무엇인가?",
+      "options": [
+        {
+          "option": "전기요금 절감"
+        },
+        {
+          "option": "복잡한 모델 훈련",
+          "is_answer": true
+        },
+        {
+          "option": "하드웨어 생성"
+        },
+        {
+          "option": "인간 프로그래머 교체"
+        }
+      ]
+    },
+    {
+      "question": "전문가 시스템이 1980년대 AI 붐을 유지하지 못한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "높은 유지보수성과 강성",
+          "is_answer": true
+        },
+        {
+          "option": "너무 싸게 팔아요"
+        },
+        {
+          "option": "달리기에는 너무 빠르다"
+        },
+        {
+          "option": "사용자 인터페이스 부족"
+        }
+      ]
+    },
+    {
+      "question": "AI 겨울의 일반적인 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "신속한 혁신"
+        },
+        {
+          "option": "채용 증가"
+        },
+        {
+          "option": "글로벌 AI 채택"
+        },
+        {
+          "option": "투자 감소",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "2010년대에 어떤 신경망 아키텍처가 인기를 얻었습니까?",
+      "options": [
+        {
+          "option": "단순 선형 회귀"
+        },
+        {
+          "option": "수동 규칙 기반 시스템"
+        },
+        {
+          "option": "심층 합성곱 신경망",
+          "is_answer": true
+        },
+        {
+          "option": "기본 의사결정 트리"
+        }
+      ]
+    },
+    {
+      "question": "1970년대 AI 하드웨어의 주요 한계는 무엇이었습니까?",
+      "options": [
+        {
+          "option": "키보드 입력 없음"
+        },
+        {
+          "option": "메모리 및 처리 속도가 부족함",
+          "is_answer": true
+        },
+        {
+          "option": "컬러 화면이 부족함"
+        },
+        {
+          "option": "전력 소모가 너무 많음"
+        }
+      ]
+    },
+    {
+      "question": "현대 AI 시대의 시작으로 간주되는 사건은 무엇입니까?",
+      "options": [
+        {
+          "option": "인터넷의 발명"
+        },
+        {
+          "option": "AlexNet, ImageNet 2012 우승",
+          "is_answer": true
+        },
+        {
+          "option": "최초의 달 착륙"
+        },
+        {
+          "option": "윈도우 95의 출시"
+        }
+      ]
+    },
+    {
+      "question": "첫 번째 AI 겨울 이후 연구자들은 무엇을 깨달았나요?",
+      "options": [
+        {
+          "option": "AI는 처음 생각했던 것보다 어렵다",
+          "is_answer": true
+        },
+        {
+          "option": "AI는 구축이 불가능하다"
+        },
+        {
+          "option": "AI는 메인프레임에서만 작동합니다."
+        },
+        {
+          "option": "AI에는 데이터가 필요하지 않다"
+        }
+      ]
+    },
+    {
+      "question": "현재 AI 부활의 주요 동인은 무엇입니까?",
+      "options": [
+        {
+          "option": "정부의 AI 금지"
+        },
+        {
+          "option": "연구 감소"
+        },
+        {
+          "option": "대규모 데이터 세트의 가용성",
+          "is_answer": true
+        },
+        {
+          "option": "경쟁 부족"
+        }
+      ]
+    },
+    {
+      "question": "2010년대 붐을 촉발한 AI 연구에 대한 어느 회사의 투자가 도움이 되었습니까?",
+      "options": [
+        {
+          "option": "코카콜라"
+        },
+        {
+          "option": "보잉"
+        },
+        {
+          "option": "포드"
+        },
+        {
+          "option": "구글",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "1970년대 AI에 대한 일반적인 비판은 무엇이었는가?",
+      "options": [
+        {
+          "option": "너무 많은 보안"
+        },
+        {
+          "option": "사용자가 너무 많습니다."
+        },
+        {
+          "option": "지나치게 기대되는 결과",
+          "is_answer": true
+        },
+        {
+          "option": "너무 많은 프라이버시"
+        }
+      ]
+    },
+    {
+      "question": "컴퓨팅과 AI 발전 사이에는 어떤 관계가 있나요?",
+      "options": [
+        {
+          "option": "관계 없음"
+        },
+        {
+          "option": "정비례",
+          "is_answer": true
+        },
+        {
+          "option": "반비례"
+        },
+        {
+          "option": "무작위로 변동"
+        }
+      ]
+    },
+    {
+      "question": "1980년대 AI 겨울의 끝을 특징짓는 것은 무엇이었습니까?",
+      "options": [
+        {
+          "option": "머신러닝의 출현",
+          "is_answer": true
+        },
+        {
+          "option": "컴퓨팅 종료"
+        },
+        {
+          "option": "AI 전면 금지"
+        },
+        {
+          "option": "수동 코딩으로 돌아가기"
+        }
+      ]
+    },
+    {
+      "question": "EU AI법에 따라 엄격히 금지되는 AI 시스템 카테고리는 무엇입니까?",
+      "options": [
+        {
+          "option": "허용할 수 없는 위험",
+          "is_answer": true
+        },
+        {
+          "option": "제한된 위험"
+        },
+        {
+          "option": "고위험"
+        },
+        {
+          "option": "최소한의 위험"
+        }
+      ]
+    },
+    {
+      "question": "AI의 안전하고 보안이 유지되며 신뢰할 수 있는 개발에 초점을 맞춘 미국 행정 명령은 무엇입니까?",
+      "options": [
+        {
+          "option": "행정명령 13859"
+        },
+        {
+          "option": "행정명령 13960"
+        },
+        {
+          "option": "행정명령 14000"
+        },
+        {
+          "option": "행정명령 14110",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "유네스코 AI 윤리 권고의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "인간의 노동을 완전히 대체하다"
+        },
+        {
+          "option": "모든 AI 연구 제한"
+        },
+        {
+          "option": "기업 이익 극대화"
+        },
+        {
+          "option": "인권과 존엄성을 보호하라",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "EU AI법에서는 중요 인프라에 사용되는 AI 시스템을 무엇으로 분류하나요?",
+      "options": [
+        {
+          "option": "고위험",
+          "is_answer": true
+        },
+        {
+          "option": "허용할 수 없는 위험"
+        },
+        {
+          "option": "최소한의 위험"
+        },
+        {
+          "option": "제한된 위험"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 유네스코 AI 윤리 프레임워크의 핵심 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "안전보다 속도 우선"
+        },
+        {
+          "option": "투명성과 설명 가능성",
+          "is_answer": true
+        },
+        {
+          "option": "개발도상국 제외"
+        },
+        {
+          "option": "정부의 완전한 자동화"
+        }
+      ]
+    },
+    {
+      "question": "EU AI법은 '제한된 위험' AI 시스템에 대해 무엇을 요구합니까?",
+      "options": [
+        {
+          "option": "투명성 의무",
+          "is_answer": true
+        },
+        {
+          "option": "인간의 완전한 감독"
+        },
+        {
+          "option": "요구 사항 없음"
+        },
+        {
+          "option": "엄격한 금지"
+        }
+      ]
+    },
+    {
+      "question": "2021년에 AI 윤리에 관한 최초의 글로벌 표준을 채택한 조직은 어디입니까?",
+      "options": [
+        {
+          "option": "나토"
+        },
+        {
+          "option": "누구"
+        },
+        {
+          "option": "유네스코",
+          "is_answer": true
+        },
+        {
+          "option": "WTO"
+        }
+      ]
+    },
+    {
+      "question": "미국 행정명령 14110호에 따라 강력한 AI 모델 개발자는 정부와 무엇을 공유해야 합니까?",
+      "options": [
+        {
+          "option": "안전성 테스트 결과",
+          "is_answer": true
+        },
+        {
+          "option": "공개용 소스 코드"
+        },
+        {
+          "option": "마케팅 전략"
+        },
+        {
+          "option": "모든 개인 사용자 데이터"
+        }
+      ]
+    },
+    {
+      "question": "EU AI법에 따른 '최소 위험' AI의 주요 초점은 무엇입니까?",
+      "options": [
+        {
+          "option": "엄격한 정부 감사"
+        },
+        {
+          "option": "사용금지"
+        },
+        {
+          "option": "특정 규제 요구 사항 없음",
+          "is_answer": true
+        },
+        {
+          "option": "사람의 개입이 의무적임"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 EU AI법에 따라 '허용할 수 없는 위험'으로 간주되는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "정부의 사회적 점수",
+          "is_answer": true
+        },
+        {
+          "option": "의료 영상의 AI"
+        },
+        {
+          "option": "스팸 필터의 AI"
+        },
+        {
+          "option": "비디오 게임의 AI"
+        }
+      ]
+    },
+    {
+      "question": "미국에 설립된 'AI 안전연구소'의 주요 목적은 무엇인가?",
+      "options": [
+        {
+          "option": "소셜 미디어 콘텐츠 관리"
+        },
+        {
+          "option": "모든 AI 개발 금지"
+        },
+        {
+          "option": "상용 AI 제품 개발"
+        },
+        {
+          "option": "안전 표준 설정 및 테스트",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AI가 성별이나 인종 편견을 강화해서는 안 된다는 점을 강조하는 원칙은 무엇입니까?",
+      "options": [
+        {
+          "option": "이익 극대화"
+        },
+        {
+          "option": "데이터 비축"
+        },
+        {
+          "option": "공정성과 차별금지",
+          "is_answer": true
+        },
+        {
+          "option": "기술적 우위"
+        }
+      ]
+    },
+    {
+      "question": "EU AI법에 따른 공공장소 생체인식 시스템 현황은 어떤가요?",
+      "options": [
+        {
+          "option": "모두를 위한 격려"
+        },
+        {
+          "option": "규제되지 않음"
+        },
+        {
+          "option": "일반적으로 금지됨",
+          "is_answer": true
+        },
+        {
+          "option": "시민의 경우 필수"
+        }
+      ]
+    },
+    {
+      "question": "AI 개발에 대한 '인간 중심' 접근 방식을 설명하는 문서는 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 매뉴얼"
+        },
+        {
+          "option": "소프트웨어 라이센스 계약"
+        },
+        {
+          "option": "유네스코 AI 윤리 권고사항",
+          "is_answer": true
+        },
+        {
+          "option": "기업 마케팅 브로셔"
+        }
+      ]
+    },
+    {
+      "question": "고위험 AI 시스템에서 '인간 감독'의 역할은 무엇인가?",
+      "options": [
+        {
+          "option": "인간의 의사결정을 대체"
+        },
+        {
+          "option": "처리 속도 증가"
+        },
+        {
+          "option": "인간의 통제와 개입 보장",
+          "is_answer": true
+        },
+        {
+          "option": "개발 비용 절감"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 EU AI법에 따른 고위험 AI에 대한 핵심 요구 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "무제한 데이터 액세스"
+        },
+        {
+          "option": "견고성과 사이버 보안",
+          "is_answer": true
+        },
+        {
+          "option": "완전한 비밀"
+        },
+        {
+          "option": "문서 없음"
+        }
+      ]
+    },
+    {
+      "question": "'AI 거버넌스'라는 용어는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "AI를 실행하는 데 사용되는 하드웨어"
+        },
+        {
+          "option": "AI의 프로그래밍 언어"
+        },
+        {
+          "option": "AI에 대한 규칙 및 감독 시스템",
+          "is_answer": true
+        },
+        {
+          "option": "AI 도구 마케팅"
+        }
+      ]
+    },
+    {
+      "question": "AI의 '환경 지속 가능성'을 강조하는 글로벌 기관은 어디인가요?",
+      "options": [
+        {
+          "option": "FIFA"
+        },
+        {
+          "option": "유네스코",
+          "is_answer": true
+        },
+        {
+          "option": "IMF"
+        },
+        {
+          "option": "세계은행"
+        }
+      ]
+    },
+    {
+      "question": "'EU AI Office'의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "새로운 하드웨어 생성"
+        },
+        {
+          "option": "AI 소프트웨어 판매"
+        },
+        {
+          "option": "EU AI법 시행",
+          "is_answer": true
+        },
+        {
+          "option": "소셜 미디어 관리"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 미국과 EU AI 규정의 공통 주제는 무엇입니까?",
+      "options": [
+        {
+          "option": "완전한 규제완화"
+        },
+        {
+          "option": "안전과 보안에 중점을 둡니다.",
+          "is_answer": true
+        },
+        {
+          "option": "데이터 프라이버시 무시"
+        },
+        {
+          "option": "윤리보다 이익을 우선시"
+        }
+      ]
+    },
+    {
+      "question": "일반 인공지능(AGI)의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "인간이 할 수 있는 지적 작업을 수행하려면",
+          "is_answer": true
+        },
+        {
+          "option": "특정 데이터베이스 쿼리를 최적화하려면"
+        },
+        {
+          "option": "간단하고 반복적인 물리적 작업을 자동화하려면"
+        },
+        {
+          "option": "인터넷 연결 속도를 향상시키려면"
+        }
+      ]
+    },
+    {
+      "question": "패턴을 인식하기 위해 대규모 데이터세트에서 모델을 훈련하는 과정을 설명하는 용어는 무엇인가요?",
+      "options": [
+        {
+          "option": "데이터 마이닝"
+        },
+        {
+          "option": "클라우드 컴퓨팅"
+        },
+        {
+          "option": "기계 학습",
+          "is_answer": true
+        },
+        {
+          "option": "하드웨어 엔지니어링"
+        }
+      ]
+    },
+    {
+      "question": "AI의 '신경망'은 무엇에서 영감을 받았나요?",
+      "options": [
+        {
+          "option": "소셜 미디어 알고리즘"
+        },
+        {
+          "option": "인간의 두뇌",
+          "is_answer": true
+        },
+        {
+          "option": "컴퓨터 하드웨어 아키텍처"
+        },
+        {
+          "option": "수학적 확률 이론"
+        }
+      ]
+    }
+  ]
+}

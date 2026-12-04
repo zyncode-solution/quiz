@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "SLAM에서 '루프 클로저' 프로세스의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "포인트 클라우드 데이터를 압축하려면"
+        },
+        {
+          "option": "카메라의 프레임 속도를 높이려면"
+        },
+        {
+          "option": "IMU 센서를 교정하려면"
+        },
+        {
+          "option": "이전에 방문한 위치를 인식하여 누적된 드리프트를 수정합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Visual SLAM에서 키포인트를 식별하기 위해 일반적으로 사용되는 특징 추출 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "HTML5"
+        },
+        {
+          "option": "MPEG-4"
+        },
+        {
+          "option": "ORB(Oriented FAST 및 Rotated BRIEF)",
+          "is_answer": true
+        },
+        {
+          "option": "JPEG"
+        }
+      ]
+    },
+    {
+      "question": "SLAM의 맥락에서 '포인트 클라우드'란 무엇입니까?",
+      "options": [
+        {
+          "option": "기상상태의 일종"
+        },
+        {
+          "option": "무선 통신 방식"
+        },
+        {
+          "option": "클라우드 기반 스토리지 서비스"
+        },
+        {
+          "option": "환경의 3D 구조를 나타내는 공간의 데이터 포인트 세트",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM 시스템의 '프런트엔드'는 주로 무엇을 처리합니까?",
+      "options": [
+        {
+          "option": "글로벌 지도 최적화"
+        },
+        {
+          "option": "루프 폐쇄 감지"
+        },
+        {
+          "option": "센서 데이터 처리 및 특징 추적",
+          "is_answer": true
+        },
+        {
+          "option": "내비게이션을 위한 경로 계획"
+        }
+      ]
+    },
+    {
+      "question": "'Visual Odometry'의 주요 과제는 무엇인가요?",
+      "options": [
+        {
+          "option": "높은 배터리 사용량"
+        },
+        {
+          "option": "색상 지원 부족"
+        },
+        {
+          "option": "느린 인터넷 연결"
+        },
+        {
+          "option": "시간이 지남에 따라 누적된 오류",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "VIO(Visual-Inertial Odometry)에서 방향 데이터를 제공하는 데 필수적인 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "마이크"
+        },
+        {
+          "option": "온도계"
+        },
+        {
+          "option": "기압계"
+        },
+        {
+          "option": "자이로스코프",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM에서 '번들 조정'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "오래된 지도 데이터를 삭제하려면"
+        },
+        {
+          "option": "이미지의 밝기를 높이려면"
+        },
+        {
+          "option": "3D 구조와 카메라 포즈를 동시에 미세 조정하려면",
+          "is_answer": true
+        },
+        {
+          "option": "Wi-Fi 네트워크에 연결하려면"
+        }
+      ]
+    },
+    {
+      "question": "SLAM의 '키프레임'이란 무엇인가요?",
+      "options": [
+        {
+          "option": "비디오의 첫 번째 프레임"
+        },
+        {
+          "option": "손상된 데이터 프레임"
+        },
+        {
+          "option": "지도의 특정 위치를 나타내는 데 사용되는 선택된 프레임",
+          "is_answer": true
+        },
+        {
+          "option": "기능이 포함되지 않은 프레임"
+        }
+      ]
+    },
+    {
+      "question": "SLAM에서 '백엔드' 최적화에는 일반적으로 무엇이 포함됩니까?",
+      "options": [
+        {
+          "option": "오류를 최소화하기 위한 그래프 기반 최적화",
+          "is_answer": true
+        },
+        {
+          "option": "원시 센서 데이터 전처리"
+        },
+        {
+          "option": "카메라에서 이미지 캡처"
+        },
+        {
+          "option": "사용자에게 지도 표시"
+        }
+      ]
+    },
+    {
+      "question": "SLAM에서 IMU를 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "카메라의 필요성을 대체합니다."
+        },
+        {
+          "option": "저장용량을 늘려줍니다"
+        },
+        {
+          "option": "시각적 추적이 실패하는 경우에도 고주파 모션 데이터를 제공합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "카메라를 방수 처리해줍니다."
+        }
+      ]
+    },
+    {
+      "question": "Visual SLAM의 'Feature Matching'이란 무엇인가요?",
+      "options": [
+        {
+          "option": "카메라 초점 조정"
+        },
+        {
+          "option": "중복 이미지 삭제"
+        },
+        {
+          "option": "지도 색상 변경"
+        },
+        {
+          "option": "서로 다른 프레임의 특징 간 대응점 찾기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 SLAM의 일반적인 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "무선 연결"
+        },
+        {
+          "option": "빠른 처리"
+        },
+        {
+          "option": "고해상도"
+        },
+        {
+          "option": "드리프트",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM 시스템에서 가속도계의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "습도를 측정하려면"
+        },
+        {
+          "option": "온도를 측정하려면"
+        },
+        {
+          "option": "선형 가속도를 측정하려면",
+          "is_answer": true
+        },
+        {
+          "option": "빛의 강도를 측정하려면"
+        }
+      ]
+    },
+    {
+      "question": "SLAM에서 '포즈'란 무엇인가요?",
+      "options": [
+        {
+          "option": "물체의 색상"
+        },
+        {
+          "option": "이미지 파일의 크기"
+        },
+        {
+          "option": "프로세서의 속도"
+        },
+        {
+          "option": "3D 공간에서 센서의 위치와 방향",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM에서 '밀도 매핑'이란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "전체 환경의 상세한 3D 재구성 생성",
+          "is_answer": true
+        },
+        {
+          "option": "몇 개의 포인트만 매핑"
+        },
+        {
+          "option": "천장만 매핑하기"
+        },
+        {
+          "option": "바닥만 매핑하기"
+        }
+      ]
+    },
+    {
+      "question": "SLAM 알고리즘의 기본 출력은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 사양 목록"
+        },
+        {
+          "option": "환경 지도와 센서의 궤적",
+          "is_answer": true
+        },
+        {
+          "option": "압축된 비디오 파일"
+        },
+        {
+          "option": "소프트웨어 오류 목록"
+        }
+      ]
+    },
+    {
+      "question": "'시각 관성 주행 거리 측정'(VIO)이란 무엇입니까?",
+      "options": [
+        {
+          "option": "카메라 렌즈의 일종"
+        },
+        {
+          "option": "인터넷 속도를 높이는 방법"
+        },
+        {
+          "option": "카메라 센서 청소 방법"
+        },
+        {
+          "option": "시각적 데이터와 관성 측정의 융합",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "장기 SLAM에 '루프 폐쇄'가 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "지도를 더 보기 좋게 만들기 위해"
+        },
+        {
+          "option": "프레임 속도를 높이려면"
+        },
+        {
+          "option": "지도가 무한정 표류하는 것을 방지하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "배터리 수명을 절약하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 SLAM 시스템의 공통 입력은 무엇입니까?",
+      "options": [
+        {
+          "option": "프린터 상태"
+        },
+        {
+          "option": "마우스 클릭"
+        },
+        {
+          "option": "키보드 입력"
+        },
+        {
+          "option": "카메라 이미지",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "1994년에 누가 '현실-가상 연속체'를 제안했습니까?",
+      "options": [
+        {
+          "option": "폴 밀그램",
+          "is_answer": true
+        },
+        {
+          "option": "스티브 잡스"
+        },
+        {
+          "option": "마크 주커버그"
+        },
+        {
+          "option": "이반 서덜랜드"
+        }
+      ]
+    },
+    {
+      "question": "완전한 몰입형 디지털 환경을 제공하는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "가상 현실",
+          "is_answer": true
+        },
+        {
+          "option": "혼합 현실"
+        },
+        {
+          "option": "확장된 현실"
+        },
+        {
+          "option": "증강현실"
+        }
+      ]
+    },
+    {
+      "question": "증강현실(AR)의 주요 특징은 무엇인가요?",
+      "options": [
+        {
+          "option": "현실 세계에 디지털 오버레이",
+          "is_answer": true
+        },
+        {
+          "option": "홀로그램 투영 전용"
+        },
+        {
+          "option": "디지털 객체와의 물리적 상호작용"
+        },
+        {
+          "option": "현실과의 완전한 고립"
+        }
+      ]
+    },
+    {
+      "question": "혼합 현실(MR)에서 핵심 상호 작용 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "디지털 객체만 존재함"
+        },
+        {
+          "option": "이는 엄밀히 말하면 2D 경험입니다."
+        },
+        {
+          "option": "사용자는 현실 세계에 대해 완전히 눈이 멀었습니다."
+        },
+        {
+          "option": "디지털 개체와 물리적 개체가 실시간으로 상호 작용합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "가상 현실 헤드셋의 전형적인 예는 무엇입니까?",
+      "options": [
+        {
+          "option": "구글 글래스"
+        },
+        {
+          "option": "마법의 도약"
+        },
+        {
+          "option": "메타 퀘스트",
+          "is_answer": true
+        },
+        {
+          "option": "마이크로소프트 홀로렌즈"
+        }
+      ]
+    },
+    {
+      "question": "증강 현실은 현실-가상 연속체에서 어디에 위치합니까?",
+      "options": [
+        {
+          "option": "정확히 중간에"
+        },
+        {
+          "option": "실제 환경에 더 가깝습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "가상 환경에 더 가까워짐"
+        },
+        {
+          "option": "연속체 외부"
+        }
+      ]
+    },
+    {
+      "question": "사용자가 실제 세계를 차단하는 헤드셋을 착용해야 하는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "증강현실"
+        },
+        {
+          "option": "웹 브라우징"
+        },
+        {
+          "option": "가상 현실",
+          "is_answer": true
+        },
+        {
+          "option": "혼합 현실"
+        }
+      ]
+    },
+    {
+      "question": "AR과 MR의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "차이가 없습니다"
+        },
+        {
+          "option": "AR은 MR보다 비싸다"
+        },
+        {
+          "option": "AR은 항상 3D이고 MR은 2D입니다."
+        },
+        {
+          "option": "MR은 디지털과 물리적 객체 간의 상호작용을 가능하게 합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 증강 현실의 일반적인 사용 사례는 무엇입니까?",
+      "options": [
+        {
+          "option": "본격적인 비행 시뮬레이션"
+        },
+        {
+          "option": "VR로 원격 수술"
+        },
+        {
+          "option": "가구 배치 앱",
+          "is_answer": true
+        },
+        {
+          "option": "완전한 가상 게임"
+        }
+      ]
+    },
+    {
+      "question": "VR에서 '몰입'이란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "화면의 밝기"
+        },
+        {
+          "option": "인터넷 연결 속도"
+        },
+        {
+          "option": "가상 세계에 물리적으로 존재하는 느낌",
+          "is_answer": true
+        },
+        {
+          "option": "헤드셋의 무게"
+        }
+      ]
+    },
+    {
+      "question": "안전한 환경에서 외과의사를 교육하는 데 주로 사용되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "가상 현실",
+          "is_answer": true
+        },
+        {
+          "option": "증강현실"
+        },
+        {
+          "option": "표준 비디오"
+        },
+        {
+          "option": "정적 이미지"
+        }
+      ]
+    },
+    {
+      "question": "혼합 현실의 맥락에서 '홀로그램'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "VR 헤드셋의 일종"
+        },
+        {
+          "option": "물리적 공간에 존재하는 것처럼 보이는 3D 디지털 객체",
+          "is_answer": true
+        },
+        {
+          "option": "물리적 로봇"
+        },
+        {
+          "option": "벽에 걸린 2D 사진"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 VR 시스템의 핵심 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "머리 장착형 디스플레이",
+          "is_answer": true
+        },
+        {
+          "option": "종이 지도"
+        },
+        {
+          "option": "프로젝터 스크린"
+        },
+        {
+          "option": "물리적 키보드"
+        }
+      ]
+    },
+    {
+      "question": "현실-가상 연속체의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "디지털 통합의 다양한 수준을 분류하려면",
+          "is_answer": true
+        },
+        {
+          "option": "더 많은 VR 헤드셋을 판매하려면"
+        },
+        {
+          "option": "인터넷 속도를 정의하려면"
+        },
+        {
+          "option": "화면 해상도를 측정하려면"
+        }
+      ]
+    },
+    {
+      "question": "디지털 콘텐츠를 오버레이하면서 사용자가 현실 세계를 볼 수 있게 해주는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "가상 현실"
+        },
+        {
+          "option": "완전 몰입"
+        },
+        {
+          "option": "증강현실",
+          "is_answer": true
+        },
+        {
+          "option": "폐쇄 루프 VR"
+        }
+      ]
+    },
+    {
+      "question": "VR 도입에 있어 일반적인 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "전기 부족"
+        },
+        {
+          "option": "너무 많은 햇빛"
+        },
+        {
+          "option": "멀미",
+          "is_answer": true
+        },
+        {
+          "option": "소프트웨어의 무게"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AR 애플리케이션의 예는 무엇인가요?",
+      "options": [
+        {
+          "option": "오큘러스 홈"
+        },
+        {
+          "option": "스팀VR"
+        },
+        {
+          "option": "가상 데스크탑"
+        },
+        {
+          "option": "포켓몬 GO",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'확장 현실'(XR)에는 무엇이 포함됩니까?",
+      "options": [
+        {
+          "option": "VR만 가능"
+        },
+        {
+          "option": "AR, VR, MR",
+          "is_answer": true
+        },
+        {
+          "option": "AR만"
+        },
+        {
+          "option": "2D 게임만 가능"
+        }
+      ]
+    },
+    {
+      "question": "머리 움직임을 추적하기 위해 VR/AR에서 일반적으로 사용되는 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "자이로스코프",
+          "is_answer": true
+        },
+        {
+          "option": "스피커"
+        },
+        {
+          "option": "마이크"
+        },
+        {
+          "option": "터치패드"
+        }
+      ]
+    },
+    {
+      "question": "연속체의 맥락에서 가장 오른쪽 끝에 있는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "증강현실"
+        },
+        {
+          "option": "가상 현실",
+          "is_answer": true
+        },
+        {
+          "option": "실제 환경"
+        },
+        {
+          "option": "혼합 현실"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AR에 사용되는 기준 마커의 주요 예는 무엇입니까?",
+      "options": [
+        {
+          "option": "가속도계 데이터"
+        },
+        {
+          "option": "GPS 좌표"
+        },
+        {
+          "option": "주변광 센서"
+        },
+        {
+          "option": "ArUco 마커",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "마커 기반 AR에 비해 마커 없는 AR의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 빠른 렌더링 속도"
+        },
+        {
+          "option": "더 높은 추적 정밀도"
+        },
+        {
+          "option": "물리적 타겟이 필요하지 않습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "배터리 소모 감소"
+        }
+      ]
+    },
+    {
+      "question": "마커리스 AR의 표면 평면 감지에 일반적으로 사용되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "바코드 인식"
+        },
+        {
+          "option": "QR 코드 스캔"
+        },
+        {
+          "option": "SLAM(동시 현지화 및 매핑)",
+          "is_answer": true
+        },
+        {
+          "option": "이미지 타겟 추적"
+        }
+      ]
+    },
+    {
+      "question": "마커 기반 AR의 일반적인 한계는 무엇입니까?",
+      "options": [
+        {
+          "option": "어두운 환경에서만 작동"
+        },
+        {
+          "option": "3D 개체를 추적할 수 없습니다."
+        },
+        {
+          "option": "고속 인터넷이 필요합니다"
+        },
+        {
+          "option": "사전 인쇄된 이미지 또는 패턴이 필요합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "마커리스 AR이 공간에서 장치의 움직임을 추적하는 데 가장 중요한 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "온도 센서"
+        },
+        {
+          "option": "IMU(관성 측정 장치)",
+          "is_answer": true
+        },
+        {
+          "option": "기압계"
+        },
+        {
+          "option": "마이크"
+        }
+      ]
+    },
+    {
+      "question": "마커 기반 AR에서 QR코드의 주요 기능은 무엇인가요?",
+      "options": [
+        {
+          "option": "배터리 수명 개선"
+        },
+        {
+          "option": "추적 앵커 역할",
+          "is_answer": true
+        },
+        {
+          "option": "3D 모델 압축"
+        },
+        {
+          "option": "화면 밝기 높이기"
+        }
+      ]
+    },
+    {
+      "question": "마커리스 AR이 가장 어려운 환경은 어디인가요?",
+      "options": [
+        {
+          "option": "나무가 있는 공원"
+        },
+        {
+          "option": "특징이 없는 평범한 흰색 벽",
+          "is_answer": true
+        },
+        {
+          "option": "가구가 있는 사무실"
+        },
+        {
+          "option": "많은 물건이 있는 방"
+        }
+      ]
+    },
+    {
+      "question": "AR의 맥락에서 'Fiducial'은 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "클라우드 서버"
+        },
+        {
+          "option": "카메라 렌즈의 일종"
+        },
+        {
+          "option": "소프트웨어 업데이트"
+        },
+        {
+          "option": "참조점 또는 개체",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 마커리스 AR 개발에 널리 사용되는 프레임워크는 무엇입니까?",
+      "options": [
+        {
+          "option": "HTML5"
+        },
+        {
+          "option": "CSS3"
+        },
+        {
+          "option": "ARKit",
+          "is_answer": true
+        },
+        {
+          "option": "SQL"
+        }
+      ]
+    },
+    {
+      "question": "마커 기반 AR에서 이미지 타겟을 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "무한한 추적 범위"
+        },
+        {
+          "option": "높은 안정성과 인식 용이성",
+          "is_answer": true
+        },
+        {
+          "option": "카메라는 필요없어"
+        },
+        {
+          "option": "빛 없이 작동"
+        }
+      ]
+    },
+    {
+      "question": "마커리스 AR은 조명 변화를 어떻게 처리하나요?",
+      "options": [
+        {
+          "option": "바로 작동이 멈춥니다"
+        },
+        {
+          "option": "물리적인 마커가 필요합니다"
+        },
+        {
+          "option": "완전한 어둠 속에서만 작동합니다."
+        },
+        {
+          "option": "환경광 추정을 사용합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 마커 기반 AR에 필요한 요구사항은 무엇인가요?",
+      "options": [
+        {
+          "option": "물리적 컨트롤러"
+        },
+        {
+          "option": "VR 헤드셋"
+        },
+        {
+          "option": "고속 5G 연결"
+        },
+        {
+          "option": "마커를 캡처하는 카메라",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "마커리스 AR에서 특징점의 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "배경음악을 재생하려면"
+        },
+        {
+          "option": "화면 해상도를 높이려면"
+        },
+        {
+          "option": "장치를 충전하려면"
+        },
+        {
+          "option": "환경 형상을 매핑하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "실내 내비게이션에 더 적합한 AR 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "마커리스 AR",
+          "is_answer": true
+        },
+        {
+          "option": "정적 이미지 AR"
+        },
+        {
+          "option": "오디오 전용 AR"
+        },
+        {
+          "option": "마커 기반 AR"
+        }
+      ]
+    },
+    {
+      "question": "마커리스 AR의 '자연 지형'이란 무엇인가요?",
+      "options": [
+        {
+          "option": "장면의 독특한 질감이나 가장자리",
+          "is_answer": true
+        },
+        {
+          "option": "특정 색상 마커"
+        },
+        {
+          "option": "실제 플라스틱 태그"
+        },
+        {
+          "option": "인쇄된 QR 코드"
+        }
+      ]
+    },
+    {
+      "question": "마커와 마커리스 AR 모두에 필수적인 장치 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "심박수 모니터"
+        },
+        {
+          "option": "카메라",
+          "is_answer": true
+        },
+        {
+          "option": "열 센서"
+        },
+        {
+          "option": "프로젝터"
+        }
+      ]
+    },
+    {
+      "question": "ArUco와 QR 코드의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "ArUco는 자세 추정에 최적화되어 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "QR 코드는 3D입니다."
+        },
+        {
+          "option": "QR코드가 더 빨라요"
+        },
+        {
+          "option": "ArUco는 텍스트 전용입니다."
+        }
+      ]
+    },
+    {
+      "question": "마커리스 AR이 몰입도가 더 높은 것으로 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "현실 세계와 완벽하게 통합됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "더 높은 해상도를 사용합니다."
+        },
+        {
+          "option": "처리 능력이 덜 필요합니다."
+        },
+        {
+          "option": "화면 없이도 작동합니다"
+        }
+      ]
+    },
+    {
+      "question": "마커리스 AR에서 'Occlusion'의 목적은 무엇인가요?",
+      "options": [
+        {
+          "option": "물체를 더 밝게 만들려면"
+        },
+        {
+          "option": "인터넷 속도를 높이려면"
+        },
+        {
+          "option": "사용자 음성을 감지하려면"
+        },
+        {
+          "option": "실제 물체 뒤에 가상 물체를 숨기려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 마커 기반 AR의 일반적인 사용 사례는 무엇입니까?",
+      "options": [
+        {
+          "option": "실내 매핑"
+        },
+        {
+          "option": "일기예보"
+        },
+        {
+          "option": "실시간 내비게이션"
+        },
+        {
+          "option": "제품 포장 상호작용",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 추적과 관련하여 6DoF는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "프레임의 6개 데이터 포인트"
+        },
+        {
+          "option": "6가지 자유도",
+          "is_answer": true
+        },
+        {
+          "option": "6단계 충실도"
+        },
+        {
+          "option": "초점의 6가지 차원"
+        }
+      ]
+    },
+    {
+      "question": "모바일 AR에서 SLAM 기반 추적에 주로 사용되는 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "기압계"
+        },
+        {
+          "option": "온도계"
+        },
+        {
+          "option": "습도계"
+        },
+        {
+          "option": "카메라",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR에서 공간 앵커링의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "디지털 오버레이의 색상을 변경하려면"
+        },
+        {
+          "option": "장치의 배터리 수명을 향상하려면"
+        },
+        {
+          "option": "가상 개체를 특정 실제 위치에 고정된 상태로 유지하려면",
+          "is_answer": true
+        },
+        {
+          "option": "애플리케이션의 프레임 속도를 높이려면"
+        }
+      ]
+    },
+    {
+      "question": "AR 기술에서 SLAM은 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "공간적 위치와 움직임"
+        },
+        {
+          "option": "동기화된 렌즈 및 모션"
+        },
+        {
+          "option": "동시 현지화 및 매핑",
+          "is_answer": true
+        },
+        {
+          "option": "체계적인 조명 및 영역 매핑"
+        }
+      ]
+    },
+    {
+      "question": "3D 공간에서 장치의 방향을 추적하는 데 도움이 되는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "IMU(관성 측정 장치)",
+          "is_answer": true
+        },
+        {
+          "option": "마이크"
+        },
+        {
+          "option": "손전등"
+        },
+        {
+          "option": "스피커"
+        }
+      ]
+    },
+    {
+      "question": "AR에서 밀리미터 단위의 정밀도를 달성하는 데 있어 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "오디오 품질"
+        },
+        {
+          "option": "센서 소음 및 드리프트",
+          "is_answer": true
+        },
+        {
+          "option": "화면 밝기"
+        },
+        {
+          "option": "낮은 인터넷 속도"
+        }
+      ]
+    },
+    {
+      "question": "환경의 특징점을 식별하는 과정은 무엇입니까?",
+      "options": [
+        {
+          "option": "오디오 렌더링"
+        },
+        {
+          "option": "데이터 압축"
+        },
+        {
+          "option": "특징 추출",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 대기 시간"
+        }
+      ]
+    },
+    {
+      "question": "AR 추적의 맥락에서 '드리프트'란 무엇인가요?",
+      "options": [
+        {
+          "option": "카메라 이동 속도"
+        },
+        {
+          "option": "가상 물체의 밝기"
+        },
+        {
+          "option": "시간이 지남에 따라 위치에 누적된 오류",
+          "is_answer": true
+        },
+        {
+          "option": "장치의 소리"
+        }
+      ]
+    },
+    {
+      "question": "AR이 현실 세계의 기하학을 이해할 수 있게 해주는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "NFC"
+        },
+        {
+          "option": "블루투스"
+        },
+        {
+          "option": "Wi-Fi"
+        },
+        {
+          "option": "깊이 감지",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR에서 '포즈'의 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "카메라의 위치와 방향 정의",
+          "is_answer": true
+        },
+        {
+          "option": "장치의 배터리 잔량"
+        },
+        {
+          "option": "가상 물체의 색상"
+        },
+        {
+          "option": "화면의 크기"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 공간 매핑을 위한 일반적인 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "픽셀 필터링"
+        },
+        {
+          "option": "포인트 클라우드 생성",
+          "is_answer": true
+        },
+        {
+          "option": "오디오 샘플링"
+        },
+        {
+          "option": "네트워크 패킷 스위칭"
+        }
+      ]
+    },
+    {
+      "question": "6DoF 추적을 통해 사용자는 무엇을 할 수 있나요?",
+      "options": [
+        {
+          "option": "확대 및 축소만 가능"
+        },
+        {
+          "option": "기기를 회전하기만 하면 됩니다."
+        },
+        {
+          "option": "배경색 변경"
+        },
+        {
+          "option": "AR 객체가 고정된 상태에서 3D 공간에서 자유롭게 이동",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "컴퓨터 비전의 '특징 포인트'란 무엇입니까?",
+      "options": [
+        {
+          "option": "완전히 검은 픽셀"
+        },
+        {
+          "option": "소리 주파수"
+        },
+        {
+          "option": "추적에 사용되는 이미지의 뚜렷한 지점",
+          "is_answer": true
+        },
+        {
+          "option": "장치의 버튼"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 공간 앵커를 유지하는 데 필수적인 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "블루투스 연결"
+        },
+        {
+          "option": "화면 해상도"
+        },
+        {
+          "option": "지속적인 추적",
+          "is_answer": true
+        },
+        {
+          "option": "초고속 인터넷"
+        }
+      ]
+    },
+    {
+      "question": "AR에서 IMU의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "이미지 표시"
+        },
+        {
+          "option": "가속도 및 각속도 측정",
+          "is_answer": true
+        },
+        {
+          "option": "Wi-Fi에 연결 중"
+        },
+        {
+          "option": "오디오 녹음"
+        }
+      ]
+    },
+    {
+      "question": "AR에서 'Occlusion'은 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "AR 앱의 크기"
+        },
+        {
+          "option": "실제 물체에 의해 가려지는 가상 물체",
+          "is_answer": true
+        },
+        {
+          "option": "화면의 밝기"
+        },
+        {
+          "option": "프로세서의 속도"
+        }
+      ]
+    },
+    {
+      "question": "AR에서는 일반적으로 어떤 좌표계가 사용됩니까?",
+      "options": [
+        {
+          "option": "구형 좌표계"
+        },
+        {
+          "option": "이진 좌표계"
+        },
+        {
+          "option": "극좌표계"
+        },
+        {
+          "option": "직교 좌표계",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR에서 'Relocalization'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "앱 버전 업데이트 중"
+        },
+        {
+          "option": "볼륨 조정"
+        },
+        {
+          "option": "사용자 프로필 변경"
+        },
+        {
+          "option": "추적이 손실된 후 장치 위치 복구",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "표면까지의 거리를 감지하는 데 도움이 되는 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "광센서"
+        },
+        {
+          "option": "근접 센서"
+        },
+        {
+          "option": "자기 센서"
+        },
+        {
+          "option": "깊이 센서",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3DoF에 비해 6DoF의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "회전뿐만 아니라 3D 공간에서의 이동도 가능",
+          "is_answer": true
+        },
+        {
+          "option": "배터리가 덜 필요합니다"
+        },
+        {
+          "option": "구현하는 것이 더 저렴합니다."
+        },
+        {
+          "option": "카메라 없이도 작동합니다"
+        }
+      ]
+    },
+    {
+      "question": "실제 세계에 디지털 이미지를 오버레이하기 위해 투명한 도파관을 사용하는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "가상 현실"
+        },
+        {
+          "option": "광학적 시스루",
+          "is_answer": true
+        },
+        {
+          "option": "홀로그램 프로젝션"
+        },
+        {
+          "option": "비디오 패스스루"
+        }
+      ]
+    },
+    {
+      "question": "비디오 패스스루 헤드셋의 대표적인 예는 무엇입니까?",
+      "options": [
+        {
+          "option": "매직리프 2"
+        },
+        {
+          "option": "애플 비전 프로",
+          "is_answer": true
+        },
+        {
+          "option": "뷰직스 블레이드"
+        },
+        {
+          "option": "마이크로소프트 홀로렌즈 2"
+        }
+      ]
+    },
+    {
+      "question": "광학 See-Through에 비해 Video Pass-Through의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "디지털 조명과 실제 조명을 완벽하게 혼합하는 능력",
+          "is_answer": true
+        },
+        {
+          "option": "더 가벼운 무게"
+        },
+        {
+          "option": "낮은 대기 시간"
+        },
+        {
+          "option": "카메라 의존성 없음"
+        }
+      ]
+    },
+    {
+      "question": "사용자가 유리나 렌즈를 통해 현실 세계를 직접 볼 수 있게 해주는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "광학적 시스루",
+          "is_answer": true
+        },
+        {
+          "option": "프로젝션 매핑"
+        },
+        {
+          "option": "비디오 패스스루"
+        },
+        {
+          "option": "풀 VR"
+        }
+      ]
+    },
+    {
+      "question": "Optical See-Through 헤드셋의 일반적인 제한 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "깊이 인식 부족"
+        },
+        {
+          "option": "인터넷 연결이 필요합니다"
+        },
+        {
+          "option": "제한된 시야 및 투명성 문제",
+          "is_answer": true
+        },
+        {
+          "option": "높은 전력 소비"
+        }
+      ]
+    },
+    {
+      "question": "비디오 패스스루 헤드셋은 실제 세계를 캡처하기 위해 어떤 구성 요소에 의존합니까?",
+      "options": [
+        {
+          "option": "홀로그램 거울"
+        },
+        {
+          "option": "도파관"
+        },
+        {
+          "option": "외부 카메라",
+          "is_answer": true
+        },
+        {
+          "option": "투명한 유리"
+        }
+      ]
+    },
+    {
+      "question": "Optical See-Through 기술의 잘 알려진 예로는 어떤 헤드셋이 있습니까?",
+      "options": [
+        {
+          "option": "메타 퀘스트 3"
+        },
+        {
+          "option": "플레이스테이션 VR2"
+        },
+        {
+          "option": "마이크로소프트 홀로렌즈",
+          "is_answer": true
+        },
+        {
+          "option": "애플 비전 프로"
+        }
+      ]
+    },
+    {
+      "question": "비디오 패스스루 헤드셋의 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "장치의 무게"
+        },
+        {
+          "option": "실제 움직임과 디스플레이 사이의 지연 시간",
+          "is_answer": true
+        },
+        {
+          "option": "배터리 수명"
+        },
+        {
+          "option": "화면의 해상도"
+        }
+      ]
+    },
+    {
+      "question": "Optical See-Through에서 디지털 콘텐츠는 현실 세계와 어떻게 결합됩니까?",
+      "options": [
+        {
+          "option": "비디오를 녹화하고 그래픽을 오버레이하여"
+        },
+        {
+          "option": "현실 세계를 완전히 차단함으로써"
+        },
+        {
+          "option": "거울을 사용하여 화면을 반사함으로써"
+        },
+        {
+          "option": "도파관을 통해 사용자의 눈에 빛을 투사함으로써",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "기술적으로 완전한 가상 현실 장치로 작동할 수 있는 헤드셋 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "단안 AR"
+        },
+        {
+          "option": "스마트 안경"
+        },
+        {
+          "option": "비디오 패스스루",
+          "is_answer": true
+        },
+        {
+          "option": "광학적 시스루"
+        }
+      ]
+    },
+    {
+      "question": "Optical See-Through 헤드셋의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 나은 색상 정확도"
+        },
+        {
+          "option": "디지털 처리 없이 현실 세계를 자연스럽게 바라보는 모습",
+          "is_answer": true
+        },
+        {
+          "option": "비용 절감"
+        },
+        {
+          "option": "더 높은 해상도의 비디오"
+        }
+      ]
+    },
+    {
+      "question": "비디오 패스스루 헤드셋이 혼합 현실에서 더 몰입감을 느끼는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "그들은 더 가볍습니다"
+        },
+        {
+          "option": "현실 세계를 완전히 가려 디지털 객체를 혼합할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "배터리 수명이 더 좋습니다"
+        },
+        {
+          "option": "제조 비용이 더 저렴합니다."
+        }
+      ]
+    },
+    {
+      "question": "Optical See-Through에서 빛을 유도하는 데 사용되는 주요 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "GPU"
+        },
+        {
+          "option": "OLED 디스플레이"
+        },
+        {
+          "option": "카메라 센서"
+        },
+        {
+          "option": "도파관",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "사용자의 눈에 외부 세계를 제공하기 위해 카메라를 사용하는 헤드셋은 무엇입니까?",
+      "options": [
+        {
+          "option": "구글 글래스"
+        },
+        {
+          "option": "매직리프 1"
+        },
+        {
+          "option": "메타 퀘스트 3",
+          "is_answer": true
+        },
+        {
+          "option": "홀로렌즈 2"
+        }
+      ]
+    },
+    {
+      "question": "디지털 개체와 관련하여 Optical See-Through의 일반적인 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "완전히 불투명하게 보일 수는 없습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "끊임없이 깜빡거려요"
+        },
+        {
+          "option": "너무 작아요"
+        },
+        {
+          "option": "너무 밝아"
+        }
+      ]
+    },
+    {
+      "question": "일반적으로 돌아다니기에 더 안전한 것으로 간주되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "광학적 시스루",
+          "is_answer": true
+        },
+        {
+          "option": "위에 해당사항 없음"
+        },
+        {
+          "option": "풀 VR"
+        },
+        {
+          "option": "비디오 패스스루"
+        }
+      ]
+    },
+    {
+      "question": "비디오 패스스루 헤드셋에서 카메라의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리를 충전하려면"
+        },
+        {
+          "option": "현실 세계를 캡처하여 내부 화면에 표시하려면",
+          "is_answer": true
+        },
+        {
+          "option": "눈의 움직임을 추적하려면"
+        },
+        {
+          "option": "오디오 피드백을 제공하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Video Pass-Through의 단점은 무엇입니까?",
+      "options": [
+        {
+          "option": "실내에서는 사용할 수 없습니다."
+        },
+        {
+          "option": "유선 연결이 필요합니다"
+        },
+        {
+          "option": "디지털 개체를 표시할 수 없음"
+        },
+        {
+          "option": "카메라 품질 및 처리 속도에 대한 의존성",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "광학 See-Through 헤드셋은 어떤 유형의 애플리케이션에 선호됩니까?",
+      "options": [
+        {
+          "option": "몰입형 게임"
+        },
+        {
+          "option": "소셜 미디어 필터"
+        },
+        {
+          "option": "전체 VR 영화"
+        },
+        {
+          "option": "산업 및 기업 AR",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "전원이 꺼지면 Video Pass-Through 헤드셋의 실제 세계관은 어떻게 되나요?",
+      "options": [
+        {
+          "option": "사용자에게 경고 메시지가 표시됩니다."
+        },
+        {
+          "option": "사용자는 유리를 통해 현실 세계를 본다."
+        },
+        {
+          "option": "사용자에게 아무것도 표시되지 않음(검은색 화면)",
+          "is_answer": true
+        },
+        {
+          "option": "사용자에게 정적 이미지가 표시됩니다."
+        }
+      ]
+    },
+    {
+      "question": "iOS에서 증강 현실 경험을 구축하기 위해 Apple에서 개발한 프레임워크는 무엇입니까?",
+      "options": [
+        {
+          "option": "뷰포리아"
+        },
+        {
+          "option": "ARCore"
+        },
+        {
+          "option": "유니티 AR"
+        },
+        {
+          "option": "ARKit",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Android 기기에 AR 기능을 제공하는 Google 프레임워크는 무엇인가요?",
+      "options": [
+        {
+          "option": "SceneKit"
+        },
+        {
+          "option": "ARKit"
+        },
+        {
+          "option": "ARCore",
+          "is_answer": true
+        },
+        {
+          "option": "리얼리티킷"
+        }
+      ]
+    },
+    {
+      "question": "최신 Apple AR 장치에 탑재된 LiDAR 스캐너의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리 최적화"
+        },
+        {
+          "option": "실시간 메쉬 생성",
+          "is_answer": true
+        },
+        {
+          "option": "오디오 공간화"
+        },
+        {
+          "option": "화면 밝기 조절"
+        }
+      ]
+    },
+    {
+      "question": "기기가 카메라 뷰에 있는 물체의 거리를 이해할 수 있게 해주는 ARCore 기능은 무엇인가요?",
+      "options": [
+        {
+          "option": "평면 감지"
+        },
+        {
+          "option": "깊이 API",
+          "is_answer": true
+        },
+        {
+          "option": "모션 추적"
+        },
+        {
+          "option": "클라우드 앵커"
+        }
+      ]
+    },
+    {
+      "question": "AR 개발을 위해 특별히 설계된 고급 엔진인 Apple 프레임워크는 무엇입니까?",
+      "options": [
+        {
+          "option": "스프라이트킷"
+        },
+        {
+          "option": "리얼리티킷",
+          "is_answer": true
+        },
+        {
+          "option": "금속"
+        },
+        {
+          "option": "SceneKit"
+        }
+      ]
+    },
+    {
+      "question": "ARCore의 환경 HDR은 무엇을 달성하는 데 도움이 됩니까?",
+      "options": [
+        {
+          "option": "더 빠른 렌더링"
+        },
+        {
+          "option": "더 높은 해상도"
+        },
+        {
+          "option": "더 나은 배터리 수명"
+        },
+        {
+          "option": "현실적인 조명 추정",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARCore는 수평 및 수직 표면을 감지하기 위해 어떤 기술을 사용합니까?",
+      "options": [
+        {
+          "option": "이미지 인식"
+        },
+        {
+          "option": "평면 감지",
+          "is_answer": true
+        },
+        {
+          "option": "LiDAR 메시"
+        },
+        {
+          "option": "얼굴 추적"
+        }
+      ]
+    },
+    {
+      "question": "Apple 생태계에서 SceneKit의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 인증"
+        },
+        {
+          "option": "네트워크 통신"
+        },
+        {
+          "option": "3D 장면 렌더링",
+          "is_answer": true
+        },
+        {
+          "option": "데이터베이스 관리"
+        }
+      ]
+    },
+    {
+      "question": "모션 추적을 위해 ARKit에서 주로 사용되는 센서 데이터는 무엇입니까?",
+      "options": [
+        {
+          "option": "기압계"
+        },
+        {
+          "option": "IMU(가속도계/자이로스코프)",
+          "is_answer": true
+        },
+        {
+          "option": "마이크"
+        },
+        {
+          "option": "주변광 센서"
+        }
+      ]
+    },
+    {
+      "question": "AR에서 'Occlusion'의 목적은 무엇인가요?",
+      "options": [
+        {
+          "option": "개체 회전"
+        },
+        {
+          "option": "객체를 투명하게 만들기"
+        },
+        {
+          "option": "객체 크기 조정"
+        },
+        {
+          "option": "실제 물체에 가려진 가상 물체",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Android에서 ARCore를 사용하려면 어떤 프레임워크가 필요합니까?",
+      "options": [
+        {
+          "option": "ARKit SDK"
+        },
+        {
+          "option": "SceneKit 라이브러리"
+        },
+        {
+          "option": "AR용 Google Play 서비스",
+          "is_answer": true
+        },
+        {
+          "option": "RealityKit 프레임워크"
+        }
+      ]
+    },
+    {
+      "question": "ARKit에서 '월드 트래킹'이란 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "배터리 사용량 추적"
+        },
+        {
+          "option": "사용자의 눈 움직임 추적"
+        },
+        {
+          "option": "실제 세계에서 장치 위치 추적",
+          "is_answer": true
+        },
+        {
+          "option": "인터넷 속도 추적"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 ARCore Depth API의 핵심 기능은 무엇인가요?",
+      "options": [
+        {
+          "option": "깊이 기반 충돌 감지",
+          "is_answer": true
+        },
+        {
+          "option": "블루투스 페어링"
+        },
+        {
+          "option": "음성인식"
+        },
+        {
+          "option": "클라우드 스토리지"
+        }
+      ]
+    },
+    {
+      "question": "RealityKit은 3D 자산에 어떤 파일 형식을 사용합니까?",
+      "options": [
+        {
+          "option": "OBJ"
+        },
+        {
+          "option": "USDZ",
+          "is_answer": true
+        },
+        {
+          "option": "FBX"
+        },
+        {
+          "option": "STL"
+        }
+      ]
+    },
+    {
+      "question": "AR 프레임워크에서 'Light Estimation'의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "실내 온도 측정"
+        },
+        {
+          "option": "사용자 제스처 감지"
+        },
+        {
+          "option": "장치 방향 계산 중"
+        },
+        {
+          "option": "가상 조명을 실제 조명과 일치시키기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARKit을 지원하는 플랫폼은 무엇입니까?",
+      "options": [
+        {
+          "option": "윈도우폰"
+        },
+        {
+          "option": "블랙베리 OS"
+        },
+        {
+          "option": "안드로이드"
+        },
+        {
+          "option": "iOS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARCore의 '클라우드 앵커'는 무엇을 허용합니까?",
+      "options": [
+        {
+          "option": "오프라인 데이터 저장"
+        },
+        {
+          "option": "더 빠른 인터넷 연결"
+        },
+        {
+          "option": "다양한 기기에서 AR 경험 공유",
+          "is_answer": true
+        },
+        {
+          "option": "향상된 카메라 해상도"
+        }
+      ]
+    },
+    {
+      "question": "RealityKit의 어떤 구성 요소가 가상 객체의 물리학을 처리합니까?",
+      "options": [
+        {
+          "option": "라이트컴포넌트"
+        },
+        {
+          "option": "PhysicsBodyComponent",
+          "is_answer": true
+        },
+        {
+          "option": "메시컴포넌트"
+        },
+        {
+          "option": "변환 구성 요소"
+        }
+      ]
+    },
+    {
+      "question": "ARKit에서 LiDAR을 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 나은 오디오 품질"
+        },
+        {
+          "option": "앱 크기 감소"
+        },
+        {
+          "option": "즉각적인 표면 배치",
+          "is_answer": true
+        },
+        {
+          "option": "배터리 수명 연장"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 ARCore가 작동하기 위한 요구사항은 무엇인가요?",
+      "options": [
+        {
+          "option": "물리적 키보드"
+        },
+        {
+          "option": "외부 GPU"
+        },
+        {
+          "option": "고속 5G"
+        },
+        {
+          "option": "모션 센서 데이터",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "증강 현실에서 평면 감지의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "앱의 오디오 품질을 향상하려면"
+        },
+        {
+          "option": "장치의 배터리 수명을 늘리려면"
+        },
+        {
+          "option": "바닥이나 벽과 같은 평평한 표면을 식별하려면",
+          "is_answer": true
+        },
+        {
+          "option": "사용자의 눈 움직임을 추적하려면"
+        }
+      ]
+    },
+    {
+      "question": "모바일 AR에서 평면 감지에 가장 일반적으로 사용되는 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "스피커"
+        },
+        {
+          "option": "카메라와 IMU",
+          "is_answer": true
+        },
+        {
+          "option": "블루투스"
+        },
+        {
+          "option": "마이크"
+        }
+      ]
+    },
+    {
+      "question": "폐색이 활성화된 AR 개체 앞으로 사용자의 손이 지나가면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "손이 물체의 시야를 차단함",
+          "is_answer": true
+        },
+        {
+          "option": "손이 투명해진다"
+        },
+        {
+          "option": "물체의 모양이 변한다"
+        },
+        {
+          "option": "개체가 완전히 사라집니다."
+        }
+      ]
+    },
+    {
+      "question": "일반적으로 수평면으로 감지되는 표면 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "벽"
+        },
+        {
+          "option": "바닥이나 테이블",
+          "is_answer": true
+        },
+        {
+          "option": "천장 코너"
+        },
+        {
+          "option": "곡면유리"
+        }
+      ]
+    },
+    {
+      "question": "정확한 환경 폐색을 위한 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "오디오 대기 시간"
+        },
+        {
+          "option": "화면 밝기"
+        },
+        {
+          "option": "깊이 추정",
+          "is_answer": true
+        },
+        {
+          "option": "네트워크 속도"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AR의 수직면은 무엇인가요?",
+      "options": [
+        {
+          "option": "테이블 상판"
+        },
+        {
+          "option": "층"
+        },
+        {
+          "option": "벽",
+          "is_answer": true
+        },
+        {
+          "option": "러그"
+        }
+      ]
+    },
+    {
+      "question": "AR 장치가 물체의 거리를 이해하는 데 도움이 되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "Wi-Fi 삼각측량"
+        },
+        {
+          "option": "햅틱 피드백"
+        },
+        {
+          "option": "깊이 감지",
+          "is_answer": true
+        },
+        {
+          "option": "블루투스 페어링"
+        }
+      ]
+    },
+    {
+      "question": "가상 가구를 배치할 때 평면 감지가 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "가구에서 음악을 재생하려면"
+        },
+        {
+          "option": "표면에 올바르게 안착되도록 하려면",
+          "is_answer": true
+        },
+        {
+          "option": "가구를 움직이게 하려면"
+        },
+        {
+          "option": "가구 색상을 변경하려면"
+        }
+      ]
+    },
+    {
+      "question": "'동적 폐색'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "녹색 화면이 필요한 폐색"
+        },
+        {
+          "option": "벽에만 작동하는 폐색"
+        },
+        {
+          "option": "실시간으로 업데이트되는 오클루전",
+          "is_answer": true
+        },
+        {
+          "option": "정적 폐색"
+        }
+      ]
+    },
+    {
+      "question": "평면 감지를 어렵게 만드는 요인은 무엇입니까?",
+      "options": [
+        {
+          "option": "낮은 조명 조건",
+          "is_answer": true
+        },
+        {
+          "option": "깨끗한 오디오"
+        },
+        {
+          "option": "초고속 인터넷"
+        },
+        {
+          "option": "대형 화면 크기"
+        }
+      ]
+    },
+    {
+      "question": "AR의 맥락에서 '포인트 클라우드'란 무엇인가요?",
+      "options": [
+        {
+          "option": "가상현실 헤드셋의 일종"
+        },
+        {
+          "option": "클라우드 스토리지 서비스"
+        },
+        {
+          "option": "일기예보 도구"
+        },
+        {
+          "option": "표면을 나타내는 데이터 포인트 세트",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "폐색은 AR 몰입감을 어떻게 향상시킵니까?",
+      "options": [
+        {
+          "option": "가상 물체를 현실 세계의 일부로 느끼게 함으로써",
+          "is_answer": true
+        },
+        {
+          "option": "프레임 속도를 높여서"
+        },
+        {
+          "option": "더 많은 가상 개체를 추가하여"
+        },
+        {
+          "option": "배경음악을 바꾸면서"
+        }
+      ]
+    },
+    {
+      "question": "평면 검출에서 특징점의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "인터넷에 연결하려면"
+        },
+        {
+          "option": "음향 효과를 재생하려면"
+        },
+        {
+          "option": "사용자의 위치를 추적하려면"
+        },
+        {
+          "option": "표면의 형상을 식별하는 데 도움을 주기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR에서 일반적으로 감지하기 가장 어려운 표면은 무엇입니까?",
+      "options": [
+        {
+          "option": "반사율이 높거나 투명한 표면",
+          "is_answer": true
+        },
+        {
+          "option": "카펫이 깔린 바닥"
+        },
+        {
+          "option": "콘크리트 벽"
+        },
+        {
+          "option": "나무 바닥"
+        }
+      ]
+    },
+    {
+      "question": "'평면 추정'이란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "날씨 예측"
+        },
+        {
+          "option": "장치 가격 추정"
+        },
+        {
+          "option": "사용자의 속도 측정"
+        },
+        {
+          "option": "표면의 방향과 위치 계산",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "평면 감지에 일반 흰색 벽보다 질감이 있는 표면이 더 좋은 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "추적을 위해 더 많은 특징 포인트를 제공합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "청소가 더 쉽습니다"
+        },
+        {
+          "option": "배터리 소모가 적습니다"
+        },
+        {
+          "option": "카메라로 보니 더 좋아보이네요"
+        }
+      ]
+    },
+    {
+      "question": "수직면 감지의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "음악 재생에 도움이 됩니다."
+        },
+        {
+          "option": "벽에 가상 예술 작품을 배치할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "인터넷 연결성 향상"
+        },
+        {
+          "option": "화면 해상도 증가"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 평면 감지를 지원하는 일반적인 AR 프레임워크는 무엇입니까?",
+      "options": [
+        {
+          "option": "HTML5"
+        },
+        {
+          "option": "ARKit 및 ARCore",
+          "is_answer": true
+        },
+        {
+          "option": "파이썬"
+        },
+        {
+          "option": "SQL"
+        }
+      ]
+    },
+    {
+      "question": "AR 앱이 비행기를 추적하지 못하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "카메라가 작동을 멈춥니다."
+        },
+        {
+          "option": "전화기가 꺼진다"
+        },
+        {
+          "option": "가상 물체가 표류하거나 사라질 수 있음",
+          "is_answer": true
+        },
+        {
+          "option": "앱이 즉시 충돌합니다."
+        }
+      ]
+    },
+    {
+      "question": "AR 장치와 관련하여 LiDAR는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "광 이미징 및 거리 기록"
+        },
+        {
+          "option": "광도 감지 어레이"
+        },
+        {
+          "option": "레이저 통합 데이터 범위"
+        },
+        {
+          "option": "빛 감지 및 범위 지정",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "거리를 결정하기 위해 빛이 물체에 반사되는 데 걸리는 시간을 측정하는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "사진측량"
+        },
+        {
+          "option": "비행시간(ToF)",
+          "is_answer": true
+        },
+        {
+          "option": "구조화된 조명"
+        },
+        {
+          "option": "스테레오 비전"
+        }
+      ]
+    },
+    {
+      "question": "최신 iPhone 및 iPad에서 LiDAR 스캐너의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "환경의 실시간 3D 기하학적 메시 생성",
+          "is_answer": true
+        },
+        {
+          "option": "카메라 줌 기능 개선"
+        },
+        {
+          "option": "화면 밝기 높이기"
+        },
+        {
+          "option": "비디오 재생 중 배터리 수명 향상"
+        }
+      ]
+    },
+    {
+      "question": "깊이를 계산하기 위해 알려진 빛 패턴을 표면에 투영하는 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "레이더"
+        },
+        {
+          "option": "비행 시간"
+        },
+        {
+          "option": "초음파 감지"
+        },
+        {
+          "option": "구조화된 조명",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 깊이 센싱의 맥락에서 '포인트 클라우드'란 무엇인가요?",
+      "options": [
+        {
+          "option": "객체의 3D 모양을 나타내는 데이터 포인트 모음",
+          "is_answer": true
+        },
+        {
+          "option": "AR 자산을 위한 일종의 클라우드 스토리지"
+        },
+        {
+          "option": "AR 데이터 전송을 위한 네트워크 프로토콜"
+        },
+        {
+          "option": "AR 필터에 사용되는 시각 효과"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR는 AR 경험을 어떻게 개선합니까?",
+      "options": [
+        {
+          "option": "보다 빠르고 정확한 표면 감지 및 폐색을 가능하게 함으로써",
+          "is_answer": true
+        },
+        {
+          "option": "AR 앱의 오디오 품질을 개선하여"
+        },
+        {
+          "option": "디스플레이의 프레임 속도를 높여서"
+        },
+        {
+          "option": "장치의 무게를 줄임으로써"
+        }
+      ]
+    },
+    {
+      "question": "AR에서 '가림'이란 무엇인가요?",
+      "options": [
+        {
+          "option": "AR 객체가 움직이는 속도"
+        },
+        {
+          "option": "가상 광원의 밝기"
+        },
+        {
+          "option": "실제 물체 뒤에 가상 물체가 숨겨져 있는 경우",
+          "is_answer": true
+        },
+        {
+          "option": "카메라를 교정하는 과정"
+        }
+      ]
+    },
+    {
+      "question": "깊이 감지를 위해 LiDAR 센서에서 일반적으로 사용되는 광 스펙트럼은 무엇입니까?",
+      "options": [
+        {
+          "option": "자외선(UV)"
+        },
+        {
+          "option": "적외선(IR)",
+          "is_answer": true
+        },
+        {
+          "option": "가시적인 청색광"
+        },
+        {
+          "option": "전자레인지"
+        }
+      ]
+    },
+    {
+      "question": "AR 개발에서 '메시'란 무엇인가요?",
+      "options": [
+        {
+          "option": "비디오 파일을 압축하는 방법"
+        },
+        {
+          "option": "다각형으로 구성된 표면의 3D 표현",
+          "is_answer": true
+        },
+        {
+          "option": "무선 연결의 일종"
+        },
+        {
+          "option": "AR용 소프트웨어 라이브러리"
+        }
+      ]
+    },
+    {
+      "question": "모바일 AR에서 ToF가 선호되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "단단한 벽을 뚫고도 볼 수 있어요"
+        },
+        {
+          "option": "컴팩트하고 다양한 조명 조건에서 잘 작동합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "전원이 필요하지 않습니다."
+        },
+        {
+          "option": "일반 카메라보다 가격이 저렴해요"
+        }
+      ]
+    },
+    {
+      "question": "깊이 감지 시스템에서 투광 조명기의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "넓은 범위의 적외선을 방출하여 현장을 조명합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "고해상도 사진을 찍으려면"
+        },
+        {
+          "option": "카메라 이미지를 안정화하려면"
+        },
+        {
+          "option": "AR 경험을 위해 오디오를 녹음하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AR에서 LiDAR의 한계는 무엇입니까?",
+      "options": [
+        {
+          "option": "장거리 산업용 LiDAR에 비해 제한된 범위",
+          "is_answer": true
+        },
+        {
+          "option": "지속적인 인터넷 연결이 필요합니다"
+        },
+        {
+          "option": "투명한 물체는 잘 감지하지 못합니다."
+        },
+        {
+          "option": "완전한 어둠 속에서만 작동합니다."
+        }
+      ]
+    },
+    {
+      "question": "'깊이 지도'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "각 픽셀 값이 센서로부터의 거리를 나타내는 이미지",
+          "is_answer": true
+        },
+        {
+          "option": "이미지의 색상 강도"
+        },
+        {
+          "option": "설치된 AR 애플리케이션 목록"
+        },
+        {
+          "option": "사용자 위치 지도"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 센서의 원시 데이터 처리를 담당하는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "스피커 시스템"
+        },
+        {
+          "option": "장치의 ISP(이미지 신호 프로세서) 및 신경 엔진",
+          "is_answer": true
+        },
+        {
+          "option": "화면 디스플레이 드라이버"
+        },
+        {
+          "option": "배터리"
+        }
+      ]
+    },
+    {
+      "question": "표준 카메라 기반 깊이 추정에 비해 LiDAR를 사용하는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "다양한 조명 조건에서 더 높은 정확도와 속도",
+          "is_answer": true
+        },
+        {
+          "option": "제작비가 더 저렴해요"
+        },
+        {
+          "option": "더 높은 해상도의 컬러 이미지를 제공합니다."
+        },
+        {
+          "option": "전력 소모가 적어요"
+        }
+      ]
+    },
+    {
+      "question": "AR 맥락에서 'SLAM'이란 무엇인가?",
+      "options": [
+        {
+          "option": "센서 레벨 증강 매핑"
+        },
+        {
+          "option": "간단한 빛 분석 방법"
+        },
+        {
+          "option": "체계적인 위치 및 모션"
+        },
+        {
+          "option": "동시 현지화 및 매핑",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 센서는 반사 표면을 어떻게 처리합니까?",
+      "options": [
+        {
+          "option": "그것은 그것들을 단단한 물체로 바꾼다."
+        },
+        {
+          "option": "완전히 무시합니다."
+        },
+        {
+          "option": "빛의 산란으로 인해 정확한 판독값을 얻는 데 어려움을 겪을 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "모든 거울에서 완벽하게 작동합니다."
+        }
+      ]
+    },
+    {
+      "question": "구조광 시스템에서 '도트 프로젝터'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "방의 온도를 측정하려면"
+        },
+        {
+          "option": "카메라 렌즈의 초점을 맞추려면"
+        },
+        {
+          "option": "사용자의 눈 움직임을 추적하려면"
+        },
+        {
+          "option": "장면에 적외선 점 그리드를 투사하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "깊이 감지 데이터에 크게 의존하는 AR 기능은 무엇인가요?",
+      "options": [
+        {
+          "option": "배경색 변경"
+        },
+        {
+          "option": "물리 기반 상호 작용(예: 실제 바닥에서 튀는 가상 공)",
+          "is_answer": true
+        },
+        {
+          "option": "배경 음악 재생"
+        },
+        {
+          "option": "문자 메시지 보내기"
+        }
+      ]
+    },
+    {
+      "question": "AR에서 실시간 기하학적 메싱의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "앱 크기가 줄어듭니다."
+        },
+        {
+          "option": "가상 객체가 물리적 환경과 현실적으로 상호 작용할 수 있도록 해줍니다.",
+          "is_answer": true
+        },
+        {
+          "option": "기기 충전 속도가 빨라집니다."
+        },
+        {
+          "option": "인터넷 속도를 향상시켜줍니다"
+        }
+      ]
+    },
+    {
+      "question": "얼리 어답터가 Google Glass를 처음 사용할 수 있게 된 해는 언제입니까?",
+      "options": [
+        {
+          "option": "2013년",
+          "is_answer": true
+        },
+        {
+          "option": "2015년"
+        },
+        {
+          "option": "2010"
+        },
+        {
+          "option": "2018"
+        }
+      ]
+    },
+    {
+      "question": "Ray-Ban Meta 스마트 안경에 눈에 띄게 없는 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "음성 어시스턴트"
+        },
+        {
+          "option": "오디오 스피커"
+        },
+        {
+          "option": "통합 디스플레이",
+          "is_answer": true
+        },
+        {
+          "option": "내장 카메라"
+        }
+      ]
+    },
+    {
+      "question": "Snap Spectacles는 이미지를 투사하기 위해 어떤 광학 기술을 사용합니까?",
+      "options": [
+        {
+          "option": "전자잉크"
+        },
+        {
+          "option": "브라운관"
+        },
+        {
+          "option": "LCD 패널"
+        },
+        {
+          "option": "도파관",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Meta와 협력하여 인기 있는 스마트 안경을 만든 회사는 어디인가요?",
+      "options": [
+        {
+          "option": "레이밴",
+          "is_answer": true
+        },
+        {
+          "option": "프라다"
+        },
+        {
+          "option": "구찌"
+        },
+        {
+          "option": "오클리"
+        }
+      ]
+    },
+    {
+      "question": "Ray-Ban Meta 안경 카메라의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "시선 추적"
+        },
+        {
+          "option": "나이트 비전"
+        },
+        {
+          "option": "망막 스캐닝"
+        },
+        {
+          "option": "사진 및 비디오 캡처",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "머리 추적을 위해 스마트 안경에 일반적으로 사용되는 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "가이거 계수기"
+        },
+        {
+          "option": "온도계"
+        },
+        {
+          "option": "기압계"
+        },
+        {
+          "option": "IMU(관성 측정 장치)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "스마트 안경의 맥락에서 AR은 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "증강현실",
+          "is_answer": true
+        },
+        {
+          "option": "인공 현실"
+        },
+        {
+          "option": "고급 로봇공학"
+        },
+        {
+          "option": "자동화된 라우팅"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 스마트 안경 배터리 수명에 대한 일반적인 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "소형 폼 팩터",
+          "is_answer": true
+        },
+        {
+          "option": "높은 화면 밝기"
+        },
+        {
+          "option": "무거운 무게"
+        },
+        {
+          "option": "Wi-Fi 부족"
+        }
+      ]
+    },
+    {
+      "question": "AR 안경에서 도파관 기술의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "부피가 큰 디자인"
+        },
+        {
+          "option": "높은 전력 소비"
+        },
+        {
+          "option": "얇고 투명한 디스플레이",
+          "is_answer": true
+        },
+        {
+          "option": "낮은 해상도"
+        }
+      ]
+    },
+    {
+      "question": "스마트 안경에는 어떤 입력 방식이 자주 사용되나요?",
+      "options": [
+        {
+          "option": "마우스"
+        },
+        {
+          "option": "음성 명령",
+          "is_answer": true
+        },
+        {
+          "option": "물리적 키보드"
+        },
+        {
+          "option": "조이스틱"
+        }
+      ]
+    },
+    {
+      "question": "스마트 안경 골전도 오디오의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "귀를 막지 않고 개인적으로 듣기",
+          "is_answer": true
+        },
+        {
+          "option": "소음 제거"
+        },
+        {
+          "option": "오디오 녹음"
+        },
+        {
+          "option": "외부 소리 증폭"
+        }
+      ]
+    },
+    {
+      "question": "'안경' 브랜드를 개발한 회사는 어디인가요?",
+      "options": [
+        {
+          "option": "스냅 주식회사",
+          "is_answer": true
+        },
+        {
+          "option": "메타"
+        },
+        {
+          "option": "사과"
+        },
+        {
+          "option": "구글"
+        }
+      ]
+    },
+    {
+      "question": "카메라가 장착된 스마트 안경과 관련하여 일반적인 개인 정보 보호 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "블루투스 범위"
+        },
+        {
+          "option": "데이터 저장 크기"
+        },
+        {
+          "option": "배터리 과열"
+        },
+        {
+          "option": "동의 없이 사람들을 녹음하는 행위",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Ray-Ban Meta 안경의 'AI'는 주로 무엇을 지원합니까?",
+      "options": [
+        {
+          "option": "상황별 정보 및 분석",
+          "is_answer": true
+        },
+        {
+          "option": "프레임 조정"
+        },
+        {
+          "option": "렌즈 착색"
+        },
+        {
+          "option": "하드웨어 냉각"
+        }
+      ]
+    },
+    {
+      "question": "스마트 안경테의 경량화를 위해 흔히 사용되는 소재는 무엇인가요?",
+      "options": [
+        {
+          "option": "강철"
+        },
+        {
+          "option": "TR90 나일론",
+          "is_answer": true
+        },
+        {
+          "option": "콘크리트"
+        },
+        {
+          "option": "납"
+        }
+      ]
+    },
+    {
+      "question": "스마트 안경의 LED 표시기 기능은 무엇인가요?",
+      "options": [
+        {
+          "option": "블루투스 페어링"
+        },
+        {
+          "option": "Wi-Fi 신호 강도"
+        },
+        {
+          "option": "시그널링 녹음 상태",
+          "is_answer": true
+        },
+        {
+          "option": "충전 상태"
+        }
+      ]
+    },
+    {
+      "question": "스마트 안경이 휴대폰과 동기화되는 데 필수적인 연결 표준은 무엇입니까?",
+      "options": [
+        {
+          "option": "적외선"
+        },
+        {
+          "option": "블루투스",
+          "is_answer": true
+        },
+        {
+          "option": "이더넷"
+        },
+        {
+          "option": "위성"
+        }
+      ]
+    },
+    {
+      "question": "소비자 시장에서 '스마트 안경'의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "의료 수술"
+        },
+        {
+          "option": "중공업 제조업"
+        },
+        {
+          "option": "핸즈프리 디지털 상호 작용",
+          "is_answer": true
+        },
+        {
+          "option": "스마트폰을 완전히 대체하다"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 최신 스마트 안경의 공통적인 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "내장 마이크",
+          "is_answer": true
+        },
+        {
+          "option": "내장 프린터"
+        },
+        {
+          "option": "내장 프로젝터"
+        },
+        {
+          "option": "내장 하드 드라이브"
+        }
+      ]
+    },
+    {
+      "question": "스마트 안경 충전 케이스의 용도는 무엇인가요?",
+      "options": [
+        {
+          "option": "렌즈를 청소하려면"
+        },
+        {
+          "option": "비로부터 보호하기 위해"
+        },
+        {
+          "option": "안경을 보관하고 충전하려면",
+          "is_answer": true
+        },
+        {
+          "option": "데이터를 저장하려면"
+        }
+      ]
+    },
+    {
+      "question": "공간 오디오와 관련하여 HRTF는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "인간 공명 추적 필터"
+        },
+        {
+          "option": "머리 관련 전달 함수",
+          "is_answer": true
+        },
+        {
+          "option": "고해상도 시간 주파수"
+        },
+        {
+          "option": "햅틱 반응 전송 분야"
+        }
+      ]
+    },
+    {
+      "question": "음파가 인간의 귀 모양과 상호 작용하여 방향 신호를 제공하는 방식을 설명하는 물리적 현상은 무엇입니까?",
+      "options": [
+        {
+          "option": "굴절률"
+        },
+        {
+          "option": "음향 공명",
+          "is_answer": true
+        },
+        {
+          "option": "도플러 효과"
+        },
+        {
+          "option": "회절 한계"
+        }
+      ]
+    },
+    {
+      "question": "AR에서 가상 음원을 고정된 물리적 좌표에 고정시키는 주요 목적은 무엇인가요?",
+      "options": [
+        {
+          "option": "사용자가 움직일 때 공간적 일관성을 유지하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "소리의 주파수를 변경하려면"
+        },
+        {
+          "option": "오디오 볼륨을 높이려면"
+        },
+        {
+          "option": "AR 기기의 배터리 소모를 줄이려면"
+        }
+      ]
+    },
+    {
+      "question": "수평면에서 소리의 위치를 파악하는 뇌의 능력에 주로 관여하는 신호는 무엇입니까?",
+      "options": [
+        {
+          "option": "시각적 시차"
+        },
+        {
+          "option": "양이간 시차(ITD)",
+          "is_answer": true
+        },
+        {
+          "option": "햅틱 피드백"
+        },
+        {
+          "option": "주변 소음 플로어"
+        }
+      ]
+    },
+    {
+      "question": "공간 청각 지각에서 귓바퀴의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "디지털 신호를 아날로그로 변환"
+        },
+        {
+          "option": "저주파 사운드 증폭"
+        },
+        {
+          "option": "수직 위치 파악 신호를 제공하기 위해 사운드 필터링",
+          "is_answer": true
+        },
+        {
+          "option": "머리 움직임 추적"
+        }
+      ]
+    },
+    {
+      "question": "AR 헤드셋에서 사실적인 3D 사운드스케이프를 생성하는 데 필수적인 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "스테레오 패닝"
+        },
+        {
+          "option": "바이노럴 오디오 렌더링",
+          "is_answer": true
+        },
+        {
+          "option": "모노포닉 출력"
+        },
+        {
+          "option": "저역 통과 필터링"
+        }
+      ]
+    },
+    {
+      "question": "사용자가 헤드폰을 착용하면 HRTF 프로필은 어떻게 되나요?",
+      "options": [
+        {
+          "option": "3D 공간을 시뮬레이션하기 위해 오디오 신호에 적용됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "모노 신호로 대체됩니다."
+        },
+        {
+          "option": "처리 능력을 절약하기 위해 비활성화되었습니다."
+        },
+        {
+          "option": "AR 소프트웨어에서는 무시됩니다."
+        }
+      ]
+    },
+    {
+      "question": "음원이 청취자에 대해 상대적으로 이동할 때 소리 주파수의 변화를 설명하는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "위상 취소"
+        },
+        {
+          "option": "도플러 효과",
+          "is_answer": true
+        },
+        {
+          "option": "어쿠스틱 섀도잉"
+        },
+        {
+          "option": "공명 변화"
+        }
+      ]
+    },
+    {
+      "question": "AR의 '음향폐쇄(Acoustic Occlusion)'란 무엇인가요?",
+      "options": [
+        {
+          "option": "가상 벽에서 소리가 반사됨"
+        },
+        {
+          "option": "오디오와 비디오의 동기화"
+        },
+        {
+          "option": "AR 환경의 완전한 침묵"
+        },
+        {
+          "option": "가상 개체가 실제 개체 뒤에 있을 때 소리가 약해집니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR의 공간 오디오에 머리 추적이 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "마이크 감도를 보정하려면"
+        },
+        {
+          "option": "AR 디스플레이의 시각적 해상도를 향상하려면"
+        },
+        {
+          "option": "인터넷 연결 속도를 높이려면"
+        },
+        {
+          "option": "사용자가 머리를 돌릴 때 HRTF 필터를 업데이트하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AR용 공간 오디오를 구현하는 데 있어 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "헤드폰을 사용할 수 없음"
+        },
+        {
+          "option": "HRTF 필터 처리 시 계산 대기 시간",
+          "is_answer": true
+        },
+        {
+          "option": "가상 환경에서 소리가 나지 않음"
+        },
+        {
+          "option": "디지털 오디오 파일의 부족"
+        }
+      ]
+    },
+    {
+      "question": "공간 오디오의 '근거리장 효과'란 무엇입니까?",
+      "options": [
+        {
+          "option": "넓은 방에 울리는 메아리"
+        },
+        {
+          "option": "두 스피커 사이의 거리"
+        },
+        {
+          "option": "마이크 속 바람소리"
+        },
+        {
+          "option": "음원이 귀에 매우 가까울 때 소리 인식의 변화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "외이(귓바퀴)의 모양에 가장 큰 영향을 받는 주파수 범위는 무엇입니까?",
+      "options": [
+        {
+          "option": "초저주파 주파수"
+        },
+        {
+          "option": "저주파"
+        },
+        {
+          "option": "고주파수",
+          "is_answer": true
+        },
+        {
+          "option": "서브베이스 주파수"
+        }
+      ]
+    },
+    {
+      "question": "AR에서 'Acoustic Reverberation'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "물리적 환경의 음향을 시뮬레이션하려면",
+          "is_answer": true
+        },
+        {
+          "option": "오디오 파일 크기를 압축하려면"
+        },
+        {
+          "option": "오디오 소리를 더 크게 만들려면"
+        },
+        {
+          "option": "배경 소음을 제거하려면"
+        }
+      ]
+    },
+    {
+      "question": "오디오 맥락에서 '바이노럴'은 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "두 귀를 사용하여 소리를 녹음하거나 재생하기",
+          "is_answer": true
+        },
+        {
+          "option": "디지털 오디오 압축의 일종"
+        },
+        {
+          "option": "마이크 하나만 사용하기"
+        },
+        {
+          "option": "스피커로만 재생되는 소리"
+        }
+      ]
+    },
+    {
+      "question": "공간 오디오 위치를 계산하는 데 일반적으로 사용되지 않는 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "양이간 수준 차이"
+        },
+        {
+          "option": "머리 관련 전달 함수"
+        },
+        {
+          "option": "양이간 시차"
+        },
+        {
+          "option": "가상 물체의 색상",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 게임에서 공간 오디오의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 빨라진 게임 로딩 시간"
+        },
+        {
+          "option": "향상된 그래픽 렌더링"
+        },
+        {
+          "option": "낮은 하드웨어 요구 사항"
+        },
+        {
+          "option": "몰입도 및 상황 인식 향상",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HRTF는 수직 사운드 위치 파악에 어떻게 도움이 되나요?",
+      "options": [
+        {
+          "option": "소리의 볼륨을 변경하여"
+        },
+        {
+          "option": "저음 응답을 높여서"
+        },
+        {
+          "option": "조도 센서를 사용하여"
+        },
+        {
+          "option": "고도에 따라 주파수 스펙트럼을 수정하여",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'양이간 수준 차이'(ILD)란 무엇입니까?",
+      "options": [
+        {
+          "option": "귀 사이의 시간 지연"
+        },
+        {
+          "option": "피치의 차이"
+        },
+        {
+          "option": "스피커 품질의 차이"
+        },
+        {
+          "option": "두 귀 사이의 소리 강도의 차이",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "모바일 AR에서 정확한 공간 오디오를 위해 중요한 장치 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "카메라 렌즈 조리개"
+        },
+        {
+          "option": "배터리 용량"
+        },
+        {
+          "option": "화면 밝기 센서"
+        },
+        {
+          "option": "IMU(관성 측정 장치)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "제조 시 핸즈프리 조립 가이드에 AR을 사용하면 얻을 수 있는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "수동 용지 매뉴얼 요구 사항"
+        },
+        {
+          "option": "조립 속도가 느려짐"
+        },
+        {
+          "option": "기술자 오류율 감소",
+          "is_answer": true
+        },
+        {
+          "option": "도구의 물리적 무게 증가"
+        }
+      ]
+    },
+    {
+      "question": "복잡한 와이어링 하니스 조립에 AR을 사용하는 것으로 유명한 회사는 어디입니까?",
+      "options": [
+        {
+          "option": "사과"
+        },
+        {
+          "option": "맥도날드"
+        },
+        {
+          "option": "넷플릭스"
+        },
+        {
+          "option": "보잉",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "산업 유지 관리에서 AR 오버레이의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "디지털 정보를 물리적 장비에 투사하려면",
+          "is_answer": true
+        },
+        {
+          "option": "기계를 자동으로 물리적으로 수리하려면"
+        },
+        {
+          "option": "교육 목적으로 오디오를 녹음하려면"
+        },
+        {
+          "option": "기술자가 기계를 볼 수 없도록 차단하려면"
+        }
+      ]
+    },
+    {
+      "question": "현장 서비스에서 핸즈프리 AR에 일반적으로 사용되는 하드웨어는 무엇입니까?",
+      "options": [
+        {
+          "option": "표준 데스크탑 컴퓨터"
+        },
+        {
+          "option": "기존 유선전화"
+        },
+        {
+          "option": "스마트 안경 또는 AR 헤드셋",
+          "is_answer": true
+        },
+        {
+          "option": "종이 기반 청사진"
+        }
+      ]
+    },
+    {
+      "question": "AR은 현장 서비스 여행의 필요성을 어떻게 줄입니까?",
+      "options": [
+        {
+          "option": "기계가 스스로 수리하게 함으로써"
+        },
+        {
+          "option": "원격 문제 해결을 활성화하여",
+          "is_answer": true
+        },
+        {
+          "option": "공장의 기계 수를 줄임으로써"
+        },
+        {
+          "option": "기술자를 현장으로 순간이동시켜"
+        }
+      ]
+    },
+    {
+      "question": "기존 매뉴얼에 비해 AR 유도 조립의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "업데이트 부족"
+        },
+        {
+          "option": "물리적 혼란 증가"
+        },
+        {
+          "option": "높은 인쇄 비용"
+        },
+        {
+          "option": "실시간 시각적 안내",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "전문가가 기술자의 시야를 활용할 수 있게 해주는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "가상 현실"
+        },
+        {
+          "option": "AR 원격 주석",
+          "is_answer": true
+        },
+        {
+          "option": "인공지능"
+        },
+        {
+          "option": "클라우드 컴퓨팅"
+        }
+      ]
+    },
+    {
+      "question": "산업 환경에서 AR을 구현할 때 일반적인 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "물리적 공간이 너무 많음"
+        },
+        {
+          "option": "과도한 배터리 수명"
+        },
+        {
+          "option": "디지털 데이터 부족"
+        },
+        {
+          "option": "연결 및 대역폭 요구 사항",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR은 새로운 기술자를 위한 교육을 어떻게 개선합니까?",
+      "options": [
+        {
+          "option": "장비에 대한 접근을 제한함으로써"
+        },
+        {
+          "option": "긴 교과서를 읽도록 강요함으로써"
+        },
+        {
+          "option": "모든 안전 프로토콜을 제거함으로써"
+        },
+        {
+          "option": "대화형 몰입형 학습을 제공함으로써",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 산업 응용 분야에서 '핸즈프리'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "전기 없이 작동"
+        },
+        {
+          "option": "소프트웨어 없이 작동"
+        },
+        {
+          "option": "사람 없이 운영"
+        },
+        {
+          "option": "장치를 잡지 않고 작동",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 현장 서비스에서 AR을 통해 개선된 주요 지표는 무엇입니까?",
+      "options": [
+        {
+          "option": "최초 수정률",
+          "is_answer": true
+        },
+        {
+          "option": "커피 브레이크 횟수"
+        },
+        {
+          "option": "종이 소비"
+        },
+        {
+          "option": "사무실 임대료"
+        }
+      ]
+    },
+    {
+      "question": "AR 지원 유지보수에서 '디지털 트윈'의 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "기계 청소"
+        },
+        {
+          "option": "물리적 시스템을 완전히 교체"
+        },
+        {
+          "option": "시뮬레이션을 위한 가상 복제본 제공",
+          "is_answer": true
+        },
+        {
+          "option": "물리적 예비 부품 보관"
+        }
+      ]
+    },
+    {
+      "question": "복잡한 배선 작업에 AR이 효과적인 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "기계가 켜지는 것을 방지합니다."
+        },
+        {
+          "option": "전기가 필요하지 않게 됩니다."
+        },
+        {
+          "option": "전선이 보이지 않게 만들어줍니다"
+        },
+        {
+          "option": "정확한 연결 지점을 강조 표시합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "산업 환경에서 AR을 사용하면 일반적인 안전상의 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "기계 경고 무시"
+        },
+        {
+          "option": "모든 안전 장비 제거"
+        },
+        {
+          "option": "신체적 위험 증가"
+        },
+        {
+          "option": "위험에 대한 시각적 경고",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR은 현장 서비스 중 재고 관리를 어떻게 지원합니까?",
+      "options": [
+        {
+          "option": "기술자에게 재고를 숨김으로써"
+        },
+        {
+          "option": "시각적 인식을 통해 부품을 식별함으로써",
+          "is_answer": true
+        },
+        {
+          "option": "인벤토리 데이터베이스를 삭제하여"
+        },
+        {
+          "option": "모든 항목을 수동으로 계산하여"
+        }
+      ]
+    },
+    {
+      "question": "원격 전문가 지원의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "전문가가 수작업을 하게 하려면"
+        },
+        {
+          "option": "현장 기술자 수를 늘리려면"
+        },
+        {
+          "option": "출장 없이 더 빠르게 문제를 해결하려면",
+          "is_answer": true
+        },
+        {
+          "option": "수리 품질을 낮추기 위해"
+        }
+      ]
+    },
+    {
+      "question": "단계별 조립에 가장 유용한 AR 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "물리적 부품의 디지털 오버레이",
+          "is_answer": true
+        },
+        {
+          "option": "자동 이메일 전송"
+        },
+        {
+          "option": "배경음악 재생"
+        },
+        {
+          "option": "소셜 미디어 통합"
+        }
+      ]
+    },
+    {
+      "question": "AR의 맥락에서 '헤드업' 디스플레이란 무엇입니까?",
+      "options": [
+        {
+          "option": "마우스가 필요한 디스플레이"
+        },
+        {
+          "option": "사용자의 시선에 표시되는 정보",
+          "is_answer": true
+        },
+        {
+          "option": "보이지 않게 숨겨진 디스플레이"
+        },
+        {
+          "option": "어둠 속에서만 작동하는 디스플레이"
+        }
+      ]
+    },
+    {
+      "question": "AR이 기술자 교육 시간에 미치는 영향은 무엇입니까?",
+      "options": [
+        {
+          "option": "훈련을 불가능하게 만든다"
+        },
+        {
+          "option": "훈련 시간에는 영향을 미치지 않습니다."
+        },
+        {
+          "option": "훈련 시간이 늘어납니다"
+        },
+        {
+          "option": "훈련 시간을 대폭 줄여줍니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "수술 중 환자의 해부학적 구조에 직접 3D CT 스캔을 투영할 때의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "외과의사를 위한 향상된 공간 인식",
+          "is_answer": true
+        },
+        {
+          "option": "수술 속도 높이기"
+        },
+        {
+          "option": "수술 도구의 필요성 제거"
+        },
+        {
+          "option": "마취 필요성 감소"
+        }
+      ]
+    },
+    {
+      "question": "피하 정맥을 시각화하기 위해 AccuVein과 같은 정맥 측정기에서 일반적으로 사용되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "자기공명"
+        },
+        {
+          "option": "엑스레이 방사선"
+        },
+        {
+          "option": "근적외선",
+          "is_answer": true
+        },
+        {
+          "option": "초음파"
+        }
+      ]
+    },
+    {
+      "question": "AR 수술 시뮬레이터는 의과대학생을 위한 교육을 어떻게 개선합니까?",
+      "options": [
+        {
+          "option": "병원 전기요금 절감으로"
+        },
+        {
+          "option": "의학 교과서를 전면 교체함으로써"
+        },
+        {
+          "option": "리스크 없는 실습 환경을 제공함으로써",
+          "is_answer": true
+        },
+        {
+          "option": "자동으로 수술을 진행하여"
+        }
+      ]
+    },
+    {
+      "question": "'수술용 내비게이션' 시스템의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "환자의 해부학적 구조에 맞춰 기구를 안내하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "수술실 소독을 위해"
+        },
+        {
+          "option": "병원 환자 기록을 관리하려면"
+        },
+        {
+          "option": "환자 심박수를 모니터링하려면"
+        }
+      ]
+    },
+    {
+      "question": "정맥을 강조하여 정맥절개술을 보조하는 데 자주 사용되는 장치는 무엇입니까?",
+      "options": [
+        {
+          "option": "아큐베인",
+          "is_answer": true
+        },
+        {
+          "option": "맥박 산소 측정기"
+        },
+        {
+          "option": "MRI 스캐너"
+        },
+        {
+          "option": "심전도"
+        }
+      ]
+    },
+    {
+      "question": "실시간 수술 안내를 위해 AR을 구현하는 데 있어 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "인터넷 접속 부족"
+        },
+        {
+          "option": "환자 개인 정보 보호법"
+        },
+        {
+          "option": "수술용 가운의 높은 비용"
+        },
+        {
+          "option": "이미지 등록 지연",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR수술에서 '영상등록'이란 무엇을 말하는 걸까요?",
+      "options": [
+        {
+          "option": "데이터베이스에 이미지 저장"
+        },
+        {
+          "option": "병원에 환자 등록하기"
+        },
+        {
+          "option": "3D 모델 인쇄"
+        },
+        {
+          "option": "가상 이미지를 신체 해부학과 정렬",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 수술 훈련에서 AR의 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "외과 의사의 필요성 감소"
+        },
+        {
+          "option": "반복 가능한 복잡한 시나리오",
+          "is_answer": true
+        },
+        {
+          "option": "인적 오류 제거"
+        },
+        {
+          "option": "수술 시간 증가"
+        }
+      ]
+    },
+    {
+      "question": "AR 수술용 헤드셋에는 일반적으로 어떤 유형의 디스플레이가 사용됩니까?",
+      "options": [
+        {
+          "option": "광학 투명 디스플레이",
+          "is_answer": true
+        },
+        {
+          "option": "불투명한 VR 디스플레이"
+        },
+        {
+          "option": "표준 컴퓨터 모니터"
+        },
+        {
+          "option": "프로젝터 스크린"
+        }
+      ]
+    },
+    {
+      "question": "AR은 최소 침습 수술을 어떻게 지원합니까?",
+      "options": [
+        {
+          "option": "외과의사를 로봇으로 대체함으로써"
+        },
+        {
+          "option": "수술부위를 냉각시켜서"
+        },
+        {
+          "option": "내부 구조의 'X-Ray Vision'을 제공함으로써",
+          "is_answer": true
+        },
+        {
+          "option": "환자에게 음악을 제공함으로써"
+        }
+      ]
+    },
+    {
+      "question": "AR 수술 내비게이션에서 마커의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "외과 의사에게 빛을 제공하기 위해"
+        },
+        {
+          "option": "수술 기구에 라벨을 붙이려면"
+        },
+        {
+          "option": "도구 및 해부학적 위치를 추적하려면",
+          "is_answer": true
+        },
+        {
+          "option": "법적인 목적으로 수술을 기록하기 위해"
+        }
+      ]
+    },
+    {
+      "question": "AR 기반 수술 내비게이션으로 가장 많은 혜택을 받는 의학 분야는 무엇인가요?",
+      "options": [
+        {
+          "option": "신경외과",
+          "is_answer": true
+        },
+        {
+          "option": "일반치과"
+        },
+        {
+          "option": "검안"
+        },
+        {
+          "option": "피부과"
+        }
+      ]
+    },
+    {
+      "question": "AR을 CT 스캔과 통합하는 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "환자에게 진단 데이터를 오버레이하려면",
+          "is_answer": true
+        },
+        {
+          "option": "CT 스캔 파일을 삭제하려면"
+        },
+        {
+          "option": "CT 스캔을 종이에 인쇄하려면"
+        },
+        {
+          "option": "스캔을 환자에게 이메일로 보내려면"
+        }
+      ]
+    },
+    {
+      "question": "AR 수술 시스템에서 지연 시간이 중요한 문제인 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "가상 객체와 실제 객체 사이의 정렬이 잘못될 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "헤드셋이 너무 무거워지네요"
+        },
+        {
+          "option": "배터리 소모가 늘어나요"
+        },
+        {
+          "option": "외과 의사가 말을 못하게 막는다"
+        }
+      ]
+    },
+    {
+      "question": "수술 시뮬레이터의 '햅틱 피드백'은 무엇을 제공합니까?",
+      "options": [
+        {
+          "option": "촉각과 저항감",
+          "is_answer": true
+        },
+        {
+          "option": "시각적 경고"
+        },
+        {
+          "option": "환자 체온 데이터"
+        },
+        {
+          "option": "청각적 경고"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 의학 교육에서 AR을 일반적으로 적용하는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "해부학적 시각화",
+          "is_answer": true
+        },
+        {
+          "option": "보험 처리"
+        },
+        {
+          "option": "병원 청구서"
+        },
+        {
+          "option": "환자 예약"
+        }
+      ]
+    },
+    {
+      "question": "정맥 시각화에 AR을 사용하는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "바늘 비용 절감"
+        },
+        {
+          "option": "더 빠른 혈액 응고"
+        },
+        {
+          "option": "정맥 천자 성공률 증가",
+          "is_answer": true
+        },
+        {
+          "option": "혈액 검사의 필요성 감소"
+        }
+      ]
+    },
+    {
+      "question": "AR은 수술 정밀도를 어떻게 향상시키나요?",
+      "options": [
+        {
+          "option": "외과 의사를 더 빠르게 만들어줌으로써"
+        },
+        {
+          "option": "조명의 필요성을 줄임으로써"
+        },
+        {
+          "option": "실시간 안내 오버레이 제공으로",
+          "is_answer": true
+        },
+        {
+          "option": "상처를 자동으로 세척하여"
+        }
+      ]
+    },
+    {
+      "question": "AR수술 맥락에서 '디지털 트윈'이란?",
+      "options": [
+        {
+          "option": "두 번째 수술실"
+        },
+        {
+          "option": "수술 도구의 중복 세트"
+        },
+        {
+          "option": "환자의 해부학적 구조를 가상으로 복제한 것",
+          "is_answer": true
+        },
+        {
+          "option": "백업 외과 의사"
+        }
+      ]
+    },
+    {
+      "question": "외과의사가 피부를 통해 정맥의 위치를 확인할 수 있는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "적외선 정맥 조명",
+          "is_answer": true
+        },
+        {
+          "option": "엑스레이 이미징"
+        },
+        {
+          "option": "레이저 수술"
+        },
+        {
+          "option": "열 스캐닝"
+        }
+      ]
+    },
+    {
+      "question": "기본 AR 앱에 비해 WebAR의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "인터넷 없이 작동"
+        },
+        {
+          "option": "더 높은 그래픽 충실도"
+        },
+        {
+          "option": "배터리를 덜 사용합니다"
+        },
+        {
+          "option": "앱 설치가 필요하지 않습니다",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebAR의 3D 모델에 일반적으로 사용되는 파일 형식은 무엇입니까?",
+      "options": [
+        {
+          "option": "DOCX"
+        },
+        {
+          "option": "glTF",
+          "is_answer": true
+        },
+        {
+          "option": "EXE"
+        },
+        {
+          "option": "MP3"
+        }
+      ]
+    },
+    {
+      "question": "앱 없이 WebAR 솔루션을 제공하는 것으로 널리 알려진 플랫폼은 무엇입니까?",
+      "options": [
+        {
+          "option": "어도비 포토샵"
+        },
+        {
+          "option": "스포티파이"
+        },
+        {
+          "option": "8번째 벽",
+          "is_answer": true
+        },
+        {
+          "option": "마이크로소프트 엑셀"
+        }
+      ]
+    },
+    {
+      "question": "웹에서 AR 및 VR 경험을 구현하기 위한 표준 API는 무엇입니까?",
+      "options": [
+        {
+          "option": "다이렉트X"
+        },
+        {
+          "option": "불칸"
+        },
+        {
+          "option": "WebXR 장치 API",
+          "is_answer": true
+        },
+        {
+          "option": "OpenGL"
+        }
+      ]
+    },
+    {
+      "question": "iOS 장치의 AR Quick Look에 주로 사용되는 파일 형식은 무엇입니까?",
+      "options": [
+        {
+          "option": "PNG"
+        },
+        {
+          "option": "USDZ",
+          "is_answer": true
+        },
+        {
+          "option": "우편번호"
+        },
+        {
+          "option": "PDF"
+        }
+      ]
+    },
+    {
+      "question": "사용자가 WebAR 콘텐츠에 액세스하기 위한 주요 요구 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "VR 헤드셋"
+        },
+        {
+          "option": "고급 게이밍 PC"
+        },
+        {
+          "option": "웹 브라우저",
+          "is_answer": true
+        },
+        {
+          "option": "특정 앱 스토어 계정"
+        }
+      ]
+    },
+    {
+      "question": "WebAR은 일반적으로 장치 위치를 추적하는 데 어떤 센서를 사용합니까?",
+      "options": [
+        {
+          "option": "카메라와 자이로스코프",
+          "is_answer": true
+        },
+        {
+          "option": "Wi-Fi"
+        },
+        {
+          "option": "마이크"
+        },
+        {
+          "option": "블루투스"
+        }
+      ]
+    },
+    {
+      "question": "WebAR의 맥락에서 'AR'은 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "고급 렌더링"
+        },
+        {
+          "option": "증강현실",
+          "is_answer": true
+        },
+        {
+          "option": "인공로봇공학"
+        },
+        {
+          "option": "자동화된 응답"
+        }
+      ]
+    },
+    {
+      "question": "WebAR이 기본 AR보다 접근성이 더 높은 것으로 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "인터넷이 필요하지 않습니다"
+        },
+        {
+          "option": "오프라인 기능"
+        },
+        {
+          "option": "더 나은 성능"
+        },
+        {
+          "option": "사용자의 마찰 감소",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 WebAR의 일반적인 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "앱이 너무 많습니다."
+        },
+        {
+          "option": "인터넷 부족"
+        },
+        {
+          "option": "하드웨어 무게"
+        },
+        {
+          "option": "브라우저 호환성",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebXR Device API의 주요 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "3D 모델 편집"
+        },
+        {
+          "option": "이미지 압축"
+        },
+        {
+          "option": "AR/VR 하드웨어에 웹 콘텐츠 연결",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 비밀번호 관리"
+        }
+      ]
+    },
+    {
+      "question": "WebAR이 디지털 개체를 현실 세계에 오버레이할 수 있는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "블록체인"
+        },
+        {
+          "option": "인공지능"
+        },
+        {
+          "option": "컴퓨터 비전",
+          "is_answer": true
+        },
+        {
+          "option": "클라우드 컴퓨팅"
+        }
+      ]
+    },
+    {
+      "question": "'마커리스' WebAR 경험이란 무엇입니까?",
+      "options": [
+        {
+          "option": "QR 코드 사용"
+        },
+        {
+          "option": "인쇄된 타겟 필요"
+        },
+        {
+          "option": "GPS 추적기 사용"
+        },
+        {
+          "option": "실제 이미지 없이 표면 추적",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebAR이 작동하려면 어떤 브라우저 기능이 필수적입니까?",
+      "options": [
+        {
+          "option": "인쇄 기능"
+        },
+        {
+          "option": "카메라 액세스",
+          "is_answer": true
+        },
+        {
+          "option": "파일 다운로드 기록"
+        },
+        {
+          "option": "북마크 동기화"
+        }
+      ]
+    },
+    {
+      "question": "WebAR에 glTF를 사용하면 어떤 이점이 있나요?",
+      "options": [
+        {
+          "option": "효율적인 로딩 및 렌더링",
+          "is_answer": true
+        },
+        {
+          "option": "독점 암호화"
+        },
+        {
+          "option": "높은 파일 크기"
+        },
+        {
+          "option": "데스크톱에서만 작동합니다."
+        }
+      ]
+    },
+    {
+      "question": "사용자는 일반적으로 WebAR 경험을 어떻게 실행합니까?",
+      "options": [
+        {
+          "option": "링크 클릭 또는 QR 코드 스캔",
+          "is_answer": true
+        },
+        {
+          "option": "소프트웨어 업데이트 설치"
+        },
+        {
+          "option": "새 계정 만들기"
+        },
+        {
+          "option": "전화 다시 시작"
+        }
+      ]
+    },
+    {
+      "question": "WebAR에서 SLAM의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "간단한 언어와 수학"
+        },
+        {
+          "option": "동시 현지화 및 매핑",
+          "is_answer": true
+        },
+        {
+          "option": "보안 링크 인증 방법"
+        },
+        {
+          "option": "시스템 수준 액세스 관리"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 WebAR의 일반적인 사용 사례는 무엇입니까?",
+      "options": [
+        {
+          "option": "긴 문서 작성"
+        },
+        {
+          "option": "이메일 보내기"
+        },
+        {
+          "option": "스프레드시트 관리"
+        },
+        {
+          "option": "가상 제품 체험",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebAR 세션에서 사용자가 브라우저를 닫으면 어떻게 됩니까?",
+      "options": [
+        {
+          "option": "모델이 클라우드에 저장됩니다."
+        },
+        {
+          "option": "AR 경험이 종료됩니다",
+          "is_answer": true
+        },
+        {
+          "option": "앱이 백그라운드에서 계속됩니다."
+        },
+        {
+          "option": "전화가 다시 시작됩니다"
+        }
+      ]
+    },
+    {
+      "question": "WebAR은 주로 어떤 유형의 장치에서 실행되도록 설계되었습니까?",
+      "options": [
+        {
+          "option": "아날로그 시계"
+        },
+        {
+          "option": "데스크탑 프린터"
+        },
+        {
+          "option": "모바일 장치",
+          "is_answer": true
+        },
+        {
+          "option": "스마트 냉장고"
+        }
+      ]
+    },
+    {
+      "question": "자동차 분야에서 AR HUD의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "자동차 엔진을 디지털 디스플레이로 교체하려면"
+        },
+        {
+          "option": "운전 중 운전자를 위해 영화를 재생하려면"
+        },
+        {
+          "option": "차량을 자동으로 조종하려면"
+        },
+        {
+          "option": "내비게이션 신호를 전면 유리에 직접 투사하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Google 지도 라이브 뷰에서 실제 세계에 길찾기를 오버레이할 수 있는 기술은 무엇인가요?",
+      "options": [
+        {
+          "option": "시각적 포지셔닝 시스템(VPS)",
+          "is_answer": true
+        },
+        {
+          "option": "위성 무선 신호"
+        },
+        {
+          "option": "적외선 열화상"
+        },
+        {
+          "option": "블루투스 근접 센서"
+        }
+      ]
+    },
+    {
+      "question": "스마트폰 화면 대신 AR HUD를 사용하면 안전상의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "차량의 무게를 줄여줍니다."
+        },
+        {
+          "option": "스티어링 휠이 필요 없게 됩니다."
+        },
+        {
+          "option": "운전자는 도로를 주시하고 있다",
+          "is_answer": true
+        },
+        {
+          "option": "자동차의 최고 속도를 높여줍니다."
+        }
+      ]
+    },
+    {
+      "question": "AR HUD가 내비게이션 화살표를 도로에 맞추는 데 필수적인 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "카메라 및 IMU(관성 측정 장치)",
+          "is_answer": true
+        },
+        {
+          "option": "마이크"
+        },
+        {
+          "option": "타이어 공기압 센서"
+        },
+        {
+          "option": "객실 온도 센서"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 기술에서 '시야각(FOV)'이란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "탐색 화살표의 밝기"
+        },
+        {
+          "option": "인터넷 연결 속도"
+        },
+        {
+          "option": "디스플레이를 통해 보이는 관찰 가능한 세계의 범위",
+          "is_answer": true
+        },
+        {
+          "option": "자동차와 앞차 사이의 거리"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 밝은 햇빛에서 AR HUD가 겪는 일반적인 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "엔진 과열"
+        },
+        {
+          "option": "높은 대비 및 가시성 유지",
+          "is_answer": true
+        },
+        {
+          "option": "연료 소비 증가"
+        },
+        {
+          "option": "GPS 신호 손실"
+        }
+      ]
+    },
+    {
+      "question": "Google 지도 '라이브 뷰'의 주요 기능은 무엇인가요?",
+      "options": [
+        {
+          "option": "실시간 교통 뉴스 스트리밍"
+        },
+        {
+          "option": "주변 영상 녹화하기"
+        },
+        {
+          "option": "AR을 활용해 실시간으로 도보 길 안내 제공",
+          "is_answer": true
+        },
+        {
+          "option": "전 세계의 3D 위성 이미지를 표시합니다."
+        }
+      ]
+    },
+    {
+      "question": "AR 내비게이션 시스템에 짧은 지연 시간이 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "HUD 유닛의 크기를 줄이기 위해"
+        },
+        {
+          "option": "가상 개체가 현실 세계에 고정된 상태를 유지하도록 하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "음성 안내의 음질을 개선하려면"
+        },
+        {
+          "option": "배터리 수명을 절약하려면"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD의 '가상 이미지 거리'란 무엇입니까?",
+      "options": [
+        {
+          "option": "운전자와 앞 유리 사이의 물리적 거리"
+        },
+        {
+          "option": "자동차가 1초 동안 이동한 거리"
+        },
+        {
+          "option": "Bluetooth 연결 범위"
+        },
+        {
+          "option": "AR 투영이 떠 있는 것처럼 보이는 겉보기 거리",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 프로젝션을 위한 조명 생성을 담당하는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "PGU(사진 생성 장치)",
+          "is_answer": true
+        },
+        {
+          "option": "앞유리 유리"
+        },
+        {
+          "option": "엔진 제어 모듈"
+        },
+        {
+          "option": "스티어링 휠 센서"
+        }
+      ]
+    },
+    {
+      "question": "보행자 내비게이션에 AR을 사용하는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자가 걸으면서 게임을 할 수 있게 해줍니다."
+        },
+        {
+          "option": "휴대폰이 가벼워지네요"
+        },
+        {
+          "option": "복잡한 도시 환경에서 사용자가 방향을 잡을 수 있도록 도와줍니다.",
+          "is_answer": true
+        },
+        {
+          "option": "나침반의 필요성을 대체합니다."
+        }
+      ]
+    },
+    {
+      "question": "일부 AR HUD 시스템에서 '결합기'의 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "운전자의 눈에 이미지를 반사시키는 투명한 표면",
+          "is_answer": true
+        },
+        {
+          "option": "GPS와 Wi-Fi 신호를 결합하는 장치"
+        },
+        {
+          "option": "HUD 프로젝터용 냉각 시스템"
+        },
+        {
+          "option": "두 개의 서로 다른 지도를 병합하는 소프트웨어"
+        }
+      ]
+    },
+    {
+      "question": "AR 내비게이션은 어떻게 차선 안내를 개선하나요?",
+      "options": [
+        {
+          "option": "운전자가 가야 할 차선에 직접 화살표를 그려서",
+          "is_answer": true
+        },
+        {
+          "option": "자동차 페인트 색상을 변경하여"
+        },
+        {
+          "option": "차례를 놓쳤을 때 큰 소리로 음악을 틀어줌으로써"
+        },
+        {
+          "option": "자동으로 차량을 제동함으로써"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 보정에 대한 일반적인 요구 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "매시간 자동차 소프트웨어 업데이트"
+        },
+        {
+          "option": "매일 차량 외부 청소하기"
+        },
+        {
+          "option": "운전자의 눈 위치에 투영 정렬",
+          "is_answer": true
+        },
+        {
+          "option": "5G 네트워크에 연결"
+        }
+      ]
+    },
+    {
+      "question": "최신 AR HUD에는 어떤 유형의 디스플레이 기술이 자주 사용됩니까?",
+      "options": [
+        {
+          "option": "DLP(디지털 조명 처리) 또는 LCoS",
+          "is_answer": true
+        },
+        {
+          "option": "CRT(음극선관)"
+        },
+        {
+          "option": "플라즈마 디스플레이"
+        },
+        {
+          "option": "전자잉크 디스플레이"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD에서 '정보 과부하'의 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "갑자기 차를 멈추게 하는 행위"
+        },
+        {
+          "option": "대시보드 무게 증가"
+        },
+        {
+          "option": "도로에서 운전자의 주의를 분산시키는 행위",
+          "is_answer": true
+        },
+        {
+          "option": "디스플레이 밝기 줄이기"
+        }
+      ]
+    },
+    {
+      "question": "AR 내비게이션에서 'SLAM'은 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "시스템 수준 분석 모듈"
+        },
+        {
+          "option": "동시 현지화 및 매핑",
+          "is_answer": true
+        },
+        {
+          "option": "센서 위치 및 매핑"
+        },
+        {
+          "option": "속도 제한 및 자동 모니터링"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD가 장착된 자동차의 앞유리는 왜 특수 코팅되는 경우가 있나요?",
+      "options": [
+        {
+          "option": "유리를 방탄으로 만들려면"
+        },
+        {
+          "option": "투사된 이미지의 반사를 개선하려면",
+          "is_answer": true
+        },
+        {
+          "option": "차량이 더러워지는 것을 방지하기 위해"
+        },
+        {
+          "option": "하늘의 색을 바꾸려면"
+        }
+      ]
+    },
+    {
+      "question": "터널 탐색에 AR을 사용하면 어떤 이점이 있나요?",
+      "options": [
+        {
+          "option": "GPS 신호가 약한 경우에도 안내를 제공할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "자동으로 자동차 속도를 높여줍니다."
+        },
+        {
+          "option": "운전자를 깨우기 위해 음악을 재생합니다."
+        },
+        {
+          "option": "터널 조명이 더 밝아지네요"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AR 내비게이션의 주요 기능은 무엇인가요?",
+      "options": [
+        {
+          "option": "시각적 신호가 없는 오디오 전용 탐색"
+        },
+        {
+          "option": "간단한 2D 지도 스크롤"
+        },
+        {
+          "option": "실제 환경에 오버레이된 상황 인식 방향",
+          "is_answer": true
+        },
+        {
+          "option": "텍스트 전용 지침"
+        }
+      ]
+    },
+    {
+      "question": "IKEA Place가 사용자의 집에 실제 크기로 가구를 배치할 수 있는 기술은 무엇인가요?",
+      "options": [
+        {
+          "option": "QR 코드 스캔"
+        },
+        {
+          "option": "GPS 추적"
+        },
+        {
+          "option": "ARKit/ARCore 평면 감지",
+          "is_answer": true
+        },
+        {
+          "option": "클라우드 컴퓨팅"
+        }
+      ]
+    },
+    {
+      "question": "L'Oreal과 같은 브랜드의 가상 메이크업 체험의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "고객 신뢰도 향상 및 반품 감소",
+          "is_answer": true
+        },
+        {
+          "option": "실제 매장을 완전히 교체"
+        },
+        {
+          "option": "인터넷 속도 낮추기"
+        },
+        {
+          "option": "카메라의 필요성 제거"
+        }
+      ]
+    },
+    {
+      "question": "AR 앱이 물리적 환경을 매핑하는 데 가장 중요한 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "마이크"
+        },
+        {
+          "option": "카메라 및 깊이 센서",
+          "is_answer": true
+        },
+        {
+          "option": "블루투스"
+        },
+        {
+          "option": "스피커"
+        }
+      ]
+    },
+    {
+      "question": "'Virtual Try-On'(VTO)은 디지털 항목을 사용자에게 오버레이하기 위해 주로 무엇에 의존합니까?",
+      "options": [
+        {
+          "option": "컴퓨터 비전 및 얼굴 추적",
+          "is_answer": true
+        },
+        {
+          "option": "자기공명"
+        },
+        {
+          "option": "열화상"
+        },
+        {
+          "option": "전파"
+        }
+      ]
+    },
+    {
+      "question": "가상 신발 사이즈 측정에서 AR을 활용하는 주요 목적은 무엇인가요?",
+      "options": [
+        {
+          "option": "사이즈 오류를 줄이기 위한 정확한 발 측정",
+          "is_answer": true
+        },
+        {
+          "option": "신발 무게 증가"
+        },
+        {
+          "option": "신발 색상 변경"
+        },
+        {
+          "option": "사용자 위치 추적"
+        }
+      ]
+    },
+    {
+      "question": "AR에서 물리적 객체의 디지털 표현을 뜻하는 용어는 무엇인가요?",
+      "options": [
+        {
+          "option": "오디오 파일"
+        },
+        {
+          "option": "스프레드시트"
+        },
+        {
+          "option": "2D 텍스트"
+        },
+        {
+          "option": "3D 모델",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AR 소매 애플리케이션의 일반적인 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "조명 조건 및 표면 질감",
+          "is_answer": true
+        },
+        {
+          "option": "화면 밝기"
+        },
+        {
+          "option": "인터넷 부족"
+        },
+        {
+          "option": "배터리 사용량"
+        }
+      ]
+    },
+    {
+      "question": "AR 소매업의 맥락에서 '폐쇄'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "화면이 꺼지는 중"
+        },
+        {
+          "option": "앱이 충돌함"
+        },
+        {
+          "option": "개체가 사라지는 모습"
+        },
+        {
+          "option": "실제 객체 뒤에 숨겨진 디지털 객체",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "소매업체가 가구 시각화를 위해 AR을 사용하는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "제품 결함을 숨기기 위해"
+        },
+        {
+          "option": "고객이 자신의 공간에서 제품을 시각화할 수 있도록 돕기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "아이템의 가격을 높이려면"
+        },
+        {
+          "option": "사용자의 은행 정보를 추적하려면"
+        }
+      ]
+    },
+    {
+      "question": "개발자에게 ARKit을 제공하는 모바일 플랫폼은 무엇입니까?",
+      "options": [
+        {
+          "option": "iOS(애플)",
+          "is_answer": true
+        },
+        {
+          "option": "MS-DOS"
+        },
+        {
+          "option": "리눅스"
+        },
+        {
+          "option": "윈도우"
+        }
+      ]
+    },
+    {
+      "question": "AR에서 'SLAM'의 주요 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "동시 현지화 및 매핑",
+          "is_answer": true
+        },
+        {
+          "option": "간단한 위치 및 이동"
+        },
+        {
+          "option": "체계적인 빛과 움직임"
+        },
+        {
+          "option": "표준 레이아웃 및 측정"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 환경에 대한 가상 체험의 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 높은 전력 소비"
+        },
+        {
+          "option": "플라스틱 사용량 증가"
+        },
+        {
+          "option": "더 많은 종이 낭비"
+        },
+        {
+          "option": "더 적은 제품 반품으로 인한 탄소 배출량 감소",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "스마트폰에서 AR 앱이 작동하려면 무엇이 필요한가요?",
+      "options": [
+        {
+          "option": "카메라와 모션 센서",
+          "is_answer": true
+        },
+        {
+          "option": "프린터"
+        },
+        {
+          "option": "유선전화 연결"
+        },
+        {
+          "option": "물리적 키보드"
+        }
+      ]
+    },
+    {
+      "question": "AR은 어떻게 온라인 쇼핑 경험을 향상시킵니까?",
+      "options": [
+        {
+          "option": "웹사이트 속도를 느리게 만들어서"
+        },
+        {
+          "option": "모든 이미지를 제거하여"
+        },
+        {
+          "option": "온라인 쇼핑과 오프라인 쇼핑의 격차를 해소하여",
+          "is_answer": true
+        },
+        {
+          "option": "사용자가 매장을 방문하도록 강요함으로써"
+        }
+      ]
+    },
+    {
+      "question": "'마커리스 AR'의 목적은 무엇인가요?",
+      "options": [
+        {
+          "option": "카메라를 비활성화하려면"
+        },
+        {
+          "option": "특정 이미지 타겟 없이 객체를 추적하려면",
+          "is_answer": true
+        },
+        {
+          "option": "바닥에 물리적 마커를 요구하려면"
+        },
+        {
+          "option": "QR 코드로만 작업하려면"
+        }
+      ]
+    },
+    {
+      "question": "AR 기반 가구 배치 앱으로 유명한 회사는 어디인가요?",
+      "options": [
+        {
+          "option": "넷플릭스"
+        },
+        {
+          "option": "이케아",
+          "is_answer": true
+        },
+        {
+          "option": "트위터"
+        },
+        {
+          "option": "스포티파이"
+        }
+      ]
+    },
+    {
+      "question": "가상 신발 사이즈 측정에 AR을 사용하는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "신발을 비싸 보이게 만드는 것"
+        },
+        {
+          "option": "배송비 증가"
+        },
+        {
+          "option": "구매 전 핏에 대한 불확실성 감소",
+          "is_answer": true
+        },
+        {
+          "option": "신발 디자인 변경"
+        }
+      ]
+    },
+    {
+      "question": "AR 소매의 맥락에서 '디지털 트윈'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "보조 카메라"
+        },
+        {
+          "option": "앱 백업"
+        },
+        {
+          "option": "사용자의 휴대폰 사본"
+        },
+        {
+          "option": "실제 제품의 가상 복제본",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 일반적인 AR 소매 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "안경 가상 시착",
+          "is_answer": true
+        },
+        {
+          "option": "오프라인 음악 재생"
+        },
+        {
+          "option": "세금 계산"
+        },
+        {
+          "option": "이메일 보내기"
+        }
+      ]
+    },
+    {
+      "question": "AR에서 '시야각(FOV)'이란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "장치를 통해 보이는 관찰 가능한 세계의 범위",
+          "is_answer": true
+        },
+        {
+          "option": "인터넷의 속도"
+        },
+        {
+          "option": "화면의 밝기"
+        },
+        {
+          "option": "오디오의 볼륨"
+        }
+      ]
+    },
+    {
+      "question": "Niantic Lightship ARDK를 개발한 회사는 어디입니까?",
+      "options": [
+        {
+          "option": "구글"
+        },
+        {
+          "option": "닌텐도"
+        },
+        {
+          "option": "나이안틱",
+          "is_answer": true
+        },
+        {
+          "option": "화합"
+        }
+      ]
+    },
+    {
+      "question": "Pokémon GO는 몇 년도에 전 세계적으로 출시되어 문화적 현상이 되었습니까?",
+      "options": [
+        {
+          "option": "2018"
+        },
+        {
+          "option": "2016년",
+          "is_answer": true
+        },
+        {
+          "option": "2020"
+        },
+        {
+          "option": "2014년"
+        }
+      ]
+    },
+    {
+      "question": "Pokémon GO는 가상 개체를 실제 위치에 배치하기 위해 어떤 기본 기술을 사용합니까?",
+      "options": [
+        {
+          "option": "NFC"
+        },
+        {
+          "option": "적외선"
+        },
+        {
+          "option": "GPS",
+          "is_answer": true
+        },
+        {
+          "option": "블루투스"
+        }
+      ]
+    },
+    {
+      "question": "AR의 특정 물리적 위치에 디지털 콘텐츠를 고정하는 프로세스를 가리키는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "지리공간적 앵커링",
+          "is_answer": true
+        },
+        {
+          "option": "객체 추적"
+        },
+        {
+          "option": "클라우드 매핑"
+        },
+        {
+          "option": "이미지 인식"
+        }
+      ]
+    },
+    {
+      "question": "Lightship 엔진의 어떤 기능을 통해 AR 객체가 실제 객체에 의해 가려질 수 있습니까?",
+      "options": [
+        {
+          "option": "의미론적 분할"
+        },
+        {
+          "option": "표면 감지"
+        },
+        {
+          "option": "가벼운 추정"
+        },
+        {
+          "option": "깊이 감지",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "게임 내 '포켓스톱'의 주요 목적은 무엇인가요?",
+      "options": [
+        {
+          "option": "포켓몬을 교환하려면"
+        },
+        {
+          "option": "체육관과 싸우려면"
+        },
+        {
+          "option": "아이템을 수집하려면",
+          "is_answer": true
+        },
+        {
+          "option": "아바타를 변경하려면"
+        }
+      ]
+    },
+    {
+      "question": "Pokémon GO의 위치 기반 추적에 가장 중요한 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "GPS",
+          "is_answer": true
+        },
+        {
+          "option": "자이로스코프"
+        },
+        {
+          "option": "가속도계"
+        },
+        {
+          "option": "자력계"
+        }
+      ]
+    },
+    {
+      "question": "모바일 게임에서 AR은 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "증강현실",
+          "is_answer": true
+        },
+        {
+          "option": "고급 렌더링"
+        },
+        {
+          "option": "인공 현실"
+        },
+        {
+          "option": "자동화된 응답"
+        }
+      ]
+    },
+    {
+      "question": "개발자가 자신만의 위치 기반 AR 게임을 구축할 수 있는 Niantic 플랫폼은 무엇입니까?",
+      "options": [
+        {
+          "option": "ARKit"
+        },
+        {
+          "option": "등대",
+          "is_answer": true
+        },
+        {
+          "option": "ARCore"
+        },
+        {
+          "option": "유니티 AR"
+        }
+      ]
+    },
+    {
+      "question": "여러 플레이어가 동일한 AR 요소를 보는 Pokémon GO의 '공유' 측면에 대한 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "오프라인 AR"
+        },
+        {
+          "option": "싱글 플레이어 모드"
+        },
+        {
+          "option": "멀티플레이어 AR",
+          "is_answer": true
+        },
+        {
+          "option": "정적 AR"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Niantic Lightship 엔진의 핵심 구성요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "클라우드 스토리지"
+        },
+        {
+          "option": "햅틱 피드백"
+        },
+        {
+          "option": "음성인식"
+        },
+        {
+          "option": "메싱",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "플레이어가 야생에서 포켓몬과 상호작용하는 주요 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "QR 코드 스캔 중"
+        },
+        {
+          "option": "포켓볼 던지기",
+          "is_answer": true
+        },
+        {
+          "option": "음성 명령"
+        },
+        {
+          "option": "도형 그리기"
+        }
+      ]
+    },
+    {
+      "question": "AR 게임에서 '지리공간'이란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "그래픽 디자인 품질"
+        },
+        {
+          "option": "음향 효과"
+        },
+        {
+          "option": "물리적 위치와 관련된 데이터",
+          "is_answer": true
+        },
+        {
+          "option": "플레이어 점수"
+        }
+      ]
+    },
+    {
+      "question": "AR 객체가 테이블이나 바닥에 앉아 있는 것처럼 보이도록 도와주는 기능은 무엇인가요?",
+      "options": [
+        {
+          "option": "색상보정"
+        },
+        {
+          "option": "얼굴 추적"
+        },
+        {
+          "option": "표면 감지",
+          "is_answer": true
+        },
+        {
+          "option": "오디오 공간화"
+        }
+      ]
+    },
+    {
+      "question": "Pokémon GO에서 '체육관'의 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "거래아이템"
+        },
+        {
+          "option": "아이템 구매"
+        },
+        {
+          "option": "힐링 포켓몬"
+        },
+        {
+          "option": "팀 기반 전투",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR이 주변의 조명 조건을 이해할 수 있게 해주는 기술은 무엇인가요?",
+      "options": [
+        {
+          "option": "모션 추적"
+        },
+        {
+          "option": "객체 감지"
+        },
+        {
+          "option": "깊이 매핑"
+        },
+        {
+          "option": "가벼운 추정",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "야외 AR 게임의 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리 수명"
+        },
+        {
+          "option": "다양한 조명과 날씨",
+          "is_answer": true
+        },
+        {
+          "option": "인터넷 속도"
+        },
+        {
+          "option": "장치 무게"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AR 개발에 Lightship을 사용할 때의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "제한된 장치 지원"
+        },
+        {
+          "option": "저해상도 그래픽"
+        },
+        {
+          "option": "오프라인 게임플레이 전용"
+        },
+        {
+          "option": "실제 규모 매핑",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR에서 '의미론적 분할'의 목적은 무엇인가요?",
+      "options": [
+        {
+          "option": "장면의 객체 유형 식별",
+          "is_answer": true
+        },
+        {
+          "option": "플레이어 움직임 추적"
+        },
+        {
+          "option": "메뉴 표시"
+        },
+        {
+          "option": "오디오 녹음"
+        }
+      ]
+    },
+    {
+      "question": "Pokémon GO의 '카메라 보기'에 필수적인 장치 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "진동 모터"
+        },
+        {
+          "option": "스피커"
+        },
+        {
+          "option": "마이크"
+        },
+        {
+          "option": "카메라 센서",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR에서 Spatial Anchor의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "가상 콘텐츠를 특정 실제 위치에 고정하려면",
+          "is_answer": true
+        },
+        {
+          "option": "장치의 배터리 수명을 늘리려면"
+        },
+        {
+          "option": "앱의 배경색을 변경하려면"
+        },
+        {
+          "option": "카메라 해상도를 향상시키려면"
+        }
+      ]
+    },
+    {
+      "question": "여러 사용자가 동일한 AR 개체를 동시에 볼 수 있도록 하는 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "로컬 저장소"
+        },
+        {
+          "option": "오프라인 렌더링"
+        },
+        {
+          "option": "블루투스 페어링"
+        },
+        {
+          "option": "클라우드 앵커",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Cloud Anchor 세션을 호스팅하려면 무엇이 필요합니까?",
+      "options": [
+        {
+          "option": "인터넷 연결",
+          "is_answer": true
+        },
+        {
+          "option": "특정 GPS 좌표"
+        },
+        {
+          "option": "고급형 VR 헤드셋"
+        },
+        {
+          "option": "바닥에 있는 물리적 마커"
+        }
+      ]
+    },
+    {
+      "question": "Cloud Anchor가 '영구적'으로 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "지속적인 사용자 입력이 필요합니다."
+        },
+        {
+          "option": "다른 세션에서도 동일한 위치에 유지됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "앱 버전을 자동으로 업데이트합니다."
+        },
+        {
+          "option": "사용자의 로컬 RAM에 저장됩니다."
+        }
+      ]
+    },
+    {
+      "question": "Cloud Anchor 세션 중에 사용자의 인터넷 연결이 끊어지면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "장치가 자동으로 종료됩니다"
+        },
+        {
+          "option": "AR 개체가 보이지 않게 됩니다."
+        },
+        {
+          "option": "앵커가 해결되거나 업데이트되지 않을 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "앱이 모든 사용자 데이터를 삭제합니다."
+        }
+      ]
+    },
+    {
+      "question": "Spatial Anchor의 환경을 매핑하는 데 일반적으로 사용되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "자기 센서"
+        },
+        {
+          "option": "적외선 레이저"
+        },
+        {
+          "option": "시각적 특징 포인트",
+          "is_answer": true
+        },
+        {
+          "option": "오디오 웨이브"
+        }
+      ]
+    },
+    {
+      "question": "이전에 저장된 Cloud Anchor를 검색하는 프로세스를 무엇이라고 하나요?",
+      "options": [
+        {
+          "option": "앵커링"
+        },
+        {
+          "option": "호스팅"
+        },
+        {
+          "option": "매핑"
+        },
+        {
+          "option": "해결",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 소매업에서 Cloud Anchor를 사용하면 얻을 수 있는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "장치 배터리 용량 늘리기"
+        },
+        {
+          "option": "인터넷 속도 향상"
+        },
+        {
+          "option": "제품 가격 인하"
+        },
+        {
+          "option": "AR 쇼핑 경험 공유",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 앵커의 맥락에서 '특징점'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "카메라 렌즈의 밝기"
+        },
+        {
+          "option": "추적에 사용되는 환경의 뚜렷한 시각적 지점",
+          "is_answer": true
+        },
+        {
+          "option": "화면의 버튼"
+        },
+        {
+          "option": "가상 객체의 특정 색상"
+        }
+      ]
+    },
+    {
+      "question": "Cloud Anchor는 Android 및 iOS와 같은 다양한 운영 체제에서 작동할 수 있나요?",
+      "options": [
+        {
+          "option": "예, 크로스 플랫폼입니다",
+          "is_answer": true
+        },
+        {
+          "option": "기기가 동일한 브랜드인 경우에만"
+        },
+        {
+          "option": "아니요, iOS에서만 작동합니다."
+        },
+        {
+          "option": "아니요, Android에서만 작동합니다."
+        }
+      ]
+    },
+    {
+      "question": "이 맥락에서 ARCore/ARKit 클라우드 서비스의 주요 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 비밀번호 관리"
+        },
+        {
+          "option": "오디오 입력 처리 중"
+        },
+        {
+          "option": "앵커 데이터 저장 및 공유",
+          "is_answer": true
+        },
+        {
+          "option": "3D 그래픽 렌더링"
+        }
+      ]
+    },
+    {
+      "question": "Spatial Anchors의 정확성에 가장 부정적인 영향을 미치는 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "바닥의 색상"
+        },
+        {
+          "option": "초고속 인터넷"
+        },
+        {
+          "option": "넓은 객실 크기"
+        },
+        {
+          "option": "조명 상태가 좋지 않음",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Cloud Anchors의 '호스팅' 단계는 무엇입니까?",
+      "options": [
+        {
+          "option": "장치 켜기"
+        },
+        {
+          "option": "클라우드에 앵커 데이터 업로드",
+          "is_answer": true
+        },
+        {
+          "option": "사용자의 사진을 찍는 중"
+        },
+        {
+          "option": "앱 다운로드"
+        }
+      ]
+    },
+    {
+      "question": "앵커를 만들 때 장치를 움직이는 것이 왜 중요한가요?",
+      "options": [
+        {
+          "option": "다양한 각도에서 더 많은 특징점을 캡처하려면",
+          "is_answer": true
+        },
+        {
+          "option": "화면 밝기를 보정하려면"
+        },
+        {
+          "option": "더 빠른 Wi-Fi에 연결하려면"
+        },
+        {
+          "option": "배터리를 더 빨리 충전하려면"
+        }
+      ]
+    },
+    {
+      "question": "'공유 AR' 경험이란 무엇입니까?",
+      "options": [
+        {
+          "option": "휴대폰으로 2D 영상 시청하기"
+        },
+        {
+          "option": "동일한 가상 콘텐츠와 상호 작용하는 여러 사용자",
+          "is_answer": true
+        },
+        {
+          "option": "싱글 플레이어 게임을 하는 한 명의 사용자"
+        },
+        {
+          "option": "인터넷을 탐색하는 사용자"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Cloud Anchor의 일반적인 사용 사례는 무엇인가요?",
+      "options": [
+        {
+          "option": "날씨 업데이트 확인 중"
+        },
+        {
+          "option": "협업 인테리어 디자인",
+          "is_answer": true
+        },
+        {
+          "option": "이메일 보내기"
+        },
+        {
+          "option": "오프라인 음악 재생"
+        }
+      ]
+    },
+    {
+      "question": "앵커를 '해결'한다는 것은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "이메일을 통해 앵커 공유"
+        },
+        {
+          "option": "앵커 이름 바꾸기"
+        },
+        {
+          "option": "클라우드에서 앵커 삭제"
+        },
+        {
+          "option": "현재 환경에서 앵커 위치 찾기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Cloud Anchors는 환경의 변화를 어떻게 처리합니까?",
+      "options": [
+        {
+          "option": "공간을 재인식하기 위해 특징점을 사용합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "자동으로 자신을 삭제합니다."
+        },
+        {
+          "option": "그들은 환경을 완전히 무시합니다"
+        },
+        {
+          "option": "매 시간마다 수동 재설정이 필요합니다."
+        }
+      ]
+    },
+    {
+      "question": "로컬 앵커에 비해 클라우드 앵커를 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "장치 간 지속성",
+          "is_answer": true
+        },
+        {
+          "option": "인터넷 요구 사항 없음"
+        },
+        {
+          "option": "더 빠른 처리 속도"
+        },
+        {
+          "option": "데이터 사용량 감소"
+        }
+      ]
+    },
+    {
+      "question": "AR 앵커의 초기 배치에 중요한 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "카메라",
+          "is_answer": true
+        },
+        {
+          "option": "스피커"
+        },
+        {
+          "option": "블루투스"
+        },
+        {
+          "option": "마이크"
+        }
+      ]
+    },
+    {
+      "question": "AR 헤드셋에서 Micro-OLED 디스플레이의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "전기 없이 빛을 방출하는 능력"
+        },
+        {
+          "option": "LCD보다 낮은 전력 소비"
+        },
+        {
+          "option": "더 커진 물리적 화면 크기"
+        },
+        {
+          "option": "높은 픽셀 밀도와 컴팩트한 크기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "VR 헤드셋의 빛 경로를 접어 두께를 줄이는 데 일반적으로 사용되는 광학 부품은 무엇입니까?",
+      "options": [
+        {
+          "option": "팬케이크 렌즈",
+          "is_answer": true
+        },
+        {
+          "option": "볼록거울"
+        },
+        {
+          "option": "회절 격자"
+        },
+        {
+          "option": "오목 프리즘"
+        }
+      ]
+    },
+    {
+      "question": "고급형 마이크로 OLED 디스플레이의 일반적인 픽셀 밀도 임계값은 얼마입니까?",
+      "options": [
+        {
+          "option": "100-200ppi 사이"
+        },
+        {
+          "option": "500ppi 미만"
+        },
+        {
+          "option": "3,000ppi 이상",
+          "is_answer": true
+        },
+        {
+          "option": "정확히 1,000ppi"
+        }
+      ]
+    },
+    {
+      "question": "AR 안경에서 회절 도파관은 어떻게 작동하나요?",
+      "options": [
+        {
+          "option": "곡면거울에 빛을 반사시켜서"
+        },
+        {
+          "option": "액정 셔터를 사용하여"
+        },
+        {
+          "option": "나노 구조를 사용하여 빛을 눈으로 회절시킴으로써",
+          "is_answer": true
+        },
+        {
+          "option": "이미지를 망막에 직접 투사함으로써"
+        }
+      ]
+    },
+    {
+      "question": "실외 AR 디스플레이 성능에 높은 밝기가 필수적인 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "헤드셋의 무게를 줄이려면"
+        },
+        {
+          "option": "주변 햇빛 간섭을 극복하려면",
+          "is_answer": true
+        },
+        {
+          "option": "배터리 수명을 늘리려면"
+        },
+        {
+          "option": "오디오 품질을 향상하려면"
+        }
+      ]
+    },
+    {
+      "question": "Micro-OLED 디스플레이 기판에 사용되는 주요 소재는 무엇인가요?",
+      "options": [
+        {
+          "option": "유리"
+        },
+        {
+          "option": "알루미늄"
+        },
+        {
+          "option": "실리콘(Si-OLED)",
+          "is_answer": true
+        },
+        {
+          "option": "플라스틱"
+        }
+      ]
+    },
+    {
+      "question": "빛을 안내하기 위해 부분적으로 반사되는 표면을 사용하는 도파관 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "회절 도파관"
+        },
+        {
+          "option": "반사 도파관",
+          "is_answer": true
+        },
+        {
+          "option": "편광 도파관"
+        },
+        {
+          "option": "홀로그램 도파관"
+        }
+      ]
+    },
+    {
+      "question": "VR에서 팬케이크 렌즈의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "체중 증가"
+        },
+        {
+          "option": "더 높은 전력 소비"
+        },
+        {
+          "option": "낮은 해상도"
+        },
+        {
+          "option": "초점 거리가 줄어들고 폼 팩터가 더 얇아졌습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "디스플레이 기술에서 'ppi'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "조명당 픽셀"
+        },
+        {
+          "option": "인치당 픽셀",
+          "is_answer": true
+        },
+        {
+          "option": "인터페이스당 전력"
+        },
+        {
+          "option": "이미지별 처리"
+        }
+      ]
+    },
+    {
+      "question": "Micro-OLED가 고휘도를 구현하는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "단층 OLED"
+        },
+        {
+          "option": "탠덤 OLED 구조",
+          "is_answer": true
+        },
+        {
+          "option": "저전압 LED"
+        },
+        {
+          "option": "패시브 매트릭스 구동"
+        }
+      ]
+    },
+    {
+      "question": "도파관 디스플레이에서 '출구 동공'의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리 커넥터"
+        },
+        {
+          "option": "냉각 메커니즘"
+        },
+        {
+          "option": "광원 강도"
+        },
+        {
+          "option": "이미지를 보기 위해 눈이 위치해야 하는 영역",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 회절 도파관의 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "유리의 무게"
+        },
+        {
+          "option": "투명성 부족"
+        },
+        {
+          "option": "색상 균일성과 효율성",
+          "is_answer": true
+        },
+        {
+          "option": "색상을 표시할 수 없음"
+        }
+      ]
+    },
+    {
+      "question": "Micro-OLED와 같은 자발광 디스플레이의 가장 큰 장점은 무엇인가요?",
+      "options": [
+        {
+          "option": "백라이트가 필요하지 않습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "액정을 사용합니다"
+        },
+        {
+          "option": "어두운 방에서만 작동"
+        },
+        {
+          "option": "강한 역광이 필요함"
+        }
+      ]
+    },
+    {
+      "question": "도파관에서 '커플링 격자'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "주변광을 차단하려면"
+        },
+        {
+          "option": "배터리 전원을 소모하려면"
+        },
+        {
+          "option": "도파관에 빛을 주입하려면",
+          "is_answer": true
+        },
+        {
+          "option": "무게를 늘리려면"
+        }
+      ]
+    },
+    {
+      "question": "반사 도파관은 어떤 광학 현상을 사용합니까?",
+      "options": [
+        {
+          "option": "내부전반사(TIR)",
+          "is_answer": true
+        },
+        {
+          "option": "회절만"
+        },
+        {
+          "option": "굴절만"
+        },
+        {
+          "option": "흡수"
+        }
+      ]
+    },
+    {
+      "question": "AR에 LCD보다 Micro-OLED가 선호되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "LCD는 제조 비용이 저렴합니다."
+        },
+        {
+          "option": "LCD의 픽셀 밀도가 더 좋습니다."
+        },
+        {
+          "option": "LCD는 항상 밝다"
+        },
+        {
+          "option": "더 높은 명암비와 더 빠른 응답",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 광학 분야 '아이박스'의 주요 기능은 무엇인가요?",
+      "options": [
+        {
+          "option": "전원 공급 장치"
+        },
+        {
+          "option": "냉각 팬"
+        },
+        {
+          "option": "사용자가 가상 이미지를 볼 수 있는 공간 영역",
+          "is_answer": true
+        },
+        {
+          "option": "안경 보관함"
+        }
+      ]
+    },
+    {
+      "question": "Micro-OLED 기술에서 'Tandem'이란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "듀얼 프로세서"
+        },
+        {
+          "option": "배터리 2개 사용"
+        },
+        {
+          "option": "여러 개의 발광층을 적층",
+          "is_answer": true
+        },
+        {
+          "option": "별도의 렌즈 2개"
+        }
+      ]
+    },
+    {
+      "question": "도파관 디스플레이의 시야(FOV)를 가장 제한하는 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "프레임의 색상"
+        },
+        {
+          "option": "장치의 무게"
+        },
+        {
+          "option": "배터리의 크기"
+        },
+        {
+          "option": "총 내부 반사 각도 제한",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'아웃커플링' 격자의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "도파관에서 눈으로 빛을 전달하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "장치를 충전하려면"
+        },
+        {
+          "option": "블루라이트를 걸러내려면"
+        },
+        {
+          "option": "비디오를 녹화하려면"
+        }
+      ]
+    },
+    {
+      "question": "Apple Vision Pro는 UI 요소를 선택하기 위해 주로 어떤 상호 작용 방법을 사용합니까?",
+      "options": [
+        {
+          "option": "시선과 꼬집음",
+          "is_answer": true
+        },
+        {
+          "option": "음성 명령만 가능"
+        },
+        {
+          "option": "물리적 마우스 클릭"
+        },
+        {
+          "option": "외부 조이스틱"
+        }
+      ]
+    },
+    {
+      "question": "Leap Motion이 핸드 트래킹을 위해 사용하는 주요 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "초음파 음파"
+        },
+        {
+          "option": "압력 감지 매트"
+        },
+        {
+          "option": "자기공명"
+        },
+        {
+          "option": "적외선 센서",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 상호작용의 맥락에서 NUI는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "네트워크로 연결된 사용자 인터페이스"
+        },
+        {
+          "option": "신경 사용자 상호 작용"
+        },
+        {
+          "option": "자연스러운 사용자 인터페이스",
+          "is_answer": true
+        },
+        {
+          "option": "비선형 사용자 입력"
+        }
+      ]
+    },
+    {
+      "question": "시선추적에서 '포비티드 렌더링' 기법은 어떤 용도로 사용되나요?",
+      "options": [
+        {
+          "option": "색상 정확도 보정"
+        },
+        {
+          "option": "사용자가 보는 부분만 높은 디테일로 렌더링하여 성능 최적화",
+          "is_answer": true
+        },
+        {
+          "option": "화면 밝기 조정"
+        },
+        {
+          "option": "안구 운동 속도 추적"
+        }
+      ]
+    },
+    {
+      "question": "AR에서 링 컨트롤러를 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "정확한 손가락 추적 및 햅틱 피드백",
+          "is_answer": true
+        },
+        {
+          "option": "배터리 수명 증가"
+        },
+        {
+          "option": "더 넓은 시야"
+        },
+        {
+          "option": "헤드셋 무게 감소"
+        }
+      ]
+    },
+    {
+      "question": "AR에서 사용자 손의 깊이를 감지하는 데 일반적으로 사용되는 센서 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "주변광 센서"
+        },
+        {
+          "option": "마이크"
+        },
+        {
+          "option": "ToF(Time-of-Flight) 센서",
+          "is_answer": true
+        },
+        {
+          "option": "기압 센서"
+        }
+      ]
+    },
+    {
+      "question": "시선 추적 인터페이스의 'Midas Touch' 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "장시간 사용시 눈의 피로"
+        },
+        {
+          "option": "빠른 안구 움직임을 추적하기 어려움"
+        },
+        {
+          "option": "안경과의 비 호환성"
+        },
+        {
+          "option": "객체를 보는 것만으로도 실수로 동작을 트리거함",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AR에서 '스크롤'에 사용되는 일반적인 동작은 무엇입니까?",
+      "options": [
+        {
+          "option": "박수"
+        },
+        {
+          "option": "깜박임"
+        },
+        {
+          "option": "핀치 앤 드래그",
+          "is_answer": true
+        },
+        {
+          "option": "노려보는"
+        }
+      ]
+    },
+    {
+      "question": "시선 추적 시스템에서 보정의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "헤드셋 스트랩 조정"
+        },
+        {
+          "option": "사용자의 시선을 특정 화면 좌표에 매핑",
+          "is_answer": true
+        },
+        {
+          "option": "소프트웨어 펌웨어 업데이트"
+        },
+        {
+          "option": "카메라 렌즈 청소"
+        }
+      ]
+    },
+    {
+      "question": "'시선과 핀치' 상호 작용 패러다임을 대중화한 장치는 무엇입니까?",
+      "options": [
+        {
+          "option": "애플 비전 프로",
+          "is_answer": true
+        },
+        {
+          "option": "닌텐도 파워 글러브"
+        },
+        {
+          "option": "구글 글래스"
+        },
+        {
+          "option": "오큘러스 리프트"
+        }
+      ]
+    },
+    {
+      "question": "물리적 컨트롤러에 비해 핸드 트래킹을 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 높은 처리 속도"
+        },
+        {
+          "option": "자연스러움과 몰입도를 높였습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "더 나은 오디오 품질"
+        },
+        {
+          "option": "낮은 전력 소비"
+        }
+      ]
+    },
+    {
+      "question": "제스처 기반 AR에서 '햅틱 피드백'은 무엇을 제공하나요?",
+      "options": [
+        {
+          "option": "작업의 시각적 확인"
+        },
+        {
+          "option": "터치를 시뮬레이션하는 촉각 감각",
+          "is_answer": true
+        },
+        {
+          "option": "오류에 대한 청각적 단서"
+        },
+        {
+          "option": "배터리 상태 업데이트"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 카메라 기반 핸드 트래킹에 있어 어려운 점은 무엇입니까?",
+      "options": [
+        {
+          "option": "폐색(손이 서로 막음)",
+          "is_answer": true
+        },
+        {
+          "option": "높은 화면 해상도"
+        },
+        {
+          "option": "무선 연결"
+        },
+        {
+          "option": "헤드셋의 무게"
+        }
+      ]
+    },
+    {
+      "question": "링 컨트롤러에서 IMU(관성 측정 장치)의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "장치 냉각"
+        },
+        {
+          "option": "고해상도 사진 캡처"
+        },
+        {
+          "option": "방향 및 움직임 추적",
+          "is_answer": true
+        },
+        {
+          "option": "홀로그램 이미지 투사"
+        }
+      ]
+    },
+    {
+      "question": "AR에서 제스처 상호작용과 관련된 '지연 시간'은 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "제스처와 시스템 응답 사이의 지연",
+          "is_answer": true
+        },
+        {
+          "option": "디스플레이의 밝기"
+        },
+        {
+          "option": "손의 무게"
+        },
+        {
+          "option": "인터넷 연결 속도"
+        }
+      ]
+    },
+    {
+      "question": "AR 헤드셋이 제스처 상호작용을 위해 환경을 매핑할 수 있는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "클라우드 컴퓨팅"
+        },
+        {
+          "option": "SLAM(동시 현지화 및 매핑)",
+          "is_answer": true
+        },
+        {
+          "option": "5G 연결"
+        },
+        {
+          "option": "블루투스 5.0"
+        }
+      ]
+    },
+    {
+      "question": "시선 추적에 '적외선' 빛이 자주 사용되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "사람의 눈에는 보이지 않으며 사용자의 주의를 산만하게 하지 않습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "전력 소모가 적어요"
+        },
+        {
+          "option": "벽을 통해서도 볼 수 있어요"
+        },
+        {
+          "option": "가시광선보다 더 밝네요"
+        }
+      ]
+    },
+    {
+      "question": "현대 AR에서 '핀치' 동작의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "배경 변경"
+        },
+        {
+          "option": "볼륨 조정"
+        },
+        {
+          "option": "객체 삭제"
+        },
+        {
+          "option": "개체 선택 또는 클릭",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 효과적인 제스처 상호작용을 위한 핵심 요구사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "복잡한 메뉴 구조"
+        },
+        {
+          "option": "지속적인 인터넷 접속"
+        },
+        {
+          "option": "낮은 대기 시간과 높은 정확도",
+          "is_answer": true
+        },
+        {
+          "option": "장치의 높은 무게"
+        }
+      ]
+    },
+    {
+      "question": "'시선 조건부' 디스플레이란 무엇입니까?",
+      "options": [
+        {
+          "option": "어둠 속에서만 작동하는 디스플레이"
+        },
+        {
+          "option": "항상 꺼져 있는 디스플레이"
+        },
+        {
+          "option": "물리적 키보드가 필요한 디스플레이"
+        },
+        {
+          "option": "사용자가 보는 위치에 따라 변경되는 콘텐츠 표시",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "표준 MediaPipe 페이스 메시 모델은 몇 개의 3D 얼굴 랜드마크 포인트를 추적합니까?",
+      "options": [
+        {
+          "option": "1000"
+        },
+        {
+          "option": "100"
+        },
+        {
+          "option": "256"
+        },
+        {
+          "option": "468",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Instagram과 Facebook용 AR 효과를 만드는 데 주로 사용되는 소프트웨어 플랫폼은 무엇입니까?",
+      "options": [
+        {
+          "option": "블렌더"
+        },
+        {
+          "option": "유니티 3D"
+        },
+        {
+          "option": "메타 스파크 스튜디오",
+          "is_answer": true
+        },
+        {
+          "option": "어도비 프리미어"
+        }
+      ]
+    },
+    {
+      "question": "AR 필터에서 '뷰티 셰이더'의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자의 음성 변경"
+        },
+        {
+          "option": "손 제스처 추적"
+        },
+        {
+          "option": "배경에 3D 개체 추가"
+        },
+        {
+          "option": "피부 결을 매끄럽게 하고 조명을 조절합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 필터가 디지털 마스크를 사용자의 얼굴에 실시간으로 매핑할 수 있는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "클라우드 컴퓨팅"
+        },
+        {
+          "option": "블록체인"
+        },
+        {
+          "option": "얼굴 랜드마크 추적",
+          "is_answer": true
+        },
+        {
+          "option": "GPS 위치정보"
+        }
+      ]
+    },
+    {
+      "question": "Snapchat에서 볼 수 있는 대화형 AR 경험을 가리키는 용어는 무엇인가요?",
+      "options": [
+        {
+          "option": "프레임"
+        },
+        {
+          "option": "렌즈",
+          "is_answer": true
+        },
+        {
+          "option": "레이어"
+        },
+        {
+          "option": "필터"
+        }
+      ]
+    },
+    {
+      "question": "실시간 AR 얼굴 추적에 필수적인 스마트폰 구성요소는 무엇인가요?",
+      "options": [
+        {
+          "option": "자이로스코프"
+        },
+        {
+          "option": "지문 센서"
+        },
+        {
+          "option": "전면 카메라",
+          "is_answer": true
+        },
+        {
+          "option": "NFC 칩"
+        }
+      ]
+    },
+    {
+      "question": "AR의 맥락에서 'Occlusion'은 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "카메라가 초점을 맞추지 못함"
+        },
+        {
+          "option": "화면의 밝기"
+        },
+        {
+          "option": "실제 객체 뒤에 숨겨진 디지털 객체",
+          "is_answer": true
+        },
+        {
+          "option": "필터 지연"
+        }
+      ]
+    },
+    {
+      "question": "Meta Spark Studio의 스크립팅 로직에 일반적으로 사용되는 프로그래밍 언어는 무엇입니까?",
+      "options": [
+        {
+          "option": "파이썬"
+        },
+        {
+          "option": "C++"
+        },
+        {
+          "option": "스위프트"
+        },
+        {
+          "option": "자바스크립트",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 개발에서 '얼굴 추적기'의 주요 기능은 무엇인가요?",
+      "options": [
+        {
+          "option": "클립에 음악 추가"
+        },
+        {
+          "option": "비디오 녹화"
+        },
+        {
+          "option": "얼굴의 움직임을 감지하고 따라가는 것",
+          "is_answer": true
+        },
+        {
+          "option": "사진 편집"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AR 얼굴 필터를 만들 때 흔히 겪는 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "화면 해상도"
+        },
+        {
+          "option": "배터리 수명"
+        },
+        {
+          "option": "Wi-Fi 속도"
+        },
+        {
+          "option": "다양한 조명 조건",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Meta Spark Studio에서 '패치 에디터'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "최종 파일 내보내기"
+        },
+        {
+          "option": "3D 모델 형상 편집"
+        },
+        {
+          "option": "오디오 레벨 조정"
+        },
+        {
+          "option": "코드를 작성하지 않고도 시각적 논리 만들기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 필터의 3D 자산에 일반적으로 사용되는 파일 형식은 무엇입니까?",
+      "options": [
+        {
+          "option": "MP3"
+        },
+        {
+          "option": "DOCX"
+        },
+        {
+          "option": "PDF"
+        },
+        {
+          "option": "FBX 또는 GLB",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 필터와 관련하여 '실시간'이란 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "사용자가 이동하면 즉시 처리가 이루어집니다.",
+          "is_answer": true
+        },
+        {
+          "option": "필터는 녹화된 비디오에서만 작동합니다."
+        },
+        {
+          "option": "필터는 사전 렌더링됩니다."
+        },
+        {
+          "option": "필터를 사용하려면 인터넷 연결이 필요합니다."
+        }
+      ]
+    },
+    {
+      "question": "AR에서 '분할' 마스크는 무엇에 사용되나요?",
+      "options": [
+        {
+          "option": "메이크업 추가"
+        },
+        {
+          "option": "입 움직임 추적"
+        },
+        {
+          "option": "눈 색깔 바꾸기"
+        },
+        {
+          "option": "인물과 배경을 분리하기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 필터가 휴대전화의 방향을 이해하는 데 도움이 되는 센서는 무엇인가요?",
+      "options": [
+        {
+          "option": "블루투스"
+        },
+        {
+          "option": "마이크"
+        },
+        {
+          "option": "스피커"
+        },
+        {
+          "option": "가속도계",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 필터에서 압축된 텍스처를 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "이미지 품질 개선"
+        },
+        {
+          "option": "더 빠른 로딩을 위해 파일 크기 줄이기",
+          "is_answer": true
+        },
+        {
+          "option": "더 많은 색상 추가"
+        },
+        {
+          "option": "프레임 속도 증가"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AR 효과의 일반적인 트리거는 무엇입니까?",
+      "options": [
+        {
+          "option": "휴대전화 충전 중"
+        },
+        {
+          "option": "타이핑"
+        },
+        {
+          "option": "걷기"
+        },
+        {
+          "option": "입을 열다",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 장면 계층 구조에서 'Null Object'의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "깨진 3D 모델"
+        },
+        {
+          "option": "다른 개체를 그룹화하고 변환하는 컨테이너",
+          "is_answer": true
+        },
+        {
+          "option": "몰래카메라"
+        },
+        {
+          "option": "배경 사운드 파일"
+        }
+      ]
+    },
+    {
+      "question": "AR 필터에서 '프레임 속도'(FPS)는 무엇을 측정하나요?",
+      "options": [
+        {
+          "option": "애니메이션의 부드러움",
+          "is_answer": true
+        },
+        {
+          "option": "파일 크기"
+        },
+        {
+          "option": "인터넷 속도"
+        },
+        {
+          "option": "필터의 밝기"
+        }
+      ]
+    },
+    {
+      "question": "'이펙트하우스' 플랫폼을 개발한 회사는 어디인가요?",
+      "options": [
+        {
+          "option": "마이크로소프트"
+        },
+        {
+          "option": "구글"
+        },
+        {
+          "option": "사과"
+        },
+        {
+          "option": "틱톡",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "공장 환경에서 IoT 센서 데이터를 AR과 통합하는 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "인터넷에서 공장 연결을 끊으려면"
+        },
+        {
+          "option": "AR 헤드셋의 물리적 무게를 늘리려면"
+        },
+        {
+          "option": "물리적 장비를 오버레이하여 실시간 기계 성능 데이터를 시각화합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "모든 인간 근로자를 자동화된 로봇으로 대체하려면"
+        }
+      ]
+    },
+    {
+      "question": "이 통합에서 물리적 시스템의 가상 표현 역할을 하는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "디지털 트윈",
+          "is_answer": true
+        },
+        {
+          "option": "블록체인"
+        },
+        {
+          "option": "클라우드 스토리지"
+        },
+        {
+          "option": "양자 컴퓨팅"
+        }
+      ]
+    },
+    {
+      "question": "유지보수 기술자가 AR 헤드셋을 사용하면 얻을 수 있는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "진단 데이터 및 수리 지침에 핸즈프리로 액세스",
+          "is_answer": true
+        },
+        {
+          "option": "공장의 전력 수요 감소"
+        },
+        {
+          "option": "기계의 물리적 크기 증가"
+        },
+        {
+          "option": "인터넷 연결의 필요성 제거"
+        }
+      ]
+    },
+    {
+      "question": "IoT 센서 데이터를 디지털 트윈 플랫폼으로 전송하는 데 일반적으로 사용되는 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "MQTT",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP/2"
+        },
+        {
+          "option": "FTP"
+        },
+        {
+          "option": "SMTP"
+        }
+      ]
+    },
+    {
+      "question": "실시간 AR 원격 측정의 맥락에서 '지연 시간'은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "AR 디스플레이의 밝기"
+        },
+        {
+          "option": "IoT 센서의 배터리 수명"
+        },
+        {
+          "option": "태블릿 장치의 무게"
+        },
+        {
+          "option": "센서 데이터 캡처와 AR 시각화 사이의 지연",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 기반 공장 모니터링에 엣지 컴퓨팅이 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "소스에 더 가까운 곳에서 데이터를 처리하여 대기 시간을 줄입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "AR 헤드셋이 더 무거워진다"
+        },
+        {
+          "option": "기계가 작동하는 것을 방해합니다."
+        },
+        {
+          "option": "하드웨어 비용이 증가합니다."
+        }
+      ]
+    },
+    {
+      "question": "공장 통합에서 AR 마커 또는 공간 앵커의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "가상 데이터 오버레이를 실제 머신에 맞추려면",
+          "is_answer": true
+        },
+        {
+          "option": "센서 데이터를 저장하려면"
+        },
+        {
+          "option": "Wi-Fi 네트워크에 연결하려면"
+        },
+        {
+          "option": "기계에 전원을 공급하려면"
+        }
+      ]
+    },
+    {
+      "question": "디지털 트윈에 대한 진동 데이터를 제공할 가능성이 가장 높은 센서 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "가속도계",
+          "is_answer": true
+        },
+        {
+          "option": "광센서"
+        },
+        {
+          "option": "마이크"
+        },
+        {
+          "option": "기압계"
+        }
+      ]
+    },
+    {
+      "question": "Digital Twins를 통해 구현되는 '예측 유지 관리'의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "기계 색상 변경"
+        },
+        {
+          "option": "직원 수 감소"
+        },
+        {
+          "option": "머신의 물리적 크기 늘리기"
+        },
+        {
+          "option": "잠재적인 오류가 발생하기 전에 식별",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "사용자가 분해하지 않고도 내부 기계 구성요소를 볼 수 있게 해주는 AR 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "X-ray 비전/투명도 모드",
+          "is_answer": true
+        },
+        {
+          "option": "음성 제어"
+        },
+        {
+          "option": "햅틱 피드백"
+        },
+        {
+          "option": "제스처 인식"
+        }
+      ]
+    },
+    {
+      "question": "실시간으로 업데이트되는 물리적 시스템의 디지털 복제본이라는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "인공지능"
+        },
+        {
+          "option": "가상 현실"
+        },
+        {
+          "option": "디지털 트윈",
+          "is_answer": true
+        },
+        {
+          "option": "증강현실"
+        }
+      ]
+    },
+    {
+      "question": "고속, 저지연 AR 공장 애플리케이션에는 어떤 네트워크 기술이 선호됩니까?",
+      "options": [
+        {
+          "option": "전화 접속"
+        },
+        {
+          "option": "2G"
+        },
+        {
+          "option": "위성"
+        },
+        {
+          "option": "5G",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "레거시 기계를 최신 IoT 센서와 통합할 때의 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "기계가 너무 새롭네요"
+        },
+        {
+          "option": "기계는 전기를 사용하지 않습니다"
+        },
+        {
+          "option": "기계가 너무 작아요"
+        },
+        {
+          "option": "구형 시스템의 기본 디지털 연결 부족",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR은 공장 환경의 안전성을 어떻게 향상시키나요?",
+      "options": [
+        {
+          "option": "바닥을 미끄럽게 만들어서"
+        },
+        {
+          "option": "안전가드를 모두 제거하여"
+        },
+        {
+          "option": "위험지역을 강조하고 실시간 경고를 제공함으로써",
+          "is_answer": true
+        },
+        {
+          "option": "모든 조명을 끄면서"
+        }
+      ]
+    },
+    {
+      "question": "AR 유지보수 측면에서 '햅틱 피드백'이란 무엇인가요?",
+      "options": [
+        {
+          "option": "기계 소리"
+        },
+        {
+          "option": "상호작용 중에 사용자에게 제공되는 촉각",
+          "is_answer": true
+        },
+        {
+          "option": "인터넷의 속도"
+        },
+        {
+          "option": "AR 디스플레이의 색상"
+        }
+      ]
+    },
+    {
+      "question": "온도를 표시하기 위해 AR에서 일반적으로 사용되는 데이터 시각화 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "히트맵",
+          "is_answer": true
+        },
+        {
+          "option": "원형 차트"
+        },
+        {
+          "option": "막대 차트"
+        },
+        {
+          "option": "텍스트 로그"
+        }
+      ]
+    },
+    {
+      "question": "IoT-AR 공장 설정에서 '게이트웨이'의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "공장 바닥을 청소하려면"
+        },
+        {
+          "option": "AR 헤드셋에 전원을 공급하려면"
+        },
+        {
+          "option": "기계를 물리적으로 이동하려면"
+        },
+        {
+          "option": "센서에서 클라우드로 데이터를 집계하고 전송하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 산업 환경에서 사용되는 일반적인 AR 장치는 무엇입니까?",
+      "options": [
+        {
+          "option": "스마트워치"
+        },
+        {
+          "option": "표준 스마트폰"
+        },
+        {
+          "option": "마이크로소프트 홀로렌즈",
+          "is_answer": true
+        },
+        {
+          "option": "데스크탑 모니터"
+        }
+      ]
+    },
+    {
+      "question": "'디지털 트윈' 동기화의 주요 목표는 무엇인가요?",
+      "options": [
+        {
+          "option": "가상 모델이 물리적 상태와 일치하는지 확인",
+          "is_answer": true
+        },
+        {
+          "option": "센서 수 늘리기"
+        },
+        {
+          "option": "기계 무게 감소"
+        },
+        {
+          "option": "기계를 더 좋게 보이게 만들기"
+        }
+      ]
+    },
+    {
+      "question": "디지털 트윈 데이터를 관리하는 데 일반적으로 사용되는 소프트웨어 아키텍처는 무엇입니까?",
+      "options": [
+        {
+          "option": "단일 계층"
+        },
+        {
+          "option": "오프라인 전용"
+        },
+        {
+          "option": "마이크로서비스",
+          "is_answer": true
+        },
+        {
+          "option": "모놀리식"
+        }
+      ]
+    },
+    {
+      "question": "의대생을 위해 AR에서 3D 해부학 모델을 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 비용 절감"
+        },
+        {
+          "option": "교과서 필요성 감소"
+        },
+        {
+          "option": "복잡한 구조에 대한 공간적 이해 강화",
+          "is_answer": true
+        },
+        {
+          "option": "더 빠른 인터넷 연결"
+        }
+      ]
+    },
+    {
+      "question": "AR은 교실에서 태양계 시각화를 어떻게 향상하나요?",
+      "options": [
+        {
+          "option": "실제 모델을 자동으로 인쇄하여"
+        },
+        {
+          "option": "학생들이 3D로 궤도 역학과 상호 작용할 수 있도록 함으로써",
+          "is_answer": true
+        },
+        {
+          "option": "교실 온도를 높여서"
+        },
+        {
+          "option": "선생님을 로봇으로 대체함으로써"
+        }
+      ]
+    },
+    {
+      "question": "유적지 재현에 AR을 사용하는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "기념물을 물리적으로 재건"
+        },
+        {
+          "option": "투어 가이드의 필요성 제거"
+        },
+        {
+          "option": "현재 유적 위에 고대 구조물을 겹쳐 놓은 모습",
+          "is_answer": true
+        },
+        {
+          "option": "학생들을 물리적으로 과거로 데려가는 것"
+        }
+      ]
+    },
+    {
+      "question": "대화형 교과서에서 AR 콘텐츠를 실행할 수 있는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "이미지 인식 또는 QR 코드",
+          "is_answer": true
+        },
+        {
+          "option": "블루투스 스피커"
+        },
+        {
+          "option": "음성 녹음"
+        },
+        {
+          "option": "물리적인 종이 접기"
+        }
+      ]
+    },
+    {
+      "question": "'마커 기반 AR'이 교육 콘텐츠를 표시하려면 무엇이 필요한가요?",
+      "options": [
+        {
+          "option": "실제 VR 헤드셋"
+        },
+        {
+          "option": "특정 시각적 대상 또는 이미지",
+          "is_answer": true
+        },
+        {
+          "option": "GPS 신호"
+        },
+        {
+          "option": "고속 인터넷 연결"
+        }
+      ]
+    },
+    {
+      "question": "AR은 과학 수업에서 학생의 참여를 어떻게 향상시킬 수 있나요?",
+      "options": [
+        {
+          "option": "실험실 실험의 필요성을 제거함으로써"
+        },
+        {
+          "option": "교과서를 동영상만으로 대체함으로써"
+        },
+        {
+          "option": "추상적인 개념을 유형적이고 상호작용적으로 만듦으로써",
+          "is_answer": true
+        },
+        {
+          "option": "더 긴 숙제를 제공함으로써"
+        }
+      ]
+    },
+    {
+      "question": "교실에서 AR을 구현하는 데 있어 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "학생의 관심 부족"
+        },
+        {
+          "option": "기술이 너무 단순해요"
+        },
+        {
+          "option": "교사 훈련이 필요하지 않습니다."
+        },
+        {
+          "option": "하드웨어 비용 및 장치 접근성",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "학교에서 AR에 접속하는 데 가장 일반적으로 사용되는 장치는 무엇입니까?",
+      "options": [
+        {
+          "option": "데스크톱 컴퓨터만 해당"
+        },
+        {
+          "option": "종이 지도"
+        },
+        {
+          "option": "프로젝터만 해당"
+        },
+        {
+          "option": "스마트폰 및 태블릿",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR은 '행동을 통한 학습'을 어떻게 지원하나요?",
+      "options": [
+        {
+          "option": "학생들이 가상 물체를 조작할 수 있도록 함으로써",
+          "is_answer": true
+        },
+        {
+          "option": "패시브 강의를 시청함으로써"
+        },
+        {
+          "option": "긴 문단을 읽으면서"
+        },
+        {
+          "option": "객관식 시험을 치르면서"
+        }
+      ]
+    },
+    {
+      "question": "대화형 교과서에서 AR 마커의 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "가격표 바코드 입니다"
+        },
+        {
+          "option": "해당 페이지의 북마크입니다"
+        },
+        {
+          "option": "디지털 콘텐츠의 트리거 역할을 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "장식적인 이미지입니다"
+        }
+      ]
+    },
+    {
+      "question": "AR 해부학 모델을 통해 가장 큰 이점을 얻는 과목은 무엇입니까?",
+      "options": [
+        {
+          "option": "생물학과 의학",
+          "is_answer": true
+        },
+        {
+          "option": "문학"
+        },
+        {
+          "option": "음악이론"
+        },
+        {
+          "option": "체육"
+        }
+      ]
+    },
+    {
+      "question": "AR은 정적인 교과서 페이지에 무엇을 추가하나요?",
+      "options": [
+        {
+          "option": "추가 텍스트"
+        },
+        {
+          "option": "실제 장난감"
+        },
+        {
+          "option": "공백"
+        },
+        {
+          "option": "대화형 3D 애니메이션 및 데이터",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR이 천문학 교육에 효과적인 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "별의 필요성을 대체합니다."
+        },
+        {
+          "option": "행성의 규모와 움직임을 시각화합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "망원경이 필요해요"
+        },
+        {
+          "option": "교실을 어둡게 만들어요"
+        }
+      ]
+    },
+    {
+      "question": "AR 맥락에서 '공간 컴퓨팅'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "3D 개체 인쇄"
+        },
+        {
+          "option": "클라우드에 데이터 저장"
+        },
+        {
+          "option": "수학 문제 계산"
+        },
+        {
+          "option": "디지털 객체를 배치하기 위한 물리적 환경 이해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR은 고대 기념물을 방문하는 데 어떻게 도움이 되나요?",
+      "options": [
+        {
+          "option": "전성기의 모습을 보여주면서",
+          "is_answer": true
+        },
+        {
+          "option": "더 높은 입장료를 부과함으로써"
+        },
+        {
+          "option": "기념물을 물리적으로 이동함으로써"
+        },
+        {
+          "option": "유적지의 시야를 차단함으로써"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 대화형 교과서의 주요 특징은 무엇입니까?",
+      "options": [
+        {
+          "option": "높은 가격표"
+        },
+        {
+          "option": "임베디드 AR 경험",
+          "is_answer": true
+        },
+        {
+          "option": "두꺼운 종이 품질"
+        },
+        {
+          "option": "이미지 부족"
+        }
+      ]
+    },
+    {
+      "question": "교육에 AR을 활용하는 주요 목표는 무엇인가요?",
+      "options": [
+        {
+          "option": "학생들이 장치에 의존하게 만들기 위해"
+        },
+        {
+          "option": "교사 수를 줄이기 위해"
+        },
+        {
+          "option": "하루종일 게임을 하려면"
+        },
+        {
+          "option": "몰입을 통한 학습 성과 향상",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "복잡한 수술 과정을 시뮬레이션하기 위해 AR을 사용하는 분야는 무엇입니까?",
+      "options": [
+        {
+          "option": "미술사"
+        },
+        {
+          "option": "지리"
+        },
+        {
+          "option": "역사"
+        },
+        {
+          "option": "의료 훈련",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "지리 수업에서 AR의 이점은 무엇인가요?",
+      "options": [
+        {
+          "option": "수도를 기억하다"
+        },
+        {
+          "option": "일기예보 시청"
+        },
+        {
+          "option": "3D 지형 및 지형 시각화",
+          "is_answer": true
+        },
+        {
+          "option": "손으로 지도 그리기"
+        }
+      ]
+    },
+    {
+      "question": "공공장소에서 상시 카메라가 켜져 있는 AR 안경과 관련하여 주요 개인 정보 보호 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리 소모 증가"
+        },
+        {
+          "option": "방관자의 동의 없이 무심코 녹음한 행위",
+          "is_answer": true
+        },
+        {
+          "option": "이미지 해상도가 좋지 않음"
+        },
+        {
+          "option": "높은 하드웨어 비용"
+        }
+      ]
+    },
+    {
+      "question": "개인 주택의 공간 매핑이 심각한 보안 위험으로 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "저장공간이 너무 많이 필요해요"
+        },
+        {
+          "option": "인터넷 연결 속도가 느려집니다"
+        },
+        {
+          "option": "AR 기기를 더 무겁게 만든다"
+        },
+        {
+          "option": "사용자의 사생활 및 레이아웃에 대한 민감한 세부정보를 공개할 수 있습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR녹화 맥락에서 '동의 역설'이란 무엇인가?",
+      "options": [
+        {
+          "option": "사용자는 카메라를 끄는 방법을 모릅니다."
+        },
+        {
+          "option": "동의는 동영상이 아닌 오디오에만 필요합니다."
+        },
+        {
+          "option": "사람이 많은 공공장소에서는 모든 사람의 동의를 얻기가 어렵습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "AR 장치가 너무 작아서 동의서를 표시할 수 없습니다."
+        }
+      ]
+    },
+    {
+      "question": "AR 장치가 개인실을 스캔할 때 가장 취약한 데이터 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자가 선호하는 언어"
+        },
+        {
+          "option": "공간 및 환경 데이터",
+          "is_answer": true
+        },
+        {
+          "option": "장치 일련번호"
+        },
+        {
+          "option": "화면 밝기 설정"
+        }
+      ]
+    },
+    {
+      "question": "AR 프라이버시의 '시각적 발자국'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "AR 헤드셋의 무게"
+        },
+        {
+          "option": "장치의 배터리 수명"
+        },
+        {
+          "option": "AR 안경이 남긴 물리적 흔적"
+        },
+        {
+          "option": "AR 센서를 통해 사용자 주변에 대한 데이터를 수집합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 회사는 공간 매핑 중에 어떻게 개인 정보 보호 위험을 완화할 수 있습니까?",
+      "options": [
+        {
+          "option": "카메라를 보이지 않게 함으로써"
+        },
+        {
+          "option": "기본적으로 모든 상호작용을 기록하여"
+        },
+        {
+          "option": "클라우드 대신 장치에서 로컬로 데이터를 처리함으로써",
+          "is_answer": true
+        },
+        {
+          "option": "지도 데이터를 광고주에게 판매함으로써"
+        }
+      ]
+    },
+    {
+      "question": "행인을 위한 '상시 켜져 있는' AR 카메라의 주요 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "사적인 대화나 활동을 의도하지 않게 캡처하는 행위",
+          "is_answer": true
+        },
+        {
+          "option": "AR 디스플레이가 깜박일 수 있습니다."
+        },
+        {
+          "option": "장치의 메모리가 부족할 수 있습니다."
+        },
+        {
+          "option": "카메라가 과열될 수 있습니다."
+        }
+      ]
+    },
+    {
+      "question": "AR 녹음과 관련된 메타데이터가 개인정보 보호 문제가 되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "영상화질이 나빠지네요"
+        },
+        {
+          "option": "장치가 Wi-Fi에 연결되는 것을 방지합니다."
+        },
+        {
+          "option": "파일 크기가 늘어납니다"
+        },
+        {
+          "option": "개인 활동의 위치와 시간 스탬프를 공개할 수 있습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 장치가 녹화 중임을 나타내는 데 사용되는 일반적인 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 주머니 속의 진동"
+        },
+        {
+          "option": "시끄러운 사이렌 소리"
+        },
+        {
+          "option": "물리적 LED 표시등",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 휴대폰에 팝업 알림 표시"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AR 데이터 보안에 잠재적인 위협이 되는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "화면 긁힘"
+        },
+        {
+          "option": "느린 인터넷 속도"
+        },
+        {
+          "option": "배터리 수준 부족"
+        },
+        {
+          "option": "클라우드에 저장된 공간 지도에 대한 무단 접근",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 개인정보 보호 측면에서 '추론 데이터'란 무엇인가요?",
+      "options": [
+        {
+          "option": "사용자 습관이나 선호도를 나타내는 센서 데이터에서 파생된 정보",
+          "is_answer": true
+        },
+        {
+          "option": "즉시 삭제되는 데이터"
+        },
+        {
+          "option": "기본적으로 암호화되는 데이터"
+        },
+        {
+          "option": "시스템 업데이트에만 사용되는 데이터"
+        }
+      ]
+    },
+    {
+      "question": "AR 사용자는 공개적으로 자신의 개인정보를 어떻게 보호할 수 있나요?",
+      "options": [
+        {
+          "option": "화면 밝기를 높여서"
+        },
+        {
+          "option": "AR 안경 위에 선글라스를 착용하여"
+        },
+        {
+          "option": "필요하지 않은 경우 녹음 기능을 비활성화하여",
+          "is_answer": true
+        },
+        {
+          "option": "기기의 Wi-Fi를 끄면"
+        }
+      ]
+    },
+    {
+      "question": "AR을 위한 '개인정보 보호 설계' 접근 방식이란 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자에게 긴 법적 문서에 서명하도록 요청"
+        },
+        {
+          "option": "장치의 배터리 수명 제한"
+        },
+        {
+          "option": "제품 출시 후 개인정보 보호 기능 추가"
+        },
+        {
+          "option": "개발 단계에서 개인 정보 보호 기능을 장치에 통합",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR의 얼굴 인식이 중요한 개인 정보 보호 문제인 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "개인이 알지 못하거나 동의하지 않고도 개인을 식별할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "AR 안경이 부피가 커 보이게 만드는데요."
+        },
+        {
+          "option": "인터넷 데이터를 너무 많이 소모합니다"
+        },
+        {
+          "option": "모든 AR 앱과 호환되지는 않습니다."
+        }
+      ]
+    },
+    {
+      "question": "AR에서 '데이터 지속성'의 위험은 무엇입니까?",
+      "options": [
+        {
+          "option": "시간이 지남에 따라 AR 디스플레이가 흐려짐"
+        },
+        {
+          "option": "기기의 인터넷 연결이 끊어졌습니다."
+        },
+        {
+          "option": "기기 배터리가 너무 빨리 소모됨"
+        },
+        {
+          "option": "세션이 종료된 후에도 오랫동안 서버에 남아 있는 민감한 공간 데이터",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR의 개인 데이터 보호와 관련하여 자주 인용되는 규정은 무엇입니까?",
+      "options": [
+        {
+          "option": "GDPR(일반 데이터 보호 규정)",
+          "is_answer": true
+        },
+        {
+          "option": "공공 카메라법"
+        },
+        {
+          "option": "공간 매핑 프로토콜"
+        },
+        {
+          "option": "AR 하드웨어법"
+        }
+      ]
+    },
+    {
+      "question": "'엣지 컴퓨팅'은 AR 개인정보 보호에 어떻게 도움이 되나요?",
+      "options": [
+        {
+          "option": "장치가 더 오랜 기간 동안 녹음할 수 있도록 해줍니다."
+        },
+        {
+          "option": "인터넷 속도를 높여주네요"
+        },
+        {
+          "option": "AR 안경의 제조 비용이 저렴해집니다."
+        },
+        {
+          "option": "데이터를 장치에서 처리할 수 있으므로 데이터를 클라우드로 보낼 필요성이 줄어듭니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 앱의 맥락에서 '개인정보 보호정책'이란 무엇인가요?",
+      "options": [
+        {
+          "option": "AR 배터리 충전 방법 안내"
+        },
+        {
+          "option": "AR 기능 사용법에 대한 매뉴얼"
+        },
+        {
+          "option": "앱이 사용자 데이터를 수집, 사용, 보호하는 방법을 설명하는 문서",
+          "is_answer": true
+        },
+        {
+          "option": "호환되는 모든 AR 장치 목록"
+        }
+      ]
+    },
+    {
+      "question": "AR 데이터의 '익명화'의 주요 목적은 무엇인가요?",
+      "options": [
+        {
+          "option": "기기 과열을 방지하려면"
+        },
+        {
+          "option": "데이터의 파일 크기를 늘리려면"
+        },
+        {
+          "option": "수집된 데이터에서 개인 식별 정보를 제거하려면",
+          "is_answer": true
+        },
+        {
+          "option": "데이터를 더욱 매력적으로 보이게 하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AR 안경이 해킹될 위험이 있는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "승인되지 않은 당사자가 카메라 및 마이크에 원격으로 접근하는 행위",
+          "is_answer": true
+        },
+        {
+          "option": "장치의 Bluetooth 연결이 끊어졌습니다."
+        },
+        {
+          "option": "기기가 너무 무거워져 착용할 수 없음"
+        },
+        {
+          "option": "기기 화면이 검게 변함"
+        }
+      ]
+    },
+    {
+      "question": "실시간 렌더링에서 기존 사진 측량에 비해 3D Gaussian Splatting의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "자동 텍스처 UV 언래핑"
+        },
+        {
+          "option": "CAD 소프트웨어와의 호환성 향상"
+        },
+        {
+          "option": "충실도가 높은 실시간 렌더링 성능",
+          "is_answer": true
+        },
+        {
+          "option": "원시 데이터의 메모리 사용량 감소"
+        }
+      ]
+    },
+    {
+      "question": "사진측량에서 SfM(Structure from Motion)은 주로 무엇을 계산합니까?",
+      "options": [
+        {
+          "option": "실시간 조명 강도"
+        },
+        {
+          "option": "카메라 위치 및 희박한 포인트 클라우드",
+          "is_answer": true
+        },
+        {
+          "option": "가우스 공분산 행렬"
+        },
+        {
+          "option": "최종 메쉬 텍스처 해상도"
+        }
+      ]
+    },
+    {
+      "question": "3D Gaussian Splatting의 단일 가우스는 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "장면의 광원"
+        },
+        {
+          "option": "위치, 회전, 배율 및 불투명도가 포함된 3D 타원체",
+          "is_answer": true
+        },
+        {
+          "option": "다각형 메쉬의 정점"
+        },
+        {
+          "option": "2D 이미지의 단일 픽셀"
+        }
+      ]
+    },
+    {
+      "question": "AR 엔진용 사진 측량 메시를 내보내는 데 일반적으로 사용되는 파일 형식은 무엇입니까?",
+      "options": [
+        {
+          "option": "TXT 또는 CSV"
+        },
+        {
+          "option": "MP3 또는 WAV"
+        },
+        {
+          "option": "DOCX 또는 PDF"
+        },
+        {
+          "option": "OBJ 또는 FBX",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "3D Gaussian Splatting에서 'Opacity'의 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "가우시안을 통과하는 빛의 양을 결정합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "렌더링 속도를 제어합니다."
+        },
+        {
+          "option": "가우시안의 색상을 정의합니다."
+        },
+        {
+          "option": "카메라 초점 거리를 설정합니다."
+        }
+      ]
+    },
+    {
+      "question": "사진 측량에서 '이미지 오버랩'이 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "소프트웨어가 일치하는 특징점을 찾을 수 있도록 하려면",
+          "is_answer": true
+        },
+        {
+          "option": "파일 크기를 늘리려면"
+        },
+        {
+          "option": "이미지를 예술적으로 보이게 하려면"
+        },
+        {
+          "option": "카메라 배터리 사용량을 줄이려면"
+        }
+      ]
+    },
+    {
+      "question": "3D Gaussian Splatter에 필요한 기본 입력 데이터는 무엇입니까?",
+      "options": [
+        {
+          "option": "손으로 그린 스케치"
+        },
+        {
+          "option": "카메라 포즈로 보정된 이미지 세트",
+          "is_answer": true
+        },
+        {
+          "option": "단일 2D 사진"
+        },
+        {
+          "option": "사전 구축된 3D CAD 모델"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 사진 측량에서 흔히 나타나는 인공물은 무엇입니까?",
+      "options": [
+        {
+          "option": "폐색으로 인해 메시에 구멍이 생겼습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "즉각적인 실시간 업데이트"
+        },
+        {
+          "option": "완벽하게 매끄러운 표면"
+        },
+        {
+          "option": "무한한 해상도"
+        }
+      ]
+    },
+    {
+      "question": "사진 측량에서 '번들 조정'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "최종 3D 모델을 압축하려면"
+        },
+        {
+          "option": "카메라 매개변수 및 3D 포인트 위치를 구체화하려면",
+          "is_answer": true
+        },
+        {
+          "option": "이미지를 비디오로 변환하려면"
+        },
+        {
+          "option": "장면에 조명 효과를 추가하려면"
+        }
+      ]
+    },
+    {
+      "question": "Gaussian Splatting은 반사와 같은 뷰 종속 효과를 어떻게 처리합니까?",
+      "options": [
+        {
+          "option": "반사를 완전히 무시함으로써"
+        },
+        {
+          "option": "구형 고조파를 사용하여 색상 변화 저장",
+          "is_answer": true
+        },
+        {
+          "option": "그 장면을 영상으로 렌더링하여"
+        },
+        {
+          "option": "정적 텍스처 맵을 사용하여"
+        }
+      ]
+    },
+    {
+      "question": "사진측량에서 '밀집점구름'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "장면의 기하학적 구조를 나타내는 점 모음",
+          "is_answer": true
+        },
+        {
+          "option": "가벼운 3D 메시"
+        },
+        {
+          "option": "저해상도 이미지"
+        },
+        {
+          "option": "카메라 렌즈의 일종"
+        }
+      ]
+    },
+    {
+      "question": "Gaussian Splatting 모델을 훈련하는 데 일반적으로 어떤 하드웨어가 필요합니까?",
+      "options": [
+        {
+          "option": "기본 스마트폰 프로세서"
+        },
+        {
+          "option": "표준 사무용 프린터"
+        },
+        {
+          "option": "고속 인터넷 라우터"
+        },
+        {
+          "option": "CUDA를 지원하는 강력한 GPU",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "메시와 가우스 스플랫의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "메시는 2D입니다. 스플랫은 1D입니다."
+        },
+        {
+          "option": "차이가 없습니다"
+        },
+        {
+          "option": "메쉬는 다각형을 사용합니다. 스플랫은 포인트 기반 가우스를 사용합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "메시는 항상 실시간입니다. 스플랫은 그렇지 않습니다"
+        }
+      ]
+    },
+    {
+      "question": "사진 측량에 '카메라 보정'은 무엇을 포함합니까?",
+      "options": [
+        {
+          "option": "카메라 렌즈 청소"
+        },
+        {
+          "option": "초점 거리, 주요점, 렌즈 왜곡 결정",
+          "is_answer": true
+        },
+        {
+          "option": "카메라의 ISO 설정"
+        },
+        {
+          "option": "올바른 카메라 브랜드 선택"
+        }
+      ]
+    },
+    {
+      "question": "Gaussian Splatting이 '뷰 의존적'으로 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "특정 모니터에서만 작동하기 때문에"
+        },
+        {
+          "option": "보는 각도에 따라 다양한 색상을 연출할 수 있기 때문에",
+          "is_answer": true
+        },
+        {
+          "option": "VR 헤드셋이 필요하기 때문에"
+        },
+        {
+          "option": "뒤에서는 볼 수 없기 때문에"
+        }
+      ]
+    },
+    {
+      "question": "사진 측량에서 '텍스처 매핑'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "2D 이미지를 3D 메쉬 표면에 투영하려면",
+          "is_answer": true
+        },
+        {
+          "option": "폴리곤 수를 늘리려면"
+        },
+        {
+          "option": "원하지 않는 배경 개체를 삭제하려면"
+        },
+        {
+          "option": "물체의 무게를 계산하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Gaussian Splatting의 한계는 무엇입니까?",
+      "options": [
+        {
+          "option": "느린 렌더링 속도"
+        },
+        {
+          "option": "수동 정점 페인팅 필요"
+        },
+        {
+          "option": "대규모 장면에 대한 높은 VRAM 사용량",
+          "is_answer": true
+        },
+        {
+          "option": "사실적인 질감을 렌더링할 수 없음"
+        }
+      ]
+    },
+    {
+      "question": "3D 스캐닝의 맥락에서 '포인트 클라우드'란 무엇입니까?",
+      "options": [
+        {
+          "option": "기상현상의 일종"
+        },
+        {
+          "option": "2D 벡터 라인 모음"
+        },
+        {
+          "option": "클라우드 기반 스토리지 서비스"
+        },
+        {
+          "option": "객체를 나타내는 공간의 데이터 포인트 세트",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "사진 측량 자산 시각화에 AR을 사용하면 얻을 수 있는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "3D 모델의 파일 크기를 더 작게 만듭니다."
+        },
+        {
+          "option": "메시 오류를 자동으로 수정합니다."
+        },
+        {
+          "option": "사용자가 실제 환경에서 3D 개체를 볼 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "인터넷 연결 필요성 감소"
+        }
+      ]
+    },
+    {
+      "question": "3D 가우스에서 '공분산'은 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "카메라와의 거리"
+        },
+        {
+          "option": "가우시안의 모양과 방향",
+          "is_answer": true
+        },
+        {
+          "option": "가우시안의 밝기"
+        },
+        {
+          "option": "물체의 투명도"
+        }
+      ]
+    },
+    {
+      "question": "기능성 AR 스마트 콘택트렌즈 프로토타입 개발로 큰 주목을 받은 회사는 어디인가요?",
+      "options": [
+        {
+          "option": "모조 비전",
+          "is_answer": true
+        },
+        {
+          "option": "메타 현실 연구소"
+        },
+        {
+          "option": "뉴럴링크"
+        },
+        {
+          "option": "마법의 도약"
+        }
+      ]
+    },
+    {
+      "question": "신경 인터페이스를 공간 컴퓨팅과 통합하는 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "뇌에서 장치로의 직접적인 제어",
+          "is_answer": true
+        },
+        {
+          "option": "렌즈 투명도 향상"
+        },
+        {
+          "option": "배터리 수명 개선"
+        },
+        {
+          "option": "제조 비용 절감"
+        }
+      ]
+    },
+    {
+      "question": "AR 콘택트렌즈에 전원을 공급하는 데 있어 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 눈의 편안함"
+        },
+        {
+          "option": "렌즈 소재 유연성"
+        },
+        {
+          "option": "무선 데이터 전송"
+        },
+        {
+          "option": "소형화된 에너지 저장장치",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "공간 컴퓨팅은 어떤 환경에 디지털 정보를 오버레이하는 것을 목표로 합니까?",
+      "options": [
+        {
+          "option": "클라우드 서버"
+        },
+        {
+          "option": "스마트폰 화면"
+        },
+        {
+          "option": "가상 현실 헤드셋"
+        },
+        {
+          "option": "물리적 세계",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 렌즈가 눈의 움직임을 정확하게 추적하려면 어떤 기술이 필수적인가요?",
+      "options": [
+        {
+          "option": "시선 추적 센서",
+          "is_answer": true
+        },
+        {
+          "option": "생체 지문 채취"
+        },
+        {
+          "option": "GPS 내비게이션"
+        },
+        {
+          "option": "얼굴 인식"
+        }
+      ]
+    },
+    {
+      "question": "스마트 렌즈의 맥락에서 '퍼베이시브 컴퓨팅'은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "게임 전용 컴퓨팅"
+        },
+        {
+          "option": "일상생활에 통합된 컴퓨팅",
+          "is_answer": true
+        },
+        {
+          "option": "무거운 하드웨어가 필요한 컴퓨팅"
+        },
+        {
+          "option": "연구실로 제한된 컴퓨팅"
+        }
+      ]
+    },
+    {
+      "question": "스마트 콘택트 렌즈의 이미지를 표시하는 데 일반적으로 사용되는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "마이크로 LED 디스플레이",
+          "is_answer": true
+        },
+        {
+          "option": "OLED 스크린"
+        },
+        {
+          "option": "전자잉크 디스플레이"
+        },
+        {
+          "option": "LCD 패널"
+        }
+      ]
+    },
+    {
+      "question": "AR 안경에 비해 AR 콘택트렌즈의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 높은 처리 능력"
+        },
+        {
+          "option": "생산 비용 절감"
+        },
+        {
+          "option": "폼 팩터 및 비가시성",
+          "is_answer": true
+        },
+        {
+          "option": "더 쉬워진 소프트웨어 업데이트"
+        }
+      ]
+    },
+    {
+      "question": "스마트 콘택트렌즈는 일반적으로 외부 장치와 어떻게 통신합니까?",
+      "options": [
+        {
+          "option": "무선 연결(블루투스/Wi-Fi)",
+          "is_answer": true
+        },
+        {
+          "option": "유선 연결"
+        },
+        {
+          "option": "초음파"
+        },
+        {
+          "option": "적외선 펄스"
+        }
+      ]
+    },
+    {
+      "question": "전자 콘택트렌즈에 대한 중요한 안전 요구 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "고해상도 그래픽"
+        },
+        {
+          "option": "방수 케이스"
+        },
+        {
+          "option": "생체 적합성 및 열 방출",
+          "is_answer": true
+        },
+        {
+          "option": "빠른 인터넷 속도"
+        }
+      ]
+    },
+    {
+      "question": "신경 인터페이스 제어와 가장 관련이 있는 연구 분야는 무엇입니까?",
+      "options": [
+        {
+          "option": "뇌-컴퓨터 인터페이스(BCI)",
+          "is_answer": true
+        },
+        {
+          "option": "기계공학"
+        },
+        {
+          "option": "토목공학"
+        },
+        {
+          "option": "농업과학"
+        }
+      ]
+    },
+    {
+      "question": "공간 컴퓨팅에서 '지연'의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리 충전 속도"
+        },
+        {
+          "option": "렌즈의 무게"
+        },
+        {
+          "option": "디스플레이의 밝기"
+        },
+        {
+          "option": "행동과 디지털 반응 사이의 지연",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "콘택트렌즈의 유연한 전자 장치에 대해 자주 연구되는 재료는 무엇입니까?",
+      "options": [
+        {
+          "option": "콘크리트"
+        },
+        {
+          "option": "석면"
+        },
+        {
+          "option": "그래핀",
+          "is_answer": true
+        },
+        {
+          "option": "납"
+        }
+      ]
+    },
+    {
+      "question": "'원활한' 컴퓨팅의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "장치 수 증가"
+        },
+        {
+          "option": "하드웨어를 눈에 띄게 만들기"
+        },
+        {
+          "option": "사용자와 기술 간의 마찰 제거",
+          "is_answer": true
+        },
+        {
+          "option": "사용자 액세스 제한"
+        }
+      ]
+    },
+    {
+      "question": "스마트 콘택트렌즈의 안전성을 감독하는 규제 기관은 어디일까요?",
+      "options": [
+        {
+          "option": "유엔"
+        },
+        {
+          "option": "NASA"
+        },
+        {
+          "option": "FDA(식품의약국)",
+          "is_answer": true
+        },
+        {
+          "option": "FCC(연방통신위원회)"
+        }
+      ]
+    },
+    {
+      "question": "스마트 콘택트렌즈의 잠재적인 의료 응용 분야는 무엇입니까?",
+      "options": [
+        {
+          "option": "피부를 통해 혈압 측정"
+        },
+        {
+          "option": "충치 치료"
+        },
+        {
+          "option": "혈당 수치 모니터링",
+          "is_answer": true
+        },
+        {
+          "option": "골절 감지"
+        }
+      ]
+    },
+    {
+      "question": "AR에서 '오버레이'의 기능은 무엇인가요?",
+      "options": [
+        {
+          "option": "사용자의 시야를 차단"
+        },
+        {
+          "option": "현실 세계에 디지털 데이터를 중첩",
+          "is_answer": true
+        },
+        {
+          "option": "실제 파일 저장"
+        },
+        {
+          "option": "오디오 녹음"
+        }
+      ]
+    },
+    {
+      "question": "스마트 렌즈의 장기간 착용에 가장 적합한 전원은 무엇입니까?",
+      "options": [
+        {
+          "option": "교체 가능한 AA 배터리"
+        },
+        {
+          "option": "태양광 패널"
+        },
+        {
+          "option": "무선 유도 충전",
+          "is_answer": true
+        },
+        {
+          "option": "수동 핸드 크랭킹"
+        }
+      ]
+    },
+    {
+      "question": "공간 컴퓨팅에서 '소형화'의 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리 수명 감소"
+        },
+        {
+          "option": "복잡한 회로를 작은 공간에 맞추는 것",
+          "is_answer": true
+        },
+        {
+          "option": "장치를 더 비싸게 만드는 것"
+        },
+        {
+          "option": "기기 무게 증가"
+        }
+      ]
+    },
+    {
+      "question": "AR 기기에서 '공간 인식'은 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "인터넷 속도 추적"
+        },
+        {
+          "option": "사용자의 기분을 아는 것"
+        },
+        {
+          "option": "물리적 환경 이해",
+          "is_answer": true
+        },
+        {
+          "option": "클라우드 스토리지 관리"
+        }
+      ]
+    },
+    {
+      "question": "증강현실(AR)의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "실제 세계를 가상 세계로 대체하려면"
+        },
+        {
+          "option": "디지털 정보를 현실 세계에 오버레이",
+          "is_answer": true
+        },
+        {
+          "option": "원격 수술에 대한 햅틱 피드백 제공"
+        },
+        {
+          "option": "완전히 몰입되는 3D 환경을 만들려면"
+        }
+      ]
+    },
+    {
+      "question": "사용자의 위치를 추적하기 위해 AR에서 일반적으로 사용되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "SLAM(동시 현지화 및 매핑)",
+          "is_answer": true
+        },
+        {
+          "option": "블록체인"
+        },
+        {
+          "option": "양자 컴퓨팅"
+        },
+        {
+          "option": "클라우드 스토리지"
+        }
+      ]
+    },
+    {
+      "question": "AR과 가상현실(VR)의 차이점은 무엇인가요?",
+      "options": [
+        {
+          "option": "AR은 게임용, VR은 업무용"
+        },
+        {
+          "option": "AR에는 헤드셋이 필요하지만 VR에는 헤드셋이 필요하지 않습니다."
+        },
+        {
+          "option": "AR은 현실 세계에 추가되고 VR은 현실 세계를 대체합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "그들 사이에는 차이가 없습니다"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 AR 경험에 사용되는 일반적인 하드웨어 장치는 무엇입니까?",
+      "options": [
+        {
+          "option": "아날로그 시계"
+        },
+        {
+          "option": "스마트폰",
+          "is_answer": true
+        },
+        {
+          "option": "기계식 키보드"
+        },
+        {
+          "option": "표준 프로젝터"
+        }
+      ]
+    }
+  ]
+}

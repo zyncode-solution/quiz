@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "CAN 버스에서 버스 액세스 충돌을 해결하기 위해 어떤 메커니즘이 사용됩니까?",
+      "options": [
+        {
+          "option": "식별자별 중재",
+          "is_answer": true
+        },
+        {
+          "option": "시분할 다중 접속"
+        },
+        {
+          "option": "마스터-슬레이브 폴링"
+        },
+        {
+          "option": "토큰 전달"
+        }
+      ]
+    },
+    {
+      "question": "CAN 버스 신호 전송의 주요 물리적 특성은 무엇입니까?",
+      "options": [
+        {
+          "option": "광섬유 펄스"
+        },
+        {
+          "option": "차동 전압(CAN_H 및 CAN_L)",
+          "is_answer": true
+        },
+        {
+          "option": "전류 루프 변조"
+        },
+        {
+          "option": "단일 종단 전압"
+        }
+      ]
+    },
+    {
+      "question": "저가형 마스터-슬레이브 센서 하위 버스로 특별히 설계된 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "린",
+          "is_answer": true
+        },
+        {
+          "option": "캔 FD"
+        },
+        {
+          "option": "플렉스레이"
+        },
+        {
+          "option": "대부분"
+        }
+      ]
+    },
+    {
+      "question": "내결함성, 고속 x-by-wire 애플리케이션용으로 알려진 버스 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "할 수 있다"
+        },
+        {
+          "option": "보냄"
+        },
+        {
+          "option": "린"
+        },
+        {
+          "option": "플렉스레이",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CAN 버스에서 두 노드가 동시에 전송하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "ID가 낮은 노드가 중재에서 승리합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "ID가 높은 노드가 승리합니다."
+        },
+        {
+          "option": "버스가 재설정 상태로 들어갑니다."
+        },
+        {
+          "option": "두 메시지가 모두 손상되었습니다."
+        }
+      ]
+    },
+    {
+      "question": "CAN 버스에서 차동 신호를 사용하는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "높은 잡음 내성",
+          "is_answer": true
+        },
+        {
+          "option": "더 높은 데이터 속도"
+        },
+        {
+          "option": "낮은 전력 소비"
+        },
+        {
+          "option": "더 간단한 배선"
+        }
+      ]
+    },
+    {
+      "question": "LIN 버스 네트워크에는 일반적으로 몇 개의 마스터 노드가 있습니까?",
+      "options": [
+        {
+          "option": "없음"
+        },
+        {
+          "option": "다중"
+        },
+        {
+          "option": "2개"
+        },
+        {
+          "option": "하나",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FlexRay는 결정론적 통신을 보장하기 위해 어떤 방법을 사용합니까?",
+      "options": [
+        {
+          "option": "폴링"
+        },
+        {
+          "option": "토큰링"
+        },
+        {
+          "option": "시분할 다중 접속(TDMA)",
+          "is_answer": true
+        },
+        {
+          "option": "반송파 감지 다중 접속(CSMA)"
+        }
+      ]
+    },
+    {
+      "question": "LIN 프로토콜의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "고속 파워트레인 제어"
+        },
+        {
+          "option": "멀티미디어 데이터 스트리밍"
+        },
+        {
+          "option": "안전이 중요한 제동 시스템"
+        },
+        {
+          "option": "간단한 센서/액추에이터를 위한 저비용 통신",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 FlexRay의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "비결정적 타이밍"
+        },
+        {
+          "option": "이중 채널 이중화",
+          "is_answer": true
+        },
+        {
+          "option": "낮은 대역폭"
+        },
+        {
+          "option": "단일 와이어 작동"
+        }
+      ]
+    },
+    {
+      "question": "CAN 버스에서 지배적인 상태는 무엇으로 표현됩니까?",
+      "options": [
+        {
+          "option": "논리 0",
+          "is_answer": true
+        },
+        {
+          "option": "부동 상태"
+        },
+        {
+          "option": "높은 임피던스"
+        },
+        {
+          "option": "논리 1"
+        }
+      ]
+    },
+    {
+      "question": "표준 LIN 버스의 최대 데이터 속도는 얼마입니까?",
+      "options": [
+        {
+          "option": "20kbps",
+          "is_answer": true
+        },
+        {
+          "option": "1Mbps"
+        },
+        {
+          "option": "500kbps"
+        },
+        {
+          "option": "10Mbps"
+        }
+      ]
+    },
+    {
+      "question": "steer-by-wire와 같은 X-by-Wire 시스템에 자주 사용되는 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "UART"
+        },
+        {
+          "option": "할 수 있다"
+        },
+        {
+          "option": "플렉스레이",
+          "is_answer": true
+        },
+        {
+          "option": "린"
+        }
+      ]
+    },
+    {
+      "question": "CAN 버스의 'CAN'은 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "컨트롤러 영역 네트워크",
+          "is_answer": true
+        },
+        {
+          "option": "중앙자동차망"
+        },
+        {
+          "option": "자동차 구역 네트워크"
+        },
+        {
+          "option": "통신접근망"
+        }
+      ]
+    },
+    {
+      "question": "LIN에는 일반적으로 어떤 물리 계층이 사용됩니까?",
+      "options": [
+        {
+          "option": "차동쌍"
+        },
+        {
+          "option": "광학"
+        },
+        {
+          "option": "단일 와이어",
+          "is_answer": true
+        },
+        {
+          "option": "무선"
+        }
+      ]
+    },
+    {
+      "question": "CAN 프레임에서 '중재 필드'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "보낸 사람을 식별하려면"
+        },
+        {
+          "option": "메시지 우선순위를 결정하려면",
+          "is_answer": true
+        },
+        {
+          "option": "오류를 확인하려면"
+        },
+        {
+          "option": "데이터 길이를 정의하려면"
+        }
+      ]
+    },
+    {
+      "question": "FlexRay는 어떤 네트워크 토폴로지를 지원합니까?",
+      "options": [
+        {
+          "option": "버스, 스타 및 하이브리드",
+          "is_answer": true
+        },
+        {
+          "option": "지점 간 전용"
+        },
+        {
+          "option": "반지만"
+        },
+        {
+          "option": "메쉬만"
+        }
+      ]
+    },
+    {
+      "question": "CAN 버스에서 열성 상태란 무엇입니까?",
+      "options": [
+        {
+          "option": "단락"
+        },
+        {
+          "option": "지상"
+        },
+        {
+          "option": "논리 1",
+          "is_answer": true
+        },
+        {
+          "option": "논리 0"
+        }
+      ]
+    },
+    {
+      "question": "안전이 중요한 고속 자동차 제어에 가장 적합한 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "플렉스레이",
+          "is_answer": true
+        },
+        {
+          "option": "린"
+        },
+        {
+          "option": "SPI"
+        },
+        {
+          "option": "I2C"
+        }
+      ]
+    },
+    {
+      "question": "LIN 네트워크에서 마스터 노드의 주요 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터 처리"
+        },
+        {
+          "option": "전원공급장치"
+        },
+        {
+          "option": "오류 수정"
+        },
+        {
+          "option": "스케줄링 및 타이밍 제어",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "자동차 네트워킹에서 BroadR-Reach(100BASE-T1) 기술의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 높은 전력 소비"
+        },
+        {
+          "option": "케이블 무게 및 비용 감소",
+          "is_answer": true
+        },
+        {
+          "option": "표준 Cat5e 케이블과의 호환성"
+        },
+        {
+          "option": "전자기 간섭 증가"
+        }
+      ]
+    },
+    {
+      "question": "자동차 이더넷용 TSN(Time Sensitive Networking)을 정의하는 IEEE 표준은 무엇입니까?",
+      "options": [
+        {
+          "option": "IEEE 802.3"
+        },
+        {
+          "option": "IEEE 802.1",
+          "is_answer": true
+        },
+        {
+          "option": "IEEE 802.11"
+        },
+        {
+          "option": "IEEE 802.15"
+        }
+      ]
+    },
+    {
+      "question": "1000BASE-T1 자동차 이더넷의 전송 속도는 얼마나 됩니까?",
+      "options": [
+        {
+          "option": "1Gbps",
+          "is_answer": true
+        },
+        {
+          "option": "10Gbps"
+        },
+        {
+          "option": "100Mbps"
+        },
+        {
+          "option": "10Mbps"
+        }
+      ]
+    },
+    {
+      "question": "100BASE-T1 이더넷에는 어떤 물리적 매체가 사용됩니까?",
+      "options": [
+        {
+          "option": "4쌍 차폐 케이블"
+        },
+        {
+          "option": "단일 비차폐 연선",
+          "is_answer": true
+        },
+        {
+          "option": "동축 케이블"
+        },
+        {
+          "option": "광섬유 케이블"
+        }
+      ]
+    },
+    {
+      "question": "차량 네트워크에서 TSN의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "ECU 수 감소"
+        },
+        {
+          "option": "물리적 케이블 길이 늘리기"
+        },
+        {
+          "option": "데이터 암호화 감소"
+        },
+        {
+          "option": "결정론적 데이터 전달",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "차량의 고속 카메라 데이터 배포에 일반적으로 사용되는 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "린 버스"
+        },
+        {
+          "option": "플렉스레이"
+        },
+        {
+          "option": "자동차 이더넷",
+          "is_answer": true
+        },
+        {
+          "option": "CAN 버스"
+        }
+      ]
+    },
+    {
+      "question": "100BASE-T1의 'T1' 접미사는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "단일 연선",
+          "is_answer": true
+        },
+        {
+          "option": "1기가비트 속도"
+        },
+        {
+          "option": "1세대"
+        },
+        {
+          "option": "단방향 커뮤니케이션"
+        }
+      ]
+    },
+    {
+      "question": "TSN의 어떤 메커니즘이 노드 간 시간 동기화를 보장합니까?",
+      "options": [
+        {
+          "option": "IEEE 802.3bw"
+        },
+        {
+          "option": "IEEE 802.3bp"
+        },
+        {
+          "option": "IEEE 802.1AS",
+          "is_answer": true
+        },
+        {
+          "option": "IEEE 802.1Q"
+        }
+      ]
+    },
+    {
+      "question": "ADAS 시스템에서 CAN보다 자동차 이더넷이 선호되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "더 나은 소음 내성"
+        },
+        {
+          "option": "더 간단한 물리 계층"
+        },
+        {
+          "option": "더 높은 대역폭 용량",
+          "is_answer": true
+        },
+        {
+          "option": "노드당 비용 절감"
+        }
+      ]
+    },
+    {
+      "question": "자동차 이더넷 네트워크에서 게이트웨이의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "센서에 전원 공급"
+        },
+        {
+          "option": "비디오 데이터 압축"
+        },
+        {
+          "option": "진단 로그 저장"
+        },
+        {
+          "option": "서로 다른 네트워크 간 데이터 라우팅",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "중요한 데이터의 우선순위를 정하기 위해 트래픽 조절을 허용하는 TSN의 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "IEEE 802.1CB"
+        },
+        {
+          "option": "IEEE 802.1Qbv",
+          "is_answer": true
+        },
+        {
+          "option": "IEEE 802.1AS"
+        },
+        {
+          "option": "IEEE 802.3bw"
+        }
+      ]
+    },
+    {
+      "question": "100BASE-T1이 일반적으로 지원하는 최대 케이블 길이는 얼마입니까?",
+      "options": [
+        {
+          "option": "5미터"
+        },
+        {
+          "option": "15미터",
+          "is_answer": true
+        },
+        {
+          "option": "100미터"
+        },
+        {
+          "option": "50미터"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 자율주행차에 멀티 기가비트 이더넷을 사용할 때 얻을 수 있는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "승객 수 감소"
+        },
+        {
+          "option": "소프트웨어의 필요성 제거"
+        },
+        {
+          "option": "차량 중량 감소"
+        },
+        {
+          "option": "고해상도 센서 데이터 처리",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "자동차 이더넷에서 '전이중' 통신은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "두 노드 사이에서만 통신"
+        },
+        {
+          "option": "무선 데이터 전송"
+        },
+        {
+          "option": "동시 데이터 전송 및 수신",
+          "is_answer": true
+        },
+        {
+          "option": "단방향으로만 데이터 전송"
+        }
+      ]
+    },
+    {
+      "question": "1000BASE-T1과 관련된 표준은 무엇입니까?",
+      "options": [
+        {
+          "option": "IEEE 802.3채널"
+        },
+        {
+          "option": "IEEE 802.3bz"
+        },
+        {
+          "option": "IEEE 802.3bw"
+        },
+        {
+          "option": "IEEE 802.3bp",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "차량 내 고속 데이터 배포의 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "전자기 호환성(EMC)",
+          "is_answer": true
+        },
+        {
+          "option": "낮은 처리 능력"
+        },
+        {
+          "option": "과도한 물리적 공간"
+        },
+        {
+          "option": "전기 부족"
+        }
+      ]
+    },
+    {
+      "question": "이더넷은 OSI 모델의 어느 계층에서 주로 작동합니까?",
+      "options": [
+        {
+          "option": "전송 계층"
+        },
+        {
+          "option": "애플리케이션 계층"
+        },
+        {
+          "option": "물리층"
+        },
+        {
+          "option": "데이터링크 계층",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "자동차 이더넷 네트워크에서 스위치의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "네트워크용 전력 생성"
+        },
+        {
+          "option": "아날로그 신호를 디지털로 변환"
+        },
+        {
+          "option": "모든 네트워크 트래픽 암호화"
+        },
+        {
+          "option": "데이터 패킷을 특정 대상으로 전달",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 자동차 이더넷의 일반적인 애플리케이션은 무엇입니까?",
+      "options": [
+        {
+          "option": "타이어 공기압 모니터링"
+        },
+        {
+          "option": "엔진 냉각 제어"
+        },
+        {
+          "option": "인포테인먼트 시스템",
+          "is_answer": true
+        },
+        {
+          "option": "창문 리프트 제어"
+        }
+      ]
+    },
+    {
+      "question": "자동차 이더넷에 차폐 케이블을 사용하면 어떤 이점이 있습니까?",
+      "options": [
+        {
+          "option": "전자기 간섭 감소",
+          "is_answer": true
+        },
+        {
+          "option": "데이터 속도 증가"
+        },
+        {
+          "option": "케이블 무게 감소"
+        },
+        {
+          "option": "단순화된 설치"
+        }
+      ]
+    },
+    {
+      "question": "크랭크샤프트의 위치를 감지하기 위해 홀 효과를 사용하는 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "전위차계 센서"
+        },
+        {
+          "option": "서미스터 센서"
+        },
+        {
+          "option": "홀 효과 센서",
+          "is_answer": true
+        },
+        {
+          "option": "압전 센서"
+        }
+      ]
+    },
+    {
+      "question": "압전 노크 센서의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "연료 압력 계산"
+        },
+        {
+          "option": "배기가스 산소 모니터링"
+        },
+        {
+          "option": "흡입 공기 온도 측정"
+        },
+        {
+          "option": "엔진 진동/폭발 감지",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "MAF(대량 공기 흐름) 센서는 공기 흡입량을 어떻게 측정합니까?",
+      "options": [
+        {
+          "option": "가열된 선재의 냉각 효과를 측정하여",
+          "is_answer": true
+        },
+        {
+          "option": "절대압을 측정하여"
+        },
+        {
+          "option": "스로틀 각도를 측정하여"
+        },
+        {
+          "option": "배기 배압을 측정하여"
+        }
+      ]
+    },
+    {
+      "question": "매니폴드 절대 압력(MAP) 센서는 무엇을 측정합니까?",
+      "options": [
+        {
+          "option": "크랭크축 회전 속도"
+        },
+        {
+          "option": "흡기 매니폴드 진공/압력",
+          "is_answer": true
+        },
+        {
+          "option": "배기가스 온도"
+        },
+        {
+          "option": "연료 분사기 펄스 폭"
+        }
+      ]
+    },
+    {
+      "question": "지르코니아 람다 센서가 '가열'되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "연료유량을 증가시키기 위해"
+        },
+        {
+          "option": "센서가 녹는 것을 방지하기 위해"
+        },
+        {
+          "option": "작동 온도에 더 빨리 도달하려면",
+          "is_answer": true
+        },
+        {
+          "option": "배기가스를 냉각시키기 위해"
+        }
+      ]
+    },
+    {
+      "question": "지르코니아 산소 센서는 어떤 물리적 특성을 감지합니까?",
+      "options": [
+        {
+          "option": "배기 유속"
+        },
+        {
+          "option": "산소 농도 차이",
+          "is_answer": true
+        },
+        {
+          "option": "질소산화물 수준"
+        },
+        {
+          "option": "일산화탄소 밀도"
+        }
+      ]
+    },
+    {
+      "question": "신호를 트리거하기 위해 홀 효과 센서와 함께 일반적으로 사용되는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "톱니가 있는 회전 리럭터 휠",
+          "is_answer": true
+        },
+        {
+          "option": "영구 자석 코일"
+        },
+        {
+          "option": "가변 저항기"
+        },
+        {
+          "option": "압전 결정"
+        }
+      ]
+    },
+    {
+      "question": "표준 홀 효과 센서의 출력 신호 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "일정한 DC 전압"
+        },
+        {
+          "option": "가변저항"
+        },
+        {
+          "option": "아날로그 사인파"
+        },
+        {
+          "option": "디지털 구형파",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "노크 센서는 일반적으로 엔진의 어디에 장착됩니까?",
+      "options": [
+        {
+          "option": "연료 레일"
+        },
+        {
+          "option": "배기 매니폴드"
+        },
+        {
+          "option": "엔진 블록",
+          "is_answer": true
+        },
+        {
+          "option": "공기 흡입 덕트"
+        }
+      ]
+    },
+    {
+      "question": "MAF 센서에 오류가 발생하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "열악한 연비와 거친 공회전",
+          "is_answer": true
+        },
+        {
+          "option": "냉각팬이 작동을 멈춥니다"
+        },
+        {
+          "option": "헤드라이트가 깜박이게 됩니다"
+        },
+        {
+          "option": "엔진이 전혀 시동되지 않습니다"
+        }
+      ]
+    },
+    {
+      "question": "점화 시기를 결정하는 데 중요한 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "크랭크축 위치 센서",
+          "is_answer": true
+        },
+        {
+          "option": "산소 센서"
+        },
+        {
+          "option": "노크 센서"
+        },
+        {
+          "option": "MAF 센서"
+        }
+      ]
+    },
+    {
+      "question": "지르코니아 산소 센서에 사용되는 주요 재료는 무엇입니까?",
+      "options": [
+        {
+          "option": "이산화지르코늄",
+          "is_answer": true
+        },
+        {
+          "option": "산화알루미늄"
+        },
+        {
+          "option": "플래티넘"
+        },
+        {
+          "option": "구리"
+        }
+      ]
+    },
+    {
+      "question": "노크 센서는 엔진 손상을 방지하기 위해 무엇을 감지합니까?",
+      "options": [
+        {
+          "option": "높은 오일 온도"
+        },
+        {
+          "option": "조기 점화/폭발",
+          "is_answer": true
+        },
+        {
+          "option": "낮은 냉각수 수준"
+        },
+        {
+          "option": "배터리 전압 강하"
+        }
+      ]
+    },
+    {
+      "question": "엔진으로 유입되는 공기의 밀도를 측정하는 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "산소 센서"
+        },
+        {
+          "option": "MAF 센서",
+          "is_answer": true
+        },
+        {
+          "option": "크랭크축 센서"
+        },
+        {
+          "option": "노크 센서"
+        }
+      ]
+    },
+    {
+      "question": "캠축 위치 센서의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "엔진 과열 감지"
+        },
+        {
+          "option": "연료 분사를 위한 실린더 위치 식별",
+          "is_answer": true
+        },
+        {
+          "option": "배기가스 흐름 측정"
+        },
+        {
+          "option": "변속기 기어 변속 제어"
+        }
+      ]
+    },
+    {
+      "question": "MAP 센서는 ECU와 어떻게 통신합니까?",
+      "options": [
+        {
+          "option": "무선 신호를 보내서"
+        },
+        {
+          "option": "접지 저항을 변경하여"
+        },
+        {
+          "option": "전압 출력을 다양하게 하여",
+          "is_answer": true
+        },
+        {
+          "option": "기계적 결합으로"
+        }
+      ]
+    },
+    {
+      "question": "결함이 있는 산소 센서가 배출에 미치는 영향은 무엇입니까?",
+      "options": [
+        {
+          "option": "엔진 출력 감소"
+        },
+        {
+          "option": "연료 효율성 향상"
+        },
+        {
+          "option": "배출에 영향 없음"
+        },
+        {
+          "option": "유해 배출 증가",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "공연비를 모니터링하는 데 사용되는 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "산소 센서",
+          "is_answer": true
+        },
+        {
+          "option": "지도 센서"
+        },
+        {
+          "option": "크랭크축 센서"
+        },
+        {
+          "option": "노크 센서"
+        }
+      ]
+    },
+    {
+      "question": "압전 센서는 기계적 응력을 무엇으로 변환합니까?",
+      "options": [
+        {
+          "option": "전기 신호",
+          "is_answer": true
+        },
+        {
+          "option": "수압"
+        },
+        {
+          "option": "열에너지"
+        },
+        {
+          "option": "자기장"
+        }
+      ]
+    },
+    {
+      "question": "MAP 센서는 보통 어디에 있나요?",
+      "options": [
+        {
+          "option": "실린더 헤드"
+        },
+        {
+          "option": "흡기 매니폴드",
+          "is_answer": true
+        },
+        {
+          "option": "배기관"
+        },
+        {
+          "option": "연료탱크"
+        }
+      ]
+    },
+    {
+      "question": "엔진 성능과 연료 분사 관리를 주로 담당하는 ECU는 무엇입니까?",
+      "options": [
+        {
+          "option": "엔진 제어 모듈(ECM)",
+          "is_answer": true
+        },
+        {
+          "option": "차체 제어 모듈(BCM)"
+        },
+        {
+          "option": "게이트웨이 모듈"
+        },
+        {
+          "option": "변속기 제어 모듈(TCM)"
+        }
+      ]
+    },
+    {
+      "question": "차체 제어 모듈(BCM)의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "엔진 점화 시기 관리"
+        },
+        {
+          "option": "조명, 잠금장치 등 편안함과 편의 기능 관리",
+          "is_answer": true
+        },
+        {
+          "option": "자율주행을 위한 센서 데이터 처리"
+        },
+        {
+          "option": "기어 변속 제어"
+        }
+      ]
+    },
+    {
+      "question": "파워트레인이나 인포테인먼트 등 기능 영역을 기반으로 ECU를 구성하는 아키텍처는 무엇입니까?",
+      "options": [
+        {
+          "option": "중앙 집중식 아키텍처"
+        },
+        {
+          "option": "분산 아키텍처"
+        },
+        {
+          "option": "도메인 기반 아키텍처",
+          "is_answer": true
+        },
+        {
+          "option": "영역 아키텍처"
+        }
+      ]
+    },
+    {
+      "question": "영역 아키텍처에서 영역 게이트웨이의 주요 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "전체 엔진 연소 사이클 관리"
+        },
+        {
+          "option": "차량의 인포테인먼트 디스플레이 제어"
+        },
+        {
+          "option": "로컬 센서 및 액추에이터의 데이터 집계",
+          "is_answer": true
+        },
+        {
+          "option": "고전압 배터리 관리 처리"
+        }
+      ]
+    },
+    {
+      "question": "중앙 집중식 컴퓨팅 아키텍처의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 나은 결함 격리"
+        },
+        {
+          "option": "배선 복잡성 및 무게 감소",
+          "is_answer": true
+        },
+        {
+          "option": "개별 ECU 수 증가"
+        },
+        {
+          "option": "개별 모듈에 대한 더욱 간단한 소프트웨어 업데이트"
+        }
+      ]
+    },
+    {
+      "question": "변속기 기어비 관리를 담당하는 모듈은 무엇입니까?",
+      "options": [
+        {
+          "option": "전자 안정성 제어 장치(ESC)"
+        },
+        {
+          "option": "차체 제어 모듈(BCM)"
+        },
+        {
+          "option": "엔진 제어 모듈(ECM)"
+        },
+        {
+          "option": "변속기 제어 모듈(TCM)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "차량 아키텍처에서 CAN 버스는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "컴퓨터화된 자동차 노드"
+        },
+        {
+          "option": "통신접근망"
+        },
+        {
+          "option": "중앙자동차망"
+        },
+        {
+          "option": "컨트롤러 영역 네트워크",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "대부분의 차량 기능을 제어하는 단일 고성능 컴퓨터가 특징인 아키텍처 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "중앙 집중식 아키텍처",
+          "is_answer": true
+        },
+        {
+          "option": "도메인 기반 아키텍처"
+        },
+        {
+          "option": "영역 아키텍처"
+        },
+        {
+          "option": "분산 아키텍처"
+        }
+      ]
+    },
+    {
+      "question": "차량 네트워크에서 게이트웨이의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "엔진에 동력을 공급하기 위해"
+        },
+        {
+          "option": "타이어 공기압을 모니터링하려면"
+        },
+        {
+          "option": "서로 다른 통신 버스 간에 데이터를 라우팅하려면",
+          "is_answer": true
+        },
+        {
+          "option": "인포테인먼트 시스템용 음악을 저장하려면"
+        }
+      ]
+    },
+    {
+      "question": "엔진 관리 시스템의 '브레인' 역할을 하는 구성요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "차체 제어 모듈(BCM)"
+        },
+        {
+          "option": "변속기 제어 모듈(TCM)"
+        },
+        {
+          "option": "계기판"
+        },
+        {
+          "option": "엔진 제어 모듈(ECM)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "도메인 기반에서 영역 아키텍처로 전환하는 데 있어 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "소프트웨어 및 네트워크 마이그레이션의 복잡성이 높음",
+          "is_answer": true
+        },
+        {
+          "option": "전기 자동차와의 비호환성"
+        },
+        {
+          "option": "낮은 처리 능력"
+        },
+        {
+          "option": "차량 무게 증가"
+        }
+      ]
+    },
+    {
+      "question": "현대 차량의 고속 데이터 전송에 일반적으로 사용되는 통신 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "CAN 버스"
+        },
+        {
+          "option": "블루투스"
+        },
+        {
+          "option": "자동차 이더넷",
+          "is_answer": true
+        },
+        {
+          "option": "린 버스"
+        }
+      ]
+    },
+    {
+      "question": "'ECU'라는 약어는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "전기 회로 유닛"
+        },
+        {
+          "option": "전자 제어 장치",
+          "is_answer": true
+        },
+        {
+          "option": "전자 컴퓨팅 장치"
+        },
+        {
+          "option": "엔진 제어 장치"
+        }
+      ]
+    },
+    {
+      "question": "일반적으로 차량의 실내 조명과 윈도우 모터를 제어하는 모듈은 무엇입니까?",
+      "options": [
+        {
+          "option": "게이트웨이 모듈"
+        },
+        {
+          "option": "차체 제어 모듈(BCM)",
+          "is_answer": true
+        },
+        {
+          "option": "엔진 제어 모듈(ECM)"
+        },
+        {
+          "option": "변속기 제어 모듈(TCM)"
+        }
+      ]
+    },
+    {
+      "question": "분산 아키텍처에 비해 도메인 기반 아키텍처를 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "소프트웨어 복잡성 감소"
+        },
+        {
+          "option": "하드웨어 비용 절감"
+        },
+        {
+          "option": "관련 기능의 통합 개선",
+          "is_answer": true
+        },
+        {
+          "option": "더 간단한 배선 하니스"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 단순 센서 및 스위치에 사용되는 저속 통신 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "린 버스",
+          "is_answer": true
+        },
+        {
+          "option": "플렉스레이"
+        },
+        {
+          "option": "자동차 이더넷"
+        },
+        {
+          "option": "CAN-FD"
+        }
+      ]
+    },
+    {
+      "question": "ECU 제어 시스템에서 액추에이터의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "ECU 신호를 기반으로 물리적인 동작을 수행하려면",
+          "is_answer": true
+        },
+        {
+          "option": "소프트웨어 업데이트를 저장하려면"
+        },
+        {
+          "option": "ECU에 데이터를 보내려면"
+        },
+        {
+          "option": "ECU에 전원을 공급하기 위해"
+        }
+      ]
+    },
+    {
+      "question": "OTA(Over-the-Air) 소프트웨어 업데이트를 지원하는 데 가장 적합한 아키텍처는 무엇입니까?",
+      "options": [
+        {
+          "option": "중앙 집중식 또는 영역별 아키텍처",
+          "is_answer": true
+        },
+        {
+          "option": "레거시 CAN 전용 아키텍처"
+        },
+        {
+          "option": "기계 전용 아키텍처"
+        },
+        {
+          "option": "분산 아키텍처"
+        }
+      ]
+    },
+    {
+      "question": "차량의 전자 아키텍처에서 센서의 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "엔진 속도를 제어하려면"
+        },
+        {
+          "option": "차량에 동력을 공급하기 위해"
+        },
+        {
+          "option": "운전자에게 정보를 표시하려면"
+        },
+        {
+          "option": "물리적 조건을 전기적 신호로 변환하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ECU와 ECU의 상호 연결 와이어의 물리적 레이아웃을 설명하는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "데이터 버스"
+        },
+        {
+          "option": "차량 아키텍처",
+          "is_answer": true
+        },
+        {
+          "option": "소프트웨어 스택"
+        },
+        {
+          "option": "통신 프로토콜"
+        }
+      ]
+    },
+    {
+      "question": "현대 자동차 레이더 시스템에 사용되는 주요 변조 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "주파수 호핑"
+        },
+        {
+          "option": "FMCW",
+          "is_answer": true
+        },
+        {
+          "option": "펄스 도플러"
+        },
+        {
+          "option": "UWB 임펄스"
+        }
+      ]
+    },
+    {
+      "question": "차량의 장거리 레이더(LRR)에 일반적으로 사용되는 주파수 대역은 무엇입니까?",
+      "options": [
+        {
+          "option": "24GHz"
+        },
+        {
+          "option": "60GHz"
+        },
+        {
+          "option": "5GHz"
+        },
+        {
+          "option": "77~79GHz",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "자동차 레이더에서 도플러 효과는 무엇을 측정합니까?",
+      "options": [
+        {
+          "option": "객체 크기"
+        },
+        {
+          "option": "재료 구성"
+        },
+        {
+          "option": "상대 속도",
+          "is_answer": true
+        },
+        {
+          "option": "표면 질감"
+        }
+      ]
+    },
+    {
+      "question": "24GHz 레이더에 비해 77~79GHz 레이더의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 큰 안테나 크기"
+        },
+        {
+          "option": "더 높은 범위의 분해능",
+          "is_answer": true
+        },
+        {
+          "option": "더 저렴한 제조"
+        },
+        {
+          "option": "낮은 전력 소비"
+        }
+      ]
+    },
+    {
+      "question": "장거리 레이더(LRR)를 통해 주로 활성화되는 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "주차 지원"
+        },
+        {
+          "option": "적응형 크루즈 컨트롤",
+          "is_answer": true
+        },
+        {
+          "option": "차선 이탈 경고"
+        },
+        {
+          "option": "사각지대 감지"
+        }
+      ]
+    },
+    {
+      "question": "레이더 단면적(RCS)은 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "주파수 대역폭"
+        },
+        {
+          "option": "안테나 이득"
+        },
+        {
+          "option": "물체의 반사율",
+          "is_answer": true
+        },
+        {
+          "option": "레이더 신호 속도"
+        }
+      ]
+    },
+    {
+      "question": "단거리 레이더는 일반적으로 어떤 용도로 사용됩니까?",
+      "options": [
+        {
+          "option": "고속 크루즈 컨트롤"
+        },
+        {
+          "option": "장거리 추적"
+        },
+        {
+          "option": "기상 모니터링"
+        },
+        {
+          "option": "사각지대 감지",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FMCW 레이더에서 '비트 주파수'는 무엇에 비례합니까?",
+      "options": [
+        {
+          "option": "목표 거리",
+          "is_answer": true
+        },
+        {
+          "option": "안테나 전압"
+        },
+        {
+          "option": "신호 진폭"
+        },
+        {
+          "option": "송신기 단계"
+        }
+      ]
+    },
+    {
+      "question": "24GHz 대역이 자동차용으로 단계적으로 폐지되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "낮은 감도"
+        },
+        {
+          "option": "스펙트럼 혼잡",
+          "is_answer": true
+        },
+        {
+          "option": "큰 사이즈"
+        },
+        {
+          "option": "높은 비용"
+        }
+      ]
+    },
+    {
+      "question": "자동차 레이더 '처프' 신호의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "소음 감소"
+        },
+        {
+          "option": "주파수 변조",
+          "is_answer": true
+        },
+        {
+          "option": "전력 증폭"
+        },
+        {
+          "option": "신호 암호화"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 자동차 레이더의 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "전력 부족"
+        },
+        {
+          "option": "혼란과 간섭",
+          "is_answer": true
+        },
+        {
+          "option": "저속"
+        },
+        {
+          "option": "무게"
+        }
+      ]
+    },
+    {
+      "question": "FMCW 레이더의 '처프 기울기'는 무엇을 결정합니까?",
+      "options": [
+        {
+          "option": "범위 분해능",
+          "is_answer": true
+        },
+        {
+          "option": "최대 속도"
+        },
+        {
+          "option": "신호 전력"
+        },
+        {
+          "option": "안테나 이득"
+        }
+      ]
+    },
+    {
+      "question": "차량의 레이더 데이터 처리를 담당하는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "점화 플러그"
+        },
+        {
+          "option": "연료 펌프"
+        },
+        {
+          "option": "전자 제어 장치(ECU)",
+          "is_answer": true
+        },
+        {
+          "option": "배터리"
+        }
+      ]
+    },
+    {
+      "question": "장거리 레이더(LRR) 시스템의 일반적인 범위는 무엇입니까?",
+      "options": [
+        {
+          "option": "0-5미터"
+        },
+        {
+          "option": "100-250미터",
+          "is_answer": true
+        },
+        {
+          "option": "500-1000 미터"
+        },
+        {
+          "option": "10-20미터"
+        }
+      ]
+    },
+    {
+      "question": "77GHz 대신 79GHz를 사용할 때의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "비용 절감"
+        },
+        {
+          "option": "더 큰 대역폭",
+          "is_answer": true
+        },
+        {
+          "option": "더 작은 범위"
+        },
+        {
+          "option": "간섭이 적음"
+        }
+      ]
+    },
+    {
+      "question": "레이더는 움직이는 차량의 속도를 어떻게 감지합니까?",
+      "options": [
+        {
+          "option": "위상 변조"
+        },
+        {
+          "option": "비행 시간"
+        },
+        {
+          "option": "신호 강도"
+        },
+        {
+          "option": "도플러 주파수 편이",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "레이더 레이돔(커버)에 일반적으로 사용되는 재료는 무엇입니까?",
+      "options": [
+        {
+          "option": "플라스틱/폴리머",
+          "is_answer": true
+        },
+        {
+          "option": "구리"
+        },
+        {
+          "option": "강철"
+        },
+        {
+          "option": "알루미늄"
+        }
+      ]
+    },
+    {
+      "question": "자동차 레이더에서 'MIMO'의 목적은 무엇인가?",
+      "options": [
+        {
+          "option": "향상된 각도 분해능",
+          "is_answer": true
+        },
+        {
+          "option": "무게 감소"
+        },
+        {
+          "option": "증가된 힘"
+        },
+        {
+          "option": "낮은 주파수"
+        }
+      ]
+    },
+    {
+      "question": "레이더 신호가 금속 물체에 닿으면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "주파수 취소"
+        },
+        {
+          "option": "완전한 전송"
+        },
+        {
+          "option": "강한 반사",
+          "is_answer": true
+        },
+        {
+          "option": "총흡수"
+        }
+      ]
+    },
+    {
+      "question": "바로 근처에 있는 물체를 감지하는 데 가장 적합한 레이더 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "단거리 레이더(SRR)",
+          "is_answer": true
+        },
+        {
+          "option": "위성 레이더"
+        },
+        {
+          "option": "중거리 레이더(MRR)"
+        },
+        {
+          "option": "장거리 레이더(LRR)"
+        }
+      ]
+    },
+    {
+      "question": "일반적으로 인간의 눈에 더 안전한 것으로 간주되어 더 높은 레이저 출력을 허용하는 LiDAR 파장은 무엇입니까?",
+      "options": [
+        {
+          "option": "650nm"
+        },
+        {
+          "option": "450nm"
+        },
+        {
+          "option": "1550nm",
+          "is_answer": true
+        },
+        {
+          "option": "905nm"
+        }
+      ]
+    },
+    {
+      "question": "360도 시야각을 달성하기 위해 기계식 LiDAR에 사용되는 기본 메커니즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "플래시 조명"
+        },
+        {
+          "option": "MEMS 마이크로미러"
+        },
+        {
+          "option": "회전 레이저 어셈블리",
+          "is_answer": true
+        },
+        {
+          "option": "위상 배열 빔 스티어링"
+        }
+      ]
+    },
+    {
+      "question": "진동하는 실리콘 거울을 사용하여 레이저 빔을 조종하는 LiDAR 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "플래시 라이더"
+        },
+        {
+          "option": "기계식 LiDAR"
+        },
+        {
+          "option": "MEMS 라이더",
+          "is_answer": true
+        },
+        {
+          "option": "고체 OPA LiDAR"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 시스템에서 'ToF'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "총 광속"
+        },
+        {
+          "option": "비행 시간",
+          "is_answer": true
+        },
+        {
+          "option": "주파수 유형"
+        },
+        {
+          "option": "필드 전송"
+        }
+      ]
+    },
+    {
+      "question": "단일 펄스를 사용하여 전체 시야를 동시에 조명하는 LiDAR 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "플래시 라이더",
+          "is_answer": true
+        },
+        {
+          "option": "MEMS 라이더"
+        },
+        {
+          "option": "기계식 LiDAR"
+        },
+        {
+          "option": "스캐닝 LiDAR"
+        }
+      ]
+    },
+    {
+      "question": "눈 안전과 관련하여 905nm LiDAR에 비해 1550nm LiDAR의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 작은 물리적 크기"
+        },
+        {
+          "option": "생산 비용 절감"
+        },
+        {
+          "option": "더 높은 허용 전력 출력",
+          "is_answer": true
+        },
+        {
+          "option": "비가 올 때 더 나은 성능"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 센서가 생성하는 출력 데이터 형식은 무엇입니까?",
+      "options": [
+        {
+          "option": "원시 아날로그 신호"
+        },
+        {
+          "option": "벡터 지도"
+        },
+        {
+          "option": "3D 포인트 클라우드",
+          "is_answer": true
+        },
+        {
+          "option": "2D 회색조 이미지"
+        }
+      ]
+    },
+    {
+      "question": "기계식 LiDAR에 비해 고체 LiDAR에는 일반적으로 없는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "처리 장치"
+        },
+        {
+          "option": "레이저 다이오드"
+        },
+        {
+          "option": "광검출기"
+        },
+        {
+          "option": "움직이는 부품",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "905nm LiDAR를 사용하는 데 있어 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "눈의 안전은 힘을 제한합니다",
+          "is_answer": true
+        },
+        {
+          "option": "레이저의 높은 비용"
+        },
+        {
+          "option": "대형 센서"
+        },
+        {
+          "option": "느린 데이터 처리"
+        }
+      ]
+    },
+    {
+      "question": "광 펄스의 왕복 시간을 측정하여 거리를 측정하는 과정을 설명하는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "스테레오 비전"
+        },
+        {
+          "option": "레이더 범위"
+        },
+        {
+          "option": "비행 시간",
+          "is_answer": true
+        },
+        {
+          "option": "삼각측량"
+        }
+      ]
+    },
+    {
+      "question": "기계식 LiDAR에 비해 MEMS LiDAR의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "낮은 해상도"
+        },
+        {
+          "option": "더 큰 물리적 공간"
+        },
+        {
+          "option": "신뢰성과 내구성 향상",
+          "is_answer": true
+        },
+        {
+          "option": "더 높은 전력 소비"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 시스템에서 '포인트 클라우드'는 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "클라우드 기반 스토리지 시스템"
+        },
+        {
+          "option": "공간의 3D 데이터 포인트 세트",
+          "is_answer": true
+        },
+        {
+          "option": "날씨 감지 알고리즘"
+        },
+        {
+          "option": "레이저 간섭의 일종"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Flash LiDAR의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "최고점 밀도"
+        },
+        {
+          "option": "가장 긴 범위 기능"
+        },
+        {
+          "option": "가장 저렴한 센서 비용"
+        },
+        {
+          "option": "움직이는 부품 없음",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 시스템에서 광검출기의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "되돌아오는 광 펄스 감지",
+          "is_answer": true
+        },
+        {
+          "option": "센서 회전"
+        },
+        {
+          "option": "3D 지도 처리"
+        },
+        {
+          "option": "레이저 빔 방출"
+        }
+      ]
+    },
+    {
+      "question": "1550nm LiDAR이 905nm LiDAR보다 비싼 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "다양하고 값비싼 재료가 필요함",
+          "is_answer": true
+        },
+        {
+          "option": "더 많은 전기가 필요합니다"
+        },
+        {
+          "option": "오래된 기술이다"
+        },
+        {
+          "option": "덜 효율적이다"
+        }
+      ]
+    },
+    {
+      "question": "기계적 마모에 가장 취약한 LiDAR 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "MEMS 라이더"
+        },
+        {
+          "option": "고체 OPA LiDAR"
+        },
+        {
+          "option": "플래시 라이더"
+        },
+        {
+          "option": "기계식 회전 LiDAR",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 시스템에서 레이저 다이오드의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "포인트 클라우드를 저장하려면"
+        },
+        {
+          "option": "빛 신호를 받으려면"
+        },
+        {
+          "option": "빛의 펄스를 방출하려면",
+          "is_answer": true
+        },
+        {
+          "option": "거리를 계산하려면"
+        }
+      ]
+    },
+    {
+      "question": "고체 LiDAR를 소형화하고 대량 생산할 수 있는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "수동 렌즈 정렬"
+        },
+        {
+          "option": "진공관 기술"
+        },
+        {
+          "option": "반도체 제조",
+          "is_answer": true
+        },
+        {
+          "option": "기계식 기어 조립"
+        }
+      ]
+    },
+    {
+      "question": "Flash LiDAR의 주요 제한 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "제한된 감지 범위",
+          "is_answer": true
+        },
+        {
+          "option": "높은 기계적 고장률"
+        },
+        {
+          "option": "어둠 속에서 볼 수 없음"
+        },
+        {
+          "option": "느린 데이터 수집"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 MEMS LiDAR의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "대형 회전 모터"
+        },
+        {
+          "option": "마이크로 스케일 이동 거울",
+          "is_answer": true
+        },
+        {
+          "option": "광학 부품 없음"
+        },
+        {
+          "option": "풀프레임 조명"
+        }
+      ]
+    },
+    {
+      "question": "ADAS에서 단안 전방 감지 카메라의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "내부 객실 공기질 감지"
+        },
+        {
+          "option": "객체 감지 및 차선 추적",
+          "is_answer": true
+        },
+        {
+          "option": "엔진 열에 대한 열화상"
+        },
+        {
+          "option": "직접 타이어 공기압 모니터링"
+        }
+      ]
+    },
+    {
+      "question": "스테레오 시차 카메라는 깊이 인식을 어떻게 계산합니까?",
+      "options": [
+        {
+          "option": "초음파 음파를 이용하여"
+        },
+        {
+          "option": "약간 오프셋된 두 렌즈의 이미지를 비교하여",
+          "is_answer": true
+        },
+        {
+          "option": "차량의 GPS 좌표를 측정하여"
+        },
+        {
+          "option": "차량의 휠 속도를 분석하여"
+        }
+      ]
+    },
+    {
+      "question": "자동차 애플리케이션에 CMOS 이미지 센서가 선호되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "야간 투시 전용입니다."
+        },
+        {
+          "option": "그들은 필름 기반 처리를 사용합니다."
+        },
+        {
+          "option": "고전압 전원 공급 장치가 필요합니다."
+        },
+        {
+          "option": "높은 다이내믹 레인지와 낮은 전력 소비",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "서라운드 뷰 360도 카메라 시스템의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "엔진 오일 온도 모니터링"
+        },
+        {
+          "option": "차량의 변속기 기어 제어"
+        },
+        {
+          "option": "운전자의 주차 및 저속 기동 보조",
+          "is_answer": true
+        },
+        {
+          "option": "고속 고속도로 경주 녹화"
+        }
+      ]
+    },
+    {
+      "question": "자동차 카메라 센서에서 'HDR'은 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "하이브리드 데이터 릴레이"
+        },
+        {
+          "option": "헤비듀티 녹음"
+        },
+        {
+          "option": "높은 디지털 해상도"
+        },
+        {
+          "option": "높은 다이내믹 레인지",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "EyeQ 시리즈 비전 프로세서로 잘 알려진 회사는 어디인가요?",
+      "options": [
+        {
+          "option": "콘티넨털"
+        },
+        {
+          "option": "모빌아이",
+          "is_answer": true
+        },
+        {
+          "option": "보쉬"
+        },
+        {
+          "option": "엔비디아"
+        }
+      ]
+    },
+    {
+      "question": "터널 내 자동차 카메라의 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "엔진 진동 간섭"
+        },
+        {
+          "option": "GPS 신호 부족"
+        },
+        {
+          "option": "조명 조건의 급격한 변화",
+          "is_answer": true
+        },
+        {
+          "option": "높은 바람 저항"
+        }
+      ]
+    },
+    {
+      "question": "센서 '자동차 등급' 인증의 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "카메라 무게 증가"
+        },
+        {
+          "option": "극한의 온도와 진동에서도 신뢰성 보장",
+          "is_answer": true
+        },
+        {
+          "option": "차량 비용 절감"
+        },
+        {
+          "option": "카메라를 심미적으로 보기 좋게 만들기"
+        }
+      ]
+    },
+    {
+      "question": "카메라가 저조도에서도 물체를 볼 수 있게 해주는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "기계식 셔터"
+        },
+        {
+          "option": "광학 줌 렌즈"
+        },
+        {
+          "option": "적외선 반사경"
+        },
+        {
+          "option": "고감도 CMOS 센서",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "단안 카메라에 비해 스테레오 카메라의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 나은 깊이 추정",
+          "is_answer": true
+        },
+        {
+          "option": "더 높은 프레임 속도"
+        },
+        {
+          "option": "더 작은 물리적 크기"
+        },
+        {
+          "option": "낮은 전력 소비"
+        }
+      ]
+    },
+    {
+      "question": "차량 카메라 시스템에서 이미지 보정의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "화면 밝기 높이기"
+        },
+        {
+          "option": "자동차 색상 변경"
+        },
+        {
+          "option": "차량 소프트웨어 업데이트"
+        },
+        {
+          "option": "렌즈 왜곡 및 정렬 교정",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "후방 카메라의 일반적인 사용 사례는 무엇입니까?",
+      "options": [
+        {
+          "option": "주차 지원",
+          "is_answer": true
+        },
+        {
+          "option": "연료 효율 추적"
+        },
+        {
+          "option": "타이어 공기압 모니터링"
+        },
+        {
+          "option": "엔진 진단"
+        }
+      ]
+    },
+    {
+      "question": "자율주행 맥락에서 'EyeQ'는 무엇을 의미하는가?",
+      "options": [
+        {
+          "option": "자동차 페인트의 일종"
+        },
+        {
+          "option": "일련의 SoC(시스템 온 칩) 프로세서",
+          "is_answer": true
+        },
+        {
+          "option": "앞유리 와이퍼 브랜드"
+        },
+        {
+          "option": "안전벨트 안전 센서"
+        }
+      ]
+    },
+    {
+      "question": "차량 카메라의 원시 데이터를 처리하는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "전자 제어 장치(ECU)",
+          "is_answer": true
+        },
+        {
+          "option": "배기 시스템"
+        },
+        {
+          "option": "발전기"
+        },
+        {
+          "option": "연료 펌프"
+        }
+      ]
+    },
+    {
+      "question": "자동차 카메라에서 높은 프레임 속도의 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 낮은 저장 요구 사항"
+        },
+        {
+          "option": "더 밝은 이미지 색상"
+        },
+        {
+          "option": "빠르게 움직이는 물체를 더욱 부드럽게 추적",
+          "is_answer": true
+        },
+        {
+          "option": "카메라 무게 감소"
+        }
+      ]
+    },
+    {
+      "question": "차선 이탈 경고 시스템의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "좌석 위치 조정"
+        },
+        {
+          "option": "차량 속도 제어"
+        },
+        {
+          "option": "음악 재생"
+        },
+        {
+          "option": "차량이 차선을 이탈하면 운전자에게 경고",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'자동차 등급' 하드웨어가 극한 온도에 강한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "자동차의 무게를 늘리려면"
+        },
+        {
+          "option": "차를 비싸게 보이게 하려면"
+        },
+        {
+          "option": "배터리 수명을 줄이려면"
+        },
+        {
+          "option": "열악한 환경에서도 기능성을 보장하기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "서라운드 뷰 시스템은 '조감도' 뷰를 생성하기 위해 무엇을 사용합니까?",
+      "options": [
+        {
+          "option": "반사거울"
+        },
+        {
+          "option": "GPS 위성 이미지"
+        },
+        {
+          "option": "차량 주변에 다수의 카메라 장착",
+          "is_answer": true
+        },
+        {
+          "option": "단일 고고도 드론"
+        }
+      ]
+    },
+    {
+      "question": "야간 투시경 카메라 시스템의 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "저조도에서 배경 소음과 물체 구별",
+          "is_answer": true
+        },
+        {
+          "option": "큰 물리적 크기"
+        },
+        {
+          "option": "높은 전력 소비"
+        },
+        {
+          "option": "GPS와의 비호환성"
+        }
+      ]
+    },
+    {
+      "question": "최신 자동차 카메라에 가장 일반적으로 사용되는 센서 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "진공관"
+        },
+        {
+          "option": "CCD"
+        },
+        {
+          "option": "CMOS",
+          "is_answer": true
+        },
+        {
+          "option": "영화"
+        }
+      ]
+    },
+    {
+      "question": "자동차 산업에서 ISO 21434의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "자동차 엔진 배기가스 표준화를 위해"
+        },
+        {
+          "option": "자율주행 속도 제한을 규제하려면"
+        },
+        {
+          "option": "사이버보안 위험 관리를 위한 프레임워크 제공",
+          "is_answer": true
+        },
+        {
+          "option": "실내 객실의 편안함 기준을 정의하려면"
+        }
+      ]
+    },
+    {
+      "question": "차량에 대한 사이버 보안 관리 시스템을 의무화하는 UNECE 규정은 무엇입니까?",
+      "options": [
+        {
+          "option": "UN 규정 155호",
+          "is_answer": true
+        },
+        {
+          "option": "UN 규정 100호"
+        },
+        {
+          "option": "UN 규정 13호"
+        },
+        {
+          "option": "UN 규정 79호"
+        }
+      ]
+    },
+    {
+      "question": "차량에서 하드웨어 보안 모듈(HSM)의 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "엔진의 마력을 높이기 위해"
+        },
+        {
+          "option": "차량의 인포테인먼트 디스플레이를 관리하려면"
+        },
+        {
+          "option": "암호화 작업을 위한 안전한 환경을 제공하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "타이어 공기압 모니터링 시스템을 제어하려면"
+        }
+      ]
+    },
+    {
+      "question": "차량 버스 통신에서 메시지 인증 코드(MAC)는 무엇을 방지합니까?",
+      "options": [
+        {
+          "option": "고속 데이터 전송"
+        },
+        {
+          "option": "물리적 와이어 손상"
+        },
+        {
+          "option": "무단 메시지 삽입 및 스푸핑",
+          "is_answer": true
+        },
+        {
+          "option": "과도한 전력 소비"
+        }
+      ]
+    },
+    {
+      "question": "자동차 ECU에서 'Secure Boot'의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "라디오의 음질을 향상시키려면"
+        },
+        {
+          "option": "승인된 소프트웨어만 장치에서 실행되도록 하려면",
+          "is_answer": true
+        },
+        {
+          "option": "ECU 제조 비용을 줄이기 위해"
+        },
+        {
+          "option": "차량 시동 시간을 단축하려면"
+        }
+      ]
+    },
+    {
+      "question": "공격자가 차량의 CAN 버스에 가짜 메시지를 보내는 것과 관련된 공격은 무엇입니까?",
+      "options": [
+        {
+          "option": "서비스 거부(DoS)"
+        },
+        {
+          "option": "피싱"
+        },
+        {
+          "option": "중간자"
+        },
+        {
+          "option": "버스 주입/스푸핑",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ISO 21434에서 'TARA' 약어는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "교통사고 대응 활동"
+        },
+        {
+          "option": "기술적인 자동차 위험 감사"
+        },
+        {
+          "option": "위협 분석 및 위험 평가",
+          "is_answer": true
+        },
+        {
+          "option": "총 자산 회수 분석"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 CAN과 같은 차량 통신 프로토콜의 일반적인 취약점은 무엇입니까?",
+      "options": [
+        {
+          "option": "고전압 요구 사항"
+        },
+        {
+          "option": "과도한 대역폭"
+        },
+        {
+          "option": "기본 암호화 및 인증 부족",
+          "is_answer": true
+        },
+        {
+          "option": "연결된 장치가 너무 많습니다."
+        }
+      ]
+    },
+    {
+      "question": "공급망에서 CIA(사이버보안 인터페이스 계약)의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "자동차 부품 가격을 책정하려면"
+        },
+        {
+          "option": "배송 날짜를 예약하려면"
+        },
+        {
+          "option": "직원 급여를 관리하려면"
+        },
+        {
+          "option": "공급업체와 OEM 간의 사이버 보안 책임을 정의합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "UNECE R155에 따른 '사이버보안 관리 시스템'(CSMS)이란 무엇입니까?",
+      "options": [
+        {
+          "option": "차량 연비 추적 소프트웨어"
+        },
+        {
+          "option": "운전자 안전교육 매뉴얼"
+        },
+        {
+          "option": "차량 도어의 물리적 잠금 장치"
+        },
+        {
+          "option": "사이버 보안을 관리하기 위한 체계적인 위험 기반 접근 방식",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "메시지 무결성을 보장하기 위해 일반적으로 사용되는 암호화 기본 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "난수 생성기"
+        },
+        {
+          "option": "메시지 인증 코드(MAC)",
+          "is_answer": true
+        },
+        {
+          "option": "전압 조정기"
+        },
+        {
+          "option": "엔진 제어 장치"
+        }
+      ]
+    },
+    {
+      "question": "사이버 보안의 맥락에서 'OTA(Over-the-Air)' 업데이트의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "자동차의 무게를 늘리려면"
+        },
+        {
+          "option": "취약점을 패치하고 원격으로 소프트웨어를 업데이트하려면",
+          "is_answer": true
+        },
+        {
+          "option": "차량 색상을 변경하려면"
+        },
+        {
+          "option": "기계 부품을 교체하려면"
+        }
+      ]
+    },
+    {
+      "question": "자동차 사이버 보안에서 '심층 방어'는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "더 두꺼운 자동차 섀시 제작"
+        },
+        {
+          "option": "차량에 더 많은 에어백 추가"
+        },
+        {
+          "option": "여러 계층의 보안 제어 구현",
+          "is_answer": true
+        },
+        {
+          "option": "센서 수 늘리기"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 성공적인 차량 사이버 공격의 잠재적 영향은 무엇입니까?",
+      "options": [
+        {
+          "option": "차량 기능에 대한 통제력 상실",
+          "is_answer": true
+        },
+        {
+          "option": "승객 편의성 향상"
+        },
+        {
+          "option": "더 빠른 엔진 냉각"
+        },
+        {
+          "option": "향상된 연비"
+        }
+      ]
+    },
+    {
+      "question": "차량 네트워크에서 게이트웨이의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "에어컨을 제어하려면"
+        },
+        {
+          "option": "다양한 차량 도메인 간 트래픽 라우팅 및 필터링",
+          "is_answer": true
+        },
+        {
+          "option": "운전자의 심박수를 모니터링하려면"
+        },
+        {
+          "option": "기내에서 음악을 재생하려면"
+        }
+      ]
+    },
+    {
+      "question": "ISO 21434의 맥락에서 '취약성'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "위협에 의해 악용될 수 있는 약점",
+          "is_answer": true
+        },
+        {
+          "option": "표준 안전 테스트"
+        },
+        {
+          "option": "엔진오일의 일종"
+        },
+        {
+          "option": "성능을 향상시키는 기능"
+        }
+      ]
+    },
+    {
+      "question": "차량의 사이버 보안 규정 준수를 인증하는 책임을 맡은 기관은 어디입니까?",
+      "options": [
+        {
+          "option": "자동차 보험 회사"
+        },
+        {
+          "option": "차량 운전자"
+        },
+        {
+          "option": "지역 주유소"
+        },
+        {
+          "option": "형식 승인 기관",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "자동차 개발에서 '보안 감사'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "자동차의 최고 속도를 측정하려면"
+        },
+        {
+          "option": "페인트 품질을 확인하려면"
+        },
+        {
+          "option": "안전벨트 강도를 테스트하려면"
+        },
+        {
+          "option": "보안 요구 사항이 충족되었는지 확인하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "차량 내부 통신에 가장 일반적으로 사용되는 통신 프로토콜은 무엇입니까?",
+      "options": [
+        {
+          "option": "블루투스"
+        },
+        {
+          "option": "USB"
+        },
+        {
+          "option": "Wi-Fi"
+        },
+        {
+          "option": "CAN(컨트롤러 영역 네트워크)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "차량에 탑재되는 '침입탐지시스템(IDS)'의 주요 목표는 무엇인가요?",
+      "options": [
+        {
+          "option": "GPS 내비게이션 제공"
+        },
+        {
+          "option": "악의적인 활동을 탐지하고 경고하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "차량의 온도 조절 장치를 관리하려면"
+        },
+        {
+          "option": "엔진의 연비를 높이기 위해"
+        }
+      ]
+    },
+    {
+      "question": "전기 자동차에서 트랙션 인버터의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "DC 배터리 전원을 모터용 AC로 변환",
+          "is_answer": true
+        },
+        {
+          "option": "더 빠른 충전을 위해 배터리 전압을 높입니다."
+        },
+        {
+          "option": "AC 그리드 전력을 배터리용 DC로 변환"
+        },
+        {
+          "option": "고전압을 12V로 낮추다"
+        }
+      ]
+    },
+    {
+      "question": "인버터에서 실리콘(Si)보다 실리콘 카바이드(SiC) 반도체가 선호되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "생산 비용 절감"
+        },
+        {
+          "option": "더 높은 열전도율과 효율성",
+          "is_answer": true
+        },
+        {
+          "option": "더 높은 무게와 크기"
+        },
+        {
+          "option": "더 낮은 스위칭 주파수 성능"
+        }
+      ]
+    },
+    {
+      "question": "EV에서 DC-DC 컨버터의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "고전압 DC를 저전압 DC로 변환",
+          "is_answer": true
+        },
+        {
+          "option": "조명을 위해 DC를 AC로 변환"
+        },
+        {
+          "option": "모터의 AC를 DC로 변환"
+        },
+        {
+          "option": "견인을 위해 12V를 800V로 변환"
+        }
+      ]
+    },
+    {
+      "question": "전력 전자 장치에서 SiC에 비해 GaN(질화갈륨)의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 높은 스위칭 속도",
+          "is_answer": true
+        },
+        {
+          "option": "높은 제조 비용"
+        },
+        {
+          "option": "더 높은 작동 온도"
+        },
+        {
+          "option": "낮은 항복 전압"
+        }
+      ]
+    },
+    {
+      "question": "양방향 온보드 충전기(OBC)는 무엇을 허용합니까?",
+      "options": [
+        {
+          "option": "배터리만 충전 중"
+        },
+        {
+          "option": "배터리만 방전"
+        },
+        {
+          "option": "AC를 AC로 변환"
+        },
+        {
+          "option": "V2G(Vehicle-to-Grid) 전력 전송",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "800V 아키텍처의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리 용량 감소"
+        },
+        {
+          "option": "모터 소음 증가"
+        },
+        {
+          "option": "더 높은 에너지 소비"
+        },
+        {
+          "option": "더 빠른 충전과 줄어든 케이블 무게",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AC 유도 전동기의 속도 제어를 담당하는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리 관리 시스템"
+        },
+        {
+          "option": "온보드 충전기"
+        },
+        {
+          "option": "DC-DC 컨버터"
+        },
+        {
+          "option": "견인 인버터",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "인버터에서 DC 링크 커패시터의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "반도체를 냉각시키기 위해"
+        },
+        {
+          "option": "모터의 에너지를 저장하려면"
+        },
+        {
+          "option": "AC를 DC로 변환하려면"
+        },
+        {
+          "option": "전압 리플을 완화하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "와이드 밴드갭 재료를 사용하는 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "낮은 전압 허용 오차"
+        },
+        {
+          "option": "더 큰 물리적 크기"
+        },
+        {
+          "option": "고온에서 더 높은 효율",
+          "is_answer": true
+        },
+        {
+          "option": "더 높은 전도 손실"
+        }
+      ]
+    },
+    {
+      "question": "인버터에서 게이트 드라이버 회로의 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "AC 전류를 정류하려면"
+        },
+        {
+          "option": "전력 트랜지스터를 켜고 끄려면",
+          "is_answer": true
+        },
+        {
+          "option": "12V 배터리를 충전하려면"
+        },
+        {
+          "option": "배터리 온도를 모니터링하려면"
+        }
+      ]
+    },
+    {
+      "question": "트랙션 인버터에 일반적으로 사용되는 변조 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "펄스 폭 변조(PWM)",
+          "is_answer": true
+        },
+        {
+          "option": "주파수 변조"
+        },
+        {
+          "option": "진폭 변조"
+        },
+        {
+          "option": "위상 편이 키잉"
+        }
+      ]
+    },
+    {
+      "question": "EV의 전력 전자 장치에 냉각이 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "자동차의 무게를 늘리려면"
+        },
+        {
+          "option": "열 폭주 및 고장을 방지하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "더 많은 전기를 소비하려면"
+        },
+        {
+          "option": "배터리 수명을 줄이려면"
+        }
+      ]
+    },
+    {
+      "question": "표준 EV DC-DC 컨버터 출력의 일반적인 전압 범위는 무엇입니까?",
+      "options": [
+        {
+          "option": "200V ~ 300V"
+        },
+        {
+          "option": "400V ~ 800V"
+        },
+        {
+          "option": "12~48V",
+          "is_answer": true
+        },
+        {
+          "option": "1000V ~ 1200V"
+        }
+      ]
+    },
+    {
+      "question": "전통적인 전력 트랜지스터에 사용되는 주요 재료는 무엇입니까?",
+      "options": [
+        {
+          "option": "알루미늄"
+        },
+        {
+          "option": "실리콘",
+          "is_answer": true
+        },
+        {
+          "option": "골드"
+        },
+        {
+          "option": "구리"
+        }
+      ]
+    },
+    {
+      "question": "OBC의 맥락에서 '양방향'은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "충전기는 두 가지 전압으로 작동합니다."
+        },
+        {
+          "option": "충전기는 배터리 2개를 충전할 수 있습니다."
+        },
+        {
+          "option": "충전기는 두 가지 유형의 냉각을 사용합니다."
+        },
+        {
+          "option": "에너지는 배터리 안팎으로 흐를 수 있습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "배터리의 DC를 3상 AC로 변환하는 장치는 무엇입니까?",
+      "options": [
+        {
+          "option": "DC-DC 컨버터"
+        },
+        {
+          "option": "견인 인버터",
+          "is_answer": true
+        },
+        {
+          "option": "변압기"
+        },
+        {
+          "option": "정류기"
+        }
+      ]
+    },
+    {
+      "question": "전력 전자 장치에서 더 높은 스위칭 주파수의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 높은 열 발생"
+        },
+        {
+          "option": "전자기 간섭 증가"
+        },
+        {
+          "option": "효율성 저하"
+        },
+        {
+          "option": "더 작은 수동 부품(인덕터/커패시터)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "인버터와 관련하여 배터리 관리 시스템(BMS)의 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "전압 승압"
+        },
+        {
+          "option": "모터 냉각"
+        },
+        {
+          "option": "DC를 AC로 변환"
+        },
+        {
+          "option": "안전 모니터링 및 전력 제한",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "전자 이동도가 높은 것으로 알려진 반도체 재료는 무엇입니까?",
+      "options": [
+        {
+          "option": "탄소"
+        },
+        {
+          "option": "실리콘"
+        },
+        {
+          "option": "게르마늄"
+        },
+        {
+          "option": "GaN",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "현대 자동차에서 48V 시스템의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "차량의 무게를 증가시키다"
+        },
+        {
+          "option": "메인 트랙션 배터리 교체"
+        },
+        {
+          "option": "전기 모터에 직접 전원을 공급"
+        },
+        {
+          "option": "마일드 하이브리드 기능 지원 및 전류 감소",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SOTA와 FOTA의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "SOTA는 하드웨어용이고 FOTA는 소프트웨어용입니다."
+        },
+        {
+          "option": "SOTA에는 케이블이 필요하지만 FOTA에는 무선이 필요합니다."
+        },
+        {
+          "option": "SOTA는 인포테인먼트 앱을 업데이트하고, FOTA는 안전에 중요한 ECU를 업데이트합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "SOTA는 전기자동차용이고 FOTA는 내연기관용입니다."
+        }
+      ]
+    },
+    {
+      "question": "OTA 업데이트에서 A/B 이중 파티션 메커니즘의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "두 개의 서로 다른 운영 체제를 동시에 실행할 수 있도록 합니다."
+        },
+        {
+          "option": "차량의 저장 용량을 늘리기 위해."
+        },
+        {
+          "option": "다운로드하는 동안 인터넷 연결 속도를 높이기 위해."
+        },
+        {
+          "option": "업데이트가 실패할 경우 안전한 롤백을 제공합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FOTA를 통해 주로 업데이트되는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "사용자 프로필 설정"
+        },
+        {
+          "option": "내비게이션 지도 데이터"
+        },
+        {
+          "option": "인포테인먼트 디스플레이 테마"
+        },
+        {
+          "option": "전자 제어 장치(ECU)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "차량 업데이트와 관련하여 SOTA는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "무선 속도 향상"
+        },
+        {
+          "option": "시스템 OTA(Over-The-Air)"
+        },
+        {
+          "option": "센서 OTA(Over-The-Air)"
+        },
+        {
+          "option": "소프트웨어 OTA(Over-The-Air)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FOTA가 SOTA보다 더 중요하다고 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "구현하는 데 비용이 더 많이 들기 때문입니다."
+        },
+        {
+          "option": "고급차에만 사용이 가능하기 때문이죠."
+        },
+        {
+          "option": "더 큰 파일 크기가 필요하기 때문입니다."
+        },
+        {
+          "option": "차량 안전과 성능 시스템에 영향을 미치기 때문입니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "새 펌웨어가 손상된 경우 A/B 파티션 업데이트 중에 어떤 일이 발생합니까?",
+      "options": [
+        {
+          "option": "인포테인먼트 시스템은 모든 사용자 데이터를 삭제합니다."
+        },
+        {
+          "option": "시스템이 다른 파티션의 이전 버전으로 되돌아갑니다.",
+          "is_answer": true
+        },
+        {
+          "option": "차량이 영구적으로 작동하지 않게 됩니다."
+        },
+        {
+          "option": "업데이트가 자동으로 무기한 다시 시작됩니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 일반적인 SOTA 업데이트는 무엇입니까?",
+      "options": [
+        {
+          "option": "음악 스트리밍 앱 인터페이스를 업데이트합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "조향 보조 보정 업데이트."
+        },
+        {
+          "option": "엔진 연료 분사 타이밍 업데이트."
+        },
+        {
+          "option": "제동 시스템 로직 업데이트."
+        }
+      ]
+    },
+    {
+      "question": "제조업체를 위한 OTA 업데이트의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "실제 대리점 리콜의 필요성을 줄입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "차량의 무게가 증가합니다."
+        },
+        {
+          "option": "물리적 키의 필요성을 제거합니다."
+        },
+        {
+          "option": "차량 제조 비용을 절감합니다."
+        }
+      ]
+    },
+    {
+      "question": "OTA 업데이트에 일반적으로 사용되는 연결 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "위성 라디오"
+        },
+        {
+          "option": "셀룰러(4G/5G) 또는 Wi-Fi",
+          "is_answer": true
+        },
+        {
+          "option": "블루투스 전용"
+        },
+        {
+          "option": "적외선"
+        }
+      ]
+    },
+    {
+      "question": "OTA 업데이트에서 게이트웨이 ECU의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "업데이트 패킷을 올바른 대상 ECU로 라우팅합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "사용자의 음악 파일을 저장합니다."
+        },
+        {
+          "option": "타이어 공기압을 모니터링합니다."
+        },
+        {
+          "option": "인포테인먼트 화면에 전원을 공급합니다."
+        }
+      ]
+    },
+    {
+      "question": "OTA의 맥락에서 '델타' 업데이트란 무엇입니까?",
+      "options": [
+        {
+          "option": "물리적 USB 드라이브를 통해 전송되는 업데이트입니다."
+        },
+        {
+          "option": "이전 소프트웨어를 모두 삭제하는 업데이트입니다."
+        },
+        {
+          "option": "변경된 코드 비트만 포함하는 업데이트입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "전체 운영 체제를 대체하는 업데이트입니다."
+        }
+      ]
+    },
+    {
+      "question": "FOTA 업데이트 중 차량 배터리 수준이 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "에어컨이 계속 켜져 있는지 확인합니다."
+        },
+        {
+          "option": "업데이트 중에 엔진이 시작되도록 허용합니다."
+        },
+        {
+          "option": "정전으로 인해 업데이트가 실패하는 것을 방지합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "다운로드 속도를 향상시키기 위해."
+        }
+      ]
+    },
+    {
+      "question": "OTA 업데이트와 관련된 주요 보안 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "업데이트를 다운로드하는 데 시간이 너무 오래 걸립니다."
+        },
+        {
+          "option": "업데이트가 저장소에 비해 너무 큽니다."
+        },
+        {
+          "option": "차량 시스템에 대한 무단 접근 또는 해킹.",
+          "is_answer": true
+        },
+        {
+          "option": "업데이트로 인해 데이터가 너무 많이 소모됩니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 FOTA 업데이트를 받을 수 있는 안전이 중요한 ECU는 무엇입니까?",
+      "options": [
+        {
+          "option": "브레이크 제어 모듈",
+          "is_answer": true
+        },
+        {
+          "option": "윈도우 리프트 컨트롤러"
+        },
+        {
+          "option": "실내 주변 조명 컨트롤러"
+        },
+        {
+          "option": "좌석 조정 모터"
+        }
+      ]
+    },
+    {
+      "question": "'FOTA'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "펌웨어 OTA(Over-The-Air)",
+          "is_answer": true
+        },
+        {
+          "option": "기능 OTA(Over-The-Air)"
+        },
+        {
+          "option": "빠른 공중파"
+        },
+        {
+          "option": "주파수 OTA(Over-The-Air)"
+        }
+      ]
+    },
+    {
+      "question": "OTA 업데이트에서 디지털 서명의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "업데이트의 신뢰성과 무결성을 확인합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "차량의 위치를 추적합니다."
+        },
+        {
+          "option": "사용자의 개인 데이터를 암호화합니다."
+        },
+        {
+          "option": "업데이트 파일 크기를 압축합니다."
+        }
+      ]
+    },
+    {
+      "question": "A/B 분할의 '롤백' 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "새 버전이 실패하면 이전 안정 버전으로 돌아갑니다.",
+          "is_answer": true
+        },
+        {
+          "option": "차량을 공장 설정으로 재설정합니다."
+        },
+        {
+          "option": "펌웨어를 최신 버전으로 업데이트합니다."
+        },
+        {
+          "option": "전체 운영 체제를 삭제합니다."
+        }
+      ]
+    },
+    {
+      "question": "OTA 프로세스의 어떤 단계에 업데이트 패키지 확인이 포함됩니까?",
+      "options": [
+        {
+          "option": "검증",
+          "is_answer": true
+        },
+        {
+          "option": "설치"
+        },
+        {
+          "option": "다운로드"
+        },
+        {
+          "option": "활성화"
+        }
+      ]
+    },
+    {
+      "question": "차량이 주차된 동안 OTA 업데이트가 자주 수행되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "차량이 움직이는 것을 방지합니다."
+        },
+        {
+          "option": "운전 중 안전을 보장하고 시스템 중단을 방지합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "정비사가 과정을 지켜볼 수 있도록 합니다."
+        },
+        {
+          "option": "전기를 절약하기 위해."
+        }
+      ]
+    },
+    {
+      "question": "OTA에서 텔레매틱스 제어 장치(TCU)의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "차량과 클라우드 간의 무선 통신을 처리합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "인포테인먼트 화면 밝기를 관리합니다."
+        },
+        {
+          "option": "엔진 속도를 제어합니다."
+        },
+        {
+          "option": "객실 온도를 모니터링합니다."
+        }
+      ]
+    },
+    {
+      "question": "steer-by-wire 시스템에서 인공 도로 피드백 시뮬레이터의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "조향비를 높이려면"
+        },
+        {
+          "option": "전자 제어 장치를 우회하려면"
+        },
+        {
+          "option": "스티어링 칼럼을 기계적으로 잠그려면"
+        },
+        {
+          "option": "운전자에게 촉각적인 조향 저항을 제공하기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "전기 유압식 브레이크(EHB) 시스템에서 페달과 브레이크 사이의 직접적인 기계적 연결을 대체하는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "보조 진공 부스터"
+        },
+        {
+          "option": "직접 공압 밸브"
+        },
+        {
+          "option": "전자 신호 및 유압 액츄에이터",
+          "is_answer": true
+        },
+        {
+          "option": "고장력 강철 케이블"
+        }
+      ]
+    },
+    {
+      "question": "steer-by-wire 시스템에 장애 작동 이중 모터 액추에이터가 사용되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리가 필요하지 않도록"
+        },
+        {
+          "option": "하나의 모터가 고장나는 경우 조향 기능을 보장하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "조향 속도를 두 배로 높이려면"
+        },
+        {
+          "option": "차량의 무게를 줄이기 위해"
+        }
+      ]
+    },
+    {
+      "question": "스티어바이와이어에서 물리적 스티어링 컬럼을 제거하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "향상된 객실 공간 및 설계 유연성",
+          "is_answer": true
+        },
+        {
+          "option": "공기역학을 통한 연비 향상"
+        },
+        {
+          "option": "타이어 필요성 제거"
+        },
+        {
+          "option": "차량의 가속이 빨라집니다."
+        }
+      ]
+    },
+    {
+      "question": "브레이크 바이 와이어 시스템의 어떤 구성 요소가 운전자의 브레이크 의도를 감지합니까?",
+      "options": [
+        {
+          "option": "타이어 공기압 모니터"
+        },
+        {
+          "option": "엔진 제어 모듈"
+        },
+        {
+          "option": "조향각 센서"
+        },
+        {
+          "option": "페달 이동 및 힘 센서",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "전자 전원 공급 장치가 손실되면 스티어링 바이 와이어 시스템의 스티어링 휠은 어떻게 되나요?",
+      "options": [
+        {
+          "option": "기계적 백업 시스템이 작동합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "스티어링 휠이 자유롭게 회전합니다."
+        },
+        {
+          "option": "바퀴가 즉시 잠깁니다."
+        },
+        {
+          "option": "차량이 자동으로 정지합니다."
+        }
+      ]
+    },
+    {
+      "question": "브레이크 바이 와이어(Brake-by-wire)에서 전자 제어 장치(ECU)의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "센서 데이터를 처리하고 액추에이터에 명령을 내리기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "브레이크 패드를 물리적으로 누르려면"
+        },
+        {
+          "option": "작동유를 저장하려면"
+        },
+        {
+          "option": "브레이크 디스크를 냉각시키기 위해"
+        }
+      ]
+    },
+    {
+      "question": "구성 요소 오류에도 불구하고 시스템이 계속 작동할 수 있는 능력을 설명하는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "장애 작동",
+          "is_answer": true
+        },
+        {
+          "option": "중복 전용"
+        },
+        {
+          "option": "안전 장치"
+        },
+        {
+          "option": "수동 오버라이드"
+        }
+      ]
+    },
+    {
+      "question": "자율주행차용 스티어바이와이어(steer-by-wire)의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "타이어 마모 감소"
+        },
+        {
+          "option": "엔진 토크 증가"
+        },
+        {
+          "option": "컴퓨터 제어 스티어링과의 원활한 통합",
+          "is_answer": true
+        },
+        {
+          "option": "더 나은 연비"
+        }
+      ]
+    },
+    {
+      "question": "브레이크 바이 와이어 시스템은 어떻게 기존 유압 페달의 느낌을 시뮬레이션합니까?",
+      "options": [
+        {
+          "option": "진공 호스 사용"
+        },
+        {
+          "option": "유압펌프를 사용하여"
+        },
+        {
+          "option": "페달 느낌 에뮬레이터 사용",
+          "is_answer": true
+        },
+        {
+          "option": "무거운 스프링을 사용하여"
+        }
+      ]
+    },
+    {
+      "question": "스티어바이와이어(steer-by-wire)의 중복 액추에이터로 해결되는 주요 안전 문제는 무엇입니까?",
+      "options": [
+        {
+          "option": "조향 제어의 총 손실",
+          "is_answer": true
+        },
+        {
+          "option": "과도한 조향 소음"
+        },
+        {
+          "option": "높은 전력 소비"
+        },
+        {
+          "option": "느린 조향 반응"
+        }
+      ]
+    },
+    {
+      "question": "EHB 시스템에서 바퀴에 제동력을 제공하는 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "전기 모터 구동 유압 펌프",
+          "is_answer": true
+        },
+        {
+          "option": "기계적 연결"
+        },
+        {
+          "option": "타이어의 공기압"
+        },
+        {
+          "option": "직접적인 엔진 출력"
+        }
+      ]
+    },
+    {
+      "question": "스티어링 바이 와이어 시스템에서 조향 비율을 가변할 수 있는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "유압 스티어링 랙"
+        },
+        {
+          "option": "고정된 기어비"
+        },
+        {
+          "option": "수동 스티어링 칼럼"
+        },
+        {
+          "option": "소프트웨어 정의 조향 알고리즘",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "브레이크 바이 와이어(brake-by-wire)에서 'Fail-Safe' 모드의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "엔진을 끄려면"
+        },
+        {
+          "option": "ABS 시스템을 비활성화하려면"
+        },
+        {
+          "option": "차량의 속도를 높이려면"
+        },
+        {
+          "option": "전자 장치가 고장난 경우 기본 제동 기능을 유지하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "조향 시스템 설계에서 지연 시간이 중요한 요소인 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "스티어링 휠 비용을 줄이기 위해"
+        },
+        {
+          "option": "핸들이 흔들리는 것을 방지하기 위해"
+        },
+        {
+          "option": "스티어링 시스템의 무게를 늘리기 위해"
+        },
+        {
+          "option": "입력과 조향 동작 사이의 실시간 응답을 보장하기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "스티어링 바이 와이어 시스템에서 조향각 센서의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "객실 온도를 제어하려면"
+        },
+        {
+          "option": "엔진의 속도를 측정하려면"
+        },
+        {
+          "option": "운전자가 의도한 조향 방향을 측정하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "타이어 공기압을 모니터링하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 EHB 시스템의 핵심 구성요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "전자 브레이크 페달 모듈",
+          "is_answer": true
+        },
+        {
+          "option": "기계식 핸드브레이크 레버"
+        },
+        {
+          "option": "직접 케이블 연결"
+        },
+        {
+          "option": "진공 보조 부스터"
+        }
+      ]
+    },
+    {
+      "question": "스티어바이와이어(steer-by-wire)는 긴급 기동 시 차량 안전을 어떻게 향상시킵니까?",
+      "options": [
+        {
+          "option": "핸들을 무거워지게 해서"
+        },
+        {
+          "option": "보다 빠르고 정확한 조향 조정이 가능해짐",
+          "is_answer": true
+        },
+        {
+          "option": "브레이크를 비활성화함으로써"
+        },
+        {
+          "option": "스티어링 칼럼을 잠그면"
+        }
+      ]
+    },
+    {
+      "question": "스티어바이와이어에서 '도로 피드백'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "스티어링을 직선으로 잠그려면"
+        },
+        {
+          "option": "배터리 사용량을 줄이려면"
+        },
+        {
+          "option": "운전자에게 도로 상황에 대한 정보를 제공하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "차량의 속도를 높이려면"
+        }
+      ]
+    },
+    {
+      "question": "브레이크 바이 와이어 시스템을 구현하는 데 있어 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "페달의 느낌을 더 부드럽게 만들기"
+        },
+        {
+          "option": "브레이크액 비용 절감"
+        },
+        {
+          "option": "높은 신뢰성과 이중화 보장",
+          "is_answer": true
+        },
+        {
+          "option": "브레이크 패드의 크기 증가"
+        }
+      ]
+    },
+    {
+      "question": "48V 마일드 하이브리드 시스템의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "내연기관을 완전히 교체하려면"
+        },
+        {
+          "option": "연비 향상 및 배기가스 저감을 위해",
+          "is_answer": true
+        },
+        {
+          "option": "차량의 최고 속도를 크게 높이려면"
+        },
+        {
+          "option": "장거리 순수 전기 주행 제공"
+        }
+      ]
+    },
+    {
+      "question": "벨트 구동식 스타터 발전기(BSG)는 일반적으로 어디에 장착됩니까?",
+      "options": [
+        {
+          "option": "변속기 하우징 내부"
+        },
+        {
+          "option": "연료탱크 내부"
+        },
+        {
+          "option": "엔진 액세서리 구동 벨트에",
+          "is_answer": true
+        },
+        {
+          "option": "크랭크샤프트에 직접"
+        }
+      ]
+    },
+    {
+      "question": "BSG에 비해 ISG(Integrated Starter Generator)의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 높은 토크 출력 및 효율성",
+          "is_answer": true
+        },
+        {
+          "option": "더 작은 물리적 크기"
+        },
+        {
+          "option": "제조 비용 절감"
+        },
+        {
+          "option": "유지보수 중 교체가 더 용이함"
+        }
+      ]
+    },
+    {
+      "question": "48V MHEV 시스템의 '코스팅' 단계에서는 어떤 일이 발생합니까?",
+      "options": [
+        {
+          "option": "연료를 절약하기 위해 엔진이 꺼집니다.",
+          "is_answer": true
+        },
+        {
+          "option": "변속기가 중립으로 바뀌고"
+        },
+        {
+          "option": "전기모터가 혼자서 바퀴를 굴린다."
+        },
+        {
+          "option": "배터리가 최대 속도로 충전됩니다."
+        }
+      ]
+    },
+    {
+      "question": "전기 터보차저는 엔진을 어떻게 보조합니까?",
+      "options": [
+        {
+          "option": "엔진오일을 식혀주는 역할을 합니다"
+        },
+        {
+          "option": "배기가스 터보차저를 대체합니다."
+        },
+        {
+          "option": "연료 분사 압력을 증가시킵니다."
+        },
+        {
+          "option": "압축기를 전기적으로 회전시켜 터보랙을 제거합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "48V 마일드 하이브리드 시스템에 사용되는 기본 배터리 화학 물질은 무엇입니까?",
+      "options": [
+        {
+          "option": "납산"
+        },
+        {
+          "option": "니켈수소화물"
+        },
+        {
+          "option": "솔리드 스테이트"
+        },
+        {
+          "option": "리튬이온",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "48V 차량에서 DC/DC 컨버터의 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "엔진의 12V를 48V로 높이려면"
+        },
+        {
+          "option": "냉각팬의 속도를 조절하려면"
+        },
+        {
+          "option": "배터리를 AC에서 DC로 변환하려면"
+        },
+        {
+          "option": "표준 전자 장치의 경우 48V를 12V로 낮추려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "MHEV에서 회생 제동 중에 에너지를 포착하는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "연료 펌프"
+        },
+        {
+          "option": "발전기"
+        },
+        {
+          "option": "스타터 제너레이터(BSG/ISG)",
+          "is_answer": true
+        },
+        {
+          "option": "브레이크 패드"
+        }
+      ]
+    },
+    {
+      "question": "48V가 '풀' 하이브리드가 아닌 '마일드' 하이브리드로 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리가 없습니다."
+        },
+        {
+          "option": "장거리 주행 시 전기만으로는 차량을 추진할 수 없습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "자동변속기와 호환되지 않습니다."
+        },
+        {
+          "option": "더 작은 엔진을 사용합니다."
+        }
+      ]
+    },
+    {
+      "question": "48V 모터가 제공하는 토크 어시스트의 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "최고 속도 증가"
+        },
+        {
+          "option": "기어박스의 필요성 제거"
+        },
+        {
+          "option": "연료탱크 용량 증가"
+        },
+        {
+          "option": "가속력 향상 및 엔진 부하 감소",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "48V 시스템에서 스타트-스톱 기능은 어떻게 되나요?",
+      "options": [
+        {
+          "option": "영구적으로 비활성화되었습니다."
+        },
+        {
+          "option": "더 큰 스타터 모터가 필요합니다."
+        },
+        {
+          "option": "엔진이 차가울 때만 작동합니다."
+        },
+        {
+          "option": "더 부드럽고 빨라진다",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "48V MHEV의 보조 12V 배터리 표준 전압 수준은 무엇입니까?",
+      "options": [
+        {
+          "option": "48볼트"
+        },
+        {
+          "option": "24볼트"
+        },
+        {
+          "option": "12볼트",
+          "is_answer": true
+        },
+        {
+          "option": "6볼트"
+        }
+      ]
+    },
+    {
+      "question": "전기 부품에 대해 12V에 비해 48V의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "배선 비용 절감"
+        },
+        {
+          "option": "발열 증가"
+        },
+        {
+          "option": "더 낮은 전류로 더 높은 전력 공급",
+          "is_answer": true
+        },
+        {
+          "option": "더 작은 배터리 크기"
+        }
+      ]
+    },
+    {
+      "question": "48V MHEV에는 플러그인 충전 케이블이 필요합니까?",
+      "options": [
+        {
+          "option": "고속충전만 가능"
+        },
+        {
+          "option": "아니요, 자체 충전됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "추운 날씨에만"
+        },
+        {
+          "option": "응, 매일 밤"
+        }
+      ]
+    },
+    {
+      "question": "48V 리튬이온 배터리의 주요 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "연료탱크를 교체하려면"
+        },
+        {
+          "option": "엔진의 냉각 시스템 역할을 하기 위해"
+        },
+        {
+          "option": "시동 발전기 및 전기 부하의 에너지를 저장하려면",
+          "is_answer": true
+        },
+        {
+          "option": "헤드라이트에만 전원을 공급하려면"
+        }
+      ]
+    },
+    {
+      "question": "MHEV의 급가속 시 엔진은 어떻게 되나요?",
+      "options": [
+        {
+          "option": "전송이 끊깁니다."
+        },
+        {
+          "option": "전기 모터는 엔진을 보조하기 위해 추가 토크를 제공합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "배터리가 전원 공급을 중단합니다."
+        },
+        {
+          "option": "엔진이 완전히 꺼지네요"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 운전자를 위한 48V MHEV의 일반적인 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리로 50마일을 주행할 수 있는 능력"
+        },
+        {
+          "option": "휘발유는 필요없어"
+        },
+        {
+          "option": "보다 원활한 엔진 재시동",
+          "is_answer": true
+        },
+        {
+          "option": "차량 중량 감소"
+        }
+      ]
+    },
+    {
+      "question": "차량에서 48V 배터리의 일반적인 위치는 무엇입니까?",
+      "options": [
+        {
+          "option": "트렁크 바닥이나 조수석 아래",
+          "is_answer": true
+        },
+        {
+          "option": "바퀴에 부착"
+        },
+        {
+          "option": "엔진 블록 내부"
+        },
+        {
+          "option": "지붕에"
+        }
+      ]
+    },
+    {
+      "question": "48V MHEV 시스템이 에어컨과 같은 고부하 액세서리에 전력을 공급할 수 있습니까?",
+      "options": [
+        {
+          "option": "엔진이 높은 RPM일 때만"
+        },
+        {
+          "option": "예, 엔진이 꺼진 상태에서도 작동할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "아니요, 라디오에만 전원을 공급합니다."
+        },
+        {
+          "option": "차를 주차한 경우에만"
+        }
+      ]
+    },
+    {
+      "question": "전기 터보차저 보조 장치의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "12V 시스템을 충전하려면"
+        },
+        {
+          "option": "엔진의 무게를 줄이기 위해"
+        },
+        {
+          "option": "배기 터보가 작동하기 전에 즉각적인 부스트를 제공합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "배터리를 교체하려면"
+        }
+      ]
+    },
+    {
+      "question": "물체의 상태를 예측하고 시끄러운 측정값으로 업데이트하여 물체를 추적하는 데 주로 사용되는 센서 융합 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "몬테카를로 현지화"
+        },
+        {
+          "option": "A* 검색"
+        },
+        {
+          "option": "칼만 필터",
+          "is_answer": true
+        },
+        {
+          "option": "입자 필터"
+        }
+      ]
+    },
+    {
+      "question": "자율주행차에서 SLAM의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "최단 경로 계획"
+        },
+        {
+          "option": "신호등 감지"
+        },
+        {
+          "option": "지도 작성과 차량 위치 파악을 동시에 수행",
+          "is_answer": true
+        },
+        {
+          "option": "다른 차량과의 통신"
+        }
+      ]
+    },
+    {
+      "question": "저조도 조건에서 정확한 깊이 정보를 제공하는 데 가장 효과적인 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "초음파 센서"
+        },
+        {
+          "option": "스테레오 카메라"
+        },
+        {
+          "option": "단안 카메라"
+        },
+        {
+          "option": "라이더",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "경로 계획에서 A* 알고리즘은 주로 무엇을 최적화합니까?",
+      "options": [
+        {
+          "option": "차량 속도"
+        },
+        {
+          "option": "지도 해상도"
+        },
+        {
+          "option": "처음부터 목표까지의 비용",
+          "is_answer": true
+        },
+        {
+          "option": "센서 소음"
+        }
+      ]
+    },
+    {
+      "question": "자율주행에 HD맵을 활용하면 가장 큰 장점은 무엇인가요?",
+      "options": [
+        {
+          "option": "센서 제거"
+        },
+        {
+          "option": "계산 능력 감소"
+        },
+        {
+          "option": "더 낮은 저장 요구 사항"
+        },
+        {
+          "option": "고정밀 현지화",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "센서 융합의 비선형 시스템에 더 적합한 필터는 무엇입니까?",
+      "options": [
+        {
+          "option": "확장 칼만 필터(EKF)",
+          "is_answer": true
+        },
+        {
+          "option": "선형 칼만 필터"
+        },
+        {
+          "option": "저역 통과 필터"
+        },
+        {
+          "option": "이동 평균 필터"
+        }
+      ]
+    },
+    {
+      "question": "위치 파악에서 입자 필터의 주요 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "차량 위치의 확률 분포를 나타냅니다.",
+          "is_answer": true
+        },
+        {
+          "option": "HD 지도 데이터 압축"
+        },
+        {
+          "option": "센서 소음 필터링"
+        },
+        {
+          "option": "최단 경로 계산"
+        }
+      ]
+    },
+    {
+      "question": "폭우나 안개와 같은 악천후 조건에 가장 큰 영향을 받는 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "초음파"
+        },
+        {
+          "option": "IMU"
+        },
+        {
+          "option": "레이더"
+        },
+        {
+          "option": "라이더",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'센서 퓨전'이 이루고자 하는 목표는 무엇인가요?",
+      "options": [
+        {
+          "option": "소프트웨어 코드 단순화"
+        },
+        {
+          "option": "정확성과 신뢰성 향상",
+          "is_answer": true
+        },
+        {
+          "option": "차량 중량 증가"
+        },
+        {
+          "option": "하드웨어 비용 절감"
+        }
+      ]
+    },
+    {
+      "question": "SLAM의 맥락에서 'Loop Closure'란 무엇입니까?",
+      "options": [
+        {
+          "option": "이전에 방문한 위치 인식",
+          "is_answer": true
+        },
+        {
+          "option": "차량 정지"
+        },
+        {
+          "option": "센서 데이터 스트림 종료"
+        },
+        {
+          "option": "소프트웨어 애플리케이션 닫기"
+        }
+      ]
+    },
+    {
+      "question": "차선 변경과 같은 높은 수준의 결정을 내리는 데 책임이 있는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "현지화 모듈"
+        },
+        {
+          "option": "인식 모듈"
+        },
+        {
+          "option": "제어 모듈"
+        },
+        {
+          "option": "행동 플래너",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LiDAR에 비해 레이더의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 높은 공간 해상도"
+        },
+        {
+          "option": "더 작은 물리적 크기"
+        },
+        {
+          "option": "낮은 전력 소비"
+        },
+        {
+          "option": "악천후에서 더 나은 성능",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "자율 스택의 '제어 모듈'은 무엇을 합니까?",
+      "options": [
+        {
+          "option": "물체 감지"
+        },
+        {
+          "option": "환경을 매핑합니다."
+        },
+        {
+          "option": "조향, 스로틀, 제동을 실행합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "경로를 계획합니다"
+        }
+      ]
+    },
+    {
+      "question": "전역 현지화에 일반적으로 사용되는 좌표계는 무엇입니까?",
+      "options": [
+        {
+          "option": "차량 중심"
+        },
+        {
+          "option": "로컬 데카르트"
+        },
+        {
+          "option": "WGS84(GPS)",
+          "is_answer": true
+        },
+        {
+          "option": "카메라 프레임"
+        }
+      ]
+    },
+    {
+      "question": "자율주행차에서 '오도메트리(Odometry)'의 목적은 무엇인가요?",
+      "options": [
+        {
+          "option": "시간에 따른 센서 데이터를 기반으로 위치 추정",
+          "is_answer": true
+        },
+        {
+          "option": "보행자 움직임 예측"
+        },
+        {
+          "option": "연비 계산"
+        },
+        {
+          "option": "교통 표지판 감지"
+        }
+      ]
+    },
+    {
+      "question": "궤적 생성에 일반적으로 사용되는 알고리즘은 무엇입니까?",
+      "options": [
+        {
+          "option": "K-평균"
+        },
+        {
+          "option": "데이크스트라"
+        },
+        {
+          "option": "다항식 스플라인",
+          "is_answer": true
+        },
+        {
+          "option": "랜덤 포레스트"
+        }
+      ]
+    },
+    {
+      "question": "'인식' 레이어의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "글로벌 경로 계획"
+        },
+        {
+          "option": "객체 식별 및 분류",
+          "is_answer": true
+        },
+        {
+          "option": "배터리 상태 관리"
+        },
+        {
+          "option": "차량 기동 실행"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR의 맥락에서 '포인트 클라우드'란 무엇입니까?",
+      "options": [
+        {
+          "option": "3D 공간의 데이터 포인트 세트",
+          "is_answer": true
+        },
+        {
+          "option": "소프트웨어 버그"
+        },
+        {
+          "option": "교통 규칙 지도"
+        },
+        {
+          "option": "기상 간섭의 일종"
+        }
+      ]
+    },
+    {
+      "question": "차량의 가장 정확한 속도 측정을 제공하는 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "카메라"
+        },
+        {
+          "option": "초음파"
+        },
+        {
+          "option": "라이더"
+        },
+        {
+          "option": "IMU/휠 인코더",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'센서퓨전'의 주요 과제는 무엇인가?",
+      "options": [
+        {
+          "option": "차량 속도 감소"
+        },
+        {
+          "option": "지도 표시"
+        },
+        {
+          "option": "비동기식 및 시끄러운 데이터 처리",
+          "is_answer": true
+        },
+        {
+          "option": "카메라 수 늘리기"
+        }
+      ]
+    },
+    {
+      "question": "인간 운전자가 모든 운전 작업을 수행하는 '자동화 없음'을 나타내는 SAE 레벨은 무엇입니까?",
+      "options": [
+        {
+          "option": "레벨 1"
+        },
+        {
+          "option": "레벨 2"
+        },
+        {
+          "option": "레벨 0",
+          "is_answer": true
+        },
+        {
+          "option": "레벨 3"
+        }
+      ]
+    },
+    {
+      "question": "어떤 SAE 레벨에서 차량이 조향 또는 가속/감속 지원을 제공합니까?",
+      "options": [
+        {
+          "option": "레벨 2"
+        },
+        {
+          "option": "레벨 4"
+        },
+        {
+          "option": "레벨 0"
+        },
+        {
+          "option": "레벨 1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "조향과 가속을 동시에 제어하는 '부분 자동화' 수준은 어느 수준으로 정의됩니까?",
+      "options": [
+        {
+          "option": "레벨 3"
+        },
+        {
+          "option": "레벨 1"
+        },
+        {
+          "option": "레벨 2",
+          "is_answer": true
+        },
+        {
+          "option": "레벨 5"
+        }
+      ]
+    },
+    {
+      "question": "SAE 레벨 3에서 인간 운전자의 기본 요구 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "운전석에 앉을 필요는 없습니다"
+        },
+        {
+          "option": "시스템을 지속적으로 모니터링해야 함"
+        },
+        {
+          "option": "항상 차를 운전해야합니다"
+        },
+        {
+          "option": "요청 시 인계받을 준비가 되어 있어야 합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "일반적으로 지오펜스 영역으로 제한된 '고도 자동화'를 특징으로 하는 SAE 레벨은 무엇입니까?",
+      "options": [
+        {
+          "option": "레벨 2"
+        },
+        {
+          "option": "레벨 4",
+          "is_answer": true
+        },
+        {
+          "option": "레벨 3"
+        },
+        {
+          "option": "레벨 5"
+        }
+      ]
+    },
+    {
+      "question": "사람이 갈 수 있는 곳이면 어디든 차량이 운전할 수 있는 '완전 자동화' 수준은 어느 수준인가요?",
+      "options": [
+        {
+          "option": "레벨 5",
+          "is_answer": true
+        },
+        {
+          "option": "레벨 3"
+        },
+        {
+          "option": "레벨 2"
+        },
+        {
+          "option": "레벨 4"
+        }
+      ]
+    },
+    {
+      "question": "레벨 2에서는 운전 환경 모니터링을 담당하는 사람이 누구입니까?",
+      "options": [
+        {
+          "option": "차량 시스템"
+        },
+        {
+          "option": "원격 운영자"
+        },
+        {
+          "option": "인간 운전자",
+          "is_answer": true
+        },
+        {
+          "option": "교통 통제 센터"
+        }
+      ]
+    },
+    {
+      "question": "레벨 4와 레벨 5의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "레벨 4는 자율적이지 않습니다."
+        },
+        {
+          "option": "레벨 5는 트럭 전용입니다."
+        },
+        {
+          "option": "레벨 4에는 운전대가 필요합니다."
+        },
+        {
+          "option": "레벨 5에는 지리적 또는 환경적 제한이 없습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "어느 SAE 레벨에서 운전자가 앞좌석에 앉아도 '동승자'로 간주되나요?",
+      "options": [
+        {
+          "option": "레벨 3"
+        },
+        {
+          "option": "레벨 2"
+        },
+        {
+          "option": "레벨 5",
+          "is_answer": true
+        },
+        {
+          "option": "레벨 1"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 레벨 1 자동화의 전형적인 예는 무엇입니까?",
+      "options": [
+        {
+          "option": "완전 자율 로봇택시"
+        },
+        {
+          "option": "교통 체증 조종사"
+        },
+        {
+          "option": "적응형 크루즈 컨트롤",
+          "is_answer": true
+        },
+        {
+          "option": "원격 주차"
+        }
+      ]
+    },
+    {
+      "question": "레벨 3 자동화에서는 운전자가 도로를 지속적으로 모니터링해야 합니까?",
+      "options": [
+        {
+          "option": "밤에만"
+        },
+        {
+          "option": "비가 올 때만"
+        },
+        {
+          "option": "응, 항상"
+        },
+        {
+          "option": "아니요, 시스템이 도로를 모니터링합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "특정 도시에서 운영되는 'Robotaxis'와 종종 연관되는 SAE 수준은 무엇입니까?",
+      "options": [
+        {
+          "option": "레벨 2"
+        },
+        {
+          "option": "레벨 1"
+        },
+        {
+          "option": "레벨 0"
+        },
+        {
+          "option": "레벨 4",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "레벨 0에서 인간의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "비상 제동 전용"
+        },
+        {
+          "option": "없음"
+        },
+        {
+          "option": "모든 운전 작업을 완벽하게 제어",
+          "is_answer": true
+        },
+        {
+          "option": "시스템 모니터링"
+        }
+      ]
+    },
+    {
+      "question": "레벨 2 차량은 조향과 가속을 동시에 할 수 있나요?",
+      "options": [
+        {
+          "option": "저속에서만"
+        },
+        {
+          "option": "예",
+          "is_answer": true
+        },
+        {
+          "option": "아니요"
+        },
+        {
+          "option": "고속도로에서만"
+        }
+      ]
+    },
+    {
+      "question": "'조건부 자동화'는 어떤 수준으로 정의되나요?",
+      "options": [
+        {
+          "option": "레벨 4"
+        },
+        {
+          "option": "레벨 2"
+        },
+        {
+          "option": "레벨 3",
+          "is_answer": true
+        },
+        {
+          "option": "레벨 5"
+        }
+      ]
+    },
+    {
+      "question": "레벨 4에서 시스템이 처리할 수 없는 상황에 직면하면 어떻게 됩니까?",
+      "options": [
+        {
+          "option": "운전자가 즉시 인수해야 합니다."
+        },
+        {
+          "option": "차량이 안전 정지를 수행합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "자동차는 장애물을 무시한다"
+        },
+        {
+          "option": "차가 바로 멈춰요"
+        }
+      ]
+    },
+    {
+      "question": "운전자가 도로에서 눈을 뗄 수 있는 첫 번째 SAE 레벨은 무엇입니까?",
+      "options": [
+        {
+          "option": "레벨 0"
+        },
+        {
+          "option": "레벨 1"
+        },
+        {
+          "option": "레벨 3",
+          "is_answer": true
+        },
+        {
+          "option": "레벨 2"
+        }
+      ]
+    },
+    {
+      "question": "레벨 5와 비교하여 레벨 4의 주요 제한 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리 수명"
+        },
+        {
+          "option": "승객 수용 인원"
+        },
+        {
+          "option": "속도 제한"
+        },
+        {
+          "option": "지리적 또는 운영적 설계 영역 제한",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "운전자가 항상 개입하고 개입할 준비가 되어 있어야 하는 수준은 무엇입니까?",
+      "options": [
+        {
+          "option": "레벨 3"
+        },
+        {
+          "option": "레벨 5"
+        },
+        {
+          "option": "레벨 2",
+          "is_answer": true
+        },
+        {
+          "option": "레벨 4"
+        }
+      ]
+    },
+    {
+      "question": "자율성 수준의 맥락에서 'SAE'는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "시스템자동화공학"
+        },
+        {
+          "option": "표준 자동차 평가"
+        },
+        {
+          "option": "자동차공학회",
+          "is_answer": true
+        },
+        {
+          "option": "안전 자율주행 장비"
+        }
+      ]
+    },
+    {
+      "question": "지능형 운송 시스템의 맥락에서 V2X라는 약어는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "차량-제논"
+        },
+        {
+          "option": "차량 대 모든 것",
+          "is_answer": true
+        },
+        {
+          "option": "차량-X축"
+        },
+        {
+          "option": "차량-X-Ray"
+        }
+      ]
+    },
+    {
+      "question": "IEEE 802.11p 프로토콜을 기반으로 하는 통신 표준은 무엇입니까?",
+      "options": [
+        {
+          "option": "5G NR"
+        },
+        {
+          "option": "블루투스 5.0"
+        },
+        {
+          "option": "LTE-V2X"
+        },
+        {
+          "option": "DSRC",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "C-V2X에서 PC5 인터페이스의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "직접 사이드링크 통신",
+          "is_answer": true
+        },
+        {
+          "option": "배터리 충전"
+        },
+        {
+          "option": "클라우드 서버 접속"
+        },
+        {
+          "option": "GPS 위성 링크"
+        }
+      ]
+    },
+    {
+      "question": "V2I 통신에서 '나'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "인터넷"
+        },
+        {
+          "option": "교류"
+        },
+        {
+          "option": "인프라",
+          "is_answer": true
+        },
+        {
+          "option": "지능"
+        }
+      ]
+    },
+    {
+      "question": "차량이 모바일 기기를 소지한 보행자와 직접 통신할 수 있는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "V2P",
+          "is_answer": true
+        },
+        {
+          "option": "V2G"
+        },
+        {
+          "option": "V2V"
+        },
+        {
+          "option": "V2I"
+        }
+      ]
+    },
+    {
+      "question": "DSRC에 비해 C-V2X의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "스펙트럼이 필요하지 않습니다."
+        },
+        {
+          "option": "하드웨어 비용 절감"
+        },
+        {
+          "option": "더욱 단순한 안테나 설계"
+        },
+        {
+          "option": "더 넓은 범위와 더 나은 신뢰성",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DSRC에 일반적으로 사용되는 주파수 대역은 무엇입니까?",
+      "options": [
+        {
+          "option": "2.4GHz"
+        },
+        {
+          "option": "5.9GHz",
+          "is_answer": true
+        },
+        {
+          "option": "900MHz"
+        },
+        {
+          "option": "10GHz"
+        }
+      ]
+    },
+    {
+      "question": "V2V 통신은 무엇을 가능하게 합니까?",
+      "options": [
+        {
+          "option": "차량에서 클라우드로의 업데이트"
+        },
+        {
+          "option": "원격 차량 제어"
+        },
+        {
+          "option": "차량 내 엔터테인먼트 스트리밍"
+        },
+        {
+          "option": "차량 간 안전 데이터 교환",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "5G C-V2X 표준을 정의하는 조직은 어디입니까?",
+      "options": [
+        {
+          "option": "3GPP",
+          "is_answer": true
+        },
+        {
+          "option": "ITU"
+        },
+        {
+          "option": "ISO"
+        },
+        {
+          "option": "IEEE"
+        }
+      ]
+    },
+    {
+      "question": "교차로에서 V2I 통신의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "차량 속도 증가"
+        },
+        {
+          "option": "신호등 타이밍 최적화",
+          "is_answer": true
+        },
+        {
+          "option": "엔진 냉각 개선"
+        },
+        {
+          "option": "연료 탱크 크기 감소"
+        }
+      ]
+    },
+    {
+      "question": "C-V2X에서 '사이드링크'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "위성 기반 내비게이션"
+        },
+        {
+          "option": "엔진에 유선 연결"
+        },
+        {
+          "option": "셀룰러 타워를 통한 통신"
+        },
+        {
+          "option": "기지국 없이 기기 간 직접 통신",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 V2X 기술의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "타이어 공기압 감소"
+        },
+        {
+          "option": "도로 안전 개선",
+          "is_answer": true
+        },
+        {
+          "option": "차량 중량 증가"
+        },
+        {
+          "option": "연료 유형 변경"
+        }
+      ]
+    },
+    {
+      "question": "V2X에서 RSU(Roadside Unit)의 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "차량을 수리하려면"
+        },
+        {
+          "option": "연료를 공급하기 위해"
+        },
+        {
+          "option": "V2I 통신을 촉진하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "자동차를 주차하려면"
+        }
+      ]
+    },
+    {
+      "question": "DSRC에서는 어떤 통신 모드를 사용합니까?",
+      "options": [
+        {
+          "option": "위성 기반"
+        },
+        {
+          "option": "적외선 기반"
+        },
+        {
+          "option": "셀룰러 기반"
+        },
+        {
+          "option": "WLAN 기반",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "V2X 배포의 주요 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "서로 다른 제조업체 간의 상호 운용성",
+          "is_answer": true
+        },
+        {
+          "option": "차량 색상"
+        },
+        {
+          "option": "전기 부족"
+        },
+        {
+          "option": "도로가 너무 많습니다."
+        }
+      ]
+    },
+    {
+      "question": "V2X에서 'Latency'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "차량의 속도"
+        },
+        {
+          "option": "데이터 전송의 시간 지연",
+          "is_answer": true
+        },
+        {
+          "option": "배터리 수명"
+        },
+        {
+          "option": "자동차 사이의 거리"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 V2X 사용 사례는 무엇인가요?",
+      "options": [
+        {
+          "option": "라디오 방송국 선택"
+        },
+        {
+          "option": "창문 선팅"
+        },
+        {
+          "option": "충돌 경고",
+          "is_answer": true
+        },
+        {
+          "option": "좌석 조정"
+        }
+      ]
+    },
+    {
+      "question": "C-V2X는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "차량 대 사물(Vehicle-to-Everything) 컴퓨팅"
+        },
+        {
+          "option": "중앙 집중식 차량 대 모든 것"
+        },
+        {
+          "option": "연결된 차량과 모든 것"
+        },
+        {
+          "option": "셀룰러 차량-모든 것",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "V2X는 어떻게 트래픽 흐름을 개선하나요?",
+      "options": [
+        {
+          "option": "자동차를 더 작게 만들어서"
+        },
+        {
+          "option": "실시간 교통정보를 공유하여",
+          "is_answer": true
+        },
+        {
+          "option": "속도 제한을 높여서"
+        },
+        {
+          "option": "신호등을 없애서"
+        }
+      ]
+    },
+    {
+      "question": "V2P 통신의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "차량 재판매 가치 증가"
+        },
+        {
+          "option": "취약한 도로 이용자 보호",
+          "is_answer": true
+        },
+        {
+          "option": "엔진 소음 감소"
+        },
+        {
+          "option": "자동차 오디오 개선"
+        }
+      ]
+    },
+    {
+      "question": "소형 폼 팩터를 유지하면서 앞 유리에 이미지를 투사하기 위해 AR-HUD에 주로 사용되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "음극선관"
+        },
+        {
+          "option": "기계식 거울"
+        },
+        {
+          "option": "표준 LED 패널"
+        },
+        {
+          "option": "도파관 광학",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "자동차 소프트웨어의 맥락에서 하이퍼바이저의 주요 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "단일 하드웨어 플랫폼에서 여러 운영 체제 실행",
+          "is_answer": true
+        },
+        {
+          "option": "엔진의 마력을 높이다"
+        },
+        {
+          "option": "에어컨 시스템 제어"
+        },
+        {
+          "option": "차량 타이어 공기압 관리"
+        }
+      ]
+    },
+    {
+      "question": "친숙한 앱 기반 인터페이스를 제공하기 위해 최신 디지털 조종석에서 일반적으로 사용되는 OS는 무엇입니까?",
+      "options": [
+        {
+          "option": "FreeBSD"
+        },
+        {
+          "option": "윈도우 95"
+        },
+        {
+          "option": "MS-DOS"
+        },
+        {
+          "option": "안드로이드 자동차 OS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR-HUD에서 실제 포장 도로에 탐색 화살표를 고정하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "디스플레이 밝기 높이기"
+        },
+        {
+          "option": "엔진의 연비 향상"
+        },
+        {
+          "option": "차량 무게 감소"
+        },
+        {
+          "option": "디지털 신호를 실제 세계와 일치시켜 인지 부하 감소",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 디지털 조종석 하이퍼바이저의 주요 요구 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "고속 인터넷 브라우징"
+        },
+        {
+          "option": "자동 주차 센서"
+        },
+        {
+          "option": "소셜 미디어 통합"
+        },
+        {
+          "option": "기능적 안전성 및 도메인 간 격리",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "현대 자동차 인테리어의 맥락에서 '하이퍼스크린'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "뒷좌석 승객을 위한 작은 스크린"
+        },
+        {
+          "option": "전체 대시보드에 걸쳐 있는 크고 연속적인 디스플레이",
+          "is_answer": true
+        },
+        {
+          "option": "속도만 보여주는 화면"
+        },
+        {
+          "option": "홀로그램을 투사하는 스크린"
+        }
+      ]
+    },
+    {
+      "question": "AR-HUD 그래픽을 도로에 맞추는 데 중요한 센서 데이터는 무엇입니까?",
+      "options": [
+        {
+          "option": "창문 와이퍼 속도"
+        },
+        {
+          "option": "객실 온도 센서"
+        },
+        {
+          "option": "타이어 공기압 센서"
+        },
+        {
+          "option": "GPS 및 IMU(관성 측정 장치)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR-HUD에서 도파관을 사용하는 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "왜곡을 최소화하면서 프로젝터에서 운전자의 눈까지 빛을 유도합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "대시보드 전자 장치를 식히려면"
+        },
+        {
+          "option": "햇빛이 실내로 들어오는 것을 차단하기 위해"
+        },
+        {
+          "option": "앞유리에 구조적 지지력을 제공하기 위해"
+        }
+      ]
+    },
+    {
+      "question": "안전이 중요한 운전석 영역을 위해 자동차 산업에서 널리 사용되는 운영 체제는 무엇입니까?",
+      "options": [
+        {
+          "option": "리눅스 민트"
+        },
+        {
+          "option": "iOS"
+        },
+        {
+          "option": "윈도우XP"
+        },
+        {
+          "option": "QNX",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR-HUD 시스템의 맥락에서 '지연 시간'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "투사 영역의 크기"
+        },
+        {
+          "option": "이미지의 색상 심도"
+        },
+        {
+          "option": "디스플레이의 밝기"
+        },
+        {
+          "option": "차량 이동과 AR 그래픽 업데이트 사이의 지연",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "디지털 조종석에서 '도메인 격리'가 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "하드웨어 비용을 줄이기 위해"
+        },
+        {
+          "option": "앱 수를 늘리려면"
+        },
+        {
+          "option": "인포테인먼트 충돌이 안전에 중요한 시스템에 영향을 미치지 않도록 하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "화면을 더 좋게 보이게 하려면"
+        }
+      ]
+    },
+    {
+      "question": "AR-HUD 사양에서 'FOV'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "시야",
+          "is_answer": true
+        },
+        {
+          "option": "시력의 빈도"
+        },
+        {
+          "option": "비디오 프레임"
+        },
+        {
+          "option": "차량의 기능"
+        }
+      ]
+    },
+    {
+      "question": "AR-HUD에서 3D 그래픽 렌더링을 담당하는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "GPU(그래픽 처리 장치)",
+          "is_answer": true
+        },
+        {
+          "option": "배터리"
+        },
+        {
+          "option": "하드 드라이브"
+        },
+        {
+          "option": "냉각팬"
+        }
+      ]
+    },
+    {
+      "question": "기존 아날로그 게이지에 비해 디지털 조종석의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "체중 증가"
+        },
+        {
+          "option": "더 높은 연료 소비"
+        },
+        {
+          "option": "더욱 복잡한 기계적 유지보수"
+        },
+        {
+          "option": "역동적이고 사용자 정의 가능한 정보 디스플레이",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR-HUD 기술에서 'Eye-Box'의 목적은 무엇인가요?",
+      "options": [
+        {
+          "option": "운전자가 AR 영상을 선명하게 볼 수 있는 공간 범위",
+          "is_answer": true
+        },
+        {
+          "option": "프로젝터가 보관되어 있는 상자"
+        },
+        {
+          "option": "지도를 저장하는 영역"
+        },
+        {
+          "option": "배터리 용기"
+        }
+      ]
+    },
+    {
+      "question": "단일 SoC(System on Chip)로 여러 디스플레이를 제어할 수 있는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "기계식 스위치"
+        },
+        {
+          "option": "아날로그 배선"
+        },
+        {
+          "option": "하이퍼바이저 기반 가상화",
+          "is_answer": true
+        },
+        {
+          "option": "수동 케이블 라우팅"
+        }
+      ]
+    },
+    {
+      "question": "밝은 햇빛 조건에 맞게 AR-HUD를 설계할 때 가장 큰 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "투사된 이미지의 높은 대비와 가시성 유지",
+          "is_answer": true
+        },
+        {
+          "option": "유리창 깨짐 방지"
+        },
+        {
+          "option": "대시보드 무게 증가"
+        },
+        {
+          "option": "자동차 크기 줄이기"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 Android Automotive OS의 일반적인 기능은 무엇인가요?",
+      "options": [
+        {
+          "option": "모든 기능을 사용하려면 별도의 휴대폰이 필요합니다."
+        },
+        {
+          "option": "수동변속기에서만 작동"
+        },
+        {
+          "option": "통합 Google 어시스턴트 및 Play 스토어",
+          "is_answer": true
+        },
+        {
+          "option": "블루투스를 지원하지 않습니다"
+        }
+      ]
+    },
+    {
+      "question": "AR-HUD 광학에서 '도파관'의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "시야를 넓혀 운전자의 눈에 빛을 투사합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "자동차를 인터넷에 연결하려면"
+        },
+        {
+          "option": "차량의 속도를 측정하려면"
+        },
+        {
+          "option": "음악 파일을 저장하려면"
+        }
+      ]
+    },
+    {
+      "question": "디지털 조종석의 '계기판' 디스플레이의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "승객을 위한 영화 재생"
+        },
+        {
+          "option": "차량 속도, RPM, 경고등 표시",
+          "is_answer": true
+        },
+        {
+          "option": "엔진 온도 제어"
+        },
+        {
+          "option": "좌석 위치 조정"
+        }
+      ]
+    },
+    {
+      "question": "타이어 공기압을 측정하기 위해 Direct TPMS가 사용하는 기본 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "타이어의 진동 주파수 측정"
+        },
+        {
+          "option": "타이어 또는 밸브 스템 내부에 장착된 압력 센서",
+          "is_answer": true
+        },
+        {
+          "option": "ABS 센서의 휠 속도 데이터 분석"
+        },
+        {
+          "option": "광학 카메라를 사용하여 타이어 측벽 검사"
+        }
+      ]
+    },
+    {
+      "question": "간접 TPMS는 타이어 공기압 부족을 어떻게 감지합니까?",
+      "options": [
+        {
+          "option": "타이어 내부 공기의 온도를 측정하여"
+        },
+        {
+          "option": "휠 허브에 레이저 센서를 사용하여"
+        },
+        {
+          "option": "타이어 내부에 무선 주파수 송신기를 사용하여"
+        },
+        {
+          "option": "ABS 센서를 통해 휠 회전 속도의 변화를 모니터링하여",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "직접 TPMS에는 필요하지만 간접 TPMS에는 필요하지 않은 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "대시보드 경고등"
+        },
+        {
+          "option": "전자 제어 장치(ECU)"
+        },
+        {
+          "option": "ABS 휠 속도 센서"
+        },
+        {
+          "option": "각 바퀴의 배터리 구동식 압력 센서",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "간접 TPMS가 감지하는 공기압 부족 타이어의 물리적 변화는 무엇입니까?",
+      "options": [
+        {
+          "option": "롤링 반경 감소",
+          "is_answer": true
+        },
+        {
+          "option": "타이어 공기 온도 감소"
+        },
+        {
+          "option": "타이어 색상의 변화"
+        },
+        {
+          "option": "타이어 무게 증가"
+        }
+      ]
+    },
+    {
+      "question": "간접 TPMS에 비해 직접 TPMS의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "실제 타이어 공기압 판독값을 제공합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "제작비가 더 저렴해요"
+        },
+        {
+          "option": "타이어 교체 후 캘리브레이션이 더 쉽습니다."
+        },
+        {
+          "option": "배터리가 필요하지 않습니다."
+        }
+      ]
+    },
+    {
+      "question": "간접 TPMS는 타이어 공기압을 어떻게 확인합니까?",
+      "options": [
+        {
+          "option": "차량의 서스펜션 높이를 모니터링하여"
+        },
+        {
+          "option": "무선 신호 강도를 측정하여"
+        },
+        {
+          "option": "다른 바퀴에 비해 빠른 회전속도를 감지하여",
+          "is_answer": true
+        },
+        {
+          "option": "타이어 내부 압력 센서를 점검하여"
+        }
+      ]
+    },
+    {
+      "question": "간접 TPMS의 제한 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "바퀴에 값비싼 센서가 필요하다"
+        },
+        {
+          "option": "실제 압력값을 측정할 수 없습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "전파탑의 간섭을 받기 쉽습니다."
+        },
+        {
+          "option": "차량이 주차되어 있을 때만 작동됩니다."
+        }
+      ]
+    },
+    {
+      "question": "직접 TPMS 센서는 일반적으로 어떤 기술을 사용하여 데이터를 전송합니까?",
+      "options": [
+        {
+          "option": "적외선 신호"
+        },
+        {
+          "option": "무선 주파수(RF)",
+          "is_answer": true
+        },
+        {
+          "option": "초음파"
+        },
+        {
+          "option": "블루투스 저에너지"
+        }
+      ]
+    },
+    {
+      "question": "압력이 감소하면 타이어의 회전 반경은 어떻게 되나요?",
+      "options": [
+        {
+          "option": "감소한다",
+          "is_answer": true
+        },
+        {
+          "option": "증가한다"
+        },
+        {
+          "option": "일정하게 유지됩니다"
+        },
+        {
+          "option": "무작위로 변동합니다"
+        }
+      ]
+    },
+    {
+      "question": "타이어 공기압을 모니터링하는 데 일반적으로 어떤 시스템이 더 정확하다고 간주됩니까?",
+      "options": [
+        {
+          "option": "두 시스템 모두 정확하지 않습니다."
+        },
+        {
+          "option": "다이렉트 TPMS",
+          "is_answer": true
+        },
+        {
+          "option": "간접 TPMS"
+        },
+        {
+          "option": "둘 다 똑같이 정확합니다."
+        }
+      ]
+    },
+    {
+      "question": "Direct TPMS 센서에 대한 일반적인 유지 관리 요구 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "ABS 수동 재보정"
+        },
+        {
+          "option": "배터리 교체",
+          "is_answer": true
+        },
+        {
+          "option": "센서에 가스 채우기"
+        },
+        {
+          "option": "타이어 트레드 청소"
+        }
+      ]
+    },
+    {
+      "question": "간접 TPMS는 어떤 기존 차량 시스템에 의존합니까?",
+      "options": [
+        {
+          "option": "파워 스티어링 시스템"
+        },
+        {
+          "option": "엔진 제어 모듈(ECM)"
+        },
+        {
+          "option": "에어백 제어 장치"
+        },
+        {
+          "option": "잠김 방지 제동 시스템(ABS)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "간접 TPMS가 잘못된 경보를 트리거할 수 있는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "헤드라이트 켜기"
+        },
+        {
+          "option": "라디오 방송국 변경"
+        },
+        {
+          "option": "에어컨을 사용하면"
+        },
+        {
+          "option": "울퉁불퉁하거나 미끄러운 노면에서 운전",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "직접 TPMS 센서는 어떤 추가 매개변수도 측정할 수 있습니까?",
+      "options": [
+        {
+          "option": "타이어 온도",
+          "is_answer": true
+        },
+        {
+          "option": "차량 속도"
+        },
+        {
+          "option": "연료 소비"
+        },
+        {
+          "option": "브레이크 패드 마모"
+        }
+      ]
+    },
+    {
+      "question": "간접 TPMS의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "더 높은 정확도"
+        },
+        {
+          "option": "온도 측정 능력"
+        },
+        {
+          "option": "비용 절감 및 유지 관리 감소",
+          "is_answer": true
+        },
+        {
+          "option": "더 빠른 응답 시간"
+        }
+      ]
+    },
+    {
+      "question": "타이어 교체 시 다이렉트 TPMS는 어떻게 해야 하나요?",
+      "options": [
+        {
+          "option": "ABS를 교체해야 합니다."
+        },
+        {
+          "option": "스티어링 정렬을 변경해야 합니다."
+        },
+        {
+          "option": "센서를 다시 학습하거나 재설정해야 할 수도 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "엔진을 튜닝해야합니다"
+        }
+      ]
+    },
+    {
+      "question": "타이어 마모와 다양한 타이어 크기에 더 민감한 시스템은 무엇입니까?",
+      "options": [
+        {
+          "option": "다이렉트 TPMS"
+        },
+        {
+          "option": "간접 TPMS",
+          "is_answer": true
+        },
+        {
+          "option": "둘다 예민하지 않음"
+        },
+        {
+          "option": "둘다 똑같이 예민함"
+        }
+      ]
+    },
+    {
+      "question": "직접 TPMS 센서는 일반적으로 어디에 장착됩니까?",
+      "options": [
+        {
+          "option": "밸브 스템 또는 림 내부에 부착됨",
+          "is_answer": true
+        },
+        {
+          "option": "엔진룸 내부"
+        },
+        {
+          "option": "차축에"
+        },
+        {
+          "option": "브레이크 로터에"
+        }
+      ]
+    },
+    {
+      "question": "Direct TPMS에서 'Direct'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "엔진에 직접 연결"
+        },
+        {
+          "option": "타이어에 직접 시각적으로 표시"
+        },
+        {
+          "option": "센서를 통한 압력 직접 측정",
+          "is_answer": true
+        },
+        {
+          "option": "타이어의 직접 팽창"
+        }
+      ]
+    },
+    {
+      "question": "간접 TPMS를 사용하는 차량의 경우, 타이어 공기압 조정 후 운전자는 어떻게 해야 하나요?",
+      "options": [
+        {
+          "option": "타이어를 바꾸세요"
+        },
+        {
+          "option": "한 시간 동안 고속으로 운전하세요."
+        },
+        {
+          "option": "차량 메뉴를 통해 TPMS 시스템 재설정",
+          "is_answer": true
+        },
+        {
+          "option": "ABS 센서 교체"
+        }
+      ]
+    },
+    {
+      "question": "EU 필수 eCall 시스템의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "엔터테인먼트 스트리밍을 제공하기 위해"
+        },
+        {
+          "option": "차량 내비게이션 지도를 업데이트하려면"
+        },
+        {
+          "option": "사고 발생 시 응급 서비스에 자동으로 알리려면",
+          "is_answer": true
+        },
+        {
+          "option": "차량 연료 소비를 추적하려면"
+        }
+      ]
+    },
+    {
+      "question": "긴급 상황 시 eCall 시스템은 일반적으로 어떤 데이터 세트를 전송합니까?",
+      "options": [
+        {
+          "option": "엔진오일 브랜드 정보"
+        },
+        {
+          "option": "운전자의 소셜 미디어 기록"
+        },
+        {
+          "option": "자동차 보험료 내역"
+        },
+        {
+          "option": "GPS 좌표를 포함한 최소 데이터 세트(MSD)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "EU eCall 시스템과 동등한 러시아 시스템은 무엇입니까?",
+      "options": [
+        {
+          "option": "RU-콜"
+        },
+        {
+          "option": "스푸트니크-SOS"
+        },
+        {
+          "option": "시대-글로나스",
+          "is_answer": true
+        },
+        {
+          "option": "GLONASS-긴급"
+        }
+      ]
+    },
+    {
+      "question": "eCall 시스템은 일반적으로 어떻게 긴급 통화를 실행합니까?",
+      "options": [
+        {
+          "option": "차량이 고속에 도달하면서"
+        },
+        {
+          "option": "운전자가 수동으로 경적을 누르면"
+        },
+        {
+          "option": "에어백 전개나 심한 충격 센서를 감지하여",
+          "is_answer": true
+        },
+        {
+          "option": "엔진 온도 상승으로"
+        }
+      ]
+    },
+    {
+      "question": "물류 회사를 위한 차량 텔레매틱스의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "실시간 차량 추적 및 성능 모니터링",
+          "is_answer": true
+        },
+        {
+          "option": "화물 무게 증가"
+        },
+        {
+          "option": "사용되는 타이어 수 줄이기"
+        },
+        {
+          "option": "차량 색상 변경"
+        }
+      ]
+    },
+    {
+      "question": "eCall이 차량의 위치를 제공하는 데 꼭 필요한 기술은 무엇인가요?",
+      "options": [
+        {
+          "option": "열쇠 없는 출입"
+        },
+        {
+          "option": "블루투스"
+        },
+        {
+          "option": "GNSS(지구 항법 위성 시스템)",
+          "is_answer": true
+        },
+        {
+          "option": "AM/FM 라디오"
+        }
+      ]
+    },
+    {
+      "question": "텔레매틱스 맥락에서 '원격 진단'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "자동차 실내 디자인 변경"
+        },
+        {
+          "option": "원격으로 차량을 운전"
+        },
+        {
+          "option": "무선으로 차량 상태 모니터링",
+          "is_answer": true
+        },
+        {
+          "option": "자동차 외부 청소"
+        }
+      ]
+    },
+    {
+      "question": "eCall이 실행되었지만 운전자가 의식을 잃은 경우 어떻게 됩니까?",
+      "options": [
+        {
+          "option": "시스템은 자동으로 위치 및 차량 데이터를 PSAP로 전송합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "통화가 자동으로 끊어집니다"
+        },
+        {
+          "option": "시스템은 미리 녹음된 메시지를 운전자에게 재생합니다."
+        },
+        {
+          "option": "차량이 엔진을 끈다"
+        }
+      ]
+    },
+    {
+      "question": "eCall 생태계에서 PSAP는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "개인 안전 경고 프로토콜"
+        },
+        {
+          "option": "개인 시스템 액세스 포인트"
+        },
+        {
+          "option": "공공 서비스 액세스 포인트"
+        },
+        {
+          "option": "공공 안전 대응 지점",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "eCall 시스템에서는 주로 어떤 통신 네트워크를 사용합니까?",
+      "options": [
+        {
+          "option": "위성 TV"
+        },
+        {
+          "option": "셀룰러 모바일 네트워크(GSM/LTE/5G)",
+          "is_answer": true
+        },
+        {
+          "option": "로컬 Wi-Fi"
+        },
+        {
+          "option": "블루투스 메시"
+        }
+      ]
+    },
+    {
+      "question": "텔레매틱스는 연료 관리에 어떻게 도움이 됩니까?",
+      "options": [
+        {
+          "option": "연료에 첨가제를 첨가하여"
+        },
+        {
+          "option": "연료 종류를 바꾸면"
+        },
+        {
+          "option": "공회전 시간 및 운전 행동을 추적하여",
+          "is_answer": true
+        },
+        {
+          "option": "연료탱크 크기를 늘려서"
+        }
+      ]
+    },
+    {
+      "question": "eCall을 수동으로 활성화할 수 있습니까?",
+      "options": [
+        {
+          "option": "아니요, 엄격히 자동입니다."
+        },
+        {
+          "option": "차를 주차한 경우에만"
+        },
+        {
+          "option": "경찰에 의해서만"
+        },
+        {
+          "option": "예, 차량의 SOS 버튼을 통해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "운전자 안전과 관련하여 차량 텔레매틱스의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "급제동 등 위험한 운전 행동 감소",
+          "is_answer": true
+        },
+        {
+          "option": "운전자의 개인 전화 통화 모니터링"
+        },
+        {
+          "option": "운전자 수 늘리기"
+        },
+        {
+          "option": "운전자의 속도를 0으로 제한"
+        }
+      ]
+    },
+    {
+      "question": "텔레매틱스 장치에서 GPS 신호 수신을 담당하는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리 모니터"
+        },
+        {
+          "option": "GNSS 수신기",
+          "is_answer": true
+        },
+        {
+          "option": "에어백 센서"
+        },
+        {
+          "option": "엔진 제어 장치"
+        }
+      ]
+    },
+    {
+      "question": "차량 텔레매틱스의 '지오펜스'란 무엇입니까?",
+      "options": [
+        {
+          "option": "함대의 경비원"
+        },
+        {
+          "option": "자동차 경보기의 일종"
+        },
+        {
+          "option": "실제 지리적 영역에 대한 가상 경계",
+          "is_answer": true
+        },
+        {
+          "option": "주차장 주변의 물리적 울타리"
+        }
+      ]
+    },
+    {
+      "question": "EU의 신차에 eCall이 필수인 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "응급 서비스에 대한 응답 시간을 줄이기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "보험료를 더 높게 청구하려면"
+        },
+        {
+          "option": "자동차 판매를 늘리기 위해"
+        },
+        {
+          "option": "마케팅을 위해 운전자의 위치를 추적하기 위해"
+        }
+      ]
+    },
+    {
+      "question": "eCall 시스템에서 셀룰러 모뎀의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "음악을 재생하려면"
+        },
+        {
+          "option": "엔진을 식히기 위해"
+        },
+        {
+          "option": "배터리를 충전하려면"
+        },
+        {
+          "option": "MSD를 PSAP로 전송하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 고급 차량 텔레매틱스의 공통 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "자동차 페인트 색상 변경"
+        },
+        {
+          "option": "자동 세차"
+        },
+        {
+          "option": "수동 타이어 공기압 점검"
+        },
+        {
+          "option": "운전자 행동 분석",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "eCall에서 'MSD'는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "최소 데이터 세트",
+          "is_answer": true
+        },
+        {
+          "option": "모바일 서비스 장치"
+        },
+        {
+          "option": "최대 시스템 세부 정보"
+        },
+        {
+          "option": "주요 안전 데이터베이스"
+        }
+      ]
+    },
+    {
+      "question": "텔레매틱스는 차량 유지 관리에 어떻게 도움이 됩니까?",
+      "options": [
+        {
+          "option": "자동차를 칠함으로써"
+        },
+        {
+          "option": "엔진청소를 해서"
+        },
+        {
+          "option": "자동차를 물리적으로 수리함으로써"
+        },
+        {
+          "option": "예정된 서비스 요구 사항을 소유주에게 알림으로써",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PERCLOS 지수는 운전자 모니터링 시스템에서 주로 무엇을 측정합니까?",
+      "options": [
+        {
+          "option": "스티어링 휠 그립 압력"
+        },
+        {
+          "option": "시간 경과에 따른 눈꺼풀 닫힘 비율",
+          "is_answer": true
+        },
+        {
+          "option": "차량 속도 변동"
+        },
+        {
+          "option": "기내 온도 수준"
+        }
+      ]
+    },
+    {
+      "question": "객실 감지에 근적외선(NIR) 카메라가 선호되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "고해상도 컬러 이미지를 제공합니다."
+        },
+        {
+          "option": "외부 도로 위험을 감지할 수 있습니다."
+        },
+        {
+          "option": "일반 카메라보다 가격이 저렴해요"
+        },
+        {
+          "option": "저조도 및 어두운 조건에서 효과적으로 작동합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "스티어링 휠에 있는 정전식 터치 센서의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "스티어링 감도를 조정하려면"
+        },
+        {
+          "option": "인포테인먼트 볼륨을 조절하려면"
+        },
+        {
+          "option": "운전자의 심박수를 측정하려면"
+        },
+        {
+          "option": "운전자의 손이 운전대에 있는지 감지하기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CPD(어린이 존재 감지) 레이더 기술의 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "뜨거운 차 안에 어린이를 방치해 발생하는 우발적인 열사병",
+          "is_answer": true
+        },
+        {
+          "option": "보행자와의 충돌"
+        },
+        {
+          "option": "무단 엔진 시동"
+        },
+        {
+          "option": "차량 도난"
+        }
+      ]
+    },
+    {
+      "question": "운전자의 주의를 산만하게 하는 요소를 평가하기 위해 실내 카메라로 일반적으로 추적하는 생체 인식 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "음성 피치"
+        },
+        {
+          "option": "신발 사이즈"
+        },
+        {
+          "option": "지문 패턴"
+        },
+        {
+          "option": "시선 방향",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DMS의 '머리 자세' 추정은 무엇을 식별하는 데 도움이 됩니까?",
+      "options": [
+        {
+          "option": "운전자가 선호하는 좌석 위치"
+        },
+        {
+          "option": "운전자가 도로에서 먼 곳을 바라보고 있는 경우",
+          "is_answer": true
+        },
+        {
+          "option": "운전자의 키"
+        },
+        {
+          "option": "운전자의 머리색"
+        }
+      ]
+    },
+    {
+      "question": "어린이 존재 감지에 카메라보다 레이더가 선호되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "레이더는 안면인식에 더 뛰어나다"
+        },
+        {
+          "option": "레이더는 제조 비용이 저렴합니다."
+        },
+        {
+          "option": "레이더는 아이의 나이를 식별할 수 있습니다."
+        },
+        {
+          "option": "레이더는 실내 장식품을 통한 호흡과 같은 미세한 움직임을 감지할 수 있습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "현대 자동차에서 DMS의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "타이어 공기압 개선"
+        },
+        {
+          "option": "연료 소비 최적화"
+        },
+        {
+          "option": "오디오 시스템 품질 향상"
+        },
+        {
+          "option": "운전자의 주의력 및 주의력 모니터링",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DMS 졸음 경고를 유발할 가능성이 가장 높은 조건은 무엇입니까?",
+      "options": [
+        {
+          "option": "높은 객실 온도"
+        },
+        {
+          "option": "잦은 차선 변경"
+        },
+        {
+          "option": "급가속"
+        },
+        {
+          "option": "자주 그리고 장기간 눈꺼풀을 닫는다",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "정전용량형 센서는 스티어링 휠에 있는 손을 어떻게 감지합니까?",
+      "options": [
+        {
+          "option": "초음파를 이용하여"
+        },
+        {
+          "option": "열 신호를 추적하여"
+        },
+        {
+          "option": "압력 감지 스위치를 사용하여"
+        },
+        {
+          "option": "전기 용량의 변화를 측정하여",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DMS의 실내 카메라에 대한 일반적인 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "GPS와의 통합"
+        },
+        {
+          "option": "낮은 전력 소비"
+        },
+        {
+          "option": "선글라스나 안면 마스크로 인한 폐색",
+          "is_answer": true
+        },
+        {
+          "option": "높은 처리 속도"
+        }
+      ]
+    },
+    {
+      "question": "'깜박임 빈도' 분석은 운전자의 판단에 어떤 도움을 주나요?",
+      "options": [
+        {
+          "option": "운전 경험 수준"
+        },
+        {
+          "option": "피로 또는 졸음의 정도",
+          "is_answer": true
+        },
+        {
+          "option": "신호등에 대한 반응 시간"
+        },
+        {
+          "option": "선호하는 음악 장르"
+        }
+      ]
+    },
+    {
+      "question": "주차된 차량에서 생명체의 존재를 감지하는 데 사용되는 기술은 무엇입니까?",
+      "options": [
+        {
+          "option": "무게에 민감한 시트 매트"
+        },
+        {
+          "option": "밀리미터파 레이더",
+          "is_answer": true
+        },
+        {
+          "option": "광학 레이저 스캐닝"
+        },
+        {
+          "option": "음향 진동 센서"
+        }
+      ]
+    },
+    {
+      "question": "DMS를 ADAS와 통합하는 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "차량의 최고 속도를 높이려면"
+        },
+        {
+          "option": "보험 비용을 줄이기 위해"
+        },
+        {
+          "option": "운전자의 주의가 산만할 때 개입하여 안전을 강화합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "자동차의 미적 매력을 향상시키기 위해"
+        }
+      ]
+    },
+    {
+      "question": "DMS는 객실 이미지와 관련된 개인 정보 보호 문제를 어떻게 처리합니까?",
+      "options": [
+        {
+          "option": "클라우드 저장소 없이 장치에서 로컬로 데이터를 처리함으로써",
+          "is_answer": true
+        },
+        {
+          "option": "제조사와 이미지를 공유함으로써"
+        },
+        {
+          "option": "카메라를 영구적으로 비활성화하여"
+        },
+        {
+          "option": "모든 이미지를 클라우드에 저장하여"
+        }
+      ]
+    },
+    {
+      "question": "DMS의 맥락에서 '주의 분산 이벤트'란 무엇입니까?",
+      "options": [
+        {
+          "option": "라디오 방송국 변경"
+        },
+        {
+          "option": "오랫동안 도로에서 눈을 떼고",
+          "is_answer": true
+        },
+        {
+          "option": "에어컨을 켜는 중"
+        },
+        {
+          "option": "사이드 미러 조정"
+        }
+      ]
+    },
+    {
+      "question": "옷을 통해 심박수를 감지하는 데 가장 효과적인 센서 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "초광대역(UWB) 레이더",
+          "is_answer": true
+        },
+        {
+          "option": "정전식 터치 센서"
+        },
+        {
+          "option": "적외선 열 센서"
+        },
+        {
+          "option": "광학 카메라"
+        }
+      ]
+    },
+    {
+      "question": "자율주행차에서 'Cabin Sensing' 시스템의 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "승객이 통제권을 넘겨받을 준비가 되었는지 확인",
+          "is_answer": true
+        },
+        {
+          "option": "타이어 트레드 최적화"
+        },
+        {
+          "option": "배터리 온도 관리"
+        },
+        {
+          "option": "스티어링 휠 제어"
+        }
+      ]
+    },
+    {
+      "question": "스티어링 휠 정전식 센서는 손의 존재 외에 무엇을 감지합니까?",
+      "options": [
+        {
+          "option": "운전자의 혈압"
+        },
+        {
+          "option": "손 그립 위치 및 접촉 면적",
+          "is_answer": true
+        },
+        {
+          "option": "기내 습도"
+        },
+        {
+          "option": "운전자의 체중"
+        }
+      ]
+    },
+    {
+      "question": "PERCLOS가 졸음에 대한 강력한 지표로 간주되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "이는 생리적 졸음과 밀접한 관련이 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "카메라가 필요하지 않습니다"
+        },
+        {
+          "option": "마이크로 측정하기 쉽습니다."
+        },
+        {
+          "option": "조명 조건에 영향을 받지 않습니다."
+        }
+      ]
+    },
+    {
+      "question": "최신 EV 열 관리 시스템에서 '옥토밸브'의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "전기 모터의 속도를 제어하려면"
+        },
+        {
+          "option": "배터리, 실내 및 모터 루프 사이에 냉각수를 지능적으로 라우팅합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "타이어 공기압을 자동으로 조절하려면"
+        },
+        {
+          "option": "배터리 팩의 전압을 높이려면"
+        }
+      ]
+    },
+    {
+      "question": "전기 자동차에서 저항성 히터보다 히트펌프가 선호되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "제조 비용이 더 저렴합니다."
+        },
+        {
+          "option": "훨씬 더 에너지 효율적입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "그들은 더 많은 열을 생산합니다"
+        },
+        {
+          "option": "냉각수가 필요하지 않습니다."
+        }
+      ]
+    },
+    {
+      "question": "EV 배터리 열 관리 시스템에서 냉각판의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "AC 전원을 DC 전원으로 변환하려면"
+        },
+        {
+          "option": "잉여 전기 에너지를 저장하려면"
+        },
+        {
+          "option": "냉매 루프와 배터리 냉각수 루프 사이에서 열을 전달하려면",
+          "is_answer": true
+        },
+        {
+          "option": "배터리를 더 빨리 충전하려면"
+        }
+      ]
+    },
+    {
+      "question": "EV의 전력 전자 장치를 냉각하는 데 일반적으로 사용되는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "수동 방사선"
+        },
+        {
+          "option": "직접 오일 주입"
+        },
+        {
+          "option": "액체 냉각 루프",
+          "is_answer": true
+        },
+        {
+          "option": "공냉식 핀만 해당"
+        }
+      ]
+    },
+    {
+      "question": "공냉식에 비해 EV 배터리 액체 냉각의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "셀 전반에 걸쳐 더욱 균일한 온도 분포",
+          "is_answer": true
+        },
+        {
+          "option": "더욱 단순한 시스템 아키텍처"
+        },
+        {
+          "option": "펌프가 필요없어요"
+        },
+        {
+          "option": "차량 무게 감소"
+        }
+      ]
+    },
+    {
+      "question": "전기차 히트펌프 시스템에서 '역회전 밸브'는 어떤 역할을 할까요?",
+      "options": [
+        {
+          "option": "충전 전류를 조절합니다"
+        },
+        {
+          "option": "객실 팬 속도를 제어합니다."
+        },
+        {
+          "option": "난방 및 냉방 모드 간 시스템 전환",
+          "is_answer": true
+        },
+        {
+          "option": "배터리 전압을 높인다"
+        }
+      ]
+    },
+    {
+      "question": "EV 배터리를 특정 온도 범위 내로 유지하는 것이 왜 중요한가요?",
+      "options": [
+        {
+          "option": "배터리 수명과 성능을 극대화하려면",
+          "is_answer": true
+        },
+        {
+          "option": "타이어 접지력을 높이려면"
+        },
+        {
+          "option": "배터리 무게를 줄이기 위해"
+        },
+        {
+          "option": "차가 움직이지 않도록"
+        }
+      ]
+    },
+    {
+      "question": "EV 열 시스템에서 냉각수 펌프의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리 및 전력 전자 장치를 통해 냉각수를 순환시키려면",
+          "is_answer": true
+        },
+        {
+          "option": "앞유리를 청소하려면"
+        },
+        {
+          "option": "타이어에 공기를 주입하려면"
+        },
+        {
+          "option": "모터에 필요한 전기를 생산하려면"
+        }
+      ]
+    },
+    {
+      "question": "최신 EV 히트펌프 시스템에 일반적으로 사용되는 냉매는 무엇입니까?",
+      "options": [
+        {
+          "option": "R-1234yf",
+          "is_answer": true
+        },
+        {
+          "option": "R-22"
+        },
+        {
+          "option": "R-12"
+        },
+        {
+          "option": "암모니아"
+        }
+      ]
+    },
+    {
+      "question": "EV 냉각 루프에서 팽창 밸브의 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "냉각수 펌프의 속도를 높이려면"
+        },
+        {
+          "option": "냉각수를 필터링하려면"
+        },
+        {
+          "option": "잉여 절삭유를 보관하려면"
+        },
+        {
+          "option": "냉각을 원활하게 하기 위해 냉매의 압력을 낮추기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "EV 열 관리 측면에서 '폐열 회수'란 무엇인가요?",
+      "options": [
+        {
+          "option": "모터/인버터의 열을 사용하여 실내를 따뜻하게 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "모든 열을 대기 중으로 방출"
+        },
+        {
+          "option": "연료를 태워 배터리를 가열합니다"
+        },
+        {
+          "option": "태양광 패널을 이용해 자동차 난방하기"
+        }
+      ]
+    },
+    {
+      "question": "EV에서 전력 전자 장치에 냉각이 필요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "과열을 방지하고 효율성을 유지하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "차를 더 멋있게 보이게 하려면"
+        },
+        {
+          "option": "자동차의 무게를 늘리려면"
+        },
+        {
+          "option": "배터리 수명을 줄이려면"
+        }
+      ]
+    },
+    {
+      "question": "EV 열 시스템에서 라디에이터의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리를 충전하려면"
+        },
+        {
+          "option": "객실에 열을 발생시키기 위해"
+        },
+        {
+          "option": "냉각수를 보관하려면"
+        },
+        {
+          "option": "냉각수의 열을 외부 공기로 방출하기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "EV 배터리가 너무 차가워지면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "내부 저항이 증가하여 전력 출력이 감소합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "배터리가 폭발해요"
+        },
+        {
+          "option": "냉각 시스템이 작동을 멈춥니다."
+        },
+        {
+          "option": "차가 빨라진다"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 EV에 사용되는 일반적인 냉각수는 무엇입니까?",
+      "options": [
+        {
+          "option": "엔진오일"
+        },
+        {
+          "option": "순수 가솔린"
+        },
+        {
+          "option": "브레이크액"
+        },
+        {
+          "option": "물-글리콜 혼합물",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "EV에서 PTC 히터의 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리를 식히려면"
+        },
+        {
+          "option": "바퀴를 조종하려면"
+        },
+        {
+          "option": "휴대폰을 충전하려면"
+        },
+        {
+          "option": "추가 객실 난방을 제공하기 위해",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "EV 배터리 관리 시스템(BMS)은 열 시스템과 어떻게 상호 작용합니까?",
+      "options": [
+        {
+          "option": "셀 온도를 모니터링하고 냉각/가열 명령을 내립니다.",
+          "is_answer": true
+        },
+        {
+          "option": "앞유리 와이퍼를 제어합니다."
+        },
+        {
+          "option": "타이어 공기압을 관리해줍니다"
+        },
+        {
+          "option": "라디오 볼륨을 조절합니다."
+        }
+      ]
+    },
+    {
+      "question": "EV에서 '냉각기'의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리 단자를 청소하려면"
+        },
+        {
+          "option": "에어컨 냉매를 이용해 배터리를 식히려면",
+          "is_answer": true
+        },
+        {
+          "option": "모터 토크를 높이려면"
+        },
+        {
+          "option": "객실을 난방하려면"
+        }
+      ]
+    },
+    {
+      "question": "DC 고속 충전 중에 열 관리가 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "충전기가 더 빨라지네요"
+        },
+        {
+          "option": "차량이 잠기는 것을 방지해 줍니다."
+        },
+        {
+          "option": "높은 전류는 배터리에 상당한 열을 발생시킵니다.",
+          "is_answer": true
+        },
+        {
+          "option": "오디오 품질을 향상시킵니다."
+        }
+      ]
+    },
+    {
+      "question": "통합 열 관리 시스템의 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "차량 무게 증가"
+        },
+        {
+          "option": "더 많은 부품으로 인한 복잡성 증가"
+        },
+        {
+          "option": "배터리 범위 감소"
+        },
+        {
+          "option": "부품 간 열 공유로 효율성 향상",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "전기 자동차에서 동적 토크 벡터링의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "총 배터리 용량을 늘리려면"
+        },
+        {
+          "option": "전기모터의 무게를 줄이기 위해"
+        },
+        {
+          "option": "AC 전원을 DC 전원으로 변환하려면"
+        },
+        {
+          "option": "핸들링 향상을 위해 각 휠의 토크를 독립적으로 제어합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "회전을 돕기 위해 토크 벡터링 시스템으로부터 바깥쪽 바퀴는 무엇을 수신합니까?",
+      "options": [
+        {
+          "option": "포지티브 토크",
+          "is_answer": true
+        },
+        {
+          "option": "제로 토크"
+        },
+        {
+          "option": "네거티브 토크"
+        },
+        {
+          "option": "일정한 제동력"
+        }
+      ]
+    },
+    {
+      "question": "회전하는 동안 안쪽 바퀴에 음의 토크를 적용하면 어떤 효과가 있습니까?",
+      "options": [
+        {
+          "option": "차량의 언더스티어를 유발합니다."
+        },
+        {
+          "option": "차량이 코너로 회전하는 데 도움이 됩니다.",
+          "is_answer": true
+        },
+        {
+          "option": "전송을 잠급니다."
+        },
+        {
+          "option": "회전반경을 늘려줍니다"
+        }
+      ]
+    },
+    {
+      "question": "토크 벡터링 컨트롤러가 요 모멘트를 계산하는 데 가장 중요한 센서 데이터는 무엇입니까?",
+      "options": [
+        {
+          "option": "기내 온도"
+        },
+        {
+          "option": "조향 각도 및 요율",
+          "is_answer": true
+        },
+        {
+          "option": "앞유리 와이퍼 속도"
+        },
+        {
+          "option": "무선 주파수"
+        }
+      ]
+    },
+    {
+      "question": "기계적 미끄럼 방지 차동 장치에 비해 '전기 차동 장치'의 주요 장점은 무엇입니까?",
+      "options": [
+        {
+          "option": "제조 비용 절감"
+        },
+        {
+          "option": "물리적 클러치 플레이트에 대한 요구 사항"
+        },
+        {
+          "option": "더 높은 기계적 마찰"
+        },
+        {
+          "option": "더 빠른 응답 시간과 정확한 토크 분배",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "토크 벡터링은 미끄러운 노면에서 차량 안정성을 어떻게 향상시킵니까?",
+      "options": [
+        {
+          "option": "견인력이 더 좋은 바퀴에 토크를 조정함으로써",
+          "is_answer": true
+        },
+        {
+          "option": "차량 높이를 높여서"
+        },
+        {
+          "option": "모든 바퀴를 동시에 잠그면"
+        },
+        {
+          "option": "배터리를 끄면서"
+        }
+      ]
+    },
+    {
+      "question": "차량 역학의 맥락에서 '요(yaw)'란 무엇입니까?",
+      "options": [
+        {
+          "option": "서스펜션의 수직 이동"
+        },
+        {
+          "option": "차량의 전진 속도"
+        },
+        {
+          "option": "수직축을 중심으로 차량의 회전",
+          "is_answer": true
+        },
+        {
+          "option": "헤드라이트의 각도"
+        }
+      ]
+    },
+    {
+      "question": "듀얼 후방 모터가 단일 모터 설정보다 더 나은 토크 벡터링을 허용하는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "타이어가 필요하지 않습니다."
+        },
+        {
+          "option": "그들은 전기를 덜 소비합니다"
+        },
+        {
+          "option": "각 뒷바퀴를 독립적으로 제어할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "그들은 항상 더 가벼워요"
+        }
+      ]
+    },
+    {
+      "question": "토크 벡터링 시스템이 언더스티어를 감지하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "바깥쪽 뒷바퀴에 더 많은 토크를 적용합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "총 전력 출력을 0으로 줄입니다."
+        },
+        {
+          "option": "스티어링 휠 무게가 증가합니다."
+        },
+        {
+          "option": "앞바퀴 안쪽에 더 많은 토크를 가합니다."
+        }
+      ]
+    },
+    {
+      "question": "전기 자동차의 토크 분포 관리를 담당하는 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "차량 제어 장치(VCU)",
+          "is_answer": true
+        },
+        {
+          "option": "충전 포트"
+        },
+        {
+          "option": "브레이크 페달"
+        },
+        {
+          "option": "앞유리"
+        }
+      ]
+    },
+    {
+      "question": "고성능 주행을 위한 토크 벡터링의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "타이어 마모 증가"
+        },
+        {
+          "option": "배터리 범위 감소"
+        },
+        {
+          "option": "코너링 속도 증가 및 핸들링 개선",
+          "is_answer": true
+        },
+        {
+          "option": "최고 속도를 낮추세요"
+        }
+      ]
+    },
+    {
+      "question": "토크 벡터링을 사용하여 기계적 미끄럼 방지 차동 장치를 시뮬레이션할 수 있습니까?",
+      "options": [
+        {
+          "option": "후진 기어에서만"
+        },
+        {
+          "option": "아니요, 물리적으로 불가능합니다."
+        },
+        {
+          "option": "예, 소프트웨어 기반 토크 제어를 통해",
+          "is_answer": true
+        },
+        {
+          "option": "배터리가 완전히 충전된 경우에만"
+        }
+      ]
+    },
+    {
+      "question": "토크 벡터링에서 네거티브 토크의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "운전 중 배터리를 충전하려면"
+        },
+        {
+          "option": "스티어링 칼럼을 잠그려면"
+        },
+        {
+          "option": "차량의 속도를 높이려면"
+        },
+        {
+          "option": "안쪽 바퀴의 속도를 줄여 요 모멘트를 생성하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "토크 벡터링은 운전자의 경험에 어떤 영향을 미치나요?",
+      "options": [
+        {
+          "option": "자동차의 반응성과 민첩성을 더욱 높여줍니다.",
+          "is_answer": true
+        },
+        {
+          "option": "스티어링이 무겁고 반응이 없는 느낌을 줍니다."
+        },
+        {
+          "option": "차량이 회전하는 것을 방지해줍니다."
+        },
+        {
+          "option": "자동차가 끊임없이 진동하게 만드는 원인이 됩니다."
+        }
+      ]
+    },
+    {
+      "question": "능동 토크 벡터링과 수동 토크 벡터링의 주요 차이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "패시브가 액티브보다 빠릅니다."
+        },
+        {
+          "option": "차이가 없습니다"
+        },
+        {
+          "option": "Active는 모터/브레이크를 사용하여 토크를 제어합니다. 패시브는 기계적 차동 장치를 사용합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "액티브는 전기차에만 해당됩니다."
+        }
+      ]
+    },
+    {
+      "question": "듀얼 후방 모터 토크 벡터링의 이점을 가장 많이 누릴 수 있는 차량 유형은 무엇입니까?",
+      "options": [
+        {
+          "option": "느리게 움직이는 농업용 트랙터"
+        },
+        {
+          "option": "고성능 전기 스포츠카",
+          "is_answer": true
+        },
+        {
+          "option": "자전거"
+        },
+        {
+          "option": "대형 화물열차"
+        }
+      ]
+    },
+    {
+      "question": "요 모멘트 제어의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "오디오 시스템 품질을 향상하려면"
+        },
+        {
+          "option": "코너링 시 원하는 차량 경로를 유지하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "기어 수를 줄이기 위해"
+        },
+        {
+          "option": "차량의 최고 속도를 높이려면"
+        }
+      ]
+    },
+    {
+      "question": "토크 벡터링은 안전에 어떻게 기여합니까?",
+      "options": [
+        {
+          "option": "자동차의 색상을 변경하여"
+        },
+        {
+          "option": "에어백을 팽창시켜서"
+        },
+        {
+          "option": "공격적인 기동 중에 통제력 상실을 방지함으로써",
+          "is_answer": true
+        },
+        {
+          "option": "응급 서비스에 자동으로 전화하여"
+        }
+      ]
+    },
+    {
+      "question": "토크 벡터링과 회생 제동의 관계는 무엇입니까?",
+      "options": [
+        {
+          "option": "토크 벡터링은 제동 시에만 가능합니다."
+        },
+        {
+          "option": "둘 다 통합하여 에너지와 핸들링을 최적화할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "전혀 관련이 없는 기술입니다."
+        },
+        {
+          "option": "회생 제동으로 토크 벡터링이 비활성화됩니다."
+        }
+      ]
+    },
+    {
+      "question": "예측 파워트레인 제어에 GPS 지형을 사용하는 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "인포테인먼트 시스템의 정확성을 높이기 위해"
+        },
+        {
+          "option": "차량 섀시의 무게를 줄이기 위해"
+        },
+        {
+          "option": "지형 변화를 예측하여 에너지 소비를 최적화합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "차량의 최대 최고 속도를 높이려면"
+        }
+      ]
+    },
+    {
+      "question": "예측 배터리 재생은 내리막길에서 차량에 어떤 이점을 제공합니까?",
+      "options": [
+        {
+          "option": "과열을 방지하기 위해 배터리를 완전히 차단합니다."
+        },
+        {
+          "option": "속도를 유지하기 위해 엔진의 연료 소비를 증가시킵니다."
+        },
+        {
+          "option": "경사도에 따라 재생강도를 조절하여 에너지 회수를 극대화합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "차량이 기계식 브레이크만 사용하도록 강제합니다."
+        }
+      ]
+    },
+    {
+      "question": "대형 트럭에서 예측 기어 변속의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "브레이크 시스템의 필요성 제거"
+        },
+        {
+          "option": "변속기의 기어 수 증가"
+        },
+        {
+          "option": "다가오는 도로 경사도에 따라 최적의 기어를 선택하여 연료 소비를 줄입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "트럭이 움직이는 동안 운전자가 잠을 잘 수 있도록 허용"
+        }
+      ]
+    },
+    {
+      "question": "예측 파워트레인 시스템이 효과적으로 작동하려면 어떤 데이터가 필수적입니까?",
+      "options": [
+        {
+          "option": "타이어의 브랜드"
+        },
+        {
+          "option": "수치지도 고도 데이터 및 차량 질량",
+          "is_answer": true
+        },
+        {
+          "option": "차량 내부 승객 수"
+        },
+        {
+          "option": "차량의 색상"
+        }
+      ]
+    },
+    {
+      "question": "에너지 최적화에 '예측' 기술이 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "이를 통해 차량은 도로 상황에 도달하기 전에 다가오는 도로 상황에 대비할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "여행 목적지가 자동으로 변경됩니다."
+        },
+        {
+          "option": "더 나은 견인력을 위해 차량의 무게를 증가시킵니다."
+        },
+        {
+          "option": "차량이 장애물을 넘어 비행하는 데 도움이 됩니다."
+        }
+      ]
+    },
+    {
+      "question": "예측 시스템이 가파른 내리막 경사를 감지하면 어떻게 되나요?",
+      "options": [
+        {
+          "option": "중력을 활용하고 재생력을 높이기 위해 더 높은 기어 또는 중립으로 변속합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "가속을 위해 연료 분사량을 증가시킵니다."
+        },
+        {
+          "option": "즉시 엔진을 정지시킵니다."
+        },
+        {
+          "option": "움직이지 않도록 바퀴를 잠그는 기능입니다."
+        }
+      ]
+    },
+    {
+      "question": "예측 계획을 위해 차량의 현재 위치를 결정하는 데 주로 사용되는 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "객실 온도 센서"
+        },
+        {
+          "option": "앞유리 와이퍼 센서"
+        },
+        {
+          "option": "라디오 안테나"
+        },
+        {
+          "option": "GPS 수신기",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "예측 파워트레인 제어는 장거리 트럭 운송 시 운전자 피로에 어떤 영향을 미치나요?",
+      "options": [
+        {
+          "option": "필요한 정지 빈도가 늘어납니다."
+        },
+        {
+          "option": "스티어링 휠을 돌리기가 더 어려워집니다."
+        },
+        {
+          "option": "지속적인 수동 기어 변속의 필요성을 줄여줍니다.",
+          "is_answer": true
+        },
+        {
+          "option": "시끄러운 음악을 틀어 운전자를 잠에서 깨게 만든다."
+        }
+      ]
+    },
+    {
+      "question": "예측적 에너지 관리에서 '3D 지형 표고'의 역할은 무엇인가요?",
+      "options": [
+        {
+          "option": "승객의 엔터테인먼트를 위한 3D 지도 만들기"
+        },
+        {
+          "option": "운전자를 위한 시트 높이 조정"
+        },
+        {
+          "option": "잠재적인 에너지 변화를 계산하기 위한 정확한 고도 데이터 제공",
+          "is_answer": true
+        },
+        {
+          "option": "대시보드 조명의 밝기 제어"
+        }
+      ]
+    },
+    {
+      "question": "예측 기어 변속은 어떤 유형의 운전 환경에서 가장 효과적입니까?",
+      "options": [
+        {
+          "option": "경사도가 다양한 구릉 또는 산악 지형",
+          "is_answer": true
+        },
+        {
+          "option": "정지하고 이동하는 도시 교통"
+        },
+        {
+          "option": "주차장"
+        },
+        {
+          "option": "평탄하고 직선적인 고속도로 주행"
+        }
+      ]
+    },
+    {
+      "question": "전기차 배터리 상태에 대한 '예측 재생'의 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리의 화학적 구성을 변경합니다."
+        },
+        {
+          "option": "갑작스러운 고전류 충전 스파이크를 방지합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "배터리의 물리적 크기를 증가시킵니다."
+        },
+        {
+          "option": "충전소가 필요 없게 됩니다."
+        }
+      ]
+    },
+    {
+      "question": "일반적으로 예측 파워트레인 컨트롤러가 내린 결정을 실행하는 시스템 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "변속기 제어 장치(TCU)",
+          "is_answer": true
+        },
+        {
+          "option": "에어컨 압축기"
+        },
+        {
+          "option": "라디오 스피커"
+        },
+        {
+          "option": "앞유리 와이퍼 모터"
+        }
+      ]
+    },
+    {
+      "question": "예측 파워트레인 기술은 지속 가능성에 어떻게 기여합니까?",
+      "options": [
+        {
+          "option": "차량을 더 빠르게 만들어서"
+        },
+        {
+          "option": "더 비싼 재료를 사용해서"
+        },
+        {
+          "option": "도로의 차량 수를 늘리면"
+        },
+        {
+          "option": "연료 소비와 온실가스 배출을 줄임으로써",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "예측 크루즈 컨트롤의 맥락에서 '예상 지평선'이란 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리를 충전하는 데 걸리는 시간"
+        },
+        {
+          "option": "운전자가 볼 수 있는 거리"
+        },
+        {
+          "option": "차량의 전체 길이"
+        },
+        {
+          "option": "시스템이 지형 변화를 분석하는 전방 거리",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "차량 질량이 파워트레인 예측 알고리즘에 중요한 입력인 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "무거운 차량은 경사로에서 가속하고 속도를 유지하는 데 더 많은 에너지가 필요하기 때문입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "차량의 색상을 결정하기 때문에"
+        },
+        {
+          "option": "타이어 공기압이 바뀌기 때문에"
+        },
+        {
+          "option": "무선 신호 강도에 영향을 주기 때문에"
+        }
+      ]
+    },
+    {
+      "question": "대형 트럭의 예측 기어 변속의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "엔진을 가장 효율적인 작동 범위로 유지하려면",
+          "is_answer": true
+        },
+        {
+          "option": "트럭 소리를 더 크게 만들려면"
+        },
+        {
+          "option": "트럭의 바퀴 수를 줄이려면"
+        },
+        {
+          "option": "트럭의 최고 속도를 높이려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 예측 파워트레인 시스템에 대한 잠재적인 과제는 무엇입니까?",
+      "options": [
+        {
+          "option": "사용 가능한 라디오 방송국 수"
+        },
+        {
+          "option": "좌석 덮개의 종류"
+        },
+        {
+          "option": "부정확하거나 오래된 지도 데이터",
+          "is_answer": true
+        },
+        {
+          "option": "도로의 색깔"
+        }
+      ]
+    },
+    {
+      "question": "예측 에너지 최적화는 다가오는 정지 신호를 어떻게 처리합니까?",
+      "options": [
+        {
+          "option": "GPS 시스템이 꺼집니다."
+        },
+        {
+          "option": "정지 신호에 더 빨리 도달하기 위해 가속합니다."
+        },
+        {
+          "option": "에어컨 파워를 높여줍니다"
+        },
+        {
+          "option": "타력 주행이 가능하도록 전력을 더 일찍 줄여 에너지를 절약할 수 있습니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "고속도로에서 예측 크루즈 컨트롤을 사용하면 가장 큰 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "지형에 따른 속도 최적화로 연비 향상",
+          "is_answer": true
+        },
+        {
+          "option": "허용 승객 수 늘리기"
+        },
+        {
+          "option": "라디오 방송국 자동 변경"
+        },
+        {
+          "option": "감독 없이 자동차가 스스로 운전하게 만드는 것"
+        }
+      ]
+    },
+    {
+      "question": "예측 시스템이 오르막길을 예상하면 파워트레인에 어떤 일이 발생합니까?",
+      "options": [
+        {
+          "option": "다른 도시로 경로가 변경됩니다."
+        },
+        {
+          "option": "토크와 효율성을 유지하기 위해 더 낮은 기어로 저단 변속할 수 있습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "헤드라이트가 꺼지네요"
+        },
+        {
+          "option": "차량의 무게를 증가시키게 됩니다."
+        }
+      ]
+    },
+    {
+      "question": "액티브 프론트 스플리터의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "차량 무게를 줄이기 위해"
+        },
+        {
+          "option": "엔진 냉각만 개선하려면"
+        },
+        {
+          "option": "고속에서 다운포스를 높이기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "지상고를 높이려면"
+        }
+      ]
+    },
+    {
+      "question": "액티브 휠 셔터는 어떻게 공기역학적 효율성을 향상합니까?",
+      "options": [
+        {
+          "option": "바퀴 주변의 난기류를 줄임으로써",
+          "is_answer": true
+        },
+        {
+          "option": "엔진 출력을 높여서"
+        },
+        {
+          "option": "타이어 공기압을 바꾸면서"
+        },
+        {
+          "option": "타이어에 무게를 더함으로써"
+        }
+      ]
+    },
+    {
+      "question": "고속도로에서 차량의 지상고가 낮아지는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "차가 좀 더 커 보이도록"
+        },
+        {
+          "option": "공기역학적 항력을 줄이기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "오프로드 능력을 향상시키기 위해"
+        },
+        {
+          "option": "연료 소비를 늘리려면"
+        }
+      ]
+    },
+    {
+      "question": "전동 리어 스포일러의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "자동차 길이 늘리기"
+        },
+        {
+          "option": "다운포스와 안정성 최적화",
+          "is_answer": true
+        },
+        {
+          "option": "자동차의 최고 속도를 낮추는 것"
+        },
+        {
+          "option": "실내 객실 소음 개선"
+        }
+      ]
+    },
+    {
+      "question": "엔진에 더 많은 냉각이 필요할 때 액티브 그릴 셔터는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "더 많은 공기 흐름을 허용하기 위해 열립니다.",
+          "is_answer": true
+        },
+        {
+          "option": "그들은 범퍼 안으로 들어가"
+        },
+        {
+          "option": "끌림을 줄이기 위해 닫힙니다."
+        },
+        {
+          "option": "엔진을 식히기 위해 진동합니다."
+        }
+      ]
+    },
+    {
+      "question": "차량 아래의 공기 흐름을 관리하는 데 도움이 되는 공기 역학적 구성 요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "앞유리 와이퍼"
+        },
+        {
+          "option": "사이드 미러"
+        },
+        {
+          "option": "라디오 안테나"
+        },
+        {
+          "option": "언더바디 패널 및 디퓨저",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "가변 기하학 공기 역학의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "다양한 운전 조건에 적응하기",
+          "is_answer": true
+        },
+        {
+          "option": "차를 더 무겁게 만드는 것"
+        },
+        {
+          "option": "엔진 유형 변경"
+        },
+        {
+          "option": "문 개수 늘리기"
+        }
+      ]
+    },
+    {
+      "question": "액티브 리어 윙은 제동 중에 차량에 어떤 영향을 미치나요?",
+      "options": [
+        {
+          "option": "자동차의 속도를 더 빠르게 만들어줍니다."
+        },
+        {
+          "option": "불이 꺼진다"
+        },
+        {
+          "option": "무게를 줄이기 위해 완전히 수축됩니다."
+        },
+        {
+          "option": "항력을 증가시키는 에어 브레이크 역할을 합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "자동차 서스펜션을 낮추는 것의 주요 공기역학적 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "타이어가 도로를 덜 접지합니다."
+        },
+        {
+          "option": "엔진이 더 조용하게 작동합니다."
+        },
+        {
+          "option": "차량 아래로 공기 흐름이 적습니다.",
+          "is_answer": true
+        },
+        {
+          "option": "차가 넓어진다"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 능동형 공기역학적 부품에 사용되는 일반적인 재료는 무엇입니까?",
+      "options": [
+        {
+          "option": "탄소섬유",
+          "is_answer": true
+        },
+        {
+          "option": "두꺼운 고무"
+        },
+        {
+          "option": "솔리드 리드"
+        },
+        {
+          "option": "무거운 콘크리트"
+        }
+      ]
+    },
+    {
+      "question": "액티브 디퓨저의 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "여분의 연료를 저장하려면"
+        },
+        {
+          "option": "자동차 색상을 바꾸려면"
+        },
+        {
+          "option": "오디오 시스템을 개선하려면"
+        },
+        {
+          "option": "다운포스에 대한 공기 배출 속도를 관리하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "대부분의 활성 공기역학적 시스템은 일반적으로 어떤 속도로 배치됩니까?",
+      "options": [
+        {
+          "option": "고속도로 속도",
+          "is_answer": true
+        },
+        {
+          "option": "후진 기어만 가능"
+        },
+        {
+          "option": "주차 속도"
+        },
+        {
+          "option": "제로 속도"
+        }
+      ]
+    },
+    {
+      "question": "전기 자동차에 능동 공기 역학을 사용하는 주된 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "자동차 소리를 더 크게 만들려면"
+        },
+        {
+          "option": "주행거리를 늘리려면",
+          "is_answer": true
+        },
+        {
+          "option": "좌석을 더 추가하려면"
+        },
+        {
+          "option": "충전시간을 늘리려면"
+        }
+      ]
+    },
+    {
+      "question": "액티브 프론트 스플리터는 자동차의 균형에 어떤 영향을 미치나요?",
+      "options": [
+        {
+          "option": "프런트 엔드 그립의 균형을 유지합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "차가 뒤집히게 만드네요"
+        },
+        {
+          "option": "브레이크를 무력화시키는 거죠"
+        },
+        {
+          "option": "조향 노력을 증가시킵니다."
+        }
+      ]
+    },
+    {
+      "question": "액티브 에어댐의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "지상고를 높이려면"
+        },
+        {
+          "option": "비로부터 엔진을 보호하기 위해"
+        },
+        {
+          "option": "앞범퍼 아래 공기흐름을 차단하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "앞유리를 청소하려면"
+        }
+      ]
+    },
+    {
+      "question": "신체 위의 공기 흐름을 원활하게 하여 항력을 줄이는 데 도움이 되는 공기 역학적 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "루프랙"
+        },
+        {
+          "option": "액티브 바디 패널",
+          "is_answer": true
+        },
+        {
+          "option": "무거운 진흙 플랩"
+        },
+        {
+          "option": "더 커진 사이드 미러"
+        }
+      ]
+    },
+    {
+      "question": "능동형 공기역학을 유발하는 데 사용되는 일반적인 센서는 무엇입니까?",
+      "options": [
+        {
+          "option": "객실 온도 센서"
+        },
+        {
+          "option": "차량 속도 센서",
+          "is_answer": true
+        },
+        {
+          "option": "안전벨트 센서"
+        },
+        {
+          "option": "무선 볼륨 센서"
+        }
+      ]
+    },
+    {
+      "question": "능동형 공기역학이 적용되면 자동차의 항력계수는 어떻게 되나요?",
+      "options": [
+        {
+          "option": "동일하게 유지됩니다"
+        },
+        {
+          "option": "감소한다",
+          "is_answer": true
+        },
+        {
+          "option": "무한해집니다"
+        },
+        {
+          "option": "증가한다"
+        }
+      ]
+    },
+    {
+      "question": "능동형 공기역학 시스템에 중량 감소가 중요한 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "차를 조종하기 어렵게 만들기 위해"
+        },
+        {
+          "option": "차량 성능을 유지하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "자동차를 띄우려면"
+        },
+        {
+          "option": "연료비를 늘리기 위해"
+        }
+      ]
+    },
+    {
+      "question": "액티브 지상고 조정의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "회전 반경을 늘리려면"
+        },
+        {
+          "option": "공기 역학 및 핸들링을 최적화하려면",
+          "is_answer": true
+        },
+        {
+          "option": "자동차를 트럭처럼 보이게 하려면"
+        },
+        {
+          "option": "기어 수를 줄이기 위해"
+        }
+      ]
+    },
+    {
+      "question": "ISO 26262에 따른 최고 수준의 자동차 안전 엄격함을 나타내는 ASIL 수준은 무엇입니까?",
+      "options": [
+        {
+          "option": "아실 D",
+          "is_answer": true
+        },
+        {
+          "option": "아실C"
+        },
+        {
+          "option": "아실 B"
+        },
+        {
+          "option": "아실 A"
+        }
+      ]
+    },
+    {
+      "question": "ISO 26262의 맥락에서 HARA는 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "하드웨어 분석 및 신뢰성 평가"
+        },
+        {
+          "option": "위험 평가 및 위험 할당"
+        },
+        {
+          "option": "높은 수준의 분석 및 위험 감사"
+        },
+        {
+          "option": "위험 분석 및 위험 평가",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "단일 지점 결함에 대한 안전 메커니즘의 효율성을 평가하는 데 사용되는 측정항목은 무엇입니까?",
+      "options": [
+        {
+          "option": "진단 범위(DC)"
+        },
+        {
+          "option": "하드웨어 오류에 대한 확률적 지표(PMHF)"
+        },
+        {
+          "option": "SPFM(단일 지점 오류 지표)",
+          "is_answer": true
+        },
+        {
+          "option": "고장 모드 및 영향 분석(FMEA)"
+        }
+      ]
+    },
+    {
+      "question": "ISO 26262의 FTA(Fault Tree Analysis)의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "차량에 대한 마케팅 전략을 결정하려면"
+        },
+        {
+          "option": "잠재적인 시스템 오류의 근본 원인을 식별하려면",
+          "is_answer": true
+        },
+        {
+          "option": "하드웨어 구성 요소의 비용을 계산하려면"
+        },
+        {
+          "option": "대시보드의 미적인 레이아웃을 디자인하려면"
+        }
+      ]
+    },
+    {
+      "question": "내결함성을 제공하여 높은 ASIL 등급을 달성하기 위해 일반적으로 사용되는 아키텍처는 무엇입니까?",
+      "options": [
+        {
+          "option": "단일 코어 아키텍처"
+        },
+        {
+          "option": "개방 루프 제어 아키텍처"
+        },
+        {
+          "option": "안전에 중요하지 않은 아키텍처"
+        },
+        {
+          "option": "중복 하드웨어 아키텍처",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ASIL의 'S'는 무엇을 의미하나요?",
+      "options": [
+        {
+          "option": "표준"
+        },
+        {
+          "option": "시스템"
+        },
+        {
+          "option": "안전",
+          "is_answer": true
+        },
+        {
+          "option": "사양"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 HARA 중에 고려되는 요소가 아닌 것은 무엇입니까?",
+      "options": [
+        {
+          "option": "위험에 대한 노출"
+        },
+        {
+          "option": "위험의 심각도"
+        },
+        {
+          "option": "차량의 시장 가격",
+          "is_answer": true
+        },
+        {
+          "option": "위험의 통제 가능성"
+        }
+      ]
+    },
+    {
+      "question": "ISO 26262의 '안전 개념'의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "차량의 속도를 높이려면"
+        },
+        {
+          "option": "인포테인먼트 시스템 개선을 위해"
+        },
+        {
+          "option": "안전 요구 사항이 구현되는 방법을 정의하려면",
+          "is_answer": true
+        },
+        {
+          "option": "차량의 무게를 줄이기 위해"
+        }
+      ]
+    },
+    {
+      "question": "결함이 발생하더라도 시스템이 안전을 유지하는 능력을 설명하는 용어는 무엇입니까?",
+      "options": [
+        {
+          "option": "내결함성",
+          "is_answer": true
+        },
+        {
+          "option": "결함 제거"
+        },
+        {
+          "option": "결함 감지"
+        },
+        {
+          "option": "결함 회피"
+        }
+      ]
+    },
+    {
+      "question": "ISO 26262에서 '안전 목표'의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "운전자의 편안함을 향상시키기 위해"
+        },
+        {
+          "option": "제조 비용을 줄이기 위해"
+        },
+        {
+          "option": "차량 수준에서 위험한 사건을 방지하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "엔진 효율을 향상시키기 위해"
+        }
+      ]
+    },
+    {
+      "question": "특정 자동차 시스템에 대한 안전 요구 사항을 정의하는 문서는 무엇입니까?",
+      "options": [
+        {
+          "option": "보증 정책"
+        },
+        {
+          "option": "마케팅 브로셔"
+        },
+        {
+          "option": "사용 설명서"
+        },
+        {
+          "option": "기능적 안전 개념",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ASIL 분류 맥락에서 'QM'은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "수량 측정"
+        },
+        {
+          "option": "빠른 유지관리"
+        },
+        {
+          "option": "적격 메커니즘"
+        },
+        {
+          "option": "품질경영",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 하드웨어 고장률을 추정하는 일반적인 방법은 무엇입니까?",
+      "options": [
+        {
+          "option": "소셜 미디어 여론조사"
+        },
+        {
+          "option": "고객 피드백"
+        },
+        {
+          "option": "FIDES 또는 SN 29500",
+          "is_answer": true
+        },
+        {
+          "option": "시장 동향 분석"
+        }
+      ]
+    },
+    {
+      "question": "ISO 26262의 '안전 수명주기'의 주요 초점은 무엇입니까?",
+      "options": [
+        {
+          "option": "차량 마케팅"
+        },
+        {
+          "option": "제품 수명 전반에 걸친 안전 관리",
+          "is_answer": true
+        },
+        {
+          "option": "차량 외관 디자인"
+        },
+        {
+          "option": "공급망 관리"
+        }
+      ]
+    },
+    {
+      "question": "가장 덜 엄격한 것으로 간주되는 ASIL 수준은 무엇입니까?",
+      "options": [
+        {
+          "option": "아실 A",
+          "is_answer": true
+        },
+        {
+          "option": "아실 B"
+        },
+        {
+          "option": "아실 D"
+        },
+        {
+          "option": "아실C"
+        }
+      ]
+    },
+    {
+      "question": "'진단 보장'(DC)의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "배터리 수명을 측정하려면"
+        },
+        {
+          "option": "결함 감지의 효율성을 측정하려면",
+          "is_answer": true
+        },
+        {
+          "option": "연비를 측정하려면"
+        },
+        {
+          "option": "프로세서 속도를 측정하려면"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 자동차의 안전에 중요한 시스템은 무엇입니까?",
+      "options": [
+        {
+          "option": "좌석 조정 모터"
+        },
+        {
+          "option": "에어컨 시스템"
+        },
+        {
+          "option": "무선 시스템"
+        },
+        {
+          "option": "제동 시스템",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ISO 26262 프로젝트에서 '안전 관리자'의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "마케팅 예산을 관리하려면"
+        },
+        {
+          "option": "고객 불만사항을 처리하기 위해"
+        },
+        {
+          "option": "안전 프로세스 구현을 감독하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "차체를 디자인하기 위해"
+        }
+      ]
+    },
+    {
+      "question": "ISO 26262 지표의 맥락에서 'LFM'은 무엇을 의미합니까?",
+      "options": [
+        {
+          "option": "저주파 측정"
+        },
+        {
+          "option": "레벨 결함 모니터링"
+        },
+        {
+          "option": "논리 장애 관리"
+        },
+        {
+          "option": "잠재 결함 지표",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "다음 중 ISO 26262 표준의 핵심 구성요소는 무엇입니까?",
+      "options": [
+        {
+          "option": "기능적 안전 요구 사항",
+          "is_answer": true
+        },
+        {
+          "option": "차량 미적 디자인"
+        },
+        {
+          "option": "내장재 품질"
+        },
+        {
+          "option": "엔진 성능 튜닝"
+        }
+      ]
+    },
+    {
+      "question": "자동차 개발에서 HIL(Hardware-in-the-Loop) 테스트의 주요 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "실제 센서와 액추에이터를 시뮬레이션하여 ECU를 테스트합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "엔진오일의 내구성을 테스트하기 위해"
+        },
+        {
+          "option": "프로토타입에 대한 물리적 충돌 테스트를 수행하려면"
+        },
+        {
+          "option": "차량의 공기역학적 항력을 측정하려면"
+        }
+      ]
+    },
+    {
+      "question": "미국의 'Small Overlap' 충돌 테스트를 주로 담당하는 조직은 어디입니까?",
+      "options": [
+        {
+          "option": "유로 NCAP"
+        },
+        {
+          "option": "ISO"
+        },
+        {
+          "option": "NHTSA"
+        },
+        {
+          "option": "IIHS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HIL 시뮬레이션에서 '플랜트 모델'은 무엇을 나타냅니까?",
+      "options": [
+        {
+          "option": "충돌 테스트 더미"
+        },
+        {
+          "option": "제어되는 물리적 시스템(예: 엔진 또는 섀시)",
+          "is_answer": true
+        },
+        {
+          "option": "ECU의 소프트웨어 코드"
+        },
+        {
+          "option": "테스트 드라이버의 입력"
+        }
+      ]
+    },
+    {
+      "question": "Euro NCAP 보행자 영향 평가의 주요 목표는 무엇입니까?",
+      "options": [
+        {
+          "option": "차량의 제동 거리를 테스트하려면"
+        },
+        {
+          "option": "충돌 시 보행자의 부상 위험을 평가하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "실내 소음 수준을 확인하려면"
+        },
+        {
+          "option": "자동차의 연비를 측정하기 위해"
+        }
+      ]
+    },
+    {
+      "question": "실제 센서의 전기 신호를 모방하기 위해 HIL에서 어떤 구성 요소가 사용됩니까?",
+      "options": [
+        {
+          "option": "물리적 에어백"
+        },
+        {
+          "option": "강철 장벽"
+        },
+        {
+          "option": "충돌 더미"
+        },
+        {
+          "option": "신호 발생기 또는 I/O 보드",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'전면 오프셋' 충돌 테스트는 구체적으로 무엇을 평가하나요?",
+      "options": [
+        {
+          "option": "차량의 최고 속도"
+        },
+        {
+          "option": "차량의 도색 품질"
+        },
+        {
+          "option": "부분 정면 충돌 시 구조적 무결성 및 탑승자 보호",
+          "is_answer": true
+        },
+        {
+          "option": "차량의 인포테인먼트 시스템"
+        }
+      ]
+    },
+    {
+      "question": "초기 개발 단계에서 물리적 테스트보다 HIL 테스트가 선호되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "모든 프로토타입에 대해 법적으로 요구되는 사항입니다."
+        },
+        {
+          "option": "최종 생산 테스트가 필요하지 않습니다."
+        },
+        {
+          "option": "더 안전하고 빠르며 비용 효율적입니다.",
+          "is_answer": true
+        },
+        {
+          "option": "보다 정확한 실제 충돌 데이터를 제공합니다."
+        }
+      ]
+    },
+    {
+      "question": "측면 장벽 충돌 테스트의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "차량의 지붕 강도를 테스트하려면"
+        },
+        {
+          "option": "차량의 회전 반경을 측정하려면"
+        },
+        {
+          "option": "엔진 냉각 시스템을 점검하려면"
+        },
+        {
+          "option": "다른 차량이나 물체와의 측면 충돌을 시뮬레이션하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HIL 시뮬레이션에서 '실시간' 요구 사항은 무엇입니까?",
+      "options": [
+        {
+          "option": "시뮬레이션은 실제 시스템과 동일한 속도로 입력과 출력을 처리해야 합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "시뮬레이션은 실제 시스템보다 빠르게 실행되어야 합니다."
+        },
+        {
+          "option": "시뮬레이션에서는 실제 자동차를 사용해야 합니다."
+        },
+        {
+          "option": "시뮬레이션은 실험실에서 수행되어야 합니다."
+        }
+      ]
+    },
+    {
+      "question": "다음 중 충돌 테스트 중에 평가되는 일반적인 안전 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "시트 커버 소재"
+        },
+        {
+          "option": "에어백 전개 타이밍",
+          "is_answer": true
+        },
+        {
+          "option": "창 색조 비율"
+        },
+        {
+          "option": "무선 신호 강도"
+        }
+      ]
+    },
+    {
+      "question": "충돌 테스트 더미의 역할은 무엇입니까?",
+      "options": [
+        {
+          "option": "차량 내부의 편안함을 테스트하기 위해"
+        },
+        {
+          "option": "충돌 영상을 녹화하려면"
+        },
+        {
+          "option": "테스트 차량의 운전자 역할을 하기 위해"
+        },
+        {
+          "option": "인체가 경험하는 힘과 가속도를 측정하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HIL에서 '액추에이터'란 무엇인가요?",
+      "options": [
+        {
+          "option": "연료 사용량을 계산하는 소프트웨어 프로그램"
+        },
+        {
+          "option": "전기적 신호를 물리적인 움직임으로 변환하는 장치",
+          "is_answer": true
+        },
+        {
+          "option": "전기에너지를 저장하는 부품"
+        },
+        {
+          "option": "속도를 측정하는 센서"
+        }
+      ]
+    },
+    {
+      "question": "차량에서 '스몰 오버랩' 테스트가 특히 어려운 점은 무엇입니까?",
+      "options": [
+        {
+          "option": "좁은 공간에 주차할 수 있는 차량의 능력"
+        },
+        {
+          "option": "차량의 빠른 가속 능력"
+        },
+        {
+          "option": "전면의 작은 부분만이 물체에 부딪힐 때 에너지를 관리하는 차량의 능력",
+          "is_answer": true
+        },
+        {
+          "option": "거친 도로를 주행할 수 있는 차량의 능력"
+        }
+      ]
+    },
+    {
+      "question": "다음 중 소비자를 위한 Euro NCAP 등급의 주요 이점은 무엇입니까?",
+      "options": [
+        {
+          "option": "자동차의 재판매 가치를 나타냅니다."
+        },
+        {
+          "option": "그들은 자동차가 사고에 연루되지 않을 것이라고 보장합니다"
+        },
+        {
+          "option": "다양한 자동차 모델 간의 표준화된 안전성 비교를 제공합니다.",
+          "is_answer": true
+        },
+        {
+          "option": "자동차의 최고 속도를 보여줍니다."
+        }
+      ]
+    },
+    {
+      "question": "HIL에서 '결함 주입' 테스트의 목적은 무엇입니까?",
+      "options": [
+        {
+          "option": "엔진의 마력을 높이기 위해"
+        },
+        {
+          "option": "차량 센서를 청소하려면"
+        },
+        {
+          "option": "자동차의 오디오 시스템을 테스트하려면"
+        },
+        {
+          "option": "ECU가 시뮬레이션된 센서 또는 하드웨어 오류에 어떻게 반응하는지 확인하려면",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "차량이 변형 가능한 장벽에 비스듬히 부딪히는 충돌 테스트는 무엇입니까?",
+      "options": [
+        {
+          "option": "지붕 압착 테스트"
+        },
+        {
+          "option": "정면 오프셋 충돌 테스트",
+          "is_answer": true
+        },
+        {
+          "option": "롤오버 테스트"
+        },
+        {
+          "option": "정적 좌석 테스트"
+        }
+      ]
+    },
+    {
+      "question": "차량 ECU의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "GPS 내비게이션 제공"
+        },
+        {
+          "option": "차량의 서비스 내역을 저장하려면"
+        },
+        {
+          "option": "승객들에게 엔터테인먼트를 제공하기 위해"
+        },
+        {
+          "option": "다양한 전자 시스템 및 엔진 기능을 제어합니다.",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "충돌 테스트 결과가 독립 기관에서 자주 게시되는 이유는 무엇입니까?",
+      "options": [
+        {
+          "option": "차량 가격을 높이려면"
+        },
+        {
+          "option": "자동차 제조업체가 더 많은 자동차를 판매할 수 있도록 돕기 위해"
+        },
+        {
+          "option": "국민에게 공정한 안전정보를 제공하기 위해",
+          "is_answer": true
+        },
+        {
+          "option": "특정 자동차 브랜드를 홍보하기 위해"
+        }
+      ]
+    },
+    {
+      "question": "HIL에서 'Model-in-the-Loop'(MIL) 테스트란 무엇입니까?",
+      "options": [
+        {
+          "option": "트랙에서 실제 자동차 테스트하기"
+        },
+        {
+          "option": "자동차의 최종 조립 테스트"
+        },
+        {
+          "option": "자동차 페인트 내구성 테스트"
+        },
+        {
+          "option": "하드웨어가 포함되기 전에 제어 알고리즘 모델 테스트",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'보행자 충격' 테스트의 주요 초점은 무엇입니까?",
+      "options": [
+        {
+          "option": "자동차가 환경에 미치는 영향"
+        },
+        {
+          "option": "차량이 도로 표지판에 미치는 영향"
+        },
+        {
+          "option": "해당 차량이 다른 차량에 미치는 영향"
+        },
+        {
+          "option": "차량의 전면구조가 보행자의 머리와 다리에 미치는 영향",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "현대 자동차에서 ECU의 주요 기능은 무엇입니까?",
+      "options": [
+        {
+          "option": "차량의 서스펜션 높이를 관리하려면"
+        },
+        {
+          "option": "승객들에게 엔터테인먼트를 제공하기 위해"
+        },
+        {
+          "option": "엔진 성능 및 전자 시스템 제어",
+          "is_answer": true
+        },
+        {
+          "option": "충돌 시 에어백을 팽창시키려면"
+        }
+      ]
+    }
+  ]
+}
