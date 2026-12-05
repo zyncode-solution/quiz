@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "哪种 DNS 记录类型用于将主机名映射到 IPv4 地址？",
+      "options": [
+        {
+          "option": "别名记录"
+        },
+        {
+          "option": "AAAA"
+        },
+        {
+          "option": "MX"
+        },
+        {
+          "option": "一个",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种 DNS 记录类型用于将主机名映射到 IPv6 地址？",
+      "options": [
+        {
+          "option": "TXT"
+        },
+        {
+          "option": "NS"
+        },
+        {
+          "option": "AAAA",
+          "is_answer": true
+        },
+        {
+          "option": "一个"
+        }
+      ]
+    },
+    {
+      "question": "CNAME记录的主要功能是什么？",
+      "options": [
+        {
+          "option": "定义邮件服务器"
+        },
+        {
+          "option": "存储任意文本数据"
+        },
+        {
+          "option": "指定权威服务器"
+        },
+        {
+          "option": "为域名创建别名",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种记录类型用于指定负责接收域电子邮件的邮件服务器？",
+      "options": [
+        {
+          "option": "一个"
+        },
+        {
+          "option": "别名记录"
+        },
+        {
+          "option": "MX",
+          "is_answer": true
+        },
+        {
+          "option": "NS"
+        }
+      ]
+    },
+    {
+      "question": "DNS 记录中的 TTL（生存时间）值表示什么？",
+      "options": [
+        {
+          "option": "更新服务器所需的时间"
+        },
+        {
+          "option": "允许的最大请求数"
+        },
+        {
+          "option": "域名注册的到期日期"
+        },
+        {
+          "option": "解析器缓存记录的持续时间",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个服务器位于 DNS 层次结构的顶部？",
+      "options": [
+        {
+          "option": "顶级域名服务器"
+        },
+        {
+          "option": "递归解析器"
+        },
+        {
+          "option": "权威服务器"
+        },
+        {
+          "option": "根服务器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NS 记录的目的是什么？",
+      "options": [
+        {
+          "option": "提供安全信息"
+        },
+        {
+          "option": "将 IP 地址映射到域"
+        },
+        {
+          "option": "将 DNS 区域委托给权威名称服务器",
+          "is_answer": true
+        },
+        {
+          "option": "存储联系信息"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是顶级域名 (TLD)？",
+      "options": [
+        {
+          "option": "谷歌网站"
+        },
+        {
+          "option": "dns.org"
+        },
+        {
+          "option": ".com",
+          "is_answer": true
+        },
+        {
+          "option": "www"
+        }
+      ]
+    },
+    {
+      "question": "权威 DNS 服务器的作用是什么？",
+      "options": [
+        {
+          "option": "它保存域的实际 DNS 记录",
+          "is_answer": true
+        },
+        {
+          "option": "它管理根区域"
+        },
+        {
+          "option": "它为客户端缓存 DNS 查询"
+        },
+        {
+          "option": "它将 IP 地址转换为主机名"
+        }
+      ]
+    },
+    {
+      "question": "哪种记录类型用于任意文本数据，通常用于 SPF 或 DKIM？",
+      "options": [
+        {
+          "option": "一个"
+        },
+        {
+          "option": "MX"
+        },
+        {
+          "option": "TXT",
+          "is_answer": true
+        },
+        {
+          "option": "别名记录"
+        }
+      ]
+    },
+    {
+      "question": "当 DNS 解析器在其缓存中找不到答案时会发生什么？",
+      "options": [
+        {
+          "option": "它删除所有现有记录"
+        },
+        {
+          "option": "它立即返回一个错误"
+        },
+        {
+          "option": "它重新启动网络接口"
+        },
+        {
+          "option": "它查询根服务器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个组织管理 DNS 的根区域？",
+      "options": [
+        {
+          "option": "国际标准化组织"
+        },
+        {
+          "option": "IEEE"
+        },
+        {
+          "option": "万维网联盟"
+        },
+        {
+          "option": "互联网号码分配机构/互联网名称与数字地址分配机构",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DNS 系统的主要目的是什么？",
+      "options": [
+        {
+          "option": "托管网站文件"
+        },
+        {
+          "option": "加密互联网流量"
+        },
+        {
+          "option": "将域名解析为 IP 地址",
+          "is_answer": true
+        },
+        {
+          "option": "管理电子邮件路由"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一个是有效的 TLD？",
+      "options": [
+        {
+          "option": ".dns"
+        },
+        {
+          "option": ".root"
+        },
+        {
+          "option": ".www"
+        },
+        {
+          "option": ".org",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DNS 标签的最大长度是多少？",
+      "options": [
+        {
+          "option": "63 个字符",
+          "is_answer": true
+        },
+        {
+          "option": "255 个字符"
+        },
+        {
+          "option": "32个字符"
+        },
+        {
+          "option": "128 个字符"
+        }
+      ]
+    },
+    {
+      "question": "DNS 主要使用哪种协议进行查询？",
+      "options": [
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "UDP协议",
+          "is_answer": true
+        },
+        {
+          "option": "ICMP"
+        },
+        {
+          "option": "传输控制协议"
+        }
+      ]
+    },
+    {
+      "question": "什么是 DNS 区域？",
+      "options": [
+        {
+          "option": "服务器的物理位置"
+        },
+        {
+          "option": "IP 地址的集合"
+        },
+        {
+          "option": "防火墙的一种"
+        },
+        {
+          "option": "由特定组织管理的 DNS 命名空间的一部分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "递归 DNS 解析器有什么作用？",
+      "options": [
+        {
+          "option": "它仅从本地缓存中应答"
+        },
+        {
+          "option": "它阻止恶意域"
+        },
+        {
+          "option": "它代表客户端执行完整的查找过程",
+          "is_answer": true
+        },
+        {
+          "option": "它充当根服务器"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种记录类型为别名提供规范名称？",
+      "options": [
+        {
+          "option": "NS"
+        },
+        {
+          "option": "MX"
+        },
+        {
+          "option": "一个"
+        },
+        {
+          "option": "别名记录",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DNS 中“A”记录的用途是什么？",
+      "options": [
+        {
+          "option": "将域名映射到 IPv4 地址",
+          "is_answer": true
+        },
+        {
+          "option": "将域名映射到 IPv6 地址"
+        },
+        {
+          "option": "定义邮件服务器"
+        },
+        {
+          "option": "提供文字描述"
+        }
+      ]
+    },
+    {
+      "question": "互联网和万维网之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "互联网是基础设施，而万维网是其之上的服务。",
+          "is_answer": true
+        },
+        {
+          "option": "WWW是硬件，而Internet是软件。"
+        },
+        {
+          "option": "互联网仅用于电子邮件，而万维网用于浏览。"
+        },
+        {
+          "option": "它们是同一件事。"
+        }
+      ]
+    },
+    {
+      "question": "在客户端-服务器模型中，客户端的主要角色是什么？",
+      "options": [
+        {
+          "option": "向服务器请求资源或服务。",
+          "is_answer": true
+        },
+        {
+          "option": "充当数据包的路由器。"
+        },
+        {
+          "option": "管理服务器的硬件。"
+        },
+        {
+          "option": "存储网络的所有数据。"
+        }
+      ]
+    },
+    {
+      "question": "URL 的哪个部分指定了所使用的通信协议？",
+      "options": [
+        {
+          "option": "域名"
+        },
+        {
+          "option": "查询字符串"
+        },
+        {
+          "option": "路径"
+        },
+        {
+          "option": "方案",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "URL 的“子域”部分通常代表什么？",
+      "options": [
+        {
+          "option": "服务器上的文件路径。"
+        },
+        {
+          "option": "数据库的搜索参数。"
+        },
+        {
+          "option": "主域的特定部分或服务。",
+          "is_answer": true
+        },
+        {
+          "option": "正在使用的协议。"
+        }
+      ]
+    },
+    {
+      "question": "在 URL 中，“查询”组件的用途是什么？",
+      "options": [
+        {
+          "option": "指定服务器的IP地址。"
+        },
+        {
+          "option": "将数据传递到服务器进行处理。",
+          "is_answer": true
+        },
+        {
+          "option": "识别协议。"
+        },
+        {
+          "option": "定义文件扩展名。"
+        }
+      ]
+    },
+    {
+      "question": "URI 的完整形式是什么？",
+      "options": [
+        {
+          "option": "通用资源互联网"
+        },
+        {
+          "option": "通用检索索引"
+        },
+        {
+          "option": "统一资源标识符",
+          "is_answer": true
+        },
+        {
+          "option": "统一资源整合"
+        }
+      ]
+    },
+    {
+      "question": "URL“https://www.example.com/index.html”的哪一部分是域？",
+      "options": [
+        {
+          "option": "/index.html"
+        },
+        {
+          "option": "www"
+        },
+        {
+          "option": "https"
+        },
+        {
+          "option": "example.com",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Web服务器的主要功能是什么？",
+      "options": [
+        {
+          "option": "为用户提供互联网连接。"
+        },
+        {
+          "option": "管理客户端的本地内存。"
+        },
+        {
+          "option": "存储、处理并向客户交付网页。",
+          "is_answer": true
+        },
+        {
+          "option": "充当网络的防火墙。"
+        }
+      ]
+    },
+    {
+      "question": "哪个符号通常用于启动 URL 中的查询字符串？",
+      "options": [
+        {
+          "option": ":"
+        },
+        {
+          "option": "#"
+        },
+        {
+          "option": "?",
+          "is_answer": true
+        },
+        {
+          "option": "/"
+        }
+      ]
+    },
+    {
+      "question": "URL 中“路径”的作用是什么？",
+      "options": [
+        {
+          "option": "指定服务器上资源的位置。",
+          "is_answer": true
+        },
+        {
+          "option": "定义协议。"
+        },
+        {
+          "option": "识别用户的浏览器。"
+        },
+        {
+          "option": "用于存储用户的会话数据。"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 URL 中的有效协议？",
+      "options": [
+        {
+          "option": "com"
+        },
+        {
+          "option": "https",
+          "is_answer": true
+        },
+        {
+          "option": "html"
+        },
+        {
+          "option": "www"
+        }
+      ]
+    },
+    {
+      "question": "URL 和 URI 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "URL 是一种指定资源位置的 URI。",
+          "is_answer": true
+        },
+        {
+          "option": "URL 仅适用于文件，而 URI 适用于网站。"
+        },
+        {
+          "option": "它们完全无关。"
+        },
+        {
+          "option": "URI 是 URL 的一种类型。"
+        }
+      ]
+    },
+    {
+      "question": "在客户端-服务器架构中，什么是“请求-响应”周期？",
+      "options": [
+        {
+          "option": "客户端请求数据，服务器提供数据的过程。",
+          "is_answer": true
+        },
+        {
+          "option": "更新服务器操作系统的过程。"
+        },
+        {
+          "option": "将两个服务器连接在一起的方法。"
+        },
+        {
+          "option": "加密数据包的过程。"
+        }
+      ]
+    },
+    {
+      "question": "URL 的哪一部分是“www”？",
+      "options": [
+        {
+          "option": "协议"
+        },
+        {
+          "option": "路径"
+        },
+        {
+          "option": "子域",
+          "is_answer": true
+        },
+        {
+          "option": "域名"
+        }
+      ]
+    },
+    {
+      "question": "域名的目的是什么？",
+      "options": [
+        {
+          "option": "对数据传输进行加密。"
+        },
+        {
+          "option": "加快互联网连接速度。"
+        },
+        {
+          "option": "为 IP 地址提供人类可读的地址。",
+          "is_answer": true
+        },
+        {
+          "option": "用于存储网站的源代码。"
+        }
+      ]
+    },
+    {
+      "question": "常见的网络服务器软件有哪些？",
+      "options": [
+        {
+          "option": "镀铬"
+        },
+        {
+          "option": "火狐浏览器"
+        },
+        {
+          "option": "狩猎之旅"
+        },
+        {
+          "option": "阿帕奇",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“https”中的“s”代表什么？",
+      "options": [
+        {
+          "option": "简单"
+        },
+        {
+          "option": "安全",
+          "is_answer": true
+        },
+        {
+          "option": "标准型"
+        },
+        {
+          "option": "系统"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是客户端应用程序？",
+      "options": [
+        {
+          "option": "网页浏览器",
+          "is_answer": true
+        },
+        {
+          "option": "文件服务器"
+        },
+        {
+          "option": "数据库服务器"
+        },
+        {
+          "option": "邮件服务器"
+        }
+      ]
+    },
+    {
+      "question": "DNS服务器的作用是什么？",
+      "options": [
+        {
+          "option": "托管网站文件。"
+        },
+        {
+          "option": "将域名翻译成IP地址。",
+          "is_answer": true
+        },
+        {
+          "option": "确保网络免受黑客攻击。"
+        },
+        {
+          "option": "提供互联网接入。"
+        }
+      ]
+    },
+    {
+      "question": "在 URL 中，是什么将协议与地址的其余部分分开？",
+      "options": [
+        {
+          "option": "#"
+        },
+        {
+          "option": "/"
+        },
+        {
+          "option": "."
+        },
+        {
+          "option": "://",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种 HTTP 方法主要用于从服务器检索数据？",
+      "options": [
+        {
+          "option": "删除"
+        },
+        {
+          "option": "后处理"
+        },
+        {
+          "option": "获取",
+          "is_answer": true
+        },
+        {
+          "option": "放置"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/1.1 中持久连接的主要优点是什么？",
+      "options": [
+        {
+          "option": "数据包尺寸更小"
+        },
+        {
+          "option": "提高安全性"
+        },
+        {
+          "option": "通过重用 TCP 连接减少延迟",
+          "is_answer": true
+        },
+        {
+          "option": "自动数据压缩"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种HTTP方法将要处理的数据提交到指定的资源？",
+      "options": [
+        {
+          "option": "选项"
+        },
+        {
+          "option": "获取"
+        },
+        {
+          "option": "头"
+        },
+        {
+          "option": "后处理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪种 HTTP 方法将目标资源的当前表示替换为请求负载？",
+      "options": [
+        {
+          "option": "获取"
+        },
+        {
+          "option": "放置",
+          "is_answer": true
+        },
+        {
+          "option": "补丁"
+        },
+        {
+          "option": "后处理"
+        }
+      ]
+    },
+    {
+      "question": "如果使用 GET 方法，使用哪种 HTTP 方法来请求将返回的标头？",
+      "options": [
+        {
+          "option": "获取"
+        },
+        {
+          "option": "头",
+          "is_answer": true
+        },
+        {
+          "option": "追踪"
+        },
+        {
+          "option": "选项"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种 HTTP 方法来描述目标资源的通信选项？",
+      "options": [
+        {
+          "option": "获取"
+        },
+        {
+          "option": "选项",
+          "is_answer": true
+        },
+        {
+          "option": "后处理"
+        },
+        {
+          "option": "头"
+        }
+      ]
+    },
+    {
+      "question": "PUT 和 PATCH 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "没有什么区别"
+        },
+        {
+          "option": "PUT用于创建，PATCH用于删除"
+        },
+        {
+          "option": "PUT 是幂等的，PATCH 不是"
+        },
+        {
+          "option": "PUT 替换整个资源，PATCH 应用部分修改",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪种HTTP方法来删除指定的资源？",
+      "options": [
+        {
+          "option": "放置"
+        },
+        {
+          "option": "后处理"
+        },
+        {
+          "option": "删除",
+          "is_answer": true
+        },
+        {
+          "option": "获取"
+        }
+      ]
+    },
+    {
+      "question": "在 HTTP/1.0 中，每个请求/响应周期后连接发生了什么？",
+      "options": [
+        {
+          "option": "连接已升级"
+        },
+        {
+          "option": "连接已关闭",
+          "is_answer": true
+        },
+        {
+          "option": "连接保持打开状态"
+        },
+        {
+          "option": "连接已暂停"
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTTP 状态代码表明资源已成功创建？",
+      "options": [
+        {
+          "option": "200 好"
+        },
+        {
+          "option": "204 没有内容"
+        },
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "201 已创建",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 HTTP 方法的上下文中，“幂等”属性意味着什么？",
+      "options": [
+        {
+          "option": "请求总是成功"
+        },
+        {
+          "option": "请求必须加密"
+        },
+        {
+          "option": "请求必须经过身份验证"
+        },
+        {
+          "option": "多个相同的请求与单个请求具有相同的效果",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种 HTTP 方法不被视为幂等？",
+      "options": [
+        {
+          "option": "获取"
+        },
+        {
+          "option": "删除"
+        },
+        {
+          "option": "放置"
+        },
+        {
+          "option": "后处理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTP 通信的默认端口是什么？",
+      "options": [
+        {
+          "option": "80",
+          "is_answer": true
+        },
+        {
+          "option": "21"
+        },
+        {
+          "option": "8080"
+        },
+        {
+          "option": "443"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/1.1 中使用哪个标头来启用持久连接？",
+      "options": [
+        {
+          "option": "连接：保持活动状态",
+          "is_answer": true
+        },
+        {
+          "option": "保持活动状态：正确"
+        },
+        {
+          "option": "持续：是的"
+        },
+        {
+          "option": "连接：持久"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种 HTTP 方法对资源应用部分修改？",
+      "options": [
+        {
+          "option": "获取"
+        },
+        {
+          "option": "补丁",
+          "is_answer": true
+        },
+        {
+          "option": "后处理"
+        },
+        {
+          "option": "放置"
+        }
+      ]
+    },
+    {
+      "question": "“OPTIONS”方法的目的是什么？",
+      "options": [
+        {
+          "option": "查询服务器支持的方法",
+          "is_answer": true
+        },
+        {
+          "option": "检索资源"
+        },
+        {
+          "option": "删除资源"
+        },
+        {
+          "option": "更新资源"
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTTP 状态代码表明请求成功？",
+      "options": [
+        {
+          "option": "200 好",
+          "is_answer": true
+        },
+        {
+          "option": "400 错误请求"
+        },
+        {
+          "option": "500 内部服务器错误"
+        },
+        {
+          "option": "第301章 永久搬家"
+        }
+      ]
+    },
+    {
+      "question": "HTTP 请求中的“Host”标头指定了什么？",
+      "options": [
+        {
+          "option": "客户端的IP地址"
+        },
+        {
+          "option": "浏览器版本"
+        },
+        {
+          "option": "操作系统"
+        },
+        {
+          "option": "服务器的域名",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种 HTTP 方法被认为是“安全”的，因为它不会改变服务器的状态？",
+      "options": [
+        {
+          "option": "放置"
+        },
+        {
+          "option": "删除"
+        },
+        {
+          "option": "后处理"
+        },
+        {
+          "option": "获取",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“User-Agent”标头的主要功能是什么？",
+      "options": [
+        {
+          "option": "定义内容类型"
+        },
+        {
+          "option": "识别客户端软件",
+          "is_answer": true
+        },
+        {
+          "option": "设置缓存策略"
+        },
+        {
+          "option": "指定语言"
+        }
+      ]
+    },
+    {
+      "question": "哪一级 ISP 提供全球连接而无需支付传输费用？",
+      "options": [
+        {
+          "option": "2 级"
+        },
+        {
+          "option": "3 级"
+        },
+        {
+          "option": "4 级"
+        },
+        {
+          "option": "1 级",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "互联网交换点 (IXP) 的主要用途是什么？",
+      "options": [
+        {
+          "option": "充当一级 ISP"
+        },
+        {
+          "option": "制造海底光缆"
+        },
+        {
+          "option": "允许网络直接对等和交换流量",
+          "is_answer": true
+        },
+        {
+          "option": "为最终用户提供互联网访问"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术主要用于长途国际数据传输？",
+      "options": [
+        {
+          "option": "卫星链接"
+        },
+        {
+          "option": "微波继电器"
+        },
+        {
+          "option": "海底光缆",
+          "is_answer": true
+        },
+        {
+          "option": "铜同轴电缆"
+        }
+      ]
+    },
+    {
+      "question": "三级 ISP 有什么特点？",
+      "options": [
+        {
+          "option": "他们从二级 ISP 购买传输服务来服务最终用户",
+          "is_answer": true
+        },
+        {
+          "option": "他们拥有全球骨干"
+        },
+        {
+          "option": "他们只提供卫星互联网"
+        },
+        {
+          "option": "他们不支付交通费"
+        }
+      ]
+    },
+    {
+      "question": "BGP（边界网关协议）在互联网架构中的作用是什么？",
+      "options": [
+        {
+          "option": "管理局域网流量"
+        },
+        {
+          "option": "在自治系统之间路由数据",
+          "is_answer": true
+        },
+        {
+          "option": "加密数据包"
+        },
+        {
+          "option": "为设备分配 IP 地址"
+        }
+      ]
+    },
+    {
+      "question": "哪个组件连接不同的 ISP 以促进流量交换？",
+      "options": [
+        {
+          "option": "调制解调器"
+        },
+        {
+          "option": "路由器"
+        },
+        {
+          "option": "IXP（互联网交换点）",
+          "is_answer": true
+        },
+        {
+          "option": "开关"
+        }
+      ]
+    },
+    {
+      "question": "海底电缆数据传输的主要介质是什么？",
+      "options": [
+        {
+          "option": "铜电信号"
+        },
+        {
+          "option": "无线电波"
+        },
+        {
+          "option": "玻璃纤维中的光脉冲",
+          "is_answer": true
+        },
+        {
+          "option": "红外信号"
+        }
+      ]
+    },
+    {
+      "question": "互联网背景下的自治系统 (AS) 是什么？",
+      "options": [
+        {
+          "option": "电子邮件的软件协议"
+        },
+        {
+          "option": "一台独立电脑"
+        },
+        {
+          "option": "海底电缆的一种"
+        },
+        {
+          "option": "单一管理控制下的 IP 网络集合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个组织管理全球 IP 地址分配？",
+      "options": [
+        {
+          "option": "互联网号码分配机构/互联网名称与数字地址分配机构",
+          "is_answer": true
+        },
+        {
+          "option": "万维网联盟"
+        },
+        {
+          "option": "IEEE"
+        },
+        {
+          "option": "国际标准化组织"
+        }
+      ]
+    },
+    {
+      "question": "二级 ISP 的作用是什么？",
+      "options": [
+        {
+          "option": "他们拥有整个互联网"
+        },
+        {
+          "option": "他们与其他 2 级企业同行并从 1 级企业购买交通",
+          "is_answer": true
+        },
+        {
+          "option": "他们只提供本地 Wi-Fi"
+        },
+        {
+          "option": "他们不连接到任何其他网络"
+        }
+      ]
+    },
+    {
+      "question": "为什么海底电缆比卫星更适合作为互联网骨干网？",
+      "options": [
+        {
+          "option": "在太空中更容易修复"
+        },
+        {
+          "option": "启动成本更低"
+        },
+        {
+          "option": "无信号干扰"
+        },
+        {
+          "option": "更低的延迟和更高的带宽",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是互联网基础设施中的“对等互连”？",
+      "options": [
+        {
+          "option": "一种安全防火墙"
+        },
+        {
+          "option": "网页浏览协议"
+        },
+        {
+          "option": "两个网络之间直接互连以交换流量",
+          "is_answer": true
+        },
+        {
+          "option": "一种数据压缩方法"
+        }
+      ]
+    },
+    {
+      "question": "BGP 运行在 OSI 模型的哪一层？",
+      "options": [
+        {
+          "option": "数据链路层"
+        },
+        {
+          "option": "传输层"
+        },
+        {
+          "option": "应用层",
+          "is_answer": true
+        },
+        {
+          "option": "物理层"
+        }
+      ]
+    },
+    {
+      "question": "海缆登陆站的主要功能是什么？",
+      "options": [
+        {
+          "option": "为互联网发电"
+        },
+        {
+          "option": "将海底电缆连接到地面网络",
+          "is_answer": true
+        },
+        {
+          "option": "充当卫星地面站"
+        },
+        {
+          "option": "为用户存储数据"
+        }
+      ]
+    },
+    {
+      "question": "网络架构中的术语“延迟”指什么？",
+      "options": [
+        {
+          "option": "CPU的速度"
+        },
+        {
+          "option": "数据从源传输到目的地所需的时间",
+          "is_answer": true
+        },
+        {
+          "option": "传输的数据总量"
+        },
+        {
+          "option": "连接设备数量"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 IXP 的共同特征？",
+      "options": [
+        {
+          "option": "对一个 ISP 的独占访问"
+        },
+        {
+          "option": "五金制造"
+        },
+        {
+          "option": "用户订阅费高"
+        },
+        {
+          "option": "中立性、非营利性运作",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“过境”协议的作用是什么？",
+      "options": [
+        {
+          "option": "免费交换数据"
+        },
+        {
+          "option": "硬件安装标准"
+        },
+        {
+          "option": "数据安全协议"
+        },
+        {
+          "option": "一种付费服务，其中一个网络为另一个网络传输流量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个设备负责引导不同网络之间的流量？",
+      "options": [
+        {
+          "option": "枢纽"
+        },
+        {
+          "option": "中继器"
+        },
+        {
+          "option": "桥"
+        },
+        {
+          "option": "路由器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是互联网的“骨干”？",
+      "options": [
+        {
+          "option": "连接主要网络的主要高速数据路由",
+          "is_answer": true
+        },
+        {
+          "option": "用户的计算机"
+        },
+        {
+          "option": "本地 Wi-Fi 路由器"
+        },
+        {
+          "option": "网络浏览器"
+        }
+      ]
+    },
+    {
+      "question": "一级 ISP 如何保持连接？",
+      "options": [
+        {
+          "option": "仅使用卫星链接"
+        },
+        {
+          "option": "通过与所有其他 1 级 ISP 对等互连",
+          "is_answer": true
+        },
+        {
+          "option": "依靠第 3 级 ISP"
+        },
+        {
+          "option": "为每个人支付交通费"
+        }
+      ]
+    },
+    {
+      "question": "哪个端口是 HTTPS 流量的标准端口？",
+      "options": [
+        {
+          "option": "22"
+        },
+        {
+          "option": "443",
+          "is_answer": true
+        },
+        {
+          "option": "25"
+        },
+        {
+          "option": "80"
+        }
+      ]
+    },
+    {
+      "question": "SSL/TLS 握手的主要目的是什么？",
+      "options": [
+        {
+          "option": "建立安全通信参数",
+          "is_answer": true
+        },
+        {
+          "option": "压缩数据包"
+        },
+        {
+          "option": "终止 TCP 连接"
+        },
+        {
+          "option": "更新浏览器缓存"
+        }
+      ]
+    },
+    {
+      "question": "对称会话密钥在 HTTPS 中的作用是什么？",
+      "options": [
+        {
+          "option": "对正在传输的实际数据进行加密",
+          "is_answer": true
+        },
+        {
+          "option": "用于存储用户密码"
+        },
+        {
+          "option": "验证服务器身份"
+        },
+        {
+          "option": "执行初始握手"
+        }
+      ]
+    },
+    {
+      "question": "HSTS（HTTP 严格传输安全）的主要目的是什么？",
+      "options": [
+        {
+          "option": "加密浏览器历史记录"
+        },
+        {
+          "option": "防止未经授权访问服务器"
+        },
+        {
+          "option": "强制浏览器使用 HTTPS 而不是 HTTP",
+          "is_answer": true
+        },
+        {
+          "option": "加快 SSL 握手速度"
+        }
+      ]
+    },
+    {
+      "question": "TLS 中的服务器身份验证使用哪种加密方法？",
+      "options": [
+        {
+          "option": "隐写术"
+        },
+        {
+          "option": "仅散列"
+        },
+        {
+          "option": "非对称加密",
+          "is_answer": true
+        },
+        {
+          "option": "对称加密"
+        }
+      ]
+    },
+    {
+      "question": "数字证书在 TLS 握手期间验证什么？",
+      "options": [
+        {
+          "option": "网络速度"
+        },
+        {
+          "option": "浏览器版本"
+        },
+        {
+          "option": "服务器的身份",
+          "is_answer": true
+        },
+        {
+          "option": "用户的IP地址"
+        }
+      ]
+    },
+    {
+      "question": "HTTPS数据传输为什么采用对称加密？",
+      "options": [
+        {
+          "option": "比非对称加密更安全"
+        },
+        {
+          "option": "它比非对称加密更快",
+          "is_answer": true
+        },
+        {
+          "option": "它不需要钥匙"
+        },
+        {
+          "option": "这是TCP协议所要求的"
+        }
+      ]
+    },
+    {
+      "question": "证书颁发机构 (CA) 的职能是什么？",
+      "options": [
+        {
+          "option": "管理服务器硬件"
+        },
+        {
+          "option": "阻止恶意 IP 地址"
+        },
+        {
+          "option": "加密用户的硬盘"
+        },
+        {
+          "option": "颁发和验证数字证书",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果浏览器检测到无效的 SSL 证书会发生什么？",
+      "options": [
+        {
+          "option": "它会关闭计算机"
+        },
+        {
+          "option": "它忽略错误并继续"
+        },
+        {
+          "option": "它向用户显示安全警告",
+          "is_answer": true
+        },
+        {
+          "option": "它会自动修复证书"
+        }
+      ]
+    },
+    {
+      "question": "TLS 取代了哪个协议？",
+      "options": [
+        {
+          "option": "文件传输协议"
+        },
+        {
+          "option": "SSL协议",
+          "is_answer": true
+        },
+        {
+          "option": "邮件传输协议"
+        },
+        {
+          "option": "HTTP协议"
+        }
+      ]
+    },
+    {
+      "question": "在 TLS 握手中，“Client Hello”消息的用途是什么？",
+      "options": [
+        {
+          "option": "请求文件下载"
+        },
+        {
+          "option": "启动连接并建议密码套件",
+          "is_answer": true
+        },
+        {
+          "option": "终止会话"
+        },
+        {
+          "option": "发送用户密码"
+        }
+      ]
+    },
+    {
+      "question": "SSL/TLS 上下文中的“密码套件”是什么？",
+      "options": [
+        {
+          "option": "硬件安全模块"
+        },
+        {
+          "option": "一种浏览器扩展"
+        },
+        {
+          "option": "被阻止的网站列表"
+        },
+        {
+          "option": "一组安全通信算法",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTPS 相对于 HTTP 的主要优点是什么？",
+      "options": [
+        {
+          "option": "与旧硬件的兼容性"
+        },
+        {
+          "option": "更快的页面加载速度"
+        },
+        {
+          "option": "数据加密和完整性",
+          "is_answer": true
+        },
+        {
+          "option": "更好的搜索引擎排名"
+        }
+      ]
+    },
+    {
+      "question": "“完美前向保密”(PFS) 提供什么？",
+      "options": [
+        {
+          "option": "如果私钥泄露，则保护过去的会话",
+          "is_answer": true
+        },
+        {
+          "option": "服务器硬盘加密"
+        },
+        {
+          "option": "自动恢复密码"
+        },
+        {
+          "option": "更快的握手速度"
+        }
+      ]
+    },
+    {
+      "question": "TLS 中常用的对称加密算法有哪些？",
+      "options": [
+        {
+          "option": "AES",
+          "is_answer": true
+        },
+        {
+          "option": "电子CDSA"
+        },
+        {
+          "option": "迪菲-赫尔曼"
+        },
+        {
+          "option": "RSA"
+        }
+      ]
+    },
+    {
+      "question": "TLS 握手中“服务器问候”消息的用途是什么？",
+      "options": [
+        {
+          "option": "关闭连接"
+        },
+        {
+          "option": "确认所选的密码套件并发送证书",
+          "is_answer": true
+        },
+        {
+          "option": "请求用户的信用卡"
+        },
+        {
+          "option": "ping 客户端的 CPU"
+        }
+      ]
+    },
+    {
+      "question": "HSTS 可以防止什么？",
+      "options": [
+        {
+          "option": "DDoS 攻击"
+        },
+        {
+          "option": "SQL注入"
+        },
+        {
+          "option": "网络钓鱼攻击"
+        },
+        {
+          "option": "SSL 剥离攻击",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在基于 RSA 的标准 TLS 握手中，使用哪个密钥来加密预主密钥？",
+      "options": [
+        {
+          "option": "服务器的私钥"
+        },
+        {
+          "option": "会话密钥"
+        },
+        {
+          "option": "客户端的私钥"
+        },
+        {
+          "option": "服务器的公钥",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SSL 和 TLS 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "没有什么区别"
+        },
+        {
+          "option": "SSL 比 TLS 更快"
+        },
+        {
+          "option": "TLS 是 SSL 的现代、更安全的继承者",
+          "is_answer": true
+        },
+        {
+          "option": "SSL 用于电子邮件，TLS 用于网络"
+        }
+      ]
+    },
+    {
+      "question": "HTTPS 中“会话密钥”的用途是什么？",
+      "options": [
+        {
+          "option": "用于验证用户的登录"
+        },
+        {
+          "option": "永久存储用户数据"
+        },
+        {
+          "option": "识别浏览器类型"
+        },
+        {
+          "option": "在会话期间加密数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 的哪个功能允许通过单个 TCP 连接同时发送多个请求和响应？",
+      "options": [
+        {
+          "option": "流量控制"
+        },
+        {
+          "option": "服务器推送"
+        },
+        {
+          "option": "多路复用",
+          "is_answer": true
+        },
+        {
+          "option": "HPACK压缩"
+        }
+      ]
+    },
+    {
+      "question": "HPACK 在 HTTP/2 中的主要用途是什么？",
+      "options": [
+        {
+          "option": "数据加密"
+        },
+        {
+          "option": "标头压缩",
+          "is_answer": true
+        },
+        {
+          "option": "服务器推送优化"
+        },
+        {
+          "option": "连接复用"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/3 使用哪种传输层协议代替 TCP？",
+      "options": [
+        {
+          "option": "UDP协议"
+        },
+        {
+          "option": "奎克",
+          "is_answer": true
+        },
+        {
+          "option": "传输层安全协议"
+        },
+        {
+          "option": "SCTP"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 中服务器推送的主要好处是什么？",
+      "options": [
+        {
+          "option": "自动压缩图像"
+        },
+        {
+          "option": "通过在客户端请求资源之前发送资源来减少延迟",
+          "is_answer": true
+        },
+        {
+          "option": "减少服务器CPU使用率"
+        },
+        {
+          "option": "加密数据包"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/3 解决了 TCP 队头阻塞的哪些问题？",
+      "options": [
+        {
+          "option": "增加带宽"
+        },
+        {
+          "option": "加密标头"
+        },
+        {
+          "option": "减少数据包大小"
+        },
+        {
+          "option": "通过在 QUIC 中使用独立流来消除阻塞",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "QUIC 的底层传输协议是什么？",
+      "options": [
+        {
+          "option": "ICMP"
+        },
+        {
+          "option": "UDP协议",
+          "is_answer": true
+        },
+        {
+          "option": "传输控制协议"
+        },
+        {
+          "option": "知识产权"
+        }
+      ]
+    },
+    {
+      "question": "在 HTTP/2 中，标头是如何压缩的？",
+      "options": [
+        {
+          "option": "使用Base64编码"
+        },
+        {
+          "option": "使用GZIP压缩"
+        },
+        {
+          "option": "使用HPACK算法",
+          "is_answer": true
+        },
+        {
+          "option": "仅使用霍夫曼编码"
+        }
+      ]
+    },
+    {
+      "question": "QUIC 协议的关键特性是什么？",
+      "options": [
+        {
+          "option": "仅使用 HTTP/1.1"
+        },
+        {
+          "option": "0-RTT连接建立",
+          "is_answer": true
+        },
+        {
+          "option": "需要 TCP 握手"
+        },
+        {
+          "option": "不支持加密"
+        }
+      ]
+    },
+    {
+      "question": "以下关于 HTTP/2 多路复用的说法哪一项是正确的？",
+      "options": [
+        {
+          "option": "禁用标头压缩"
+        },
+        {
+          "option": "需要多个 TCP 连接"
+        },
+        {
+          "option": "仅适用于文本文件"
+        },
+        {
+          "option": "多个流共享同一个 TCP 连接",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTP/3 的主要目标是什么？",
+      "options": [
+        {
+          "option": "替换 HTML"
+        },
+        {
+          "option": "禁用安全协议"
+        },
+        {
+          "option": "提高网络性能并减少延迟",
+          "is_answer": true
+        },
+        {
+          "option": "增加服务器存储"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 如何处理二进制帧？",
+      "options": [
+        {
+          "option": "需要手动配置"
+        },
+        {
+          "option": "将所有数据转换为 ASCII"
+        },
+        {
+          "option": "将消息分成小的二进制帧",
+          "is_answer": true
+        },
+        {
+          "option": "使用基于文本的框架"
+        }
+      ]
+    },
+    {
+      "question": "如果 HTTP/2 中数据包丢失，连接会发生什么情况？",
+      "options": [
+        {
+          "option": "整个TCP连接被阻塞",
+          "is_answer": true
+        },
+        {
+          "option": "数据通过UDP重传"
+        },
+        {
+          "option": "连接自动重置"
+        },
+        {
+          "option": "仅阻止受影响的流"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/3 强制使用哪种协议？",
+      "options": [
+        {
+          "option": "SSL 2.0"
+        },
+        {
+          "option": "传输层安全协议1.3",
+          "is_answer": true
+        },
+        {
+          "option": "传输层安全协议1.0"
+        },
+        {
+          "option": "无加密"
+        }
+      ]
+    },
+    {
+      "question": "“流”概念在 HTTP/2 中的作用是什么？",
+      "options": [
+        {
+          "option": "单个 TCP 数据包"
+        },
+        {
+          "option": "服务器端缓存"
+        },
+        {
+          "option": "一种头部加密方法"
+        },
+        {
+          "option": "帧的独立双向流",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么在高损耗网络中 HTTP/3 被认为比 HTTP/2 更快？",
+      "options": [
+        {
+          "option": "因为它使用更大的数据包大小"
+        },
+        {
+          "option": "因为它删除了所有标头"
+        },
+        {
+          "option": "因为它使用更多的TCP连接"
+        },
+        {
+          "option": "因为 QUIC 独立处理每个流的数据包丢失",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 中“流量控制”机制的目的是什么？",
+      "options": [
+        {
+          "option": "提高CPU的速度"
+        },
+        {
+          "option": "压缩图像"
+        },
+        {
+          "option": "防止发送者压垮接收者",
+          "is_answer": true
+        },
+        {
+          "option": "管理服务器端内存"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 QUIC 的功能？",
+      "options": [
+        {
+          "option": "禁用多路复用"
+        },
+        {
+          "option": "连接迁移",
+          "is_answer": true
+        },
+        {
+          "option": "需要静态IP"
+        },
+        {
+          "option": "仅支持 IPv4"
+        }
+      ]
+    },
+    {
+      "question": "在 HTTP/2 中，服务器推送期间会发生什么？",
+      "options": [
+        {
+          "option": "客户端向服务器推送数据"
+        },
+        {
+          "option": "服务器压缩整个数据库"
+        },
+        {
+          "option": "服务器在客户端请求资源之前发送资源",
+          "is_answer": true
+        },
+        {
+          "option": "服务器强制重置连接"
+        }
+      ]
+    },
+    {
+      "question": "使用 UDP 进行 QUIC 的主要优点是什么？",
+      "options": [
+        {
+          "option": "自动数据压缩"
+        },
+        {
+          "option": "所有任务的 CPU 使用率较低"
+        },
+        {
+          "option": "比 TCP 更高的安全性"
+        },
+        {
+          "option": "灵活地实施自定义拥塞控制",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 使用哪种标头压缩技术？",
+      "options": [
+        {
+          "option": "LZ77"
+        },
+        {
+          "option": "放气"
+        },
+        {
+          "option": "高压包",
+          "is_answer": true
+        },
+        {
+          "option": "广州邮政编码"
+        }
+      ]
+    },
+    {
+      "question": "哪个组件负责解析 HTML 和 CSS 以在屏幕上显示内容？",
+      "options": [
+        {
+          "option": "用户界面后端"
+        },
+        {
+          "option": "渲染引擎",
+          "is_answer": true
+        },
+        {
+          "option": "网络层"
+        },
+        {
+          "option": "JavaScript引擎"
+        }
+      ]
+    },
+    {
+      "question": "Chrome 和 Edge 等基于 Chromium 的浏览器使用哪种 JavaScript 引擎？",
+      "options": [
+        {
+          "option": "V8",
+          "is_answer": true
+        },
+        {
+          "option": "脉轮"
+        },
+        {
+          "option": "JavaScript核心"
+        },
+        {
+          "option": "蜘蛛猴"
+        }
+      ]
+    },
+    {
+      "question": "浏览器引擎的主要功能是什么？",
+      "options": [
+        {
+          "option": "执行 JavaScript 代码"
+        },
+        {
+          "option": "编排 UI 和渲染引擎之间的操作",
+          "is_answer": true
+        },
+        {
+          "option": "处理网络请求"
+        },
+        {
+          "option": "渲染图形"
+        }
+      ]
+    },
+    {
+      "question": "Firefox 浏览器使用哪种渲染引擎？",
+      "options": [
+        {
+          "option": "眨眼"
+        },
+        {
+          "option": "三叉戟"
+        },
+        {
+          "option": "壁虎",
+          "is_answer": true
+        },
+        {
+          "option": "网络工具包"
+        }
+      ]
+    },
+    {
+      "question": "UI 后端组件在浏览器中处理什么？",
+      "options": [
+        {
+          "option": "执行脚本"
+        },
+        {
+          "option": "解析 HTML 标签"
+        },
+        {
+          "option": "绘制基本的小部件，例如组合框和窗口",
+          "is_answer": true
+        },
+        {
+          "option": "管理网络协议"
+        }
+      ]
+    },
+    {
+      "question": "Safari 浏览器采用哪种渲染引擎？",
+      "options": [
+        {
+          "option": "壁虎"
+        },
+        {
+          "option": "急板"
+        },
+        {
+          "option": "网络工具包",
+          "is_answer": true
+        },
+        {
+          "option": "眨眼"
+        }
+      ]
+    },
+    {
+      "question": "网络组件在浏览器中的作用是什么？",
+      "options": [
+        {
+          "option": "渲染字体"
+        },
+        {
+          "option": "处理 HTTP 请求和安全协议",
+          "is_answer": true
+        },
+        {
+          "option": "解析 CSS 样式"
+        },
+        {
+          "option": "执行 DOM 操作"
+        }
+      ]
+    },
+    {
+      "question": "现代 Chrome 和 Edge 浏览器使用哪种渲染引擎？",
+      "options": [
+        {
+          "option": "边缘HTML"
+        },
+        {
+          "option": "网络工具包"
+        },
+        {
+          "option": "眨眼",
+          "is_answer": true
+        },
+        {
+          "option": "壁虎"
+        }
+      ]
+    },
+    {
+      "question": "DOM树在渲染过程中的作用是什么？",
+      "options": [
+        {
+          "option": "表示 HTML 文档的结构",
+          "is_answer": true
+        },
+        {
+          "option": "管理网络缓存"
+        },
+        {
+          "option": "存储 JavaScript 变量"
+        },
+        {
+          "option": "绘制 UI 按钮"
+        }
+      ]
+    },
+    {
+      "question": "哪个组件负责在浏览器中执行 JavaScript 代码？",
+      "options": [
+        {
+          "option": "数据持久化"
+        },
+        {
+          "option": "用户界面后端"
+        },
+        {
+          "option": "渲染引擎"
+        },
+        {
+          "option": "JavaScript引擎",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“Blink”引擎的起源是什么？",
+      "options": [
+        {
+          "option": "网络工具包",
+          "is_answer": true
+        },
+        {
+          "option": "壁虎"
+        },
+        {
+          "option": "三叉戟"
+        },
+        {
+          "option": "急板"
+        }
+      ]
+    },
+    {
+      "question": "哪个过程涉及将 HTML 和 CSS 转换为屏幕上的像素？",
+      "options": [
+        {
+          "option": "编译"
+        },
+        {
+          "option": "解析"
+        },
+        {
+          "option": "网络"
+        },
+        {
+          "option": "渲染",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSSOM树的主要任务是什么？",
+      "options": [
+        {
+          "option": "代表CSS样式规则",
+          "is_answer": true
+        },
+        {
+          "option": "执行 JavaScript"
+        },
+        {
+          "option": "处理网络请求"
+        },
+        {
+          "option": "存储 HTML 标签"
+        }
+      ]
+    },
+    {
+      "question": "哪个组件管理浏览器的历史记录和书签？",
+      "options": [
+        {
+          "option": "JavaScript引擎"
+        },
+        {
+          "option": "渲染引擎"
+        },
+        {
+          "option": "用户界面后端"
+        },
+        {
+          "option": "浏览器引擎",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "JS 引擎中“解释器”的主要作用是什么？",
+      "options": [
+        {
+          "option": "逐行执行代码",
+          "is_answer": true
+        },
+        {
+          "option": "将代码编译为机器语言"
+        },
+        {
+          "option": "解析 HTML"
+        },
+        {
+          "option": "优化内存使用"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是现代浏览器架构的共同特征？",
+      "options": [
+        {
+          "option": "单线程执行"
+        },
+        {
+          "option": "多进程架构",
+          "is_answer": true
+        },
+        {
+          "option": "静态内存分配"
+        },
+        {
+          "option": "没有网络支持"
+        }
+      ]
+    },
+    {
+      "question": "渲染中“布局”阶段的作用是什么？",
+      "options": [
+        {
+          "option": "下载图片"
+        },
+        {
+          "option": "计算元素的位置和大小",
+          "is_answer": true
+        },
+        {
+          "option": "执行 JavaScript"
+        },
+        {
+          "option": "解析 HTML"
+        }
+      ]
+    },
+    {
+      "question": "哪个组件负责存储 cookie 和本地存储等数据？",
+      "options": [
+        {
+          "option": "网络"
+        },
+        {
+          "option": "渲染引擎"
+        },
+        {
+          "option": "数据持久化",
+          "is_answer": true
+        },
+        {
+          "option": "用户界面后端"
+        }
+      ]
+    },
+    {
+      "question": "渲染中“绘画”阶段的主要目的是什么？",
+      "options": [
+        {
+          "option": "解析 HTML 结构"
+        },
+        {
+          "option": "运行 JavaScript"
+        },
+        {
+          "option": "获取外部资源"
+        },
+        {
+          "option": "将布局转换为屏幕上的像素",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个浏览器引擎以其“Quantum”项目而闻名？",
+      "options": [
+        {
+          "option": "三叉戟"
+        },
+        {
+          "option": "壁虎",
+          "is_answer": true
+        },
+        {
+          "option": "眨眼"
+        },
+        {
+          "option": "网络工具包"
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTTP 状态代码表示请求已成功并且已创建新资源？",
+      "options": [
+        {
+          "option": "201 已创建",
+          "is_answer": true
+        },
+        {
+          "option": "200 好"
+        },
+        {
+          "option": "202 已接受"
+        },
+        {
+          "option": "204 没有内容"
+        }
+      ]
+    },
+    {
+      "question": "404 Not Found 状态代码代表什么？",
+      "options": [
+        {
+          "option": "请求格式错误"
+        },
+        {
+          "option": "服务器因维护而停机"
+        },
+        {
+          "option": "客户端未授权"
+        },
+        {
+          "option": "服务器找不到所请求的资源",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当服务器因过载或维护而暂时无法处理请求时，返回哪个状态码？",
+      "options": [
+        {
+          "option": "503 服务不可用",
+          "is_answer": true
+        },
+        {
+          "option": "500 内部服务器错误"
+        },
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "502 网关错误"
+        }
+      ]
+    },
+    {
+      "question": "301 永久移动状态代码的含义是什么？",
+      "options": [
+        {
+          "option": "该资源已被分配一个新的永久 URI",
+          "is_answer": true
+        },
+        {
+          "option": "资源已删除"
+        },
+        {
+          "option": "资源暂时移动"
+        },
+        {
+          "option": "请求被重定向到缓存"
+        }
+      ]
+    },
+    {
+      "question": "哪个状态码表示请求成功，但没有返回内容？",
+      "options": [
+        {
+          "option": "201 已创建"
+        },
+        {
+          "option": "202 已接受"
+        },
+        {
+          "option": "204 没有内容",
+          "is_answer": true
+        },
+        {
+          "option": "200 好"
+        }
+      ]
+    },
+    {
+      "question": "401 未授权状态码是什么意思？",
+      "options": [
+        {
+          "option": "服务器拒绝授权请求"
+        },
+        {
+          "option": "该请求需要用户身份验证",
+          "is_answer": true
+        },
+        {
+          "option": "该资源已被禁止"
+        },
+        {
+          "option": "找不到服务器"
+        }
+      ]
+    },
+    {
+      "question": "哪个状态代码表示一般服务器端错误？",
+      "options": [
+        {
+          "option": "503 服务不可用"
+        },
+        {
+          "option": "500 内部服务器错误",
+          "is_answer": true
+        },
+        {
+          "option": "400 错误请求"
+        },
+        {
+          "option": "502 网关错误"
+        }
+      ]
+    },
+    {
+      "question": "403 Forbidden 状态码表示什么？",
+      "options": [
+        {
+          "option": "服务器超载"
+        },
+        {
+          "option": "服务器理解该请求但拒绝授权",
+          "is_answer": true
+        },
+        {
+          "option": "用户未经过身份验证"
+        },
+        {
+          "option": "该页面不存在"
+        }
+      ]
+    },
+    {
+      "question": "哪个状态代码用于临时重定向？",
+      "options": [
+        {
+          "option": "302 找到",
+          "is_answer": true
+        },
+        {
+          "option": "第301章 永久搬家"
+        },
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "200 好"
+        }
+      ]
+    },
+    {
+      "question": "400 错误请求状态代码是什么意思？",
+      "options": [
+        {
+          "option": "由于客户端错误，服务器无法处理请求",
+          "is_answer": true
+        },
+        {
+          "option": "资源已移动"
+        },
+        {
+          "option": "服务器宕机了"
+        },
+        {
+          "option": "该请求未经授权"
+        }
+      ]
+    },
+    {
+      "question": "哪个状态代码表明服务器在充当网关或代理时从上游服务器收到了无效响应？",
+      "options": [
+        {
+          "option": "502 网关错误",
+          "is_answer": true
+        },
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "503 服务不可用"
+        },
+        {
+          "option": "500 内部服务器错误"
+        }
+      ]
+    },
+    {
+      "question": "哪一类 HTTP 状态代码代表信息响应？",
+      "options": [
+        {
+          "option": "4xx"
+        },
+        {
+          "option": "1xx",
+          "is_answer": true
+        },
+        {
+          "option": "3xx"
+        },
+        {
+          "option": "2xx"
+        }
+      ]
+    },
+    {
+      "question": "成功的 HTTP 请求的标准状态代码是什么？",
+      "options": [
+        {
+          "option": "200 好",
+          "is_answer": true
+        },
+        {
+          "option": "201 已创建"
+        },
+        {
+          "option": "第301章 永久搬家"
+        },
+        {
+          "option": "204 没有内容"
+        }
+      ]
+    },
+    {
+      "question": "哪个状态代码范围用于客户端错误？",
+      "options": [
+        {
+          "option": "2xx"
+        },
+        {
+          "option": "1xx"
+        },
+        {
+          "option": "5xx"
+        },
+        {
+          "option": "4xx",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个状态代码范围用于服务器端错误？",
+      "options": [
+        {
+          "option": "4xx"
+        },
+        {
+          "option": "2xx"
+        },
+        {
+          "option": "5xx",
+          "is_answer": true
+        },
+        {
+          "option": "1xx"
+        }
+      ]
+    },
+    {
+      "question": "3xx范围的状态码一般表示什么？",
+      "options": [
+        {
+          "option": "成功"
+        },
+        {
+          "option": "客户端错误"
+        },
+        {
+          "option": "服务器错误"
+        },
+        {
+          "option": "重定向",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果服务器返回 200 OK，这意味着什么？",
+      "options": [
+        {
+          "option": "请求被重定向"
+        },
+        {
+          "option": "请求成功",
+          "is_answer": true
+        },
+        {
+          "option": "请求失败"
+        },
+        {
+          "option": "服务器正忙"
+        }
+      ]
+    },
+    {
+      "question": "当客户端无权访问资源时返回哪个状态代码？",
+      "options": [
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "401 未经授权",
+          "is_answer": true
+        },
+        {
+          "option": "403 禁忌"
+        },
+        {
+          "option": "500 内部服务器错误"
+        }
+      ]
+    },
+    {
+      "question": "1xx 状态代码范围的主要用途是什么？",
+      "options": [
+        {
+          "option": "信息性回应",
+          "is_answer": true
+        },
+        {
+          "option": "重定向消息"
+        },
+        {
+          "option": "成功回应"
+        },
+        {
+          "option": "错误信息"
+        }
+      ]
+    },
+    {
+      "question": "哪个状态代码表明服务器遇到了意外情况，导致其无法满足请求？",
+      "options": [
+        {
+          "option": "503 服务不可用"
+        },
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "500 内部服务器错误",
+          "is_answer": true
+        },
+        {
+          "option": "400 错误请求"
+        }
+      ]
+    },
+    {
+      "question": "哪个属性阻止客户端脚本访问 cookie？",
+      "options": [
+        {
+          "option": "同一站点"
+        },
+        {
+          "option": "路径"
+        },
+        {
+          "option": "安全"
+        },
+        {
+          "option": "仅HTTP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种存储机制没有过期时间并且在浏览器关闭后仍然存在？",
+      "options": [
+        {
+          "option": "本地存储",
+          "is_answer": true
+        },
+        {
+          "option": "缓存API"
+        },
+        {
+          "option": "饼干"
+        },
+        {
+          "option": "会话存储"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SameSite cookie 属性值将 cookie 限制为仅适用于第一方上下文？",
+      "options": [
+        {
+          "option": "松懈"
+        },
+        {
+          "option": "默认"
+        },
+        {
+          "option": "无"
+        },
+        {
+          "option": "严格",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "缓存 API 的主要目的是什么？",
+      "options": [
+        {
+          "option": "存储大型二进制文件"
+        },
+        {
+          "option": "存储小型键值对"
+        },
+        {
+          "option": "存储用户会话数据"
+        },
+        {
+          "option": "存储网络请求和响应对",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种存储类型最适合大量结构化数据？",
+      "options": [
+        {
+          "option": "索引数据库",
+          "is_answer": true
+        },
+        {
+          "option": "本地存储"
+        },
+        {
+          "option": "会话存储"
+        },
+        {
+          "option": "饼干"
+        }
+      ]
+    },
+    {
+      "question": "当浏览器选项卡关闭时，SessionStorage 数据会发生什么？",
+      "options": [
+        {
+          "option": "已删除",
+          "is_answer": true
+        },
+        {
+          "option": "它持续存在"
+        },
+        {
+          "option": "已移至本地存储"
+        },
+        {
+          "option": "它是加密的"
+        }
+      ]
+    },
+    {
+      "question": "哪个标志确保 cookie 仅通过加密的 HTTPS 连接发送？",
+      "options": [
+        {
+          "option": "同一站点"
+        },
+        {
+          "option": "仅HTTP"
+        },
+        {
+          "option": "安全",
+          "is_answer": true
+        },
+        {
+          "option": "域名"
+        }
+      ]
+    },
+    {
+      "question": "大多数浏览器中 LocalStorage 的典型存储限制是多少？",
+      "options": [
+        {
+          "option": "100KB"
+        },
+        {
+          "option": "5MB - 10MB",
+          "is_answer": true
+        },
+        {
+          "option": "1KB"
+        },
+        {
+          "option": "1GB"
+        }
+      ]
+    },
+    {
+      "question": "IndexedDB基于哪种数据模型？",
+      "options": [
+        {
+          "option": "面向对象",
+          "is_answer": true
+        },
+        {
+          "option": "关系型"
+        },
+        {
+          "option": "网络"
+        },
+        {
+          "option": "分层的"
+        }
+      ]
+    },
+    {
+      "question": "哪个 API 允许 Web 应用程序缓存资源以供离线使用？",
+      "options": [
+        {
+          "option": "缓存API",
+          "is_answer": true
+        },
+        {
+          "option": "索引数据库"
+        },
+        {
+          "option": "饼干"
+        },
+        {
+          "option": "本地存储"
+        }
+      ]
+    },
+    {
+      "question": "单个 cookie 的最大尺寸是多少？",
+      "options": [
+        {
+          "option": "100KB"
+        },
+        {
+          "option": "1MB"
+        },
+        {
+          "option": "10MB"
+        },
+        {
+          "option": "4KB",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种存储机制本质上是同步的？",
+      "options": [
+        {
+          "option": "本地存储",
+          "is_answer": true
+        },
+        {
+          "option": "缓存API"
+        },
+        {
+          "option": "WebSQL"
+        },
+        {
+          "option": "索引数据库"
+        }
+      ]
+    },
+    {
+      "question": "如果请求是顶级导航，哪个 SameSite 属性值允许通过跨站点请求发送 cookie？",
+      "options": [
+        {
+          "option": "严格"
+        },
+        {
+          "option": "松懈",
+          "is_answer": true
+        },
+        {
+          "option": "默认"
+        },
+        {
+          "option": "无"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项不是现代浏览器中的有效存储机制？",
+      "options": [
+        {
+          "option": "索引数据库"
+        },
+        {
+          "option": "会话存储"
+        },
+        {
+          "option": "全局存储",
+          "is_answer": true
+        },
+        {
+          "option": "本地存储"
+        }
+      ]
+    },
+    {
+      "question": "LocalStorage 和 SessionStorage 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "存储容量"
+        },
+        {
+          "option": "到期时间",
+          "is_answer": true
+        },
+        {
+          "option": "数据格式"
+        },
+        {
+          "option": "安全级别"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种方法从 LocalStorage 中删除项目？",
+      "options": [
+        {
+          "option": "清除项目()"
+        },
+        {
+          "option": "删除项目()"
+        },
+        {
+          "option": "删除项目()",
+          "is_answer": true
+        },
+        {
+          "option": "删除项目()"
+        }
+      ]
+    },
+    {
+      "question": "IndexedDB 操作主要是：",
+      "options": [
+        {
+          "option": "异步",
+          "is_answer": true
+        },
+        {
+          "option": "阻塞"
+        },
+        {
+          "option": "同步"
+        },
+        {
+          "option": "螺纹锁固"
+        }
+      ]
+    },
+    {
+      "question": "哪个标头用于从服务器设置 cookie？",
+      "options": [
+        {
+          "option": "Cookie 集"
+        },
+        {
+          "option": "添加Cookie"
+        },
+        {
+          "option": "设置Cookie",
+          "is_answer": true
+        },
+        {
+          "option": "存储Cookie"
+        }
+      ]
+    },
+    {
+      "question": "SessionStorage 的范围是什么？",
+      "options": [
+        {
+          "option": "每个浏览器实例"
+        },
+        {
+          "option": "每个选项卡/窗口",
+          "is_answer": true
+        },
+        {
+          "option": "每个域"
+        },
+        {
+          "option": "每个用户帐户"
+        }
+      ]
+    },
+    {
+      "question": "哪种存储机制最适合存储大型二进制对象（例如图像或 blob）？",
+      "options": [
+        {
+          "option": "饼干"
+        },
+        {
+          "option": "索引数据库",
+          "is_answer": true
+        },
+        {
+          "option": "本地存储"
+        },
+        {
+          "option": "会话存储"
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTML5 元素用于定义文档的主要内容？",
+      "options": [
+        {
+          "option": "主要",
+          "is_answer": true
+        },
+        {
+          "option": "标头"
+        },
+        {
+          "option": "部分"
+        },
+        {
+          "option": "文章"
+        }
+      ]
+    },
+    {
+      "question": "<video> 标签中使用哪个属性来显示浏览器提供的播放控件？",
+      "options": [
+        {
+          "option": "自动播放"
+        },
+        {
+          "option": "控制",
+          "is_answer": true
+        },
+        {
+          "option": "循环"
+        },
+        {
+          "option": "静音"
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTML5 元素是专门为独立、自包含的内容而设计的？",
+      "options": [
+        {
+          "option": "分区"
+        },
+        {
+          "option": "部分"
+        },
+        {
+          "option": "文章",
+          "is_answer": true
+        },
+        {
+          "option": "放在一边"
+        }
+      ]
+    },
+    {
+      "question": "HTML5 中 <canvas> 元素的主要用途是什么？",
+      "options": [
+        {
+          "option": "嵌入外部文档"
+        },
+        {
+          "option": "通过脚本绘制图形",
+          "is_answer": true
+        },
+        {
+          "option": "播放音频文件"
+        },
+        {
+          "option": "创建表单输入"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种输入类型来收集 HTML5 表单中的电子邮件地址？",
+      "options": [
+        {
+          "option": "电子邮件",
+          "is_answer": true
+        },
+        {
+          "option": "网址"
+        },
+        {
+          "option": "文本"
+        },
+        {
+          "option": "搜索"
+        }
+      ]
+    },
+    {
+      "question": "哪种语义标签最适合导航链接？",
+      "options": [
+        {
+          "option": "页脚"
+        },
+        {
+          "option": "导航",
+          "is_answer": true
+        },
+        {
+          "option": "部分"
+        },
+        {
+          "option": "标头"
+        }
+      ]
+    },
+    {
+      "question": "<audio> 标签中的哪个属性可确保音频自动开始播放？",
+      "options": [
+        {
+          "option": "预载"
+        },
+        {
+          "option": "循环"
+        },
+        {
+          "option": "控制"
+        },
+        {
+          "option": "自动播放",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种 HTML5 输入类型提供滑块控件？",
+      "options": [
+        {
+          "option": "复选框"
+        },
+        {
+          "option": "数量"
+        },
+        {
+          "option": "文本"
+        },
+        {
+          "option": "范围",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "<aside> 标签的用途是什么？",
+      "options": [
+        {
+          "option": "定义页面的页脚"
+        },
+        {
+          "option": "定义主要内容之外的内容",
+          "is_answer": true
+        },
+        {
+          "option": "突出显示重要文本"
+        },
+        {
+          "option": "创建侧边栏导航"
+        }
+      ]
+    },
+    {
+      "question": "哪个属性用于使表单中的输入字段成为必填字段？",
+      "options": [
+        {
+          "option": "自动对焦"
+        },
+        {
+          "option": "残疾人"
+        },
+        {
+          "option": "只读"
+        },
+        {
+          "option": "必填",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个元素用于对文档中的相关内容进行分组？",
+      "options": [
+        {
+          "option": "放在一边"
+        },
+        {
+          "option": "标头"
+        },
+        {
+          "option": "部分",
+          "is_answer": true
+        },
+        {
+          "option": "导航"
+        }
+      ]
+    },
+    {
+      "question": "哪种输入类型最适合选择日期？",
+      "options": [
+        {
+          "option": "日期",
+          "is_answer": true
+        },
+        {
+          "option": "日历"
+        },
+        {
+          "option": "文本"
+        },
+        {
+          "option": "日期时间"
+        }
+      ]
+    },
+    {
+      "question": "<video> 'poster' 属性有什么作用？",
+      "options": [
+        {
+          "option": "在视频播放前显示图像",
+          "is_answer": true
+        },
+        {
+          "option": "将视频静音"
+        },
+        {
+          "option": "设置视频缩略图"
+        },
+        {
+          "option": "循环播放视频"
+        }
+      ]
+    },
+    {
+      "question": "哪个标签用于定义文档或部分的页脚？",
+      "options": [
+        {
+          "option": "结束"
+        },
+        {
+          "option": "部分"
+        },
+        {
+          "option": "底部"
+        },
+        {
+          "option": "页脚",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "密码字段使用哪种输入类型来屏蔽字符？",
+      "options": [
+        {
+          "option": "隐藏的"
+        },
+        {
+          "option": "秘密"
+        },
+        {
+          "option": "文本"
+        },
+        {
+          "option": "密码",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTML5 元素用于定义文档或部分的标题？",
+      "options": [
+        {
+          "option": "头"
+        },
+        {
+          "option": "导航"
+        },
+        {
+          "option": "顶部"
+        },
+        {
+          "option": "标头",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个属性允许在输入 type='file' 中选择多个文件？",
+      "options": [
+        {
+          "option": "文件"
+        },
+        {
+          "option": "许多"
+        },
+        {
+          "option": "数组"
+        },
+        {
+          "option": "多个",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "<datalist> 元素的用途是什么？",
+      "options": [
+        {
+          "option": "创建下拉菜单"
+        },
+        {
+          "option": "To display a list of items"
+        },
+        {
+          "option": "将数据存储在本地"
+        },
+        {
+          "option": "To provide an autocomplete list for input",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个属性用于指定输入验证的正则表达式？",
+      "options": [
+        {
+          "option": "正则表达式"
+        },
+        {
+          "option": "检查"
+        },
+        {
+          "option": "图案",
+          "is_answer": true
+        },
+        {
+          "option": "验证"
+        }
+      ]
+    },
+    {
+      "question": "哪个元素用于定义内容中的主题中断？",
+      "options": [
+        {
+          "option": "br"
+        },
+        {
+          "option": "打破"
+        },
+        {
+          "option": "线"
+        },
+        {
+          "option": "小时",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Which CSS selector has the highest specificity?",
+      "options": [
+        {
+          "option": "内联样式",
+          "is_answer": true
+        },
+        {
+          "option": "ID选择器"
+        },
+        {
+          "option": "类选择器"
+        },
+        {
+          "option": "元素选择器"
+        }
+      ]
+    },
+    {
+      "question": "哪个属性用于更改 Flex 容器中 Flex 项目之间的间距？",
+      "options": [
+        {
+          "option": "保证金"
+        },
+        {
+          "option": "间距"
+        },
+        {
+          "option": "差距",
+          "is_answer": true
+        },
+        {
+          "option": "填充"
+        }
+      ]
+    },
+    {
+      "question": "在 CSS 盒子模型中，哪个属性位于边框内部但内容外部？",
+      "options": [
+        {
+          "option": "概要"
+        },
+        {
+          "option": "填充",
+          "is_answer": true
+        },
+        {
+          "option": "边框间距"
+        },
+        {
+          "option": "保证金"
+        }
+      ]
+    },
+    {
+      "question": "哪个 CSS 网格属性定义了列的大小？",
+      "options": [
+        {
+          "option": "网格布局"
+        },
+        {
+          "option": "列大小"
+        },
+        {
+          "option": "网格列"
+        },
+        {
+          "option": "网格模板列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSS 中“position”属性的默认值是多少？",
+      "options": [
+        {
+          "option": "亲戚"
+        },
+        {
+          "option": "静态的",
+          "is_answer": true
+        },
+        {
+          "option": "绝对的"
+        },
+        {
+          "option": "固定的"
+        }
+      ]
+    },
+    {
+      "question": "哪个媒体查询功能检查视口的宽度？",
+      "options": [
+        {
+          "option": "最大高度"
+        },
+        {
+          "option": "屏幕尺寸"
+        },
+        {
+          "option": "设备宽度"
+        },
+        {
+          "option": "最小宽度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 CSS 属性用于在 Flexbox 中沿横轴对齐项目？",
+      "options": [
+        {
+          "option": "弹性对齐"
+        },
+        {
+          "option": "证明内容合理"
+        },
+        {
+          "option": "对齐内容"
+        },
+        {
+          "option": "对齐项目",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个选择器针对具有特定 ID 的元素？",
+      "options": [
+        {
+          "option": ".className"
+        },
+        {
+          "option": "*"
+        },
+        {
+          "option": "元素名称"
+        },
+        {
+          "option": "#id名称",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSS 网格中的“fr”单位代表什么？",
+      "options": [
+        {
+          "option": "小数单位",
+          "is_answer": true
+        },
+        {
+          "option": "可用空间"
+        },
+        {
+          "option": "灵活排"
+        },
+        {
+          "option": "固定比例"
+        }
+      ]
+    },
+    {
+      "question": "哪个属性使元素不可见但在布局中保留其空间？",
+      "options": [
+        {
+          "option": "z 索引：-1"
+        },
+        {
+          "option": "显示：无"
+        },
+        {
+          "option": "可见性：隐藏",
+          "is_answer": true
+        },
+        {
+          "option": "不透明度：0"
+        }
+      ]
+    },
+    {
+      "question": "哪个 CSS 属性控制定位元素的堆叠顺序？",
+      "options": [
+        {
+          "option": "层序"
+        },
+        {
+          "option": "位置索引"
+        },
+        {
+          "option": "堆栈顺序"
+        },
+        {
+          "option": "z 索引",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“display”属性的哪个值创建一个弹性容器？",
+      "options": [
+        {
+          "option": "内联"
+        },
+        {
+          "option": "块"
+        },
+        {
+          "option": "网格"
+        },
+        {
+          "option": "弯曲",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当鼠标悬停在某个元素上时，哪个 CSS 伪类以该元素为目标？",
+      "options": [
+        {
+          "option": "：活跃"
+        },
+        {
+          "option": "：悬停",
+          "is_answer": true
+        },
+        {
+          "option": "：焦点"
+        },
+        {
+          "option": "：访问过"
+        }
+      ]
+    },
+    {
+      "question": "“box-sizing: border-box”属性的用途是什么？",
+      "options": [
+        {
+          "option": "为宽度添加边距"
+        },
+        {
+          "option": "删除边框"
+        },
+        {
+          "option": "包括宽度内边距和边框",
+          "is_answer": true
+        },
+        {
+          "option": "设置框阴影"
+        }
+      ]
+    },
+    {
+      "question": "哪个属性用于更改文本颜色？",
+      "options": [
+        {
+          "option": "颜色",
+          "is_answer": true
+        },
+        {
+          "option": "字体颜色"
+        },
+        {
+          "option": "文字颜色"
+        },
+        {
+          "option": "前景"
+        }
+      ]
+    },
+    {
+      "question": "哪个 CSS 单位是相对于根元素的字体大小的？",
+      "options": [
+        {
+          "option": "维赫"
+        },
+        {
+          "option": "雷姆",
+          "is_answer": true
+        },
+        {
+          "option": "嗯"
+        },
+        {
+          "option": "像素"
+        }
+      ]
+    },
+    {
+      "question": "哪个属性定义元素边框之外的空间？",
+      "options": [
+        {
+          "option": "概要"
+        },
+        {
+          "option": "边框间距"
+        },
+        {
+          "option": "填充"
+        },
+        {
+          "option": "保证金",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 CSS 选择器选择页面上的所有元素？",
+      "options": [
+        {
+          "option": "*",
+          "is_answer": true
+        },
+        {
+          "option": "身体"
+        },
+        {
+          "option": "html"
+        },
+        {
+          "option": "全部"
+        }
+      ]
+    },
+    {
+      "question": "哪个属性用于使文本变为粗体？",
+      "options": [
+        {
+          "option": "粗体"
+        },
+        {
+          "option": "字体样式"
+        },
+        {
+          "option": "字体粗细",
+          "is_answer": true
+        },
+        {
+          "option": "文本权重"
+        }
+      ]
+    },
+    {
+      "question": "哪个 CSS 属性用于创建圆角？",
+      "options": [
+        {
+          "option": "圆角"
+        },
+        {
+          "option": "角半径"
+        },
+        {
+          "option": "边界半径",
+          "is_answer": true
+        },
+        {
+          "option": "边框圆形"
+        }
+      ]
+    },
+    {
+      "question": "当初始 HTML 文档完全加载和解析后会触发哪个事件？",
+      "options": [
+        {
+          "option": "DOM内容已加载",
+          "is_answer": true
+        },
+        {
+          "option": "卸载前"
+        },
+        {
+          "option": "就绪状态改变"
+        },
+        {
+          "option": "负载"
+        }
+      ]
+    },
+    {
+      "question": "通过 addEventListener 添加的事件侦听器的默认阶段是什么？",
+      "options": [
+        {
+          "option": "冒泡",
+          "is_answer": true
+        },
+        {
+          "option": "无"
+        },
+        {
+          "option": "捕捉"
+        },
+        {
+          "option": "目标"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种方法来阻止事件在 DOM 树上进一步传播？",
+      "options": [
+        {
+          "option": "防止默认()"
+        },
+        {
+          "option": "取消气泡()"
+        },
+        {
+          "option": "停止立即传播()"
+        },
+        {
+          "option": "停止传播()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "事件委托的主要好处是什么？",
+      "options": [
+        {
+          "option": "防止默认浏览器行为"
+        },
+        {
+          "option": "更快的 DOM 渲染"
+        },
+        {
+          "option": "启用事件捕获"
+        },
+        {
+          "option": "通过附加更少的侦听器来提高内存效率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "事件对象的哪个属性引用触发事件的元素？",
+      "options": [
+        {
+          "option": "当前目标"
+        },
+        {
+          "option": "目标",
+          "is_answer": true
+        },
+        {
+          "option": "源元素"
+        },
+        {
+          "option": "原始目标"
+        }
+      ]
+    },
+    {
+      "question": "哪个对象代表 DOM 层次结构中的浏览器窗口？",
+      "options": [
+        {
+          "option": "窗户",
+          "is_answer": true
+        },
+        {
+          "option": "文件"
+        },
+        {
+          "option": "屏幕"
+        },
+        {
+          "option": "导航员"
+        }
+      ]
+    },
+    {
+      "question": "PreventDefault() 的作用是什么？",
+      "options": [
+        {
+          "option": "停止事件冒泡"
+        },
+        {
+          "option": "删除事件监听器"
+        },
+        {
+          "option": "取消事件的默认操作",
+          "is_answer": true
+        },
+        {
+          "option": "阻止脚本执行"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种方法在 DOM 中创建新元素？",
+      "options": [
+        {
+          "option": "文档.newNode()"
+        },
+        {
+          "option": "document.appendChild()"
+        },
+        {
+          "option": "文档.createElement()",
+          "is_answer": true
+        },
+        {
+          "option": "文档.createNode()"
+        }
+      ]
+    },
+    {
+      "question": "在事件传播模型中，阶段的顺序是什么？",
+      "options": [
+        {
+          "option": "捕获、目标、冒泡",
+          "is_answer": true
+        },
+        {
+          "option": "目标、捕获、冒泡"
+        },
+        {
+          "option": "捕获、冒泡、目标"
+        },
+        {
+          "option": "冒泡、目标、捕获"
+        }
+      ]
+    },
+    {
+      "question": "哪个属性返回元素及其所有后代的文本内容？",
+      "options": [
+        {
+          "option": "文本内容",
+          "is_answer": true
+        },
+        {
+          "option": "内部文本"
+        },
+        {
+          "option": "内部HTML"
+        },
+        {
+          "option": "节点值"
+        }
+      ]
+    },
+    {
+      "question": "如何删除事件监听器？",
+      "options": [
+        {
+          "option": "移除事件监听器()",
+          "is_answer": true
+        },
+        {
+          "option": "删除事件监听器()"
+        },
+        {
+          "option": "关闭（）"
+        },
+        {
+          "option": "清除事件监听器()"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种方法来选择与 CSS 选择器匹配的第一个元素？",
+      "options": [
+        {
+          "option": "查询选择器()",
+          "is_answer": true
+        },
+        {
+          "option": "查询选择器全部()"
+        },
+        {
+          "option": "getElementsByClassName()"
+        },
+        {
+          "option": "getElementById()"
+        }
+      ]
+    },
+    {
+      "question": "innerHTML 和 textContent 有什么区别？",
+      "options": [
+        {
+          "option": "innerHTML 解析 HTML 标签，textContent 不解析",
+          "is_answer": true
+        },
+        {
+          "option": "innerHTML 比 textContent 更快"
+        },
+        {
+          "option": "textContent 解析 HTML 标签，innerHTML 不解析"
+        },
+        {
+          "option": "它们是相同的"
+        }
+      ]
+    },
+    {
+      "question": "使用窗口对象的哪个属性来访问文档？",
+      "options": [
+        {
+          "option": "根"
+        },
+        {
+          "option": "身体"
+        },
+        {
+          "option": "文件",
+          "is_answer": true
+        },
+        {
+          "option": "DOM"
+        }
+      ]
+    },
+    {
+      "question": "Event 对象中的“bubbles”属性表示什么？",
+      "options": [
+        {
+          "option": "活动是否取消"
+        },
+        {
+          "option": "活动阶段"
+        },
+        {
+          "option": "事件是否在 DOM 中冒泡",
+          "is_answer": true
+        },
+        {
+          "option": "事件是否可信"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种方法将节点作为父节点的最后一个子节点插入？",
+      "options": [
+        {
+          "option": "替换子对象()"
+        },
+        {
+          "option": "删除子对象()"
+        },
+        {
+          "option": "追加子对象()",
+          "is_answer": true
+        },
+        {
+          "option": "在()之前插入"
+        }
+      ]
+    },
+    {
+      "question": "addEventListener 中“捕获”选项的用途是什么？",
+      "options": [
+        {
+          "option": "在捕获阶段触发事件",
+          "is_answer": true
+        },
+        {
+          "option": "在冒泡阶段触发事件"
+        },
+        {
+          "option": "停止事件传播"
+        },
+        {
+          "option": "防止事件冒泡"
+        }
+      ]
+    },
+    {
+      "question": "哪个属性返回指定节点的父节点？",
+      "options": [
+        {
+          "option": "孩子们"
+        },
+        {
+          "option": "父元素"
+        },
+        {
+          "option": "子节点"
+        },
+        {
+          "option": "父节点",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "通过getElementById访问不存在的元素会产生什么结果？",
+      "options": [
+        {
+          "option": "假的"
+        },
+        {
+          "option": "空",
+          "is_answer": true
+        },
+        {
+          "option": "错误"
+        },
+        {
+          "option": "未定义"
+        }
+      ]
+    },
+    {
+      "question": "当元素失去焦点时会触发哪个事件？",
+      "options": [
+        {
+          "option": "聚焦"
+        },
+        {
+          "option": "输入"
+        },
+        {
+          "option": "模糊",
+          "is_answer": true
+        },
+        {
+          "option": "改变"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 JavaScript 事件循环中的微任务？",
+      "options": [
+        {
+          "option": "设置超时回调"
+        },
+        {
+          "option": "输入/输出操作"
+        },
+        {
+          "option": "Promise 解析回调",
+          "is_answer": true
+        },
+        {
+          "option": "设置间隔回调"
+        }
+      ]
+    },
+    {
+      "question": "XMLHttpRequest 和 Fetch API 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "默认情况下Fetch是同步的"
+        },
+        {
+          "option": "Fetch 使用 Promises，而 XHR 使用回调",
+          "is_answer": true
+        },
+        {
+          "option": "Fetch 无法处理 JSON"
+        },
+        {
+          "option": "XHR 原生支持流式传输"
+        }
+      ]
+    },
+    {
+      "question": "JavaScript 中使用哪种方法解析 JSON 字符串？",
+      "options": [
+        {
+          "option": "JSON.stringify()"
+        },
+        {
+          "option": "JSON.decode()"
+        },
+        {
+          "option": "JSON.parse()",
+          "is_answer": true
+        },
+        {
+          "option": "JSON.read()"
+        }
+      ]
+    },
+    {
+      "question": "如果异步函数中发生错误且未被 try-catch 块捕获，会发生什么情况？",
+      "options": [
+        {
+          "option": "函数返回的 Promise 被拒绝",
+          "is_answer": true
+        },
+        {
+          "option": "事件循环停止"
+        },
+        {
+          "option": "浏览器崩溃"
+        },
+        {
+          "option": "剧本默默地继续"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是事件循环中的宏任务？",
+      "options": [
+        {
+          "option": "队列微任务"
+        },
+        {
+          "option": "设置超时时间",
+          "is_answer": true
+        },
+        {
+          "option": "承诺然后"
+        },
+        {
+          "option": "变异观察者"
+        }
+      ]
+    },
+    {
+      "question": "当发生 HTTP 错误状态（如 404）时，Fetch API 的默认行为是什么？",
+      "options": [
+        {
+          "option": "它忽略该请求"
+        },
+        {
+          "option": "它抛出异常"
+        },
+        {
+          "option": "它拒绝了承诺"
+        },
+        {
+          "option": "它正常解决承诺",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个关键字用于暂停异步函数的执行，直到承诺得到解决？",
+      "options": [
+        {
+          "option": "暂停"
+        },
+        {
+          "option": "产量"
+        },
+        {
+          "option": "等待"
+        },
+        {
+          "option": "等待",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "已成功完成的 Promise 状态如何？",
+      "options": [
+        {
+          "option": "已解决"
+        },
+        {
+          "option": "已完成"
+        },
+        {
+          "option": "实现了",
+          "is_answer": true
+        },
+        {
+          "option": "完成"
+        }
+      ]
+    },
+    {
+      "question": "哪个对象用于在旧浏览器中发送异步 HTTP 请求？",
+      "options": [
+        {
+          "option": "请求"
+        },
+        {
+          "option": "HTTP客户端"
+        },
+        {
+          "option": "XMLHttp请求",
+          "is_answer": true
+        },
+        {
+          "option": "获取"
+        }
+      ]
+    },
+    {
+      "question": "Promise.all() 的目的是什么？",
+      "options": [
+        {
+          "option": "按顺序运行 Promise"
+        },
+        {
+          "option": "取消所有承诺"
+        },
+        {
+          "option": "捕获所有承诺中的错误"
+        },
+        {
+          "option": "等待所有的承诺兑现",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是处理 Promise 链中错误的有效方法？",
+      "options": [
+        {
+          "option": ".error()"
+        },
+        {
+          "option": ".catch()",
+          "is_answer": true
+        },
+        {
+          "option": ".失败()"
+        },
+        {
+          "option": ".reject()"
+        }
+      ]
+    },
+    {
+      "question": "'async' 关键字放在函数之前有什么作用？",
+      "options": [
+        {
+          "option": "它确保函数返回一个承诺",
+          "is_answer": true
+        },
+        {
+          "option": "它使函数同步"
+        },
+        {
+          "option": "它使函数在单独的线程中运行"
+        },
+        {
+          "option": "它禁用事件循环"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种方法将 JavaScript 对象转换为 JSON 字符串？",
+      "options": [
+        {
+          "option": "JSON.stringify()",
+          "is_answer": true
+        },
+        {
+          "option": "JSON.parse()"
+        },
+        {
+          "option": "JSON.serialize()"
+        },
+        {
+          "option": "JSON.toObject()"
+        }
+      ]
+    },
+    {
+      "question": "在事件循环中，微任务什么时候执行？",
+      "options": [
+        {
+          "option": "整个脚本执行结束时"
+        },
+        {
+          "option": "紧接在当前任务之后和下一个宏任务之前",
+          "is_answer": true
+        },
+        {
+          "option": "仅当CPU空闲时"
+        },
+        {
+          "option": "当前任务开始之前"
+        }
+      ]
+    },
+    {
+      "question": "不带任何参数调用 fetch() 的结果是什么？",
+      "options": [
+        {
+          "option": "它返回一个空对象"
+        },
+        {
+          "option": "它获取当前页面"
+        },
+        {
+          "option": "它返回空值"
+        },
+        {
+          "option": "它抛出一个类型错误",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是有效的 Promise 状态？",
+      "options": [
+        {
+          "option": "跑步"
+        },
+        {
+          "option": "待定",
+          "is_answer": true
+        },
+        {
+          "option": "活跃的"
+        },
+        {
+          "option": "等待"
+        }
+      ]
+    },
+    {
+      "question": "与原始 Promise 相比，使用 async/await 的主要优点是什么？",
+      "options": [
+        {
+          "option": "更好的安全性"
+        },
+        {
+          "option": "自动内存管理"
+        },
+        {
+          "option": "更干净、更易读的代码",
+          "is_answer": true
+        },
+        {
+          "option": "更快的执行速度"
+        }
+      ]
+    },
+    {
+      "question": "哪个标头通常用于在 Fetch 请求中发送 JSON 数据？",
+      "options": [
+        {
+          "option": "接受：应用程序/json"
+        },
+        {
+          "option": "数据类型：json"
+        },
+        {
+          "option": "编码：json"
+        },
+        {
+          "option": "内容类型：application/json",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Promise 链中的“finally”块有什么作用？",
+      "options": [
+        {
+          "option": "无论成功或失败都会执行",
+          "is_answer": true
+        },
+        {
+          "option": "仅在失败时执行"
+        },
+        {
+          "option": "仅在成功时执行"
+        },
+        {
+          "option": "停止承诺链"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项不是 Fetch 中使用的有效 HTTP 方法？",
+      "options": [
+        {
+          "option": "获取"
+        },
+        {
+          "option": "放置"
+        },
+        {
+          "option": "发送",
+          "is_answer": true
+        },
+        {
+          "option": "后处理"
+        }
+      ]
+    },
+    {
+      "question": "移动优先设计的主要目标是什么？",
+      "options": [
+        {
+          "option": "首先针对最小屏幕尺寸进行设计",
+          "is_answer": true
+        },
+        {
+          "option": "首先为桌面设计"
+        },
+        {
+          "option": "忽略桌面用户"
+        },
+        {
+          "option": "仅使用特定于移动设备的框架"
+        }
+      ]
+    },
+    {
+      "question": "哪个元标记对于响应式设计中控制视口至关重要？",
+      "options": [
+        {
+          "option": "<元名称='视口'内容='宽度=1024'>"
+        },
+        {
+          "option": "<meta name='responsive' content='true'>"
+        },
+        {
+          "option": "<元名称='视口'内容='宽度=设备宽度，初始比例=1.0'>",
+          "is_answer": true
+        },
+        {
+          "option": "<元名称='视口'内容='固定'>"
+        }
+      ]
+    },
+    {
+      "question": "使用流体网格的主要好处是什么？",
+      "options": [
+        {
+          "option": "元素具有固定的像素宽度"
+        },
+        {
+          "option": "元素根据屏幕宽度按比例调整大小",
+          "is_answer": true
+        },
+        {
+          "option": "元素仅使用绝对定位"
+        },
+        {
+          "option": "元素隐藏在小屏幕上"
+        }
+      ]
+    },
+    {
+      "question": "CSS 媒体查询中的断点是什么？",
+      "options": [
+        {
+          "option": "浏览器崩溃的点"
+        },
+        {
+          "option": "图像停止加载的点"
+        },
+        {
+          "option": "布局发生变化以适应屏幕尺寸的点",
+          "is_answer": true
+        },
+        {
+          "option": "CSS 代码被忽略的一点"
+        }
+      ]
+    },
+    {
+      "question": "<img> 标签中“srcset”属性的用途是什么？",
+      "options": [
+        {
+          "option": "为图像添加边框"
+        },
+        {
+          "option": "为不同的屏幕分辨率提供多种图像源",
+          "is_answer": true
+        },
+        {
+          "option": "使图像动起来"
+        },
+        {
+          "option": "将图像宽度设置为 100%"
+        }
+      ]
+    },
+    {
+      "question": "哪个 CSS 单元最适合创建流畅的布局？",
+      "options": [
+        {
+          "option": "像素 (px)"
+        },
+        {
+          "option": "点数 (pt)"
+        },
+        {
+          "option": "英寸（英寸）"
+        },
+        {
+          "option": "百分比(%)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'initial-scale=1.0' 在视口元标记中起什么作用？",
+      "options": [
+        {
+          "option": "页面加载时将缩放级别设置为 100%",
+          "is_answer": true
+        },
+        {
+          "option": "完全禁用缩放"
+        },
+        {
+          "option": "将页面宽度设置为 1.0 像素"
+        },
+        {
+          "option": "强制页面横向"
+        }
+      ]
+    },
+    {
+      "question": "哪个 CSS 属性通常用于使图像具有响应能力？",
+      "options": [
+        {
+          "option": "高度：自动"
+        },
+        {
+          "option": "宽度：1000 像素"
+        },
+        {
+          "option": "最大宽度：100%",
+          "is_answer": true
+        },
+        {
+          "option": "显示：块"
+        }
+      ]
+    },
+    {
+      "question": "与“srcset”结合使用的“sizes”属性是什么？",
+      "options": [
+        {
+          "option": "告诉浏览器图像的预期显示尺寸",
+          "is_answer": true
+        },
+        {
+          "option": "设置文件大小限制"
+        },
+        {
+          "option": "设置图像替代文本"
+        },
+        {
+          "option": "定义图像纵横比"
+        }
+      ]
+    },
+    {
+      "question": "为什么移动优先设计被认为性能更好？",
+      "options": [
+        {
+          "option": "它迫使开发人员优先考虑重要内容",
+          "is_answer": true
+        },
+        {
+          "option": "它使用更多的 JavaScript"
+        },
+        {
+          "option": "它忽略 CSS 媒体查询"
+        },
+        {
+          "option": "它需要更大的图像"
+        }
+      ]
+    },
+    {
+      "question": "如果未指定宽度，块级元素的默认行为是什么？",
+      "options": [
+        {
+          "option": "它缩小以适应内容"
+        },
+        {
+          "option": "它消失了"
+        },
+        {
+          "option": "它会扩展以填充其容器的宽度",
+          "is_answer": true
+        },
+        {
+          "option": "它向左浮动"
+        }
+      ]
+    },
+    {
+      "question": "哪种媒体功能常用于检测屏幕宽度？",
+      "options": [
+        {
+          "option": "最小宽度",
+          "is_answer": true
+        },
+        {
+          "option": "最小高度"
+        },
+        {
+          "option": "方向"
+        },
+        {
+          "option": "分辨率"
+        }
+      ]
+    },
+    {
+      "question": "使用“em”或“rem”等相对单位的主要优点是什么？",
+      "options": [
+        {
+          "option": "它们总是大于像素"
+        },
+        {
+          "option": "它们仅在移动设备上受支持"
+        },
+        {
+          "option": "它们根据用户设置或父元素进行缩放",
+          "is_answer": true
+        },
+        {
+          "option": "它们渲染速度更快"
+        }
+      ]
+    },
+    {
+      "question": "如果视口元标记丢失会发生什么？",
+      "options": [
+        {
+          "option": "图片会被破坏"
+        },
+        {
+          "option": "移动浏览器可能会像在桌面上一样呈现页面",
+          "is_answer": true
+        },
+        {
+          "option": "CSS 将不会被应用"
+        },
+        {
+          "option": "页面将无法加载"
+        }
+      ]
+    },
+    {
+      "question": "哪种 CSS 布局模型对于响应式网格最有效？",
+      "options": [
+        {
+          "option": "基于表格的布局"
+        },
+        {
+          "option": "Flexbox 和 CSS 网格",
+          "is_answer": true
+        },
+        {
+          "option": "基于浮动的布局"
+        },
+        {
+          "option": "绝对定位"
+        }
+      ]
+    },
+    {
+      "question": "CSS 中“媒体查询”的用途是什么？",
+      "options": [
+        {
+          "option": "根据设备特性应用样式",
+          "is_answer": true
+        },
+        {
+          "option": "定义字体系列"
+        },
+        {
+          "option": "设置背景颜色"
+        },
+        {
+          "option": "加载外部脚本"
+        }
+      ]
+    },
+    {
+      "question": "“最大宽度”在响应式图像中起什么作用？",
+      "options": [
+        {
+          "option": "禁用图像"
+        },
+        {
+          "option": "将图像设置为最大可能尺寸"
+        },
+        {
+          "option": "防止图像超出其容器的宽度",
+          "is_answer": true
+        },
+        {
+          "option": "强制图像为正方形"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是平板电脑的常见断点？",
+      "options": [
+        {
+          "option": "1920像素"
+        },
+        {
+          "option": "320像素"
+        },
+        {
+          "option": "768像素",
+          "is_answer": true
+        },
+        {
+          "option": "100像素"
+        }
+      ]
+    },
+    {
+      "question": "对于响应式图像，使用“picture”元素相对于“img”有什么好处？",
+      "options": [
+        {
+          "option": "它通过为不同的布局提供不同的图像来进行艺术指导",
+          "is_answer": true
+        },
+        {
+          "option": "它会自动压缩图像"
+        },
+        {
+          "option": "加载速度更快"
+        },
+        {
+          "option": "打字更容易"
+        }
+      ]
+    },
+    {
+      "question": "响应式网页设计的主要目标是什么？",
+      "options": [
+        {
+          "option": "使网站在所有设备上看起来都相同"
+        },
+        {
+          "option": "在所有设备上提供最佳的观看体验",
+          "is_answer": true
+        },
+        {
+          "option": "减少页数"
+        },
+        {
+          "option": "增加图像数量"
+        }
+      ]
+    },
+    {
+      "question": "哪个 REST 约束要求从客户端到服务器的每个请求都必须包含理解该请求所需的所有信息？",
+      "options": [
+        {
+          "option": "无国籍",
+          "is_answer": true
+        },
+        {
+          "option": "分层系统"
+        },
+        {
+          "option": "统一接口"
+        },
+        {
+          "option": "可缓存"
+        }
+      ]
+    },
+    {
+      "question": "哪种 HTTP 方法通常用于在 RESTful API 中创建新资源？",
+      "options": [
+        {
+          "option": "后处理",
+          "is_answer": true
+        },
+        {
+          "option": "放置"
+        },
+        {
+          "option": "获取"
+        },
+        {
+          "option": "删除"
+        }
+      ]
+    },
+    {
+      "question": "在数据获取方面，GraphQL 相对于 REST API 的主要优势是什么？",
+      "options": [
+        {
+          "option": "需要更多的网络请求"
+        },
+        {
+          "option": "严格遵循 HTTP 状态代码"
+        },
+        {
+          "option": "使用 XML 而不是 JSON"
+        },
+        {
+          "option": "防止过度获取和不足获取",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种 HTTP 方法是幂等的并用于完全更新现有资源？",
+      "options": [
+        {
+          "option": "放置",
+          "is_answer": true
+        },
+        {
+          "option": "获取"
+        },
+        {
+          "option": "后处理"
+        },
+        {
+          "option": "补丁"
+        }
+      ]
+    },
+    {
+      "question": "在 REST 架构中，“统一接口”约束意味着什么？",
+      "options": [
+        {
+          "option": "服务器必须存储客户端会话状态"
+        },
+        {
+          "option": "仅允许 GET 请求"
+        },
+        {
+          "option": "所有客户端必须使用相同的编程语言"
+        },
+        {
+          "option": "与资源交互的标准化方式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "现代 REST API 中的请求和响应正文最常使用哪种数据格式？",
+      "options": [
+        {
+          "option": "超文本标记语言"
+        },
+        {
+          "option": "JSON",
+          "is_answer": true
+        },
+        {
+          "option": "XML"
+        },
+        {
+          "option": "YAML"
+        }
+      ]
+    },
+    {
+      "question": "RESTful 服务中“DELETE”方法的用途是什么？",
+      "options": [
+        {
+          "option": "删除特定资源",
+          "is_answer": true
+        },
+        {
+          "option": "创建新资源"
+        },
+        {
+          "option": "部分更新资源"
+        },
+        {
+          "option": "获取资源"
+        }
+      ]
+    },
+    {
+      "question": "哪个 GraphQL 概念允许客户端定义返回数据的结构？",
+      "options": [
+        {
+          "option": "查询",
+          "is_answer": true
+        },
+        {
+          "option": "模式"
+        },
+        {
+          "option": "旋转变压器"
+        },
+        {
+          "option": "突变"
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTTP 状态代码表明资源已成功创建？",
+      "options": [
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "200 好"
+        },
+        {
+          "option": "500 内部服务器错误"
+        },
+        {
+          "option": "201 已创建",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "REST 中的“可缓存”约束是什么意思？",
+      "options": [
+        {
+          "option": "响应必须将自己定义为可缓存或不可缓存",
+          "is_answer": true
+        },
+        {
+          "option": "服务器必须缓存所有请求"
+        },
+        {
+          "option": "REST 中禁止缓存"
+        },
+        {
+          "option": "所有数据必须由客户端缓存"
+        }
+      ]
+    },
+    {
+      "question": "哪种 HTTP 方法用于部分更新资源？",
+      "options": [
+        {
+          "option": "放置"
+        },
+        {
+          "option": "后处理"
+        },
+        {
+          "option": "补丁",
+          "is_answer": true
+        },
+        {
+          "option": "获取"
+        }
+      ]
+    },
+    {
+      "question": "在 GraphQL 中，“Mutation”有什么用？",
+      "options": [
+        {
+          "option": "处理身份验证"
+        },
+        {
+          "option": "修改服务器端数据",
+          "is_answer": true
+        },
+        {
+          "option": "定义数据类型"
+        },
+        {
+          "option": "获取数据"
+        }
+      ]
+    },
+    {
+      "question": "REST 中“GET”方法的主要用途是什么？",
+      "options": [
+        {
+          "option": "删除资源"
+        },
+        {
+          "option": "检索资源的表示",
+          "is_answer": true
+        },
+        {
+          "option": "更新现有资源"
+        },
+        {
+          "option": "创建新资源"
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTTP 状态代码表示由于客户端错误而无法处理客户端的请求？",
+      "options": [
+        {
+          "option": "2xx（例如，200 OK）"
+        },
+        {
+          "option": "5xx（例如，500 内部服务器错误）"
+        },
+        {
+          "option": "4xx（例如，400 错误请求）",
+          "is_answer": true
+        },
+        {
+          "option": "3xx（例如，301 永久移动）"
+        }
+      ]
+    },
+    {
+      "question": "REST 架构中“分层系统”的主要好处是什么？",
+      "options": [
+        {
+          "option": "强制客户端了解服务器结构"
+        },
+        {
+          "option": "减少 HTTP 方法的数量"
+        },
+        {
+          "option": "增加网络延迟"
+        },
+        {
+          "option": "提高可扩展性和安全性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 RESTful 服务的核心原则？",
+      "options": [
+        {
+          "option": "无状态通信",
+          "is_answer": true
+        },
+        {
+          "option": "客户端和服务器之间的紧密耦合"
+        },
+        {
+          "option": "使用专有协议"
+        },
+        {
+          "option": "有状态会话"
+        }
+      ]
+    },
+    {
+      "question": "GraphQL 中的“模式”定义了什么？",
+      "options": [
+        {
+          "option": "API 中可用的类型、查询和变更",
+          "is_answer": true
+        },
+        {
+          "option": "客户端的IP地址"
+        },
+        {
+          "option": "服务器的物理位置"
+        },
+        {
+          "option": "数据库密码"
+        }
+      ]
+    },
+    {
+      "question": "当服务器遇到意外情况时返回哪个 HTTP 状态代码？",
+      "options": [
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "200 好"
+        },
+        {
+          "option": "500 内部服务器错误",
+          "is_answer": true
+        },
+        {
+          "option": "403 禁忌"
+        }
+      ]
+    },
+    {
+      "question": "GraphQL 中“解析器”的主要作用是什么？",
+      "options": [
+        {
+          "option": "对响应进行加密"
+        },
+        {
+          "option": "获取特定字段的数据",
+          "is_answer": true
+        },
+        {
+          "option": "存储数据库架构"
+        },
+        {
+          "option": "验证用户输入"
+        }
+      ]
+    },
+    {
+      "question": "哪个约束确保客户端不需要知道服务器的内部实现？",
+      "options": [
+        {
+          "option": "可缓存"
+        },
+        {
+          "option": "客户端与服务器分离"
+        },
+        {
+          "option": "统一接口",
+          "is_answer": true
+        },
+        {
+          "option": "无国籍"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的 XSS 涉及将恶意脚本永久存储在目标服务器上？",
+      "options": [
+        {
+          "option": "存储型 XSS",
+          "is_answer": true
+        },
+        {
+          "option": "基于 DOM 的 XSS"
+        },
+        {
+          "option": "反射式 XSS"
+        },
+        {
+          "option": "盲目跨站脚本攻击"
+        }
+      ]
+    },
+    {
+      "question": "CSRF 令牌的主要目的是什么？",
+      "options": [
+        {
+          "option": "防止SQL注入攻击"
+        },
+        {
+          "option": "加快数据库查询速度"
+        },
+        {
+          "option": "对用户的密码进行加密"
+        },
+        {
+          "option": "验证请求是否是用户有意发起的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTTP 标头用于实施内容安全策略 (CSP)？",
+      "options": [
+        {
+          "option": "严格的运输安全"
+        },
+        {
+          "option": "X-内容类型选项"
+        },
+        {
+          "option": "内容安全策略",
+          "is_answer": true
+        },
+        {
+          "option": "X 框架选项"
+        }
+      ]
+    },
+    {
+      "question": "在Reflected XSS中，恶意脚本通常嵌入在哪里？",
+      "options": [
+        {
+          "option": "在 URL 参数中",
+          "is_answer": true
+        },
+        {
+          "option": "在服务器日志中"
+        },
+        {
+          "option": "在数据库中"
+        },
+        {
+          "option": "在浏览器缓存中"
+        }
+      ]
+    },
+    {
+      "question": "CSP 主要防范什么？",
+      "options": [
+        {
+          "option": "跨站脚本 (XSS) 和数据注入攻击",
+          "is_answer": true
+        },
+        {
+          "option": "DDoS 攻击"
+        },
+        {
+          "option": "暴力攻击"
+        },
+        {
+          "option": "中间人攻击"
+        }
+      ]
+    },
+    {
+      "question": "可以向 cookie 添加哪些属性来降低 CSRF 风险？",
+      "options": [
+        {
+          "option": "域名"
+        },
+        {
+          "option": "同一站点",
+          "is_answer": true
+        },
+        {
+          "option": "安全"
+        },
+        {
+          "option": "仅HTTP"
+        }
+      ]
+    },
+    {
+      "question": "存储型 XSS 和反射型 XSS 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "浏览器类型"
+        },
+        {
+          "option": "使用的编程语言"
+        },
+        {
+          "option": "脚本的持久性",
+          "is_answer": true
+        },
+        {
+          "option": "服务器操作系统"
+        }
+      ]
+    },
+    {
+      "question": "CSP 中的哪个指令限制了可以加载脚本的源？",
+      "options": [
+        {
+          "option": "img 源文件"
+        },
+        {
+          "option": "连接源"
+        },
+        {
+          "option": "样式-src"
+        },
+        {
+          "option": "脚本-src",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 Web 应用程序中防止 XSS 的常用方法是什么？",
+      "options": [
+        {
+          "option": "禁用 JavaScript"
+        },
+        {
+          "option": "输入验证和输出编码",
+          "is_answer": true
+        },
+        {
+          "option": "使用复杂的密码"
+        },
+        {
+          "option": "仅使用 HTTPS"
+        }
+      ]
+    },
+    {
+      "question": "如果 CSRF 令牌丢失或无效会发生什么？",
+      "options": [
+        {
+          "option": "请求正常处理"
+        },
+        {
+          "option": "浏览器崩溃"
+        },
+        {
+          "option": "服务器拒绝请求",
+          "is_answer": true
+        },
+        {
+          "option": "用户自动退出"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是仅允许来自同一来源的脚本的有效 CSP 策略？",
+      "options": [
+        {
+          "option": "script-src '不安全内联'"
+        },
+        {
+          "option": "脚本-src *"
+        },
+        {
+          "option": "脚本-src'自我'",
+          "is_answer": true
+        },
+        {
+          "option": "脚本-src'无'"
+        }
+      ]
+    },
+    {
+      "question": "CSRF 攻击的主要目标是什么？",
+      "options": [
+        {
+          "option": "使服务器崩溃"
+        },
+        {
+          "option": "窃取用户密码"
+        },
+        {
+          "option": "破坏网站"
+        },
+        {
+          "option": "代表经过身份验证的用户执行未经授权的操作",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 CSP 指令阻止内联脚本的执行？",
+      "options": [
+        {
+          "option": "script-src '不安全内联'"
+        },
+        {
+          "option": "脚本-src'无'"
+        },
+        {
+          "option": "script-src '不安全评估'"
+        },
+        {
+          "option": "脚本-src'自我'",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Cookie 中的“SameSite”属性旨在防止什么？",
+      "options": [
+        {
+          "option": "XSS攻击"
+        },
+        {
+          "option": "CSRF 攻击",
+          "is_answer": true
+        },
+        {
+          "option": "SQL注入"
+        },
+        {
+          "option": "暴力破解"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是基于 DOM 的 XSS 的常见来源？",
+      "options": [
+        {
+          "option": "会话存储"
+        },
+        {
+          "option": "本地存储"
+        },
+        {
+          "option": "文档.cookie"
+        },
+        {
+          "option": "位置.hash",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSP 中的“unsafe-eval”指令允许什么？",
+      "options": [
+        {
+          "option": "eval() 和类似函数的使用",
+          "is_answer": true
+        },
+        {
+          "option": "内联脚本的使用"
+        },
+        {
+          "option": "CSS样式的使用"
+        },
+        {
+          "option": "外部脚本的加载"
+        }
+      ]
+    },
+    {
+      "question": "为什么使用反 CSRF 令牌很重要？",
+      "options": [
+        {
+          "option": "防止对数据库的未经授权的访问"
+        },
+        {
+          "option": "提高网站性能"
+        },
+        {
+          "option": "加密数据传输"
+        },
+        {
+          "option": "确保请求源自合法的应用程序 UI",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是针对 XSS 的防御？",
+      "options": [
+        {
+          "option": "上下文感知输出编码",
+          "is_answer": true
+        },
+        {
+          "option": "使用纯文本"
+        },
+        {
+          "option": "使用HTTP"
+        },
+        {
+          "option": "禁用cookie"
+        }
+      ]
+    },
+    {
+      "question": "SameSite cookie 属性中的“Strict”值有何作用？",
+      "options": [
+        {
+          "option": "所有跨站请求都会发送 cookie"
+        },
+        {
+          "option": "cookie 仅通过 HTTPS 发送"
+        },
+        {
+          "option": "cookie 永远不会被发送"
+        },
+        {
+          "option": "cookie 仅在第一方上下文中发送",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSP 中“report-uri”指令的用途是什么？",
+      "options": [
+        {
+          "option": "将违规报告发送到指定 URL",
+          "is_answer": true
+        },
+        {
+          "option": "记录用户活动"
+        },
+        {
+          "option": "允许所有脚本"
+        },
+        {
+          "option": "阻止所有脚本"
+        }
+      ]
+    },
+    {
+      "question": "哪种协议通过单个 TCP 连接提供全双工通信通道？",
+      "options": [
+        {
+          "option": "网络RTC"
+        },
+        {
+          "option": "WebSocket",
+          "is_answer": true
+        },
+        {
+          "option": "上证所"
+        },
+        {
+          "option": "HTTP/1.1"
+        }
+      ]
+    },
+    {
+      "question": "服务器发送事件 (SSE) 的主要目的是什么？",
+      "options": [
+        {
+          "option": "双向点对点通信"
+        },
+        {
+          "option": "建立安全 VPN 隧道"
+        },
+        {
+          "option": "从服务器到客户端的单向数据流",
+          "is_answer": true
+        },
+        {
+          "option": "客户端数据缓存"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术最适合低延迟、点对点音频和视频流？",
+      "options": [
+        {
+          "option": "上证所"
+        },
+        {
+          "option": "WebSocket"
+        },
+        {
+          "option": "网络RTC",
+          "is_answer": true
+        },
+        {
+          "option": "休息API"
+        }
+      ]
+    },
+    {
+      "question": "WebSocket 安全 (wss) 连接的默认端口是什么？",
+      "options": [
+        {
+          "option": "8080"
+        },
+        {
+          "option": "80"
+        },
+        {
+          "option": "22"
+        },
+        {
+          "option": "443",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTTP 标头用于发起 WebSocket 握手？",
+      "options": [
+        {
+          "option": "内容类型"
+        },
+        {
+          "option": "传输编码"
+        },
+        {
+          "option": "连接类型"
+        },
+        {
+          "option": "升级",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在WebRTC中，STUN服务器的作用是什么？",
+      "options": [
+        {
+          "option": "管理信令过程"
+        },
+        {
+          "option": "发现客户端的公共IP地址",
+          "is_answer": true
+        },
+        {
+          "option": "在对等点之间中继媒体流量"
+        },
+        {
+          "option": "加密数据流"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是服务器发送事件 (SSE) 的限制？",
+      "options": [
+        {
+          "option": "仅支持单向通信",
+          "is_answer": true
+        },
+        {
+          "option": "现代浏览器不支持它"
+        },
+        {
+          "option": "它需要自定义协议"
+        },
+        {
+          "option": "它不支持二进制数据"
+        }
+      ]
+    },
+    {
+      "question": "WebRTC 中“信令”阶段的目的是什么？",
+      "options": [
+        {
+          "option": "对用户进行身份验证"
+        },
+        {
+          "option": "压缩视频数据"
+        },
+        {
+          "option": "在对等点之间交换连接元数据",
+          "is_answer": true
+        },
+        {
+          "option": "建立实际的媒体流"
+        }
+      ]
+    },
+    {
+      "question": "哪个协议构建在 HTTP 之上并使用“文本/事件流”内容类型？",
+      "options": [
+        {
+          "option": "文件传输协议"
+        },
+        {
+          "option": "WebSocket"
+        },
+        {
+          "option": "网络RTC"
+        },
+        {
+          "option": "上证所",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果 WebSocket 连接中断会发生什么？",
+      "options": [
+        {
+          "option": "TCP 连接保持打开状态"
+        },
+        {
+          "option": "客户端必须实现重连逻辑",
+          "is_answer": true
+        },
+        {
+          "option": "浏览器崩溃"
+        },
+        {
+          "option": "服务器自动重新连接"
+        }
+      ]
+    },
+    {
+      "question": "当无法建立直接点对点连接时，使用哪个 WebRTC 组件？",
+      "options": [
+        {
+          "option": "TURN服务器",
+          "is_answer": true
+        },
+        {
+          "option": "信令服务器"
+        },
+        {
+          "option": "WebSocket服务器"
+        },
+        {
+          "option": "STUN服务器"
+        }
+      ]
+    },
+    {
+      "question": "WebSocket协议基于哪个传输层协议？",
+      "options": [
+        {
+          "option": "ICMP"
+        },
+        {
+          "option": "传输控制协议",
+          "is_answer": true
+        },
+        {
+          "option": "UDP协议"
+        },
+        {
+          "option": "知识产权"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 WebSocket 相对于 HTTP 轮询的主要优势？",
+      "options": [
+        {
+          "option": "与代理更好的兼容性"
+        },
+        {
+          "option": "减少延迟和开销",
+          "is_answer": true
+        },
+        {
+          "option": "安全性更高"
+        },
+        {
+          "option": "更容易实施"
+        }
+      ]
+    },
+    {
+      "question": "WebSocket 中“onmessage”事件的主要功能是什么？",
+      "options": [
+        {
+          "option": "初始化握手"
+        },
+        {
+          "option": "发送数据到服务器"
+        },
+        {
+          "option": "关闭连接"
+        },
+        {
+          "option": "处理从服务器接收到的数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项不是 WebRTC 的功能？",
+      "options": [
+        {
+          "option": "内置数据库存储",
+          "is_answer": true
+        },
+        {
+          "option": "实时音频通讯"
+        },
+        {
+          "option": "任意数据的数据通道"
+        },
+        {
+          "option": "实时视频通讯"
+        }
+      ]
+    },
+    {
+      "question": "旧版浏览器中 SSE 允许的最大并发连接数是多少？",
+      "options": [
+        {
+          "option": "6",
+          "is_answer": true
+        },
+        {
+          "option": "无限"
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "10"
+        }
+      ]
+    },
+    {
+      "question": "哪个协议使用“ws://”URI 方案？",
+      "options": [
+        {
+          "option": "WebSocket",
+          "is_answer": true
+        },
+        {
+          "option": "网络RTC"
+        },
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "上证所"
+        }
+      ]
+    },
+    {
+      "question": "在WebRTC中，ICE代表什么？",
+      "options": [
+        {
+          "option": "互联网通讯交换"
+        },
+        {
+          "option": "内部连接引擎"
+        },
+        {
+          "option": "集成通道编码"
+        },
+        {
+          "option": "互动连接建立",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是全双工通信的特点？",
+      "options": [
+        {
+          "option": "数据可以同时发送和接收",
+          "is_answer": true
+        },
+        {
+          "option": "数据只能向一个方向发送"
+        },
+        {
+          "option": "沟通仅限于文字"
+        },
+        {
+          "option": "数据以块的形式发送"
+        }
+      ]
+    },
+    {
+      "question": "在现代网络浏览器中使用哪个 API 来实现 WebRTC？",
+      "options": [
+        {
+          "option": "套接字IO"
+        },
+        {
+          "option": "WebSocketAPI"
+        },
+        {
+          "option": "RTCP对等连接",
+          "is_answer": true
+        },
+        {
+          "option": "SSE接口"
+        }
+      ]
+    },
+    {
+      "question": "CDN 中边缘服务器的主要用途是什么？",
+      "options": [
+        {
+          "option": "存储网站的主副本"
+        },
+        {
+          "option": "充当源服务器的防火墙"
+        },
+        {
+          "option": "缓存更接近最终用户的内容",
+          "is_answer": true
+        },
+        {
+          "option": "执行繁重的数据库处理"
+        }
+      ]
+    },
+    {
+      "question": "哪种路由机制允许多个服务器共享相同的 IP 地址以将流量引导到最近的节点？",
+      "options": [
+        {
+          "option": "组播"
+        },
+        {
+          "option": "选播",
+          "is_answer": true
+        },
+        {
+          "option": "单播"
+        },
+        {
+          "option": "广播"
+        }
+      ]
+    },
+    {
+      "question": "哪个 Cache-Control 标头指令告诉浏览器缓存响应，但在使用前与服务器重新验证它？",
+      "options": [
+        {
+          "option": "无商店"
+        },
+        {
+          "option": "私人的"
+        },
+        {
+          "option": "无缓存",
+          "is_answer": true
+        },
+        {
+          "option": "最大年龄=0"
+        }
+      ]
+    },
+    {
+      "question": "在 CDN 中使用 Origin Shielding 的主要好处是什么？",
+      "options": [
+        {
+          "option": "增加请求的延迟"
+        },
+        {
+          "option": "减少源站负载",
+          "is_answer": true
+        },
+        {
+          "option": "加密所有用户流量"
+        },
+        {
+          "option": "绕过CDN缓存"
+        }
+      ]
+    },
+    {
+      "question": "哪种缓存策略涉及在用户请求之前用内容预先填充缓存？",
+      "options": [
+        {
+          "option": "延迟加载"
+        },
+        {
+          "option": "生存时间到期"
+        },
+        {
+          "option": "缓存失效"
+        },
+        {
+          "option": "缓存预热",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Cache-Control 标头中的“max-age”指令指定了什么？",
+      "options": [
+        {
+          "option": "最大并发连接数"
+        },
+        {
+          "option": "资源被视为新鲜的最长时间（以秒为单位）",
+          "is_answer": true
+        },
+        {
+          "option": "缓存中允许的最大文件大小"
+        },
+        {
+          "option": "每秒最大请求数"
+        }
+      ]
+    },
+    {
+      "question": "当边缘服务器发生缓存未命中时会发生什么？",
+      "options": [
+        {
+          "option": "服务器返回404错误"
+        },
+        {
+          "option": "服务器从源或另一个缓存中获取内容",
+          "is_answer": true
+        },
+        {
+          "option": "服务器删除所有现有缓存"
+        },
+        {
+          "option": "服务器阻止请求"
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTTP 标头用于验证缓存的内容是否仍然是最新的？",
+      "options": [
+        {
+          "option": "设置Cookie"
+        },
+        {
+          "option": "服务器"
+        },
+        {
+          "option": "内容类型"
+        },
+        {
+          "option": "电子标签",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CDN 的主要目标是什么？",
+      "options": [
+        {
+          "option": "增加托管成本"
+        },
+        {
+          "option": "提供无限的存储空间"
+        },
+        {
+          "option": "提高网站性能并减少延迟",
+          "is_answer": true
+        },
+        {
+          "option": "取代对网络服务器的需求"
+        }
+      ]
+    },
+    {
+      "question": "以下哪种是缓存失效的常用方法？",
+      "options": [
+        {
+          "option": "净化",
+          "is_answer": true
+        },
+        {
+          "option": "归档"
+        },
+        {
+          "option": "正在删除"
+        },
+        {
+          "option": "清爽"
+        }
+      ]
+    },
+    {
+      "question": "Cache-Control 标头中的“no-store”表示什么？",
+      "options": [
+        {
+          "option": "回复立即过期"
+        },
+        {
+          "option": "可以存储响应，但必须重新验证"
+        },
+        {
+          "option": "响应不应存储在任何缓存中",
+          "is_answer": true
+        },
+        {
+          "option": "回复仅供私人使用"
+        }
+      ]
+    },
+    {
+      "question": "Anycast 如何提高 CDN 性能？",
+      "options": [
+        {
+          "option": "通过将用户路由到地理位置最近的服务器",
+          "is_answer": true
+        },
+        {
+          "option": "通过自动压缩图像"
+        },
+        {
+          "option": "通过增加源站带宽"
+        },
+        {
+          "option": "通过在边缘加密数据"
+        }
+      ]
+    },
+    {
+      "question": "“Vary”标头在缓存中的作用是什么？",
+      "options": [
+        {
+          "option": "设置缓存的过期时间"
+        },
+        {
+          "option": "它标识服务器类型"
+        },
+        {
+          "option": "它强制浏览器清除缓存"
+        },
+        {
+          "option": "它告诉缓存响应取决于特定的请求标头",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了 CDN 服务器从源服务器获取内容的过程？",
+      "options": [
+        {
+          "option": "缓存清除"
+        },
+        {
+          "option": "缓存绕过"
+        },
+        {
+          "option": "缓存填充",
+          "is_answer": true
+        },
+        {
+          "option": "缓存命中"
+        }
+      ]
+    },
+    {
+      "question": "什么是“缓存命中”？",
+      "options": [
+        {
+          "option": "当服务器宕机时"
+        },
+        {
+          "option": "当没有找到请求的内容时"
+        },
+        {
+          "option": "当在缓存中找到请求的内容时",
+          "is_answer": true
+        },
+        {
+          "option": "当缓存已满时"
+        }
+      ]
+    },
+    {
+      "question": "哪个标头表明该响应适用于单个用户并且不应由共享缓存进行缓存？",
+      "options": [
+        {
+          "option": "无缓存"
+        },
+        {
+          "option": "必须重新验证"
+        },
+        {
+          "option": "公开的"
+        },
+        {
+          "option": "私人的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“必须重新验证”指令的目的是什么？",
+      "options": [
+        {
+          "option": "它强制缓存在提供陈旧内容之前重新验证它",
+          "is_answer": true
+        },
+        {
+          "option": "它阻止缓存存储任何数据"
+        },
+        {
+          "option": "它会立即删除缓存"
+        },
+        {
+          "option": "它增加了缓存大小"
+        }
+      ]
+    },
+    {
+      "question": "对图像和 CSS 等静态资源使用 CDN 的主要优点是什么？",
+      "options": [
+        {
+          "option": "由于靠近用户，交付速度更快",
+          "is_answer": true
+        },
+        {
+          "option": "提高服务器端处理能力"
+        },
+        {
+          "option": "更好的数据库安全性"
+        },
+        {
+          "option": "自动代码优化"
+        }
+      ]
+    },
+    {
+      "question": "使用 CDN 时，以下哪些是常见的挑战？",
+      "options": [
+        {
+          "option": "服务器成本增加"
+        },
+        {
+          "option": "无法处理高流量"
+        },
+        {
+          "option": "缺乏对 HTTPS 的支持"
+        },
+        {
+          "option": "不同边缘位置的缓存一致性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "起源护盾有什么作用？",
+      "options": [
+        {
+          "option": "加密源服务器的硬盘"
+        },
+        {
+          "option": "阻止所有传入源的流量"
+        },
+        {
+          "option": "充当 CDN 边缘和源之间的集中式缓存层",
+          "is_answer": true
+        },
+        {
+          "option": "完全替换源服务器"
+        }
+      ]
+    },
+    {
+      "question": "哪个过程从源代码中删除不必要的字符（例如空格和注释）以减小文件大小？",
+      "options": [
+        {
+          "option": "捆绑"
+        },
+        {
+          "option": "缩小化",
+          "is_answer": true
+        },
+        {
+          "option": "转译"
+        },
+        {
+          "option": "压缩"
+        }
+      ]
+    },
+    {
+      "question": "对于 Web 资产，哪种压缩算法通常可以提供比 Gzip 更好的压缩率？",
+      "options": [
+        {
+          "option": "布罗特利",
+          "is_answer": true
+        },
+        {
+          "option": "放气"
+        },
+        {
+          "option": "LZ77"
+        },
+        {
+          "option": "霍夫曼编码"
+        }
+      ]
+    },
+    {
+      "question": "与 JPEG 相比，使用 WebP 处理网络图像的主要优点是什么？",
+      "options": [
+        {
+          "option": "更高分辨率的支持"
+        },
+        {
+          "option": "CPU 渲染速度更快"
+        },
+        {
+          "option": "文件更小，质量相似",
+          "is_answer": true
+        },
+        {
+          "option": "对矢量图形的本机支持"
+        }
+      ]
+    },
+    {
+      "question": "延迟加载图片的主要目的是什么？",
+      "options": [
+        {
+          "option": "提高图像分辨率"
+        },
+        {
+          "option": "减少服务器CPU使用率"
+        },
+        {
+          "option": "在 RAM 中缓存图像"
+        },
+        {
+          "option": "推迟屏幕外图像加载直到需要时",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个元素被视为关键渲染路径中的“渲染阻塞”资源？",
+      "options": [
+        {
+          "option": "异步 JavaScript"
+        },
+        {
+          "option": "延迟图像"
+        },
+        {
+          "option": "同步 CSS 文件",
+          "is_answer": true
+        },
+        {
+          "option": "媒体查询"
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTTP 标头用于通知浏览器响应已使用 Brotli 进行压缩？",
+      "options": [
+        {
+          "option": "接受编码：br"
+        },
+        {
+          "option": "内容编码：br",
+          "is_answer": true
+        },
+        {
+          "option": "传输编码：gzip"
+        },
+        {
+          "option": "内容类型：br"
+        }
+      ]
+    },
+    {
+      "question": "“关键渲染路径”指的是什么？",
+      "options": [
+        {
+          "option": "将 HTML/CSS/JS 转换为像素的步骤序列",
+          "is_answer": true
+        },
+        {
+          "option": "JavaScript 缩小的过程"
+        },
+        {
+          "option": "下载主要 HTML 文件所需的时间"
+        },
+        {
+          "option": "服务器端数据库查询的顺序"
+        }
+      ]
+    },
+    {
+      "question": "现代浏览器中使用哪个属性来实现图像的本机延迟加载？",
+      "options": [
+        {
+          "option": "懒惰='真'"
+        },
+        {
+          "option": "加载='懒惰'",
+          "is_answer": true
+        },
+        {
+          "option": "数据惰性='true'"
+        },
+        {
+          "option": "src-lazy='true'"
+        }
+      ]
+    },
+    {
+      "question": "缩小 JavaScript 文件的主要好处是什么？",
+      "options": [
+        {
+          "option": "CPU 上的执行速度更快"
+        },
+        {
+          "option": "减少有效负载大小以实现更快的网络传输",
+          "is_answer": true
+        },
+        {
+          "option": "提高了开发人员的代码可读性"
+        },
+        {
+          "option": "自动错误检测"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一种是针对网络优化的有损图像格式？",
+      "options": [
+        {
+          "option": "网络P",
+          "is_answer": true
+        },
+        {
+          "option": "巴布亚新几内亚"
+        },
+        {
+          "option": "骨形态发生蛋白"
+        },
+        {
+          "option": "TIFF"
+        }
+      ]
+    },
+    {
+      "question": "如果一个大的 CSS 文件没有被缩小会发生什么？",
+      "options": [
+        {
+          "option": "服务器将拒绝该请求"
+        },
+        {
+          "option": "浏览器会崩溃"
+        },
+        {
+          "option": "由于文件较大，下载时间增加",
+          "is_answer": true
+        },
+        {
+          "option": "CSS不会被解析"
+        }
+      ]
+    },
+    {
+      "question": "哪种资源类型最常使用 Gzip 或 Brotli 进行压缩？",
+      "options": [
+        {
+          "option": "基于文本的文件（HTML、CSS、JS）",
+          "is_answer": true
+        },
+        {
+          "option": "视频文件"
+        },
+        {
+          "option": "编译后的可执行文件"
+        },
+        {
+          "option": "二进制图像文件"
+        }
+      ]
+    },
+    {
+      "question": "优化关键渲染路径的主要目标是什么？",
+      "options": [
+        {
+          "option": "减少浏览器的总 RAM 使用量"
+        },
+        {
+          "option": "减少首次内容绘制的时间",
+          "is_answer": true
+        },
+        {
+          "option": "增加服务器响应时间"
+        },
+        {
+          "option": "增加 HTTP 请求数量"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术可以通过仅加载必要的资源来帮助减少初始页面加载时间？",
+      "options": [
+        {
+          "option": "延迟加载",
+          "is_answer": true
+        },
+        {
+          "option": "缓存"
+        },
+        {
+          "option": "压缩"
+        },
+        {
+          "option": "缩小化"
+        }
+      ]
+    },
+    {
+      "question": "为什么要避免在 HTML 文档的头部使用太多同步脚本？",
+      "options": [
+        {
+          "option": "它们阻止图像压缩"
+        },
+        {
+          "option": "它们会增加服务器延迟"
+        },
+        {
+          "option": "他们消耗太多内存"
+        },
+        {
+          "option": "他们阻止 DOM 构建",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 Web 服务器上启用 Gzip 有何效果？",
+      "options": [
+        {
+          "option": "减少用户数量"
+        },
+        {
+          "option": "提高图像质量"
+        },
+        {
+          "option": "减少传输数据的大小",
+          "is_answer": true
+        },
+        {
+          "option": "增加服务器CPU负载"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是图像优化的最佳实践？",
+      "options": [
+        {
+          "option": "使用尽可能最大的分辨率"
+        },
+        {
+          "option": "禁用延迟加载"
+        },
+        {
+          "option": "将所有图像转换为 BMP"
+        },
+        {
+          "option": "为设备提供适当大小的图像",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 Web 性能方面，“DOM”代表什么？",
+      "options": [
+        {
+          "option": "数字输出模块"
+        },
+        {
+          "option": "数据对象管理"
+        },
+        {
+          "option": "动态优化方法"
+        },
+        {
+          "option": "文档对象模型",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "有什么工具可以分析网页的关键渲染路径？",
+      "options": [
+        {
+          "option": "Ping 命令"
+        },
+        {
+          "option": "文本编辑器"
+        },
+        {
+          "option": "Chrome DevTools 性能选项卡",
+          "is_answer": true
+        },
+        {
+          "option": "Windows 任务管理器"
+        }
+      ]
+    },
+    {
+      "question": "“预加载”关键资产的目的是什么？",
+      "options": [
+        {
+          "option": "将资产存储在用户的 RAM 中"
+        },
+        {
+          "option": "阻止渲染过程"
+        },
+        {
+          "option": "在客户端压缩文件"
+        },
+        {
+          "option": "To fetch important resources earlier than the browser would naturally",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Which file is required for a PWA to be installable on a user's device?",
+      "options": [
+        {
+          "option": "缓存API"
+        },
+        {
+          "option": "索引数据库"
+        },
+        {
+          "option": "Web 应用程序清单",
+          "is_answer": true
+        },
+        {
+          "option": "服务人员"
+        }
+      ]
+    },
+    {
+      "question": "What is the primary purpose of a Service Worker in a PWA?",
+      "options": [
+        {
+          "option": "执行繁重的 CPU 密集型计算"
+        },
+        {
+          "option": "拦截网络请求并缓存资产",
+          "is_answer": true
+        },
+        {
+          "option": "管理用户身份验证会话"
+        },
+        {
+          "option": "渲染复杂的 3D 图形"
+        }
+      ]
+    },
+    {
+      "question": "Which protocol is mandatory for a PWA to function?",
+      "options": [
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "邮件传输协议"
+        },
+        {
+          "option": "HTTPS",
+          "is_answer": true
+        },
+        {
+          "option": "文件传输协议"
+        }
+      ]
+    },
+    {
+      "question": "首次安装 Service Worker 时会触发哪个事件？",
+      "options": [
+        {
+          "option": "激活"
+        },
+        {
+          "option": "推"
+        },
+        {
+          "option": "安装",
+          "is_answer": true
+        },
+        {
+          "option": "获取"
+        }
+      ]
+    },
+    {
+      "question": "Web 应用程序清单中的“start_url”属性定义了什么？",
+      "options": [
+        {
+          "option": "图标的 URL"
+        },
+        {
+          "option": "启动画面的背景颜色"
+        },
+        {
+          "option": "PWA 的范围"
+        },
+        {
+          "option": "应用程序启动时加载的 URL",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 API 用于处理 PWA 中的推送通知？",
+      "options": [
+        {
+          "option": "地理定位API"
+        },
+        {
+          "option": "通知API"
+        },
+        {
+          "option": "推送API",
+          "is_answer": true
+        },
+        {
+          "option": "后台同步API"
+        }
+      ]
+    },
+    {
+      "question": "清单文件中的“范围”属性有何用途？",
+      "options": [
+        {
+          "option": "定义主题颜色"
+        },
+        {
+          "option": "设置应用程序名称"
+        },
+        {
+          "option": "设置显示模式"
+        },
+        {
+          "option": "定义 PWA 的导航范围",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种显示模式通过隐藏浏览器 UI 使 PWA 看起来像本机应用程序？",
+      "options": [
+        {
+          "option": "最小用户界面"
+        },
+        {
+          "option": "浏览器"
+        },
+        {
+          "option": "全屏"
+        },
+        {
+          "option": "独立的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“缓存存储”API 的用途是什么？",
+      "options": [
+        {
+          "option": "存储用户偏好设置"
+        },
+        {
+          "option": "存储大型二进制文件"
+        },
+        {
+          "option": "存储会话cookie"
+        },
+        {
+          "option": "存储网络响应以供离线访问",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个生命周期事件用于更新 Service Worker？",
+      "options": [
+        {
+          "option": "安装",
+          "is_answer": true
+        },
+        {
+          "option": "留言"
+        },
+        {
+          "option": "获取"
+        },
+        {
+          "option": "同步"
+        }
+      ]
+    },
+    {
+      "question": "与传统网站相比，使用 PWA 的主要优势是什么？",
+      "options": [
+        {
+          "option": "需要持续的互联网"
+        },
+        {
+          "option": "较大的文件大小"
+        },
+        {
+          "option": "更高的内存使用率"
+        },
+        {
+          "option": "离线功能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Web 应用程序清单使用哪种文件格式？",
+      "options": [
+        {
+          "option": "超文本标记语言"
+        },
+        {
+          "option": "XML"
+        },
+        {
+          "option": "YAML"
+        },
+        {
+          "option": "JSON",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果 Service Worker 未正确注册会发生什么？",
+      "options": [
+        {
+          "option": "浏览器会崩溃"
+        },
+        {
+          "option": "PWA 无法离线工作",
+          "is_answer": true
+        },
+        {
+          "option": "清单将被删除"
+        },
+        {
+          "option": "服务器将阻止该请求"
+        }
+      ]
+    },
+    {
+      "question": "哪个 API 允许 PWA 即使在应用程序关闭时也能执行任务？",
+      "options": [
+        {
+          "option": "画布API"
+        },
+        {
+          "option": "DOM API"
+        },
+        {
+          "option": "网络存储API"
+        },
+        {
+          "option": "后台同步API",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "清单文件中的“icons”数组有何用途？",
+      "options": [
+        {
+          "option": "存储用户个人资料图像"
+        },
+        {
+          "option": "为不同的屏幕尺寸定义应用程序图标",
+          "is_answer": true
+        },
+        {
+          "option": "定义应用程序徽标颜色"
+        },
+        {
+          "option": "缓存图像以供离线使用"
+        }
+      ]
+    },
+    {
+      "question": "Service Worker 中使用哪个事件来拦截网络请求？",
+      "options": [
+        {
+          "option": "获取",
+          "is_answer": true
+        },
+        {
+          "option": "安装"
+        },
+        {
+          "option": "激活"
+        },
+        {
+          "option": "推"
+        }
+      ]
+    },
+    {
+      "question": "“缓存优先”策略的主要好处是什么？",
+      "options": [
+        {
+          "option": "减少服务器负载"
+        },
+        {
+          "option": "始终获取最新数据"
+        },
+        {
+          "option": "避免浏览器缓存"
+        },
+        {
+          "option": "返回用户的加载时间更快",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个浏览器功能对于 PWA 推送通知至关重要？",
+      "options": [
+        {
+          "option": "网络音频API"
+        },
+        {
+          "option": "网络USB API"
+        },
+        {
+          "option": "推送API和通知API",
+          "is_answer": true
+        },
+        {
+          "option": "网络蓝牙 API"
+        }
+      ]
+    },
+    {
+      "question": "清单中“theme_color”的用途是什么？",
+      "options": [
+        {
+          "option": "设置浏览器工具栏的颜色",
+          "is_answer": true
+        },
+        {
+          "option": "设置应用程序的背景颜色"
+        },
+        {
+          "option": "设置图标边框颜色"
+        },
+        {
+          "option": "设置字体颜色"
+        }
+      ]
+    },
+    {
+      "question": "PWA 可以通过应用商店分发吗？",
+      "options": [
+        {
+          "option": "是的，可以打包提交",
+          "is_answer": true
+        },
+        {
+          "option": "不，它仅适用于浏览器"
+        },
+        {
+          "option": "仅适用于 Android"
+        },
+        {
+          "option": "仅适用于 iOS"
+        }
+      ]
+    },
+    {
+      "question": "哪个元标记主要用于为搜索引擎结果提供网页内容的简短摘要？",
+      "options": [
+        {
+          "option": "元描述",
+          "is_answer": true
+        },
+        {
+          "option": "元关键字"
+        },
+        {
+          "option": "元作者"
+        },
+        {
+          "option": "元视口"
+        }
+      ]
+    },
+    {
+      "question": "哪种协议允许网页成为 Facebook 经常使用的社交图中的丰富对象？",
+      "options": [
+        {
+          "option": "Schema.org"
+        },
+        {
+          "option": "JSON-LD"
+        },
+        {
+          "option": "都柏林核心"
+        },
+        {
+          "option": "打开图",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "sitemap.xml 文件的主要用途是什么？",
+      "options": [
+        {
+          "option": "帮助搜索引擎抓取并索引网站页面",
+          "is_answer": true
+        },
+        {
+          "option": "在页面上显示图像"
+        },
+        {
+          "option": "设置网站布局的样式"
+        },
+        {
+          "option": "用于存储用户密码"
+        }
+      ]
+    },
+    {
+      "question": "哪个文件指示搜索引擎爬虫不应处理网站的哪些部分？",
+      "options": [
+        {
+          "option": "机器人.txt",
+          "is_answer": true
+        },
+        {
+          "option": "访问"
+        },
+        {
+          "option": "索引.html"
+        },
+        {
+          "option": "站点地图.xml"
+        }
+      ]
+    },
+    {
+      "question": "规范 URL 的作用是什么？",
+      "options": [
+        {
+          "option": "指定页面的首选版本以避免重复内容问题",
+          "is_answer": true
+        },
+        {
+          "option": "对搜索引擎隐藏页面"
+        },
+        {
+          "option": "将用户重定向到新域"
+        },
+        {
+          "option": "跟踪用户点击"
+        }
+      ]
+    },
+    {
+      "question": "结构化数据常用哪些词汇来帮助搜索引擎理解内容？",
+      "options": [
+        {
+          "option": "JavaScript"
+        },
+        {
+          "option": "CSS3"
+        },
+        {
+          "option": "HTML5"
+        },
+        {
+          "option": "Schema.org",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个元标记属性用于防止搜索引擎对特定页面建立索引？",
+      "options": [
+        {
+          "option": "无索引",
+          "is_answer": true
+        },
+        {
+          "option": "不关注"
+        },
+        {
+          "option": "诺斯尼佩特"
+        },
+        {
+          "option": "无存档"
+        }
+      ]
+    },
+    {
+      "question": "结构化数据实施推荐采用什么格式？",
+      "options": [
+        {
+          "option": "闪光灯"
+        },
+        {
+          "option": "纯文本"
+        },
+        {
+          "option": "JSON-LD",
+          "is_answer": true
+        },
+        {
+          "option": "PDF"
+        }
+      ]
+    },
+    {
+      "question": "robots 元标记中的“nofollow”值表示什么？",
+      "options": [
+        {
+          "option": "不要索引该页面"
+        },
+        {
+          "option": "不缓存该页面"
+        },
+        {
+          "option": "不显示片段"
+        },
+        {
+          "option": "不要点击此页面上的链接",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个标签用于定义搜索结果中网页的标题？",
+      "options": [
+        {
+          "option": "<h1>"
+        },
+        {
+          "option": "<标题>"
+        },
+        {
+          "option": "<元名称='标题'>"
+        },
+        {
+          "option": "<标题>",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为了确保元描述在搜索结果中不会被截断，建议的最大长度是多少？",
+      "options": [
+        {
+          "option": "50-60 个字符"
+        },
+        {
+          "option": "1000 个字符"
+        },
+        {
+          "option": "150-160 个字符",
+          "is_answer": true
+        },
+        {
+          "option": "300-400 个字符"
+        }
+      ]
+    },
+    {
+      "question": "Open Graph 中的哪个属性用于定义内容的标题？",
+      "options": [
+        {
+          "option": "OG：描述"
+        },
+        {
+          "option": "og:标题",
+          "is_answer": true
+        },
+        {
+          "option": "奥格：网址"
+        },
+        {
+          "option": "og：图像"
+        }
+      ]
+    },
+    {
+      "question": "robots.txt 文件应位于网站上的哪个位置？",
+      "options": [
+        {
+          "option": "在根目录下",
+          "is_answer": true
+        },
+        {
+          "option": "在 CSS 文件夹中"
+        },
+        {
+          "option": "在图像文件夹中"
+        },
+        {
+          "option": "在页脚中"
+        }
+      ]
+    },
+    {
+      "question": "robots.txt 中“用户代理”指令的用途是什么？",
+      "options": [
+        {
+          "option": "定义网站所有者"
+        },
+        {
+          "option": "设置站点语言"
+        },
+        {
+          "option": "阻止所有用户"
+        },
+        {
+          "option": "指定规则适用于哪个爬网程序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪种结构化数据类型来标记评论和评级？",
+      "options": [
+        {
+          "option": "文章"
+        },
+        {
+          "option": "组织机构"
+        },
+        {
+          "option": "评论",
+          "is_answer": true
+        },
+        {
+          "option": "产品展示"
+        }
+      ]
+    },
+    {
+      "question": "“301 重定向”向搜索引擎发出什么信号？",
+      "options": [
+        {
+          "option": "该页面已永久移动",
+          "is_answer": true
+        },
+        {
+          "option": "该页面是重复的"
+        },
+        {
+          "option": "该页面不存在"
+        },
+        {
+          "option": "该页面暂时无法访问"
+        }
+      ]
+    },
+    {
+      "question": "哪个元标记用于控制移动设备上的网页布局？",
+      "options": [
+        {
+          "option": "描述"
+        },
+        {
+          "option": "关键词"
+        },
+        {
+          "option": "视口",
+          "is_answer": true
+        },
+        {
+          "option": "字符集"
+        }
+      ]
+    },
+    {
+      "question": "使用架构标记的主要好处是什么？",
+      "options": [
+        {
+          "option": "增加内存使用量"
+        },
+        {
+          "option": "更快的页面加载"
+        },
+        {
+          "option": "搜索结果中的丰富摘要",
+          "is_answer": true
+        },
+        {
+          "option": "更好的服务器安全性"
+        }
+      ]
+    },
+    {
+      "question": "哪个标签用于阻止搜索引擎跟踪页面上的链接？",
+      "options": [
+        {
+          "option": "<link rel='规范'>"
+        },
+        {
+          "option": "<meta name='robots' content='nofollow'>",
+          "is_answer": true
+        },
+        {
+          "option": "<元名称='视口'>"
+        },
+        {
+          "option": "<meta name='robots' content='noindex'>"
+        }
+      ]
+    },
+    {
+      "question": "sitemap.xml 文件中“lastmod”标记的用途是什么？",
+      "options": [
+        {
+          "option": "设置页面的优先级"
+        },
+        {
+          "option": "列出页面作者"
+        },
+        {
+          "option": "指示页面的最后修改时间",
+          "is_answer": true
+        },
+        {
+          "option": "定义页面语言"
+        }
+      ]
+    },
+    {
+      "question": "SPA 和 MPA 在页面加载方面的主要区别是什么？",
+      "options": [
+        {
+          "option": "SPA 动态加载内容，无需刷新整个页面，而 MPA 会重新加载整个页面。",
+          "is_answer": true
+        },
+        {
+          "option": "SPA 每次点击都需要服务器端数据库，而 MPA 则不需要。"
+        },
+        {
+          "option": "无论应用程序大小如何，SPA 始终比 MPA 更快。"
+        },
+        {
+          "option": "MPA 仅使用客户端路由，而 SPA 使用服务器端路由。"
+        }
+      ]
+    },
+    {
+      "question": "React 等框架中虚拟 DOM 的主要用途是什么？",
+      "options": [
+        {
+          "option": "比浏览器引擎更快地执行 JavaScript 代码。"
+        },
+        {
+          "option": "尽量减少对真实 DOM 的直接操作，以获得更好的性能。",
+          "is_answer": true
+        },
+        {
+          "option": "完全取代浏览器的渲染引擎。"
+        },
+        {
+          "option": "将所有应用程序数据存储在浏览器的 RAM 中。"
+        }
+      ]
+    },
+    {
+      "question": "在现代 Web 开发中，哪种工具通常用作模块捆绑器？",
+      "options": [
+        {
+          "option": "CSS"
+        },
+        {
+          "option": "JSON"
+        },
+        {
+          "option": "网页包",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP协议"
+        }
+      ]
+    },
+    {
+      "question": "客户端路由在 SPA 中如何工作？",
+      "options": [
+        {
+          "option": "每次 URL 更改时，它都会向服务器发送请求。"
+        },
+        {
+          "option": "每当用户导航时，它都会重新加载整个应用程序。"
+        },
+        {
+          "option": "它使用服务器端重定向来处理所有导航。"
+        },
+        {
+          "option": "它更新 URL 并呈现组件，而无需从服务器请求新页面。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "与 Webpack 等旧版捆绑器相比，使用 Vite 的主要好处是什么？",
+      "options": [
+        {
+          "option": "它是唯一支持 React 的捆绑器。"
+        },
+        {
+          "option": "它消除了项目中对任何 JavaScript 的需要。"
+        },
+        {
+          "option": "它会自动将所有 CSS 转换为 JavaScript。"
+        },
+        {
+          "option": "使用本机 ES 模块加快开发服务器启动速度。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 SPA 中，什么是“水合作用”？",
+      "options": [
+        {
+          "option": "将事件侦听器附加到服务器呈现的 HTML 的过程。",
+          "is_answer": true
+        },
+        {
+          "option": "清除浏览器缓存的过程。"
+        },
+        {
+          "option": "从服务器下载图像的过程。"
+        },
+        {
+          "option": "将 TypeScript 编译为 JavaScript 的过程。"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 SPA 的缺点？",
+      "options": [
+        {
+          "option": "它们比 MPA 更容易优化 SEO。"
+        },
+        {
+          "option": "它们总是比海洋保护区更快。"
+        },
+        {
+          "option": "由于 JavaScript 包较大，初始加载时间可能会变慢。",
+          "is_answer": true
+        },
+        {
+          "option": "它们在客户端需要更少的内存。"
+        }
+      ]
+    },
+    {
+      "question": "'diffing' 算法在 Virtual DOM 中起什么作用？",
+      "options": [
+        {
+          "option": "它将新的虚拟 DOM 与之前的虚拟 DOM 进行比较以识别更改。",
+          "is_answer": true
+        },
+        {
+          "option": "它删除整个 DOM 树并重建它。"
+        },
+        {
+          "option": "它压缩图像以加快加载速度。"
+        },
+        {
+          "option": "它优化了服务器的CPU 使用率。"
+        }
+      ]
+    },
+    {
+      "question": "为什么 SEO 通常被认为对 SPA 具有挑战性？",
+      "options": [
+        {
+          "option": "SPA 不使用 HTML 标签。"
+        },
+        {
+          "option": "搜索引擎屏蔽所有 SPA 网站。"
+        },
+        {
+          "option": "SPA 太小，搜索引擎无法找到。"
+        },
+        {
+          "option": "内容是通过 JavaScript 动态呈现的，一些爬虫很难对其进行索引。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "捆绑商在现代 SPA 项目中的作用是什么？",
+      "options": [
+        {
+          "option": "管理数据库连接。"
+        },
+        {
+          "option": "将多个文件和资源合并到浏览器的优化包中。",
+          "is_answer": true
+        },
+        {
+          "option": "为开发人员编写CSS代码。"
+        },
+        {
+          "option": "在服务器上托管网站。"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是流行的 SPA 框架？",
+      "options": [
+        {
+          "option": "nginx"
+        },
+        {
+          "option": "阿帕奇"
+        },
+        {
+          "option": "MySQL"
+        },
+        {
+          "option": "角",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当用户单击 SPA 中的链接时会发生什么？",
+      "options": [
+        {
+          "option": "客户端路由器拦截点击并更新视图，而无需完全重新加载。",
+          "is_answer": true
+        },
+        {
+          "option": "整个应用程序状态重置为默认状态。"
+        },
+        {
+          "option": "浏览器向服务器发送请求以获取新的 HTML 页面。"
+        },
+        {
+          "option": "浏览器关闭当前选项卡并打开一个新选项卡。"
+        }
+      ]
+    },
+    {
+      "question": "与 SPA 相比，MPA 的主要优势是什么？",
+      "options": [
+        {
+          "option": "需要更少的服务器端处理。"
+        },
+        {
+          "option": "更好的开箱即用 SEO，因为每个页面都是一个单独的 HTML 文件。",
+          "is_answer": true
+        },
+        {
+          "option": "初始加载后交互速度更快。"
+        },
+        {
+          "option": "更容易管理整个应用程序的状态。"
+        }
+      ]
+    },
+    {
+      "question": "Vite 等工具中的“热模块替换”（HMR）的目的是什么？",
+      "options": [
+        {
+          "option": "为了安全起见，对源代码进行加密。"
+        },
+        {
+          "option": "自动删除未使用的代码。"
+        },
+        {
+          "option": "提高服务器的CPU速度。"
+        },
+        {
+          "option": "在开发过程中更新浏览器中的模块而无需重新加载整个页面。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种语言主要用于构建 SPA？",
+      "options": [
+        {
+          "option": "SQL"
+        },
+        {
+          "option": "C++"
+        },
+        {
+          "option": "蟒蛇"
+        },
+        {
+          "option": "JavaScript",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "React 或 Vue 上下文中的“组件”是什么？",
+      "options": [
+        {
+          "option": "一个数据库表。"
+        },
+        {
+          "option": "一种网络协议。"
+        },
+        {
+          "option": "一个可重用的、独立的 UI 部分。",
+          "is_answer": true
+        },
+        {
+          "option": "服务器端脚本。"
+        }
+      ]
+    },
+    {
+      "question": "SPA 如何处理状态管理？",
+      "options": [
+        {
+          "option": "通过将所有内容存储在服务器的 RAM 中。"
+        },
+        {
+          "option": "使用客户端状态管理库或内置挂钩。",
+          "is_answer": true
+        },
+        {
+          "option": "通过重新加载页面来重置状态。"
+        },
+        {
+          "option": "通过对每个变量使用 cookie。"
+        }
+      ]
+    },
+    {
+      "question": "SPA 中浏览器历史记录 API 的主要功能是什么？",
+      "options": [
+        {
+          "option": "用于存储用户密码。"
+        },
+        {
+          "option": "跟踪用户的物理位置。"
+        },
+        {
+          "option": "增加浏览器的内存容量。"
+        },
+        {
+          "option": "允许导航而无需重新加载页面。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 Webpack/Vite 等现代打包程序的共同特征？",
+      "options": [
+        {
+          "option": "自动编写单元测试。"
+        },
+        {
+          "option": "在云服务器上托管应用程序。"
+        },
+        {
+          "option": "代码分割以仅加载应用程序的必要部分。",
+          "is_answer": true
+        },
+        {
+          "option": "直接编辑数据库。"
+        }
+      ]
+    },
+    {
+      "question": "SPA 开发中库和框架的主要区别是什么？",
+      "options": [
+        {
+          "option": "库需要服务器才能运行。"
+        },
+        {
+          "option": "框架提供了固执己见的结构，而库则更加灵活。",
+          "is_answer": true
+        },
+        {
+          "option": "库总是比框架大。"
+        },
+        {
+          "option": "框架不能与 JavaScript 一起使用。"
+        }
+      ]
+    },
+    {
+      "question": "同源政策 (SOP) 的主要目的是什么？",
+      "options": [
+        {
+          "option": "管理用户身份验证会话"
+        },
+        {
+          "option": "对客户端和服务器之间传输的数据进行加密"
+        },
+        {
+          "option": "加快网页加载速度"
+        },
+        {
+          "option": "防止一个页面上的恶意脚本访问另一页面上的敏感数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CORS 预检请求使用哪种 HTTP 方法？",
+      "options": [
+        {
+          "option": "后处理"
+        },
+        {
+          "option": "头"
+        },
+        {
+          "option": "选项",
+          "is_answer": true
+        },
+        {
+          "option": "获取"
+        }
+      ]
+    },
+    {
+      "question": "服务器使用哪个标头来指定允许哪些源访问资源？",
+      "options": [
+        {
+          "option": "访问控制允许来源",
+          "is_answer": true
+        },
+        {
+          "option": "原产地政策"
+        },
+        {
+          "option": "访问控制允许标头"
+        },
+        {
+          "option": "访问控制允许方法"
+        }
+      ]
+    },
+    {
+      "question": "浏览器何时自动触发 CORS 预检请求？",
+      "options": [
+        {
+          "option": "当服务器宕机时"
+        },
+        {
+          "option": "当用户清除浏览器缓存时"
+        },
+        {
+          "option": "发出简单的 GET 请求时"
+        },
+        {
+          "option": "使用非简单 HTTP 方法（例如 PUT 或 DELETE）时",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项定义了 SOP 上下文中的“起源”？",
+      "options": [
+        {
+          "option": "浏览器版本和操作系统"
+        },
+        {
+          "option": "IP 地址和子网掩码"
+        },
+        {
+          "option": "协议、域和端口",
+          "is_answer": true
+        },
+        {
+          "option": "用户代理和 Cookie"
+        }
+      ]
+    },
+    {
+      "question": "如果跨源响应中缺少 Access-Control-Allow-Origin 标头，会发生什么情况？",
+      "options": [
+        {
+          "option": "该请求将无限期地重试"
+        },
+        {
+          "option": "服务器崩溃"
+        },
+        {
+          "option": "浏览器自动允许请求"
+        },
+        {
+          "option": "浏览器阻止客户端代码读取响应",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一个被视为不需要预检的“简单请求”？",
+      "options": [
+        {
+          "option": "带有标准标头的 GET 请求",
+          "is_answer": true
+        },
+        {
+          "option": "内容类型为 application/json 的 POST 请求"
+        },
+        {
+          "option": "PUT 请求"
+        },
+        {
+          "option": "删除请求"
+        }
+      ]
+    },
+    {
+      "question": "“Access-Control-Allow-Credentials”标头的用途是什么？",
+      "options": [
+        {
+          "option": "启用 SSL 加密"
+        },
+        {
+          "option": "指定服务器的IP地址"
+        },
+        {
+          "option": "允许 cookie 或授权标头与请求一起发送",
+          "is_answer": true
+        },
+        {
+          "option": "定义请求的超时时间"
+        }
+      ]
+    },
+    {
+      "question": "“http://example.com”上的脚本可以在 SOP 下访问“https://example.com”中的数据吗？",
+      "options": [
+        {
+          "option": "是的，因为它们在同一台服务器上"
+        },
+        {
+          "option": "不可以，因为端口不同"
+        },
+        {
+          "option": "是的，因为域是相同的"
+        },
+        {
+          "option": "否，因为协议不同",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个标头告知服务器请求的来源？",
+      "options": [
+        {
+          "option": "产地",
+          "is_answer": true
+        },
+        {
+          "option": "推荐人"
+        },
+        {
+          "option": "主持人"
+        },
+        {
+          "option": "X-请求-带有"
+        }
+      ]
+    },
+    {
+      "question": "Access-Control-Allow-Origin 中的通配符“*”表示什么？",
+      "options": [
+        {
+          "option": "不允许任何来源"
+        },
+        {
+          "option": "仅允许安全来源"
+        },
+        {
+          "option": "仅允许当前原点"
+        },
+        {
+          "option": "允许任何来源访问该资源",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTTP 标头用于列出预检响应中允许的 HTTP 方法？",
+      "options": [
+        {
+          "option": "访问控制允许方法",
+          "is_answer": true
+        },
+        {
+          "option": "允许"
+        },
+        {
+          "option": "允许的方法"
+        },
+        {
+          "option": "访问控制请求方法"
+        }
+      ]
+    },
+    {
+      "question": "SOP 旨在缓解的主要安全风险是什么？",
+      "options": [
+        {
+          "option": "暴力破解密码"
+        },
+        {
+          "option": "拒绝服务 (DoS) 攻击"
+        },
+        {
+          "option": "服务器端SQL注入"
+        },
+        {
+          "option": "跨站请求伪造 (CSRF) 和数据盗窃",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果服务器想要允许多个源，它必须做什么？",
+      "options": [
+        {
+          "option": "不可能允许多个来源"
+        },
+        {
+          "option": "使用多个“*”通配符"
+        },
+        {
+          "option": "根据 Origin 标头动态设置 Access-Control-Allow-Origin 标头",
+          "is_answer": true
+        },
+        {
+          "option": "在单个逗号分隔字符串中列出所有来源"
+        }
+      ]
+    },
+    {
+      "question": "客户端发送哪个标头来指示它打算在实际请求中使用哪些方法？",
+      "options": [
+        {
+          "option": "方法请求"
+        },
+        {
+          "option": "X-HTTP-方法覆盖"
+        },
+        {
+          "option": "访问控制请求方法",
+          "is_answer": true
+        },
+        {
+          "option": "访问控制允许方法"
+        }
+      ]
+    },
+    {
+      "question": "如果预检请求失败会发生什么？",
+      "options": [
+        {
+          "option": "实际的请求从未发送",
+          "is_answer": true
+        },
+        {
+          "option": "浏览器会忽略该错误"
+        },
+        {
+          "option": "服务器自动修复CORS策略"
+        },
+        {
+          "option": "实际的请求无论如何都会发送"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是有效的 CORS 标头？",
+      "options": [
+        {
+          "option": "访问控制策略"
+        },
+        {
+          "option": "访问控制限制"
+        },
+        {
+          "option": "访问控制最大年龄",
+          "is_answer": true
+        },
+        {
+          "option": "访问控制超时"
+        }
+      ]
+    },
+    {
+      "question": "“Access-Control-Max-Age”标头的用途是什么？",
+      "options": [
+        {
+          "option": "限制请求正文的大小"
+        },
+        {
+          "option": "缓存预检请求的结果",
+          "is_answer": true
+        },
+        {
+          "option": "定义最大并发请求数"
+        },
+        {
+          "option": "设置会话过期时间"
+        }
+      ]
+    },
+    {
+      "question": "SOP 是否适用于通过 <script> 标签加载的资源？",
+      "options": [
+        {
+          "option": "仅当脚本不是 HTTPS 时"
+        },
+        {
+          "option": "不，SOP 不限制从其他来源加载脚本",
+          "is_answer": true
+        },
+        {
+          "option": "仅当脚本来自不同域时"
+        },
+        {
+          "option": "是的，SOP 会阻止所有跨源脚本加载"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是开发过程中绕过 CORS 问题的常见方法？",
+      "options": [
+        {
+          "option": "更改服务器的IP地址"
+        },
+        {
+          "option": "完全禁用浏览器的安全性"
+        },
+        {
+          "option": "使用不同的浏览器"
+        },
+        {
+          "option": "使用本地代理服务器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "根据 WCAG 2.1 AA 级，普通文本所需的最小对比度是多少？",
+      "options": [
+        {
+          "option": "4.5:1",
+          "is_answer": true
+        },
+        {
+          "option": "3:1"
+        },
+        {
+          "option": "7:1"
+        },
+        {
+          "option": "2:1"
+        }
+      ]
+    },
+    {
+      "question": "哪个 ARIA 属性用于定义切换按钮的当前状态？",
+      "options": [
+        {
+          "option": "咏叹调压",
+          "is_answer": true
+        },
+        {
+          "option": "咏叹调检查"
+        },
+        {
+          "option": "咏叹调扩展"
+        },
+        {
+          "option": "咏叹调选择"
+        }
+      ]
+    },
+    {
+      "question": "应使用哪个 HTML 元素来确保屏幕阅读器读出主要内容区域？",
+      "options": [
+        {
+          "option": "<部分>"
+        },
+        {
+          "option": "<主要>",
+          "is_answer": true
+        },
+        {
+          "option": "<文章>"
+        },
+        {
+          "option": "<div>"
+        }
+      ]
+    },
+    {
+      "question": "<img> 标签中“alt”属性的主要用途是什么？",
+      "options": [
+        {
+          "option": "为屏幕阅读器提供替代文本",
+          "is_answer": true
+        },
+        {
+          "option": "定义图像尺寸"
+        },
+        {
+          "option": "提高SEO排名"
+        },
+        {
+          "option": "设置图像边框"
+        }
+      ]
+    },
+    {
+      "question": "哪个键盘键通常用于浏览网页上的交互元素？",
+      "options": [
+        {
+          "option": "输入"
+        },
+        {
+          "option": "选项卡",
+          "is_answer": true
+        },
+        {
+          "option": "ESC"
+        },
+        {
+          "option": "空间"
+        }
+      ]
+    },
+    {
+      "question": "WCAG 代表什么？",
+      "options": [
+        {
+          "option": "Web 组件访问组"
+        },
+        {
+          "option": "网页内容可访问性指南",
+          "is_answer": true
+        },
+        {
+          "option": "Web 控制访问指南"
+        },
+        {
+          "option": "世界内容无障碍指南"
+        }
+      ]
+    },
+    {
+      "question": "哪个 ARIA 属性用于为没有可见文本的元素提供标签？",
+      "options": [
+        {
+          "option": "咏叹调标签",
+          "is_answer": true
+        },
+        {
+          "option": "咏叹调标题"
+        },
+        {
+          "option": "咏叹调标记者"
+        },
+        {
+          "option": "咏叹调描述"
+        }
+      ]
+    },
+    {
+      "question": "“跳过导航”链接的目的是什么？",
+      "options": [
+        {
+          "option": "导航至页脚"
+        },
+        {
+          "option": "跳过广告"
+        },
+        {
+          "option": "刷新页面"
+        },
+        {
+          "option": "让用户直接跳转到主要内容",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTML 标签用于定义导航地标？",
+      "options": [
+        {
+          "option": "<菜单>"
+        },
+        {
+          "option": "<标题>"
+        },
+        {
+          "option": "<导航>",
+          "is_answer": true
+        },
+        {
+          "option": "<导航>"
+        }
+      ]
+    },
+    {
+      "question": "为了确保可访问性，建议的触摸目标最小目标尺寸是多少？",
+      "options": [
+        {
+          "option": "10x10 像素"
+        },
+        {
+          "option": "44x44 像素",
+          "is_answer": true
+        },
+        {
+          "option": "20x20 像素"
+        },
+        {
+          "option": "30x30 像素"
+        }
+      ]
+    },
+    {
+      "question": "模式对话框应该使用哪种 ARIA 角色？",
+      "options": [
+        {
+          "option": "角色='模态'"
+        },
+        {
+          "option": "角色='对话'",
+          "is_answer": true
+        },
+        {
+          "option": "角色='弹出窗口'"
+        },
+        {
+          "option": "角色='窗口'"
+        }
+      ]
+    },
+    {
+      "question": "'aria-live' 属性控制什么？",
+      "options": [
+        {
+          "option": "动态内容更新公告",
+          "is_answer": true
+        },
+        {
+          "option": "元素的可见性"
+        },
+        {
+          "option": "文字的颜色"
+        },
+        {
+          "option": "元素的焦点顺序"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 WCAG 原则？",
+      "options": [
+        {
+          "option": "动态"
+        },
+        {
+          "option": "反应灵敏"
+        },
+        {
+          "option": "可感知的",
+          "is_answer": true
+        },
+        {
+          "option": "互动"
+        }
+      ]
+    },
+    {
+      "question": "“tabindex”属性的用途是什么？",
+      "options": [
+        {
+          "option": "对屏幕阅读器隐藏元素"
+        },
+        {
+          "option": "更改背景颜色"
+        },
+        {
+          "option": "设置字体大小"
+        },
+        {
+          "option": "指定键盘导航的顺序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTML 元素最适合执行操作的按钮？",
+      "options": [
+        {
+          "option": "<跨度>"
+        },
+        {
+          "option": "<div>"
+        },
+        {
+          "option": "<按钮>",
+          "is_answer": true
+        },
+        {
+          "option": "<一>"
+        }
+      ]
+    },
+    {
+      "question": "在视觉上隐藏内容但使其可供屏幕阅读器使用的正确方法是什么？",
+      "options": [
+        {
+          "option": "设置可见性：隐藏"
+        },
+        {
+          "option": "使用带有剪辑路径或离屏定位的 CSS 类",
+          "is_answer": true
+        },
+        {
+          "option": "设置显示：无"
+        },
+        {
+          "option": "设置不透明度：0"
+        }
+      ]
+    },
+    {
+      "question": "哪个 ARIA 属性指示元素展开或折叠？",
+      "options": [
+        {
+          "option": "咏叹调扩展",
+          "is_answer": true
+        },
+        {
+          "option": "咏叹调切换"
+        },
+        {
+          "option": "咏叹调隐藏"
+        },
+        {
+          "option": "咏叹调可见"
+        }
+      ]
+    },
+    {
+      "question": "'aria-hidden=\"true\"' 属性有什么作用？",
+      "options": [
+        {
+          "option": "隐藏辅助技术中的元素",
+          "is_answer": true
+        },
+        {
+          "option": "使元素不可见"
+        },
+        {
+          "option": "对所有用户隐藏该元素"
+        },
+        {
+          "option": "禁用该元素"
+        }
+      ]
+    },
+    {
+      "question": "哪条 WCAG 原则规定信息和用户界面组件必须以用户可以感知的方式呈现给用户？",
+      "options": [
+        {
+          "option": "坚固耐用"
+        },
+        {
+          "option": "可操作"
+        },
+        {
+          "option": "可以理解"
+        },
+        {
+          "option": "可感知的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "<html> 标记上的“lang”属性的用途是什么？",
+      "options": [
+        {
+          "option": "定义字符编码"
+        },
+        {
+          "option": "指定文档标题"
+        },
+        {
+          "option": "设置字体系列"
+        },
+        {
+          "option": "定义屏幕阅读器文档的主要语言",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种托管类型涉及多个网站共享相同的服务器资源（例如 CPU 和 RAM）？",
+      "options": [
+        {
+          "option": "共享主机",
+          "is_answer": true
+        },
+        {
+          "option": "专用托管"
+        },
+        {
+          "option": "VPS主机"
+        },
+        {
+          "option": "云托管"
+        }
+      ]
+    },
+    {
+      "question": "与共享主机相比，虚拟专用服务器 (VPS) 的主要优势是什么？",
+      "options": [
+        {
+          "option": "设置更简单"
+        },
+        {
+          "option": "专用资源和 root 访问权限",
+          "is_answer": true
+        },
+        {
+          "option": "无限带宽"
+        },
+        {
+          "option": "成本更低"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术允许云托管根据流量动态扩展资源？",
+      "options": [
+        {
+          "option": "自动缩放",
+          "is_answer": true
+        },
+        {
+          "option": "静态分配"
+        },
+        {
+          "option": "硬编码限制"
+        },
+        {
+          "option": "手动分区"
+        }
+      ]
+    },
+    {
+      "question": "无服务器功能（FaaS）的主要特点是什么？",
+      "options": [
+        {
+          "option": "需要持续维护服务器"
+        },
+        {
+          "option": "始终在单个专用机器上运行"
+        },
+        {
+          "option": "代码运行以响应事件，无需管理服务器",
+          "is_answer": true
+        },
+        {
+          "option": "需要手动更新操作系统"
+        }
+      ]
+    },
+    {
+      "question": "哪种 DNS 记录类型用于将域名映射到 IPv4 地址？",
+      "options": [
+        {
+          "option": "一个记录",
+          "is_answer": true
+        },
+        {
+          "option": "CNAME记录"
+        },
+        {
+          "option": "TXT记录"
+        },
+        {
+          "option": "MX记录"
+        }
+      ]
+    },
+    {
+      "question": "Let's Encrypt 为网站提供什么？",
+      "options": [
+        {
+          "option": "域名注册"
+        },
+        {
+          "option": "云存储"
+        },
+        {
+          "option": "免费 SSL/TLS 证书",
+          "is_answer": true
+        },
+        {
+          "option": "服务器硬件"
+        }
+      ]
+    },
+    {
+      "question": "哪个 DNS 记录用于为另一个域名创建别名？",
+      "options": [
+        {
+          "option": "CNAME记录",
+          "is_answer": true
+        },
+        {
+          "option": "一个记录"
+        },
+        {
+          "option": "国民服役记录"
+        },
+        {
+          "option": "SOA记录"
+        }
+      ]
+    },
+    {
+      "question": "SSL 证书的主要用途是什么？",
+      "options": [
+        {
+          "option": "管理 DNS 记录"
+        },
+        {
+          "option": "降低服务器成本"
+        },
+        {
+          "option": "提高服务器速度"
+        },
+        {
+          "option": "加密客户端和服务器之间的数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在云托管中，“按需付费”是什么意思？",
+      "options": [
+        {
+          "option": "预先支付整个服务器的费用"
+        },
+        {
+          "option": "为未使用的资源付费"
+        },
+        {
+          "option": "只需为消耗的资源付费",
+          "is_answer": true
+        },
+        {
+          "option": "支付固定月费"
+        }
+      ]
+    },
+    {
+      "question": "使用内容交付网络 (CDN) 和云托管有哪些好处？",
+      "options": [
+        {
+          "option": "服务器硬件成本增加"
+        },
+        {
+          "option": "消除对 DNS 的需求"
+        },
+        {
+          "option": "通过缓存更靠近用户的内容来减少延迟",
+          "is_answer": true
+        },
+        {
+          "option": "自动删除 SSL"
+        }
+      ]
+    },
+    {
+      "question": "DNS中的MX记录有什么作用？",
+      "options": [
+        {
+          "option": "提供安全密钥"
+        },
+        {
+          "option": "定义域所有权"
+        },
+        {
+          "option": "将电子邮件定向到邮件服务器",
+          "is_answer": true
+        },
+        {
+          "option": "映射IP地址"
+        }
+      ]
+    },
+    {
+      "question": "哪种托管环境提供最高级别的隔离？",
+      "options": [
+        {
+          "option": "共享主机"
+        },
+        {
+          "option": "云实例"
+        },
+        {
+          "option": "专用服务器",
+          "is_answer": true
+        },
+        {
+          "option": "虚拟专用服务器"
+        }
+      ]
+    },
+    {
+      "question": "SSL 证书过期后会发生什么？",
+      "options": [
+        {
+          "option": "该网站已被删除"
+        },
+        {
+          "option": "浏览器向用户显示安全警告",
+          "is_answer": true
+        },
+        {
+          "option": "DNS 停止工作"
+        },
+        {
+          "option": "服务器关闭"
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了将应用程序迁移到云的过程？",
+      "options": [
+        {
+          "option": "服务器克隆"
+        },
+        {
+          "option": "DNS 传播"
+        },
+        {
+          "option": "云迁移",
+          "is_answer": true
+        },
+        {
+          "option": "SSL 终止"
+        }
+      ]
+    },
+    {
+      "question": "负载均衡器在云托管中的作用是什么？",
+      "options": [
+        {
+          "option": "加密用户密码"
+        },
+        {
+          "option": "跨多个服务器分配流量",
+          "is_answer": true
+        },
+        {
+          "option": "管理域名"
+        },
+        {
+          "option": "存储网站文件"
+        }
+      ]
+    },
+    {
+      "question": "哪个 DNS 记录用于验证 Google Workspace 等服务的域名所有权？",
+      "options": [
+        {
+          "option": "CNAME记录"
+        },
+        {
+          "option": "一个记录"
+        },
+        {
+          "option": "TXT记录",
+          "is_answer": true
+        },
+        {
+          "option": "PTR记录"
+        }
+      ]
+    },
+    {
+      "question": "无服务器架构对开发人员的主要好处是什么？",
+      "options": [
+        {
+          "option": "降低硬件成本"
+        },
+        {
+          "option": "专注于代码而不是基础设施",
+          "is_answer": true
+        },
+        {
+          "option": "消除对数据库的需求"
+        },
+        {
+          "option": "提高服务器速度"
+        }
+      ]
+    },
+    {
+      "question": "“DNS 传播”指的是什么？",
+      "options": [
+        {
+          "option": "DNS 更改全局更新所需的时间",
+          "is_answer": true
+        },
+        {
+          "option": "服务器的速度"
+        },
+        {
+          "option": "备份数据的过程"
+        },
+        {
+          "option": "流量加密"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种协议来保护互联网上的通信？",
+      "options": [
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "文件传输协议"
+        },
+        {
+          "option": "HTTPS",
+          "is_answer": true
+        },
+        {
+          "option": "邮件传输协议"
+        }
+      ]
+    },
+    {
+      "question": "什么是“云实例”？",
+      "options": [
+        {
+          "option": "一款SSL加密软件"
+        },
+        {
+          "option": "运行在云环境中的虚拟服务器",
+          "is_answer": true
+        },
+        {
+          "option": "数据中心中的物理服务器"
+        },
+        {
+          "option": "DNS 记录的一种类型"
+        }
+      ]
+    }
+  ]
+}

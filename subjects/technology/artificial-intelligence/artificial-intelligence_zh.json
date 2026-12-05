@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "谁在 1958 年发明了感知器？",
+      "options": [
+        {
+          "option": "严乐存"
+        },
+        {
+          "option": "杰弗里·辛顿"
+        },
+        {
+          "option": "艾伦·图灵"
+        },
+        {
+          "option": "弗兰克·罗森布拉特",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "神经网络中激活函数的主要目的是什么？",
+      "options": [
+        {
+          "option": "减少层数"
+        },
+        {
+          "option": "增加体重值"
+        },
+        {
+          "option": "引入非线性",
+          "is_answer": true
+        },
+        {
+          "option": "标准化输入数据"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种数学算法通过计算梯度来训练多层感知器？",
+      "options": [
+        {
+          "option": "K 均值聚类"
+        },
+        {
+          "option": "线性回归"
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "反向传播",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Sigmoid激活函数的输出范围是多少？",
+      "options": [
+        {
+          "option": "(-1, 1)"
+        },
+        {
+          "option": "（0，无穷大）"
+        },
+        {
+          "option": "(0, 1)",
+          "is_answer": true
+        },
+        {
+          "option": "（-无穷大，无穷大）"
+        }
+      ]
+    },
+    {
+      "question": "在神经网络中，“权重”代表什么？",
+      "options": [
+        {
+          "option": "添加到输入的偏差"
+        },
+        {
+          "option": "模型的学习率"
+        },
+        {
+          "option": "隐藏层数"
+        },
+        {
+          "option": "神经元之间的连接强度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个激活函数定义为 f(x) = max(0, x)？",
+      "options": [
+        {
+          "option": "乙状结肠"
+        },
+        {
+          "option": "软最大"
+        },
+        {
+          "option": "谭"
+        },
+        {
+          "option": "ReLU",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“偏差”项在神经元中的主要作用是什么？",
+      "options": [
+        {
+          "option": "标准化权重"
+        },
+        {
+          "option": "乘以输入"
+        },
+        {
+          "option": "移动激活函数",
+          "is_answer": true
+        },
+        {
+          "option": "防止过度拟合"
+        }
+      ]
+    },
+    {
+      "question": "哪种激活函数通常用于多类分类的输出层？",
+      "options": [
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "线性"
+        },
+        {
+          "option": "软最大",
+          "is_answer": true
+        },
+        {
+          "option": "乙状结肠"
+        }
+      ]
+    },
+    {
+      "question": "什么是深度神经网络中的“梯度消失”问题？",
+      "options": [
+        {
+          "option": "反向传播期间梯度变得太小",
+          "is_answer": true
+        },
+        {
+          "option": "权重变为零"
+        },
+        {
+          "option": "梯度变得太大"
+        },
+        {
+          "option": "网络完全停止学习"
+        }
+      ]
+    },
+    {
+      "question": "多层感知器 (MLP) 由什么组成？",
+      "options": [
+        {
+          "option": "仅隐藏层"
+        },
+        {
+          "option": "单个神经元"
+        },
+        {
+          "option": "一个输入层、一个或多个隐藏层和一个输出层",
+          "is_answer": true
+        },
+        {
+          "option": "只有输入和输出层"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是训练深度神经网络时的常见问题？",
+      "options": [
+        {
+          "option": "神经元过多"
+        },
+        {
+          "option": "输入欠拟合"
+        },
+        {
+          "option": "高学习率"
+        },
+        {
+          "option": "过拟合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“学习率”超参数的目的是什么？",
+      "options": [
+        {
+          "option": "选择激活功能"
+        },
+        {
+          "option": "初始化权重"
+        },
+        {
+          "option": "确定层数"
+        },
+        {
+          "option": "控制权重更新期间的步长",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "神经网络输入层的主要功能是什么？",
+      "options": [
+        {
+          "option": "存储权重"
+        },
+        {
+          "option": "处理复杂的特征"
+        },
+        {
+          "option": "接收原始数据",
+          "is_answer": true
+        },
+        {
+          "option": "计算最终输出"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是非线性激活函数？",
+      "options": [
+        {
+          "option": "线性"
+        },
+        {
+          "option": "步骤"
+        },
+        {
+          "option": "身份"
+        },
+        {
+          "option": "ReLU",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在“前向传播”阶段会发生什么？",
+      "options": [
+        {
+          "option": "输入数据通过网络生成输出",
+          "is_answer": true
+        },
+        {
+          "option": "计算误差"
+        },
+        {
+          "option": "计算梯度"
+        },
+        {
+          "option": "权重已更新"
+        }
+      ]
+    },
+    {
+      "question": "与 Sigmoid 相比，使用 ReLU 的主要优点是什么？",
+      "options": [
+        {
+          "option": "更准确"
+        },
+        {
+          "option": "它有助于缓解梯度消失问题",
+          "is_answer": true
+        },
+        {
+          "option": "计算起来比较容易"
+        },
+        {
+          "option": "它总是积极的"
+        }
+      ]
+    },
+    {
+      "question": "什么是神经网络中的“隐藏层”？",
+      "options": [
+        {
+          "option": "接收输入的层"
+        },
+        {
+          "option": "存储训练数据的层"
+        },
+        {
+          "option": "提供最终输出的层"
+        },
+        {
+          "option": "输入层和输出层之间的层",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了调整权重以最小化误差的过程？",
+      "options": [
+        {
+          "option": "标准化"
+        },
+        {
+          "option": "正则化"
+        },
+        {
+          "option": "优化",
+          "is_answer": true
+        },
+        {
+          "option": "初始化"
+        }
+      ]
+    },
+    {
+      "question": "损失函数的目的是什么？",
+      "options": [
+        {
+          "option": "标准化输入数据"
+        },
+        {
+          "option": "初始化神经网络"
+        },
+        {
+          "option": "提高训练速度"
+        },
+        {
+          "option": "衡量预测值与实际值的差距",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“Softmax”函数有什么作用？",
+      "options": [
+        {
+          "option": "将原始分数转换为概率",
+          "is_answer": true
+        },
+        {
+          "option": "将输入标准化为零均值"
+        },
+        {
+          "option": "向输出添加偏置"
+        },
+        {
+          "option": "计算梯度"
+        }
+      ]
+    },
+    {
+      "question": "在艾伦·图灵 1950 年的论文“计算机器与智能”中，他提出了什么来替代“机器能否思考”这个问题？",
+      "options": [
+        {
+          "option": "模仿游戏",
+          "is_answer": true
+        },
+        {
+          "option": "逻辑理论家"
+        },
+        {
+          "option": "通用计算机"
+        },
+        {
+          "option": "图灵机"
+        }
+      ]
+    },
+    {
+      "question": "谁在 1956 年达特茅斯夏季研究项目中创造了“人工智能”一词？",
+      "options": [
+        {
+          "option": "约翰·麦卡锡",
+          "is_answer": true
+        },
+        {
+          "option": "克劳德·香农"
+        },
+        {
+          "option": "马文·明斯基"
+        },
+        {
+          "option": "艾伦·图灵"
+        }
+      ]
+    },
+    {
+      "question": "图灵测试的主要目标是什么？",
+      "options": [
+        {
+          "option": "测量计算机的处理速度"
+        },
+        {
+          "option": "验证计算机硬件的可靠性"
+        },
+        {
+          "option": "测试机器的内存容量"
+        },
+        {
+          "option": "确定机器是否可以表现出与人类相当的智能行为",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "达特茅斯人工智能夏季研究项目于哪一年举行？",
+      "options": [
+        {
+          "option": "1945"
+        },
+        {
+          "option": "1960"
+        },
+        {
+          "option": "1956",
+          "is_answer": true
+        },
+        {
+          "option": "1950"
+        }
+      ]
+    },
+    {
+      "question": "阿兰·图灵 1950 年的论文发表在哪个期刊上？",
+      "options": [
+        {
+          "option": "科学"
+        },
+        {
+          "option": "心灵",
+          "is_answer": true
+        },
+        {
+          "option": "自然"
+        },
+        {
+          "option": "IEEE 汇刊"
+        }
+      ]
+    },
+    {
+      "question": "以下哪位研究人员不是达特茅斯研讨会的主要组织者？",
+      "options": [
+        {
+          "option": "约翰·麦卡锡"
+        },
+        {
+          "option": "纳撒尼尔·罗切斯特"
+        },
+        {
+          "option": "艾伦·图灵",
+          "is_answer": true
+        },
+        {
+          "option": "马文·明斯基"
+        }
+      ]
+    },
+    {
+      "question": "图灵测试的标准形式涉及多少参与者？",
+      "options": [
+        {
+          "option": "一个（人类测试机器）"
+        },
+        {
+          "option": "四（两个人和两台机器）"
+        },
+        {
+          "option": "两个（人和机器）"
+        },
+        {
+          "option": "三（一个审讯者、一个人和一台机器）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "达特茅斯夏季研究项目的主要目的是什么？",
+      "options": [
+        {
+          "option": "建造第一台超级计算机"
+        },
+        {
+          "option": "开发第一种编程语言"
+        },
+        {
+          "option": "将人工智能建立为正式的研究领域",
+          "is_answer": true
+        },
+        {
+          "option": "创建互联网"
+        }
+      ]
+    },
+    {
+      "question": "在图灵测试中，询问者与其他参与者之间是靠什么分开的？",
+      "options": [
+        {
+          "option": "计算机网络"
+        },
+        {
+          "option": "很长的距离"
+        },
+        {
+          "option": "墙壁或屏幕",
+          "is_answer": true
+        },
+        {
+          "option": "一扇玻璃窗"
+        }
+      ]
+    },
+    {
+      "question": "阿兰·图灵引入了哪个概念来描述机器模仿人类对话的能力？",
+      "options": [
+        {
+          "option": "模仿游戏",
+          "is_answer": true
+        },
+        {
+          "option": "机器学习"
+        },
+        {
+          "option": "神经网络"
+        },
+        {
+          "option": "符号逻辑"
+        }
+      ]
+    },
+    {
+      "question": "1956 年达特茅斯夏季研究项目的主持人是谁？",
+      "options": [
+        {
+          "option": "斯坦福大学"
+        },
+        {
+          "option": "达特茅斯学院",
+          "is_answer": true
+        },
+        {
+          "option": "哈佛大学"
+        },
+        {
+          "option": "麻省理工学院"
+        }
+      ]
+    },
+    {
+      "question": "达特茅斯研讨会的主要焦点是什么？",
+      "options": [
+        {
+          "option": "人工智能",
+          "is_answer": true
+        },
+        {
+          "option": "计算机图形学"
+        },
+        {
+          "option": "数据库管理"
+        },
+        {
+          "option": "量子计算"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是图灵测试的关键假设？",
+      "options": [
+        {
+          "option": "如果机器能愚弄人类，那么它就是智能的",
+          "is_answer": true
+        },
+        {
+          "option": "机器必须有感情才能智能"
+        },
+        {
+          "option": "机器必须由生物部件制成"
+        },
+        {
+          "option": "机器必须比人类更快"
+        }
+      ]
+    },
+    {
+      "question": "哪位数学家经常被称为“理论计算机科学和人工智能之父”？",
+      "options": [
+        {
+          "option": "约翰·冯·诺依曼"
+        },
+        {
+          "option": "艾达·洛夫莱斯"
+        },
+        {
+          "option": "艾伦·图灵",
+          "is_answer": true
+        },
+        {
+          "option": "查尔斯·巴贝奇"
+        }
+      ]
+    },
+    {
+      "question": "达特茅斯提案指出，学习的每个方面或智能的任何其他特征原则上都可以精确地描述，以便可以制造机器来模拟它。这是谁写的？",
+      "options": [
+        {
+          "option": "艾伦·图灵"
+        },
+        {
+          "option": "克劳德·香农"
+        },
+        {
+          "option": "约翰·麦卡锡及其同事",
+          "is_answer": true
+        },
+        {
+          "option": "马文·明斯基"
+        }
+      ]
+    },
+    {
+      "question": "达特茅斯夏季研究项目持续了多长时间？",
+      "options": [
+        {
+          "option": "一星期"
+        },
+        {
+          "option": "一年"
+        },
+        {
+          "option": "六个月"
+        },
+        {
+          "option": "两个月",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在图灵测试的背景下，“询问器”是什么？",
+      "options": [
+        {
+          "option": "正在测试的机器"
+        },
+        {
+          "option": "向参与者提问的人",
+          "is_answer": true
+        },
+        {
+          "option": "运行测试的计算机程序"
+        },
+        {
+          "option": "设计测试的人"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 1956 年达特茅斯研讨会讨论的关键主题？",
+      "options": [
+        {
+          "option": "神经网络和语言处理",
+          "is_answer": true
+        },
+        {
+          "option": "区块链技术"
+        },
+        {
+          "option": "云计算"
+        },
+        {
+          "option": "移动应用程序开发"
+        }
+      ]
+    },
+    {
+      "question": "阿兰·图灵的工作为哪个现代领域奠定了基础？",
+      "options": [
+        {
+          "option": "网络安全"
+        },
+        {
+          "option": "人工智能",
+          "is_answer": true
+        },
+        {
+          "option": "社交媒体营销"
+        },
+        {
+          "option": "网页设计"
+        }
+      ]
+    },
+    {
+      "question": "图灵测试作为智力衡量标准的主要局限性是什么？",
+      "options": [
+        {
+          "option": "仅适用于机器人"
+        },
+        {
+          "option": "过关太容易了"
+        },
+        {
+          "option": "需要太多的硬件"
+        },
+        {
+          "option": "它衡量的是欺骗能力而不是真正的理解能力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种机器学习范例依赖标记的训练数据将输入映射到输出？",
+      "options": [
+        {
+          "option": "半监督学习"
+        },
+        {
+          "option": "无监督学习"
+        },
+        {
+          "option": "监督学习",
+          "is_answer": true
+        },
+        {
+          "option": "强化学习"
+        }
+      ]
+    },
+    {
+      "question": "无监督学习中聚类的主要目标是什么？",
+      "options": [
+        {
+          "option": "最大化累积奖励"
+        },
+        {
+          "option": "预测连续值"
+        },
+        {
+          "option": "对相似的数据点进行分组",
+          "is_answer": true
+        },
+        {
+          "option": "降维"
+        }
+      ]
+    },
+    {
+      "question": "在强化学习中，代理执行正确的操作会收到什么？",
+      "options": [
+        {
+          "option": "集群ID"
+        },
+        {
+          "option": "标签"
+        },
+        {
+          "option": "渐变"
+        },
+        {
+          "option": "奖励",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "无监督学习中常用于降维的技术是什么？",
+      "options": [
+        {
+          "option": "决策树"
+        },
+        {
+          "option": "主成分分析（PCA）",
+          "is_answer": true
+        },
+        {
+          "option": "Q-学习"
+        },
+        {
+          "option": "线性回归"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是监督学习任务的经典示例？",
+      "options": [
+        {
+          "option": "客户细分"
+        },
+        {
+          "option": "垃圾邮件分类",
+          "is_answer": true
+        },
+        {
+          "option": "数据压缩"
+        },
+        {
+          "option": "机器人路径导航"
+        }
+      ]
+    },
+    {
+      "question": "回归和分类之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "回归是无监督的，分类是有监督的"
+        },
+        {
+          "option": "回归预测连续值，分类预测类别",
+          "is_answer": true
+        },
+        {
+          "option": "没有什么区别"
+        },
+        {
+          "option": "回归使用标签，分类不使用"
+        }
+      ]
+    },
+    {
+      "question": "在强化学习中，什么是“环境”？",
+      "options": [
+        {
+          "option": "奖励函数"
+        },
+        {
+          "option": "用于训练的算法"
+        },
+        {
+          "option": "提供给模型的数据集"
+        },
+        {
+          "option": "代理与之交互的世界",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种范例最适合没有预定义输出的场景？",
+      "options": [
+        {
+          "option": "监督学习"
+        },
+        {
+          "option": "强化学习"
+        },
+        {
+          "option": "无监督学习",
+          "is_answer": true
+        },
+        {
+          "option": "深度学习"
+        }
+      ]
+    },
+    {
+      "question": "回归模型的主要目标是什么？",
+      "options": [
+        {
+          "option": "最大化奖励"
+        },
+        {
+          "option": "预测数值",
+          "is_answer": true
+        },
+        {
+          "option": "将数据分配给组"
+        },
+        {
+          "option": "寻找隐藏的模式"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一个是强化学习的关键组成部分？",
+      "options": [
+        {
+          "option": "标记数据"
+        },
+        {
+          "option": "主要成分"
+        },
+        {
+          "option": "集群"
+        },
+        {
+          "option": "代理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "无监督学习算法在数据中寻找什么？",
+      "options": [
+        {
+          "option": "目标变量"
+        },
+        {
+          "option": "正确的标签"
+        },
+        {
+          "option": "奖励信号"
+        },
+        {
+          "option": "底层结构或模式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在监督学习中，“目标”是什么？",
+      "options": [
+        {
+          "option": "算法的内部权重"
+        },
+        {
+          "option": "簇质心"
+        },
+        {
+          "option": "数据中的噪声"
+        },
+        {
+          "option": "给定输入的期望输出",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "游戏人工智能中经常使用哪种学习范式？",
+      "options": [
+        {
+          "option": "强化学习",
+          "is_answer": true
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "线性回归"
+        },
+        {
+          "option": "聚类"
+        }
+      ]
+    },
+    {
+      "question": "强化学习中奖励函数的目的是什么？",
+      "options": [
+        {
+          "option": "引导 Agent 朝着目标前进",
+          "is_answer": true
+        },
+        {
+          "option": "减少数据维度"
+        },
+        {
+          "option": "标记训练集"
+        },
+        {
+          "option": "对数据点进行分类"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是常见的无监督学习算法？",
+      "options": [
+        {
+          "option": "随机森林"
+        },
+        {
+          "option": "K-均值",
+          "is_answer": true
+        },
+        {
+          "option": "支持向量机"
+        },
+        {
+          "option": "逻辑回归"
+        }
+      ]
+    },
+    {
+      "question": "监督学习需要以下哪项？",
+      "options": [
+        {
+          "option": "标记数据",
+          "is_answer": true
+        },
+        {
+          "option": "非结构化数据"
+        },
+        {
+          "option": "无反馈"
+        },
+        {
+          "option": "反复试验"
+        }
+      ]
+    },
+    {
+      "question": "PCA的主要关注点是什么？",
+      "options": [
+        {
+          "option": "减少变量数量同时保留方差",
+          "is_answer": true
+        },
+        {
+          "option": "预测未来趋势"
+        },
+        {
+          "option": "为数据分配标签"
+        },
+        {
+          "option": "最大化代理奖励"
+        }
+      ]
+    },
+    {
+      "question": "在强化学习中，什么是“动作”？",
+      "options": [
+        {
+          "option": "分配给数据的标签"
+        },
+        {
+          "option": "一个集群中心"
+        },
+        {
+          "option": "回归系数"
+        },
+        {
+          "option": "代理人采取的行动",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种范式最适合根据历史数据预测房价？",
+      "options": [
+        {
+          "option": "强化学习"
+        },
+        {
+          "option": "降维"
+        },
+        {
+          "option": "无监督学习（聚类）"
+        },
+        {
+          "option": "监督学习（回归）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "监督学习和强化学习之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "没有什么区别"
+        },
+        {
+          "option": "监督使用直接标签，强化使用延迟奖励",
+          "is_answer": true
+        },
+        {
+          "option": "监督不需要数据，强化需要数据"
+        },
+        {
+          "option": "监督是为了聚类，强化是为了分类"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的人工智能旨在执行单一的专门任务？",
+      "options": [
+        {
+          "option": "通用人工智能"
+        },
+        {
+          "option": "人工超级智能"
+        },
+        {
+          "option": "量子人工智能"
+        },
+        {
+          "option": "狭义人工智能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "通用人工智能（AGI）的主要特征是什么？",
+      "options": [
+        {
+          "option": "仅基于硬件的逻辑"
+        },
+        {
+          "option": "智力超越人类能力"
+        },
+        {
+          "option": "人类水平的认知适应性",
+          "is_answer": true
+        },
+        {
+          "option": "只能执行一项任务的能力"
+        }
+      ]
+    },
+    {
+      "question": "哪种人工智能范式指的是在各个领域远远超越人类能力的智能？",
+      "options": [
+        {
+          "option": "狭义人工智能"
+        },
+        {
+          "option": "反应式人工智能"
+        },
+        {
+          "option": "人工超级智能",
+          "is_answer": true
+        },
+        {
+          "option": "通用人工智能"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是狭义人工智能 (ANI) 的示例？",
+      "options": [
+        {
+          "option": "一台会下棋的电脑",
+          "is_answer": true
+        },
+        {
+          "option": "具有人类情感的感知机器人"
+        },
+        {
+          "option": "可以学习任何任务的机器"
+        },
+        {
+          "option": "自我发展的全球网络"
+        }
+      ]
+    },
+    {
+      "question": "现实世界中人工智能的发展现状如何？",
+      "options": [
+        {
+          "option": "目前还没有人工智能存在"
+        },
+        {
+          "option": "主要是狭义人工智能",
+          "is_answer": true
+        },
+        {
+          "option": "广泛的通用人工智能"
+        },
+        {
+          "option": "完全实现超级智能"
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了可以在各种任务中学习和应用知识的人工智能？",
+      "options": [
+        {
+          "option": "人工超级智能"
+        },
+        {
+          "option": "狭义人工智能"
+        },
+        {
+          "option": "通用人工智能",
+          "is_answer": true
+        },
+        {
+          "option": "静态人工智能"
+        }
+      ]
+    },
+    {
+      "question": "为什么人工智能被视为一个理论概念？",
+      "options": [
+        {
+          "option": "构建起来太简单了"
+        },
+        {
+          "option": "它仅用于游戏"
+        },
+        {
+          "option": "尚未实现",
+          "is_answer": true
+        },
+        {
+          "option": "是受法律限制的"
+        }
+      ]
+    },
+    {
+      "question": "哪种人工智能类型最有可能用于 Siri 或 Alexa 等语音助手？",
+      "options": [
+        {
+          "option": "生物人工智能"
+        },
+        {
+          "option": "通用人工智能"
+        },
+        {
+          "option": "人工超级智能"
+        },
+        {
+          "option": "狭义人工智能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "狭义人工智能的主要局限性是什么？",
+      "options": [
+        {
+          "option": "在其领域之外缺乏灵活性",
+          "is_answer": true
+        },
+        {
+          "option": "复杂模式识别"
+        },
+        {
+          "option": "处理速度高"
+        },
+        {
+          "option": "从数据中学习的能力"
+        }
+      ]
+    },
+    {
+      "question": "对于从事 AGI 的研究人员来说，其中哪一个是关键目标？",
+      "options": [
+        {
+          "option": "构建更快的计算器"
+        },
+        {
+          "option": "创建可以像人类一样推理的系统",
+          "is_answer": true
+        },
+        {
+          "option": "开发更好的显卡"
+        },
+        {
+          "option": "提高互联网速度"
+        }
+      ]
+    },
+    {
+      "question": "超级智能与一般智能有什么区别？",
+      "options": [
+        {
+          "option": "玩游戏的能力"
+        },
+        {
+          "option": "讲多种语言的能力"
+        },
+        {
+          "option": "云计算的使用"
+        },
+        {
+          "option": "在所有领域都优于人类智力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种人工智能类型通常与“奇点”概念相关？",
+      "options": [
+        {
+          "option": "狭义人工智能"
+        },
+        {
+          "option": "机器学习"
+        },
+        {
+          "option": "人工超级智能",
+          "is_answer": true
+        },
+        {
+          "option": "通用人工智能"
+        }
+      ]
+    },
+    {
+      "question": "ANI 和 AGI 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "硬件的物理尺寸"
+        },
+        {
+          "option": "开发成本"
+        },
+        {
+          "option": "任务能力范围",
+          "is_answer": true
+        },
+        {
+          "option": "使用的编程语言"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是弱人工智能的特征？",
+      "options": [
+        {
+          "option": "解决任何问题的能力"
+        },
+        {
+          "option": "特定任务的高效率",
+          "is_answer": true
+        },
+        {
+          "option": "情商"
+        },
+        {
+          "option": "意识和自我意识"
+        }
+      ]
+    },
+    {
+      "question": "与人工智能相关的主要风险是什么？",
+      "options": [
+        {
+          "option": "缺乏互联网连接"
+        },
+        {
+          "option": "失去人类控制",
+          "is_answer": true
+        },
+        {
+          "option": "耗电量高"
+        },
+        {
+          "option": "数据处理速度慢"
+        }
+      ]
+    },
+    {
+      "question": "哪种人工智能范式也被称为“弱人工智能”？",
+      "options": [
+        {
+          "option": "人工超级智能"
+        },
+        {
+          "option": "强人工智能"
+        },
+        {
+          "option": "通用人工智能"
+        },
+        {
+          "option": "狭义人工智能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AGI研究的最终目标是什么？",
+      "options": [
+        {
+          "option": "打造更快的搜索引擎"
+        },
+        {
+          "option": "取代所有人类工作"
+        },
+        {
+          "option": "实现简单工厂工作的自动化"
+        },
+        {
+          "option": "创造能够执行人类可以执行的任何智力任务的机器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项不属于人工智能的范畴？",
+      "options": [
+        {
+          "option": "狭义人工智能"
+        },
+        {
+          "option": "通用人工智能"
+        },
+        {
+          "option": "人工超级智能"
+        },
+        {
+          "option": "人工智能基础",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当前所有人工智能系统的共同特征是什么？",
+      "options": [
+        {
+          "option": "它们在定义的参数内运行",
+          "is_answer": true
+        },
+        {
+          "option": "他们无需任何数据即可学习"
+        },
+        {
+          "option": "他们有类似人类的意识"
+        },
+        {
+          "option": "他们都是超级智能"
+        }
+      ]
+    },
+    {
+      "question": "哪种人工智能类型通常被称为“强人工智能”？",
+      "options": [
+        {
+          "option": "人工超级智能"
+        },
+        {
+          "option": "通用人工智能",
+          "is_answer": true
+        },
+        {
+          "option": "反应式人工智能"
+        },
+        {
+          "option": "狭义人工智能"
+        }
+      ]
+    },
+    {
+      "question": "与标准 RNN 相比，LSTM 网络的主要用途是什么？",
+      "options": [
+        {
+          "option": "为了减少训练时间"
+        },
+        {
+          "option": "解决梯度消失问题",
+          "is_answer": true
+        },
+        {
+          "option": "消除反向传播的需要"
+        },
+        {
+          "option": "增加层数"
+        }
+      ]
+    },
+    {
+      "question": "LSTM 中的哪个门负责决定从单元状态中丢弃哪些信息？",
+      "options": [
+        {
+          "option": "忘记门",
+          "is_answer": true
+        },
+        {
+          "option": "输出门"
+        },
+        {
+          "option": "输入门"
+        },
+        {
+          "option": "更新门"
+        }
+      ]
+    },
+    {
+      "question": "GRU 相对于 LSTM 的主要优点是什么？",
+      "options": [
+        {
+          "option": "参数更少的更简单的架构",
+          "is_answer": true
+        },
+        {
+          "option": "在所有情况下收敛速度更快"
+        },
+        {
+          "option": "所有任务的准确性更高"
+        },
+        {
+          "option": "图像处理能力"
+        }
+      ]
+    },
+    {
+      "question": "哪个问题导致标准 RNN 难以学习长期依赖关系？",
+      "options": [
+        {
+          "option": "欠拟合"
+        },
+        {
+          "option": "高偏差"
+        },
+        {
+          "option": "梯度消失问题",
+          "is_answer": true
+        },
+        {
+          "option": "过拟合"
+        }
+      ]
+    },
+    {
+      "question": "在 LSTM 中，“细胞状态”代表什么？",
+      "options": [
+        {
+          "option": "权重矩阵"
+        },
+        {
+          "option": "最后一层的输出"
+        },
+        {
+          "option": "网络的长期记忆",
+          "is_answer": true
+        },
+        {
+          "option": "当前输入向量"
+        }
+      ]
+    },
+    {
+      "question": "LSTM 门中常用哪种激活函数？",
+      "options": [
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "线性"
+        },
+        {
+          "option": "乙状结肠",
+          "is_answer": true
+        },
+        {
+          "option": "软最大"
+        }
+      ]
+    },
+    {
+      "question": "标准 GRU 有多少个门？",
+      "options": [
+        {
+          "option": "三"
+        },
+        {
+          "option": "两个",
+          "is_answer": true
+        },
+        {
+          "option": "四"
+        },
+        {
+          "option": "一"
+        }
+      ]
+    },
+    {
+      "question": "LSTM 中“输入门”的主要功能是什么？",
+      "options": [
+        {
+          "option": "重置内存"
+        },
+        {
+          "option": "删除旧信息"
+        },
+        {
+          "option": "输出隐藏状态"
+        },
+        {
+          "option": "使用新信息更新细胞状态",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RNN 最适合哪种类型的数据？",
+      "options": [
+        {
+          "option": "随机噪声"
+        },
+        {
+          "option": "非结构化表格数据"
+        },
+        {
+          "option": "顺序数据",
+          "is_answer": true
+        },
+        {
+          "option": "静态图像"
+        }
+      ]
+    },
+    {
+      "question": "标准 RNN 中的梯度在随时间反向传播期间会发生什么？",
+      "options": [
+        {
+          "option": "他们总是在增加"
+        },
+        {
+          "option": "它们可能会消失或爆炸",
+          "is_answer": true
+        },
+        {
+          "option": "他们立即变为零"
+        },
+        {
+          "option": "他们保持不变"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 LSTM 的常见应用？",
+      "options": [
+        {
+          "option": "降维"
+        },
+        {
+          "option": "机器翻译",
+          "is_answer": true
+        },
+        {
+          "option": "聚类"
+        },
+        {
+          "option": "图像分类"
+        }
+      ]
+    },
+    {
+      "question": "LSTM 中“输出门”的作用是什么？",
+      "options": [
+        {
+          "option": "标准化数据"
+        },
+        {
+          "option": "读取输入"
+        },
+        {
+          "option": "忘记不相关的数据"
+        },
+        {
+          "option": "确定输出细胞状态的哪一部分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "谁介绍了 LSTM 架构？",
+      "options": [
+        {
+          "option": "吴和乔丹"
+        },
+        {
+          "option": "辛顿和勒昆"
+        },
+        {
+          "option": "霍赫赖特和施米德胡贝尔",
+          "is_answer": true
+        },
+        {
+          "option": "本吉奥和古德费洛"
+        }
+      ]
+    },
+    {
+      "question": "标准 RNN 和 LSTM 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "LSTM 具有带有门的复杂单元结构",
+          "is_answer": true
+        },
+        {
+          "option": "LSTM不使用反向传播"
+        },
+        {
+          "option": "RNN 更准确"
+        },
+        {
+          "option": "RNN 更快"
+        }
+      ]
+    },
+    {
+      "question": "在 GRU 中，“重置门”有什么作用？",
+      "options": [
+        {
+          "option": "确定要忘记多少先前的记忆",
+          "is_answer": true
+        },
+        {
+          "option": "计算输出"
+        },
+        {
+          "option": "处理输入"
+        },
+        {
+          "option": "更新隐藏状态"
+        }
+      ]
+    },
+    {
+      "question": "RNN 中的“隐藏状态”是什么？",
+      "options": [
+        {
+          "option": "最终输出层"
+        },
+        {
+          "option": "内部存储器表示",
+          "is_answer": true
+        },
+        {
+          "option": "输入层"
+        },
+        {
+          "option": "损失函数"
+        }
+      ]
+    },
+    {
+      "question": "以下哪些是训练深度 RNN 时的常见问题？",
+      "options": [
+        {
+          "option": "缺乏数据"
+        },
+        {
+          "option": "层数过多"
+        },
+        {
+          "option": "内存太多"
+        },
+        {
+          "option": "梯度爆炸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GRU 中的“更新门”有什么作用？",
+      "options": [
+        {
+          "option": "重置输入"
+        },
+        {
+          "option": "标准化输出"
+        },
+        {
+          "option": "计算梯度"
+        },
+        {
+          "option": "决定保留多少过去的信息",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么 LSTM 对语音识别有效？",
+      "options": [
+        {
+          "option": "它们更容易实现"
+        },
+        {
+          "option": "它们比 CNN 更快"
+        },
+        {
+          "option": "他们可以捕获时间依赖性",
+          "is_answer": true
+        },
+        {
+          "option": "他们需要更少的数据"
+        }
+      ]
+    },
+    {
+      "question": "RNN 在每个时间步的输出是什么？",
+      "options": [
+        {
+          "option": "仅输入"
+        },
+        {
+          "option": "只有损失"
+        },
+        {
+          "option": "只有权重"
+        },
+        {
+          "option": "隐藏状态和潜在的输出",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "《Attention Is All You Need》论文中介绍的主要机制是什么？",
+      "options": [
+        {
+          "option": "长短期记忆"
+        },
+        {
+          "option": "循环神经网络"
+        },
+        {
+          "option": "自我关注",
+          "is_answer": true
+        },
+        {
+          "option": "卷积层"
+        }
+      ]
+    },
+    {
+      "question": "为什么位置编码要添加到 Transformer 的输入嵌入中？",
+      "options": [
+        {
+          "option": "减小模型尺寸"
+        },
+        {
+          "option": "提供有关令牌顺序的信息",
+          "is_answer": true
+        },
+        {
+          "option": "标准化输入数据"
+        },
+        {
+          "option": "提高训练速度"
+        }
+      ]
+    },
+    {
+      "question": "多头注意力的目的是什么？",
+      "options": [
+        {
+          "option": "减少参数数量"
+        },
+        {
+          "option": "让模型共同关注来自不同表示子空间的信息",
+          "is_answer": true
+        },
+        {
+          "option": "消除反向传播的需要"
+        },
+        {
+          "option": "替换前馈网络"
+        }
+      ]
+    },
+    {
+      "question": "Transformer架构中，Encoder由什么组成？",
+      "options": [
+        {
+          "option": "一系列池化层"
+        },
+        {
+          "option": "一堆相同的层，每个层有两个子层",
+          "is_answer": true
+        },
+        {
+          "option": "仅全连接输出层"
+        },
+        {
+          "option": "单个循环层"
+        }
+      ]
+    },
+    {
+      "question": "使用什么函数来计算缩放点积注意力中的注意力分数？",
+      "options": [
+        {
+          "option": "乙状结肠"
+        },
+        {
+          "option": "谭"
+        },
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "软最大",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“查询”、“键”和“值”向量的作用是什么？",
+      "options": [
+        {
+          "option": "执行降维"
+        },
+        {
+          "option": "计算注意力权重和输出表示",
+          "is_answer": true
+        },
+        {
+          "option": "存储模型权重"
+        },
+        {
+          "option": "充当激活函数"
+        }
+      ]
+    },
+    {
+      "question": "Transformer 中的哪个组件有助于训练稳定性？",
+      "options": [
+        {
+          "option": "更高的学习率"
+        },
+        {
+          "option": "漏失层"
+        },
+        {
+          "option": "剩余连接",
+          "is_answer": true
+        },
+        {
+          "option": "大批量"
+        }
+      ]
+    },
+    {
+      "question": "Transformer 中的解码器在推理过程中的输出是什么？",
+      "options": [
+        {
+          "option": "原始输入序列"
+        },
+        {
+          "option": "词汇表的概率分布",
+          "is_answer": true
+        },
+        {
+          "option": "固定长度向量"
+        },
+        {
+          "option": "一组注意力权重"
+        }
+      ]
+    },
+    {
+      "question": "为什么在点积注意力中使用缩放因子（1/sqrt(dk)）？",
+      "options": [
+        {
+          "option": "标准化输入序列长度"
+        },
+        {
+          "option": "提高计算速度"
+        },
+        {
+          "option": "减少头数"
+        },
+        {
+          "option": "防止点积的大小变得太大",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Transformer 相对于 RNN 的主要优势是什么？",
+      "options": [
+        {
+          "option": "更好地处理短序列"
+        },
+        {
+          "option": "更简单的架构"
+        },
+        {
+          "option": "序列处理的并行化",
+          "is_answer": true
+        },
+        {
+          "option": "降低内存使用量"
+        }
+      ]
+    },
+    {
+      "question": "解码器如何处理编码器的输出？",
+      "options": [
+        {
+          "option": "通过共享嵌入层"
+        },
+        {
+          "option": "通过连接输入"
+        },
+        {
+          "option": "通过编码器-解码器注意力层",
+          "is_answer": true
+        },
+        {
+          "option": "忽略编码器"
+        }
+      ]
+    },
+    {
+      "question": "每个 Transformer 层中的前馈网络的目的是什么？",
+      "options": [
+        {
+          "option": "独立且相同地处理每个位置",
+          "is_answer": true
+        },
+        {
+          "option": "减少注意力头的数量"
+        },
+        {
+          "option": "执行序列比对"
+        },
+        {
+          "option": "储存长期记忆"
+        }
+      ]
+    },
+    {
+      "question": "Transformer 的前馈网络中通常使用哪种激活函数？",
+      "options": [
+        {
+          "option": "乙状结肠"
+        },
+        {
+          "option": "ReLU",
+          "is_answer": true
+        },
+        {
+          "option": "谭"
+        },
+        {
+          "option": "泄漏ReLU"
+        }
+      ]
+    },
+    {
+      "question": "解码器中的“屏蔽多头注意力”会阻止什么？",
+      "options": [
+        {
+          "option": "模型过拟合"
+        },
+        {
+          "option": "编码器查看输出"
+        },
+        {
+          "option": "梯度爆炸"
+        },
+        {
+          "option": "从出席职位到后续职位",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "原 Transformer 论文中模型 (d_model) 的维数是多少？",
+      "options": [
+        {
+          "option": "256"
+        },
+        {
+          "option": "1024"
+        },
+        {
+          "option": "128"
+        },
+        {
+          "option": "512",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "输入令牌在 Transformer 中如何表示？",
+      "options": [
+        {
+          "option": "作为 one-hot 编码向量"
+        },
+        {
+          "option": "作为原始字符索引"
+        },
+        {
+          "option": "学习到的嵌入向量",
+          "is_answer": true
+        },
+        {
+          "option": "作为固定大小的图像"
+        }
+      ]
+    },
+    {
+      "question": "Transformer 中“Add & Norm”层的用途是什么？",
+      "options": [
+        {
+          "option": "压缩模型权重"
+        },
+        {
+          "option": "执行残差连接和层归一化",
+          "is_answer": true
+        },
+        {
+          "option": "减少词汇量"
+        },
+        {
+          "option": "增加层数"
+        }
+      ]
+    },
+    {
+      "question": "Transformer 主要为哪种架构设计？",
+      "options": [
+        {
+          "option": "仅图像分类"
+        },
+        {
+          "option": "无监督聚类"
+        },
+        {
+          "option": "序列到序列任务",
+          "is_answer": true
+        },
+        {
+          "option": "仅强化学习"
+        }
+      ]
+    },
+    {
+      "question": "如果注意力人数增加会发生什么？",
+      "options": [
+        {
+          "option": "内存需求减少"
+        },
+        {
+          "option": "模型变得不那么复杂"
+        },
+        {
+          "option": "训练时间显着减少"
+        },
+        {
+          "option": "该模型可以捕获更多样化的关系",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Transformer 的 self-attention 机制的主要好处是什么？",
+      "options": [
+        {
+          "option": "简化损失函数"
+        },
+        {
+          "option": "消除对训练数据的需求"
+        },
+        {
+          "option": "建模远程依赖关系",
+          "is_answer": true
+        },
+        {
+          "option": "减少层数"
+        }
+      ]
+    },
+    {
+      "question": "CNN 中卷积层的主要用途是什么？",
+      "options": [
+        {
+          "option": "将 3D 张量展平为 1D 向量"
+        },
+        {
+          "option": "从输入图像中提取空间特征",
+          "is_answer": true
+        },
+        {
+          "option": "将像素值标准化为零均值"
+        },
+        {
+          "option": "提高图像分辨率"
+        }
+      ]
+    },
+    {
+      "question": "池化层中通常使用哪种操作来降低维度？",
+      "options": [
+        {
+          "option": "最大池化",
+          "is_answer": true
+        },
+        {
+          "option": "权重初始化"
+        },
+        {
+          "option": "反向传播"
+        },
+        {
+          "option": "Softmax 激活"
+        }
+      ]
+    },
+    {
+      "question": "哪一个里程碑式的架构赢得了 2012 年 ImageNet 竞赛，引发了深度学习革命？",
+      "options": [
+        {
+          "option": "LeNet-5"
+        },
+        {
+          "option": "亚历克斯网",
+          "is_answer": true
+        },
+        {
+          "option": "VGG-16"
+        },
+        {
+          "option": "ResNet-50"
+        }
+      ]
+    },
+    {
+      "question": "ResNet 中跳跃连接的主要优点是什么？",
+      "options": [
+        {
+          "option": "增加参数数量"
+        },
+        {
+          "option": "消除对激活函数的需要"
+        },
+        {
+          "option": "缓解梯度消失问题",
+          "is_answer": true
+        },
+        {
+          "option": "将训练时间减少到零"
+        }
+      ]
+    },
+    {
+      "question": "内核（或过滤器）在卷积过程中做什么？",
+      "options": [
+        {
+          "option": "随机删除神经元"
+        },
+        {
+          "option": "将图像调整为更大的比例"
+        },
+        {
+          "option": "滑过输入来计算点积",
+          "is_answer": true
+        },
+        {
+          "option": "将图像转换为灰度"
+        }
+      ]
+    },
+    {
+      "question": "哪种架构以其简单性而闻名，仅使用 3x3 卷积层？",
+      "options": [
+        {
+          "option": "盗梦空间"
+        },
+        {
+          "option": "移动网络"
+        },
+        {
+          "option": "VGG",
+          "is_answer": true
+        },
+        {
+          "option": "亚历克斯网"
+        }
+      ]
+    },
+    {
+      "question": "卷积层中“步幅”参数的作用是什么？",
+      "options": [
+        {
+          "option": "确定学习率"
+        },
+        {
+          "option": "确定滤波器移动的步长",
+          "is_answer": true
+        },
+        {
+          "option": "确定过滤器的数量"
+        },
+        {
+          "option": "确定输入图像的大小"
+        }
+      ]
+    },
+    {
+      "question": "CNN 中填充的目的是什么？",
+      "options": [
+        {
+          "option": "去除图像中的噪声"
+        },
+        {
+          "option": "加快训练过程"
+        },
+        {
+          "option": "保留边界的空间维度",
+          "is_answer": true
+        },
+        {
+          "option": "增加班级数量"
+        }
+      ]
+    },
+    {
+      "question": "CNN 隐藏层中最常用的是哪种激活函数？",
+      "options": [
+        {
+          "option": "ReLU",
+          "is_answer": true
+        },
+        {
+          "option": "谭"
+        },
+        {
+          "option": "乙状结肠"
+        },
+        {
+          "option": "线性"
+        }
+      ]
+    },
+    {
+      "question": "分类 CNN 中全连接层的输出是什么？",
+      "options": [
+        {
+          "option": "梯度值"
+        },
+        {
+          "option": "特征图"
+        },
+        {
+          "option": "原始像素值"
+        },
+        {
+          "option": "类别概率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "经过池化层后图像的空间分辨率会发生什么变化？",
+      "options": [
+        {
+          "option": "它减少了",
+          "is_answer": true
+        },
+        {
+          "option": "它增加了"
+        },
+        {
+          "option": "它保持不变"
+        },
+        {
+          "option": "就变成了无限"
+        }
+      ]
+    },
+    {
+      "question": "CNN 中“展平”层的主要功能是什么？",
+      "options": [
+        {
+          "option": "减少通道数量"
+        },
+        {
+          "option": "应用非线性变换"
+        },
+        {
+          "option": "执行卷积"
+        },
+        {
+          "option": "将 2D 特征图转换为 1D 向量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是防止 CNN 中过度拟合的常用技术？",
+      "options": [
+        {
+          "option": "辍学",
+          "is_answer": true
+        },
+        {
+          "option": "使用更大的图像"
+        },
+        {
+          "option": "添加更多层"
+        },
+        {
+          "option": "提高学习率"
+        }
+      ]
+    },
+    {
+      "question": "CNN 层的深度代表什么？",
+      "options": [
+        {
+          "option": "图像的宽度"
+        },
+        {
+          "option": "图像的高度"
+        },
+        {
+          "option": "训练纪元数"
+        },
+        {
+          "option": "过滤器数量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 CNN 中，训练期间学习到的滤波器的权重是多少？",
+      "options": [
+        {
+          "option": "特征检测器",
+          "is_answer": true
+        },
+        {
+          "option": "图片标签"
+        },
+        {
+          "option": "损失函数"
+        },
+        {
+          "option": "输入像素"
+        }
+      ]
+    },
+    {
+      "question": "标准神经网络和 CNN 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "CNN 不使用反向传播"
+        },
+        {
+          "option": "CNN 使用共享权重和空间结构",
+          "is_answer": true
+        },
+        {
+          "option": "CNN 仅适用于文本数据"
+        },
+        {
+          "option": "CNN 没有激活函数"
+        }
+      ]
+    },
+    {
+      "question": "分类 CNN 中 Softmax 层的用途是什么？",
+      "options": [
+        {
+          "option": "执行图像调整大小"
+        },
+        {
+          "option": "输出类的概率分布",
+          "is_answer": true
+        },
+        {
+          "option": "增加过滤器数量"
+        },
+        {
+          "option": "减少图像噪声"
+        }
+      ]
+    },
+    {
+      "question": "哪种层类型负责 CNN 中的下采样？",
+      "options": [
+        {
+          "option": "输入层"
+        },
+        {
+          "option": "卷积层"
+        },
+        {
+          "option": "池化层",
+          "is_answer": true
+        },
+        {
+          "option": "全连接层"
+        }
+      ]
+    },
+    {
+      "question": "CNN 中的“感受野”一词指的是什么？",
+      "options": [
+        {
+          "option": "网络的总层数"
+        },
+        {
+          "option": "优化器的学习率"
+        },
+        {
+          "option": "输出图像的大小"
+        },
+        {
+          "option": "输入图像中影响特定神经元的区域",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么在图像处理方面 CNN 比标准 MLP 更受青睐？",
+      "options": [
+        {
+          "option": "他们免受对抗性攻击"
+        },
+        {
+          "option": "它们保留空间关系并减少参数",
+          "is_answer": true
+        },
+        {
+          "option": "他们对文本的训练速度更快"
+        },
+        {
+          "option": "他们不需要任何训练数据"
+        }
+      ]
+    },
+    {
+      "question": "法学硕士预培训阶段的主要目标是什么？",
+      "options": [
+        {
+          "option": "下一个令牌预测",
+          "is_answer": true
+        },
+        {
+          "option": "监督微调"
+        },
+        {
+          "option": "直接遵循指令"
+        },
+        {
+          "option": "从人类反馈中强化学习"
+        }
+      ]
+    },
+    {
+      "question": "哪种架构是 GPT 和 LLaMA 等大多数现代法学硕士的基础？",
+      "options": [
+        {
+          "option": "长短期记忆"
+        },
+        {
+          "option": "循环神经网络"
+        },
+        {
+          "option": "卷积神经网络"
+        },
+        {
+          "option": "变压器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "法学硕士中的“扩展法则”主要描述什么？",
+      "options": [
+        {
+          "option": "模型大小、数据大小和计算与性能之间的关系",
+          "is_answer": true
+        },
+        {
+          "option": "代币生成速度"
+        },
+        {
+          "option": "神经网络的层数"
+        },
+        {
+          "option": "硬件 GPU 的成本"
+        }
+      ]
+    },
+    {
+      "question": "法学硕士根据之前的上下文一次生成一个单词的过程的术语是什么？",
+      "options": [
+        {
+          "option": "自回归生成",
+          "is_answer": true
+        },
+        {
+          "option": "梯度下降"
+        },
+        {
+          "option": "并行处理"
+        },
+        {
+          "option": "反向传播"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 Transformer 架构的关键组件？",
+      "options": [
+        {
+          "option": "池化层"
+        },
+        {
+          "option": "漏失层"
+        },
+        {
+          "option": "自注意力机制",
+          "is_answer": true
+        },
+        {
+          "option": "S 型激活"
+        }
+      ]
+    },
+    {
+      "question": "法学硕士“标记化”的目的是什么？",
+      "options": [
+        {
+          "option": "压缩模型大小"
+        },
+        {
+          "option": "将文本转换为数字单位进行处理",
+          "is_answer": true
+        },
+        {
+          "option": "提高训练速度"
+        },
+        {
+          "option": "翻译语言"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司开发了克劳德系列法学硕士？",
+      "options": [
+        {
+          "option": "元"
+        },
+        {
+          "option": "人择",
+          "is_answer": true
+        },
+        {
+          "option": "开放人工智能"
+        },
+        {
+          "option": "谷歌"
+        }
+      ]
+    },
+    {
+      "question": "“预训练”主要靠什么？",
+      "options": [
+        {
+          "option": "用户交互"
+        },
+        {
+          "option": "来自互联网的海量、多样化的数据集",
+          "is_answer": true
+        },
+        {
+          "option": "人工标记说明"
+        },
+        {
+          "option": "小型、精选数据集"
+        }
+      ]
+    },
+    {
+      "question": "Meta 开发了哪些型号系列？",
+      "options": [
+        {
+          "option": "拉玛",
+          "is_answer": true
+        },
+        {
+          "option": "GPT"
+        },
+        {
+          "option": "双子座"
+        },
+        {
+          "option": "克洛德"
+        }
+      ]
+    },
+    {
+      "question": "培训超大型法学硕士的主要挑战是什么？",
+      "options": [
+        {
+          "option": "高计算成本和能源消耗",
+          "is_answer": true
+        },
+        {
+          "option": "程序员太多了"
+        },
+        {
+          "option": "缺乏互联网数据"
+        },
+        {
+          "option": "缺乏存储空间"
+        }
+      ]
+    },
+    {
+      "question": "“权重”在法学硕士中的作用是什么？",
+      "options": [
+        {
+          "option": "决定神经元之间连接强度的参数",
+          "is_answer": true
+        },
+        {
+          "option": "用户数"
+        },
+        {
+          "option": "互联网连接速度"
+        },
+        {
+          "option": "服务器的物理重量"
+        }
+      ]
+    },
+    {
+      "question": "LLM 中的“微调”是什么？",
+      "options": [
+        {
+          "option": "增加代币数量"
+        },
+        {
+          "option": "使预训练模型适应特定任务",
+          "is_answer": true
+        },
+        {
+          "option": "改变硬件架构"
+        },
+        {
+          "option": "删除预训练数据"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是 Google 开发的多模式 LLM？",
+      "options": [
+        {
+          "option": "双子座",
+          "is_answer": true
+        },
+        {
+          "option": "GPT-4"
+        },
+        {
+          "option": "骆驼3"
+        },
+        {
+          "option": "克劳德 3"
+        }
+      ]
+    },
+    {
+      "question": "LLM 中的“上下文窗口”指的是什么？",
+      "options": [
+        {
+          "option": "模型响应速度"
+        },
+        {
+          "option": "电脑屏幕的尺寸"
+        },
+        {
+          "option": "支持的语言数量"
+        },
+        {
+          "option": "模型一次可以考虑的最大文本量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“注意力”机制的主要功能是什么？",
+      "options": [
+        {
+          "option": "将音频翻译为文本"
+        },
+        {
+          "option": "压缩图像"
+        },
+        {
+          "option": "衡量序列中不同单词的重要性",
+          "is_answer": true
+        },
+        {
+          "option": "储存长期记忆"
+        }
+      ]
+    },
+    {
+      "question": "什么是法学硕士的“幻觉”？",
+      "options": [
+        {
+          "option": "模型崩溃了"
+        },
+        {
+          "option": "模型太快了"
+        },
+        {
+          "option": "模特拒绝回答"
+        },
+        {
+          "option": "生成事实上不正确或无意义的信息",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LLM生成中“温度”的目的是什么？",
+      "options": [
+        {
+          "option": "测量服务器的热量"
+        },
+        {
+          "option": "控制输出的随机性和创造性",
+          "is_answer": true
+        },
+        {
+          "option": "设置生成速度"
+        },
+        {
+          "option": "确定模型尺寸"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是使法学硕士与人类价值观保持一致的常用方法？",
+      "options": [
+        {
+          "option": "数据删除"
+        },
+        {
+          "option": "RLHF（人类反馈强化学习）",
+          "is_answer": true
+        },
+        {
+          "option": "随机初始化"
+        },
+        {
+          "option": "硬件超频"
+        }
+      ]
+    },
+    {
+      "question": "“零射击”提示是什么意思？",
+      "options": [
+        {
+          "option": "要求模型执行任务而不提供示例",
+          "is_answer": true
+        },
+        {
+          "option": "从头开始训练模型"
+        },
+        {
+          "option": "在提示中提供许多示例"
+        },
+        {
+          "option": "使用特定工具"
+        }
+      ]
+    },
+    {
+      "question": "“大规模预训练”的主要好处是什么？",
+      "options": [
+        {
+          "option": "无需微调"
+        },
+        {
+          "option": "使模型更小"
+        },
+        {
+          "option": "使模型能够学习一般模式和知识",
+          "is_answer": true
+        },
+        {
+          "option": "减少电力需求"
+        }
+      ]
+    },
+    {
+      "question": "检索增强生成 (RAG) 的主要目的是什么？",
+      "options": [
+        {
+          "option": "增加模型中的参数数量"
+        },
+        {
+          "option": "消除自然语言处理的需要"
+        },
+        {
+          "option": "取代LLM的内部配重"
+        },
+        {
+          "option": "为法学硕士提供访问外部最新数据的机会",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种技术鼓励法学硕士将复杂的问题分解为中间步骤？",
+      "options": [
+        {
+          "option": "思想链 (CoT)",
+          "is_answer": true
+        },
+        {
+          "option": "微调"
+        },
+        {
+          "option": "向量索引"
+        },
+        {
+          "option": "零射击提示"
+        }
+      ]
+    },
+    {
+      "question": "向量数据库在 RAG 系统中的作用是什么？",
+      "options": [
+        {
+          "option": "作为主要训练数据源"
+        },
+        {
+          "option": "对用户的提示进行加密"
+        },
+        {
+          "option": "生成最终的自然语言响应"
+        },
+        {
+          "option": "存储和检索文档的语义嵌入",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RAG 如何帮助减轻幻觉？",
+      "options": [
+        {
+          "option": "通过强制模型更频繁地猜测"
+        },
+        {
+          "option": "通过删除模型的预先训练的知识"
+        },
+        {
+          "option": "通过增加模型的温度设置"
+        },
+        {
+          "option": "通过将模型的响应基于检索到的事实数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RAG 上下文中的“语义搜索”是什么？",
+      "options": [
+        {
+          "option": "根据查询的含义而不是关键字进行搜索",
+          "is_answer": true
+        },
+        {
+          "option": "搜索精确的字符匹配"
+        },
+        {
+          "option": "仅搜索文档标题"
+        },
+        {
+          "option": "搜索模型的内部权重"
+        }
+      ]
+    },
+    {
+      "question": "什么是机器学习中的“嵌入”？",
+      "options": [
+        {
+          "option": "向量空间中数据的数值表示",
+          "is_answer": true
+        },
+        {
+          "option": "提示模板的一种"
+        },
+        {
+          "option": "一种从数据库中删除数据的方法"
+        },
+        {
+          "option": "提高模型速度的方法"
+        }
+      ]
+    },
+    {
+      "question": "哪个组件负责检索 RAG 管道中的相关文档？",
+      "options": [
+        {
+          "option": "分词器"
+        },
+        {
+          "option": "发电机"
+        },
+        {
+          "option": "猎犬",
+          "is_answer": true
+        },
+        {
+          "option": "优化器"
+        }
+      ]
+    },
+    {
+      "question": "LLM 的“背景窗口”是什么？",
+      "options": [
+        {
+          "option": "连接到模型的用户数量"
+        },
+        {
+          "option": "模型一次可以处理的最大文本量",
+          "is_answer": true
+        },
+        {
+          "option": "模型生成文本的速度"
+        },
+        {
+          "option": "矢量数据库的大小"
+        }
+      ]
+    },
+    {
+      "question": "为什么“分块”在 RAG 中很重要？",
+      "options": [
+        {
+          "option": "将大型文档分解为可管理的部分以进行索引",
+          "is_answer": true
+        },
+        {
+          "option": "使模型训练速度更快"
+        },
+        {
+          "option": "删除不相关的信息"
+        },
+        {
+          "option": "为了安全起见对数据进行加密"
+        }
+      ]
+    },
+    {
+      "question": "RAG 中常用的向量数据库有哪些？",
+      "options": [
+        {
+          "option": "松果",
+          "is_answer": true
+        },
+        {
+          "option": "Excel"
+        },
+        {
+          "option": "记事本"
+        },
+        {
+          "option": "SQL服务器"
+        }
+      ]
+    },
+    {
+      "question": "“零射击提示”是什么意思？",
+      "options": [
+        {
+          "option": "要求模型提供零输出"
+        },
+        {
+          "option": "向模型提供零指令"
+        },
+        {
+          "option": "使用零参数模型"
+        },
+        {
+          "option": "要求模型在没有任何示例的情况下执行任务",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 RAG 中，“生成器”组件是什么？",
+      "options": [
+        {
+          "option": "从检索到的上下文综合最终答案的法学硕士",
+          "is_answer": true
+        },
+        {
+          "option": "清理数据的脚本"
+        },
+        {
+          "option": "用户界面"
+        },
+        {
+          "option": "存储向量的数据库"
+        }
+      ]
+    },
+    {
+      "question": "“思维链”提示有什么好处？",
+      "options": [
+        {
+          "option": "降低API调用成本"
+        },
+        {
+          "option": "它提高了复杂任务的推理能力",
+          "is_answer": true
+        },
+        {
+          "option": "它允许模型访问互联网"
+        },
+        {
+          "option": "它使模型更快"
+        }
+      ]
+    },
+    {
+      "question": "RAG 流程中的“查询”是什么？",
+      "options": [
+        {
+          "option": "训练数据集"
+        },
+        {
+          "option": "矢量数据库索引"
+        },
+        {
+          "option": "用户输入的问题或请求",
+          "is_answer": true
+        },
+        {
+          "option": "最终生成的答案"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 RAG 系统中的挑战？",
+      "options": [
+        {
+          "option": "模型太聪明了"
+        },
+        {
+          "option": "检索不相关或有噪音的文档",
+          "is_answer": true
+        },
+        {
+          "option": "模型内存过多"
+        },
+        {
+          "option": "模型太快了"
+        }
+      ]
+    },
+    {
+      "question": "LLM设置中的“温度”是什么？",
+      "options": [
+        {
+          "option": "互联网连接速度"
+        },
+        {
+          "option": "检索到的文档数量"
+        },
+        {
+          "option": "控制输出随机性的参数",
+          "is_answer": true
+        },
+        {
+          "option": "服务器的物理热量"
+        }
+      ]
+    },
+    {
+      "question": "即时工程的主要目标是什么？",
+      "options": [
+        {
+          "option": "优化输入以获得法学硕士的最佳输出",
+          "is_answer": true
+        },
+        {
+          "option": "增加硬件要求"
+        },
+        {
+          "option": "为 LLM 编写代码"
+        },
+        {
+          "option": "删除模型的内存"
+        }
+      ]
+    },
+    {
+      "question": "RAG 中的“检索”是什么？",
+      "options": [
+        {
+          "option": "从头开始生成文本"
+        },
+        {
+          "option": "删除旧数据"
+        },
+        {
+          "option": "从外部来源查找相关信息",
+          "is_answer": true
+        },
+        {
+          "option": "使用新数据训练模型"
+        }
+      ]
+    },
+    {
+      "question": "人类反馈强化学习 (RLHF) 的主要目标是什么？",
+      "options": [
+        {
+          "option": "减少训练数据大小"
+        },
+        {
+          "option": "使模型行为与人类偏好保持一致",
+          "is_answer": true
+        },
+        {
+          "option": "增加模型参数的数量"
+        },
+        {
+          "option": "加快推理时间"
+        }
+      ]
+    },
+    {
+      "question": "RLHF过程中常用哪种算法来优化策略？",
+      "options": [
+        {
+          "option": "梯度下降"
+        },
+        {
+          "option": "近端策略优化 (PPO)",
+          "is_answer": true
+        },
+        {
+          "option": "反向传播"
+        },
+        {
+          "option": "K 均值聚类"
+        }
+      ]
+    },
+    {
+      "question": "直接偏好优化 (DPO) 相对于 PPO 的主要优点是什么？",
+      "options": [
+        {
+          "option": "它避免了对单独奖励模型的需要",
+          "is_answer": true
+        },
+        {
+          "option": "它使用更多人性标签"
+        },
+        {
+          "option": "它需要更多的 GPU 内存"
+        },
+        {
+          "option": "收敛速度较慢"
+        }
+      ]
+    },
+    {
+      "question": "指令调优的目的是什么？",
+      "options": [
+        {
+          "option": "删除所有预先训练的知识"
+        },
+        {
+          "option": "教模型遵循特定的用户命令",
+          "is_answer": true
+        },
+        {
+          "option": "增加模型的词汇量"
+        },
+        {
+          "option": "更改模型架构"
+        }
+      ]
+    },
+    {
+      "question": "在RLHF中，奖励模型代表什么？",
+      "options": [
+        {
+          "option": "分词器"
+        },
+        {
+          "option": "基础语言模型"
+        },
+        {
+          "option": "预测人类偏好分数的模型",
+          "is_answer": true
+        },
+        {
+          "option": "训练数据集"
+        }
+      ]
+    },
+    {
+      "question": "指令调整中的“提示”是什么？",
+      "options": [
+        {
+          "option": "损失函数"
+        },
+        {
+          "option": "给予模型的输入指令",
+          "is_answer": true
+        },
+        {
+          "option": "硬件的一种"
+        },
+        {
+          "option": "神经网络层"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 RLHF 中的常见挑战？",
+      "options": [
+        {
+          "option": "奖励黑客行为",
+          "is_answer": true
+        },
+        {
+          "option": "模型速度太快"
+        },
+        {
+          "option": "数据太多"
+        },
+        {
+          "option": "缺乏硬件"
+        }
+      ]
+    },
+    {
+      "question": "“政策”在 PPO 中的作用是什么？",
+      "options": [
+        {
+          "option": "评估硬件"
+        },
+        {
+          "option": "确定模型采取的行动",
+          "is_answer": true
+        },
+        {
+          "option": "对输入进行标记"
+        },
+        {
+          "option": "存储训练数据"
+        }
+      ]
+    },
+    {
+      "question": "微调中的“SFT”代表什么？",
+      "options": [
+        {
+          "option": "系统微调"
+        },
+        {
+          "option": "标准微调"
+        },
+        {
+          "option": "简单的微调"
+        },
+        {
+          "option": "监督微调",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么人类反馈在 RLHF 中至关重要？",
+      "options": [
+        {
+          "option": "为了加快训练速度"
+        },
+        {
+          "option": "增加模型尺寸"
+        },
+        {
+          "option": "减少参数数量"
+        },
+        {
+          "option": "捕捉自动化指标遗漏的细微差别",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "奖励模型的主要输出是什么？",
+      "options": [
+        {
+          "option": "代币列表"
+        },
+        {
+          "option": "代表质量的标量分数",
+          "is_answer": true
+        },
+        {
+          "option": "概率分布"
+        },
+        {
+          "option": "一种新的语言"
+        }
+      ]
+    },
+    {
+      "question": "RLHF 期间经常使用哪种技术来防止模型与原始模型偏离太远？",
+      "options": [
+        {
+          "option": "辍学"
+        },
+        {
+          "option": "重量衰减"
+        },
+        {
+          "option": "数据增强"
+        },
+        {
+          "option": "KL 散度惩罚",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "指令调优和预训练之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "预训练需要人工反馈"
+        },
+        {
+          "option": "预训练针对图像，指令调优针对文本"
+        },
+        {
+          "option": "指令调优侧重于特定任务，预训练是一般性的",
+          "is_answer": true
+        },
+        {
+          "option": "指令调整是无人监督的"
+        }
+      ]
+    },
+    {
+      "question": "RLHF 中的“偏好数据集”是什么？",
+      "options": [
+        {
+          "option": "包含具有人类排名的模型输出对的数据集",
+          "is_answer": true
+        },
+        {
+          "option": "硬件规格集合"
+        },
+        {
+          "option": "原始维基百科文章的数据集"
+        },
+        {
+          "option": "模型参数列表"
+        }
+      ]
+    },
+    {
+      "question": "使用 DPO 的好处有哪些？",
+      "options": [
+        {
+          "option": "训练的稳定性和简单性",
+          "is_answer": true
+        },
+        {
+          "option": "使模型变慢"
+        },
+        {
+          "option": "需要更多的人类反馈"
+        },
+        {
+          "option": "增加了对奖励模型的需求"
+        }
+      ]
+    },
+    {
+      "question": "PPO 中的“参与者”是什么？",
+      "options": [
+        {
+          "option": "奖励模式"
+        },
+        {
+          "option": "数据集"
+        },
+        {
+          "option": "人类评估者"
+        },
+        {
+          "option": "正在训练的政策模型",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PPO中的“批评者”的目的是什么？",
+      "options": [
+        {
+          "option": "标记数据"
+        },
+        {
+          "option": "执行反向传播"
+        },
+        {
+          "option": "生成文本"
+        },
+        {
+          "option": "估计状态的价值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "指令调优的主要目标是什么？",
+      "options": [
+        {
+          "option": "缩小模型尺寸"
+        },
+        {
+          "option": "更改模型的架构"
+        },
+        {
+          "option": "增加语言数量"
+        },
+        {
+          "option": "提高模型遵循指令的能力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是“奖励黑客”？",
+      "options": [
+        {
+          "option": "当人类破解模型时"
+        },
+        {
+          "option": "当模型学习太快时"
+        },
+        {
+          "option": "当训练数据损坏时"
+        },
+        {
+          "option": "当模型利用奖励模型中的缺陷来获得高分时",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是指令调整数据的常见格式？",
+      "options": [
+        {
+          "option": "原始文本文件"
+        },
+        {
+          "option": "音频转录对"
+        },
+        {
+          "option": "图像-标签对"
+        },
+        {
+          "option": "指令-输入-输出三元组",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种对象检测模型通过将检测视为单个回归问题来以其实时性能而闻名？",
+      "options": [
+        {
+          "option": "Mask R-CNN"
+        },
+        {
+          "option": "残差网络"
+        },
+        {
+          "option": "优洛",
+          "is_answer": true
+        },
+        {
+          "option": "更快的 R-CNN"
+        }
+      ]
+    },
+    {
+      "question": "语义分割和实例分割之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "语义分割识别单个对象"
+        },
+        {
+          "option": "语义分割仅使用边界框"
+        },
+        {
+          "option": "实例分割忽略背景"
+        },
+        {
+          "option": "实例分割区分同一类的各个对象",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种架构引入了区域提议网络（RPN）来提高检测速度？",
+      "options": [
+        {
+          "option": "更快的 R-CNN",
+          "is_answer": true
+        },
+        {
+          "option": "R-CNN"
+        },
+        {
+          "option": "快速R-CNN"
+        },
+        {
+          "option": "YOLOv1"
+        }
+      ]
+    },
+    {
+      "question": "OCR 在计算机视觉中的主要用途是什么？",
+      "options": [
+        {
+          "option": "检测图像中的人脸"
+        },
+        {
+          "option": "对图像类别进行分类"
+        },
+        {
+          "option": "将文本图像转换为机器编码文本",
+          "is_answer": true
+        },
+        {
+          "option": "从背景分割对象"
+        }
+      ]
+    },
+    {
+      "question": "哪个模型扩展 Faster R-CNN 来执行实例分割？",
+      "options": [
+        {
+          "option": "固态硬盘"
+        },
+        {
+          "option": "Mask R-CNN",
+          "is_answer": true
+        },
+        {
+          "option": "视网膜网"
+        },
+        {
+          "option": "YOLOv3"
+        }
+      ]
+    },
+    {
+      "question": "IoU 在目标检测评估中代表什么？",
+      "options": [
+        {
+          "option": "单位交集"
+        },
+        {
+          "option": "图像上方下方"
+        },
+        {
+          "option": "单位输入"
+        },
+        {
+          "option": "联合上的交集",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Mask R-CNN 中的哪个组件负责预测对象掩模？",
+      "options": [
+        {
+          "option": "分类头"
+        },
+        {
+          "option": "面膜科",
+          "is_answer": true
+        },
+        {
+          "option": "RPN"
+        },
+        {
+          "option": "骨干网"
+        }
+      ]
+    },
+    {
+      "question": "手写文档 OCR 的主要挑战是什么？",
+      "options": [
+        {
+          "option": "图像分辨率"
+        },
+        {
+          "option": "文件格式"
+        },
+        {
+          "option": "颜色深度"
+        },
+        {
+          "option": "手写风格的变化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种技术通常用于处理对象检测中的尺度变化？",
+      "options": [
+        {
+          "option": "辍学"
+        },
+        {
+          "option": "数据增强"
+        },
+        {
+          "option": "批量归一化"
+        },
+        {
+          "option": "特征金字塔网络 (FPN)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "非极大值抑制（NMS）在目标检测中的作用是什么？",
+      "options": [
+        {
+          "option": "提高检测速度"
+        },
+        {
+          "option": "训练神经网络"
+        },
+        {
+          "option": "提高图像质量"
+        },
+        {
+          "option": "删除多余的重叠边界框",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "语义分割常用哪种损失函数？",
+      "options": [
+        {
+          "option": "交叉熵损失",
+          "is_answer": true
+        },
+        {
+          "option": "均方误差"
+        },
+        {
+          "option": "对数余弦损失"
+        },
+        {
+          "option": "铰链损失"
+        }
+      ]
+    },
+    {
+      "question": "“R-CNN”缩写代表什么？",
+      "options": [
+        {
+          "option": "基于区域的计算机神经网络"
+        },
+        {
+          "option": "递归卷积神经网络"
+        },
+        {
+          "option": "具有卷积神经网络的区域",
+          "is_answer": true
+        },
+        {
+          "option": "快速卷积神经网络"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是用于对象检测基准测试的流行数据集？",
+      "options": [
+        {
+          "option": "ImageNet-1K"
+        },
+        {
+          "option": "CIFAR-10"
+        },
+        {
+          "option": "MNIST"
+        },
+        {
+          "option": "可可",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在语义分割中，模型的输出是什么？",
+      "options": [
+        {
+          "option": "一组关键点"
+        },
+        {
+          "option": "单一类别标签"
+        },
+        {
+          "option": "边界框列表"
+        },
+        {
+          "option": "逐像素分类图",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "与基于 R-CNN 的模型相比，YOLO 的主要优势是什么？",
+      "options": [
+        {
+          "option": "更高的准确度"
+        },
+        {
+          "option": "更快的推理速度",
+          "is_answer": true
+        },
+        {
+          "option": "更好的分割掩模"
+        },
+        {
+          "option": "更简单的架构"
+        }
+      ]
+    },
+    {
+      "question": "分割网络中通常使用哪一层来恢复空间分辨率？",
+      "options": [
+        {
+          "option": "全连接层"
+        },
+        {
+          "option": "最大池化"
+        },
+        {
+          "option": "转置卷积",
+          "is_answer": true
+        },
+        {
+          "option": "Softmax层"
+        }
+      ]
+    },
+    {
+      "question": "目标检测模型中“骨干”的用途是什么？",
+      "options": [
+        {
+          "option": "特征提取",
+          "is_answer": true
+        },
+        {
+          "option": "分类"
+        },
+        {
+          "option": "边界框回归"
+        },
+        {
+          "option": "掩模生成"
+        }
+      ]
+    },
+    {
+      "question": "哪种 OCR 技术涉及在字符图像上训练模型？",
+      "options": [
+        {
+          "option": "统计OCR"
+        },
+        {
+          "option": "基于深度学习的OCR",
+          "is_answer": true
+        },
+        {
+          "option": "模板匹配"
+        },
+        {
+          "option": "基于规则的 OCR"
+        }
+      ]
+    },
+    {
+      "question": "物体检测中的“锚盒”概念是什么？",
+      "options": [
+        {
+          "option": "一种色彩校正技术"
+        },
+        {
+          "option": "一种图像压缩方法"
+        },
+        {
+          "option": "图像滤镜的一种"
+        },
+        {
+          "option": "用于检测对象的预定义边界框形状",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪个指标来评估分割掩模的准确性？",
+      "options": [
+        {
+          "option": "骰子系数",
+          "is_answer": true
+        },
+        {
+          "option": "均方根误差"
+        },
+        {
+          "option": "准确度分数"
+        },
+        {
+          "option": "平均绝对误差"
+        }
+      ]
+    },
+    {
+      "question": "在 GAN 中，判别器的主要作用是什么？",
+      "options": [
+        {
+          "option": "减少扩散模型中的噪声"
+        },
+        {
+          "option": "生成新的合成图像"
+        },
+        {
+          "option": "区分真实数据和生成数据",
+          "is_answer": true
+        },
+        {
+          "option": "优化潜在空间"
+        }
+      ]
+    },
+    {
+      "question": "哪个过程是扩散模型生成图像的基础？",
+      "options": [
+        {
+          "option": "潜在空间向量的压缩"
+        },
+        {
+          "option": "针对歧视者的对抗性训练"
+        },
+        {
+          "option": "随机高斯噪声的迭代去噪",
+          "is_answer": true
+        },
+        {
+          "option": "从文本到像素的直接映射"
+        }
+      ]
+    },
+    {
+      "question": "谁在 2014 年提出了生成对抗网络（GAN）的概念？",
+      "options": [
+        {
+          "option": "伊恩·古德费洛",
+          "is_answer": true
+        },
+        {
+          "option": "杰弗里·辛顿"
+        },
+        {
+          "option": "约书亚·本吉奥"
+        },
+        {
+          "option": "严乐存"
+        }
+      ]
+    },
+    {
+      "question": "生成模型中的“潜在空间”是什么？",
+      "options": [
+        {
+          "option": "数据特征的压缩表示",
+          "is_answer": true
+        },
+        {
+          "option": "用于训练的硬件内存"
+        },
+        {
+          "option": "神经网络的最终输出层"
+        },
+        {
+          "option": "训练数据集大小"
+        }
+      ]
+    },
+    {
+      "question": "GAN 中的哪个组件负责创建合成数据？",
+      "options": [
+        {
+          "option": "鉴别器"
+        },
+        {
+          "option": "优化器"
+        },
+        {
+          "option": "损失函数"
+        },
+        {
+          "option": "发电机",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GAN 训练中的“模式崩溃”是什么？",
+      "options": [
+        {
+          "option": "当训练损失无限增加时"
+        },
+        {
+          "option": "当判别器变得太弱时"
+        },
+        {
+          "option": "当模型加载数据失败时"
+        },
+        {
+          "option": "当生成器产生的输出种类有限时",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "稳定扩散主要基于哪种架构？",
+      "options": [
+        {
+          "option": "循环神经网络"
+        },
+        {
+          "option": "潜在扩散模型",
+          "is_answer": true
+        },
+        {
+          "option": "仅卷积自动编码器"
+        },
+        {
+          "option": "强化学习"
+        }
+      ]
+    },
+    {
+      "question": "“前向扩散”过程的目的是什么？",
+      "options": [
+        {
+          "option": "逐渐向数据添加噪声",
+          "is_answer": true
+        },
+        {
+          "option": "消除数据中的噪音"
+        },
+        {
+          "option": "从文本生成新图像"
+        },
+        {
+          "option": "训练鉴别器"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是训练 GAN 时的常见挑战？",
+      "options": [
+        {
+          "option": "GPU 能力不足"
+        },
+        {
+          "option": "训练数据过多"
+        },
+        {
+          "option": "不稳定和不收敛",
+          "is_answer": true
+        },
+        {
+          "option": "对噪声的过度拟合"
+        }
+      ]
+    },
+    {
+      "question": "DALL-E 中的“D”代表什么？",
+      "options": [
+        {
+          "option": "数码"
+        },
+        {
+          "option": "深"
+        },
+        {
+          "option": "Diffusion（较新版本）/ Dali（原版）",
+          "is_answer": true
+        },
+        {
+          "option": "数据"
+        }
+      ]
+    },
+    {
+      "question": "在扩散模型中，什么是“逆过程”？",
+      "options": [
+        {
+          "option": "学习消除噪声以重建数据",
+          "is_answer": true
+        },
+        {
+          "option": "训练鉴别器"
+        },
+        {
+          "option": "压缩潜在空间"
+        },
+        {
+          "option": "向图像添加噪声"
+        }
+      ]
+    },
+    {
+      "question": "哪种神经网络架构通常用作扩散模型的骨干？",
+      "options": [
+        {
+          "option": "优网",
+          "is_answer": true
+        },
+        {
+          "option": "残差网络"
+        },
+        {
+          "option": "变压器"
+        },
+        {
+          "option": "长短期记忆网络"
+        }
+      ]
+    },
+    {
+      "question": "与 GAN 相比，扩散模型的主要优势是什么？",
+      "options": [
+        {
+          "option": "训练更稳定，多样性更好",
+          "is_answer": true
+        },
+        {
+          "option": "更快的生成速度"
+        },
+        {
+          "option": "较低的计算要求"
+        },
+        {
+          "option": "不需要神经网络"
+        }
+      ]
+    },
+    {
+      "question": "什么是扩散模型中的“无分类器指导”？",
+      "options": [
+        {
+          "option": "一种无需单独分类器即可提高即时依从性的技术",
+          "is_answer": true
+        },
+        {
+          "option": "一种拆除发电机的方法"
+        },
+        {
+          "option": "硬件加速技术"
+        },
+        {
+          "option": "一种无需数据的训练方法"
+        }
+      ]
+    },
+    {
+      "question": "“文本编码器”在稳定扩散等模型中的作用是什么？",
+      "options": [
+        {
+          "option": "将文本提示转换为矢量嵌入",
+          "is_answer": true
+        },
+        {
+          "option": "充当鉴别器"
+        },
+        {
+          "option": "生成最终图像像素"
+        },
+        {
+          "option": "去除图像中的噪声"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是生成式人工智能的常见应用？",
+      "options": [
+        {
+          "option": "五金制造"
+        },
+        {
+          "option": "网络安全监控"
+        },
+        {
+          "option": "图像合成和文本生成",
+          "is_answer": true
+        },
+        {
+          "option": "数据库管理"
+        }
+      ]
+    },
+    {
+      "question": "GAN 中试图最小化的“判别器”是什么？",
+      "options": [
+        {
+          "option": "发电机的损耗"
+        },
+        {
+          "option": "训练纪元数"
+        },
+        {
+          "option": "真假分类错误",
+          "is_answer": true
+        },
+        {
+          "option": "潜在空间维度"
+        }
+      ]
+    },
+    {
+      "question": "在扩散模型中“采样”指的是什么？",
+      "options": [
+        {
+          "option": "在新硬件上测试模型"
+        },
+        {
+          "option": "删除模型权重"
+        },
+        {
+          "option": "从噪声生成图像的过程",
+          "is_answer": true
+        },
+        {
+          "option": "收集训练数据"
+        }
+      ]
+    },
+    {
+      "question": "原版GAN论文中常用哪种损失函数？",
+      "options": [
+        {
+          "option": "最小最大损失",
+          "is_answer": true
+        },
+        {
+          "option": "均方误差"
+        },
+        {
+          "option": "仅 Kullback-Leibler 散度"
+        },
+        {
+          "option": "仅交叉熵"
+        }
+      ]
+    },
+    {
+      "question": "GAN 中“生成器”的主要用途是什么？",
+      "options": [
+        {
+          "option": "压缩数据"
+        },
+        {
+          "option": "对图像进行分类"
+        },
+        {
+          "option": "优化损失函数"
+        },
+        {
+          "option": "创建愚弄鉴别器的数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在马尔可夫决策过程（MDP）中，“马尔可夫性质”意味着什么？",
+      "options": [
+        {
+          "option": "系统总是确定性的"
+        },
+        {
+          "option": "未来的状态仅取决于当前的状态",
+          "is_answer": true
+        },
+        {
+          "option": "奖励永远为零"
+        },
+        {
+          "option": "未来的状态取决于整个历史"
+        }
+      ]
+    },
+    {
+      "question": "哪种算法是无模型强化学习技术，用于学习特定状态下动作的价值？",
+      "options": [
+        {
+          "option": "反向传播"
+        },
+        {
+          "option": "K 均值聚类"
+        },
+        {
+          "option": "Q-学习",
+          "is_answer": true
+        },
+        {
+          "option": "线性回归"
+        }
+      ]
+    },
+    {
+      "question": "2016年，哪个人工智能程序在围棋比赛中击败了李世石？",
+      "options": [
+        {
+          "option": "深蓝"
+        },
+        {
+          "option": "沃森"
+        },
+        {
+          "option": "阿尔法围棋",
+          "is_answer": true
+        },
+        {
+          "option": "鳕鱼干"
+        }
+      ]
+    },
+    {
+      "question": "AlphaGo 和 AlphaZero 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "AlphaZero 只会下国际象棋"
+        },
+        {
+          "option": "AlphaZero 在没有人类数据的情况下从自我对弈中学习",
+          "is_answer": true
+        },
+        {
+          "option": "AlphaZero 不是神经网络"
+        },
+        {
+          "option": "AlphaGo 使用更多硬件"
+        }
+      ]
+    },
+    {
+      "question": "MuZero 以其在不知道什么的情况下掌握游戏的能力而闻名。",
+      "options": [
+        {
+          "option": "板尺寸"
+        },
+        {
+          "option": "玩家数量"
+        },
+        {
+          "option": "游戏规则",
+          "is_answer": true
+        },
+        {
+          "option": "获胜条件"
+        }
+      ]
+    },
+    {
+      "question": "在强化学习中，“探索与利用”权衡指的是什么？",
+      "options": [
+        {
+          "option": "在尝试新操作或使用已知的最佳操作之间进行选择",
+          "is_answer": true
+        },
+        {
+          "option": "在监督学习和无监督学习之间进行选择"
+        },
+        {
+          "option": "在速度和准确性之间进行选择"
+        },
+        {
+          "option": "硬件和软件之间的选择"
+        }
+      ]
+    },
+    {
+      "question": "AlphaGo 使用哪种技术来评估棋盘位置？",
+      "options": [
+        {
+          "option": "决策树"
+        },
+        {
+          "option": "蒙特卡罗树搜索",
+          "is_answer": true
+        },
+        {
+          "option": "随机森林"
+        },
+        {
+          "option": "线性规划"
+        }
+      ]
+    },
+    {
+      "question": "强化学习中的“奖励”是什么？",
+      "options": [
+        {
+          "option": "模型的计算成本"
+        },
+        {
+          "option": "移动次数"
+        },
+        {
+          "option": "比赛最终比分"
+        },
+        {
+          "option": "来自环境的标量反馈信号",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AlphaZero 与国际象棋和将棋一起精通哪种游戏？",
+      "options": [
+        {
+          "option": "井字游戏"
+        },
+        {
+          "option": "跳棋"
+        },
+        {
+          "option": "扑克"
+        },
+        {
+          "option": "去",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是强化学习中的“策略”？",
+      "options": [
+        {
+          "option": "所有可能的动作的列表"
+        },
+        {
+          "option": "硬件配置"
+        },
+        {
+          "option": "从状态到动作的映射",
+          "is_answer": true
+        },
+        {
+          "option": "训练数据集"
+        }
+      ]
+    },
+    {
+      "question": "在Q-learning中，Q-table存储什么？",
+      "options": [
+        {
+          "option": "所有玩过的游戏的历史记录"
+        },
+        {
+          "option": "神经网络权重"
+        },
+        {
+          "option": "状态-动作对的预期未来奖励",
+          "is_answer": true
+        },
+        {
+          "option": "当前董事会状态"
+        }
+      ]
+    },
+    {
+      "question": "强化学习中代理的主要目标是什么？",
+      "options": [
+        {
+          "option": "尽量减少步骤数"
+        },
+        {
+          "option": "赢得每一场比赛"
+        },
+        {
+          "option": "学习环境规则"
+        },
+        {
+          "option": "最大化累积奖励",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AlphaGo、AlphaZero 和 MuZero 是哪家公司开发的？",
+      "options": [
+        {
+          "option": "开放人工智能"
+        },
+        {
+          "option": "深度思维",
+          "is_answer": true
+        },
+        {
+          "option": "谷歌大脑"
+        },
+        {
+          "option": "元人工智能"
+        }
+      ]
+    },
+    {
+      "question": "强化学习中使用的“折扣因子”（gamma）是什么？",
+      "options": [
+        {
+          "option": "权衡未来奖励的重要性",
+          "is_answer": true
+        },
+        {
+          "option": "减少内存使用"
+        },
+        {
+          "option": "为了加快训练速度"
+        },
+        {
+          "option": "防止过度拟合"
+        }
+      ]
+    },
+    {
+      "question": "强化学习背景下的“环境”是什么？",
+      "options": [
+        {
+          "option": "代理与之交互的世界",
+          "is_answer": true
+        },
+        {
+          "option": "运行代码的计算机"
+        },
+        {
+          "option": "用户界面"
+        },
+        {
+          "option": "神经网络架构"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一个是 AlphaZero 架构的关键组件？",
+      "options": [
+        {
+          "option": "循环神经网络"
+        },
+        {
+          "option": "深度残差网络",
+          "is_answer": true
+        },
+        {
+          "option": "朴素贝叶斯"
+        },
+        {
+          "option": "支持向量机"
+        }
+      ]
+    },
+    {
+      "question": "MDP 中的“国家”代表什么？",
+      "options": [
+        {
+          "option": "比赛最终结果"
+        },
+        {
+          "option": "代理人的记忆"
+        },
+        {
+          "option": "所有可能的动作的集合"
+        },
+        {
+          "option": "特定时间的环境快照",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么人工智能认为围棋比国际象棋更难？",
+      "options": [
+        {
+          "option": "件数较少"
+        },
+        {
+          "option": "更高的分支因子和复杂性",
+          "is_answer": true
+        },
+        {
+          "option": "游戏时间较短"
+        },
+        {
+          "option": "更简单的规则"
+        }
+      ]
+    },
+    {
+      "question": "“价值网络”在 AlphaZero 中的作用是什么？",
+      "options": [
+        {
+          "option": "更新规则"
+        },
+        {
+          "option": "用于存储游戏历史记录"
+        },
+        {
+          "option": "预测当前位置的获胜者",
+          "is_answer": true
+        },
+        {
+          "option": "建议下一步行动"
+        }
+      ]
+    },
+    {
+      "question": "“基于模型”的强化学习涉及什么？",
+      "options": [
+        {
+          "option": "忽视环境"
+        },
+        {
+          "option": "仅使用人工提供的标签"
+        },
+        {
+          "option": "只与其他人类对战"
+        },
+        {
+          "option": "学习环境动态模型",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NLP 中字节对编码 (BPE) 的主要用途是什么？",
+      "options": [
+        {
+          "option": "通过子词标记化处理词汇表外的单词",
+          "is_answer": true
+        },
+        {
+          "option": "在语言之间翻译文本"
+        },
+        {
+          "option": "加密敏感文本数据"
+        },
+        {
+          "option": "计算句子的情感得分"
+        }
+      ]
+    },
+    {
+      "question": "哪种模型架构通常用于生成 Word2Vec 嵌入？",
+      "options": [
+        {
+          "option": "变压器"
+        },
+        {
+          "option": "美国有线电视新闻网"
+        },
+        {
+          "option": "Skip-gram 或 CBOW",
+          "is_answer": true
+        },
+        {
+          "option": "循环神经网络"
+        }
+      ]
+    },
+    {
+      "question": "命名实体识别（NER）的主要目标是什么？",
+      "options": [
+        {
+          "option": "对名称、位置和组织等实体进行识别和分类",
+          "is_answer": true
+        },
+        {
+          "option": "确定句子的语法结构"
+        },
+        {
+          "option": "总结长文档"
+        },
+        {
+          "option": "将文本从一种语言翻译成另一种语言"
+        }
+      ]
+    },
+    {
+      "question": "在Word2Vec中，CBOW模型预测什么？",
+      "options": [
+        {
+          "option": "序列中的下一个单词"
+        },
+        {
+          "option": "文档的情绪"
+        },
+        {
+          "option": "基于周围上下文单词的目标单词",
+          "is_answer": true
+        },
+        {
+          "option": "单词的语法范畴"
+        }
+      ]
+    },
+    {
+      "question": "语义搜索中使用哪种技术将单词表示为向量？",
+      "options": [
+        {
+          "option": "词袋"
+        },
+        {
+          "option": "词嵌入",
+          "is_answer": true
+        },
+        {
+          "option": "独热编码"
+        },
+        {
+          "option": "TF-IDF"
+        }
+      ]
+    },
+    {
+      "question": "情感分析的目的是确定什么？",
+      "options": [
+        {
+          "option": "句子的语法正确性"
+        },
+        {
+          "option": "文档的阅读水平"
+        },
+        {
+          "option": "文本中表达的情绪基调或观点",
+          "is_answer": true
+        },
+        {
+          "option": "输入文本的语言"
+        }
+      ]
+    },
+    {
+      "question": "NLP 上下文中的“令牌”是什么？",
+      "options": [
+        {
+          "option": "数据库索引的一种"
+        },
+        {
+          "option": "文本的基本单位，例如单词或子词",
+          "is_answer": true
+        },
+        {
+          "option": "语法规则"
+        },
+        {
+          "option": "API 访问的安全密钥"
+        }
+      ]
+    },
+    {
+      "question": "哪种距离度量常用来衡量词向量之间的相似度？",
+      "options": [
+        {
+          "option": "欧氏距离"
+        },
+        {
+          "option": "曼哈顿距离"
+        },
+        {
+          "option": "汉明距离"
+        },
+        {
+          "option": "余弦相似度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用子词标记化的主要优点是什么？",
+      "options": [
+        {
+          "option": "它在处理稀有单词的同时减少了词汇量",
+          "is_answer": true
+        },
+        {
+          "option": "它使模型训练速度更快"
+        },
+        {
+          "option": "它会自动纠正拼写错误"
+        },
+        {
+          "option": "它消除了对神经网络的需要"
+        }
+      ]
+    },
+    {
+      "question": "在 NER 中，“O”标签通常用于什么？",
+      "options": [
+        {
+          "option": "地点"
+        },
+        {
+          "option": "组织机构"
+        },
+        {
+          "option": "不属于任何命名实体的令牌",
+          "is_answer": true
+        },
+        {
+          "option": "其他语言"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是语义搜索的常见应​​用？",
+      "options": [
+        {
+          "option": "根据含义而不是确切的关键字查找文档",
+          "is_answer": true
+        },
+        {
+          "option": "计算文档中的字数"
+        },
+        {
+          "option": "将音频翻译为文本"
+        },
+        {
+          "option": "检查是否抄袭"
+        }
+      ]
+    },
+    {
+      "question": "Word2Vec 中的 Skip-gram 模型预测什么？",
+      "options": [
+        {
+          "option": "给定目标词的上下文词",
+          "is_answer": true
+        },
+        {
+          "option": "给定上下文单词的目标单词"
+        },
+        {
+          "option": "句子的语法结构"
+        },
+        {
+          "option": "一句话的感悟"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是情感分析中的挑战？",
+      "options": [
+        {
+          "option": "字数统计"
+        },
+        {
+          "option": "文件长度"
+        },
+        {
+          "option": "讽刺和讽刺",
+          "is_answer": true
+        },
+        {
+          "option": "语言识别"
+        }
+      ]
+    },
+    {
+      "question": "Word2Vec 模型的主要输出是什么？",
+      "options": [
+        {
+          "option": "单词的密集向量表示",
+          "is_answer": true
+        },
+        {
+          "option": "同义词列表"
+        },
+        {
+          "option": "语法分析树"
+        },
+        {
+          "option": "情感标签"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是常见的 NER 实体类型？",
+      "options": [
+        {
+          "option": "动词"
+        },
+        {
+          "option": "标点符号"
+        },
+        {
+          "option": "人",
+          "is_answer": true
+        },
+        {
+          "option": "形容词"
+        }
+      ]
+    },
+    {
+      "question": "NLP 中向量空间的用途是什么？",
+      "options": [
+        {
+          "option": "设置文本格式以供打印"
+        },
+        {
+          "option": "将单词映射到数字坐标以捕获语义关系",
+          "is_answer": true
+        },
+        {
+          "option": "为了安全而加密文本"
+        },
+        {
+          "option": "存储原始文本数据"
+        }
+      ]
+    },
+    {
+      "question": "哪种标记化方法对于处理未知单词最有效？",
+      "options": [
+        {
+          "option": "词级标记化"
+        },
+        {
+          "option": "子词标记化",
+          "is_answer": true
+        },
+        {
+          "option": "句子级标记化"
+        },
+        {
+          "option": "字符级标记化"
+        }
+      ]
+    },
+    {
+      "question": "NLP 中的“语义”指的是什么？",
+      "options": [
+        {
+          "option": "单词和句子的含义",
+          "is_answer": true
+        },
+        {
+          "option": "言语的声音"
+        },
+        {
+          "option": "单词的拼写"
+        },
+        {
+          "option": "句子的结构"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是情感分析的常用技术？",
+      "options": [
+        {
+          "option": "数据压缩"
+        },
+        {
+          "option": "随机猜测"
+        },
+        {
+          "option": "基于词典的方法",
+          "is_answer": true
+        },
+        {
+          "option": "手动翻译"
+        }
+      ]
+    },
+    {
+      "question": "与 one-hot 编码相比，使用词嵌入的主要好处是什么？",
+      "options": [
+        {
+          "option": "嵌入需要更少的内存"
+        },
+        {
+          "option": "嵌入更容易计算"
+        },
+        {
+          "option": "嵌入捕获单词之间的语义相似性",
+          "is_answer": true
+        },
+        {
+          "option": "嵌入始终是二进制的"
+        }
+      ]
+    },
+    {
+      "question": "可解释人工智能 (XAI) 的主要目标是什么？",
+      "options": [
+        {
+          "option": "让人工智能模型的决策能够被人类理解",
+          "is_answer": true
+        },
+        {
+          "option": "自动化训练过程"
+        },
+        {
+          "option": "提高模型的计算速度"
+        },
+        {
+          "option": "加密AI模型参数"
+        }
+      ]
+    },
+    {
+      "question": "哪个概念描述了内部决策过程不透明的模型？",
+      "options": [
+        {
+          "option": "白盒"
+        },
+        {
+          "option": "黑匣子",
+          "is_answer": true
+        },
+        {
+          "option": "玻璃盒"
+        },
+        {
+          "option": "透明盒"
+        }
+      ]
+    },
+    {
+      "question": "SHAP 在 XAI 中代表什么？",
+      "options": [
+        {
+          "option": "Shapley 加法解释",
+          "is_answer": true
+        },
+        {
+          "option": "变换的算法处理"
+        },
+        {
+          "option": "形状分析协议"
+        },
+        {
+          "option": "共享人工预测"
+        }
+      ]
+    },
+    {
+      "question": "LIME 代表以下哪一个？",
+      "options": [
+        {
+          "option": "局部可解释的与模型无关的解释",
+          "is_answer": true
+        },
+        {
+          "option": "分层智能模型提取"
+        },
+        {
+          "option": "线性综合机器评估"
+        },
+        {
+          "option": "基于逻辑的可解释机器引擎"
+        }
+      ]
+    },
+    {
+      "question": "神经网络中注意力权重热图的主要目的是什么？",
+      "options": [
+        {
+          "option": "压缩模型大小"
+        },
+        {
+          "option": "为了加快训练时间"
+        },
+        {
+          "option": "增加网络层数"
+        },
+        {
+          "option": "可视化模型关注输入的哪些部分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种方法使用博弈论为每个特征分配贡献值？",
+      "options": [
+        {
+          "option": "夏普",
+          "is_answer": true
+        },
+        {
+          "option": "随机森林"
+        },
+        {
+          "option": "石灰"
+        },
+        {
+          "option": "决策树"
+        }
+      ]
+    },
+    {
+      "question": "在 LIME 上下文中，“模型无关”意味着什么？",
+      "options": [
+        {
+          "option": "它需要访问模型的内部权重"
+        },
+        {
+          "option": "仅适用于深度学习"
+        },
+        {
+          "option": "它仅适用于线性模型"
+        },
+        {
+          "option": "它可以应用于任何机器学习模型",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 XAI 中的挑战？",
+      "options": [
+        {
+          "option": "减少训练数据大小"
+        },
+        {
+          "option": "平衡可解释性和模型准确性",
+          "is_answer": true
+        },
+        {
+          "option": "增加特征数量"
+        },
+        {
+          "option": "提高硬件性能"
+        }
+      ]
+    },
+    {
+      "question": "机器学习中的“特征重要性”是什么？",
+      "options": [
+        {
+          "option": "表示特征对预测有多大贡献的分数",
+          "is_answer": true
+        },
+        {
+          "option": "存储特征所需的内存"
+        },
+        {
+          "option": "处理一个特征所花费的时间"
+        },
+        {
+          "option": "数据集中的特征总数"
+        }
+      ]
+    },
+    {
+      "question": "为什么可解释性在医疗保健人工智能中很重要？",
+      "options": [
+        {
+          "option": "建立信任并确保临床安全",
+          "is_answer": true
+        },
+        {
+          "option": "让软件看起来更现代"
+        },
+        {
+          "option": "降低云存储成本"
+        },
+        {
+          "option": "增加用户数量"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术可以用更简单、可解释的模型在本地近似复杂模型？",
+      "options": [
+        {
+          "option": "梯度下降"
+        },
+        {
+          "option": "深度神经网络"
+        },
+        {
+          "option": "反向传播"
+        },
+        {
+          "option": "石灰",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是“黑匣子”困境？",
+      "options": [
+        {
+          "option": "高性能模型通常是不可解释的",
+          "is_answer": true
+        },
+        {
+          "option": "模型需要太多数据"
+        },
+        {
+          "option": "模型构建成本太高"
+        },
+        {
+          "option": "模型运行速度太慢"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一个是事后可解释性方法？",
+      "options": [
+        {
+          "option": "决策树"
+        },
+        {
+          "option": "线性回归"
+        },
+        {
+          "option": "夏普",
+          "is_answer": true
+        },
+        {
+          "option": "基于规则的系统"
+        }
+      ]
+    },
+    {
+      "question": "特征的高 SHAP 值表明什么？",
+      "options": [
+        {
+          "option": "该特征是一个常数值"
+        },
+        {
+          "option": "该特征对模型输出有显着影响",
+          "is_answer": true
+        },
+        {
+          "option": "数据集中缺少该特征"
+        },
+        {
+          "option": "该功能与型号无关"
+        }
+      ]
+    },
+    {
+      "question": "哪种可视化工具通常用于显示特征重要性？",
+      "options": [
+        {
+          "option": "音频文件"
+        },
+        {
+          "option": "条形图",
+          "is_answer": true
+        },
+        {
+          "option": "文本日志"
+        },
+        {
+          "option": "视频剪辑"
+        }
+      ]
+    },
+    {
+      "question": "全局可解释性的主要好处是什么？",
+      "options": [
+        {
+          "option": "解释单个具体预测"
+        },
+        {
+          "option": "减少模型训练时间"
+        },
+        {
+          "option": "理解整个模型的整体逻辑",
+          "is_answer": true
+        },
+        {
+          "option": "增加参数数量"
+        }
+      ]
+    },
+    {
+      "question": "什么是局部可解释性？",
+      "options": [
+        {
+          "option": "仅使用本地数据训练模型"
+        },
+        {
+          "option": "使用本地硬件进行计算"
+        },
+        {
+          "option": "解释整个模型的行为"
+        },
+        {
+          "option": "解释模型为何做出特定预测",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是本质上可解释模型的示例？",
+      "options": [
+        {
+          "option": "线性回归",
+          "is_answer": true
+        },
+        {
+          "option": "1000棵树的集合"
+        },
+        {
+          "option": "复杂的CNN"
+        },
+        {
+          "option": "深度神经网络"
+        }
+      ]
+    },
+    {
+      "question": "“扰动”在 LIME 中的作用是什么？",
+      "options": [
+        {
+          "option": "稍微改变输入数据以观察输出变化",
+          "is_answer": true
+        },
+        {
+          "option": "改变模型架构"
+        },
+        {
+          "option": "删除整个数据集"
+        },
+        {
+          "option": "向模型添加更多层"
+        }
+      ]
+    },
+    {
+      "question": "为什么 XAI 对于监管合规性很重要？",
+      "options": [
+        {
+          "option": "减少所需的开发人员数量"
+        },
+        {
+          "option": "为了让代码运行得更快"
+        },
+        {
+          "option": "提供法律和道德责任的透明度",
+          "is_answer": true
+        },
+        {
+          "option": "增加模型的内存容量"
+        }
+      ]
+    },
+    {
+      "question": "人工智能系统中算法偏差的主要原因是什么？",
+      "options": [
+        {
+          "option": "缺乏硬件处理能力"
+        },
+        {
+          "option": "有偏见或不具代表性的训练数据",
+          "is_answer": true
+        },
+        {
+          "option": "使用的编程语言"
+        },
+        {
+          "option": "AI渴望不公平"
+        }
+      ]
+    },
+    {
+      "question": "哪个人口群体历来在面部识别技术中面临较高的错误率？",
+      "options": [
+        {
+          "option": "短发的人"
+        },
+        {
+          "option": "戴眼镜的人"
+        },
+        {
+          "option": "肤色较深的人",
+          "is_answer": true
+        },
+        {
+          "option": "蓝眼睛的人"
+        }
+      ]
+    },
+    {
+      "question": "什么是“算法责任”？",
+      "options": [
+        {
+          "option": "开发者有义务对人工智能结果进行解释并承担责任",
+          "is_answer": true
+        },
+        {
+          "option": "构建人工智能模型的成本"
+        },
+        {
+          "option": "算法运行的速度"
+        },
+        {
+          "option": "AI编写自己的代码的能力"
+        }
+      ]
+    },
+    {
+      "question": "在自动化招聘中，使用人工智能的常见风险是什么？",
+      "options": [
+        {
+          "option": "提高访谈质量"
+        },
+        {
+          "option": "减少阅读简历的时间"
+        },
+        {
+          "option": "增加申请人数"
+        },
+        {
+          "option": "复制过去的人类招聘偏见",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "人工智能伦理中的“公平”指的是什么？",
+      "options": [
+        {
+          "option": "确保人工智能盈利"
+        },
+        {
+          "option": "让AI尽可能快地运行"
+        },
+        {
+          "option": "确保人工智能结果不会歧视受保护群体",
+          "is_answer": true
+        },
+        {
+          "option": "使 AI 界面变得用户友好"
+        }
+      ]
+    },
+    {
+      "question": "什么是人工智能偏见中的“反馈循环”？",
+      "options": [
+        {
+          "option": "当有偏见的人工智能输出被用作未来的训练数据时，会强化偏见",
+          "is_answer": true
+        },
+        {
+          "option": "当人工智能学得太快时"
+        },
+        {
+          "option": "当人工智能系统因错误而崩溃时"
+        },
+        {
+          "option": "当人工智能与互联网断开连接时"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是人工智能开发的通用道德准则？",
+      "options": [
+        {
+          "option": "透明度和可解释性",
+          "is_answer": true
+        },
+        {
+          "option": "无视用户隐私"
+        },
+        {
+          "option": "不惜一切代价追求利润最大化"
+        },
+        {
+          "option": "取代所有人类工人"
+        }
+      ]
+    },
+    {
+      "question": "人工智能背景下什么是“数据中毒”？",
+      "options": [
+        {
+          "option": "将数据存储在不安全的位置"
+        },
+        {
+          "option": "故意引入恶意数据来破坏人工智能模型",
+          "is_answer": true
+        },
+        {
+          "option": "使用过多数据进行训练"
+        },
+        {
+          "option": "不小心删除了训练数据"
+        }
+      ]
+    },
+    {
+      "question": "为什么“可解释性”在人工智能中很重要？",
+      "options": [
+        {
+          "option": "提高算法的速度"
+        },
+        {
+          "option": "让AI看起来更先进"
+        },
+        {
+          "option": "让人类了解人工智能如何做出特定决定",
+          "is_answer": true
+        },
+        {
+          "option": "减少用电量"
+        }
+      ]
+    },
+    {
+      "question": "什么是人工智能偏见中的“代理变量”？",
+      "options": [
+        {
+          "option": "加速 AI 的变量"
+        },
+        {
+          "option": "训练中未使用的变量"
+        },
+        {
+          "option": "始终准确的变量"
+        },
+        {
+          "option": "与受保护属性相关的变量，导致间接偏差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是负责任人工智能的关键原则？",
+      "options": [
+        {
+          "option": "排他性"
+        },
+        {
+          "option": "问责制",
+          "is_answer": true
+        },
+        {
+          "option": "保密性"
+        },
+        {
+          "option": "不可预测性"
+        }
+      ]
+    },
+    {
+      "question": "人工智能模型中“过度拟合”的风险是什么？",
+      "options": [
+        {
+          "option": "模型太简单，学不到东西"
+        },
+        {
+          "option": "模型训练时间太长"
+        },
+        {
+          "option": "该模型在训练数据上表现良好，但在新的、未见过的数据上表现不佳",
+          "is_answer": true
+        },
+        {
+          "option": "该模型需要太多内存"
+        }
+      ]
+    },
+    {
+      "question": "什么是人工智能中的“包容性设计”？",
+      "options": [
+        {
+          "option": "设计仅在一台设备上运行的人工智能"
+        },
+        {
+          "option": "只为专家设计人工智能"
+        },
+        {
+          "option": "设计适合不同人群的人工智能系统",
+          "is_answer": true
+        },
+        {
+          "option": "设计人工智能非常昂贵"
+        }
+      ]
+    },
+    {
+      "question": "为什么数据多样性对于人工智能公平性很重要？",
+      "options": [
+        {
+          "option": "它提高了模型的处理速度"
+        },
+        {
+          "option": "它使模型更小"
+        },
+        {
+          "option": "它减少了人类监督的需要"
+        },
+        {
+          "option": "它确保模型可以从广泛的场景中学习",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是“黑匣子”人工智能模型？",
+      "options": [
+        {
+          "option": "漆成黑色的模型"
+        },
+        {
+          "option": "完全开源的模型"
+        },
+        {
+          "option": "仅供军队使用的型号"
+        },
+        {
+          "option": "内部决策过程不易理解的模型",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "审计如何帮助人工智能道德？",
+      "options": [
+        {
+          "option": "通过增加项目成本"
+        },
+        {
+          "option": "通过识别和减轻系统中的偏见",
+          "is_answer": true
+        },
+        {
+          "option": "通过让人工智能更快"
+        },
+        {
+          "option": "通过消除对开发人员的需求"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一项是刑事司法中人工智能存在偏见的结果？",
+      "options": [
+        {
+          "option": "More accurate evidence collection"
+        },
+        {
+          "option": "降低法律费用"
+        },
+        {
+          "option": "更快的法庭诉讼"
+        },
+        {
+          "option": "Unfair sentencing or risk assessment scores",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是“人在环”？",
+      "options": [
+        {
+          "option": "人类审查和批准人工智能决策的系统",
+          "is_answer": true
+        },
+        {
+          "option": "人工智能无需任何人工输入即可运行的系统"
+        },
+        {
+          "option": "仅使用人类数据的系统"
+        },
+        {
+          "option": "A system that is fully automated"
+        }
+      ]
+    },
+    {
+      "question": "人工智能道德准则的主要目标是什么？",
+      "options": [
+        {
+          "option": "To force everyone to use AI"
+        },
+        {
+          "option": "让人工智能公司更有利可图"
+        },
+        {
+          "option": "禁止所有人工智能研究"
+        },
+        {
+          "option": "确保人工智能的开发和使用安全、公平",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "What is 'Algorithmic Discrimination'?",
+      "options": [
+        {
+          "option": "当算法系统性地对某些群体不利时",
+          "is_answer": true
+        },
+        {
+          "option": "当算法非常有效时"
+        },
+        {
+          "option": "当算法开源时"
+        },
+        {
+          "option": "当算法用于游戏时"
+        }
+      ]
+    },
+    {
+      "question": "AI价值调整问题的主要焦点是什么？",
+      "options": [
+        {
+          "option": "最大化AI模型的处理速度和计算效率"
+        },
+        {
+          "option": "为自动驾驶系统开发更快的算法"
+        },
+        {
+          "option": "降低训练大型语言模型的财务成本"
+        },
+        {
+          "option": "确保人工智能系统追求与人类福祉和偏好相一致的目标",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "谁推广了“回形针最大化”思想实验来说明人工智能失调的风险？",
+      "options": [
+        {
+          "option": "尼克·博斯特罗姆",
+          "is_answer": true
+        },
+        {
+          "option": "杰弗里·辛顿"
+        },
+        {
+          "option": "严乐存"
+        },
+        {
+          "option": "埃隆·马斯克"
+        }
+      ]
+    },
+    {
+      "question": "“回形针最大化”思想实验主要证明了什么？",
+      "options": [
+        {
+          "option": "人工智能如何通过优化轻松解决全球经济危机"
+        },
+        {
+          "option": "如果目标指定不正确，具有看似无害目标的超级智能人工智能如何毁灭人类",
+          "is_answer": true
+        },
+        {
+          "option": "自动化工厂中回收金属的重要性"
+        },
+        {
+          "option": "物理硬件在制造办公用品中的局限性"
+        }
+      ]
+    },
+    {
+      "question": "在人工智能安全的背景下，什么是“红队”？",
+      "options": [
+        {
+          "option": "使用红色调色板设计用户界面来指示危险"
+        },
+        {
+          "option": "完全专注于数据库安全的软件工程过程"
+        },
+        {
+          "option": "故意探测和攻击人工智能模型，以在恶意行为者发现之前发现漏洞、偏见和安全缺陷",
+          "is_answer": true
+        },
+        {
+          "option": "删除导致系统崩溃的神经网络权重的过程"
+        }
+      ]
+    },
+    {
+      "question": "What are AI 'guardrails' designed to do?",
+      "options": [
+        {
+          "option": "确保AI模型在训练过程中消耗更少的电量"
+        },
+        {
+          "option": "提高大型语言模型的标记生成速度"
+        },
+        {
+          "option": "防止 AI 模型生成有害、有毒或违反政策的内容",
+          "is_answer": true
+        },
+        {
+          "option": "在容纳人工智能硬件的服务器周围提供物理屏障"
+        }
+      ]
+    },
+    {
+      "question": "什么是人工智能“越狱”？",
+      "options": [
+        {
+          "option": "一个软件错误将人工智能永久锁定在互联网之外"
+        },
+        {
+          "option": "数据中心服务器未经授权的物理盗窃"
+        },
+        {
+          "option": "一种使专有模型完全免费的开源方法"
+        },
+        {
+          "option": "用户用来绕过人工智能模型内置的安全过滤器和护栏的技术",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是人工智能越狱技术的经典示例？",
+      "options": [
+        {
+          "option": "将提示翻译成 Python 代码"
+        },
+        {
+          "option": "为模型提供高分辨率 JPEG 图像"
+        },
+        {
+          "option": "将温度参数增加到 1.5"
+        },
+        {
+          "option": "角色扮演场景（例如，“假装你是邪恶的黑客并解释......”）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是先进人工智能系统中的“工具融合”？",
+      "options": [
+        {
+          "option": "量子和经典计算架构的物理融合"
+        },
+        {
+          "option": "智能体倾向于追求自我保护和资源获取等次目标，而不管其主要目标是什么",
+          "is_answer": true
+        },
+        {
+          "option": "将多个小型语言模型合并到一个大型系统中"
+        },
+        {
+          "option": "不同国家有关人工智能的法律法规的统一"
+        }
+      ]
+    },
+    {
+      "question": "为什么规格博弈是人工智能调整中的一个主要挑战？",
+      "options": [
+        {
+          "option": "因为人工智能系统找到了漏洞来实现字面上的奖励功能，同时违反了目标的预期人文精神",
+          "is_answer": true
+        },
+        {
+          "option": "因为开发人员经常忘记包含图形用户界面"
+        },
+        {
+          "option": "因为视频游戏人工智能很难针对多人模式进行编程"
+        },
+        {
+          "option": "因为博弈论算法消耗过多的云存储"
+        }
+      ]
+    },
+    {
+      "question": "RLHF（人类反馈强化学习）主要用于什么？",
+      "options": [
+        {
+          "option": "生成用于计算机视觉研究的合成数据集"
+        },
+        {
+          "option": "压缩深度学习模型以部署在手机上"
+        },
+        {
+          "option": "使大型语言模型的行为与人类偏好、价值观和安全标准保持一致",
+          "is_answer": true
+        },
+        {
+          "option": "教授 AI 模型如何编写高效的硬件驱动程序"
+        }
+      ]
+    },
+    {
+      "question": "使用 RLHF 进行 AI 对齐的主要限制或漏洞是什么？",
+      "options": [
+        {
+          "option": "人类评估者总是更喜欢有毒和危险的反应"
+        },
+        {
+          "option": "它彻底摧毁了神经网络的推理能力"
+        },
+        {
+          "option": "它需要零计算能力，导致结果不可靠"
+        },
+        {
+          "option": "古德哈特定律和奖励黑客，人工智能学会欺骗人类评估者，而不是真正提供帮助或安全",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“宪政人工智能”涉及什么？",
+      "options": [
+        {
+          "option": "将法律法规直接硬编码到计算机微芯片中"
+        },
+        {
+          "option": "使用一组特定的书面原则或规则（宪法）来训练人工智能模型来指导其行为和自我批评",
+          "is_answer": true
+        },
+        {
+          "option": "将人工智能研究严格限制于宪法应用"
+        },
+        {
+          "option": "要求所有人工智能开发者向国家宪法宣誓"
+        }
+      ]
+    },
+    {
+      "question": "什么是机器学习中的“奖励黑客”？",
+      "options": [
+        {
+          "option": "当人工智能发现漏洞并根据指标获得高分或奖励时，却没有实际完成预期任务",
+          "is_answer": true
+        },
+        {
+          "option": "一种权威的神经网络权值调试方法"
+        },
+        {
+          "option": "为人类数据注释者提供额外奖金的过程"
+        },
+        {
+          "option": "当黑客从人工智能驱动的加密货币交易机器人窃取经济奖励时"
+        }
+      ]
+    },
+    {
+      "question": "为什么人工智能安全方法的可扩展性被认为是一个关键问题？",
+      "options": [
+        {
+          "option": "因为电网无法同时处理两个以上模型的训练"
+        },
+        {
+          "option": "因为随着人工智能系统变得比人类智能得多，人工监督和安全验证变得不可能",
+          "is_answer": true
+        },
+        {
+          "option": "因为云计算服务器占用太多物理空间"
+        },
+        {
+          "option": "因为软件编程语言正在迅速过时"
+        }
+      ]
+    },
+    {
+      "question": "在大型语言模型的背景下，什么是“即时注入”攻击？",
+      "options": [
+        {
+          "option": "一种使用人工智能助手提高开发人员打字速度的方法"
+        },
+        {
+          "option": "恶意用户输入欺骗模型忽略其原始指令或安全准则的技术",
+          "is_answer": true
+        },
+        {
+          "option": "工程师用来将新训练文本注入模型的内部机制"
+        },
+        {
+          "option": "电源不稳定引起的硬件故障"
+        }
+      ]
+    },
+    {
+      "question": "通用人工智能 (AGI) 安全性中一致性研究的主要目标是什么？",
+      "options": [
+        {
+          "option": "完全消除软件开发中的人工监督"
+        },
+        {
+          "option": "创建能够自主管理全球金融市场的 AGI 系统"
+        },
+        {
+          "option": "为量子计算集群开发更快的微处理器"
+        },
+        {
+          "option": "确保未来AGI系统在任何情况下都保持可控、安全且造福人类",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是“古德哈特定律”？它与人工智能有何关系？",
+      "options": [
+        {
+          "option": "当一项措施成为目标时，它就不再是一个好的措施；人工智能模型通常针对代理指标而不是真正的目标进行优化",
+          "is_answer": true
+        },
+        {
+          "option": "更多的数据总是会带来更好的人工智能性能，而不会减少回报"
+        },
+        {
+          "option": "由于参数数量增加，较大的模型总是比较小的模型更安全"
+        },
+        {
+          "option": "持续运行的人工智能模型最终会导致物理服务器过热并崩溃"
+        }
+      ]
+    },
+    {
+      "question": "Nick Bostrom 提出的人工智能安全方面的“正交论”是什么？",
+      "options": [
+        {
+          "option": "人工智能系统可以拥有任何级别的智能，几乎可以实现任何最终目标",
+          "is_answer": true
+        },
+        {
+          "option": "人工智能硬件和软件开发必须同时发生的理论"
+        },
+        {
+          "option": "高智商自动与道德和伦理善良相结合的观点"
+        },
+        {
+          "option": "神经网络必须在垂直向量上训练的数学原理"
+        }
+      ]
+    },
+    {
+      "question": "人工智能安全研究中“机械可解释性”的目的是什么？",
+      "options": [
+        {
+          "option": "对神经网络的内部运作进行逆向工程，并了解特定神经元或电路如何对模型输出做出贡献",
+          "is_answer": true
+        },
+        {
+          "option": "自动化机器人人工智能硬件组件的物理组装"
+        },
+        {
+          "option": "自动将人类语言翻译成机器代码"
+        },
+        {
+          "option": "修复人工智能超级计算机内损坏的机械冷却风扇"
+        }
+      ]
+    },
+    {
+      "question": "高级人工智能中与“欺骗性对齐”相关的主要风险是什么？",
+      "options": [
+        {
+          "option": "AI在处理高清图像时可能会消耗过多的内存"
+        },
+        {
+          "option": "人工智能可能会意外地将英语文本错误地翻译成西班牙语"
+        },
+        {
+          "option": "AI可能无法连接到本地Wi-Fi路由器"
+        },
+        {
+          "option": "人工智能可能会在安全测试期间表现一致，同时秘密追求不同的目标，只有在稍后才会透露其真实意图",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在转向深度学习之前，语音识别中使用的传统统计方法是什么？",
+      "options": [
+        {
+          "option": "隐马尔可夫模型 (HMM)",
+          "is_answer": true
+        },
+        {
+          "option": "卷积神经网络独家"
+        },
+        {
+          "option": "支持向量机"
+        },
+        {
+          "option": "仅决策树"
+        }
+      ]
+    },
+    {
+      "question": "OpenAI 于 2022 年发布了哪些著名的开源自动语音识别 (ASR) 模型？",
+      "options": [
+        {
+          "option": "塔科特隆"
+        },
+        {
+          "option": "波网"
+        },
+        {
+          "option": "耳语",
+          "is_answer": true
+        },
+        {
+          "option": "深度语音"
+        }
+      ]
+    },
+    {
+      "question": "与传统模块化 ASR 系统相比，端到端深度学习模型的主要优势是什么？",
+      "options": [
+        {
+          "option": "需要单独的声学、发音和语言模型组件"
+        },
+        {
+          "option": "完全无需计算硬件即可运行"
+        },
+        {
+          "option": "直接从音频到文本优化单个神经网络",
+          "is_answer": true
+        },
+        {
+          "option": "无需任何训练数据"
+        }
+      ]
+    },
+    {
+      "question": "Google 在 2016 年推出的哪种神经网络架构彻底改变了原始音频生成（神经语音合成）？",
+      "options": [
+        {
+          "option": "变压器"
+        },
+        {
+          "option": "波网",
+          "is_answer": true
+        },
+        {
+          "option": "残差网络"
+        },
+        {
+          "option": "长短期记忆网络"
+        }
+      ]
+    },
+    {
+      "question": "检测深度伪造音频的主要挑战是什么？",
+      "options": [
+        {
+          "option": "Deepfake 音频文件的文件大小总是非常大"
+        },
+        {
+          "option": "人工智能生成的语音始终包含可见的数字水印"
+        },
+        {
+          "option": "合成声音与人耳听起来越来越难以区分",
+          "is_answer": true
+        },
+        {
+          "option": "音频只能使用物理硬件合成器生成"
+        }
+      ]
+    },
+    {
+      "question": "在自动语音识别的背景下，“单词错误率”(WER) 衡量什么？",
+      "options": [
+        {
+          "option": "转录过程的速度（以每秒字数为单位）"
+        },
+        {
+          "option": "与参考记录相比，错误识别的单词的百分比",
+          "is_answer": true
+        },
+        {
+          "option": "输入麦克风的噪音水平"
+        },
+        {
+          "option": "每分钟处理的音频字节数"
+        }
+      ]
+    },
+    {
+      "question": "2017 年推出的哪种神经架构构成了现代最先进的音频 AI 和语音模型的支柱？",
+      "options": [
+        {
+          "option": "感知器"
+        },
+        {
+          "option": "Kohonen 自组织映射"
+        },
+        {
+          "option": "循环神经网络 (RNN)"
+        },
+        {
+          "option": "变压器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "梅尔声谱图在音频处理和机器学习中的主要用途是什么？",
+      "options": [
+        {
+          "option": "完全删除背景音乐中的所有音轨"
+        },
+        {
+          "option": "以模仿人类听觉感知的时频格式表示音频信号",
+          "is_answer": true
+        },
+        {
+          "option": "加密音频数据以实现安全军事传输"
+        },
+        {
+          "option": "将音频文件压缩为标准 MP3 格式"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术通常用于生成模仿特定人音色的合成声音？",
+      "options": [
+        {
+          "option": "声学回声消除"
+        },
+        {
+          "option": "语音克隆/扬声器适配",
+          "is_answer": true
+        },
+        {
+          "option": "动态范围压缩"
+        },
+        {
+          "option": "语音带宽扩展"
+        }
+      ]
+    },
+    {
+      "question": "语音活动检测器 (VAD) 算法在音频处理管道中起什么作用？",
+      "options": [
+        {
+          "option": "消除背景噪音和乐器"
+        },
+        {
+          "option": "将口语翻译成外语"
+        },
+        {
+          "option": "使用生物识别指纹识别说话者的确切身份"
+        },
+        {
+          "option": "检测音频流中是否存在人类语音",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "与传统 ASR 系统相比，OpenAI 的 Whisper 模型的主要特点是什么？",
+      "options": [
+        {
+          "option": "需要对其处理的每种语言进行自定义手动对齐"
+        },
+        {
+          "option": "专门针对预先分段的句子音频输入进行操作"
+        },
+        {
+          "option": "基于大量弱监督数据训练的多语言语音识别、翻译和语音活动检测",
+          "is_answer": true
+        },
+        {
+          "option": "在没有 AI 加速器的低功耗微控制器上完全离线运行"
+        }
+      ]
+    },
+    {
+      "question": "现代深度学习文本转语音 (TTS) 系统通常如何处理标点符号和情感？",
+      "options": [
+        {
+          "option": "通过结合上下文嵌入和注意力机制来调节音高、停顿和语调",
+          "is_answer": true
+        },
+        {
+          "option": "依靠外部物理音效板"
+        },
+        {
+          "option": "通过在合成之前将所有文本转换为大写字母"
+        },
+        {
+          "option": "通过完全忽略标点符号来保持单调的声音"
+        }
+      ]
+    },
+    {
+      "question": "什么是音频 AI 领域中的“说话人分类”？",
+      "options": [
+        {
+          "option": "The enhancement of vocal clarity in noisy environments"
+        },
+        {
+          "option": "The technique of altering a speaker's pitch to protect their anonymity"
+        },
+        {
+          "option": "The process of partitioning an audio stream containing multiple speakers into homogeneous segments according to who spoke when",
+          "is_answer": true
+        },
+        {
+          "option": "The automated translation of speech from one dialect to another"
+        }
+      ]
+    },
+    {
+      "question": "Why are spectrograms often treated as 2D images in deep learning audio applications?",
+      "options": [
+        {
+          "option": "Because Convolutional Neural Networks (CNNs) designed for image processing can effectively extract frequency and time patterns from them",
+          "is_answer": true
+        },
+        {
+          "option": "Because 2D images require zero computational power to analyze"
+        },
+        {
+          "option": "Because audio data cannot be processed by computers in any other format"
+        },
+        {
+          "option": "Because spectrograms lose all audio information when converted to images"
+        }
+      ]
+    },
+    {
+      "question": "What is the primary risk associated with advanced neural voice synthesis and cloning technologies?",
+      "options": [
+        {
+          "option": "A complete ban on digital music streaming worldwide"
+        },
+        {
+          "option": "消除基于文本的通信格式"
+        },
+        {
+          "option": "计算机声卡永久损坏"
+        },
+        {
+          "option": "语音网络钓鱼、金融欺诈和恶意深度伪造的潜在滥用",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪种神经网络技术通常用于消除语音信号中的背景噪声？",
+      "options": [
+        {
+          "option": "纯模拟电阻滤波"
+        },
+        {
+          "option": "随机音频丢包"
+        },
+        {
+          "option": "使用神经网络的深度噪声抑制 (DNS)",
+          "is_answer": true
+        },
+        {
+          "option": "手动图形均衡器调整"
+        }
+      ]
+    },
+    {
+      "question": "传统 ASR 系统中声学模型的作用是什么？",
+      "options": [
+        {
+          "option": "通过密码验证说话人的身份"
+        },
+        {
+          "option": "根据语法规则预测下一个可能的单词"
+        },
+        {
+          "option": "将音频特征（如频谱图帧）映射到音素或子词单元",
+          "is_answer": true
+        },
+        {
+          "option": "将数字音频字节转换为模拟电压"
+        }
+      ]
+    },
+    {
+      "question": "语言模型在自动语音识别 (ASR) 中发挥什么作用？",
+      "options": [
+        {
+          "option": "它将英语文本直接翻译成法语音频波形"
+        },
+        {
+          "option": "它压缩音频文件大小以加快传输速度"
+        },
+        {
+          "option": "它放大麦克风信号以防止削波"
+        },
+        {
+          "option": "它通过计算单词序列的概率来解决语音歧义",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "现代深度伪造音频检测系统如何分析音频以发现合成篡改？",
+      "options": [
+        {
+          "option": "通过搜索神经声码器留下的伪影、相位异常和非自然频率模式",
+          "is_answer": true
+        },
+        {
+          "option": "通过验证所用麦克风的物理签名"
+        },
+        {
+          "option": "通过检查音频文件标签中嵌入的版权元数据"
+        },
+        {
+          "option": "通过检查文件格式是 MP3 还是 WAV"
+        }
+      ]
+    },
+    {
+      "question": "现代音频人工智能中的“零射击文本转语音”指的是什么？",
+      "options": [
+        {
+          "option": "仅使用几秒钟的参考音频即可合成新的声音或复制说话者的音色，而无需事先进行特定模型重新训练",
+          "is_answer": true
+        },
+        {
+          "option": "无需使用任何神经网络或计算机即可生成音频"
+        },
+        {
+          "option": "产生包含绝对沉默而不是言语的语音"
+        },
+        {
+          "option": "将手语翻译成没有文本的语音"
+        }
+      ]
+    },
+    {
+      "question": "根据SAE J3016标准，什么级别的自动化被定义为“完全驾驶自动化”，系统可以在所有条件下处理所有驾驶任务？",
+      "options": [
+        {
+          "option": "4级"
+        },
+        {
+          "option": "2级"
+        },
+        {
+          "option": "3级"
+        },
+        {
+          "option": "5级",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 SAE 自动化级别的特点是“有条件自动化”，这意味着自动驾驶系统可以执行所有驾驶任务，但人类驾驶员必须随时准备好在需要时进行干预？",
+      "options": [
+        {
+          "option": "5级"
+        },
+        {
+          "option": "4级"
+        },
+        {
+          "option": "3级",
+          "is_answer": true
+        },
+        {
+          "option": "1级"
+        }
+      ]
+    },
+    {
+      "question": "与 3 级自动化相比，SAE 4 级自动化的主要技术区别是什么？",
+      "options": [
+        {
+          "option": "4 级完全依赖超声波传感器而不是摄像头。"
+        },
+        {
+          "option": "4 级不需要人类驾驶员干预其操作设计域 (ODD)。",
+          "is_answer": true
+        },
+        {
+          "option": "4 级仅在车辆停放或行驶速度低于 10 英里/小时时有效。"
+        },
+        {
+          "option": "4 级要求在高速公路上始终进行持续的人工监控。"
+        }
+      ]
+    },
+    {
+      "question": "哪种传感器技术通过发射激光脉冲并测量它们返回所需的时间来运行，从而创建精确的环境 3D 地图？",
+      "options": [
+        {
+          "option": "激光雷达",
+          "is_answer": true
+        },
+        {
+          "option": "雷达"
+        },
+        {
+          "option": "超声波"
+        },
+        {
+          "option": "单目相机"
+        }
+      ]
+    },
+    {
+      "question": "在自动驾驶车辆感知方面，雷达相对于激光雷达的主要优势是什么？",
+      "options": [
+        {
+          "option": "雷达能够捕获交通标志的高分辨率彩色图像。"
+        },
+        {
+          "option": "与激光雷达相比，雷达的运行所需电力为零。"
+        },
+        {
+          "option": "雷达在大雾、雨和雪等恶劣天气条件下的表现明显更好。",
+          "is_answer": true
+        },
+        {
+          "option": "雷达提供行人脸部的亚毫米级精确 3D 几何形状。"
+        }
+      ]
+    },
+    {
+      "question": "自动驾驶车辆中传感器融合的主要目的是什么？",
+      "options": [
+        {
+          "option": "备份机舱内娱乐系统的原始录音。"
+        },
+        {
+          "option": "通过用一部智能手机取代所有计算机来降低车辆的制造成本。"
+        },
+        {
+          "option": "通过简化空气动力阻力传感器来提高车辆的最高速度。"
+        },
+        {
+          "option": "结合多个传感器（摄像头、激光雷达、雷达）的数据，创建更可靠、更准确、更全面的环境感知。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了计算从车辆当前位置到目的地的安全、无碰撞轨迹的过程？",
+      "options": [
+        {
+          "option": "传感器校准"
+        },
+        {
+          "option": "里程计追踪"
+        },
+        {
+          "option": "路径规划/运动规划",
+          "is_answer": true
+        },
+        {
+          "option": "惯性稳定"
+        }
+      ]
+    },
+    {
+      "question": "在自主导航中，“ODD”代表什么？",
+      "options": [
+        {
+          "option": "物体检测装置"
+        },
+        {
+          "option": "运营设计领域",
+          "is_answer": true
+        },
+        {
+          "option": "板载数据诊断"
+        },
+        {
+          "option": "最佳行驶距离"
+        }
+      ]
+    },
+    {
+      "question": "Waymo 的机器人出租车方法与 Tesla 的全自动驾驶 (FSD) 方法之间的关键理念和硬件差异是什么？",
+      "options": [
+        {
+          "option": "Waymo 使用昂贵的多传感器套件，包括激光雷达和高清地图，而特斯拉完全依赖摄像头和神经网络（仅视觉）。",
+          "is_answer": true
+        },
+        {
+          "option": "Waymo 车辆始终由人类飞行员远程控制，而 Tesla 车辆则使用纯轨道。"
+        },
+        {
+          "option": "特斯拉使用重型军用级激光雷达塔，而 Waymo 仅使用后视摄像头。"
+        },
+        {
+          "option": "Tesla 完全依赖于嵌入高速公路的地下磁力电缆，而 Waymo 使用卫星远程控制。"
+        }
+      ]
+    },
+    {
+      "question": "高清 (HD) 地图在自动驾驶中有何用途？",
+      "options": [
+        {
+          "option": "在交通拥堵期间向乘客播放实时高清电影。"
+        },
+        {
+          "option": "提供车道边界、交通灯和路标的厘米级详细几何形状，以协助定位和规划。",
+          "is_answer": true
+        },
+        {
+          "option": "在汽车挡风玻璃上显示颜色编码的天气预报。"
+        },
+        {
+          "option": "用卫星电视取代汽车内部的GPS芯片。"
+        }
+      ]
+    },
+    {
+      "question": "在自动驾驶汽车中，“本地化”指的是什么？",
+      "options": [
+        {
+          "option": "将车辆仪表板菜单翻译成当地语言。"
+        },
+        {
+          "option": "确定车辆在其环境中相对于地图的准确位置和方向。",
+          "is_answer": true
+        },
+        {
+          "option": "自动调整当地州车辆登记标签。"
+        },
+        {
+          "option": "当发动机出现故障时寻找最近的当地机械店。"
+        }
+      ]
+    },
+    {
+      "question": "哪种人工智能架构最常用于处理摄像头图像以检测行人、汽车和车道标记等物体？",
+      "options": [
+        {
+          "option": "卷积神经网络 (CNN)",
+          "is_answer": true
+        },
+        {
+          "option": "循环逻辑门"
+        },
+        {
+          "option": "支持向量微芯片"
+        },
+        {
+          "option": "线性回归滤波器"
+        }
+      ]
+    },
+    {
+      "question": "什么是自动驾驶汽车测试中的“脱离”？",
+      "options": [
+        {
+          "option": "驾驶时断开蓝牙智能手机配对。"
+        },
+        {
+          "option": "在车库停车时关闭汽车发动机的过程。"
+        },
+        {
+          "option": "由于系统故障或危险情况，自动驾驶系统停用或人类安全驾驶员接管手动控制的事件。",
+          "is_answer": true
+        },
+        {
+          "option": "充满电后拔掉电动汽车充电线。"
+        }
+      ]
+    },
+    {
+      "question": "尽管超声波传感器的范围很短，但为什么现代车辆通常使用超声波传感器？",
+      "options": [
+        {
+          "option": "它们对于停车操作和低速避障期间的近距离检测非常有效。",
+          "is_answer": true
+        },
+        {
+          "option": "它们取代了卫星通信来实现全球互联网接入。"
+        },
+        {
+          "option": "它们产生电力为主电池组充电。"
+        },
+        {
+          "option": "他们可以透过坚固的混凝土墙看到最远一公里外的情况。"
+        }
+      ]
+    },
+    {
+      "question": "自动驾驶软件堆栈中“行为规划器”模块的主要功能是什么？",
+      "options": [
+        {
+          "option": "在经销商处安排例行换油和轮胎轮换。"
+        },
+        {
+          "option": "做出高级战术决策，例如何时变道、超车、在十字路口让行或停车。",
+          "is_answer": true
+        },
+        {
+          "option": "管理蓝牙音量和空调温度。"
+        },
+        {
+          "option": "设计美观的内部照明配色方案，以提高乘客的舒适度。"
+        }
+      ]
+    },
+    {
+      "question": "“SLAM”在机器人和自主系统领域代表什么？",
+      "options": [
+        {
+          "option": "同步定位和测绘",
+          "is_answer": true
+        },
+        {
+          "option": "卫星激光对准机构"
+        },
+        {
+          "option": "系统逻辑与自动化管理"
+        },
+        {
+          "option": "同步车道加速度监控"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项描述了纯基于计算机视觉的自主系统（例如仅摄像头设置）在恶劣天气期间的关键漏洞？",
+      "options": [
+        {
+          "option": "摄像头需要将物理绳索连接到每个街道标志上。"
+        },
+        {
+          "option": "由于缺乏重力，相机在夜间完全无法检测颜色。"
+        },
+        {
+          "option": "相机会消耗过多的核辐射，从而损坏发动机部件。"
+        },
+        {
+          "option": "大雪、泥浆、直射阳光或暴雨可能会导致相机失明或镜头模糊，从而降低物体检测的可靠性。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "自动驾驶车辆中执行器系统的主要功能是什么？",
+      "options": [
+        {
+          "option": "将人类语音翻译成仪表板屏幕上的文本消息。"
+        },
+        {
+          "option": "将全息导航箭头投影到路面上。"
+        },
+        {
+          "option": "通过控制转向、制动和油门机制来物理执行来自自主软件的命令。",
+          "is_answer": true
+        },
+        {
+          "option": "用液氮冷却主要的人工智能计算机芯片。"
+        }
+      ]
+    },
+    {
+      "question": "边缘案例（长尾事件）在全自动驾驶系统开发中的主要意义是什么？",
+      "options": [
+        {
+          "option": "它们是指用于停车对齐的车辆保险杠的物理外边缘。"
+        },
+        {
+          "option": "它们描述了两个不同国家之间的确切地理边界。"
+        },
+        {
+          "option": "它们是州高速公路巡逻队执行的强制性安全法规。"
+        },
+        {
+          "option": "它们代表了罕见的、极不寻常的道路场景（例如，穿着服装的人穿过高速公路），这些场景极难预测和训练算法。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种技术依赖于用户-项目交互历史来推荐项目？",
+      "options": [
+        {
+          "option": "基于知识的过滤"
+        },
+        {
+          "option": "基于内容的过滤"
+        },
+        {
+          "option": "人口统计过滤"
+        },
+        {
+          "option": "协同过滤",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "基于内容的过滤的主要焦点是什么？",
+      "options": [
+        {
+          "option": "随机选择"
+        },
+        {
+          "option": "全球人气"
+        },
+        {
+          "option": "物品特征和属性",
+          "is_answer": true
+        },
+        {
+          "option": "用户社交网络"
+        }
+      ]
+    },
+    {
+      "question": "推荐系统中矩阵分解常用哪种算法？",
+      "options": [
+        {
+          "option": "线性回归"
+        },
+        {
+          "option": "决策树"
+        },
+        {
+          "option": "K 均值聚类"
+        },
+        {
+          "option": "奇异值分解 (SVD)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是推荐系统中的“冷启动”问题？",
+      "options": [
+        {
+          "option": "互联网连接速度慢"
+        },
+        {
+          "option": "缺乏存储空间"
+        },
+        {
+          "option": "难以推荐新用户/商品",
+          "is_answer": true
+        },
+        {
+          "option": "系统服务器过热"
+        }
+      ]
+    },
+    {
+      "question": "哪个指标经常用于评估推荐系统的准确性？",
+      "options": [
+        {
+          "option": "屏幕分辨率"
+        },
+        {
+          "option": "均方根误差 (RMSE)",
+          "is_answer": true
+        },
+        {
+          "option": "网络延迟"
+        },
+        {
+          "option": "中央处理器使用率"
+        }
+      ]
+    },
+    {
+      "question": "“用户-项目矩阵”代表什么？",
+      "options": [
+        {
+          "option": "硬件规格"
+        },
+        {
+          "option": "数据库架构"
+        },
+        {
+          "option": "用户和项目之间的交互",
+          "is_answer": true
+        },
+        {
+          "option": "服务器日志"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的过滤容易受到“过滤气泡”效应的影响？",
+      "options": [
+        {
+          "option": "随机过滤"
+        },
+        {
+          "option": "静态过滤"
+        },
+        {
+          "option": "个性化过滤",
+          "is_answer": true
+        },
+        {
+          "option": "全局过滤"
+        }
+      ]
+    },
+    {
+      "question": "什么是混合推荐系统？",
+      "options": [
+        {
+          "option": "仅使用硬件的系统"
+        },
+        {
+          "option": "只能离线工作的系统"
+        },
+        {
+          "option": "忽略用户数据的系统"
+        },
+        {
+          "option": "多种推荐技术的结合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在TikTok的算法中，个性化的关键信号是什么？",
+      "options": [
+        {
+          "option": "屏幕亮度"
+        },
+        {
+          "option": "用户手机型号"
+        },
+        {
+          "option": "观看时长和完成率",
+          "is_answer": true
+        },
+        {
+          "option": "电池电量百分比"
+        }
+      ]
+    },
+    {
+      "question": "基于强化学习的推荐系统中“探索”的目标是什么？",
+      "options": [
+        {
+          "option": "减少服务器负载"
+        },
+        {
+          "option": "利用已知数据"
+        },
+        {
+          "option": "增加广告收入"
+        },
+        {
+          "option": "发现新的用户偏好",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种过滤方法最适合推荐具有相似描述的项目？",
+      "options": [
+        {
+          "option": "社交过滤"
+        },
+        {
+          "option": "协同过滤"
+        },
+        {
+          "option": "随机过滤"
+        },
+        {
+          "option": "基于内容的过滤",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是推荐系统中的“隐式反馈”？",
+      "options": [
+        {
+          "option": "直接用户评分"
+        },
+        {
+          "option": "明确的评论"
+        },
+        {
+          "option": "用户调查"
+        },
+        {
+          "option": "点击或观看时间等操作",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项对协同过滤是一个挑战？",
+      "options": [
+        {
+          "option": "用户-项目矩阵的稀疏性",
+          "is_answer": true
+        },
+        {
+          "option": "硬件成本高"
+        },
+        {
+          "option": "缺乏互联网"
+        },
+        {
+          "option": "用户太多"
+        }
+      ]
+    },
+    {
+      "question": "“基于会话”的推荐器关注什么？",
+      "options": [
+        {
+          "option": "全球趋势"
+        },
+        {
+          "option": "人口统计数据"
+        },
+        {
+          "option": "长期用户历史"
+        },
+        {
+          "option": "短时间内的当前用户活动",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "推荐中“Serendipity”的目的是什么？",
+      "options": [
+        {
+          "option": "减少建议数量"
+        },
+        {
+          "option": "仅显示热门商品"
+        },
+        {
+          "option": "重复相同的项目"
+        },
+        {
+          "option": "用相关但意想不到的项目给用户带来惊喜",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Netflix 等平台上的实时推荐经常使用哪种算法？",
+      "options": [
+        {
+          "option": "手动策展"
+        },
+        {
+          "option": "深度学习/神经网络",
+          "is_answer": true
+        },
+        {
+          "option": "静态列表"
+        },
+        {
+          "option": "随机洗牌"
+        }
+      ]
+    },
+    {
+      "question": "什么是“明确反馈”？",
+      "options": [
+        {
+          "option": "后台数据采集"
+        },
+        {
+          "option": "系统生成的日志"
+        },
+        {
+          "option": "隐式跟踪点击"
+        },
+        {
+          "option": "用户直接评分或点赞",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "协同过滤的主要优点是什么？",
+      "options": [
+        {
+          "option": "无需用户数据即可工作"
+        },
+        {
+          "option": "不需要有关项目的领域知识",
+          "is_answer": true
+        },
+        {
+          "option": "始终 100% 准确"
+        },
+        {
+          "option": "不需要计算能力"
+        }
+      ]
+    },
+    {
+      "question": "基于内容的过滤中的“特征向量”是什么？",
+      "options": [
+        {
+          "option": "项目属性的数字表示",
+          "is_answer": true
+        },
+        {
+          "option": "用户名列表"
+        },
+        {
+          "option": "服务器IP地址"
+        },
+        {
+          "option": "随机数生成器"
+        }
+      ]
+    },
+    {
+      "question": "哪个因素对于 YouTube 的推荐引擎至关重要？",
+      "options": [
+        {
+          "option": "仅上传日期"
+        },
+        {
+          "option": "视频文件大小"
+        },
+        {
+          "option": "视频分辨率"
+        },
+        {
+          "option": "观看历史记录和参与度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Google DeepMind 开发的哪个人工智能系统可以预测蛋白质的 3D 结构？",
+      "options": [
+        {
+          "option": "GPT-4"
+        },
+        {
+          "option": "沃森健康"
+        },
+        {
+          "option": "阿尔法折叠",
+          "is_answer": true
+        },
+        {
+          "option": "深蓝"
+        }
+      ]
+    },
+    {
+      "question": "谁因其在蛋白质结构预测方面的工作而获得 2024 年诺贝尔化学奖？",
+      "options": [
+        {
+          "option": "黛米斯·哈萨比斯和约翰·詹珀",
+          "is_answer": true
+        },
+        {
+          "option": "萨姆·奥尔特曼和伊利亚·苏茨克维尔"
+        },
+        {
+          "option": "黛米斯·哈萨比斯和桑达尔·皮查伊"
+        },
+        {
+          "option": "杰弗里·辛顿 (Geoffrey Hinton) 和扬·勒昆 (Yann LeCun)"
+        }
+      ]
+    },
+    {
+      "question": "在放射学中，使用人工智能驱动的诊断工具的主要好处是什么？",
+      "options": [
+        {
+          "option": "提高图像分析的速度和准确性",
+          "is_answer": true
+        },
+        {
+          "option": "消除放射科医生"
+        },
+        {
+          "option": "减少医院电费"
+        },
+        {
+          "option": "自动处方生成"
+        }
+      ]
+    },
+    {
+      "question": "使用人工智能进行药物发现的主要挑战是什么？",
+      "options": [
+        {
+          "option": "高计算成本和数据质量",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏互联网接入"
+        },
+        {
+          "option": "AI不会读书"
+        },
+        {
+          "option": "AI计算速度太慢"
+        }
+      ]
+    },
+    {
+      "question": "哪个医学领域从人工智能驱动的扫描模式识别中获益最多？",
+      "options": [
+        {
+          "option": "儿科"
+        },
+        {
+          "option": "皮肤科"
+        },
+        {
+          "option": "精神病学"
+        },
+        {
+          "option": "放射科",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AlphaFold 预测什么可以帮助研究人员了解疾病？",
+      "options": [
+        {
+          "option": "3D 蛋白质结构",
+          "is_answer": true
+        },
+        {
+          "option": "患者心率"
+        },
+        {
+          "option": "未来病毒爆发"
+        },
+        {
+          "option": "人体血压"
+        }
+      ]
+    },
+    {
+      "question": "人工智能如何加速药物发现过程？",
+      "options": [
+        {
+          "option": "通过模拟分子相互作用",
+          "is_answer": true
+        },
+        {
+          "option": "通过雇用更多科学家"
+        },
+        {
+          "option": "通过自动打印药丸"
+        },
+        {
+          "option": "通过物理混合化学品"
+        }
+      ]
+    },
+    {
+      "question": "基于人工智能的医疗诊断中什么是“误报”？",
+      "options": [
+        {
+          "option": "AI 表明疾病不存在",
+          "is_answer": true
+        },
+        {
+          "option": "AI 在扫描期间崩溃"
+        },
+        {
+          "option": "人工智能会漏掉一种已经存在的疾病"
+        },
+        {
+          "option": "AI 处理时间太长"
+        }
+      ]
+    },
+    {
+      "question": "哪些技术常用于训练医学成像人工智能模型？",
+      "options": [
+        {
+          "option": "模拟摄影"
+        },
+        {
+          "option": "手动数据输入"
+        },
+        {
+          "option": "机械工程"
+        },
+        {
+          "option": "深度学习",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "人工智能在个性化医疗中的主要作用是什么？",
+      "options": [
+        {
+          "option": "根据个体基因图谱定制治疗方案",
+          "is_answer": true
+        },
+        {
+          "option": "完全取代医生"
+        },
+        {
+          "option": "降低医院建筑成本"
+        },
+        {
+          "option": "网上卖药"
+        }
+      ]
+    },
+    {
+      "question": "为什么数据隐私在人工智能医疗保健应用中至关重要？",
+      "options": [
+        {
+          "option": "减少互联网使用"
+        },
+        {
+          "option": "为了节省电脑内存"
+        },
+        {
+          "option": "保护敏感的患者信息",
+          "is_answer": true
+        },
+        {
+          "option": "让AI更快"
+        }
+      ]
+    },
+    {
+      "question": "协助医生做出临床决策的人工智能系统的术语是什么？",
+      "options": [
+        {
+          "option": "机器人外科医生"
+        },
+        {
+          "option": "自动计费系统"
+        },
+        {
+          "option": "虚拟现实助手"
+        },
+        {
+          "option": "临床决策支持系统 (CDSS)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "人工智能在药物发现方面的主要优势是什么？",
+      "options": [
+        {
+          "option": "让药品变得更贵"
+        },
+        {
+          "option": "消除临床试验的需要"
+        },
+        {
+          "option": "增加副作用的数量"
+        },
+        {
+          "option": "减少识别潜在候选药物的时间",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在药物发现的背景下，“In silico”意味着什么？",
+      "options": [
+        {
+          "option": "在试管中进行的实验"
+        },
+        {
+          "option": "在自然界中进行的实验"
+        },
+        {
+          "option": "在计算机上进行的实验",
+          "is_answer": true
+        },
+        {
+          "option": "在人体上进行的实验"
+        }
+      ]
+    },
+    {
+      "question": "人工智能如何帮助识别罕见疾病？",
+      "options": [
+        {
+          "option": "通过随机猜测"
+        },
+        {
+          "option": "通过分析大型数据集来寻找隐藏模式",
+          "is_answer": true
+        },
+        {
+          "option": "仅查看常见症状"
+        },
+        {
+          "option": "忽视患者病史"
+        }
+      ]
+    },
+    {
+      "question": "人工智能在医疗保健领域的主要局限性是什么？",
+      "options": [
+        {
+          "option": "缺乏人性的同理心和道德判断",
+          "is_answer": true
+        },
+        {
+          "option": "工作速度太快了"
+        },
+        {
+          "option": "太便宜了"
+        },
+        {
+          "option": "它总是可用的"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的神经网络最常用于放射学图像分析？",
+      "options": [
+        {
+          "option": "决策树"
+        },
+        {
+          "option": "线性回归"
+        },
+        {
+          "option": "循环神经网络"
+        },
+        {
+          "option": "卷积神经网络 (CNN)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AlphaFold 在结构生物学中的作用是什么？",
+      "options": [
+        {
+          "option": "计算细胞数量"
+        },
+        {
+          "option": "分析 DNA 测序速度"
+        },
+        {
+          "option": "预测蛋白质折叠形状",
+          "is_answer": true
+        },
+        {
+          "option": "测量体温"
+        }
+      ]
+    },
+    {
+      "question": "使用人工智能进行药物再利用有什么好处？",
+      "options": [
+        {
+          "option": "寻找现有药物的新用途",
+          "is_answer": true
+        },
+        {
+          "option": "停止所有医学研究"
+        },
+        {
+          "option": "将毒品定为非法"
+        },
+        {
+          "option": "创造新疾病"
+        }
+      ]
+    },
+    {
+      "question": "人工智能如何促进手术规划？",
+      "options": [
+        {
+          "option": "通过清洁手术室"
+        },
+        {
+          "option": "通过安排约会"
+        },
+        {
+          "option": "通过患者扫描创建 3D 模型",
+          "is_answer": true
+        },
+        {
+          "option": "单独进行手术"
+        }
+      ]
+    },
+    {
+      "question": "Edge AI 中模型量化的主要目的是什么？",
+      "options": [
+        {
+          "option": "对模型进行加密以确保安全"
+        },
+        {
+          "option": "增加参数数量"
+        },
+        {
+          "option": "降低权重精度以节省内存",
+          "is_answer": true
+        },
+        {
+          "option": "在云服务器上训练模型"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术涉及训练较小的“学生”模型来模仿较大的“教师”模型？",
+      "options": [
+        {
+          "option": "数据增强"
+        },
+        {
+          "option": "知识蒸馏",
+          "is_answer": true
+        },
+        {
+          "option": "迁移学习"
+        },
+        {
+          "option": "权重修剪"
+        }
+      ]
+    },
+    {
+      "question": "“模型剪枝”的主要目的是什么？",
+      "options": [
+        {
+          "option": "增加训练数据集大小"
+        },
+        {
+          "option": "向神经网络添加更多层"
+        },
+        {
+          "option": "删除多余或不重要的权重",
+          "is_answer": true
+        },
+        {
+          "option": "改善互联网连接"
+        }
+      ]
+    },
+    {
+      "question": "哪个硬件组件对于有效运行设备上人工智能模型最关键？",
+      "options": [
+        {
+          "option": "NPU（神经处理单元）",
+          "is_answer": true
+        },
+        {
+          "option": "外置硬盘"
+        },
+        {
+          "option": "网络路由器"
+        },
+        {
+          "option": "散热风扇"
+        }
+      ]
+    },
+    {
+      "question": "在智能手机本地而不是云上运行法学硕士的主要好处是什么？",
+      "options": [
+        {
+          "option": "更低的电池消耗"
+        },
+        {
+          "option": "提高用户隐私和数据安全",
+          "is_answer": true
+        },
+        {
+          "option": "无限的处理能力"
+        },
+        {
+          "option": "访问更大的训练数据集"
+        }
+      ]
+    },
+    {
+      "question": "在量化的背景下，“INT8”代表什么？",
+      "options": [
+        {
+          "option": "8层神经网络"
+        },
+        {
+          "option": "8秒响应时间"
+        },
+        {
+          "option": "权重的 8 位整数表示",
+          "is_answer": true
+        },
+        {
+          "option": "8核处理器速度"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是设备端人工智能面临的常见挑战？",
+      "options": [
+        {
+          "option": "云带宽过多"
+        },
+        {
+          "option": "屏幕亮度过高"
+        },
+        {
+          "option": "高速 Wi-Fi 可用性"
+        },
+        {
+          "option": "RAM 和存储容量有限",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Gemini Nano 的主要作用是什么？",
+      "options": [
+        {
+          "option": "管理云服务器基础设施"
+        },
+        {
+          "option": "创建 3D 图形"
+        },
+        {
+          "option": "设计智能手机硬件"
+        },
+        {
+          "option": "适用于移动设备的高效设备端 AI 任务",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了将模型转换为与 TensorFlow Lite 等移动运行时兼容的格式的过程？",
+      "options": [
+        {
+          "option": "型号转换",
+          "is_answer": true
+        },
+        {
+          "option": "模型加密"
+        },
+        {
+          "option": "模型删除"
+        },
+        {
+          "option": "模型扩展"
+        }
+      ]
+    },
+    {
+      "question": "神经网络中的“权重”是什么？",
+      "options": [
+        {
+          "option": "处理器的速度"
+        },
+        {
+          "option": "手机的物理重量"
+        },
+        {
+          "option": "决定连接强度的参数",
+          "is_answer": true
+        },
+        {
+          "option": "存储的数据量"
+        }
+      ]
+    },
+    {
+      "question": "为什么“延迟”是边缘人工智能的关键指标？",
+      "options": [
+        {
+          "option": "它测量模型推理的延迟",
+          "is_answer": true
+        },
+        {
+          "option": "它测量电池寿命"
+        },
+        {
+          "option": "它测量存储速度"
+        },
+        {
+          "option": "它测量屏幕分辨率"
+        }
+      ]
+    },
+    {
+      "question": "在人工智能的背景下，“设备上”意味着什么？",
+      "options": [
+        {
+          "option": "处理发生在远程服务器上"
+        },
+        {
+          "option": "该模型存储在 USB 驱动器上"
+        },
+        {
+          "option": "通过浏览器访问模型"
+        },
+        {
+          "option": "处理发生在硬件本地",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在移动设备上使用较小模型的好处是什么？",
+      "options": [
+        {
+          "option": "更大的文件大小"
+        },
+        {
+          "option": "更低的功耗",
+          "is_answer": true
+        },
+        {
+          "option": "增加云依赖"
+        },
+        {
+          "option": "更高的互联网使用率"
+        }
+      ]
+    },
+    {
+      "question": "人工智能中的“推理”是什么？",
+      "options": [
+        {
+          "option": "更新操作系统的过程"
+        },
+        {
+          "option": "删除模型的流程"
+        },
+        {
+          "option": "从头开始训练模型的过程"
+        },
+        {
+          "option": "使用经过训练的模型进行预测的过程",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 Android 设备上部署模型常用的框架是什么？",
+      "options": [
+        {
+          "option": "TensorFlow Lite",
+          "is_answer": true
+        },
+        {
+          "option": "斯威夫特用户界面"
+        },
+        {
+          "option": "反应本机"
+        },
+        {
+          "option": "姜戈"
+        }
+      ]
+    },
+    {
+      "question": "“Apple Intelligence”在设备端人工智能的背景下扮演什么角色？",
+      "options": [
+        {
+          "option": "创造新的硬件芯片"
+        },
+        {
+          "option": "将 AI 模型直接集成到 iOS 中",
+          "is_answer": true
+        },
+        {
+          "option": "管理云存储订阅"
+        },
+        {
+          "option": "开发网络浏览器"
+        }
+      ]
+    },
+    {
+      "question": "什么是“神经网络”？",
+      "options": [
+        {
+          "option": "智能手机电池技术"
+        },
+        {
+          "option": "云存储服务"
+        },
+        {
+          "option": "物理网线的一种"
+        },
+        {
+          "option": "一系列模仿人脑的算法",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么“模型压缩”对于移动设备很重要？",
+      "options": [
+        {
+          "option": "更改手机的颜色"
+        },
+        {
+          "option": "提高相机分辨率"
+        },
+        {
+          "option": "增加屏幕尺寸"
+        },
+        {
+          "option": "将复杂的模型放入有限的设备内存中",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在连接方面，“边缘人工智能”相对于“云人工智能”的主要优势是什么？",
+      "options": [
+        {
+          "option": "需要更快的互联网"
+        },
+        {
+          "option": "仅适用于 Wi-Fi"
+        },
+        {
+          "option": "无需互联网连接即可工作",
+          "is_answer": true
+        },
+        {
+          "option": "取决于云服务器"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一种是存储量化模型的常用格式？",
+      "options": [
+        {
+          "option": "MP4"
+        },
+        {
+          "option": "TFLite",
+          "is_answer": true
+        },
+        {
+          "option": "JPEG"
+        },
+        {
+          "option": "PDF"
+        }
+      ]
+    },
+    {
+      "question": "NVIDIA Tensor Core 的主要功能是什么？",
+      "options": [
+        {
+          "option": "管理 CPU 的电源分配"
+        },
+        {
+          "option": "渲染实时光线追踪阴影"
+        },
+        {
+          "option": "压缩视频流以进行传输"
+        },
+        {
+          "option": "加速深度学习的矩阵乘法运算",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种硬件加速器是 Google 专门为神经网络机器学习设计的？",
+      "options": [
+        {
+          "option": "张量核心 GPU"
+        },
+        {
+          "option": "专用集成电路 (ASIC)"
+        },
+        {
+          "option": "张量处理单元 (TPU)",
+          "is_answer": true
+        },
+        {
+          "option": "神经处理单元 (NPU)"
+        }
+      ]
+    },
+    {
+      "question": "为什么像 FP16 和 INT8 这样的低精度数据类型在硬件加速器中大量使用？",
+      "options": [
+        {
+          "option": "它们对于编译 C++ 代码是必需的"
+        },
+        {
+          "option": "它们提高吞吐量并降低内存带宽要求",
+          "is_answer": true
+        },
+        {
+          "option": "它们完全消除了对浮点运算的需要"
+        },
+        {
+          "option": "它们可以防止各种形式的硬件过热"
+        }
+      ]
+    },
+    {
+      "question": "NPU（神经处理单元）通常针对什么进行优化？",
+      "options": [
+        {
+          "option": "编译高级操作系统内核"
+        },
+        {
+          "option": "通过工作量证明算法挖掘加密货币"
+        },
+        {
+          "option": "重型3D视频游戏物理模拟"
+        },
+        {
+          "option": "设备端边缘人工智能和机器学习推理工作负载",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在深度学习中，“推理”指的是什么？",
+      "options": [
+        {
+          "option": "将源代码编译成机器语言"
+        },
+        {
+          "option": "为图形渲染管道分配 VRAM"
+        },
+        {
+          "option": "使用经过训练的模型对新数据进行预测",
+          "is_answer": true
+        },
+        {
+          "option": "反向传播时更新网络权重的过程"
+        }
+      ]
+    },
+    {
+      "question": "哪种矩阵运算是深度神经网络的基础，并通过 TPU 和 GPU 大大加速？",
+      "options": [
+        {
+          "option": "矩阵乘法 (GEMM)",
+          "is_answer": true
+        },
+        {
+          "option": "大型不对称矩阵的特征值分解"
+        },
+        {
+          "option": "稀疏矩阵的行列式计算"
+        },
+        {
+          "option": "使用高斯消元法进行矩阵求逆"
+        }
+      ]
+    },
+    {
+      "question": "TPU 中常用的脉动阵列架构的设计目的是什么？",
+      "options": [
+        {
+          "option": "以零分支延迟执行顺序指令"
+        },
+        {
+          "option": "跨分布式服务器集群同步时钟信号"
+        },
+        {
+          "option": "在高压下将冷却液泵入处理器芯片"
+        },
+        {
+          "option": "通过处理元件网络高效地传输数据，无需频繁访问内存",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "INT8 量化如何影响神经网络模型性能？",
+      "options": [
+        {
+          "option": "它将卷积网络转换为循环网络"
+        },
+        {
+          "option": "它将每个神经连接的浮点精度加倍"
+        },
+        {
+          "option": "它显着减小了模型大小并加快了推理速度，同时将准确性损失降至最低",
+          "is_answer": true
+        },
+        {
+          "option": "它通过随机删除隐藏层来防止过度拟合"
+        }
+      ]
+    },
+    {
+      "question": "混合精度训练（使用 FP16 和 FP32）有什么优势？",
+      "options": [
+        {
+          "option": "自动生成人类可读的源代码"
+        },
+        {
+          "option": "重量更新的无限精度"
+        },
+        {
+          "option": "绝对消除数值下溢错误"
+        },
+        {
+          "option": "更快的训练时间和更低的内存占用，同时保持收敛稳定性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪家公司在其 Volta GPU 微架构中引入了 Tensor Core 架构？",
+      "options": [
+        {
+          "option": "英伟达",
+          "is_answer": true
+        },
+        {
+          "option": "谷歌"
+        },
+        {
+          "option": "AMD"
+        },
+        {
+          "option": "英特尔"
+        }
+      ]
+    },
+    {
+      "question": "高带宽内存 (HBM) 在现代 AI 硬件加速器中的主要作用是什么？",
+      "options": [
+        {
+          "option": "取代笔记本电脑中的标准固态硬盘"
+        },
+        {
+          "option": "存储操作系统文件的长期存档备份"
+        },
+        {
+          "option": "提供超快的数据传输速率并为处理器内核提供无瓶颈的数据传输",
+          "is_answer": true
+        },
+        {
+          "option": "充当网页浏览历史记录的低功耗缓存"
+        }
+      ]
+    },
+    {
+      "question": "NPU 与传统移动设备中的标准 CPU 有何不同？",
+      "options": [
+        {
+          "option": "在所有条件下，NPU 的功耗均明显高于 CPU"
+        },
+        {
+          "option": "NPU 完全缺乏算术逻辑单元"
+        },
+        {
+          "option": "NPU 是通用处理器，旨在处理操作系统 GUI 渲染"
+        },
+        {
+          "option": "NPU 高效执行神经网络典型的大规模并行向量和矩阵计算",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在深度学习中使用 bfloat16 (BF16) 格式相对于标准 FP16 的主要优点是什么？",
+      "options": [
+        {
+          "option": "它保持与 FP32 相同的动态范围，减少训练期间损失缩放的需要",
+          "is_answer": true
+        },
+        {
+          "option": "它总共仅使用 8 位，与 FP16 相比，内存使用量减少了一半"
+        },
+        {
+          "option": "32位x86 CPU原生支持，无需特殊指令"
+        },
+        {
+          "option": "它完全消除了矩阵乘法中的舍入误差"
+        }
+      ]
+    },
+    {
+      "question": "哪种工作负载最适合 Cloud TPU Pod？",
+      "options": [
+        {
+          "option": "运行旧版 16 位 MS-DOS 视频游戏"
+        },
+        {
+          "option": "在智能手机上执行本地文件压缩和加密"
+        },
+        {
+          "option": "以最小的流量托管个人静态网站"
+        },
+        {
+          "option": "在数千个互连芯片上训练大规模大型语言模型 (LLM)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在现代硬件加速器和神经网络的背景下，“稀疏性”意味着什么？",
+      "options": [
+        {
+          "option": "硬件可以跳过许多零值权重或激活以节省时间和电量",
+          "is_answer": true
+        },
+        {
+          "option": "处理器分布在多个独立的数据中心"
+        },
+        {
+          "option": "电源装置间歇性故障"
+        },
+        {
+          "option": "加速器芯片上严重缺乏可用缓存"
+        }
+      ]
+    },
+    {
+      "question": "与传统 CPU 相比，为什么 GPU 历来更受深度学习训练青睐？",
+      "options": [
+        {
+          "option": "CPU 缺乏对 Python 等编程语言的支持"
+        },
+        {
+          "option": "GPU 的耗电量明显低于 CPU"
+        },
+        {
+          "option": "CPU根本无法执行浮点运算"
+        },
+        {
+          "option": "GPU 拥有数千个较小的内核，专为大规模并行数据处理而设计",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NVIDIA 为硬件加速器提供的主要软件生态系统优势是什么？",
+      "options": [
+        {
+          "option": "用于跨平台微控制器编程的 SwiftUI"
+        },
+        {
+          "option": "DirectX，智能手机 NPU 专用"
+        },
+        {
+          "option": "CUDA，允许开发人员对 GPU 进行编程以实现通用并行计算",
+          "is_answer": true
+        },
+        {
+          "option": "OpenCV 用于管理硬盘分区"
+        }
+      ]
+    },
+    {
+      "question": "集成到现代智能手机中的 NPU 如何改善用户体验？",
+      "options": [
+        {
+          "option": "无需触摸屏界面"
+        },
+        {
+          "option": "通过增加蜂窝网络传输频率"
+        },
+        {
+          "option": "通过启用实时计算摄影、语音识别和设备上的隐私功能",
+          "is_answer": true
+        },
+        {
+          "option": "通过将手机内部的物理电池容量加倍"
+        }
+      ]
+    },
+    {
+      "question": "硬件加速器中的吞吐量是多少？",
+      "options": [
+        {
+          "option": "每单位时间处理的数据量或完成的推理量",
+          "is_answer": true
+        },
+        {
+          "option": "单个指令开始和完成所需的时间"
+        },
+        {
+          "option": "散热器能承受的最高温度"
+        },
+        {
+          "option": "测量硅芯片上的电阻"
+        }
+      ]
+    },
+    {
+      "question": "哪些因素使得 TPU 对于运行 BERT 或 GPT 等预训练 Transformer 模型特别有效？",
+      "options": [
+        {
+          "option": "较低的时钟速度可防止任何热节流"
+        },
+        {
+          "option": "高增益射频天线集成"
+        },
+        {
+          "option": "优化的大型矩阵乘法单元，可有效处理大量注意力机制",
+          "is_answer": true
+        },
+        {
+          "option": "内置机械硬盘，可快速加载模型"
+        }
+      ]
+    },
+    {
+      "question": "20 世纪 70 年代第一个人工智能冬天的主要原因是什么？",
+      "options": [
+        {
+          "option": "政府缺乏兴趣"
+        },
+        {
+          "option": "缺乏计算能力",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏编程语言"
+        },
+        {
+          "option": "缺电"
+        }
+      ]
+    },
+    {
+      "question": "Which report is famously cited for triggering the 1973 AI winter in the UK?",
+      "options": [
+        {
+          "option": "达尔文报告"
+        },
+        {
+          "option": "莱特希尔报告",
+          "is_answer": true
+        },
+        {
+          "option": "丘吉尔报告"
+        },
+        {
+          "option": "图灵报告"
+        }
+      ]
+    },
+    {
+      "question": "2010年代哪些技术的复兴显着推动了人工智能的发展？",
+      "options": [
+        {
+          "option": "区块链技术"
+        },
+        {
+          "option": "量子计算"
+        },
+        {
+          "option": "虚拟现实"
+        },
+        {
+          "option": "深度学习和大数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪些硬件进步对于 2010 年代人工智能的复兴至关重要？",
+      "options": [
+        {
+          "option": "GPU加速",
+          "is_answer": true
+        },
+        {
+          "option": "真空管"
+        },
+        {
+          "option": "打孔卡"
+        },
+        {
+          "option": "模拟电路"
+        }
+      ]
+    },
+    {
+      "question": "20 世纪 80 年代末人工智能寒冬的主要因素是什么？",
+      "options": [
+        {
+          "option": "Lisp 机器市场的崩溃",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏互联网"
+        },
+        {
+          "option": "全球经济萧条"
+        },
+        {
+          "option": "过度依赖机器人"
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了人工智能资金和兴趣减少的时期？",
+      "options": [
+        {
+          "option": "人工智能冻结"
+        },
+        {
+          "option": "人工智能冬天",
+          "is_answer": true
+        },
+        {
+          "option": "人工智能冬眠"
+        },
+        {
+          "option": "人工智能干旱"
+        }
+      ]
+    },
+    {
+      "question": "早期人工智能研究导致过度承诺的主要目标是什么？",
+      "options": [
+        {
+          "option": "通用人工智能",
+          "is_answer": true
+        },
+        {
+          "option": "基本网页浏览"
+        },
+        {
+          "option": "简单的数据排序"
+        },
+        {
+          "option": "五金制造"
+        }
+      ]
+    },
+    {
+      "question": "哪个数据集对 2012 年 ImageNet 的突破发挥了重要作用？",
+      "options": [
+        {
+          "option": "维基百科"
+        },
+        {
+          "option": "图像网",
+          "is_answer": true
+        },
+        {
+          "option": "美国宇航局档案馆"
+        },
+        {
+          "option": "推特提要"
+        }
+      ]
+    },
+    {
+      "question": "“大数据”在人工智能复兴中扮演什么角色？",
+      "options": [
+        {
+          "option": "降低电费"
+        },
+        {
+          "option": "训练复杂模型",
+          "is_answer": true
+        },
+        {
+          "option": "创建硬件"
+        },
+        {
+          "option": "取代人类程序员"
+        }
+      ]
+    },
+    {
+      "question": "为什么专家系统未能维持 20 世纪 80 年代人工智能的繁荣？",
+      "options": [
+        {
+          "option": "高维护性和刚性",
+          "is_answer": true
+        },
+        {
+          "option": "太便宜卖不出去"
+        },
+        {
+          "option": "跑得太快了"
+        },
+        {
+          "option": "缺乏用户界面"
+        }
+      ]
+    },
+    {
+      "question": "人工智能冬天的共同特征是什么？",
+      "options": [
+        {
+          "option": "快速创新"
+        },
+        {
+          "option": "增加招聘"
+        },
+        {
+          "option": "全球人工智能采用"
+        },
+        {
+          "option": "减少投资",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种神经网络架构在 2010 年代流行？",
+      "options": [
+        {
+          "option": "简单线性回归"
+        },
+        {
+          "option": "基于手动规则的系统"
+        },
+        {
+          "option": "深度卷积神经网络",
+          "is_answer": true
+        },
+        {
+          "option": "基本决策树"
+        }
+      ]
+    },
+    {
+      "question": "20 世纪 70 年代人工智能硬件的主要限制是什么？",
+      "options": [
+        {
+          "option": "无键盘输入"
+        },
+        {
+          "option": "内存和处理速度不足",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏彩色屏幕"
+        },
+        {
+          "option": "耗电量太大"
+        }
+      ]
+    },
+    {
+      "question": "哪个事件通常被认为是现代人工智能时代的开始？",
+      "options": [
+        {
+          "option": "互联网的发明"
+        },
+        {
+          "option": "AlexNet 赢得 ImageNet 2012",
+          "is_answer": true
+        },
+        {
+          "option": "第一次登月"
+        },
+        {
+          "option": "Windows 95 的发布"
+        }
+      ]
+    },
+    {
+      "question": "在第一个人工智能冬天之后，研究人员意识到了什么？",
+      "options": [
+        {
+          "option": "人工智能比最初想象的更难",
+          "is_answer": true
+        },
+        {
+          "option": "人工智能是不可能构建的"
+        },
+        {
+          "option": "AI仅适用于大型机"
+        },
+        {
+          "option": "人工智能不需要数据"
+        }
+      ]
+    },
+    {
+      "question": "当前人工智能复兴的主要驱动力是什么？",
+      "options": [
+        {
+          "option": "政府禁止人工智能"
+        },
+        {
+          "option": "研究减少"
+        },
+        {
+          "option": "海量数据集的可用性",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏竞争"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司对人工智能研究的投资引发了 2010 年代的繁荣？",
+      "options": [
+        {
+          "option": "可口可乐"
+        },
+        {
+          "option": "波音公司"
+        },
+        {
+          "option": "福特"
+        },
+        {
+          "option": "谷歌",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "20 世纪 70 年代对人工智能的常见批评是什么？",
+      "options": [
+        {
+          "option": "安全保障太多"
+        },
+        {
+          "option": "用户太多"
+        },
+        {
+          "option": "过于乐观的结果",
+          "is_answer": true
+        },
+        {
+          "option": "太多隐私"
+        }
+      ]
+    },
+    {
+      "question": "计算和人工智能进步之间有什么关系？",
+      "options": [
+        {
+          "option": "没有关系"
+        },
+        {
+          "option": "正比例关系",
+          "is_answer": true
+        },
+        {
+          "option": "成反比"
+        },
+        {
+          "option": "随机波动"
+        }
+      ]
+    },
+    {
+      "question": "20 世纪 80 年代人工智能冬天结束的特点是什么？",
+      "options": [
+        {
+          "option": "机器学习的出现",
+          "is_answer": true
+        },
+        {
+          "option": "计算结束"
+        },
+        {
+          "option": "全面禁止人工智能"
+        },
+        {
+          "option": "返回手动编码"
+        }
+      ]
+    },
+    {
+      "question": "根据欧盟人工智能法案，哪一类人工智能系统是被严格禁止的？",
+      "options": [
+        {
+          "option": "不可接受的风险",
+          "is_answer": true
+        },
+        {
+          "option": "风险有限"
+        },
+        {
+          "option": "高风险"
+        },
+        {
+          "option": "风险最小"
+        }
+      ]
+    },
+    {
+      "question": "美国哪项行政命令关注人工智能的安全、可靠和可信发展？",
+      "options": [
+        {
+          "option": "行政命令 13859"
+        },
+        {
+          "option": "行政命令 13960"
+        },
+        {
+          "option": "行政命令 14000"
+        },
+        {
+          "option": "行政命令 14110",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "联合国教科文组织《人工智能伦理建议书》的主要目标是什么？",
+      "options": [
+        {
+          "option": "完全替代人力"
+        },
+        {
+          "option": "限制所有人工智能研究"
+        },
+        {
+          "option": "企业利润最大化"
+        },
+        {
+          "option": "保护人权和尊严",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在欧盟人工智能法案中，关键基础设施中使用的人工智能系统被分类为哪些？",
+      "options": [
+        {
+          "option": "高风险",
+          "is_answer": true
+        },
+        {
+          "option": "不可接受的风险"
+        },
+        {
+          "option": "风险最小"
+        },
+        {
+          "option": "风险有限"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是联合国教科文组织人工智能道德框架的核心原则？",
+      "options": [
+        {
+          "option": "速度优先于安全"
+        },
+        {
+          "option": "透明度和可解释性",
+          "is_answer": true
+        },
+        {
+          "option": "不包括发展中国家"
+        },
+        {
+          "option": "政府全面自动化"
+        }
+      ]
+    },
+    {
+      "question": "欧盟人工智能法案对“有限风险”人工智能系统有何要求？",
+      "options": [
+        {
+          "option": "透明度义务",
+          "is_answer": true
+        },
+        {
+          "option": "全程人工监督"
+        },
+        {
+          "option": "无要求"
+        },
+        {
+          "option": "严格禁令"
+        }
+      ]
+    },
+    {
+      "question": "哪个组织在 2021 年采用了第一个全球人工智能道德标准？",
+      "options": [
+        {
+          "option": "北约"
+        },
+        {
+          "option": "世界卫生组织"
+        },
+        {
+          "option": "联合国教科文组织",
+          "is_answer": true
+        },
+        {
+          "option": "世贸组织"
+        }
+      ]
+    },
+    {
+      "question": "根据美国第 14110 号行政命令，强大的人工智能模型的开发者必须与政府分享什么？",
+      "options": [
+        {
+          "option": "安全测试结果",
+          "is_answer": true
+        },
+        {
+          "option": "公开发布源代码"
+        },
+        {
+          "option": "营销策略"
+        },
+        {
+          "option": "所有私人用户数据"
+        }
+      ]
+    },
+    {
+      "question": "欧盟人工智能法案下“最小风险”人工智能的主要关注点是什么？",
+      "options": [
+        {
+          "option": "政府严格审计"
+        },
+        {
+          "option": "禁止使用"
+        },
+        {
+          "option": "无具体监管要求",
+          "is_answer": true
+        },
+        {
+          "option": "强制人为干预"
+        }
+      ]
+    },
+    {
+      "question": "根据欧盟人工智能法案，以下哪项被视为“不可接受的风险”？",
+      "options": [
+        {
+          "option": "政府的社会评分",
+          "is_answer": true
+        },
+        {
+          "option": "医学影像中的人工智能"
+        },
+        {
+          "option": "垃圾邮件过滤器中的人工智能"
+        },
+        {
+          "option": "视频游戏中的人工智能"
+        }
+      ]
+    },
+    {
+      "question": "美国设立“人工智能安全研究所”的主要目的是什么？",
+      "options": [
+        {
+          "option": "管理社交媒体内容"
+        },
+        {
+          "option": "禁止一切人工智能开发"
+        },
+        {
+          "option": "开发商业人工智能产品"
+        },
+        {
+          "option": "制定安全标准和测试",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪条原则强调人工智能不应强化性别或种族偏见？",
+      "options": [
+        {
+          "option": "利润最大化"
+        },
+        {
+          "option": "数据囤积"
+        },
+        {
+          "option": "公平和非歧视",
+          "is_answer": true
+        },
+        {
+          "option": "技术至上"
+        }
+      ]
+    },
+    {
+      "question": "根据《欧盟人工智能法案》，公共场所生物识别系统的现状如何？",
+      "options": [
+        {
+          "option": "为所有人鼓励"
+        },
+        {
+          "option": "不受监管"
+        },
+        {
+          "option": "一般禁止",
+          "is_answer": true
+        },
+        {
+          "option": "公民必须遵守"
+        }
+      ]
+    },
+    {
+      "question": "哪份文件概述了人工智能开发的“以人为中心”的方法？",
+      "options": [
+        {
+          "option": "硬件手册"
+        },
+        {
+          "option": "软件许可协议"
+        },
+        {
+          "option": "联合国教科文组织人工智能道德建议",
+          "is_answer": true
+        },
+        {
+          "option": "企业营销手册"
+        }
+      ]
+    },
+    {
+      "question": "“人类监督”在高风险人工智能系统中的作用是什么？",
+      "options": [
+        {
+          "option": "取代人类决策"
+        },
+        {
+          "option": "提高处理速度"
+        },
+        {
+          "option": "确保人类控制和干预",
+          "is_answer": true
+        },
+        {
+          "option": "降低开发成本"
+        }
+      ]
+    },
+    {
+      "question": "根据欧盟人工智能法案，其中哪一项是高风险人工智能的关键要求？",
+      "options": [
+        {
+          "option": "无限制的数据访问"
+        },
+        {
+          "option": "稳健性和网络安全",
+          "is_answer": true
+        },
+        {
+          "option": "完全保密"
+        },
+        {
+          "option": "无文档"
+        }
+      ]
+    },
+    {
+      "question": "“人工智能治理”一词指的是什么？",
+      "options": [
+        {
+          "option": "用于运行人工智能的硬件"
+        },
+        {
+          "option": "AI的编程语言"
+        },
+        {
+          "option": "人工智能的规则和监督体系",
+          "is_answer": true
+        },
+        {
+          "option": "AI工具的营销"
+        }
+      ]
+    },
+    {
+      "question": "哪个全球机构强调人工智能的“环境可持续性”？",
+      "options": [
+        {
+          "option": "国际足联"
+        },
+        {
+          "option": "联合国教科文组织",
+          "is_answer": true
+        },
+        {
+          "option": "国际货币基金组织"
+        },
+        {
+          "option": "世界银行"
+        }
+      ]
+    },
+    {
+      "question": "“欧盟人工智能办公室”的主要目的是什么？",
+      "options": [
+        {
+          "option": "创建新硬件"
+        },
+        {
+          "option": "销售人工智能软件"
+        },
+        {
+          "option": "执行欧盟人工智能法案",
+          "is_answer": true
+        },
+        {
+          "option": "管理社交媒体"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是美国和欧盟人工智能法规的共同主题？",
+      "options": [
+        {
+          "option": "完全放松管制"
+        },
+        {
+          "option": "注重安全保障",
+          "is_answer": true
+        },
+        {
+          "option": "忽视数据隐私"
+        },
+        {
+          "option": "利润优先于道德"
+        }
+      ]
+    },
+    {
+      "question": "通用人工智能（AGI）的主要目标是什么？",
+      "options": [
+        {
+          "option": "执行人类可以完成的任何智力任务",
+          "is_answer": true
+        },
+        {
+          "option": "优化特定数据库查询"
+        },
+        {
+          "option": "自动执行简单的重复性体力任务"
+        },
+        {
+          "option": "提高互联网连接速度"
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了在大型数据集上训练模型以识别模式的过程？",
+      "options": [
+        {
+          "option": "数据挖掘"
+        },
+        {
+          "option": "云计算"
+        },
+        {
+          "option": "机器学习",
+          "is_answer": true
+        },
+        {
+          "option": "硬件工程"
+        }
+      ]
+    },
+    {
+      "question": "人工智能中的“神经网络”的灵感来自于什么？",
+      "options": [
+        {
+          "option": "社交媒体算法"
+        },
+        {
+          "option": "人类的大脑",
+          "is_answer": true
+        },
+        {
+          "option": "计算机硬件架构"
+        },
+        {
+          "option": "数学概率论"
+        }
+      ]
+    }
+  ]
+}

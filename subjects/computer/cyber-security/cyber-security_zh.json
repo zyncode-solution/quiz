@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "哪种攻击利用 TCP 三向握手过程来耗尽服务器资源？",
+      "options": [
+        {
+          "option": "ARP中毒"
+        },
+        {
+          "option": "UDP洪水"
+        },
+        {
+          "option": "DNS欺骗"
+        },
+        {
+          "option": "同步洪水",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DoS 攻击的主要目标是什么？",
+      "options": [
+        {
+          "option": "修改 DNS 记录"
+        },
+        {
+          "option": "拦截加密流量"
+        },
+        {
+          "option": "使合法用户无法使用网络或服务",
+          "is_answer": true
+        },
+        {
+          "option": "窃取敏感的用户凭据"
+        }
+      ]
+    },
+    {
+      "question": "UDP Flood 攻击主要使用哪种协议？",
+      "options": [
+        {
+          "option": "传输控制协议"
+        },
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "ICMP"
+        },
+        {
+          "option": "UDP协议",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARP中毒使用什么技术来拦截数据？",
+      "options": [
+        {
+          "option": "用 ICMP 数据包淹没网络"
+        },
+        {
+          "option": "DNS 缓存超载"
+        },
+        {
+          "option": "发送伪造的 ARP 消息将攻击者的 MAC 地址与 IP 关联起来",
+          "is_answer": true
+        },
+        {
+          "option": "修改ISP的路由表"
+        }
+      ]
+    },
+    {
+      "question": "哪种机制有助于减轻 SYN Flood 攻击？",
+      "options": [
+        {
+          "option": "防火墙过滤"
+        },
+        {
+          "option": "禁用UDP"
+        },
+        {
+          "option": "增加内存"
+        },
+        {
+          "option": "同步 Cookie",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "中间人 (MitM) 攻击的主要特征是什么？",
+      "options": [
+        {
+          "option": "攻击者使目标服务器崩溃"
+        },
+        {
+          "option": "攻击者欺骗源IP地址"
+        },
+        {
+          "option": "攻击者用流量淹没网络"
+        },
+        {
+          "option": "攻击者秘密中继并可能改变两方之间的通信",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DNS 欺骗涉及：",
+      "options": [
+        {
+          "option": "拦截物理电缆"
+        },
+        {
+          "option": "向 DNS 服务器发送大量请求"
+        },
+        {
+          "option": "通过破坏 DNS 数据将流量重定向到恶意网站",
+          "is_answer": true
+        },
+        {
+          "option": "更改路由器的MAC地址"
+        }
+      ]
+    },
+    {
+      "question": "什么是 IP 欺骗？",
+      "options": [
+        {
+          "option": "加密IP数据包"
+        },
+        {
+          "option": "更改本地计算机的 IP 地址"
+        },
+        {
+          "option": "创建具有修改后的源地址的 IP 数据包以隐藏身份或冒充",
+          "is_answer": true
+        },
+        {
+          "option": "阻止所有传入 IP 流量"
+        }
+      ]
+    },
+    {
+      "question": "哪种工具通常用于执行 ARP 中毒等网络攻击？",
+      "options": [
+        {
+          "option": "埃特卡普",
+          "is_answer": true
+        },
+        {
+          "option": "地图"
+        },
+        {
+          "option": "Wireshark"
+        },
+        {
+          "option": "平"
+        }
+      ]
+    },
+    {
+      "question": "分布式拒绝服务 (DDoS) 攻击与 DoS 攻击有何不同？",
+      "options": [
+        {
+          "option": "DDoS 是合法的"
+        },
+        {
+          "option": "DDoS 不使用 IP 地址"
+        },
+        {
+          "option": "DDoS 使用多个受感染的系统发起攻击",
+          "is_answer": true
+        },
+        {
+          "option": "DDoS 仅针对网站使用"
+        }
+      ]
+    },
+    {
+      "question": "哪种防御措施可以有效抵御 IP 欺骗？",
+      "options": [
+        {
+          "option": "禁用 DNS"
+        },
+        {
+          "option": "使用简单的集线器"
+        },
+        {
+          "option": "仅使用静态 IP 地址"
+        },
+        {
+          "option": "入口和出口过滤",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SYN Flood 的主要目的是什么？",
+      "options": [
+        {
+          "option": "加密服务器的数据库"
+        },
+        {
+          "option": "绕过防火墙规则"
+        },
+        {
+          "option": "窃取用户密码"
+        },
+        {
+          "option": "耗尽目标服务器的连接队列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种协议由于缺乏身份验证而容易受到 ARP 中毒？",
+      "options": [
+        {
+          "option": "传输层安全协议"
+        },
+        {
+          "option": "HTTPS"
+        },
+        {
+          "option": "ARP",
+          "is_answer": true
+        },
+        {
+          "option": "SSH"
+        }
+      ]
+    },
+    {
+      "question": "MitM 攻击的常见缓解策略是什么？",
+      "options": [
+        {
+          "option": "禁用防病毒软件"
+        },
+        {
+          "option": "使用 HTTP 代替 HTTPS"
+        },
+        {
+          "option": "使用公共 Wi-Fi"
+        },
+        {
+          "option": "使用 HTTPS/TLS 等加密协议",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在UDP Flood中，为什么攻击者的IP经常被欺骗？",
+      "options": [
+        {
+          "option": "防止受害者封锁攻击者真实IP",
+          "is_answer": true
+        },
+        {
+          "option": "为了提高攻击速度"
+        },
+        {
+          "option": "绕过 ISP 的身份验证"
+        },
+        {
+          "option": "加密 UDP 数据包"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项属于 DoS 攻击类型？",
+      "options": [
+        {
+          "option": "网络钓鱼"
+        },
+        {
+          "option": "死亡之平",
+          "is_answer": true
+        },
+        {
+          "option": "跨站脚本"
+        },
+        {
+          "option": "SQL注入"
+        }
+      ]
+    },
+    {
+      "question": "DNSSEC 旨在防止什么？",
+      "options": [
+        {
+          "option": "网络拥塞"
+        },
+        {
+          "option": "未经授权的物理访问"
+        },
+        {
+          "option": "硬件故障"
+        },
+        {
+          "option": "DNS 欺骗和缓存中毒",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARP 中毒的主要风险是什么？",
+      "options": [
+        {
+          "option": "服务器过热"
+        },
+        {
+          "option": "失去互联网连接"
+        },
+        {
+          "option": "流量拦截和数据盗窃",
+          "is_answer": true
+        },
+        {
+          "option": "延迟增加"
+        }
+      ]
+    },
+    {
+      "question": "哪种网络设备最常成为 ARP 中毒的目标？",
+      "options": [
+        {
+          "option": "负载均衡器"
+        },
+        {
+          "option": "防火墙"
+        },
+        {
+          "option": "路由器"
+        },
+        {
+          "option": "开关",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DDoS 攻击中的“僵尸网络”是什么？",
+      "options": [
+        {
+          "option": "由攻击者控制的受感染计算机组成的网络",
+          "is_answer": true
+        },
+        {
+          "option": "一款网络安全软件"
+        },
+        {
+          "option": "防火墙的一种"
+        },
+        {
+          "option": "安全通信协议"
+        }
+      ]
+    },
+    {
+      "question": "中央情报局三合会的哪项原则确保敏感数据只能由授权人员访问？",
+      "options": [
+        {
+          "option": "保密性",
+          "is_answer": true
+        },
+        {
+          "option": "可用性"
+        },
+        {
+          "option": "不可否认性"
+        },
+        {
+          "option": "诚信"
+        }
+      ]
+    },
+    {
+      "question": "哪种安全原则可以防止未经授权的数据修改？",
+      "options": [
+        {
+          "option": "诚信",
+          "is_answer": true
+        },
+        {
+          "option": "真实性"
+        },
+        {
+          "option": "可用性"
+        },
+        {
+          "option": "保密性"
+        }
+      ]
+    },
+    {
+      "question": "中央情报局三合会中的“可用性”原则主要关注什么？",
+      "options": [
+        {
+          "option": "对未经授权的用户保密数据"
+        },
+        {
+          "option": "验证用户身份"
+        },
+        {
+          "option": "确保数据不被篡改"
+        },
+        {
+          "option": "确保系统和数据在需要时可访问",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪条原则可以确保发送者不能否认发送过消息？",
+      "options": [
+        {
+          "option": "诚信"
+        },
+        {
+          "option": "授权"
+        },
+        {
+          "option": "不可否认性",
+          "is_answer": true
+        },
+        {
+          "option": "保密性"
+        }
+      ]
+    },
+    {
+      "question": "哪个进程验证用户、设备或系统的身份？",
+      "options": [
+        {
+          "option": "加密"
+        },
+        {
+          "option": "认证",
+          "is_answer": true
+        },
+        {
+          "option": "授权"
+        },
+        {
+          "option": "散列"
+        }
+      ]
+    },
+    {
+      "question": "信息安全中“授权”的主要目的是什么？",
+      "options": [
+        {
+          "option": "验证用户是谁"
+        },
+        {
+          "option": "防止系统停机"
+        },
+        {
+          "option": "确定经过身份验证的用户可以执行哪些操作",
+          "is_answer": true
+        },
+        {
+          "option": "确保数据保密"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是对“诚信”的常见威胁？",
+      "options": [
+        {
+          "option": "社会工程"
+        },
+        {
+          "option": "窃听"
+        },
+        {
+          "option": "拒绝服务攻击"
+        },
+        {
+          "option": "未经授权的数据修改",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪种机制来确保传输中数据的机密性？",
+      "options": [
+        {
+          "option": "数字签名"
+        },
+        {
+          "option": "防火墙"
+        },
+        {
+          "option": "加密",
+          "is_answer": true
+        },
+        {
+          "option": "散列"
+        }
+      ]
+    },
+    {
+      "question": "安全原则中的“真实性”指的是什么？",
+      "options": [
+        {
+          "option": "授予权限"
+        },
+        {
+          "option": "隐藏数据"
+        },
+        {
+          "option": "确认数据或身份的来源和真实性",
+          "is_answer": true
+        },
+        {
+          "option": "确保系统正常运行时间"
+        }
+      ]
+    },
+    {
+      "question": "哪种攻击主要针对系统的“可用性”？",
+      "options": [
+        {
+          "option": "DDoS 攻击",
+          "is_answer": true
+        },
+        {
+          "option": "网络钓鱼"
+        },
+        {
+          "option": "中间人攻击"
+        },
+        {
+          "option": "SQL注入"
+        }
+      ]
+    },
+    {
+      "question": "使用数字签名的主要目标是什么？",
+      "options": [
+        {
+          "option": "提高系统速度"
+        },
+        {
+          "option": "确保不可否认性和完整性",
+          "is_answer": true
+        },
+        {
+          "option": "管理用户密码"
+        },
+        {
+          "option": "确保机密性"
+        }
+      ]
+    },
+    {
+      "question": "如果未经授权的用户读取私人文件，违反了哪项安全原则？",
+      "options": [
+        {
+          "option": "保密性",
+          "is_answer": true
+        },
+        {
+          "option": "不可否认性"
+        },
+        {
+          "option": "可用性"
+        },
+        {
+          "option": "诚信"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是身份验证因素的示例？",
+      "options": [
+        {
+          "option": "密码",
+          "is_answer": true
+        },
+        {
+          "option": "访问控制列表"
+        },
+        {
+          "option": "加密密钥"
+        },
+        {
+          "option": "防火墙规则"
+        }
+      ]
+    },
+    {
+      "question": "散列数据完整性的目的是什么？",
+      "options": [
+        {
+          "option": "加密数据"
+        },
+        {
+          "option": "加快数据访问速度"
+        },
+        {
+          "option": "检测未经授权的数据更改",
+          "is_answer": true
+        },
+        {
+          "option": "隐藏用户身份"
+        }
+      ]
+    },
+    {
+      "question": "哪条原则确保只有授权用户才能修改数据？",
+      "options": [
+        {
+          "option": "认证"
+        },
+        {
+          "option": "保密性"
+        },
+        {
+          "option": "授权",
+          "is_answer": true
+        },
+        {
+          "option": "可用性"
+        }
+      ]
+    },
+    {
+      "question": "防火墙在 CIA 三合会中的作用是什么？",
+      "options": [
+        {
+          "option": "确保不可否认性"
+        },
+        {
+          "option": "验证用户身份"
+        },
+        {
+          "option": "加密所有存储的数据"
+        },
+        {
+          "option": "保护可用性和机密性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一项违反了“可用性”原则？",
+      "options": [
+        {
+          "option": "未经授权的数据访问"
+        },
+        {
+          "option": "由于电源故障导致系统崩溃",
+          "is_answer": true
+        },
+        {
+          "option": "攻击者修改数据"
+        },
+        {
+          "option": "身份盗窃"
+        }
+      ]
+    },
+    {
+      "question": "哪个概念可以确保一个实体就是他们所声称的那个人？",
+      "options": [
+        {
+          "option": "认证",
+          "is_answer": true
+        },
+        {
+          "option": "保密性"
+        },
+        {
+          "option": "授权"
+        },
+        {
+          "option": "诚信"
+        }
+      ]
+    },
+    {
+      "question": "“不可否认性”的主要目的是什么？",
+      "options": [
+        {
+          "option": "防止未经授权的访问"
+        },
+        {
+          "option": "提供数据来源和完整性证明",
+          "is_answer": true
+        },
+        {
+          "option": "加密网络流量"
+        },
+        {
+          "option": "确保系统速度"
+        }
+      ]
+    },
+    {
+      "question": "哪项安全原则与访问控制列表 (ACL) 的使用最直接相关？",
+      "options": [
+        {
+          "option": "不可否认性"
+        },
+        {
+          "option": "保密性"
+        },
+        {
+          "option": "可用性"
+        },
+        {
+          "option": "授权",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的网络钓鱼专门针对首席执行官或首席财务官等知名高管？",
+      "options": [
+        {
+          "option": "语音钓鱼"
+        },
+        {
+          "option": "鱼叉式网络钓鱼"
+        },
+        {
+          "option": "捕鲸",
+          "is_answer": true
+        },
+        {
+          "option": "诈骗"
+        }
+      ]
+    },
+    {
+      "question": "使用短信欺骗用户的社会工程攻击是什么术语？",
+      "options": [
+        {
+          "option": "诱饵"
+        },
+        {
+          "option": "网络钓鱼"
+        },
+        {
+          "option": "诈骗",
+          "is_answer": true
+        },
+        {
+          "option": "尾随"
+        }
+      ]
+    },
+    {
+      "question": "哪种攻击涉及未授权人员尾随授权人员进入禁区？",
+      "options": [
+        {
+          "option": "捕鲸"
+        },
+        {
+          "option": "借口"
+        },
+        {
+          "option": "诱饵"
+        },
+        {
+          "option": "尾随",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "诱饵攻击的主要目标是什么？",
+      "options": [
+        {
+          "option": "向随机用户发送批量电子邮件"
+        },
+        {
+          "option": "通过物理或数字激励诱使受害者下载恶意软件",
+          "is_answer": true
+        },
+        {
+          "option": "通过跟随员工获得物理访问权限"
+        },
+        {
+          "option": "通过语音通话窃取凭证"
+        }
+      ]
+    },
+    {
+      "question": "针对特定个人或组织的网络钓鱼攻击的术语是什么？",
+      "options": [
+        {
+          "option": "捕鲸"
+        },
+        {
+          "option": "鱼叉式网络钓鱼",
+          "is_answer": true
+        },
+        {
+          "option": "语音钓鱼"
+        },
+        {
+          "option": "诈骗"
+        }
+      ]
+    },
+    {
+      "question": "哪种攻击涉及创建捏造的场景来操纵受害者泄露信息？",
+      "options": [
+        {
+          "option": "诱饵"
+        },
+        {
+          "option": "借口",
+          "is_answer": true
+        },
+        {
+          "option": "诈骗"
+        },
+        {
+          "option": "尾随"
+        }
+      ]
+    },
+    {
+      "question": "语音钓鱼是一种社会工程形式，主要使用哪种媒介？",
+      "options": [
+        {
+          "option": "物理媒体"
+        },
+        {
+          "option": "短信"
+        },
+        {
+          "option": "电子邮件"
+        },
+        {
+          "option": "语音通话",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "网络钓鱼电子邮件的主要特征是什么？",
+      "options": [
+        {
+          "option": "银行的合法沟通"
+        },
+        {
+          "option": "软件更新请求"
+        },
+        {
+          "option": "旨在窃取敏感数据的欺骗性链接或附件",
+          "is_answer": true
+        },
+        {
+          "option": "登录成功的通知"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是常用的诱饵技术？",
+      "options": [
+        {
+          "option": "跟踪某人进入安全建筑物"
+        },
+        {
+          "option": "将受感染的 USB 驱动器留在公共场所",
+          "is_answer": true
+        },
+        {
+          "option": "通过电子邮件发送虚假发票"
+        },
+        {
+          "option": "给冒充 IT 支持的员工打电话"
+        }
+      ]
+    },
+    {
+      "question": "防止尾随的主要防御措施是什么？",
+      "options": [
+        {
+          "option": "安装防病毒软件"
+        },
+        {
+          "option": "使用强密码"
+        },
+        {
+          "option": "加密所有数据"
+        },
+        {
+          "option": "安全意识培训和访问控制系统",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种社会工程攻击依赖于攻击者冒充其他人来获取信任？",
+      "options": [
+        {
+          "option": "诱饵"
+        },
+        {
+          "option": "尾随"
+        },
+        {
+          "option": "诈骗"
+        },
+        {
+          "option": "借口",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用语音通信的网络钓鱼攻击的术语是什么？",
+      "options": [
+        {
+          "option": "诈骗"
+        },
+        {
+          "option": "借口"
+        },
+        {
+          "option": "捕鲸"
+        },
+        {
+          "option": "语音钓鱼",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是网络钓鱼尝试的常见指标？",
+      "options": [
+        {
+          "option": "紧急或威胁性语言",
+          "is_answer": true
+        },
+        {
+          "option": "使用您的名字的个性化问候语"
+        },
+        {
+          "option": "公司官方网站链接"
+        },
+        {
+          "option": "专业的品牌和正确的语法"
+        }
+      ]
+    },
+    {
+      "question": "网络钓鱼和鱼叉式网络钓鱼的主要区别是什么？",
+      "options": [
+        {
+          "option": "鱼叉式网络钓鱼针对特定个人或群体",
+          "is_answer": true
+        },
+        {
+          "option": "鱼叉式网络钓鱼仅针对高级管理人员"
+        },
+        {
+          "option": "网络钓鱼是非法的，鱼叉式网络钓鱼不是"
+        },
+        {
+          "option": "网络钓鱼通过电话完成，鱼叉式网络钓鱼通过电子邮件完成"
+        }
+      ]
+    },
+    {
+      "question": "哪种攻击涉及攻击者将受恶意软件感染的设备留在受害者可能发现的位置？",
+      "options": [
+        {
+          "option": "语音钓鱼"
+        },
+        {
+          "option": "诱饵",
+          "is_answer": true
+        },
+        {
+          "option": "借口"
+        },
+        {
+          "option": "尾随"
+        }
+      ]
+    },
+    {
+      "question": "借口攻击的主要目的是什么？",
+      "options": [
+        {
+          "option": "操纵受害者提供敏感信息",
+          "is_answer": true
+        },
+        {
+          "option": "向一大群人发送垃圾邮件"
+        },
+        {
+          "option": "获得对建筑物的物理访问权限"
+        },
+        {
+          "option": "在计算机上安装恶意软件"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是语音钓鱼中常用的方法？",
+      "options": [
+        {
+          "option": "使用 VoIP 欺骗来电显示",
+          "is_answer": true
+        },
+        {
+          "option": "发送恶意短信链接"
+        },
+        {
+          "option": "将 USB 驱动器留在停车场"
+        },
+        {
+          "option": "跟踪员工进入办公室"
+        }
+      ]
+    },
+    {
+      "question": "防止短信诈骗的最佳方法是什么？",
+      "options": [
+        {
+          "option": "始终回复以确认发件人"
+        },
+        {
+          "option": "与大家分享您的电话号码"
+        },
+        {
+          "option": "下载通过短信发送的所有附件"
+        },
+        {
+          "option": "不要点击未知号码的链接",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种攻击通常被称为“搭载”？",
+      "options": [
+        {
+          "option": "借口"
+        },
+        {
+          "option": "捕鲸"
+        },
+        {
+          "option": "诱饵"
+        },
+        {
+          "option": "尾随",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么捕鲸被视为一种危险的网络钓鱼形式？",
+      "options": [
+        {
+          "option": "它不需要任何技术技能"
+        },
+        {
+          "option": "它针对能够访问关键数据的高价值个人",
+          "is_answer": true
+        },
+        {
+          "option": "它仅针对家庭用户"
+        },
+        {
+          "option": "比常规网络钓鱼更容易执行"
+        }
+      ]
+    },
+    {
+      "question": "哪种对称加密算法使用 64 位块大小和高达 448 位的密钥长度？",
+      "options": [
+        {
+          "option": "AES"
+        },
+        {
+          "option": "DES"
+        },
+        {
+          "option": "RC4"
+        },
+        {
+          "option": "河豚",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "与 RC4 流密码相关的主要漏洞是什么？",
+      "options": [
+        {
+          "option": "缺乏钥匙轮换"
+        },
+        {
+          "option": "高计算开销"
+        },
+        {
+          "option": "有偏差的密钥流输出",
+          "is_answer": true
+        },
+        {
+          "option": "小块尺寸"
+        }
+      ]
+    },
+    {
+      "question": "哪种分组密码操作模式可同时提供机密性和真实性？",
+      "options": [
+        {
+          "option": "加拿大广播公司"
+        },
+        {
+          "option": "点击率"
+        },
+        {
+          "option": "气相色谱法",
+          "is_answer": true
+        },
+        {
+          "option": "欧洲央行"
+        }
+      ]
+    },
+    {
+      "question": "AES-128 在加密过程中执行了多少轮？",
+      "options": [
+        {
+          "option": "10",
+          "is_answer": true
+        },
+        {
+          "option": "12"
+        },
+        {
+          "option": "16"
+        },
+        {
+          "option": "14"
+        }
+      ]
+    },
+    {
+      "question": "当使用三个不同的密钥时，3DES（三重 DES）的有效密钥长度是多少？",
+      "options": [
+        {
+          "option": "128位"
+        },
+        {
+          "option": "112位",
+          "is_answer": true
+        },
+        {
+          "option": "168位"
+        },
+        {
+          "option": "56位"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 CBC（密码块链接）模式的特征？",
+      "options": [
+        {
+          "option": "它不需要初始化向量"
+        },
+        {
+          "option": "它是可并行的"
+        },
+        {
+          "option": "每个块都依赖于前一个密文块",
+          "is_answer": true
+        },
+        {
+          "option": "这是一种流密码模式"
+        }
+      ]
+    },
+    {
+      "question": "AES 算法使用的块大小是多少？",
+      "options": [
+        {
+          "option": "64位"
+        },
+        {
+          "option": "192位"
+        },
+        {
+          "option": "128位",
+          "is_answer": true
+        },
+        {
+          "option": "256位"
+        }
+      ]
+    },
+    {
+      "question": "由于密钥长度较短，哪种攻击针对原始 DES 算法最有效？",
+      "options": [
+        {
+          "option": "字典攻击"
+        },
+        {
+          "option": "中间人攻击"
+        },
+        {
+          "option": "重放攻击"
+        },
+        {
+          "option": "暴力攻击",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AES-256 执行多少轮？",
+      "options": [
+        {
+          "option": "14",
+          "is_answer": true
+        },
+        {
+          "option": "16"
+        },
+        {
+          "option": "10"
+        },
+        {
+          "option": "12"
+        }
+      ]
+    },
+    {
+      "question": "CBC 模式下初始化向量 (IV) 的主要用途是什么？",
+      "options": [
+        {
+          "option": "增加密钥长度"
+        },
+        {
+          "option": "确保相同的明文产生不同的密文",
+          "is_answer": true
+        },
+        {
+          "option": "验证发件人身份"
+        },
+        {
+          "option": "压缩数据"
+        }
+      ]
+    },
+    {
+      "question": "哪种对称算法因软件实现速度非常快而闻名？",
+      "options": [
+        {
+          "option": "3DES"
+        },
+        {
+          "option": "DES"
+        },
+        {
+          "option": "AES-256"
+        },
+        {
+          "option": "河豚",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AES-192 的密钥长度是多少？",
+      "options": [
+        {
+          "option": "128位"
+        },
+        {
+          "option": "64位"
+        },
+        {
+          "option": "192位",
+          "is_answer": true
+        },
+        {
+          "option": "256位"
+        }
+      ]
+    },
+    {
+      "question": "哪种操作模式将分组密码转变为流密码？",
+      "options": [
+        {
+          "option": "欧洲央行"
+        },
+        {
+          "option": "气相色谱法"
+        },
+        {
+          "option": "点击率（计数器）",
+          "is_answer": true
+        },
+        {
+          "option": "加拿大广播公司"
+        }
+      ]
+    },
+    {
+      "question": "ECB（电子密码本）模式的主要缺点是什么？",
+      "options": [
+        {
+          "option": "它需要太多的内存"
+        },
+        {
+          "option": "它揭示了明文中的模式",
+          "is_answer": true
+        },
+        {
+          "option": "这不是对称模式"
+        },
+        {
+          "option": "太慢了"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一个是流密码？",
+      "options": [
+        {
+          "option": "3DES"
+        },
+        {
+          "option": "RC4",
+          "is_answer": true
+        },
+        {
+          "option": "AES"
+        },
+        {
+          "option": "DES"
+        }
+      ]
+    },
+    {
+      "question": "带有“EDE”（加密-解密-加密）选项的 3DES 中使用了多少个密钥？",
+      "options": [
+        {
+          "option": "四"
+        },
+        {
+          "option": "五"
+        },
+        {
+          "option": "只有一个"
+        },
+        {
+          "option": "两三个",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种算法是 AES 的前身？",
+      "options": [
+        {
+          "option": "河豚"
+        },
+        {
+          "option": "RSA"
+        },
+        {
+          "option": "RC4"
+        },
+        {
+          "option": "DES",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GCM 中的“G”代表什么？",
+      "options": [
+        {
+          "option": "全球"
+        },
+        {
+          "option": "一般"
+        },
+        {
+          "option": "集团"
+        },
+        {
+          "option": "伽罗瓦",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在对称加密中，发送方和接收方的首要要求是什么？",
+      "options": [
+        {
+          "option": "他们必须共享相同的密钥",
+          "is_answer": true
+        },
+        {
+          "option": "他们必须使用公钥基础设施"
+        },
+        {
+          "option": "他们必须使用不同的密钥"
+        },
+        {
+          "option": "他们必须使用哈希函数"
+        }
+      ]
+    },
+    {
+      "question": "由于缺乏扩散，哪种操作模式对于大多数应用来说被认为是不安全的？",
+      "options": [
+        {
+          "option": "气相色谱法"
+        },
+        {
+          "option": "欧洲央行",
+          "is_answer": true
+        },
+        {
+          "option": "点击率"
+        },
+        {
+          "option": "加拿大广播公司"
+        }
+      ]
+    },
+    {
+      "question": "哪个 OWASP Top 10 类别涉及操作系统命令中使用的特殊元素的不正确中和？",
+      "options": [
+        {
+          "option": "加密失败"
+        },
+        {
+          "option": "注射",
+          "is_answer": true
+        },
+        {
+          "option": "安全配置错误"
+        },
+        {
+          "option": "访问控制损坏"
+        }
+      ]
+    },
+    {
+      "question": "SQL 盲注攻击的主要目标是什么？",
+      "options": [
+        {
+          "option": "通过观察数据库响应来推断数据",
+          "is_answer": true
+        },
+        {
+          "option": "删除整个数据库"
+        },
+        {
+          "option": "完全绕过身份验证"
+        },
+        {
+          "option": "获得管理 shell 访问权限"
+        }
+      ]
+    },
+    {
+      "question": "哪种机制最有效地抵御跨站请求伪造 (CSRF)？",
+      "options": [
+        {
+          "option": "反 CSRF 令牌",
+          "is_answer": true
+        },
+        {
+          "option": "强密码策略"
+        },
+        {
+          "option": "HTTPS加密"
+        },
+        {
+          "option": "输入验证"
+        }
+      ]
+    },
+    {
+      "question": "存储型 XSS 攻击涉及什么？",
+      "options": [
+        {
+          "option": "从 Web 服务器反射脚本"
+        },
+        {
+          "option": "利用浏览器漏洞"
+        },
+        {
+          "option": "注入永久存储在目标服务器上的恶意脚本",
+          "is_answer": true
+        },
+        {
+          "option": "通过电子邮件发送恶意链接"
+        }
+      ]
+    },
+    {
+      "question": "与服务器端请求伪造 (SSRF) 相关的主要风险是什么？",
+      "options": [
+        {
+          "option": "Web服务器因内存溢出而崩溃"
+        },
+        {
+          "option": "数据库直接drop"
+        },
+        {
+          "option": "服务器被迫向非预期位置发出请求",
+          "is_answer": true
+        },
+        {
+          "option": "用户的会话cookie被盗"
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTTP 标头可以通过限制脚本加载位置来帮助防止反射型 XSS？",
+      "options": [
+        {
+          "option": "X 框架选项"
+        },
+        {
+          "option": "访问控制允许来源"
+        },
+        {
+          "option": "内容安全策略",
+          "is_answer": true
+        },
+        {
+          "option": "严格的运输安全"
+        }
+      ]
+    },
+    {
+      "question": "参数化查询防止 SQL 注入的主要目的是什么？",
+      "options": [
+        {
+          "option": "加密数据库连接"
+        },
+        {
+          "option": "将用户输入视为数据，而不是可执行代码",
+          "is_answer": true
+        },
+        {
+          "option": "限制数据库查询的数量"
+        },
+        {
+          "option": "验证用户的 IP 地址"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是缓解 CSRF 的常用技术？",
+      "options": [
+        {
+          "option": "禁用 JavaScript"
+        },
+        {
+          "option": "增加服务器内存"
+        },
+        {
+          "option": "使用 HTTP 基本身份验证"
+        },
+        {
+          "option": "使用 SameSite cookie 属性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "存储型 XSS 和反射型 XSS 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "反射型XSS需要数据库"
+        },
+        {
+          "option": "存储型 XSS 仅影响管理员"
+        },
+        {
+          "option": "存储型XSS保存在服务器上，而反射型XSS则不保存",
+          "is_answer": true
+        },
+        {
+          "option": "反射型 XSS 比存储型 XSS 更危险"
+        }
+      ]
+    },
+    {
+      "question": "当应用程序在新网页中包含未经适当验证的不受信任的数据时，会出现哪种漏洞？",
+      "options": [
+        {
+          "option": "访问控制损坏"
+        },
+        {
+          "option": "跨站脚本 (XSS)",
+          "is_answer": true
+        },
+        {
+          "option": "SSRF"
+        },
+        {
+          "option": "SQL注入"
+        }
+      ]
+    },
+    {
+      "question": "访问控制失效的主要风险是什么？",
+      "options": [
+        {
+          "option": "浏览器不兼容"
+        },
+        {
+          "option": "未经授权的信息披露或修改",
+          "is_answer": true
+        },
+        {
+          "option": "网络延迟增加"
+        },
+        {
+          "option": "服务器性能下降"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是测试 SQL 注入的常用方法？",
+      "options": [
+        {
+          "option": "分析源码中的注释"
+        },
+        {
+          "option": "扫描开放端口"
+        },
+        {
+          "option": "检查服务器CPU使用率"
+        },
+        {
+          "option": "在输入字段中输入单引号 (')",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Cookie 中的“SameSite”属性有助于防止什么？",
+      "options": [
+        {
+          "option": "暴力攻击"
+        },
+        {
+          "option": "SQL注入"
+        },
+        {
+          "option": "CSRF 攻击",
+          "is_answer": true
+        },
+        {
+          "option": "XSS攻击"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 SSRF 攻击目标的示例？",
+      "options": [
+        {
+          "option": "内部云元数据服务",
+          "is_answer": true
+        },
+        {
+          "option": "用户个人资料图片"
+        },
+        {
+          "option": "静态 CSS 文件"
+        },
+        {
+          "option": "可公开访问的图像"
+        }
+      ]
+    },
+    {
+      "question": "输入净化的目的是什么？",
+      "options": [
+        {
+          "option": "从用户输入中删除或编码危险字符",
+          "is_answer": true
+        },
+        {
+          "option": "对用户的密码进行加密"
+        },
+        {
+          "option": "在存储之前压缩数据"
+        },
+        {
+          "option": "加快数据库查询速度"
+        }
+      ]
+    },
+    {
+      "question": "哪个 OWASP 类别涵盖漏洞（例如使用具有已知漏洞的组件）？",
+      "options": [
+        {
+          "option": "访问控制损坏"
+        },
+        {
+          "option": "易受攻击和过时的组件",
+          "is_answer": true
+        },
+        {
+          "option": "注射"
+        },
+        {
+          "option": "安全配置错误"
+        }
+      ]
+    },
+    {
+      "question": "针对 XSS 的主要防御措施是什么？",
+      "options": [
+        {
+          "option": "禁用cookie"
+        },
+        {
+          "option": "限制服务器 RAM"
+        },
+        {
+          "option": "使用复杂的密码"
+        },
+        {
+          "option": "上下文感知输出编码",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 SSRF 攻击中，攻击者试图访问什么？",
+      "options": [
+        {
+          "option": "用户本地浏览器缓存"
+        },
+        {
+          "option": "用户的个人电子邮件帐户"
+        },
+        {
+          "option": "公共网站的主页"
+        },
+        {
+          "option": "内部资源不向公众公开",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是成功 SQL 注入的常见后果？",
+      "options": [
+        {
+          "option": "减少内存使用"
+        },
+        {
+          "option": "提高服务器速度"
+        },
+        {
+          "option": "未经授权的数据提取",
+          "is_answer": true
+        },
+        {
+          "option": "提高数据库安全性"
+        }
+      ]
+    },
+    {
+      "question": "Web 应用程序防火墙 (WAF) 的主要用途是什么？",
+      "options": [
+        {
+          "option": "管理用户数据库密码"
+        },
+        {
+          "option": "提高CPU处理能力"
+        },
+        {
+          "option": "加密硬盘"
+        },
+        {
+          "option": "过滤和监控进出 Web 应用程序的 HTTP 流量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的恶意软件需要主机文件来复制和传播？",
+      "options": [
+        {
+          "option": "Rootkit"
+        },
+        {
+          "option": "蠕虫"
+        },
+        {
+          "option": "病毒",
+          "is_answer": true
+        },
+        {
+          "option": "木马"
+        }
+      ]
+    },
+    {
+      "question": "计算机蠕虫的主要特征是什么？",
+      "options": [
+        {
+          "option": "需要用户交互才能执行"
+        },
+        {
+          "option": "无需主机的自我复制",
+          "is_answer": true
+        },
+        {
+          "option": "显示不需要的广告"
+        },
+        {
+          "option": "加密用户文件以进行付款"
+        }
+      ]
+    },
+    {
+      "question": "哪些恶意软件会伪装成合法软件来欺骗用户？",
+      "options": [
+        {
+          "option": "间谍软件"
+        },
+        {
+          "option": "木马",
+          "is_answer": true
+        },
+        {
+          "option": "逻辑炸弹"
+        },
+        {
+          "option": "广告软件"
+        }
+      ]
+    },
+    {
+      "question": "勒索软件的主要目标是什么？",
+      "options": [
+        {
+          "option": "显示弹出广告"
+        },
+        {
+          "option": "通过加密数据勒索钱财",
+          "is_answer": true
+        },
+        {
+          "option": "获得管理访问权限"
+        },
+        {
+          "option": "窃取登录凭据"
+        }
+      ]
+    },
+    {
+      "question": "哪种恶意软件旨在秘密监视用户活动？",
+      "options": [
+        {
+          "option": "Rootkit"
+        },
+        {
+          "option": "蠕虫"
+        },
+        {
+          "option": "病毒"
+        },
+        {
+          "option": "间谍软件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "广告软件的主要功能是什么？",
+      "options": [
+        {
+          "option": "删除系统日志"
+        },
+        {
+          "option": "显示不需要的广告",
+          "is_answer": true
+        },
+        {
+          "option": "加密系统文件"
+        },
+        {
+          "option": "窃取密码"
+        }
+      ]
+    },
+    {
+      "question": "哪种恶意软件提供对系统的未经授权的管理访问，同时隐藏其存在？",
+      "options": [
+        {
+          "option": "病毒"
+        },
+        {
+          "option": "木马"
+        },
+        {
+          "option": "Rootkit",
+          "is_answer": true
+        },
+        {
+          "option": "蠕虫"
+        }
+      ]
+    },
+    {
+      "question": "键盘记录器会记录什么？",
+      "options": [
+        {
+          "option": "网络流量"
+        },
+        {
+          "option": "键盘上的按键",
+          "is_answer": true
+        },
+        {
+          "option": "鼠标动作"
+        },
+        {
+          "option": "系统温度"
+        }
+      ]
+    },
+    {
+      "question": "什么是逻辑炸弹？",
+      "options": [
+        {
+          "option": "显示广告的软件"
+        },
+        {
+          "option": "一个可以自我复制的程序"
+        },
+        {
+          "option": "窃取浏览器cookie的工具"
+        },
+        {
+          "option": "在特定条件下触发的恶意代码",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是恶意软件传播的常见方法？",
+      "options": [
+        {
+          "option": "系统更新"
+        },
+        {
+          "option": "BIOS 设置"
+        },
+        {
+          "option": "电子邮件附件",
+          "is_answer": true
+        },
+        {
+          "option": "硬件升级"
+        }
+      ]
+    },
+    {
+      "question": "病毒和蠕虫之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "蠕虫无法复制"
+        },
+        {
+          "option": "蠕虫总是更危险"
+        },
+        {
+          "option": "病毒需要宿主，蠕虫不需要",
+          "is_answer": true
+        },
+        {
+          "option": "病毒总是恶意的"
+        }
+      ]
+    },
+    {
+      "question": "哪种恶意软件类型专门用于加密文件并要求付款？",
+      "options": [
+        {
+          "option": "勒索软件",
+          "is_answer": true
+        },
+        {
+          "option": "Rootkit"
+        },
+        {
+          "option": "广告软件"
+        },
+        {
+          "option": "间谍软件"
+        }
+      ]
+    },
+    {
+      "question": "恶意软件后门的目的是什么？",
+      "options": [
+        {
+          "option": "为了加快计算机的运行速度"
+        },
+        {
+          "option": "绕过远程访问身份验证",
+          "is_answer": true
+        },
+        {
+          "option": "提高系统安全性"
+        },
+        {
+          "option": "删除临时文件"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是恶意软件感染的常见症状？",
+      "options": [
+        {
+          "option": "提高电池寿命"
+        },
+        {
+          "option": "更快的互联网速度"
+        },
+        {
+          "option": "显示更清晰"
+        },
+        {
+          "option": "系统速度变慢和崩溃",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "恶意软件中的“植入程序”是什么？",
+      "options": [
+        {
+          "option": "防火墙的一种"
+        },
+        {
+          "option": "安全的加密算法"
+        },
+        {
+          "option": "清除病毒的工具"
+        },
+        {
+          "option": "安装其他恶意软件的程序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪些恶意软件经常被用来创建僵尸网络？",
+      "options": [
+        {
+          "option": "广告软件"
+        },
+        {
+          "option": "键盘记录器"
+        },
+        {
+          "option": "蠕虫",
+          "is_answer": true
+        },
+        {
+          "option": "逻辑炸弹"
+        }
+      ]
+    },
+    {
+      "question": "使用盗版软件的主要风险是什么？",
+      "options": [
+        {
+          "option": "法律保护"
+        },
+        {
+          "option": "恶意软件感染概率高",
+          "is_answer": true
+        },
+        {
+          "option": "更好的性能"
+        },
+        {
+          "option": "免费技术支持"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是用于传播恶意软件的社会工程形式？",
+      "options": [
+        {
+          "option": "加密"
+        },
+        {
+          "option": "调试"
+        },
+        {
+          "option": "网络钓鱼",
+          "is_answer": true
+        },
+        {
+          "option": "压缩"
+        }
+      ]
+    },
+    {
+      "question": "防病毒程序主要做什么？",
+      "options": [
+        {
+          "option": "管理网络带宽"
+        },
+        {
+          "option": "加密硬盘"
+        },
+        {
+          "option": "提高CPU速度"
+        },
+        {
+          "option": "检测并删除恶意软件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "恶意软件分析中沙箱的用途是什么？",
+      "options": [
+        {
+          "option": "阻止所有互联网流量"
+        },
+        {
+          "option": "加速操作系统"
+        },
+        {
+          "option": "安全地执行和观察恶意软件",
+          "is_answer": true
+        },
+        {
+          "option": "永久删除文件"
+        }
+      ]
+    },
+    {
+      "question": "哪个数学问题构成了 RSA 算法安全性的基础？",
+      "options": [
+        {
+          "option": "椭圆曲线离散对数"
+        },
+        {
+          "option": "整数因式分解",
+          "is_answer": true
+        },
+        {
+          "option": "子集和问题"
+        },
+        {
+          "option": "离散对数问题"
+        }
+      ]
+    },
+    {
+      "question": "Diffie-Hellman 密钥交换协议的主要目的是什么？",
+      "options": [
+        {
+          "option": "通过不安全的通道建立共享秘密",
+          "is_answer": true
+        },
+        {
+          "option": "验证用户的身份"
+        },
+        {
+          "option": "提供数字签名"
+        },
+        {
+          "option": "加密大量数据"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 ECC 相对于 RSA 的优势？",
+      "options": [
+        {
+          "option": "大数据加密速度更快"
+        },
+        {
+          "option": "较小的密钥大小可实现同等的安全性",
+          "is_answer": true
+        },
+        {
+          "option": "更简单的数学实现"
+        },
+        {
+          "option": "对量子计算的抵抗"
+        }
+      ]
+    },
+    {
+      "question": "在非对称加密系统中，公钥有什么用？",
+      "options": [
+        {
+          "option": "解密和数字签名"
+        },
+        {
+          "option": "存储私钥"
+        },
+        {
+          "option": "加密和签名验证",
+          "is_answer": true
+        },
+        {
+          "option": "仅生成密钥"
+        }
+      ]
+    },
+    {
+      "question": "哪种算法主要用于数字签名而不是加密？",
+      "options": [
+        {
+          "option": "埃尔加马尔"
+        },
+        {
+          "option": "RSA"
+        },
+        {
+          "option": "DSA",
+          "is_answer": true
+        },
+        {
+          "option": "ECC"
+        }
+      ]
+    },
+    {
+      "question": "如果私钥在非对称系统中被泄露会发生什么？",
+      "options": [
+        {
+          "option": "算法失效"
+        },
+        {
+          "option": "数据保持加密状态"
+        },
+        {
+          "option": "整个通信的安全性丧失",
+          "is_answer": true
+        },
+        {
+          "option": "只需要更改公钥"
+        }
+      ]
+    },
+    {
+      "question": "ECC 的基础是哪个数学概念？",
+      "options": [
+        {
+          "option": "乘法群中的离散对数"
+        },
+        {
+          "option": "有限域上椭圆曲线的代数结构",
+          "is_answer": true
+        },
+        {
+          "option": "素数分解"
+        },
+        {
+          "option": "模幂"
+        }
+      ]
+    },
+    {
+      "question": "证书颁发机构 (CA) 在公钥基础设施中的作用是什么？",
+      "options": [
+        {
+          "option": "用于存储用户的密码"
+        },
+        {
+          "option": "加密数据传输"
+        },
+        {
+          "option": "验证公钥并将其绑定到身份",
+          "is_answer": true
+        },
+        {
+          "option": "为用户生成私钥"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是经常与非对称加密一起使用的对称加密算法？",
+      "options": [
+        {
+          "option": "AES",
+          "is_answer": true
+        },
+        {
+          "option": "ECC"
+        },
+        {
+          "option": "RSA"
+        },
+        {
+          "option": "迪菲-赫尔曼"
+        }
+      ]
+    },
+    {
+      "question": "未经身份验证的 Diffie-Hellman 密钥交换的主要漏洞是什么？",
+      "options": [
+        {
+          "option": "SQL注入"
+        },
+        {
+          "option": "字典攻击"
+        },
+        {
+          "option": "暴力攻击"
+        },
+        {
+          "option": "中间人攻击",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在RSA中，公钥和私钥之间是什么关系？",
+      "options": [
+        {
+          "option": "它们在数学上是相关的",
+          "is_answer": true
+        },
+        {
+          "option": "它们是相同的"
+        },
+        {
+          "option": "他们是完全独立的"
+        },
+        {
+          "option": "一个是另一个的倒数"
+        }
+      ]
+    },
+    {
+      "question": "数字签名的主要目的是什么？",
+      "options": [
+        {
+          "option": "提高传输速度"
+        },
+        {
+          "option": "隐藏消息内容"
+        },
+        {
+          "option": "压缩数据"
+        },
+        {
+          "option": "确保真实性和完整性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个参数在 Diffie-Hellman 交换中公开共享？",
+      "options": [
+        {
+          "option": "素数模数和生成元",
+          "is_answer": true
+        },
+        {
+          "option": "会话密钥"
+        },
+        {
+          "option": "最后的共同秘密"
+        },
+        {
+          "option": "双方私钥"
+        }
+      ]
+    },
+    {
+      "question": "使用混合密码系统的主要优点是什么？",
+      "options": [
+        {
+          "option": "无需钥匙"
+        },
+        {
+          "option": "减少密文的大小"
+        },
+        {
+          "option": "增加密钥长度"
+        },
+        {
+          "option": "结合对称的速度和非对称的安全性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是数字签名的标准？",
+      "options": [
+        {
+          "option": "DSA",
+          "is_answer": true
+        },
+        {
+          "option": "AES"
+        },
+        {
+          "option": "迪菲-赫尔曼"
+        },
+        {
+          "option": "DES"
+        }
+      ]
+    },
+    {
+      "question": "数字签名中哈希函数的主要作用是什么？",
+      "options": [
+        {
+          "option": "加密消息"
+        },
+        {
+          "option": "创建消息的固定大小摘要",
+          "is_answer": true
+        },
+        {
+          "option": "生成私钥"
+        },
+        {
+          "option": "压缩消息以进行存储"
+        }
+      ]
+    },
+    {
+      "question": "为什么对于移动设备来说 ECC 被认为比 RSA 更高效？",
+      "options": [
+        {
+          "option": "更高的内存使用率"
+        },
+        {
+          "option": "降低计算开销",
+          "is_answer": true
+        },
+        {
+          "option": "更大的钥匙尺寸"
+        },
+        {
+          "option": "需要更多电力"
+        }
+      ]
+    },
+    {
+      "question": "RSA 中“模数”的用途是什么？",
+      "options": [
+        {
+          "option": "这是私钥"
+        },
+        {
+          "option": "它用于直接加密消息"
+        },
+        {
+          "option": "它定义了密钥空间的大小",
+          "is_answer": true
+        },
+        {
+          "option": "它充当密码"
+        }
+      ]
+    },
+    {
+      "question": "使用哪个密钥来解密使用公钥加密的消息？",
+      "options": [
+        {
+          "option": "相同的公钥"
+        },
+        {
+          "option": "发送者的公钥"
+        },
+        {
+          "option": "对称会话密钥"
+        },
+        {
+          "option": "对应的私钥",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "加密哈希函数的主要安全属性是什么？",
+      "options": [
+        {
+          "option": "公钥可访问性"
+        },
+        {
+          "option": "耐碰撞",
+          "is_answer": true
+        },
+        {
+          "option": "可逆性"
+        },
+        {
+          "option": "基于密钥的加密"
+        }
+      ]
+    },
+    {
+      "question": "加密哈希函数的哪个属性确保在计算上无法找到产生相同哈希输出的两个不同输入？",
+      "options": [
+        {
+          "option": "耐碰撞",
+          "is_answer": true
+        },
+        {
+          "option": "抗原像性"
+        },
+        {
+          "option": "雪崩效应"
+        },
+        {
+          "option": "第二原像抗性"
+        }
+      ]
+    },
+    {
+      "question": "在对密码进行哈希处理之前添加“盐”的主要目的是什么？",
+      "options": [
+        {
+          "option": "确保数据完整性"
+        },
+        {
+          "option": "增加哈希长度"
+        },
+        {
+          "option": "加快哈希过程"
+        },
+        {
+          "option": "防止彩虹表攻击",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪个哈希函数因冲突漏洞而被视为在密码学上被破坏？",
+      "options": [
+        {
+          "option": "MD5",
+          "is_answer": true
+        },
+        {
+          "option": "SHA-256"
+        },
+        {
+          "option": "布莱克2"
+        },
+        {
+          "option": "SHA-3"
+        }
+      ]
+    },
+    {
+      "question": "在加密安全的背景下，HMAC 代表什么？",
+      "options": [
+        {
+          "option": "基于哈希的消息验证码",
+          "is_answer": true
+        },
+        {
+          "option": "基于哈希的消息算法代码"
+        },
+        {
+          "option": "基于哈希的消息访问控制"
+        },
+        {
+          "option": "基于哈希的内存验证码"
+        }
+      ]
+    },
+    {
+      "question": "哪个哈希函数是 SHA-2 系列的成员？",
+      "options": [
+        {
+          "option": "MD5"
+        },
+        {
+          "option": "RIPEMD-160"
+        },
+        {
+          "option": "SHA-256",
+          "is_answer": true
+        },
+        {
+          "option": "SHA-1"
+        }
+      ]
+    },
+    {
+      "question": "彩虹桌主要用途是什么？",
+      "options": [
+        {
+          "option": "存储加密数据"
+        },
+        {
+          "option": "反转加密哈希值",
+          "is_answer": true
+        },
+        {
+          "option": "生成随机数"
+        },
+        {
+          "option": "压缩大文件"
+        }
+      ]
+    },
+    {
+      "question": "哪个属性可以确保输入的微小变化会产生显着不同的哈希输出？",
+      "options": [
+        {
+          "option": "固定输出长度"
+        },
+        {
+          "option": "雪崩效应",
+          "is_answer": true
+        },
+        {
+          "option": "耐碰撞"
+        },
+        {
+          "option": "抗原像性"
+        }
+      ]
+    },
+    {
+      "question": "SHA-3 基于哪种构造？",
+      "options": [
+        {
+          "option": "替换-排列网络"
+        },
+        {
+          "option": "海绵结构",
+          "is_answer": true
+        },
+        {
+          "option": "Merkle-Damgard 构造"
+        },
+        {
+          "option": "菲斯特网络"
+        }
+      ]
+    },
+    {
+      "question": "使用具有哈希函数的盐的主要安全优势是什么？",
+      "options": [
+        {
+          "option": "它使得彩虹表等预计算攻击无效",
+          "is_answer": true
+        },
+        {
+          "option": "它提高了散列的速度"
+        },
+        {
+          "option": "它使哈希输出更短"
+        },
+        {
+          "option": "它允许更容易解密"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是安全加密哈希函数的特征？",
+      "options": [
+        {
+          "option": "确定性",
+          "is_answer": true
+        },
+        {
+          "option": "可变输出长度"
+        },
+        {
+          "option": "可逆"
+        },
+        {
+          "option": "按键相关输出"
+        }
+      ]
+    },
+    {
+      "question": "SHA-256 的输出长度是多少？",
+      "options": [
+        {
+          "option": "256位",
+          "is_answer": true
+        },
+        {
+          "option": "160位"
+        },
+        {
+          "option": "512位"
+        },
+        {
+          "option": "128位"
+        }
+      ]
+    },
+    {
+      "question": "哪种攻击涉及尝试每种可能的组合来查找哈希的原始输入？",
+      "options": [
+        {
+          "option": "碰撞攻击"
+        },
+        {
+          "option": "暴力攻击",
+          "is_answer": true
+        },
+        {
+          "option": "彩虹桌攻击"
+        },
+        {
+          "option": "字典攻击"
+        }
+      ]
+    },
+    {
+      "question": "为什么 SHA-1 被认为对于数字签名不安全？",
+      "options": [
+        {
+          "option": "容易受到碰撞攻击",
+          "is_answer": true
+        },
+        {
+          "option": "太慢了"
+        },
+        {
+          "option": "它需要一个秘密密钥"
+        },
+        {
+          "option": "它产生太大的输出"
+        }
+      ]
+    },
+    {
+      "question": "消息验证码 (MAC) 的主要用途是什么？",
+      "options": [
+        {
+          "option": "压缩数据"
+        },
+        {
+          "option": "加密消息"
+        },
+        {
+          "option": "生成公钥"
+        },
+        {
+          "option": "验证完整性和真实性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是加密哈希函数的常见用例？",
+      "options": [
+        {
+          "option": "图像渲染"
+        },
+        {
+          "option": "网络路由"
+        },
+        {
+          "option": "密码存储",
+          "is_answer": true
+        },
+        {
+          "option": "数据压缩"
+        }
+      ]
+    },
+    {
+      "question": "如果两个不同的输入产生相同的哈希输出会发生什么？",
+      "options": [
+        {
+          "option": "哈希值无效"
+        },
+        {
+          "option": "系统崩溃"
+        },
+        {
+          "option": "加密失败"
+        },
+        {
+          "option": "发生碰撞",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个哈希函数以抵抗长度扩展攻击而闻名？",
+      "options": [
+        {
+          "option": "SHA-256"
+        },
+        {
+          "option": "SHA-3",
+          "is_answer": true
+        },
+        {
+          "option": "SHA-1"
+        },
+        {
+          "option": "MD5"
+        }
+      ]
+    },
+    {
+      "question": "哈希函数中“雪崩效应”的主要作用是什么？",
+      "options": [
+        {
+          "option": "减少哈希值的大小"
+        },
+        {
+          "option": "确保小的输入变化引起大的输出变化",
+          "is_answer": true
+        },
+        {
+          "option": "使哈希函数更快"
+        },
+        {
+          "option": "允许轻松逆转哈希值"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是安全哈希函数的要求？",
+      "options": [
+        {
+          "option": "抗原像性",
+          "is_answer": true
+        },
+        {
+          "option": "可变输出尺寸"
+        },
+        {
+          "option": "轻松反转"
+        },
+        {
+          "option": "计算复杂度低"
+        }
+      ]
+    },
+    {
+      "question": "哈希函数和加密算法之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "哈希函数使用键"
+        },
+        {
+          "option": "加密更安全"
+        },
+        {
+          "option": "哈希函数是单向的，而加密是双向的",
+          "is_answer": true
+        },
+        {
+          "option": "哈希函数更快"
+        }
+      ]
+    },
+    {
+      "question": "X.509 证书中的哪个字段标识了向其颁发证书的实体？",
+      "options": [
+        {
+          "option": "有效性"
+        },
+        {
+          "option": "签名算法"
+        },
+        {
+          "option": "发行人"
+        },
+        {
+          "option": "主题",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PKI 中证书颁发机构 (CA) 的主要功能是什么？",
+      "options": [
+        {
+          "option": "颁发和签署数字证书",
+          "is_answer": true
+        },
+        {
+          "option": "为用户生成对称密钥"
+        },
+        {
+          "option": "管理硬件防火墙"
+        },
+        {
+          "option": "加密用户密码"
+        }
+      ]
+    },
+    {
+      "question": "CRL 在 PKI 中代表什么？",
+      "options": [
+        {
+          "option": "证书注册日志"
+        },
+        {
+          "option": "集中撤销层"
+        },
+        {
+          "option": "加密恢复链接"
+        },
+        {
+          "option": "证书吊销列表",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪种协议来实时检查证书的吊销状态？",
+      "options": [
+        {
+          "option": "简单网络管理协议"
+        },
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "LDAP"
+        },
+        {
+          "option": "OCSP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 TLS 握手期间，“Client Hello”消息的用途是什么？",
+      "options": [
+        {
+          "option": "发起握手并提出密码套件",
+          "is_answer": true
+        },
+        {
+          "option": "验证服务器的身份"
+        },
+        {
+          "option": "终止连接"
+        },
+        {
+          "option": "发送加密数据"
+        }
+      ]
+    },
+    {
+      "question": "X.509 证书中“颁发者”字段的用途是什么？",
+      "options": [
+        {
+          "option": "识别签署证书的 CA",
+          "is_answer": true
+        },
+        {
+          "option": "识别证书的所有者"
+        },
+        {
+          "option": "指定到期日期"
+        },
+        {
+          "option": "定义公钥算法"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种加密原语来签署数字证书？",
+      "options": [
+        {
+          "option": "仅散列"
+        },
+        {
+          "option": "对称加密"
+        },
+        {
+          "option": "数字签名",
+          "is_answer": true
+        },
+        {
+          "option": "隐写术"
+        }
+      ]
+    },
+    {
+      "question": "与 CRL 相比，使用 OCSP 的主要好处是什么？",
+      "options": [
+        {
+          "option": "更好的加密强度"
+        },
+        {
+          "option": "实时状态检查",
+          "is_answer": true
+        },
+        {
+          "option": "较小的证书尺寸"
+        },
+        {
+          "option": "不需要CA"
+        }
+      ]
+    },
+    {
+      "question": "在TLS握手中，服务器向客户端发送什么来证明其身份？",
+      "options": [
+        {
+          "option": "数字证书",
+          "is_answer": true
+        },
+        {
+          "option": "私钥"
+        },
+        {
+          "option": "根密码"
+        },
+        {
+          "option": "会话令牌"
+        }
+      ]
+    },
+    {
+      "question": "根 CA 的作用是什么？",
+      "options": [
+        {
+          "option": "签署自己的证书和信任锚",
+          "is_answer": true
+        },
+        {
+          "option": "加密数据库文件"
+        },
+        {
+          "option": "提供互联网接入"
+        },
+        {
+          "option": "管理用户密码"
+        }
+      ]
+    },
+    {
+      "question": "证书中的数字签名常用哪种算法？",
+      "options": [
+        {
+          "option": "河豚"
+        },
+        {
+          "option": "AES"
+        },
+        {
+          "option": "DES"
+        },
+        {
+          "option": "RSA",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果证书被吊销会发生什么？",
+      "options": [
+        {
+          "option": "它被添加到 CRL 中",
+          "is_answer": true
+        },
+        {
+          "option": "已从服务器删除"
+        },
+        {
+          "option": "它成为根证书"
+        },
+        {
+          "option": "它会自动更新"
+        }
+      ]
+    },
+    {
+      "question": "证书中“有效期”的目的是什么？",
+      "options": [
+        {
+          "option": "指定加密强度"
+        },
+        {
+          "option": "定义信任的开始和结束日期",
+          "is_answer": true
+        },
+        {
+          "option": "识别服务器IP"
+        },
+        {
+          "option": "列出授权用户"
+        }
+      ]
+    },
+    {
+      "question": "TLS 握手的哪一部分涉及客户端和服务器就加密密钥达成一致？",
+      "options": [
+        {
+          "option": "终止"
+        },
+        {
+          "option": "你好交易所"
+        },
+        {
+          "option": "密钥交换",
+          "is_answer": true
+        },
+        {
+          "option": "证书交换"
+        }
+      ]
+    },
+    {
+      "question": "什么是“自签名证书”？",
+      "options": [
+        {
+          "option": "由公共 CA 签署的证书"
+        },
+        {
+          "option": "实体本身签署的证书",
+          "is_answer": true
+        },
+        {
+          "option": "没有签名的证书"
+        },
+        {
+          "option": "仅用于测试的证书"
+        }
+      ]
+    },
+    {
+      "question": "TLS 协议的主要目标是什么？",
+      "options": [
+        {
+          "option": "管理用户帐户"
+        },
+        {
+          "option": "压缩数据包"
+        },
+        {
+          "option": "通过网络进行安全通信",
+          "is_answer": true
+        },
+        {
+          "option": "提高网络速度"
+        }
+      ]
+    },
+    {
+      "question": "PKI 中的“信任锚”是什么？",
+      "options": [
+        {
+          "option": "受信任的根证书",
+          "is_answer": true
+        },
+        {
+          "option": "临时会话密钥"
+        },
+        {
+          "option": "被吊销的证书"
+        },
+        {
+          "option": "客户端防火墙"
+        }
+      ]
+    },
+    {
+      "question": "以下哪种是数字证书的常见格式？",
+      "options": [
+        {
+          "option": "可执行文件"
+        },
+        {
+          "option": "DLL"
+        },
+        {
+          "option": "质子交换膜",
+          "is_answer": true
+        },
+        {
+          "option": "国际标准化组织"
+        }
+      ]
+    },
+    {
+      "question": "证书中的“公钥”允许其他人做什么？",
+      "options": [
+        {
+          "option": "访问服务器根目录"
+        },
+        {
+          "option": "验证数字签名",
+          "is_answer": true
+        },
+        {
+          "option": "解密私钥"
+        },
+        {
+          "option": "修改证书内容"
+        }
+      ]
+    },
+    {
+      "question": "X.509 证书中“签名”字段的用途是什么？",
+      "options": [
+        {
+          "option": "用于存储用户的密码"
+        },
+        {
+          "option": "确保证书的完整性和真实性",
+          "is_answer": true
+        },
+        {
+          "option": "加密用户的数据"
+        },
+        {
+          "option": "识别硬件供应商"
+        }
+      ]
+    },
+    {
+      "question": "哪种访问控制模型根据组织内用户的角色分配权限？",
+      "options": [
+        {
+          "option": "基于角色的访问控制 (RBAC)",
+          "is_answer": true
+        },
+        {
+          "option": "基于属性的访问控制 (ABAC)"
+        },
+        {
+          "option": "自主访问控制 (DAC)"
+        },
+        {
+          "option": "强制访问控制 (MAC)"
+        }
+      ]
+    },
+    {
+      "question": "在强制访问控制（MAC）中，谁决定访问权限？",
+      "options": [
+        {
+          "option": "数据拥有者"
+        },
+        {
+          "option": "系统策略/管理员",
+          "is_answer": true
+        },
+        {
+          "option": "最终用户"
+        },
+        {
+          "option": "应用开发商"
+        }
+      ]
+    },
+    {
+      "question": "哪个身份验证因素被视为“你的身份”？",
+      "options": [
+        {
+          "option": "安全令牌"
+        },
+        {
+          "option": "密码"
+        },
+        {
+          "option": "生物识别技术",
+          "is_answer": true
+        },
+        {
+          "option": "密码"
+        }
+      ]
+    },
+    {
+      "question": "单点登录 (SSO) 的主要目的是什么？",
+      "options": [
+        {
+          "option": "限制对单个应用程序的访问"
+        },
+        {
+          "option": "允许用户使用一组凭据访问多个系统",
+          "is_answer": true
+        },
+        {
+          "option": "增加密码的复杂性"
+        },
+        {
+          "option": "加密静态数据"
+        }
+      ]
+    },
+    {
+      "question": "哪种访问控制模型使用环境条件和用户属性来授予访问权限？",
+      "options": [
+        {
+          "option": "基于属性的访问控制 (ABAC)",
+          "is_answer": true
+        },
+        {
+          "option": "自主访问控制 (DAC)"
+        },
+        {
+          "option": "基于角色的访问控制 (RBAC)"
+        },
+        {
+          "option": "强制访问控制 (MAC)"
+        }
+      ]
+    },
+    {
+      "question": "在自主访问控制 (DAC) 中，谁有权授予对资源的访问权限？",
+      "options": [
+        {
+          "option": "保安员"
+        },
+        {
+          "option": "资源的所有者",
+          "is_answer": true
+        },
+        {
+          "option": "网络管理员"
+        },
+        {
+          "option": "系统管理员"
+        }
+      ]
+    },
+    {
+      "question": "多重身份验证 (MFA) 的主要好处是什么？",
+      "options": [
+        {
+          "option": "消除对密码的需要"
+        },
+        {
+          "option": "减少服务器负载"
+        },
+        {
+          "option": "使登录速度更快"
+        },
+        {
+          "option": "除了密码之外还添加了安全层",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪种是常见的生物识别认证方法？",
+      "options": [
+        {
+          "option": "一次性密码 (OTP)"
+        },
+        {
+          "option": "密码复杂度"
+        },
+        {
+          "option": "安全问题"
+        },
+        {
+          "option": "指纹扫描",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "访问控制中的“最小权限”原则意味着什么？",
+      "options": [
+        {
+          "option": "应根据资历授予访问权限"
+        },
+        {
+          "option": "用户应仅拥有执行其工作所需的最低访问权限",
+          "is_answer": true
+        },
+        {
+          "option": "密码应每周更改一次"
+        },
+        {
+          "option": "用户应该有权访问所有系统文件"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是“您拥有的东西”身份验证的示例？",
+      "options": [
+        {
+          "option": "视网膜扫描"
+        },
+        {
+          "option": "密码"
+        },
+        {
+          "option": "语音识别"
+        },
+        {
+          "option": "智能卡",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "密码存储中的“盐”是什么？",
+      "options": [
+        {
+          "option": "密码长度的安全策略"
+        },
+        {
+          "option": "一种加密算法"
+        },
+        {
+          "option": "在散列之前添加到密码的随机数据",
+          "is_answer": true
+        },
+        {
+          "option": "一种重置密码的方法"
+        }
+      ]
+    },
+    {
+      "question": "哪种身份验证方法使用物理令牌生成临时代码？",
+      "options": [
+        {
+          "option": "硬件令牌",
+          "is_answer": true
+        },
+        {
+          "option": "单点登录"
+        },
+        {
+          "option": "生物识别技术"
+        },
+        {
+          "option": "基于知识的认证"
+        }
+      ]
+    },
+    {
+      "question": "使用默认密码的主要风险是什么？",
+      "options": [
+        {
+          "option": "它们很容易被攻击者猜到或知道",
+          "is_answer": true
+        },
+        {
+          "option": "它们与 MFA 不兼容"
+        },
+        {
+          "option": "它们太长以至于记不住"
+        },
+        {
+          "option": "他们需要频繁更新"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是“您知道的事情”的验证因素？",
+      "options": [
+        {
+          "option": "智能卡"
+        },
+        {
+          "option": "人脸识别"
+        },
+        {
+          "option": "指纹"
+        },
+        {
+          "option": "密码",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "身份验证中“重放攻击”的目的是什么？",
+      "options": [
+        {
+          "option": "窃取生物识别数据"
+        },
+        {
+          "option": "绕过防火墙"
+        },
+        {
+          "option": "使用暴力破解密码"
+        },
+        {
+          "option": "拦截并重新发送有效的认证数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种访问控制模型通常被描述为“需要知道”？",
+      "options": [
+        {
+          "option": "自主访问控制 (DAC)"
+        },
+        {
+          "option": "基于属性的访问控制 (ABAC)"
+        },
+        {
+          "option": "基于角色的访问控制 (RBAC)"
+        },
+        {
+          "option": "强制访问控制 (MAC)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SSO 中身份提供商 (IdP) 的主要功能是什么？",
+      "options": [
+        {
+          "option": "以纯文本形式存储用户密码"
+        },
+        {
+          "option": "管理网络流量"
+        },
+        {
+          "option": "加密硬盘"
+        },
+        {
+          "option": "验证用户身份并颁发令牌",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是生物特征认证的缺点？",
+      "options": [
+        {
+          "option": "使用起来太慢"
+        },
+        {
+          "option": "根本不安全"
+        },
+        {
+          "option": "每次登录都需要密码"
+        },
+        {
+          "option": "生物识别数据一旦泄露就无法轻易更改",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“帐户锁定”政策的目的是什么？",
+      "options": [
+        {
+          "option": "删除不活动的用户帐户"
+        },
+        {
+          "option": "限制对特定 IP 地址的访问"
+        },
+        {
+          "option": "通过在尝试失败后锁定帐户来防止暴力攻击",
+          "is_answer": true
+        },
+        {
+          "option": "强制用户更改密码"
+        }
+      ]
+    },
+    {
+      "question": "哪种协议通常用于 SSO 实现？",
+      "options": [
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "邮件传输协议"
+        },
+        {
+          "option": "文件传输协议"
+        },
+        {
+          "option": "SAML（安全断言标记语言）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的防火墙会检查活动连接的状态以做出过滤决策？",
+      "options": [
+        {
+          "option": "状态检测防火墙",
+          "is_answer": true
+        },
+        {
+          "option": "包过滤防火墙"
+        },
+        {
+          "option": "应用层防火墙"
+        },
+        {
+          "option": "代理防火墙"
+        }
+      ]
+    },
+    {
+      "question": "IDS 和 IPS 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "IDS基于硬件，IPS基于软件"
+        },
+        {
+          "option": "没有功能上的区别"
+        },
+        {
+          "option": "IPS可以主动拦截攻击，而IDS只能检测攻击",
+          "is_answer": true
+        },
+        {
+          "option": "IPS仅用于内部网络，IDS用于外部网络"
+        }
+      ]
+    },
+    {
+      "question": "DMZ（非军事区）的主要目的是什么？",
+      "options": [
+        {
+          "option": "充当主防火墙"
+        },
+        {
+          "option": "将面向公众的服务与内部网络隔离",
+          "is_answer": true
+        },
+        {
+          "option": "存储加密备份"
+        },
+        {
+          "option": "提高互联网速度"
+        }
+      ]
+    },
+    {
+      "question": "哪种设备是专门设计用于暴露在互联网上以吸引和研究攻击者的？",
+      "options": [
+        {
+          "option": "开关"
+        },
+        {
+          "option": "路由器"
+        },
+        {
+          "option": "堡垒主机"
+        },
+        {
+          "option": "蜜罐",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是堡垒主机？",
+      "options": [
+        {
+          "option": "恶意软件的一种"
+        },
+        {
+          "option": "暴露于不受信任网络的强化服务器",
+          "is_answer": true
+        },
+        {
+          "option": "无线接入点"
+        },
+        {
+          "option": "A 网线类型"
+        }
+      ]
+    },
+    {
+      "question": "哪种防火墙类型主要在应用层（第 7 层）运行？",
+      "options": [
+        {
+          "option": "包过滤防火墙"
+        },
+        {
+          "option": "电路级网关"
+        },
+        {
+          "option": "状态检测防火墙"
+        },
+        {
+          "option": "WAF（Web 应用程序防火墙）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "基本包过滤防火墙的主要限制是什么？",
+      "options": [
+        {
+          "option": "它需要太多内存"
+        },
+        {
+          "option": "太慢了"
+        },
+        {
+          "option": "它无法阻止 IP 地址"
+        },
+        {
+          "option": "它不检查有效负载或连接状态",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种安全措施最适合防范 SQL 注入攻击？",
+      "options": [
+        {
+          "option": "包过滤"
+        },
+        {
+          "option": "蜜罐"
+        },
+        {
+          "option": "入侵检测系统"
+        },
+        {
+          "option": "WAF",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IDS（入侵检测系统）的主要功能是什么？",
+      "options": [
+        {
+          "option": "监控网络流量是否存在可疑活动",
+          "is_answer": true
+        },
+        {
+          "option": "阻止所有传入流量"
+        },
+        {
+          "option": "加密所有数据包"
+        },
+        {
+          "option": "更换防火墙"
+        }
+      ]
+    },
+    {
+      "question": "堡垒主机通常位于网络架构中的什么位置？",
+      "options": [
+        {
+          "option": "在内部防火墙后面"
+        },
+        {
+          "option": "内部数据库服务器内部"
+        },
+        {
+          "option": "在非军事区",
+          "is_answer": true
+        },
+        {
+          "option": "在用户的本地计算机上"
+        }
+      ]
+    },
+    {
+      "question": "IDS 中的“误报”是什么？",
+      "options": [
+        {
+          "option": "一次成功的黑客攻击"
+        },
+        {
+          "option": "系统崩溃"
+        },
+        {
+          "option": "系统忽略的恶意流量"
+        },
+        {
+          "option": "合法流量被标记为恶意",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项属于被动安全防御？",
+      "options": [
+        {
+          "option": "防火墙"
+        },
+        {
+          "option": "WAF"
+        },
+        {
+          "option": "IPS"
+        },
+        {
+          "option": "入侵检测系统",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“高交互”蜜罐的目的是什么？",
+      "options": [
+        {
+          "option": "简单地阻塞交通"
+        },
+        {
+          "option": "提供真实的环境来捕获复杂的攻击者行为",
+          "is_answer": true
+        },
+        {
+          "option": "充当路由器"
+        },
+        {
+          "option": "用于存储用户密码"
+        }
+      ]
+    },
+    {
+      "question": "哪种防火墙功能允许基于 IP 和端口等预定义规则的流量？",
+      "options": [
+        {
+          "option": "加密"
+        },
+        {
+          "option": "深度包检测"
+        },
+        {
+          "option": "包过滤",
+          "is_answer": true
+        },
+        {
+          "option": "负载均衡"
+        }
+      ]
+    },
+    {
+      "question": "DMZ 配置错误的主要风险是什么？",
+      "options": [
+        {
+          "option": "内网暴露",
+          "is_answer": true
+        },
+        {
+          "option": "网速慢"
+        },
+        {
+          "option": "延迟增加"
+        },
+        {
+          "option": "数据备份丢失"
+        }
+      ]
+    },
+    {
+      "question": "哪种协议通常用于安全地管理堡垒主机？",
+      "options": [
+        {
+          "option": "远程登录"
+        },
+        {
+          "option": "SSH",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "文件传输协议"
+        }
+      ]
+    },
+    {
+      "question": "WAF 专门防御什么？",
+      "options": [
+        {
+          "option": "停电"
+        },
+        {
+          "option": "网线损坏"
+        },
+        {
+          "option": "物理硬件盗窃"
+        },
+        {
+          "option": "XSS 和 SQLi 等 Web 应用程序漏洞",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在状态防火墙中，“状态表”有什么用？",
+      "options": [
+        {
+          "option": "跟踪活动连接",
+          "is_answer": true
+        },
+        {
+          "option": "记录系统错误"
+        },
+        {
+          "option": "缓存网页"
+        },
+        {
+          "option": "存储用户密码"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是堡垒主机的特征？",
+      "options": [
+        {
+          "option": "运行所有可能的应用程序"
+        },
+        {
+          "option": "最大开放端口数"
+        },
+        {
+          "option": "安装最少的服务以减少攻击面",
+          "is_answer": true
+        },
+        {
+          "option": "无防火墙保护"
+        }
+      ]
+    },
+    {
+      "question": "基于网络的 IDS 和基于主机的 IDS 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "没有什么区别"
+        },
+        {
+          "option": "基于网络更快"
+        },
+        {
+          "option": "基于网络的监控流量，基于主机的监控系统日志/文件",
+          "is_answer": true
+        },
+        {
+          "option": "基于主机的更便宜"
+        }
+      ]
+    },
+    {
+      "question": "哪种 VPN 协议以其高性能和使用噪声协议框架的现代代码库而闻名？",
+      "options": [
+        {
+          "option": "线卫",
+          "is_answer": true
+        },
+        {
+          "option": "网络安全协议"
+        },
+        {
+          "option": "PPTP"
+        },
+        {
+          "option": "开放VPN"
+        }
+      ]
+    },
+    {
+      "question": "哪种协议使用 TLS/SSL 来保护 Web 服务器和浏览器之间的数据传输？",
+      "options": [
+        {
+          "option": "HTTPS",
+          "is_answer": true
+        },
+        {
+          "option": "FTPS"
+        },
+        {
+          "option": "SFTP"
+        },
+        {
+          "option": "SSH"
+        }
+      ]
+    },
+    {
+      "question": "SSH（安全外壳）的主要目的是什么？",
+      "options": [
+        {
+          "option": "通过 FTP 传输文件"
+        },
+        {
+          "option": "VPN 隧道创建"
+        },
+        {
+          "option": "网页加密"
+        },
+        {
+          "option": "安全的远程登录和命令执行",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种协议通过 SSH 连接提供文件传输功能？",
+      "options": [
+        {
+          "option": "HTTPS"
+        },
+        {
+          "option": "FTPS"
+        },
+        {
+          "option": "SCP"
+        },
+        {
+          "option": "SFTP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IPsec 主要在 OSI 模型的哪一层运行？",
+      "options": [
+        {
+          "option": "应用层"
+        },
+        {
+          "option": "网络层",
+          "is_answer": true
+        },
+        {
+          "option": "传输层"
+        },
+        {
+          "option": "数据链路层"
+        }
+      ]
+    },
+    {
+      "question": "哪种协议使用 TLS/SSL 加密来保护 FTP 流量？",
+      "options": [
+        {
+          "option": "FTPS",
+          "is_answer": true
+        },
+        {
+          "option": "SFTP"
+        },
+        {
+          "option": "HTTPS"
+        },
+        {
+          "option": "SSH"
+        }
+      ]
+    },
+    {
+      "question": "OpenVPN 通常使用哪个库来实现其加密功能？",
+      "options": [
+        {
+          "option": "自由SSL"
+        },
+        {
+          "option": "无聊的SSL"
+        },
+        {
+          "option": "开放式SSL",
+          "is_answer": true
+        },
+        {
+          "option": "GnuTLS"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 WireGuard 相对于 OpenVPN 的主要优势？",
+      "options": [
+        {
+          "option": "使用更多的CPU资源"
+        },
+        {
+          "option": "支持更多遗留协议"
+        },
+        {
+          "option": "更小的代码库和更快的性能",
+          "is_answer": true
+        },
+        {
+          "option": "配置复杂度较高"
+        }
+      ]
+    },
+    {
+      "question": "HTTPS 中的“S”代表什么？",
+      "options": [
+        {
+          "option": "安全",
+          "is_answer": true
+        },
+        {
+          "option": "插座"
+        },
+        {
+          "option": "标准型"
+        },
+        {
+          "option": "系统"
+        }
+      ]
+    },
+    {
+      "question": "哪种协议因其强大的身份验证机制而常用于站点到站点 VPN？",
+      "options": [
+        {
+          "option": "网络安全协议",
+          "is_answer": true
+        },
+        {
+          "option": "线卫"
+        },
+        {
+          "option": "PPTP"
+        },
+        {
+          "option": "L2TP"
+        }
+      ]
+    },
+    {
+      "question": "哪种加密协议是 SSL 的后继者？",
+      "options": [
+        {
+          "option": "传输层安全协议",
+          "is_answer": true
+        },
+        {
+          "option": "SSH"
+        },
+        {
+          "option": "网络安全协议"
+        },
+        {
+          "option": "IKEv2"
+        }
+      ]
+    },
+    {
+      "question": "SSH中，用什么来验证服务器的身份？",
+      "options": [
+        {
+          "option": "主机密钥",
+          "is_answer": true
+        },
+        {
+          "option": "用户密码"
+        },
+        {
+          "option": "IP地址"
+        },
+        {
+          "option": "数字证书"
+        }
+      ]
+    },
+    {
+      "question": "哪种协议被认为不安全并且应避免用于 VPN 连接？",
+      "options": [
+        {
+          "option": "PPTP",
+          "is_answer": true
+        },
+        {
+          "option": "网络安全协议"
+        },
+        {
+          "option": "线卫"
+        },
+        {
+          "option": "开放VPN"
+        }
+      ]
+    },
+    {
+      "question": "SFTP 的默认端口是什么？",
+      "options": [
+        {
+          "option": "80"
+        },
+        {
+          "option": "443"
+        },
+        {
+          "option": "22",
+          "is_answer": true
+        },
+        {
+          "option": "21"
+        }
+      ]
+    },
+    {
+      "question": "哪种 VPN 协议同时支持 UDP 和 TCP 传输模式？",
+      "options": [
+        {
+          "option": "线卫"
+        },
+        {
+          "option": "PPTP"
+        },
+        {
+          "option": "开放VPN",
+          "is_answer": true
+        },
+        {
+          "option": "网络安全协议"
+        }
+      ]
+    },
+    {
+      "question": "IKEv2协议在IPsec中的主要功能是什么？",
+      "options": [
+        {
+          "option": "数据包路由"
+        },
+        {
+          "option": "用户认证"
+        },
+        {
+          "option": "密钥交换和安全关联管理",
+          "is_answer": true
+        },
+        {
+          "option": "数据加密"
+        }
+      ]
+    },
+    {
+      "question": "哪种协议用于保护 Web 流量并需要来自证书颁发机构的证书？",
+      "options": [
+        {
+          "option": "HTTPS",
+          "is_answer": true
+        },
+        {
+          "option": "SFTP"
+        },
+        {
+          "option": "FTPS"
+        },
+        {
+          "option": "SSH"
+        }
+      ]
+    },
+    {
+      "question": "“完美前向保密”(PFS) 在安全协议中提供什么？",
+      "options": [
+        {
+          "option": "减少 CPU 使用率"
+        },
+        {
+          "option": "更快的数据传输"
+        },
+        {
+          "option": "简化的密钥管理"
+        },
+        {
+          "option": "确保私钥被盗时会话密钥不会受到损害",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种协议是专门设计来集成到 Linux 内核中的？",
+      "options": [
+        {
+          "option": "网络安全协议"
+        },
+        {
+          "option": "线卫",
+          "is_answer": true
+        },
+        {
+          "option": "PPTP"
+        },
+        {
+          "option": "开放VPN"
+        }
+      ]
+    },
+    {
+      "question": "SFTP 和 FTPS 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "SFTP 比 FTPS 更快"
+        },
+        {
+          "option": "SFTP需要开放更多端口"
+        },
+        {
+          "option": "SFTP 使用 SSH，而 FTPS 使用 SSL/TLS",
+          "is_answer": true
+        },
+        {
+          "option": "FTPS 比 SFTP 更安全"
+        }
+      ]
+    },
+    {
+      "question": "事件响应生命周期的哪个阶段涉及建立基线并确保工具准备就绪？",
+      "options": [
+        {
+          "option": "检测"
+        },
+        {
+          "option": "恢复"
+        },
+        {
+          "option": "准备工作",
+          "is_answer": true
+        },
+        {
+          "option": "遏制"
+        }
+      ]
+    },
+    {
+      "question": "维持数字取证监管链的主要目的是什么？",
+      "options": [
+        {
+          "option": "加快恢复过程"
+        },
+        {
+          "option": "确保证据的完整性和法庭的可采性",
+          "is_answer": true
+        },
+        {
+          "option": "对收集的数据进行加密"
+        },
+        {
+          "option": "识别攻击者的IP地址"
+        }
+      ]
+    },
+    {
+      "question": "内存取证分析什么类型的数据？",
+      "options": [
+        {
+          "option": "硬盘数据"
+        },
+        {
+          "option": "网络流量日志"
+        },
+        {
+          "option": "易失性数据（RAM）",
+          "is_answer": true
+        },
+        {
+          "option": "备份磁带"
+        }
+      ]
+    },
+    {
+      "question": "哪种遏制策略涉及将受影响的系统与网络隔离以防止进一步传播？",
+      "options": [
+        {
+          "option": "网络隔离",
+          "is_answer": true
+        },
+        {
+          "option": "数据擦除"
+        },
+        {
+          "option": "系统关闭"
+        },
+        {
+          "option": "打补丁"
+        }
+      ]
+    },
+    {
+      "question": "根据 NIST 的规定，事件响应流程的第一步是什么？",
+      "options": [
+        {
+          "option": "遏制"
+        },
+        {
+          "option": "准备工作",
+          "is_answer": true
+        },
+        {
+          "option": "鉴定"
+        },
+        {
+          "option": "根除"
+        }
+      ]
+    },
+    {
+      "question": "取证中通常使用哪种工具来获取内存？",
+      "options": [
+        {
+          "option": "元分析软件"
+        },
+        {
+          "option": "地图"
+        },
+        {
+          "option": "Wireshark"
+        },
+        {
+          "option": "FTK成像仪",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "根除阶段的主要目标是什么？",
+      "options": [
+        {
+          "option": "记录事件"
+        },
+        {
+          "option": "从备份恢复系统"
+        },
+        {
+          "option": "通知当局"
+        },
+        {
+          "option": "消除事件的根本原因",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是易失性数据源？",
+      "options": [
+        {
+          "option": "硬盘"
+        },
+        {
+          "option": "光盘"
+        },
+        {
+          "option": "内存",
+          "is_answer": true
+        },
+        {
+          "option": "USB闪存盘"
+        }
+      ]
+    },
+    {
+      "question": "事件响应流程中的“经验教训”指的是什么？",
+      "options": [
+        {
+          "option": "案发后删除所有证据"
+        },
+        {
+          "option": "创建新的防火墙规则"
+        },
+        {
+          "option": "事件后审查以改善未来的响应",
+          "is_answer": true
+        },
+        {
+          "option": "对员工进行新软件培训"
+        }
+      ]
+    },
+    {
+      "question": "哪个命令经常用于查看内存取证中的活动网络连接？",
+      "options": [
+        {
+          "option": "ip配置"
+        },
+        {
+          "option": "平"
+        },
+        {
+          "option": "追踪"
+        },
+        {
+          "option": "网络统计",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "数字取证中哈希值的用途是什么？",
+      "options": [
+        {
+          "option": "加密数据"
+        },
+        {
+          "option": "验证数据完整性",
+          "is_answer": true
+        },
+        {
+          "option": "压缩数据"
+        },
+        {
+          "option": "识别用户身份"
+        }
+      ]
+    },
+    {
+      "question": "哪个阶段涉及将系统恢复到正常运行？",
+      "options": [
+        {
+          "option": "恢复",
+          "is_answer": true
+        },
+        {
+          "option": "遏制"
+        },
+        {
+          "option": "检测"
+        },
+        {
+          "option": "准备工作"
+        }
+      ]
+    },
+    {
+      "question": "什么是“死箱”取证方法？",
+      "options": [
+        {
+          "option": "分析断电系统的存储",
+          "is_answer": true
+        },
+        {
+          "option": "分析实时内存"
+        },
+        {
+          "option": "分析云日志"
+        },
+        {
+          "option": "分析网络流量"
+        }
+      ]
+    },
+    {
+      "question": "在开始内存取证之前，哪一个是关键步骤？",
+      "options": [
+        {
+          "option": "删除临时文件"
+        },
+        {
+          "option": "确保系统未重新启动",
+          "is_answer": true
+        },
+        {
+          "option": "更改系统密码"
+        },
+        {
+          "option": "更新操作系统"
+        }
+      ]
+    },
+    {
+      "question": "检测阶段的主要目标是什么？",
+      "options": [
+        {
+          "option": "删除恶意软件"
+        },
+        {
+          "option": "恢复数据"
+        },
+        {
+          "option": "防止未来的攻击"
+        },
+        {
+          "option": "确定事件是否发生",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个文件跟踪证据的移动和处理？",
+      "options": [
+        {
+          "option": "事故报告"
+        },
+        {
+          "option": "监管链表格",
+          "is_answer": true
+        },
+        {
+          "option": "系统日志"
+        },
+        {
+          "option": "政策手册"
+        }
+      ]
+    },
+    {
+      "question": "进行现场取证的主要风险是什么？",
+      "options": [
+        {
+          "option": "加密磁盘"
+        },
+        {
+          "option": "提高网络速度"
+        },
+        {
+          "option": "改变系统状态",
+          "is_answer": true
+        },
+        {
+          "option": "丢失数据"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是遏制行动的示例？",
+      "options": [
+        {
+          "option": "安装防病毒软件"
+        },
+        {
+          "option": "备份数据"
+        },
+        {
+          "option": "撰写事件报告"
+        },
+        {
+          "option": "断开受感染服务器的网络连接",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "取证中写阻止程序的目的是什么？",
+      "options": [
+        {
+          "option": "防止数据写入证据驱动器",
+          "is_answer": true
+        },
+        {
+          "option": "对证据进行加密"
+        },
+        {
+          "option": "加快数据传输速度"
+        },
+        {
+          "option": "删除恶意文件"
+        }
+      ]
+    },
+    {
+      "question": "根除阶段之后是哪个阶段？",
+      "options": [
+        {
+          "option": "准备工作"
+        },
+        {
+          "option": "遏制"
+        },
+        {
+          "option": "恢复",
+          "is_answer": true
+        },
+        {
+          "option": "检测"
+        }
+      ]
+    },
+    {
+      "question": "渗透测试的哪个阶段涉及收集有关目标系统的信息？",
+      "options": [
+        {
+          "option": "侦察",
+          "is_answer": true
+        },
+        {
+          "option": "剥削"
+        },
+        {
+          "option": "报告"
+        },
+        {
+          "option": "后利用"
+        }
+      ]
+    },
+    {
+      "question": "哪个 Nmap 标志用于 TCP SYN 扫描？",
+      "options": [
+        {
+          "option": "-英石"
+        },
+        {
+          "option": "-sU"
+        },
+        {
+          "option": "-sS",
+          "is_answer": true
+        },
+        {
+          "option": "-sA"
+        }
+      ]
+    },
+    {
+      "question": "在安全评估中使用 Nessus 的主要目的是什么？",
+      "options": [
+        {
+          "option": "开发利用"
+        },
+        {
+          "option": "漏洞扫描",
+          "is_answer": true
+        },
+        {
+          "option": "密码破解"
+        },
+        {
+          "option": "网络嗅探"
+        }
+      ]
+    },
+    {
+      "question": "哪种框架广泛用于针对远程目标开发和执行漏洞利用代码？",
+      "options": [
+        {
+          "option": "Wireshark"
+        },
+        {
+          "option": "打嗝套件"
+        },
+        {
+          "option": "元分析软件",
+          "is_answer": true
+        },
+        {
+          "option": "开膛手约翰"
+        }
+      ]
+    },
+    {
+      "question": "VAPT 在网络安全中代表什么？",
+      "options": [
+        {
+          "option": "虚拟应用程序渗透测试"
+        },
+        {
+          "option": "漏洞评估和渗透测试",
+          "is_answer": true
+        },
+        {
+          "option": "漏洞审计和策略测试"
+        },
+        {
+          "option": "病毒分析和防护测试"
+        }
+      ]
+    },
+    {
+      "question": "哪种 Nmap 扫描类型被称为“半开放”扫描？",
+      "options": [
+        {
+          "option": "TCP连接扫描"
+        },
+        {
+          "option": "UDP扫描"
+        },
+        {
+          "option": "FIN扫描"
+        },
+        {
+          "option": "同步扫描",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 Metasploit 中，什么是“有效负载”？",
+      "options": [
+        {
+          "option": "利用后在目标系统上运行的代码",
+          "is_answer": true
+        },
+        {
+          "option": "漏洞利用模块本身"
+        },
+        {
+          "option": "一款网络扫描工具"
+        },
+        {
+          "option": "漏洞数据库"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是被动侦察技术？",
+      "options": [
+        {
+          "option": "漏洞扫描"
+        },
+        {
+          "option": "端口扫描"
+        },
+        {
+          "option": "WHOIS查询",
+          "is_answer": true
+        },
+        {
+          "option": "抢横幅"
+        }
+      ]
+    },
+    {
+      "question": "“后利用”阶段的目的是什么？",
+      "options": [
+        {
+          "option": "维持访问并收集敏感数据",
+          "is_answer": true
+        },
+        {
+          "option": "识别开放端口"
+        },
+        {
+          "option": "撰写最终报告"
+        },
+        {
+          "option": "扫描漏洞"
+        }
+      ]
+    },
+    {
+      "question": "Nmap中哪个命令用于检测目标的操作系统？",
+      "options": [
+        {
+          "option": "-O",
+          "is_answer": true
+        },
+        {
+          "option": "-sV"
+        },
+        {
+          "option": "-p"
+        },
+        {
+          "option": "-A"
+        }
+      ]
+    },
+    {
+      "question": "什么是漏洞扫描中的“误报”？",
+      "options": [
+        {
+          "option": "错过的漏洞"
+        },
+        {
+          "option": "一次成功的利用"
+        },
+        {
+          "option": "报告的漏洞实际上并不存在",
+          "is_answer": true
+        },
+        {
+          "option": "网络连接错误"
+        }
+      ]
+    },
+    {
+      "question": "哪种工具主要用于Web应用程序漏洞扫描？",
+      "options": [
+        {
+          "option": "打嗝套件",
+          "is_answer": true
+        },
+        {
+          "option": "地图"
+        },
+        {
+          "option": "元分析软件"
+        },
+        {
+          "option": "Wireshark"
+        }
+      ]
+    },
+    {
+      "question": "渗透测试的主要目标是什么？",
+      "options": [
+        {
+          "option": "立即修复所有错误"
+        },
+        {
+          "option": "监控网络流量"
+        },
+        {
+          "option": "识别并证明安全弱点",
+          "is_answer": true
+        },
+        {
+          "option": "安装防病毒软件"
+        }
+      ]
+    },
+    {
+      "question": "Nmap 标志“-sV”执行什么操作？",
+      "options": [
+        {
+          "option": "TCP SYN 扫描"
+        },
+        {
+          "option": "服务版本检测",
+          "is_answer": true
+        },
+        {
+          "option": "积极扫描"
+        },
+        {
+          "option": "操作系统检测"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是 VAPT 流程中的常见阶段？",
+      "options": [
+        {
+          "option": "硬件安装"
+        },
+        {
+          "option": "报告",
+          "is_answer": true
+        },
+        {
+          "option": "营销"
+        },
+        {
+          "option": "软件开发"
+        }
+      ]
+    },
+    {
+      "question": "Metasploit 中的“Meterpreter”是什么？",
+      "options": [
+        {
+          "option": "提供交互式 shell 访问的高级负载",
+          "is_answer": true
+        },
+        {
+          "option": "漏洞数据库"
+        },
+        {
+          "option": "防火墙绕过工具"
+        },
+        {
+          "option": "网络扫描仪"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是主动侦察活动的示例？",
+      "options": [
+        {
+          "option": "社交媒体研究"
+        },
+        {
+          "option": "搜索公共记录"
+        },
+        {
+          "option": "端口扫描",
+          "is_answer": true
+        },
+        {
+          "option": "分析 DNS 日志"
+        }
+      ]
+    },
+    {
+      "question": "“抓取横幅”技术的目的是什么？",
+      "options": [
+        {
+          "option": "删除系统日志"
+        },
+        {
+          "option": "破解密码"
+        },
+        {
+          "option": "识别端口上运行的服务和版本",
+          "is_answer": true
+        },
+        {
+          "option": "加密数据"
+        }
+      ]
+    },
+    {
+      "question": "VAPT 项目中“漏洞评估”之后是哪个阶段？",
+      "options": [
+        {
+          "option": "渗透测试",
+          "is_answer": true
+        },
+        {
+          "option": "规划"
+        },
+        {
+          "option": "报告"
+        },
+        {
+          "option": "侦察"
+        }
+      ]
+    },
+    {
+      "question": "像 Nessus 这样的漏洞扫描器的主要功能是什么？",
+      "options": [
+        {
+          "option": "执行暴力攻击"
+        },
+        {
+          "option": "识别系统中已知的安全缺陷",
+          "is_answer": true
+        },
+        {
+          "option": "隐藏网络流量"
+        },
+        {
+          "option": "创建恶意软件"
+        }
+      ]
+    },
+    {
+      "question": "EDR 解决方案的主要目的是什么？",
+      "options": [
+        {
+          "option": "持续监控和响应高级威胁",
+          "is_answer": true
+        },
+        {
+          "option": "加密硬盘数据"
+        },
+        {
+          "option": "管理用户密码策略"
+        },
+        {
+          "option": "阻止所有传入网络流量"
+        }
+      ]
+    },
+    {
+      "question": "防病毒软件使用哪种技术通过分析代码行为而不是签名来检测恶意软件？",
+      "options": [
+        {
+          "option": "启发式分析",
+          "is_answer": true
+        },
+        {
+          "option": "静态分析"
+        },
+        {
+          "option": "基于签名的检测"
+        },
+        {
+          "option": "网络分段"
+        }
+      ]
+    },
+    {
+      "question": "使用沙箱进行恶意软件分析的主要好处是什么？",
+      "options": [
+        {
+          "option": "自动删除系统日志"
+        },
+        {
+          "option": "绕过防火墙规则"
+        },
+        {
+          "option": "提高CPU性能"
+        },
+        {
+          "option": "在隔离环境中执行可疑文件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是主机强化的关键组成部分？",
+      "options": [
+        {
+          "option": "禁用不必要的服务和端口",
+          "is_answer": true
+        },
+        {
+          "option": "共享管理凭据"
+        },
+        {
+          "option": "增加内存容量"
+        },
+        {
+          "option": "安装更多浏览器扩展"
+        }
+      ]
+    },
+    {
+      "question": "基于主机的防火墙的主要目标是什么？",
+      "options": [
+        {
+          "option": "扫描磁盘上的病毒"
+        },
+        {
+          "option": "管理用户访问权限"
+        },
+        {
+          "option": "监控网络带宽使用情况"
+        },
+        {
+          "option": "控制进入和离开特定设备的流量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么补丁管理对于端点安全至关重要？",
+      "options": [
+        {
+          "option": "它提高了互联网连接速度"
+        },
+        {
+          "option": "它修复了攻击者利用的已知漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "它提高了操作系统的美感"
+        },
+        {
+          "option": "它可以防止硬件故障"
+        }
+      ]
+    },
+    {
+      "question": "在防病毒检测中，“误报”意味着什么？",
+      "options": [
+        {
+          "option": "合法软件被错误地识别为恶意软件",
+          "is_answer": true
+        },
+        {
+          "option": "扫描期间系统崩溃"
+        },
+        {
+          "option": "防病毒软件未能检测到真正的病毒"
+        },
+        {
+          "option": "病毒被成功拦截"
+        }
+      ]
+    },
+    {
+      "question": "以下哪种是设备加固的常用方法？",
+      "options": [
+        {
+          "option": "应用最小特权原则",
+          "is_answer": true
+        },
+        {
+          "option": "安装多个防病毒程序"
+        },
+        {
+          "option": "禁用所有安全更新"
+        },
+        {
+          "option": "使用默认管理员密码"
+        }
+      ]
+    },
+    {
+      "question": "EDR 的“回滚”功能的目的是什么？",
+      "options": [
+        {
+          "option": "更新防病毒数据库"
+        },
+        {
+          "option": "从出厂映像恢复操作系统"
+        },
+        {
+          "option": "清除浏览器缓存"
+        },
+        {
+          "option": "恢复恶意软件对系统所做的更改",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是不修补端点的风险？",
+      "options": [
+        {
+          "option": "零日漏洞利用的可能性增加",
+          "is_answer": true
+        },
+        {
+          "option": "改进的网络连接"
+        },
+        {
+          "option": "更低的功耗"
+        },
+        {
+          "option": "更快的系统启动时间"
+        }
+      ]
+    },
+    {
+      "question": "端点代理的主要功能是什么？",
+      "options": [
+        {
+          "option": "增加设备的物理 RAM"
+        },
+        {
+          "option": "管理本地 Wi-Fi 路由器"
+        },
+        {
+          "option": "收集遥测数据并将其报告给中央服务器",
+          "is_answer": true
+        },
+        {
+          "option": "加密用户的电子邮件"
+        }
+      ]
+    },
+    {
+      "question": "在沙盒的背景下，什么是“爆炸”？",
+      "options": [
+        {
+          "option": "扫描文件中的已知签名"
+        },
+        {
+          "option": "执行可疑文件以观察其行为",
+          "is_answer": true
+        },
+        {
+          "option": "加密文件以确保安全存储"
+        },
+        {
+          "option": "从硬盘驱动器中删除文件"
+        }
+      ]
+    },
+    {
+      "question": "哪种安全措施涉及限制可以在端点上运行的软件？",
+      "options": [
+        {
+          "option": "网络监控"
+        },
+        {
+          "option": "应用程序白名单",
+          "is_answer": true
+        },
+        {
+          "option": "密码轮换"
+        },
+        {
+          "option": "磁盘加密"
+        }
+      ]
+    },
+    {
+      "question": "基于主机的入侵检测系统 (HIDS) 的主要用途是什么？",
+      "options": [
+        {
+          "option": "阻止外部网络流量"
+        },
+        {
+          "option": "加密硬盘上的文件"
+        },
+        {
+          "option": "监控内部系统活动是否存在妥协迹象",
+          "is_answer": true
+        },
+        {
+          "option": "管理用户登录会话"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是端点强化的最佳实践？",
+      "options": [
+        {
+          "option": "分享root密码"
+        },
+        {
+          "option": "禁用防火墙"
+        },
+        {
+          "option": "安装所有可用的软件"
+        },
+        {
+          "option": "禁用未使用的硬件端口（例如 USB）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "基于签名的防病毒软件的主要功能是什么？",
+      "options": [
+        {
+          "option": "将文件哈希值与已知恶意软件的数据库进行比较",
+          "is_answer": true
+        },
+        {
+          "option": "监控系统内存异常"
+        },
+        {
+          "option": "阻止网络端口"
+        },
+        {
+          "option": "分析代码执行流程"
+        }
+      ]
+    },
+    {
+      "question": "什么是企业网络中的“端点”？",
+      "options": [
+        {
+          "option": "任何连接到网络的设备，例如笔记本电脑或服务器",
+          "is_answer": true
+        },
+        {
+          "option": "物理网线"
+        },
+        {
+          "option": "主服务器机房"
+        },
+        {
+          "option": "互联网服务提供商"
+        }
+      ]
+    },
+    {
+      "question": "为什么禁用主机上不必要的服务很重要？",
+      "options": [
+        {
+          "option": "提高鼠标的电池寿命"
+        },
+        {
+          "option": "提高屏幕分辨率"
+        },
+        {
+          "option": "减少攻击面",
+          "is_answer": true
+        },
+        {
+          "option": "更改桌面壁纸"
+        }
+      ]
+    },
+    {
+      "question": "当主机防火墙遇到不匹配规则的流量时会做什么？",
+      "options": [
+        {
+          "option": "它请求用户许可"
+        },
+        {
+          "option": "它通常会默认丢弃流量",
+          "is_answer": true
+        },
+        {
+          "option": "它记录流量并转发它"
+        },
+        {
+          "option": "它允许交通"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是现代 EDR 的关键特征？",
+      "options": [
+        {
+          "option": "物理硬件维修"
+        },
+        {
+          "option": "管理打印机队列"
+        },
+        {
+          "option": "自动事件调查和补救",
+          "is_answer": true
+        },
+        {
+          "option": "手动磁盘格式化"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SOC 层主要负责初始警报分类和基本事件调查？",
+      "options": [
+        {
+          "option": "1 级",
+          "is_answer": true
+        },
+        {
+          "option": "3 级"
+        },
+        {
+          "option": "2 级"
+        },
+        {
+          "option": "首席信息安全官办公室"
+        }
+      ]
+    },
+    {
+      "question": "SIEM 系统在 SOC 环境中的主要功能是什么？",
+      "options": [
+        {
+          "option": "软件开发"
+        },
+        {
+          "option": "物理访问控制"
+        },
+        {
+          "option": "硬件防火墙管理"
+        },
+        {
+          "option": "日志聚合和关联",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种协议通常用于将事件消息发送到集中式日志服务器？",
+      "options": [
+        {
+          "option": "文件传输协议"
+        },
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "系统日志",
+          "is_answer": true
+        },
+        {
+          "option": "邮件传输协议"
+        }
+      ]
+    },
+    {
+      "question": "在 Splunk 中，用于搜索和分析数据的主要语言是什么？",
+      "options": [
+        {
+          "option": "声压级",
+          "is_answer": true
+        },
+        {
+          "option": "蟒蛇"
+        },
+        {
+          "option": "SQL"
+        },
+        {
+          "option": "爪哇"
+        }
+      ]
+    },
+    {
+      "question": "“警报关联”在 SIEM 中实现什么？",
+      "options": [
+        {
+          "option": "链接相关事件以识别模式",
+          "is_answer": true
+        },
+        {
+          "option": "压缩日志文件"
+        },
+        {
+          "option": "删除重复日志"
+        },
+        {
+          "option": "加密网络流量"
+        }
+      ]
+    },
+    {
+      "question": "Elastic Security 中的哪个组件负责从端点收集数据？",
+      "options": [
+        {
+          "option": "弹性搜索"
+        },
+        {
+          "option": "弹性剂",
+          "is_answer": true
+        },
+        {
+          "option": "日志存储"
+        },
+        {
+          "option": "木花"
+        }
+      ]
+    },
+    {
+      "question": "第 3 层 SOC 分析师的角色是什么？",
+      "options": [
+        {
+          "option": "密码重置"
+        },
+        {
+          "option": "初始警报监控"
+        },
+        {
+          "option": "深度取证分析和威胁搜寻",
+          "is_answer": true
+        },
+        {
+          "option": "基本票务路线"
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了将不同来源的日志规范化为通用格式的过程？",
+      "options": [
+        {
+          "option": "压缩"
+        },
+        {
+          "option": "散列"
+        },
+        {
+          "option": "加密"
+        },
+        {
+          "option": "标准化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是 SOC 操作中的“误报”？",
+      "options": [
+        {
+          "option": "系统崩溃"
+        },
+        {
+          "option": "将良性活动错误识别为恶意活动的警报",
+          "is_answer": true
+        },
+        {
+          "option": "错过的恶意事件"
+        },
+        {
+          "option": "一次成功的网络攻击"
+        }
+      ]
+    },
+    {
+      "question": "Elastic Stack 中常用哪种工具进行数据可视化？",
+      "options": [
+        {
+          "option": "日志存储"
+        },
+        {
+          "option": "节拍"
+        },
+        {
+          "option": "木花",
+          "is_answer": true
+        },
+        {
+          "option": "弹性搜索"
+        }
+      ]
+    },
+    {
+      "question": "SOC 的主要目的是什么？",
+      "options": [
+        {
+          "option": "维护办公网络硬件"
+        },
+        {
+          "option": "开发新的软件应用程序"
+        },
+        {
+          "option": "检测、分析和响应网络安全事件",
+          "is_answer": true
+        },
+        {
+          "option": "管理员工工资单"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 SIEM 的常见日志源？",
+      "options": [
+        {
+          "option": "建筑蓝图"
+        },
+        {
+          "option": "办公家具"
+        },
+        {
+          "option": "咖啡机日志"
+        },
+        {
+          "option": "防火墙日志",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“威胁狩猎”涉及什么？",
+      "options": [
+        {
+          "option": "等待警报触发"
+        },
+        {
+          "option": "备份数据"
+        },
+        {
+          "option": "更新防病毒软件"
+        },
+        {
+          "option": "主动搜索未检测到的威胁",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SIEM“解析器”的功能是什么？",
+      "options": [
+        {
+          "option": "删除旧日志"
+        },
+        {
+          "option": "从原始日志字符串中提取有意义的数据",
+          "is_answer": true
+        },
+        {
+          "option": "加密数据存储"
+        },
+        {
+          "option": "向管理员发送电子邮件"
+        }
+      ]
+    },
+    {
+      "question": "Elastic Stack 的哪个组件存储索引数据？",
+      "options": [
+        {
+          "option": "节拍"
+        },
+        {
+          "option": "日志存储"
+        },
+        {
+          "option": "木花"
+        },
+        {
+          "option": "弹性搜索",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是 SOC 运营中的“剧本”？",
+      "options": [
+        {
+          "option": "处理特定事件的一套程序",
+          "is_answer": true
+        },
+        {
+          "option": "员工姓名列表"
+        },
+        {
+          "option": "网络图"
+        },
+        {
+          "option": "软件安装指南"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是常见的 SIEM 部署模型？",
+      "options": [
+        {
+          "option": "仅硬件"
+        },
+        {
+          "option": "基于手动"
+        },
+        {
+          "option": "纸质"
+        },
+        {
+          "option": "基于云",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "日志保留策略的目的是什么？",
+      "options": [
+        {
+          "option": "定义日志的存储时间以供合规性和分析之用",
+          "is_answer": true
+        },
+        {
+          "option": "提高CPU速度"
+        },
+        {
+          "option": "改进用户界面"
+        },
+        {
+          "option": "减少网络延迟"
+        }
+      ]
+    },
+    {
+      "question": "什么是 SOC 操作中的“漏报”？",
+      "options": [
+        {
+          "option": "虚惊一场"
+        },
+        {
+          "option": "登录成功"
+        },
+        {
+          "option": "系统更新"
+        },
+        {
+          "option": "未被检测到的恶意事件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪种协议来安全传输系统日志消息？",
+      "options": [
+        {
+          "option": "通过 TLS 的系统日志",
+          "is_answer": true
+        },
+        {
+          "option": "文件传输协议"
+        },
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "明文系统日志"
+        }
+      ]
+    },
+    {
+      "question": "在共享责任模型中，谁负责保护 IaaS 环境中的来宾操作系统？",
+      "options": [
+        {
+          "option": "网络管理员"
+        },
+        {
+          "option": "客户",
+          "is_answer": true
+        },
+        {
+          "option": "共同责任审计员"
+        },
+        {
+          "option": "云服务提供商"
+        }
+      ]
+    },
+    {
+      "question": "哪种安全工具充当云服务用户和云应用程序之间的看门人来执行安全策略？",
+      "options": [
+        {
+          "option": "防火墙"
+        },
+        {
+          "option": "入侵检测系统"
+        },
+        {
+          "option": "CASB",
+          "is_answer": true
+        },
+        {
+          "option": "杀毒软件"
+        }
+      ]
+    },
+    {
+      "question": "零信任架构的主要目标是什么？",
+      "options": [
+        {
+          "option": "信任内部网络，验证外部网络"
+        },
+        {
+          "option": "信任但验证"
+        },
+        {
+          "option": "永远不要相信，永远要验证",
+          "is_answer": true
+        },
+        {
+          "option": "仅在周边进行验证"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是云配置错误的常见原因？",
+      "options": [
+        {
+          "option": "多重身份验证"
+        },
+        {
+          "option": "强有力的 IAM 政策"
+        },
+        {
+          "option": "静态加密数据"
+        },
+        {
+          "option": "可公开访问的存储桶",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 SaaS 模型中，客户主要负责保护哪一层？",
+      "options": [
+        {
+          "option": "网络基础设施"
+        },
+        {
+          "option": "物理服务器"
+        },
+        {
+          "option": "应用程序运行时"
+        },
+        {
+          "option": "数据和用户访问",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IAM 策略中的“最小权限”原则意味着什么？",
+      "options": [
+        {
+          "option": "根据资历授予访问权限"
+        },
+        {
+          "option": "仅授予必要的最低访问权限",
+          "is_answer": true
+        },
+        {
+          "option": "授予完全管理访问权限"
+        },
+        {
+          "option": "授予所有用户访问权限"
+        }
+      ]
+    },
+    {
+      "question": "哪种安全控制对于防止未经授权访问云管理控制台最有效？",
+      "options": [
+        {
+          "option": "多重身份验证 (MFA)",
+          "is_answer": true
+        },
+        {
+          "option": "VPN"
+        },
+        {
+          "option": "IP白名单"
+        },
+        {
+          "option": "强密码"
+        }
+      ]
+    },
+    {
+      "question": "IAM 策略的主要功能是什么？",
+      "options": [
+        {
+          "option": "备份云数据库"
+        },
+        {
+          "option": "监控网络流量"
+        },
+        {
+          "option": "定义用户和资源的权限",
+          "is_answer": true
+        },
+        {
+          "option": "加密静态数据"
+        }
+      ]
+    },
+    {
+      "question": "在PaaS中，谁负责给底层操作系统打补丁？",
+      "options": [
+        {
+          "option": "最终用户"
+        },
+        {
+          "option": "客户"
+        },
+        {
+          "option": "安全审计员"
+        },
+        {
+          "option": "云服务提供商",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种云安全风险涉及攻击者因凭证薄弱而获取云环境的访问权限？",
+      "options": [
+        {
+          "option": "SQL注入"
+        },
+        {
+          "option": "账户接管",
+          "is_answer": true
+        },
+        {
+          "option": "跨站脚本"
+        },
+        {
+          "option": "DDoS 攻击"
+        }
+      ]
+    },
+    {
+      "question": "什么是云计算中的“影子 IT”风险？",
+      "options": [
+        {
+          "option": "员工使用未经授权的云服务",
+          "is_answer": true
+        },
+        {
+          "option": "未加密的数据传输"
+        },
+        {
+          "option": "缺乏防火墙规则"
+        },
+        {
+          "option": "云存储中隐藏的恶意软件"
+        }
+      ]
+    },
+    {
+      "question": "零信任的哪个组件侧重于验证用户和设备的身份？",
+      "options": [
+        {
+          "option": "数据加密"
+        },
+        {
+          "option": "身份和访问管理 (IAM)",
+          "is_answer": true
+        },
+        {
+          "option": "网络分段"
+        },
+        {
+          "option": "物理安全"
+        }
+      ]
+    },
+    {
+      "question": "云加密的主要目的是什么？",
+      "options": [
+        {
+          "option": "降低存储成本"
+        },
+        {
+          "option": "保护数据机密性",
+          "is_answer": true
+        },
+        {
+          "option": "提高网络速度"
+        },
+        {
+          "option": "提高应用程序性能"
+        }
+      ]
+    },
+    {
+      "question": "实施 CASB 的好处有哪些？",
+      "options": [
+        {
+          "option": "互联网访问受限"
+        },
+        {
+          "option": "网络连接速度较慢"
+        },
+        {
+          "option": "硬件成本增加"
+        },
+        {
+          "option": "云使用情况的可见性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "云安全中的“静态数据”指什么？",
+      "options": [
+        {
+          "option": "数据存储在物理或虚拟磁盘上",
+          "is_answer": true
+        },
+        {
+          "option": "通过网络传输的数据"
+        },
+        {
+          "option": "传输中的数据"
+        },
+        {
+          "option": "CPU当前正在处理的数据"
+        }
+      ]
+    },
+    {
+      "question": "哪种安全实践涉及将网络划分为更小的部分以遏制漏洞？",
+      "options": [
+        {
+          "option": "网络分段",
+          "is_answer": true
+        },
+        {
+          "option": "云爆裂"
+        },
+        {
+          "option": "数据脱敏"
+        },
+        {
+          "option": "负载均衡"
+        }
+      ]
+    },
+    {
+      "question": "使用默认云配置的主要风险是什么？",
+      "options": [
+        {
+          "option": "增加了遭受攻击的脆弱性",
+          "is_answer": true
+        },
+        {
+          "option": "更好的可扩展性"
+        },
+        {
+          "option": "降低维护成本"
+        },
+        {
+          "option": "更高的性能"
+        }
+      ]
+    },
+    {
+      "question": "哪些 IAM 功能允许临时访问资源？",
+      "options": [
+        {
+          "option": "共享密码"
+        },
+        {
+          "option": "永久root访问权限"
+        },
+        {
+          "option": "公共IP分配"
+        },
+        {
+          "option": "基于角色的过期访问",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "云安全态势管理 (CSPM) 工具的作用是什么？",
+      "options": [
+        {
+          "option": "识别并修复云错误配置",
+          "is_answer": true
+        },
+        {
+          "option": "管理员工工资单"
+        },
+        {
+          "option": "设计网站用户界面"
+        },
+        {
+          "option": "优化CPU使用率"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是零信任策略的关键组成部分？",
+      "options": [
+        {
+          "option": "禁用防火墙"
+        },
+        {
+          "option": "信任所有内部流量"
+        },
+        {
+          "option": "持续监控和验证",
+          "is_answer": true
+        },
+        {
+          "option": "所有服务使用同一个密码"
+        }
+      ]
+    },
+    {
+      "question": "哪条原则规定用户应该只拥有执行其工作职能所需的最低级别的访问权限？",
+      "options": [
+        {
+          "option": "纵深防御"
+        },
+        {
+          "option": "通过默默无闻实现安全"
+        },
+        {
+          "option": "最小特权原则",
+          "is_answer": true
+        },
+        {
+          "option": "职责分离"
+        }
+      ]
+    },
+    {
+      "question": "哪个 Linux 安全模块使用配置文件将程序限制为一组有限的资源？",
+      "options": [
+        {
+          "option": "iptables"
+        },
+        {
+          "option": "应用装甲",
+          "is_answer": true
+        },
+        {
+          "option": "SELinux"
+        },
+        {
+          "option": "聚丙烯酰胺"
+        }
+      ]
+    },
+    {
+      "question": "Linux 系统中 SELinux 的主要用途是什么？",
+      "options": [
+        {
+          "option": "自主访问控制"
+        },
+        {
+          "option": "用户认证"
+        },
+        {
+          "option": "强制访问控制",
+          "is_answer": true
+        },
+        {
+          "option": "网络包过滤"
+        }
+      ]
+    },
+    {
+      "question": "哪个 Windows 功能提供全卷加密来保护丢失或被盗的驱动器上的数据？",
+      "options": [
+        {
+          "option": "EFS"
+        },
+        {
+          "option": "比特锁",
+          "is_answer": true
+        },
+        {
+          "option": "应用锁"
+        },
+        {
+          "option": "视窗卫士"
+        }
+      ]
+    },
+    {
+      "question": "Linux文件权限中，“x”权限代表什么？",
+      "options": [
+        {
+          "option": "阅读"
+        },
+        {
+          "option": "删除"
+        },
+        {
+          "option": "写"
+        },
+        {
+          "option": "执行",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 Windows Defender 组件旨在防止恶意软件在系统上运行？",
+      "options": [
+        {
+          "option": "Windows Defender 应用程序防护"
+        },
+        {
+          "option": "Windows Defender 防病毒软件",
+          "is_answer": true
+        },
+        {
+          "option": "Windows Defender 防火墙"
+        },
+        {
+          "option": "Windows Defender 智能屏幕"
+        }
+      ]
+    },
+    {
+      "question": "DAC 和 MAC 在系统安全方面的主要区别是什么？",
+      "options": [
+        {
+          "option": "基于用户与基于组的控制"
+        },
+        {
+          "option": "基于所有者与基于策略的控制",
+          "is_answer": true
+        },
+        {
+          "option": "硬件与软件控制"
+        },
+        {
+          "option": "网络控制与本地控制"
+        }
+      ]
+    },
+    {
+      "question": "Linux 中使用哪个命令来更改文件权限？",
+      "options": [
+        {
+          "option": "密码"
+        },
+        {
+          "option": "chgrp"
+        },
+        {
+          "option": "乔恩"
+        },
+        {
+          "option": "chmod",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“chmod 755”命令向文件所有者授予什么？",
+      "options": [
+        {
+          "option": "只读和只写"
+        },
+        {
+          "option": "只读和执行"
+        },
+        {
+          "option": "读、写和执行",
+          "is_answer": true
+        },
+        {
+          "option": "仅执行"
+        }
+      ]
+    },
+    {
+      "question": "哪种安全机制通过检查身份来防止未经授权的用户访问文件？",
+      "options": [
+        {
+          "option": "认证",
+          "is_answer": true
+        },
+        {
+          "option": "审计"
+        },
+        {
+          "option": "硬化"
+        },
+        {
+          "option": "加密"
+        }
+      ]
+    },
+    {
+      "question": "系统强化中“chroot”监狱的目的是什么？",
+      "options": [
+        {
+          "option": "管理用户密码"
+        },
+        {
+          "option": "加密根目录"
+        },
+        {
+          "option": "将进程与系统的其余部分隔离",
+          "is_answer": true
+        },
+        {
+          "option": "限制网络访问"
+        }
+      ]
+    },
+    {
+      "question": "哪个 Windows 工具用于管理本地安全策略和用户权限？",
+      "options": [
+        {
+          "option": "secpol.msc",
+          "is_answer": true
+        },
+        {
+          "option": "注册表编辑器"
+        },
+        {
+          "option": "任务管理器"
+        },
+        {
+          "option": "系统配置"
+        }
+      ]
+    },
+    {
+      "question": "系统加固的首要目标是什么？",
+      "options": [
+        {
+          "option": "改进用户界面"
+        },
+        {
+          "option": "自动软件更新"
+        },
+        {
+          "option": "提高系统性能"
+        },
+        {
+          "option": "减少攻击面",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Linux 中的哪个文件存储用户帐户信息和密码（散列）？",
+      "options": [
+        {
+          "option": "/etc/组"
+        },
+        {
+          "option": "/etc/主机"
+        },
+        {
+          "option": "/etc/影子",
+          "is_answer": true
+        },
+        {
+          "option": "/etc/密码"
+        }
+      ]
+    },
+    {
+      "question": "“粘滞位”权限在 Linux 目录上有什么作用？",
+      "options": [
+        {
+          "option": "加密目录内容"
+        },
+        {
+          "option": "使目录只读"
+        },
+        {
+          "option": "防止用户删除不属于他们的文件",
+          "is_answer": true
+        },
+        {
+          "option": "仅允许 root 执行文件"
+        }
+      ]
+    },
+    {
+      "question": "哪个 Windows Defender 功能使用虚拟化来隔离不受信任的网站？",
+      "options": [
+        {
+          "option": "漏洞防护"
+        },
+        {
+          "option": "减少攻击面"
+        },
+        {
+          "option": "凭证卫士"
+        },
+        {
+          "option": "应用卫士",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Linux 中“sudo”命令的用途是什么？",
+      "options": [
+        {
+          "option": "以超级用户权限执行命令",
+          "is_answer": true
+        },
+        {
+          "option": "切换到另一个用户"
+        },
+        {
+          "option": "更改用户密码"
+        },
+        {
+          "option": "列出目录内容"
+        }
+      ]
+    },
+    {
+      "question": "BitLocker 主要防御哪种类型的攻击？",
+      "options": [
+        {
+          "option": "物理数据盗窃",
+          "is_answer": true
+        },
+        {
+          "option": "网络嗅探"
+        },
+        {
+          "option": "网络钓鱼"
+        },
+        {
+          "option": "SQL注入"
+        }
+      ]
+    },
+    {
+      "question": "防火墙在系统安全中的作用是什么？",
+      "options": [
+        {
+          "option": "加密硬盘"
+        },
+        {
+          "option": "扫描病毒"
+        },
+        {
+          "option": "管理用户权限"
+        },
+        {
+          "option": "根据规则过滤网络流量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 Linux 文件控制哪些用户可以使用“sudo”命令？",
+      "options": [
+        {
+          "option": "/etc/影子"
+        },
+        {
+          "option": "/etc/密码"
+        },
+        {
+          "option": "/etc/sudoers",
+          "is_answer": true
+        },
+        {
+          "option": "/etc/组"
+        }
+      ]
+    },
+    {
+      "question": "WEP 中的哪个漏洞允许攻击者通过捕获足够的初始化向量 (IV) 来恢复加密密钥？",
+      "options": [
+        {
+          "option": "缺少 SSID 广播"
+        },
+        {
+          "option": "IV 空间小，密钥使用静态",
+          "is_answer": true
+        },
+        {
+          "option": "弱密码哈希"
+        },
+        {
+          "option": "缺乏 AES 加密"
+        }
+      ]
+    },
+    {
+      "question": "WPA3 同步身份验证 (SAE) 握手的主要目的是什么？",
+      "options": [
+        {
+          "option": "提供针对离线字典攻击的保护",
+          "is_answer": true
+        },
+        {
+          "option": "提高数据传输速度"
+        },
+        {
+          "option": "取代 SSID 的需要"
+        },
+        {
+          "option": "允许开放网络绕过加密"
+        }
+      ]
+    },
+    {
+      "question": "什么是无线网络中的“邪恶双胞胎”攻击？",
+      "options": [
+        {
+          "option": "用于负载均衡的辅助路由器"
+        },
+        {
+          "option": "感染无线网卡的恶意软件"
+        },
+        {
+          "option": "看似合法的欺诈性 Wi-Fi 接入点",
+          "is_answer": true
+        },
+        {
+          "option": "一种增强恶意 AP 信号强度的技术"
+        }
+      ]
+    },
+    {
+      "question": "WPA2-Enterprise 使用哪种协议来提供集中身份验证？",
+      "options": [
+        {
+          "option": "TKIP"
+        },
+        {
+          "option": "WPS"
+        },
+        {
+          "option": "韦普"
+        },
+        {
+          "option": "802.1X/EAP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "解除身份验证攻击的主要目标是什么？",
+      "options": [
+        {
+          "option": "窃取路由器的硬件"
+        },
+        {
+          "option": "增加网络带宽"
+        },
+        {
+          "option": "断开客户端与接入点的连接",
+          "is_answer": true
+        },
+        {
+          "option": "绕过防火墙设置"
+        }
+      ]
+    },
+    {
+      "question": "Rogue AP 与 Evil Twin 有何区别？",
+      "options": [
+        {
+          "option": "它们之间没有区别"
+        },
+        {
+          "option": "恶意 AP 是连接到网络的未经授权的设备，而邪恶双胞胎则模仿合法设备",
+          "is_answer": true
+        },
+        {
+          "option": "Rogue AP 使用 WPA3，而 Evil Twin 使用 WEP"
+        },
+        {
+          "option": "盗贼 AP 总是比邪恶双胞胎更快"
+        }
+      ]
+    },
+    {
+      "question": "WPA2 主要使用哪种加密算法？",
+      "options": [
+        {
+          "option": "AES-CCMP",
+          "is_answer": true
+        },
+        {
+          "option": "TKIP"
+        },
+        {
+          "option": "RC4"
+        },
+        {
+          "option": "DES"
+        }
+      ]
+    },
+    {
+      "question": "WPA2 中四次握手的目的是什么？",
+      "options": [
+        {
+          "option": "将 SSID 广播到所有设备"
+        },
+        {
+          "option": "导出数据传输的加密密钥",
+          "is_answer": true
+        },
+        {
+          "option": "将路由器重置为出厂设置"
+        },
+        {
+          "option": "更新接入点的固件"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 WPA-TKIP 的已知弱点？",
+      "options": [
+        {
+          "option": "它需要太多内存"
+        },
+        {
+          "option": "它很容易受到迈克尔攻击",
+          "is_answer": true
+        },
+        {
+          "option": "与 5GHz 频段不兼容"
+        },
+        {
+          "option": "不支持WPA2"
+        }
+      ]
+    },
+    {
+      "question": "WPA3 的“受保护的管理帧”(PMF) 功能可以防止什么？",
+      "options": [
+        {
+          "option": "解除身份验证和解除关联攻击",
+          "is_answer": true
+        },
+        {
+          "option": "未经授权的固件更新"
+        },
+        {
+          "option": "SSID欺骗"
+        },
+        {
+          "option": "MAC地址克隆"
+        }
+      ]
+    },
+    {
+      "question": "在WPA2-Enterprise中，RADIUS服务器的作用是什么？",
+      "options": [
+        {
+          "option": "充当客户端的 DHCP 服务器"
+        },
+        {
+          "option": "存储用户的浏览器历史记录"
+        },
+        {
+          "option": "处理来自接入点的身份验证请求",
+          "is_answer": true
+        },
+        {
+          "option": "加密无线信号"
+        }
+      ]
+    },
+    {
+      "question": "与 WPA2 相比，WPA3 的主要安全优势是什么？",
+      "options": [
+        {
+          "option": "更强的加密和针对暴力攻击的防护",
+          "is_answer": true
+        },
+        {
+          "option": "更低的功耗"
+        },
+        {
+          "option": "与旧设备更好的兼容性"
+        },
+        {
+          "option": "更快的互联网速度"
+        }
+      ]
+    },
+    {
+      "question": "哪种攻击涉及攻击者发送欺骗性管理帧来断开用户连接？",
+      "options": [
+        {
+          "option": "SQL注入"
+        },
+        {
+          "option": "取消认证攻击",
+          "is_answer": true
+        },
+        {
+          "option": "网络钓鱼"
+        },
+        {
+          "option": "中间人攻击"
+        }
+      ]
+    },
+    {
+      "question": "WPS（Wi-Fi 保护设置）的主要漏洞是什么？",
+      "options": [
+        {
+          "option": "基于 PIN 的暴力攻击",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏加密"
+        },
+        {
+          "option": "与 WPA2 不兼容"
+        },
+        {
+          "option": "连接速度慢"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 WPA3-Enterprise 的特性？",
+      "options": [
+        {
+          "option": "仅适用于 2.4GHz 网络"
+        },
+        {
+          "option": "每个用户都需要一个物理密钥"
+        },
+        {
+          "option": "使用 WEP 提供传统支持"
+        },
+        {
+          "option": "可选的 192 位安全套件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "企业环境中“恶意 AP”的目的是什么？",
+      "options": [
+        {
+          "option": "充当备份路由器"
+        },
+        {
+          "option": "监控网络流量"
+        },
+        {
+          "option": "提供未经授权的网络访问",
+          "is_answer": true
+        },
+        {
+          "option": "提高信号覆盖范围"
+        }
+      ]
+    },
+    {
+      "question": "由于存在严重的安全缺陷，哪种协议取代了 WEP？",
+      "options": [
+        {
+          "option": "WPA3"
+        },
+        {
+          "option": "802.11i"
+        },
+        {
+          "option": "WPA2"
+        },
+        {
+          "option": "无线PA",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WEP 中初始化向量 (IV) 的主要功能是什么？",
+      "options": [
+        {
+          "option": "提高数据传输速率"
+        },
+        {
+          "option": "识别路由器型号"
+        },
+        {
+          "option": "管理用户权限"
+        },
+        {
+          "option": "确保每个数据包都有唯一的加密密钥",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WPA3 中的“前向保密”可确保什么？",
+      "options": [
+        {
+          "option": "防止物理硬件篡改"
+        },
+        {
+          "option": "SSID 加密"
+        },
+        {
+          "option": "受损的会话密钥不会泄露过去的流量",
+          "is_answer": true
+        },
+        {
+          "option": "更快的身份验证"
+        }
+      ]
+    },
+    {
+      "question": "哪种工具通常用于执行解除身份验证攻击？",
+      "options": [
+        {
+          "option": "Wireshark"
+        },
+        {
+          "option": "元分析软件"
+        },
+        {
+          "option": "地图"
+        },
+        {
+          "option": "空气裂解",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在软件开发生命周期中实施 DevSecOps 的主要目标是什么？",
+      "options": [
+        {
+          "option": "减少所需的开发人员数量"
+        },
+        {
+          "option": "提高硬件制造速度"
+        },
+        {
+          "option": "将安全实践集成到整个开发过程中",
+          "is_answer": true
+        },
+        {
+          "option": "自动化部署服务器"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是输入验证以防止 SQL 注入的最佳实践？",
+      "options": [
+        {
+          "option": "将用户输入直接连接到 SQL 字符串中"
+        },
+        {
+          "option": "使用参数化查询或准备好的语句",
+          "is_answer": true
+        },
+        {
+          "option": "允许所有特殊字符"
+        },
+        {
+          "option": "仅使用客户端验证"
+        }
+      ]
+    },
+    {
+      "question": "SAST 和 DAST 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "SAST 测试正在运行的应用程序，而 DAST 分析源代码"
+        },
+        {
+          "option": "SAST 和 DAST 没有区别"
+        },
+        {
+          "option": "SAST 分析源代码而不执行，而 DAST 测试正在运行的应用程序",
+          "is_answer": true
+        },
+        {
+          "option": "SAST仅适用于云，而DAST适用于本地机器"
+        }
+      ]
+    },
+    {
+      "question": "软件成分分析 (SCA) 在依赖性扫描中的目的是什么？",
+      "options": [
+        {
+          "option": "为应用程序编写新代码"
+        },
+        {
+          "option": "加密源代码文件"
+        },
+        {
+          "option": "识别开源库中的已知漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "测试数据库的性能"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是输入验证不当的常见后果？",
+      "options": [
+        {
+          "option": "提高CPU速度"
+        },
+        {
+          "option": "改进的内存管理"
+        },
+        {
+          "option": "更快的网络连接"
+        },
+        {
+          "option": "跨站脚本 (XSS)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 DevSecOps 背景下“左移”意味着什么？",
+      "options": [
+        {
+          "option": "仅关注部署后安全"
+        },
+        {
+          "option": "将安全测试移至项目末尾"
+        },
+        {
+          "option": "将安全测试移至开发生命周期的早期",
+          "is_answer": true
+        },
+        {
+          "option": "完全删除安全测试"
+        }
+      ]
+    },
+    {
+      "question": "SAST 通常使用哪种工具？",
+      "options": [
+        {
+          "option": "打嗝套件"
+        },
+        {
+          "option": "OWASP ZAP"
+        },
+        {
+          "option": "硒"
+        },
+        {
+          "option": "声纳Qube",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用自动依赖性扫描的主要好处是什么？",
+      "options": [
+        {
+          "option": "减少单元测试的需要"
+        },
+        {
+          "option": "更快地编写代码"
+        },
+        {
+          "option": "增加应用程序的大小"
+        },
+        {
+          "option": "检测过时或易受攻击的第三方组件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是 DAST 工具？",
+      "options": [
+        {
+          "option": "检查马克思"
+        },
+        {
+          "option": "声纳Qube"
+        },
+        {
+          "option": "强化"
+        },
+        {
+          "option": "OWASP ZAP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么“最小特权原则”在安全编码中很重要？",
+      "options": [
+        {
+          "option": "如果组件受到损害，它可以限制损坏",
+          "is_answer": true
+        },
+        {
+          "option": "它简化了数据库架构"
+        },
+        {
+          "option": "它使代码运行得更快"
+        },
+        {
+          "option": "它减少了内存使用量"
+        }
+      ]
+    },
+    {
+      "question": "SAST 中的误报是什么？",
+      "options": [
+        {
+          "option": "扫描期间工具崩溃"
+        },
+        {
+          "option": "查找文档中错误的工具"
+        },
+        {
+          "option": "无法找到真正漏洞的工具"
+        },
+        {
+          "option": "报告实际不存在的漏洞的工具",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种做法有助于防止访问控制损坏？",
+      "options": [
+        {
+          "option": "允许所有用户访问管理面板"
+        },
+        {
+          "option": "对所有页面使用简单的 URL"
+        },
+        {
+          "option": "禁用所有安全日志"
+        },
+        {
+          "option": "对每个请求执行严格的授权检查",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用 Web 应用程序防火墙 (WAF) 的主要优点是什么？",
+      "options": [
+        {
+          "option": "提高CPU时钟速度"
+        },
+        {
+          "option": "过滤和监控 Web 应用程序的 HTTP 流量",
+          "is_answer": true
+        },
+        {
+          "option": "压缩数据库文件"
+        },
+        {
+          "option": "管理 RAM 中的用户密码"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是处理敏感数据的安全编码实践？",
+      "options": [
+        {
+          "option": "记录所有用户输入而不进行清理"
+        },
+        {
+          "option": "在源代码中硬编码 API 密钥"
+        },
+        {
+          "option": "以纯文本形式存储密码"
+        },
+        {
+          "option": "加密静态和传输中的数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CI/CD 管道中“秘密扫描器”的用途是什么？",
+      "options": [
+        {
+          "option": "扫描 RAM 中的病毒"
+        },
+        {
+          "option": "检测意外提交的 API 密钥或密码",
+          "is_answer": true
+        },
+        {
+          "option": "优化构建服务器的CPU使用率"
+        },
+        {
+          "option": "检查文档中是否存在损坏的链接"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是输入验证可解决的常见漏洞？",
+      "options": [
+        {
+          "option": "SQL注入",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 缓冲区溢出"
+        },
+        {
+          "option": "内存碎片"
+        },
+        {
+          "option": "硬盘故障"
+        }
+      ]
+    },
+    {
+      "question": "“安全冠军”在开发团队中的角色是什么？",
+      "options": [
+        {
+          "option": "管理硬件基础设施"
+        },
+        {
+          "option": "编写项目的所有代码"
+        },
+        {
+          "option": "更换项目经理"
+        },
+        {
+          "option": "充当安全和开发团队之间的桥梁",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么应该避免在源代码中使用硬编码凭据？",
+      "options": [
+        {
+          "option": "它们会提高 CPU 温度"
+        },
+        {
+          "option": "他们消耗太多内存"
+        },
+        {
+          "option": "如果代码泄露，它们很容易暴露",
+          "is_answer": true
+        },
+        {
+          "option": "它们使应用程序运行速度变慢"
+        }
+      ]
+    },
+    {
+      "question": "“威胁建模”的主要目标是什么？",
+      "options": [
+        {
+          "option": "尽早识别并减轻潜在的安全威胁",
+          "is_answer": true
+        },
+        {
+          "option": "增加应用程序中的线程数"
+        },
+        {
+          "option": "改进 UI/UX 设计"
+        },
+        {
+          "option": "减少编译的二进制文件的大小"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 DevSecOps 文化的关键组成部分？",
+      "options": [
+        {
+          "option": "共同承担安全责任",
+          "is_answer": true
+        },
+        {
+          "option": "安全仅由安全团队负责"
+        },
+        {
+          "option": "为了按时完成任务而忽视安全性"
+        },
+        {
+          "option": "避免自动化测试"
+        }
+      ]
+    },
+    {
+      "question": "僵尸网络中命令和控制 (C2) 服务器的主要功能是什么？",
+      "options": [
+        {
+          "option": "向受感染的机器人发送指令",
+          "is_answer": true
+        },
+        {
+          "option": "加密受害者的硬盘"
+        },
+        {
+          "option": "扫描 Internet 上的开放端口"
+        },
+        {
+          "option": "向用户提供防病毒更新"
+        }
+      ]
+    },
+    {
+      "question": "哪种恶意软件因针对 IoT 设备创建大规模 DDoS 僵尸网络而闻名？",
+      "options": [
+        {
+          "option": "想哭"
+        },
+        {
+          "option": "康菲克"
+        },
+        {
+          "option": "震网病毒"
+        },
+        {
+          "option": "未来",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NTP放大攻击如何实现高流量？",
+      "options": [
+        {
+          "option": "通过利用“monlist”命令发送大量响应",
+          "is_answer": true
+        },
+        {
+          "option": "通过使用大量受感染的手机"
+        },
+        {
+          "option": "通过加密 NTP 服务器的数据库"
+        },
+        {
+          "option": "通过使用 SYN 数据包淹没服务器"
+        }
+      ]
+    },
+    {
+      "question": "网络安全中的“机器人”是什么？",
+      "options": [
+        {
+          "option": "由攻击者远程控制的受感染计算机",
+          "is_answer": true
+        },
+        {
+          "option": "用于提高互联网速度的硬件设备"
+        },
+        {
+          "option": "一种防火墙保护软件"
+        },
+        {
+          "option": "用于网络监控的合法软件"
+        }
+      ]
+    },
+    {
+      "question": "DNS 放大攻击中经常滥用哪种协议？",
+      "options": [
+        {
+          "option": "UDP协议",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "传输控制协议"
+        },
+        {
+          "option": "文件传输协议"
+        }
+      ]
+    },
+    {
+      "question": "DDoS 攻击的主要目标是什么？",
+      "options": [
+        {
+          "option": "修改网站内容"
+        },
+        {
+          "option": "安装后门以供将来访问"
+        },
+        {
+          "option": "窃取敏感用户密码"
+        },
+        {
+          "option": "耗尽目标系统的资源",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "是什么让 Mirai 僵尸网络对物联网设备特别危险？",
+      "options": [
+        {
+          "option": "它使用默认的工厂凭据来获取访问权限",
+          "is_answer": true
+        },
+        {
+          "option": "它需要对设备进行物理访问"
+        },
+        {
+          "option": "它仅限于基于 Windows 的设备"
+        },
+        {
+          "option": "它只针对高端服务器"
+        }
+      ]
+    },
+    {
+      "question": "在放大攻击中，请求大小和响应大小之间有什么关系？",
+      "options": [
+        {
+          "option": "两者之间没有关系"
+        },
+        {
+          "option": "响应大小等于请求大小"
+        },
+        {
+          "option": "响应大小明显大于请求大小",
+          "is_answer": true
+        },
+        {
+          "option": "响应大小小于请求大小"
+        }
+      ]
+    },
+    {
+      "question": "僵尸网络中的“僵尸”计算机是什么？",
+      "options": [
+        {
+          "option": "已被永久禁用的计算机"
+        },
+        {
+          "option": "用于安全研究的计算机"
+        },
+        {
+          "option": "因维护而离线的计算机"
+        },
+        {
+          "option": "由僵尸主机控制的受感染计算机",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 C2 服务器用来隐藏其位置的常用技术？",
+      "options": [
+        {
+          "option": "静态IP寻址"
+        },
+        {
+          "option": "公共领域注册"
+        },
+        {
+          "option": "直接IP连接"
+        },
+        {
+          "option": "快速通量 DNS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“僵尸网络”的目的是什么？",
+      "options": [
+        {
+          "option": "分发合法的软件更新"
+        },
+        {
+          "option": "管理 ISP 的网络流量"
+        },
+        {
+          "option": "执行协调的恶意活动",
+          "is_answer": true
+        },
+        {
+          "option": "提供云存储服务"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的攻击涉及向服务器发送小请求，从而导致针对受害者的大量响应？",
+      "options": [
+        {
+          "option": "SYN洪水攻击"
+        },
+        {
+          "option": "放大攻击",
+          "is_answer": true
+        },
+        {
+          "option": "SQL注入"
+        },
+        {
+          "option": "死亡之平"
+        }
+      ]
+    },
+    {
+      "question": "“机器人大师”的角色是什么？",
+      "options": [
+        {
+          "option": "控制和管理僵尸网络",
+          "is_answer": true
+        },
+        {
+          "option": "开发防病毒软件"
+        },
+        {
+          "option": "为受害者提供技术支持"
+        },
+        {
+          "option": "监控 ISP 的互联网流量"
+        }
+      ]
+    },
+    {
+      "question": "为什么 DNS 放大攻击有效？",
+      "options": [
+        {
+          "option": "因为它们针对的是服务器的物理硬件"
+        },
+        {
+          "option": "因为他们要求受害者点击链接"
+        },
+        {
+          "option": "因为 DNS 服务器的响应大小非常小"
+        },
+        {
+          "option": "因为 DNS 服务器广泛可用并响应 UDP 查询",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "与 DoS 攻击相比，DDoS 攻击的主要特征是什么？",
+      "options": [
+        {
+          "option": "它由一台计算机执行"
+        },
+        {
+          "option": "不影响网络带宽"
+        },
+        {
+          "option": "它使用多个来源来发起攻击",
+          "is_answer": true
+        },
+        {
+          "option": "它总是合法的"
+        }
+      ]
+    },
+    {
+      "question": "僵尸网络的常用传播方式有哪些？",
+      "options": [
+        {
+          "option": "利用软件漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "更新操作系统"
+        },
+        {
+          "option": "使用安全 VPN 隧道"
+        },
+        {
+          "option": "发送实体邮件"
+        }
+      ]
+    },
+    {
+      "question": "NTP 上下文中的“monlist”命令是什么？",
+      "options": [
+        {
+          "option": "更新系统时钟的命令"
+        },
+        {
+          "option": "加密 NTP 流量的命令"
+        },
+        {
+          "option": "返回最后连接到服务器的客户端列表的命令",
+          "is_answer": true
+        },
+        {
+          "option": "关闭 NTP 服务器的命令"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是僵尸网络架构的关键组成部分？",
+      "options": [
+        {
+          "option": "路由器"
+        },
+        {
+          "option": "防火墙"
+        },
+        {
+          "option": "C2服务器",
+          "is_answer": true
+        },
+        {
+          "option": "杀毒软件"
+        }
+      ]
+    },
+    {
+      "question": "僵尸网络对互联网基础设施的主要风险是什么？",
+      "options": [
+        {
+          "option": "改进的数据加密标准"
+        },
+        {
+          "option": "大规模交通拥堵导致服务中断",
+          "is_answer": true
+        },
+        {
+          "option": "减少垃圾邮件"
+        },
+        {
+          "option": "提高互联网速度"
+        }
+      ]
+    },
+    {
+      "question": "组织如何保护自己不成为僵尸网络的一部分？",
+      "options": [
+        {
+          "option": "禁用所有互联网连接"
+        },
+        {
+          "option": "使用更快的CPU"
+        },
+        {
+          "option": "保持软件更新并使用强密码",
+          "is_answer": true
+        },
+        {
+          "option": "在计算机中安装更多 RAM"
+        }
+      ]
+    },
+    {
+      "question": "哪种物理安全控制措施旨在通过一次只允许一个人进入来防止尾随？",
+      "options": [
+        {
+          "option": "捕人陷阱",
+          "is_answer": true
+        },
+        {
+          "option": "中央电视台"
+        },
+        {
+          "option": "保安员"
+        },
+        {
+          "option": "生物识别扫描仪"
+        }
+      ]
+    },
+    {
+      "question": "清洁办公桌政策的主要目的是什么？",
+      "options": [
+        {
+          "option": "减少电力消耗"
+        },
+        {
+          "option": "防止未经授权访问留在办公桌上的敏感信息",
+          "is_answer": true
+        },
+        {
+          "option": "提高办公室美观度"
+        },
+        {
+          "option": "提高员工生产力"
+        }
+      ]
+    },
+    {
+      "question": "哪种环境控制对于防止静电损坏硬件最有效？",
+      "options": [
+        {
+          "option": "暖通空调系统"
+        },
+        {
+          "option": "电涌保护器"
+        },
+        {
+          "option": "湿度控制",
+          "is_answer": true
+        },
+        {
+          "option": "灭火"
+        }
+      ]
+    },
+    {
+      "question": "处理包含敏感数据的纸质文档最安全的方法是什么？",
+      "options": [
+        {
+          "option": "用手撕开"
+        },
+        {
+          "option": "回收箱"
+        },
+        {
+          "option": "标准垃圾桶"
+        },
+        {
+          "option": "横切撕碎",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的闭路电视摄像机最适合监控大面积区域并能够放大特定细节？",
+      "options": [
+        {
+          "option": "固定相机"
+        },
+        {
+          "option": "子弹头相机"
+        },
+        {
+          "option": "半球摄像机"
+        },
+        {
+          "option": "云台摄像机",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "门禁卡在物理安全系统中的主要功能是什么？",
+      "options": [
+        {
+          "option": "认证与授权",
+          "is_answer": true
+        },
+        {
+          "option": "网络监控"
+        },
+        {
+          "option": "数据加密"
+        },
+        {
+          "option": "火灾探测"
+        }
+      ]
+    },
+    {
+      "question": "哪个环境控制系统负责维持服务器机房的温度？",
+      "options": [
+        {
+          "option": "中央电视台"
+        },
+        {
+          "option": "不间断电源"
+        },
+        {
+          "option": "暖通空调",
+          "is_answer": true
+        },
+        {
+          "option": "灭火"
+        }
+      ]
+    },
+    {
+      "question": "物理安全中与“尾随”相关的主要风险是什么？",
+      "options": [
+        {
+          "option": "人员未经授权进入限制区域",
+          "is_answer": true
+        },
+        {
+          "option": "硬件盗窃"
+        },
+        {
+          "option": "停电"
+        },
+        {
+          "option": "通过网络的数据泄露"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是服务器机架的常见物理安全控制？",
+      "options": [
+        {
+          "option": "运动传感器"
+        },
+        {
+          "option": "灭火器"
+        },
+        {
+          "option": "安全照明"
+        },
+        {
+          "option": "带锁柜子",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "数据中心“热通道”的用途是什么？",
+      "options": [
+        {
+          "option": "以便技术人员轻松访问"
+        },
+        {
+          "option": "将热空气排出设备",
+          "is_answer": true
+        },
+        {
+          "option": "存放备份磁带"
+        },
+        {
+          "option": "为设备提供冷却"
+        }
+      ]
+    },
+    {
+      "question": "停电时使用哪种设备提供临时电力？",
+      "options": [
+        {
+          "option": "开关"
+        },
+        {
+          "option": "防火墙"
+        },
+        {
+          "option": "暖通空调"
+        },
+        {
+          "option": "不间断电源",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "与磁条卡相比，使用感应徽章的主要好处是什么？",
+      "options": [
+        {
+          "option": "减少磨损",
+          "is_answer": true
+        },
+        {
+          "option": "更快的数据传输"
+        },
+        {
+          "option": "更高的存储容量"
+        },
+        {
+          "option": "成本更低"
+        }
+      ]
+    },
+    {
+      "question": "哪种物理安全措施对于防止未经授权进入建筑物最有效？",
+      "options": [
+        {
+          "option": "标牌"
+        },
+        {
+          "option": "保安人员",
+          "is_answer": true
+        },
+        {
+          "option": "中央电视台"
+        },
+        {
+          "option": "照明"
+        }
+      ]
+    },
+    {
+      "question": "服务器机房灭火系统的主要目标是什么？",
+      "options": [
+        {
+          "option": "冷却服务器"
+        },
+        {
+          "option": "疏散大楼"
+        },
+        {
+          "option": "向消防部门发出警报"
+        },
+        {
+          "option": "在不损坏设备的情况下扑灭火灾",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是使用物理屏障来防止车辆进入的物理安全控制？",
+      "options": [
+        {
+          "option": "清洁办公桌政策"
+        },
+        {
+          "option": "访问徽章"
+        },
+        {
+          "option": "中央电视台"
+        },
+        {
+          "option": "护柱",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在高度安全的设施中设置“陷阱”的目的是什么？",
+      "options": [
+        {
+          "option": "存储敏感数据"
+        },
+        {
+          "option": "监控网络流量"
+        },
+        {
+          "option": "控制和验证进入/退出",
+          "is_answer": true
+        },
+        {
+          "option": "提供应急电源"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 CCTV 放置的最佳实践？",
+      "options": [
+        {
+          "option": "指向太阳"
+        },
+        {
+          "option": "覆盖所有出入口",
+          "is_answer": true
+        },
+        {
+          "option": "仅放置在隐藏区域"
+        },
+        {
+          "option": "只关注天花板"
+        }
+      ]
+    },
+    {
+      "question": "“粉碎”政策的主要目的是什么？",
+      "options": [
+        {
+          "option": "回收纸张"
+        },
+        {
+          "option": "为了节省办公室空间"
+        },
+        {
+          "option": "遵守消防安全规范"
+        },
+        {
+          "option": "确保敏感信息不可恢复",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪种环境控制来防止漏水造成的损坏？",
+      "options": [
+        {
+          "option": "暖通空调"
+        },
+        {
+          "option": "中央电视台"
+        },
+        {
+          "option": "水传感器",
+          "is_answer": true
+        },
+        {
+          "option": "灭火"
+        }
+      ]
+    },
+    {
+      "question": "关于密码的“干净桌面政策”的主要功能是什么？",
+      "options": [
+        {
+          "option": "将密码存储在保险箱中"
+        },
+        {
+          "option": "防止将密码写在便利贴上",
+          "is_answer": true
+        },
+        {
+          "option": "确保每天更改密码"
+        },
+        {
+          "option": "对计算机上的密码进行加密"
+        }
+      ]
+    },
+    {
+      "question": "哪项 GDPR 原则要求以确保适当安全的方式处理个人数据？",
+      "options": [
+        {
+          "option": "存储限制"
+        },
+        {
+          "option": "数据最小化"
+        },
+        {
+          "option": "目的限制"
+        },
+        {
+          "option": "诚信和保密",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "根据 HIPAA，“安全规则”的主要目的是什么？",
+      "options": [
+        {
+          "option": "管理医院员工工资"
+        },
+        {
+          "option": "公共卫生报告"
+        },
+        {
+          "option": "保护电子受保护健康信息 (ePHI)",
+          "is_answer": true
+        },
+        {
+          "option": "规范保险费"
+        }
+      ]
+    },
+    {
+      "question": "哪项 PCI-DSS 要求侧重于维护漏洞管理计划？",
+      "options": [
+        {
+          "option": "要求11",
+          "is_answer": true
+        },
+        {
+          "option": "要求7"
+        },
+        {
+          "option": "要求3"
+        },
+        {
+          "option": "要求1"
+        }
+      ]
+    },
+    {
+      "question": "ISO/IEC 27001 的主要关注点是什么？",
+      "options": [
+        {
+          "option": "环境管理"
+        },
+        {
+          "option": "职业健康与安全"
+        },
+        {
+          "option": "质量管理体系"
+        },
+        {
+          "option": "信息安全管理系统（ISMS）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个功能不属于 NIST 网络安全框架 (CSF) 核心的一部分？",
+      "options": [
+        {
+          "option": "保护"
+        },
+        {
+          "option": "识别"
+        },
+        {
+          "option": "审计",
+          "is_answer": true
+        },
+        {
+          "option": "恢复"
+        }
+      ]
+    },
+    {
+      "question": "2000 年 IT 法案的哪一部分涉及对网络恐怖主义的惩罚？",
+      "options": [
+        {
+          "option": "第72条"
+        },
+        {
+          "option": "第 43 条"
+        },
+        {
+          "option": "第 66A 条"
+        },
+        {
+          "option": "第 66F 条",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种 SOC 2 报告类型侧重于特定时间点控制设计的适用性？",
+      "options": [
+        {
+          "option": "Ⅰ型",
+          "is_answer": true
+        },
+        {
+          "option": "II型"
+        },
+        {
+          "option": "Ⅲ型"
+        },
+        {
+          "option": "IV型"
+        }
+      ]
+    },
+    {
+      "question": "GDPR 下的“被遗忘权”允许个人做什么？",
+      "options": [
+        {
+          "option": "删除他们的互联网历史记录"
+        },
+        {
+          "option": "更改他们的密码"
+        },
+        {
+          "option": "要求删除他们的个人数据",
+          "is_answer": true
+        },
+        {
+          "option": "访问政府记录"
+        }
+      ]
+    },
+    {
+      "question": "哪个实体负责执行 PCI-DSS 合规性？",
+      "options": [
+        {
+          "option": "警察"
+        },
+        {
+          "option": "互联网服务提供商"
+        },
+        {
+          "option": "政府"
+        },
+        {
+          "option": "支付卡行业安全标准委员会",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 ISO 27001 中，适用性声明 (SoA) 的目的是什么？",
+      "options": [
+        {
+          "option": "列出选定的控件并证明其包含或排除的合理性",
+          "is_answer": true
+        },
+        {
+          "option": "定义公司预算"
+        },
+        {
+          "option": "列出所有员工"
+        },
+        {
+          "option": "描述硬件规格"
+        }
+      ]
+    },
+    {
+      "question": "NIST CSF 的哪些职能涉及制定和实施适当的活动以维持关键基础设施的弹性？",
+      "options": [
+        {
+          "option": "保护"
+        },
+        {
+          "option": "检测"
+        },
+        {
+          "option": "识别"
+        },
+        {
+          "option": "恢复",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "根据 2000 年 IT 法案，电子记录的法律地位如何？",
+      "options": [
+        {
+          "option": "与纸质记录具有同等法律效力",
+          "is_answer": true
+        },
+        {
+          "option": "它们仅供个人使用"
+        },
+        {
+          "option": "他们需要物理公证"
+        },
+        {
+          "option": "它们不具有法律约束力"
+        }
+      ]
+    },
+    {
+      "question": "SOC 2 Type II 审核的主要目标是什么？",
+      "options": [
+        {
+          "option": "测试物理建筑安全"
+        },
+        {
+          "option": "核实员工工资"
+        },
+        {
+          "option": "检查硬件速度"
+        },
+        {
+          "option": "评估一段时间内控制措施的运行有效性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 HIPAA 隐私规则的核心原则？",
+      "options": [
+        {
+          "option": "无限制访问"
+        },
+        {
+          "option": "最大数据收集"
+        },
+        {
+          "option": "最低必要标准",
+          "is_answer": true
+        },
+        {
+          "option": "公开披露"
+        }
+      ]
+    },
+    {
+      "question": "GDPR 中的“数据控制者”是什么意思？",
+      "options": [
+        {
+          "option": "监控互联网的政府机构"
+        },
+        {
+          "option": "用于存储数据的软件"
+        },
+        {
+          "option": "确定处理个人数据的目的和方式的实体",
+          "is_answer": true
+        },
+        {
+          "option": "窃取数据的人"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 PCI-DSS 合规性要求？",
+      "options": [
+        {
+          "option": "安装和维护防火墙配置",
+          "is_answer": true
+        },
+        {
+          "option": "以纯文本形式存储信用卡号码"
+        },
+        {
+          "option": "与所有员工共享密码"
+        },
+        {
+          "option": "仅使用开源软件"
+        }
+      ]
+    },
+    {
+      "question": "印度 2000 年 IT 法案的主要目标是什么？",
+      "options": [
+        {
+          "option": "取代印度刑法"
+        },
+        {
+          "option": "增加对IT公司的税收"
+        },
+        {
+          "option": "为电子交易提供法律认可",
+          "is_answer": true
+        },
+        {
+          "option": "禁止所有互联网使用"
+        }
+      ]
+    },
+    {
+      "question": "哪些 SOC 2 信任服务标准与信息收集、使用和保留期间的保护相关？",
+      "options": [
+        {
+          "option": "加工完整性"
+        },
+        {
+          "option": "隐私",
+          "is_answer": true
+        },
+        {
+          "option": "保密性"
+        },
+        {
+          "option": "可用性"
+        }
+      ]
+    },
+    {
+      "question": "NIST CSF“检测”功能的主要目的是什么？",
+      "options": [
+        {
+          "option": "撰写公司政策"
+        },
+        {
+          "option": "识别网络安全事件的发生",
+          "is_answer": true
+        },
+        {
+          "option": "雇用更多保安人员"
+        },
+        {
+          "option": "修复损坏的硬件"
+        }
+      ]
+    },
+    {
+      "question": "根据 GDPR，最严重的侵权行为的最高罚款是多少？",
+      "options": [
+        {
+          "option": "年利润的10%"
+        },
+        {
+          "option": "100万欧元"
+        },
+        {
+          "option": "50,000 欧元"
+        },
+        {
+          "option": "2000 万欧元或全球年营业额的 4%",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "洛克希德马丁网络杀伤链的哪个阶段涉及向目标交付武器化有效载荷？",
+      "options": [
+        {
+          "option": "送货",
+          "is_answer": true
+        },
+        {
+          "option": "侦察"
+        },
+        {
+          "option": "剥削"
+        },
+        {
+          "option": "安装"
+        }
+      ]
+    },
+    {
+      "question": "MITRE ATT&CK 框架的主要目的是什么？",
+      "options": [
+        {
+          "option": "记录对手的战术和技术",
+          "is_answer": true
+        },
+        {
+          "option": "自动化防火墙配置"
+        },
+        {
+          "option": "管理网络带宽"
+        },
+        {
+          "option": "加密敏感数据库文件"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项被视为技术妥协指标 (IOC)？",
+      "options": [
+        {
+          "option": "员工培训计划"
+        },
+        {
+          "option": "恶意IP地址",
+          "is_answer": true
+        },
+        {
+          "option": "办公室平面图"
+        },
+        {
+          "option": "公司收入报告"
+        }
+      ]
+    },
+    {
+      "question": "在网络杀伤链中，“安装”指的是什么？",
+      "options": [
+        {
+          "option": "在受害者的系统上安装恶意软件",
+          "is_answer": true
+        },
+        {
+          "option": "安装安全补丁"
+        },
+        {
+          "option": "设置新服务器"
+        },
+        {
+          "option": "配置网络路由器"
+        }
+      ]
+    },
+    {
+      "question": "高级持续威胁 (APT) 有何特点？",
+      "options": [
+        {
+          "option": "短期、噪声和随机攻击"
+        },
+        {
+          "option": "长期、隐秘、有针对性的攻击",
+          "is_answer": true
+        },
+        {
+          "option": "公开宣布的安全测试"
+        },
+        {
+          "option": "自动脚本小子攻击"
+        }
+      ]
+    },
+    {
+      "question": "哪种 MITRE ATT&CK 策略涉及获得对系统的未经授权的访问？",
+      "options": [
+        {
+          "option": "坚持"
+        },
+        {
+          "option": "初始访问",
+          "is_answer": true
+        },
+        {
+          "option": "影响"
+        },
+        {
+          "option": "渗漏"
+        }
+      ]
+    },
+    {
+      "question": "网络攻击中“渗透”的主要目标是什么？",
+      "options": [
+        {
+          "option": "从目标网络窃取数据",
+          "is_answer": true
+        },
+        {
+          "option": "扫描漏洞"
+        },
+        {
+          "option": "破坏硬件"
+        },
+        {
+          "option": "安装后门"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一个是行为 IOC？",
+      "options": [
+        {
+          "option": "已知恶意域"
+        },
+        {
+          "option": "特定文件哈希"
+        },
+        {
+          "option": "修改注册表键值"
+        },
+        {
+          "option": "异常用户登录次数",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 APT 上下文中，“持久性”是什么意思？",
+      "options": [
+        {
+          "option": "删除所有日志"
+        },
+        {
+          "option": "导致系统崩溃"
+        },
+        {
+          "option": "随着时间的推移保持对系统的访问",
+          "is_answer": true
+        },
+        {
+          "option": "加密文件以勒索赎金"
+        }
+      ]
+    },
+    {
+      "question": "网络杀伤链的哪个阶段侧重于收集有关目标的信息？",
+      "options": [
+        {
+          "option": "发货"
+        },
+        {
+          "option": "侦察",
+          "is_answer": true
+        },
+        {
+          "option": "武器化"
+        },
+        {
+          "option": "剥削"
+        }
+      ]
+    },
+    {
+      "question": "APT 攻击中的“C2”服务器是什么？",
+      "options": [
+        {
+          "option": "云计算服务器"
+        },
+        {
+          "option": "命令和控制服务器",
+          "is_answer": true
+        },
+        {
+          "option": "集中式缓存服务器"
+        },
+        {
+          "option": "网络犯罪服务器"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是“横向移动”的常用技术？",
+      "options": [
+        {
+          "option": "传递哈希值",
+          "is_answer": true
+        },
+        {
+          "option": "网络钓鱼"
+        },
+        {
+          "option": "分布式拒绝服务"
+        },
+        {
+          "option": "SQL注入"
+        }
+      ]
+    },
+    {
+      "question": "威胁情报的主要功能是什么？",
+      "options": [
+        {
+          "option": "生成随机密码"
+        },
+        {
+          "option": "管理硬件库存"
+        },
+        {
+          "option": "为有关威胁的决策提供信息",
+          "is_answer": true
+        },
+        {
+          "option": "更换防病毒软件"
+        }
+      ]
+    },
+    {
+      "question": "哪种 MITRE ATT&CK 矩阵用于移动设备？",
+      "options": [
+        {
+          "option": "ICS矩阵"
+        },
+        {
+          "option": "云矩阵"
+        },
+        {
+          "option": "企业矩阵"
+        },
+        {
+          "option": "移动矩阵",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "网络杀伤链中的“武器化”涉及什么？",
+      "options": [
+        {
+          "option": "安装防火墙"
+        },
+        {
+          "option": "培训黑客"
+        },
+        {
+          "option": "创建恶意负载",
+          "is_answer": true
+        },
+        {
+          "option": "购买武器"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一个是战略级别的威胁情报？",
+      "options": [
+        {
+          "option": "恶意软件签名分析"
+        },
+        {
+          "option": "执行层报告",
+          "is_answer": true
+        },
+        {
+          "option": "IP地址黑名单"
+        },
+        {
+          "option": "网络流量监控"
+        }
+      ]
+    },
+    {
+      "question": "网络杀伤链中“针对目标的行动”的目的是什么？",
+      "options": [
+        {
+          "option": "实现攻击者的最终目标",
+          "is_answer": true
+        },
+        {
+          "option": "获得初始访问权限"
+        },
+        {
+          "option": "初步侦察"
+        },
+        {
+          "option": "发送网络钓鱼电子邮件"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是威胁情报的常见来源？",
+      "options": [
+        {
+          "option": "开源情报 (OSINT)",
+          "is_answer": true
+        },
+        {
+          "option": "社交媒体个人帖子"
+        },
+        {
+          "option": "当地天气预报"
+        },
+        {
+          "option": "杂货店收据"
+        }
+      ]
+    },
+    {
+      "question": "什么是“零日”漏洞？",
+      "options": [
+        {
+          "option": "网络诊断工具"
+        },
+        {
+          "option": "一种会自我删除的病毒"
+        },
+        {
+          "option": "一个密码破解工具"
+        },
+        {
+          "option": "针对先前未知的漏洞的利用",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种 MITRE ATT&CK 策略涉及隐藏攻击者的存在？",
+      "options": [
+        {
+          "option": "收藏"
+        },
+        {
+          "option": "命令与控制"
+        },
+        {
+          "option": "发现"
+        },
+        {
+          "option": "防御规避",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "零日漏洞的主要特征是什么？",
+      "options": [
+        {
+          "option": "软件供应商不知道",
+          "is_answer": true
+        },
+        {
+          "option": "这是一个有据可查的错误"
+        },
+        {
+          "option": "已经被商家打补丁了"
+        },
+        {
+          "option": "它仅影响旧硬件"
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了买卖零日漏洞的实体？",
+      "options": [
+        {
+          "option": "系统管理员"
+        },
+        {
+          "option": "剥削经纪人",
+          "is_answer": true
+        },
+        {
+          "option": "云架构师"
+        },
+        {
+          "option": "白帽黑客"
+        }
+      ]
+    },
+    {
+      "question": "SolarWinds 攻击是哪种网络威胁的典型示例？",
+      "options": [
+        {
+          "option": "供应链攻击",
+          "is_answer": true
+        },
+        {
+          "option": "网络钓鱼攻击"
+        },
+        {
+          "option": "暴力攻击"
+        },
+        {
+          "option": "DDoS 攻击"
+        }
+      ]
+    },
+    {
+      "question": "人工智能如何增强网络攻击？",
+      "options": [
+        {
+          "option": "通过提高CPU时钟速度"
+        },
+        {
+          "option": "通过自动删除系统日志"
+        },
+        {
+          "option": "通过自动化漏洞扫描和网络钓鱼",
+          "is_answer": true
+        },
+        {
+          "option": "通过阻止软件更新"
+        }
+      ]
+    },
+    {
+      "question": "供应链攻击的主要目标是什么？",
+      "options": [
+        {
+          "option": "危害受信任的第三方软件",
+          "is_answer": true
+        },
+        {
+          "option": "直接让服务器崩溃"
+        },
+        {
+          "option": "增加网络带宽"
+        },
+        {
+          "option": "窃取物理硬件"
+        }
+      ]
+    },
+    {
+      "question": "零日漏洞中的“补丁”是什么？",
+      "options": [
+        {
+          "option": "软件中添加了一项新功能"
+        },
+        {
+          "option": "硬件升级"
+        },
+        {
+          "option": "供应商发布修复程序以修复该漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "恶意软件的一种"
+        }
+      ]
+    },
+    {
+      "question": "哪种人工智能技术经常用于创建深度伪造的网络钓鱼内容？",
+      "options": [
+        {
+          "option": "生成对抗网络（GAN）",
+          "is_answer": true
+        },
+        {
+          "option": "线性回归"
+        },
+        {
+          "option": "决策树"
+        },
+        {
+          "option": "K-均值聚类"
+        }
+      ]
+    },
+    {
+      "question": "为什么零日漏洞在黑市上受到高度重视？",
+      "options": [
+        {
+          "option": "因为它们是合法交易的"
+        },
+        {
+          "option": "因为它们可以免费使用"
+        },
+        {
+          "option": "因为它们很容易创建"
+        },
+        {
+          "option": "因为没有针对他们的现有防御措施",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "漏洞利用经纪人的作用是什么？",
+      "options": [
+        {
+          "option": "提供防病毒软件"
+        },
+        {
+          "option": "管理云数据库"
+        },
+        {
+          "option": "充当研究人员和买家之间的中介",
+          "is_answer": true
+        },
+        {
+          "option": "设计安全软件"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是与人工智能驱动的网络攻击相关的风险？",
+      "options": [
+        {
+          "option": "攻击执行速度较慢"
+        },
+        {
+          "option": "网络钓鱼的准确性降低"
+        },
+        {
+          "option": "快速适应安全措施",
+          "is_answer": true
+        },
+        {
+          "option": "违规成功率较低"
+        }
+      ]
+    },
+    {
+      "question": "什么是“漏洞披露”？",
+      "options": [
+        {
+          "option": "安装后门"
+        },
+        {
+          "option": "在暗网上出售数据"
+        },
+        {
+          "option": "向供应商报告安全漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "公开泄露用户密码"
+        }
+      ]
+    },
+    {
+      "question": "组织如何防御供应链攻击？",
+      "options": [
+        {
+          "option": "忽略软件更新"
+        },
+        {
+          "option": "仅使用开源软件"
+        },
+        {
+          "option": "通过审核第三方软件和供应商",
+          "is_answer": true
+        },
+        {
+          "option": "通过禁用所有防火墙"
+        }
+      ]
+    },
+    {
+      "question": "人工智能在网络战中的主要危险是什么？",
+      "options": [
+        {
+          "option": "耗电量增加"
+        },
+        {
+          "option": "攻击中的自主决策",
+          "is_answer": true
+        },
+        {
+          "option": "与旧系统不兼容"
+        },
+        {
+          "option": "数据处理速度较慢"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是供应链攻击的常见目标？",
+      "options": [
+        {
+          "option": "用户的本地打印机"
+        },
+        {
+          "option": "电脑显示器"
+        },
+        {
+          "option": "软件更新服务器",
+          "is_answer": true
+        },
+        {
+          "option": "键盘固件"
+        }
+      ]
+    },
+    {
+      "question": "什么是“人工智能中毒”？",
+      "options": [
+        {
+          "option": "一种提高CPU速度的方法"
+        },
+        {
+          "option": "操纵训练数据来破坏人工智能模型",
+          "is_answer": true
+        },
+        {
+          "option": "计算机病毒的一种"
+        },
+        {
+          "option": "利用人工智能毒害供水系统"
+        }
+      ]
+    },
+    {
+      "question": "为什么黑客更喜欢零日漏洞？",
+      "options": [
+        {
+          "option": "因为他们有政府的支持"
+        },
+        {
+          "option": "因为它们很容易找到"
+        },
+        {
+          "option": "因为它们绕过了传统的安全措施",
+          "is_answer": true
+        },
+        {
+          "option": "因为他们不需要任何技能"
+        }
+      ]
+    },
+    {
+      "question": "基于人工智能的威胁检测系统的主要功能是什么？",
+      "options": [
+        {
+          "option": "在系统上玩游戏"
+        },
+        {
+          "option": "识别网络流量中的异常情况",
+          "is_answer": true
+        },
+        {
+          "option": "删除所有文件"
+        },
+        {
+          "option": "增加 RAM 使用量"
+        }
+      ]
+    },
+    {
+      "question": "“负责任的披露”有何意义？",
+      "options": [
+        {
+          "option": "在公开披露之前给供应商时间修复错误",
+          "is_answer": true
+        },
+        {
+          "option": "立即发布漏洞利用"
+        },
+        {
+          "option": "将 bug 卖给出价最高者"
+        },
+        {
+          "option": "忽视安全漏洞"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是常见的人工智能驱动的网络攻击媒介？",
+      "options": [
+        {
+          "option": "手动猜测密码"
+        },
+        {
+          "option": "物理电缆切割"
+        },
+        {
+          "option": "自动化社会工程",
+          "is_answer": true
+        },
+        {
+          "option": "硬件组件交换"
+        }
+      ]
+    },
+    {
+      "question": "哪种加密攻击涉及找到产生相同哈希输出的两个不同输入？",
+      "options": [
+        {
+          "option": "彩虹桌攻击"
+        },
+        {
+          "option": "碰撞攻击",
+          "is_answer": true
+        },
+        {
+          "option": "暴力攻击"
+        },
+        {
+          "option": "字典攻击"
+        }
+      ]
+    }
+  ]
+}

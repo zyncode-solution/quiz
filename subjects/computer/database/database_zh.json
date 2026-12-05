@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "DBMS 代表什么？",
+      "options": [
+        {
+          "option": "数据库管理系统",
+          "is_answer": true
+        },
+        {
+          "option": "数据库操作系统"
+        },
+        {
+          "option": "分布式基础管理服务"
+        },
+        {
+          "option": "数据备份管理软件"
+        }
+      ]
+    },
+    {
+      "question": "关于数据的数据叫什么？",
+      "options": [
+        {
+          "option": "元数据",
+          "is_answer": true
+        },
+        {
+          "option": "微观数据"
+        },
+        {
+          "option": "巨数据"
+        },
+        {
+          "option": "超数据"
+        }
+      ]
+    },
+    {
+      "question": "哪个级别的 ANSI-SPARC 架构描述了数据在存储介质上的实际存储方式？",
+      "options": [
+        {
+          "option": "外部级别"
+        },
+        {
+          "option": "概念层面"
+        },
+        {
+          "option": "内部层面/物理层面",
+          "is_answer": true
+        },
+        {
+          "option": "视图级别"
+        }
+      ]
+    },
+    {
+      "question": "在不改变概念模式的情况下修改物理模式的能力是什么？",
+      "options": [
+        {
+          "option": "逻辑数据独立性"
+        },
+        {
+          "option": "物理数据独立性",
+          "is_answer": true
+        },
+        {
+          "option": "数据抽象"
+        },
+        {
+          "option": "物理封装"
+        }
+      ]
+    },
+    {
+      "question": "在不改变外部模式或应用程序的情况下修改概念模式的能力是什么？",
+      "options": [
+        {
+          "option": "物理数据独立性"
+        },
+        {
+          "option": "逻辑数据独立性",
+          "is_answer": true
+        },
+        {
+          "option": "查看透明度"
+        },
+        {
+          "option": "模式独立性"
+        }
+      ]
+    },
+    {
+      "question": "数据库的总体设计或结构叫什么？",
+      "options": [
+        {
+          "option": "数据库实例"
+        },
+        {
+          "option": "数据库架构",
+          "is_answer": true
+        },
+        {
+          "option": "数据库状态"
+        },
+        {
+          "option": "数据库快照"
+        }
+      ]
+    },
+    {
+      "question": "在特定时刻存储在数据库中的信息集合称为什么？",
+      "options": [
+        {
+          "option": "数据库实例",
+          "is_answer": true
+        },
+        {
+          "option": "数据库架构"
+        },
+        {
+          "option": "数据库目录"
+        },
+        {
+          "option": "数据库架构"
+        }
+      ]
+    },
+    {
+      "question": "谁负责数据库管理系统的总体控制和维护？",
+      "options": [
+        {
+          "option": "数据库管理员（DBA）",
+          "is_answer": true
+        },
+        {
+          "option": "应用程序员"
+        },
+        {
+          "option": "最终用户"
+        },
+        {
+          "option": "系统分析师"
+        }
+      ]
+    },
+    {
+      "question": "DBMS 的哪个组件存储有关模式和对象的元数据？",
+      "options": [
+        {
+          "option": "索引文件"
+        },
+        {
+          "option": "数据缓冲器"
+        },
+        {
+          "option": "重做日志"
+        },
+        {
+          "option": "数据字典/系统目录",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种数据模型将数据组织成树状的父子结构？",
+      "options": [
+        {
+          "option": "层次模型",
+          "is_answer": true
+        },
+        {
+          "option": "网络模型"
+        },
+        {
+          "option": "关系模型"
+        },
+        {
+          "option": "面向对象模型"
+        }
+      ]
+    },
+    {
+      "question": "哪种数据模型使用允许记录类型具有多个父记录的图形结构？",
+      "options": [
+        {
+          "option": "网络模型",
+          "is_answer": true
+        },
+        {
+          "option": "层次模型"
+        },
+        {
+          "option": "平面文件模型"
+        },
+        {
+          "option": "文档模型"
+        }
+      ]
+    },
+    {
+      "question": "谁在 1970 年引入了数据关系模型？",
+      "options": [
+        {
+          "option": "E·F·科德",
+          "is_answer": true
+        },
+        {
+          "option": "查尔斯·巴赫曼"
+        },
+        {
+          "option": "陈彼得"
+        },
+        {
+          "option": "詹姆斯·格雷"
+        }
+      ]
+    },
+    {
+      "question": "谁在 1976 年提出了实体关系（ER）模型？",
+      "options": [
+        {
+          "option": "E·F·科德"
+        },
+        {
+          "option": "陈彼得",
+          "is_answer": true
+        },
+        {
+          "option": "C.J.达特"
+        },
+        {
+          "option": "艾伦·图灵"
+        }
+      ]
+    },
+    {
+      "question": "在 ER 图中，哪种几何形状代表实体集？",
+      "options": [
+        {
+          "option": "椭圆"
+        },
+        {
+          "option": "矩形",
+          "is_answer": true
+        },
+        {
+          "option": "钻石"
+        },
+        {
+          "option": "双椭圆"
+        }
+      ]
+    },
+    {
+      "question": "在 ER 图中，哪种几何形状代表关系集？",
+      "options": [
+        {
+          "option": "钻石",
+          "is_answer": true
+        },
+        {
+          "option": "矩形"
+        },
+        {
+          "option": "圆"
+        },
+        {
+          "option": "三角形"
+        }
+      ]
+    },
+    {
+      "question": "在 ER 图中，哪种形状代表属性？",
+      "options": [
+        {
+          "option": "矩形"
+        },
+        {
+          "option": "椭圆形/椭圆形",
+          "is_answer": true
+        },
+        {
+          "option": "钻石"
+        },
+        {
+          "option": "六边形"
+        }
+      ]
+    },
+    {
+      "question": "在 ER 图中，如何表示多值属性？",
+      "options": [
+        {
+          "option": "虚线矩形"
+        },
+        {
+          "option": "虚线椭圆"
+        },
+        {
+          "option": "双矩形"
+        },
+        {
+          "option": "双椭圆",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 ER 图中，如何表示派生属性？",
+      "options": [
+        {
+          "option": "双椭圆"
+        },
+        {
+          "option": "虚线椭圆",
+          "is_answer": true
+        },
+        {
+          "option": "带下划线的椭圆"
+        },
+        {
+          "option": "实心椭圆"
+        }
+      ]
+    },
+    {
+      "question": "在ER图中，弱实体集是如何表示的？",
+      "options": [
+        {
+          "option": "单矩形"
+        },
+        {
+          "option": "双钻"
+        },
+        {
+          "option": "虚线矩形"
+        },
+        {
+          "option": "双矩形",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 ER 图中，如何显示代表弱实体的识别关系？",
+      "options": [
+        {
+          "option": "虚线钻石"
+        },
+        {
+          "option": "双矩形"
+        },
+        {
+          "option": "双钻",
+          "is_answer": true
+        },
+        {
+          "option": "单钻"
+        }
+      ]
+    },
+    {
+      "question": "可以分为更小的子部分（例如将“名称”分为“名字”和“姓氏”）的属性是什么？",
+      "options": [
+        {
+          "option": "复合属性",
+          "is_answer": true
+        },
+        {
+          "option": "原子属性"
+        },
+        {
+          "option": "派生属性"
+        },
+        {
+          "option": "多值属性"
+        }
+      ]
+    },
+    {
+      "question": "不能再进一步划分子部分的属性是什么？",
+      "options": [
+        {
+          "option": "复合属性"
+        },
+        {
+          "option": "简单/原子属性",
+          "is_answer": true
+        },
+        {
+          "option": "复杂属性"
+        },
+        {
+          "option": "嵌套属性"
+        }
+      ]
+    },
+    {
+      "question": "一个属性的值是根据另一个属性（例如根据出生日期计算的年龄）计算得出的，该属性称为什么？",
+      "options": [
+        {
+          "option": "外国属性"
+        },
+        {
+          "option": "存储属性"
+        },
+        {
+          "option": "主要属性"
+        },
+        {
+          "option": "派生属性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "可以为单个实体（例如电话号码）保存多个值的属性是什么？",
+      "options": [
+        {
+          "option": "派生属性"
+        },
+        {
+          "option": "单值属性"
+        },
+        {
+          "option": "多值属性",
+          "is_answer": true
+        },
+        {
+          "option": "复合属性"
+        }
+      ]
+    },
+    {
+      "question": "没有主键的实体叫什么？",
+      "options": [
+        {
+          "option": "主导实体"
+        },
+        {
+          "option": "实体强"
+        },
+        {
+          "option": "弱实体",
+          "is_answer": true
+        },
+        {
+          "option": "抽象实体"
+        }
+      ]
+    },
+    {
+      "question": "用于唯一区分同一所有者的弱实体的密钥叫什么？",
+      "options": [
+        {
+          "option": "外键"
+        },
+        {
+          "option": "部分密钥/鉴别器",
+          "is_answer": true
+        },
+        {
+          "option": "超级钥匙"
+        },
+        {
+          "option": "候选键"
+        }
+      ]
+    },
+    {
+      "question": "ER 图中的部分键如何加下划线？",
+      "options": [
+        {
+          "option": "实线下划线"
+        },
+        {
+          "option": "虚线下划线",
+          "is_answer": true
+        },
+        {
+          "option": "双下划线"
+        },
+        {
+          "option": "波浪下划线"
+        }
+      ]
+    },
+    {
+      "question": "参与关系的实体类型的数量是多少？",
+      "options": [
+        {
+          "option": "参与约束"
+        },
+        {
+          "option": "基数比"
+        },
+        {
+          "option": "关系程度",
+          "is_answer": true
+        },
+        {
+          "option": "尺寸"
+        }
+      ]
+    },
+    {
+      "question": "涉及三种实体类型的关系称为什么？",
+      "options": [
+        {
+          "option": "三元关系",
+          "is_answer": true
+        },
+        {
+          "option": "二元关系"
+        },
+        {
+          "option": "一元关系"
+        },
+        {
+          "option": "四元关系"
+        }
+      ]
+    },
+    {
+      "question": "一个实体与同一实体类型的另一个实体相关的关系称为什么？",
+      "options": [
+        {
+          "option": "递归/一元关系",
+          "is_answer": true
+        },
+        {
+          "option": "二元关系"
+        },
+        {
+          "option": "循环关系"
+        },
+        {
+          "option": "自反功能"
+        }
+      ]
+    },
+    {
+      "question": "什么表示可以参与关系的实体实例的最大数量？",
+      "options": [
+        {
+          "option": "学位"
+        },
+        {
+          "option": "参与约束"
+        },
+        {
+          "option": "域约束"
+        },
+        {
+          "option": "基数比",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当实体集中的每个实体都必须涉及至少一个关系实例时，称为什么？",
+      "options": [
+        {
+          "option": "全面参与",
+          "is_answer": true
+        },
+        {
+          "option": "部分参与"
+        },
+        {
+          "option": "可选参与"
+        },
+        {
+          "option": "有限参与"
+        }
+      ]
+    },
+    {
+      "question": "ER 图如何表示总参与度？",
+      "options": [
+        {
+          "option": "粗线"
+        },
+        {
+          "option": "虚线"
+        },
+        {
+          "option": "双线",
+          "is_answer": true
+        },
+        {
+          "option": "虚线"
+        }
+      ]
+    },
+    {
+      "question": "将高层实体划分为低层实体的自上而下的设计过程叫什么？",
+      "options": [
+        {
+          "option": "聚合"
+        },
+        {
+          "option": "概括"
+        },
+        {
+          "option": "专业化",
+          "is_answer": true
+        },
+        {
+          "option": "非规范化"
+        }
+      ]
+    },
+    {
+      "question": "将多个较低级别实体组合成一个较高级别实体的自下而上的设计过程称为什么？",
+      "options": [
+        {
+          "option": "聚合"
+        },
+        {
+          "option": "专业化"
+        },
+        {
+          "option": "概括",
+          "is_answer": true
+        },
+        {
+          "option": "成分"
+        }
+      ]
+    },
+    {
+      "question": "EER 建模中的哪些功能允许将关系视为抽象实体以将其与另一个实体相关联？",
+      "options": [
+        {
+          "option": "聚合",
+          "is_answer": true
+        },
+        {
+          "option": "专业化"
+        },
+        {
+          "option": "概括"
+        },
+        {
+          "option": "封装"
+        }
+      ]
+    },
+    {
+      "question": "关系数据库术语中的哪个术语对应于表？",
+      "options": [
+        {
+          "option": "域名"
+        },
+        {
+          "option": "元组"
+        },
+        {
+          "option": "属性"
+        },
+        {
+          "option": "关系",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "关系数据库术语中的哪个术语对应于行或记录？",
+      "options": [
+        {
+          "option": "元组",
+          "is_answer": true
+        },
+        {
+          "option": "关系"
+        },
+        {
+          "option": "域名"
+        },
+        {
+          "option": "模式"
+        }
+      ]
+    },
+    {
+      "question": "关系数据库术语中的哪个术语对应于列或字段？",
+      "options": [
+        {
+          "option": "实例"
+        },
+        {
+          "option": "元组"
+        },
+        {
+          "option": "记录"
+        },
+        {
+          "option": "属性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "一个关系中元组（行）的总数是多少？",
+      "options": [
+        {
+          "option": "基数",
+          "is_answer": true
+        },
+        {
+          "option": "学位"
+        },
+        {
+          "option": "域名"
+        },
+        {
+          "option": "订单"
+        }
+      ]
+    },
+    {
+      "question": "一个关系中属性（列）的总数是多少？",
+      "options": [
+        {
+          "option": "尺寸"
+        },
+        {
+          "option": "基数"
+        },
+        {
+          "option": "学位",
+          "is_answer": true
+        },
+        {
+          "option": "尺寸"
+        }
+      ]
+    },
+    {
+      "question": "如果一个表有 5 列和 100 行，它的度和基数分别是多少？",
+      "options": [
+        {
+          "option": "度数 = 500，基数 = 5"
+        },
+        {
+          "option": "度数 = 100，基数 = 5"
+        },
+        {
+          "option": "度数 = 5，基数 = 100",
+          "is_answer": true
+        },
+        {
+          "option": "度数 = 20，基数 = 100"
+        }
+      ]
+    },
+    {
+      "question": "名为的属性的允许原子值集是什么？",
+      "options": [
+        {
+          "option": "元组"
+        },
+        {
+          "option": "域名",
+          "is_answer": true
+        },
+        {
+          "option": "基数"
+        },
+        {
+          "option": "模式"
+        }
+      ]
+    },
+    {
+      "question": "根据关系理论，重复元组可以存在于数学关系中吗？",
+      "options": [
+        {
+          "option": "不，所有元组必须是不同的",
+          "is_answer": true
+        },
+        {
+          "option": "是的，允许无限重复"
+        },
+        {
+          "option": "仅当主键允许时"
+        },
+        {
+          "option": "仅在外键列中"
+        }
+      ]
+    },
+    {
+      "question": "根据关系理论，关系表中行或列的顺序重要吗？",
+      "options": [
+        {
+          "option": "不，行和列的顺序并不重要",
+          "is_answer": true
+        },
+        {
+          "option": "是的，必须保留行顺序"
+        },
+        {
+          "option": "是的，列顺序必须遵循字母表"
+        },
+        {
+          "option": "只有行顺序很重要"
+        }
+      ]
+    },
+    {
+      "question": "什么属性保证关系表中的属性值是原子的（不可分割的）？",
+      "options": [
+        {
+          "option": "第二范式 (2NF)"
+        },
+        {
+          "option": "第一范式 (1NF)",
+          "is_answer": true
+        },
+        {
+          "option": "交易的原子性"
+        },
+        {
+          "option": "域独立性"
+        }
+      ]
+    },
+    {
+      "question": "关系数据库中的NULL值代表什么？",
+      "options": [
+        {
+          "option": "空字符串 ('')"
+        },
+        {
+          "option": "零 (0)"
+        },
+        {
+          "option": "值缺失、未知或不适用",
+          "is_answer": true
+        },
+        {
+          "option": "负无穷大"
+        }
+      ]
+    },
+    {
+      "question": "涉及 NULL 值（例如 5 + NULL）的任何算术运算的结果是什么？",
+      "options": [
+        {
+          "option": "空值",
+          "is_answer": true
+        },
+        {
+          "option": "0"
+        },
+        {
+          "option": "5"
+        },
+        {
+          "option": "错误"
+        }
+      ]
+    },
+    {
+      "question": "SQL 使用什么逻辑系统来处理涉及 NULL 的比较？",
+      "options": [
+        {
+          "option": "二值布尔逻辑"
+        },
+        {
+          "option": "三值逻辑（真、假、未知）",
+          "is_answer": true
+        },
+        {
+          "option": "模糊逻辑"
+        },
+        {
+          "option": "四值逻辑"
+        }
+      ]
+    },
+    {
+      "question": "最小超级密钥叫什么？",
+      "options": [
+        {
+          "option": "候选键",
+          "is_answer": true
+        },
+        {
+          "option": "外键"
+        },
+        {
+          "option": "备用键"
+        },
+        {
+          "option": "复合键"
+        }
+      ]
+    },
+    {
+      "question": "共同唯一地标识关系中的元组的一组一个或多个属性是什么？",
+      "options": [
+        {
+          "option": "非素数属性"
+        },
+        {
+          "option": "外键"
+        },
+        {
+          "option": "次要钥匙"
+        },
+        {
+          "option": "超级钥匙",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "数据库设计者选择的候选键是什么来唯一标识关系中的元组？",
+      "options": [
+        {
+          "option": "超级钥匙"
+        },
+        {
+          "option": "外键"
+        },
+        {
+          "option": "主键",
+          "is_answer": true
+        },
+        {
+          "option": "代理键"
+        }
+      ]
+    },
+    {
+      "question": "没有被选为主键的候选键叫什么？",
+      "options": [
+        {
+          "option": "复合键"
+        },
+        {
+          "option": "外键"
+        },
+        {
+          "option": "代理键"
+        },
+        {
+          "option": "备用键",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "由两个或多个属性组成的主键称为什么？",
+      "options": [
+        {
+          "option": "外键"
+        },
+        {
+          "option": "代理键"
+        },
+        {
+          "option": "复合键",
+          "is_answer": true
+        },
+        {
+          "option": "自然键"
+        }
+      ]
+    },
+    {
+      "question": "人工生成的没有商业意义的唯一标识符叫什么？",
+      "options": [
+        {
+          "option": "自然键"
+        },
+        {
+          "option": "代理键",
+          "is_answer": true
+        },
+        {
+          "option": "候选键"
+        },
+        {
+          "option": "外键"
+        }
+      ]
+    },
+    {
+      "question": "关系中的哪个属性或属性集引用另一个关系的主键？",
+      "options": [
+        {
+          "option": "备用键"
+        },
+        {
+          "option": "超级钥匙"
+        },
+        {
+          "option": "外键",
+          "is_answer": true
+        },
+        {
+          "option": "复合键"
+        }
+      ]
+    },
+    {
+      "question": "实体完整性约束有何规定？",
+      "options": [
+        {
+          "option": "属性值必须在域内"
+        },
+        {
+          "option": "外键必须与有效的主键匹配"
+        },
+        {
+          "option": "主键不能包含NULL值",
+          "is_answer": true
+        },
+        {
+          "option": "不允许重复行"
+        }
+      ]
+    },
+    {
+      "question": "引用完整性约束说明了什么？",
+      "options": [
+        {
+          "option": "主键不能修改"
+        },
+        {
+          "option": "外键值必须与现有主键匹配或者为 NULL",
+          "is_answer": true
+        },
+        {
+          "option": "所有列必须具有唯一值"
+        },
+        {
+          "option": "外键中不允许有 NULL 值"
+        }
+      ]
+    },
+    {
+      "question": "外键可以包含 NULL 值吗？",
+      "options": [
+        {
+          "option": "仅当它是主键时"
+        },
+        {
+          "option": "不，从来没有"
+        },
+        {
+          "option": "是的，除非受 NOT NULL 约束",
+          "is_answer": true
+        },
+        {
+          "option": "仅在数字列中"
+        }
+      ]
+    },
+    {
+      "question": "一个表可以有多个外键吗？",
+      "options": [
+        {
+          "option": "是的，一个表可以有多个外键",
+          "is_answer": true
+        },
+        {
+          "option": "不可以，只允许有一个外键"
+        },
+        {
+          "option": "最多只能有两个"
+        },
+        {
+          "option": "仅当复合时"
+        }
+      ]
+    },
+    {
+      "question": "一个表可以有多个主键吗？",
+      "options": [
+        {
+          "option": "是的，最多 16 个主键"
+        },
+        {
+          "option": "不可以，一张表只能有一个主键",
+          "is_answer": true
+        },
+        {
+          "option": "是的，与列一样多"
+        },
+        {
+          "option": "仅当表未建立索引时"
+        }
+      ]
+    },
+    {
+      "question": "一个表可以有多个候选键吗？",
+      "options": [
+        {
+          "option": "否，仅允许一个候选键"
+        },
+        {
+          "option": "是的，一个表可以有多个候选键",
+          "is_answer": true
+        },
+        {
+          "option": "只允许有两个候选键"
+        },
+        {
+          "option": "绝不在关系表中"
+        }
+      ]
+    },
+    {
+      "question": "作为候选键一部分的属性是什么？",
+      "options": [
+        {
+          "option": "非素数属性"
+        },
+        {
+          "option": "主要属性",
+          "is_answer": true
+        },
+        {
+          "option": "外国属性"
+        },
+        {
+          "option": "复合属性"
+        }
+      ]
+    },
+    {
+      "question": "不属于任何候选键的属性称为什么？",
+      "options": [
+        {
+          "option": "原子属性"
+        },
+        {
+          "option": "主要属性"
+        },
+        {
+          "option": "关键属性"
+        },
+        {
+          "option": "非素数属性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当删除引用的父行时，哪个操作会自动删除匹配的子行？",
+      "options": [
+        {
+          "option": "删除时不执行任何操作"
+        },
+        {
+          "option": "删除时设置为空"
+        },
+        {
+          "option": "关于删除限制"
+        },
+        {
+          "option": "删除级联时",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当引用的父行被删除时，哪个引用操作将子行中的外键列设置为 NULL？",
+      "options": [
+        {
+          "option": "关于删除限制"
+        },
+        {
+          "option": "删除级联时"
+        },
+        {
+          "option": "删除时设置为空",
+          "is_answer": true
+        },
+        {
+          "option": "删除时设置默认值"
+        }
+      ]
+    },
+    {
+      "question": "如果存在相关子行，哪个引用操作会阻止删除父行？",
+      "options": [
+        {
+          "option": "删除级联时"
+        },
+        {
+          "option": "关于删除限制/无操作",
+          "is_answer": true
+        },
+        {
+          "option": "删除时设置为空"
+        },
+        {
+          "option": "删除时截断"
+        }
+      ]
+    },
+    {
+      "question": "哪个约束强制列中的所有值彼此不同？",
+      "options": [
+        {
+          "option": "检查"
+        },
+        {
+          "option": "非空"
+        },
+        {
+          "option": "独一无二",
+          "is_answer": true
+        },
+        {
+          "option": "默认值"
+        }
+      ]
+    },
+    {
+      "question": "PRIMARY KEY 和 UNIQUE 约束之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "PRIMARY KEY 不允许 NULL，而 UNIQUE 允许 NULL",
+          "is_answer": true
+        },
+        {
+          "option": "PRIMARY KEY 允许 NULL，UNIQUE 不允许"
+        },
+        {
+          "option": "一个表可以有多个主键"
+        },
+        {
+          "option": "没有什么区别"
+        }
+      ]
+    },
+    {
+      "question": "哪个约束可确保列值满足特定的布尔条件？",
+      "options": [
+        {
+          "option": "外键"
+        },
+        {
+          "option": "检查",
+          "is_answer": true
+        },
+        {
+          "option": "独一无二"
+        },
+        {
+          "option": "非空"
+        }
+      ]
+    },
+    {
+      "question": "当 INSERT 期间未提供任何值时，哪个约束提供后备值？",
+      "options": [
+        {
+          "option": "默认值",
+          "is_answer": true
+        },
+        {
+          "option": "检查"
+        },
+        {
+          "option": "非空"
+        },
+        {
+          "option": "自动增量"
+        }
+      ]
+    },
+    {
+      "question": "哪个约束确保列不能存储 NULL 值？",
+      "options": [
+        {
+          "option": "检查"
+        },
+        {
+          "option": "独一无二"
+        },
+        {
+          "option": "非空",
+          "is_answer": true
+        },
+        {
+          "option": "仅主键"
+        }
+      ]
+    },
+    {
+      "question": "在关系数据库中，自引用外键被称为什么？",
+      "options": [
+        {
+          "option": "代理键"
+        },
+        {
+          "option": "圆形钥匙"
+        },
+        {
+          "option": "重复密钥"
+        },
+        {
+          "option": "递归外键",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "引用一个又引用第一个表的表的外键是什么术语？",
+      "options": [
+        {
+          "option": "自反键"
+        },
+        {
+          "option": "自加入"
+        },
+        {
+          "option": "相互/循环依赖",
+          "is_answer": true
+        },
+        {
+          "option": "级联参考"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种 DBMS 语言来定义数据库结构、模式和表？",
+      "options": [
+        {
+          "option": "DDL（数据定义语言）",
+          "is_answer": true
+        },
+        {
+          "option": "DML（数据操作语言）"
+        },
+        {
+          "option": "DCL（数据控制语言）"
+        },
+        {
+          "option": "TCL（事务控制语言）"
+        }
+      ]
+    },
+    {
+      "question": "哪种 DBMS 语言用于检索、插入、修改和删除表中的数据？",
+      "options": [
+        {
+          "option": "DDL（数据定义语言）"
+        },
+        {
+          "option": "DML（数据操作语言）",
+          "is_answer": true
+        },
+        {
+          "option": "DCL（数据控制语言）"
+        },
+        {
+          "option": "VDL（视图定义语言）"
+        }
+      ]
+    },
+    {
+      "question": "哪些 DBMS 语言命令包括 GRANT 和 REVOKE？",
+      "options": [
+        {
+          "option": "DML（数据操作语言）"
+        },
+        {
+          "option": "DDL（数据定义语言）"
+        },
+        {
+          "option": "DCL（数据控制语言）",
+          "is_answer": true
+        },
+        {
+          "option": "TCL（事务控制语言）"
+        }
+      ]
+    },
+    {
+      "question": "哪些 DBMS 语言命令包括 COMMIT、ROLLBACK 和 SAVEPOINT？",
+      "options": [
+        {
+          "option": "DDL（数据定义语言）"
+        },
+        {
+          "option": "TCL（事务控制语言）",
+          "is_answer": true
+        },
+        {
+          "option": "DML（数据操作语言）"
+        },
+        {
+          "option": "DCL（数据控制语言）"
+        }
+      ]
+    },
+    {
+      "question": "在基于文件的系统中，当相同的数据在多个文件中重复时会出现什么问题？",
+      "options": [
+        {
+          "option": "数据一致性"
+        },
+        {
+          "option": "数据隔离"
+        },
+        {
+          "option": "数据原子性"
+        },
+        {
+          "option": "数据冗余",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当重复数据在一个位置更新但在其他位置不更新时，会出现什么问题？",
+      "options": [
+        {
+          "option": "数据序列化"
+        },
+        {
+          "option": "数据冗余"
+        },
+        {
+          "option": "数据并发"
+        },
+        {
+          "option": "数据不一致",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "确保数据库中的数据值按照规则准确且有效的术语是什么？",
+      "options": [
+        {
+          "option": "数据冗余"
+        },
+        {
+          "option": "数据独立性"
+        },
+        {
+          "option": "数据安全"
+        },
+        {
+          "option": "数据完整性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "对用户隐藏存储和实现细节的过程是什么？",
+      "options": [
+        {
+          "option": "数据重复"
+        },
+        {
+          "option": "数据抽象",
+          "is_answer": true
+        },
+        {
+          "option": "数据复制"
+        },
+        {
+          "option": "数据碎片化"
+        }
+      ]
+    },
+    {
+      "question": "数据库系统中数据抽象的三个级别是什么？",
+      "options": [
+        {
+          "option": "输入、处理、输出"
+        },
+        {
+          "option": "硬件、软件、应用"
+        },
+        {
+          "option": "物理、概念、视图",
+          "is_answer": true
+        },
+        {
+          "option": "本地、区域、全球"
+        }
+      ]
+    },
+    {
+      "question": "最终用户在哪个数据抽象级别与数据库交互？",
+      "options": [
+        {
+          "option": "概念层面"
+        },
+        {
+          "option": "视图/外部级别",
+          "is_answer": true
+        },
+        {
+          "option": "物理层面"
+        },
+        {
+          "option": "内部水平"
+        }
+      ]
+    },
+    {
+      "question": "哪个数据抽象级别定义了存储哪些数据以及数据之间的关系？",
+      "options": [
+        {
+          "option": "物理层面"
+        },
+        {
+          "option": "概念层面",
+          "is_answer": true
+        },
+        {
+          "option": "视图级别"
+        },
+        {
+          "option": "内部水平"
+        }
+      ]
+    },
+    {
+      "question": "哪种文件结构存储数据库记录而没有任何特定的顺序？",
+      "options": [
+        {
+          "option": "索引文件"
+        },
+        {
+          "option": "排序文件"
+        },
+        {
+          "option": "堆文件",
+          "is_answer": true
+        },
+        {
+          "option": "散列文件"
+        }
+      ]
+    },
+    {
+      "question": "在具有 B 块的无序堆文件中搜索记录的成本是多少？",
+      "options": [
+        {
+          "option": "O(B^2)"
+        },
+        {
+          "option": "复杂度(1)"
+        },
+        {
+          "option": "O(log B)"
+        },
+        {
+          "option": "奥（乙）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用二分搜索在具有 B 块的已排序文件中搜索记录的成本是多少？",
+      "options": [
+        {
+          "option": "O(B log B)"
+        },
+        {
+          "option": "奥（乙）"
+        },
+        {
+          "option": "复杂度(1)"
+        },
+        {
+          "option": "O(log2B)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ER图中实体与其属性之间的关系是什么？",
+      "options": [
+        {
+          "option": "属性包含多个实体"
+        },
+        {
+          "option": "属性是实体的实例"
+        },
+        {
+          "option": "属性描述实体的特征",
+          "is_answer": true
+        },
+        {
+          "option": "没有关系"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是复合属性的示例？",
+      "options": [
+        {
+          "option": "卷数"
+        },
+        {
+          "option": "全名（名字、中间名、姓氏）",
+          "is_answer": true
+        },
+        {
+          "option": "年龄"
+        },
+        {
+          "option": "薪资"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是派生属性的示例？",
+      "options": [
+        {
+          "option": "血型"
+        },
+        {
+          "option": "根据出生日期计算的年龄",
+          "is_answer": true
+        },
+        {
+          "option": "员工编号"
+        },
+        {
+          "option": "部门名称"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是多值属性的示例？",
+      "options": [
+        {
+          "option": "性别"
+        },
+        {
+          "option": "社会安全号码"
+        },
+        {
+          "option": "出生日期"
+        },
+        {
+          "option": "一个人的电话号码",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "将具有M:N关系的ER图转换为关系表时，关系集是如何映射的？",
+      "options": [
+        {
+          "option": "作为包含两个实体集主键的单独表",
+          "is_answer": true
+        },
+        {
+          "option": "合并到第一个实体表中"
+        },
+        {
+          "option": "合并到第二个实体表中"
+        },
+        {
+          "option": "完全被忽略"
+        }
+      ]
+    },
+    {
+      "question": "弱实体集如何转换为关系表？",
+      "options": [
+        {
+          "option": "包含其自身属性以及标识强实体的主键的表",
+          "is_answer": true
+        },
+        {
+          "option": "仅具有自己的属性的独立表"
+        },
+        {
+          "option": "无法转换为表格"
+        },
+        {
+          "option": "仅作为视图"
+        }
+      ]
+    },
+    {
+      "question": "在关系代数中，投影运算使用什么符号？",
+      "options": [
+        {
+          "option": "π (Pi)",
+          "is_answer": true
+        },
+        {
+          "option": "西格玛（西格玛）"
+        },
+        {
+          "option": "ρ（罗）"
+        },
+        {
+          "option": "⋈（领结）"
+        }
+      ]
+    },
+    {
+      "question": "在关系代数中，选择运算使用什么符号？",
+      "options": [
+        {
+          "option": "π (Pi)"
+        },
+        {
+          "option": "西格玛（西格玛）",
+          "is_answer": true
+        },
+        {
+          "option": "γ（伽玛）"
+        },
+        {
+          "option": "⨯（十字）"
+        }
+      ]
+    },
+    {
+      "question": "在关系代数中，选择运算符 (σ) 有何作用？",
+      "options": [
+        {
+          "option": "从关系中选择指定列"
+        },
+        {
+          "option": "选择满足给定谓词的行（元组）",
+          "is_answer": true
+        },
+        {
+          "option": "将两个表连接在一起"
+        },
+        {
+          "option": "删除重复行"
+        }
+      ]
+    },
+    {
+      "question": "在关系代数中，投影算子 (π) 的作用是什么？",
+      "options": [
+        {
+          "option": "对元组进行排序"
+        },
+        {
+          "option": "根据条件过滤行"
+        },
+        {
+          "option": "计算两个关系的笛卡尔积"
+        },
+        {
+          "option": "选择指定的列（属性）并删除重复项",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在关系代数中，重命名操作使用什么符号？",
+      "options": [
+        {
+          "option": "ρ（罗）",
+          "is_answer": true
+        },
+        {
+          "option": "西格玛（西格玛）"
+        },
+        {
+          "option": "π (Pi)"
+        },
+        {
+          "option": "δ（德尔塔）"
+        }
+      ]
+    },
+    {
+      "question": "在关系代数中，两个关系必须满足什么条件才能兼容？",
+      "options": [
+        {
+          "option": "两者都必须有索引"
+        },
+        {
+          "option": "相同的基数和相同的表名"
+        },
+        {
+          "option": "必须共享完全相同的主键"
+        },
+        {
+          "option": "相同的度和相应的属性必须具有兼容的域",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果关系 R 有 n 个元组，关系 S 有 m 个元组，那么它们的笛卡尔积 (R × S) 中有多少个元组？",
+      "options": [
+        {
+          "option": "n^m"
+        },
+        {
+          "option": "n + 米"
+        },
+        {
+          "option": "最大值（n，米）"
+        },
+        {
+          "option": "n * 米",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果关系 R 的度数为 d1，关系 S 的度数为 d2，那么它们的笛卡尔积 (R × S) 的度数是多少？",
+      "options": [
+        {
+          "option": "d1 - d2"
+        },
+        {
+          "option": "d1 * d2"
+        },
+        {
+          "option": "最大值（d1，d2）"
+        },
+        {
+          "option": "d1 + d2",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个关系代数连接运算符匹配所有公共属性中具有相同值的元组？",
+      "options": [
+        {
+          "option": "左外连接"
+        },
+        {
+          "option": "θ 连接 (θ)"
+        },
+        {
+          "option": "自然连接 (⋈)",
+          "is_answer": true
+        },
+        {
+          "option": "半连接"
+        }
+      ]
+    },
+    {
+      "question": "关系代数中哪种类型的连接使用任意比较条件（=、<、>、<=、>=、!=）？",
+      "options": [
+        {
+          "option": "西塔加入",
+          "is_answer": true
+        },
+        {
+          "option": "自然连接"
+        },
+        {
+          "option": "师"
+        },
+        {
+          "option": "交叉口"
+        }
+      ]
+    },
+    {
+      "question": "哪个关系代数运算找到与另一个关系的所有元组相关的元组？",
+      "options": [
+        {
+          "option": "除法（÷）",
+          "is_answer": true
+        },
+        {
+          "option": "自然连接"
+        },
+        {
+          "option": "笛卡尔积"
+        },
+        {
+          "option": "交叉口"
+        }
+      ]
+    },
+    {
+      "question": "哪个外连接保留左关系中的所有元组，用 NULL 填充不匹配的右属性？",
+      "options": [
+        {
+          "option": "完全外连接 (⟗)"
+        },
+        {
+          "option": "右外连接 (⟖)"
+        },
+        {
+          "option": "左外连接 (⟕)",
+          "is_answer": true
+        },
+        {
+          "option": "内连接"
+        }
+      ]
+    },
+    {
+      "question": "无论匹配如何，哪个外连接保留左右关系中的所有元组？",
+      "options": [
+        {
+          "option": "右外连接"
+        },
+        {
+          "option": "左外连接"
+        },
+        {
+          "option": "完全外连接 (⟗)",
+          "is_answer": true
+        },
+        {
+          "option": "等值连接"
+        }
+      ]
+    },
+    {
+      "question": "什么是基于谓词演算的非过程查询语言，它描述要检索什么而不是如何检索？",
+      "options": [
+        {
+          "option": "关系演算",
+          "is_answer": true
+        },
+        {
+          "option": "关系代数"
+        },
+        {
+          "option": "汇编语言"
+        },
+        {
+          "option": "物理计划"
+        }
+      ]
+    },
+    {
+      "question": "关系演算的两种主要形式是什么？",
+      "options": [
+        {
+          "option": "阿尔法和贝塔微积分"
+        },
+        {
+          "option": "一阶和二阶微积分"
+        },
+        {
+          "option": "元组关系演算 (TRC) 和域关系演算 (DRC)",
+          "is_answer": true
+        },
+        {
+          "option": "静态和动态微积分"
+        }
+      ]
+    },
+    {
+      "question": "如果关系查询语言至少具有与什么一样的表达能力，则可以说它是关系完整的？",
+      "options": [
+        {
+          "option": "超文本标记语言"
+        },
+        {
+          "option": "机器码"
+        },
+        {
+          "option": "C++"
+        },
+        {
+          "option": "关系代数/TRC",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SQL 代表什么？",
+      "options": [
+        {
+          "option": "标准问题语言"
+        },
+        {
+          "option": "结构化查询语言",
+          "is_answer": true
+        },
+        {
+          "option": "顺序查询逻辑"
+        },
+        {
+          "option": "系统查询链接"
+        }
+      ]
+    },
+    {
+      "question": "哪个组织发布了第一个 SQL 标准 (SQL-86)？",
+      "options": [
+        {
+          "option": "ACM"
+        },
+        {
+          "option": "万维网联盟"
+        },
+        {
+          "option": "IEEE"
+        },
+        {
+          "option": "美国标准/国际标准化组织",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 语句用于创建新的数据库表？",
+      "options": [
+        {
+          "option": "创建表",
+          "is_answer": true
+        },
+        {
+          "option": "制作表格"
+        },
+        {
+          "option": "建表"
+        },
+        {
+          "option": "新表"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 命令用于修改现有表的结构？",
+      "options": [
+        {
+          "option": "修改结构"
+        },
+        {
+          "option": "更新表"
+        },
+        {
+          "option": "修改表",
+          "is_answer": true
+        },
+        {
+          "option": "更改表"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 命令用于从数据库中完全删除表及其定义？",
+      "options": [
+        {
+          "option": "删除表"
+        },
+        {
+          "option": "掉落表",
+          "is_answer": true
+        },
+        {
+          "option": "删除表"
+        },
+        {
+          "option": "擦除表"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 命令可以快速删除表中的所有行而不记录单个行删除？",
+      "options": [
+        {
+          "option": "截断表",
+          "is_answer": true
+        },
+        {
+          "option": "删除自"
+        },
+        {
+          "option": "全部删除"
+        },
+        {
+          "option": "删除行"
+        }
+      ]
+    },
+    {
+      "question": "关于 TRUNCATE 与 DELETE 哪种说法是正确的？",
+      "options": [
+        {
+          "option": "TRUNCATE 触发行级触发器"
+        },
+        {
+          "option": "DELETE 不能使用 WHERE 子句"
+        },
+        {
+          "option": "TRUNCATE 是 DDL 命令，而 DELETE 是 DML 命令",
+          "is_answer": true
+        },
+        {
+          "option": "TRUNCATE 比 DELETE 慢"
+        }
+      ]
+    },
+    {
+      "question": "TRUNCATE 操作可以在 PostgreSQL 和 SQL Server 的标准事务中回滚吗？",
+      "options": [
+        {
+          "option": "不，在任何情况下都不会"
+        },
+        {
+          "option": "是的，在活动交易块内",
+          "is_answer": true
+        },
+        {
+          "option": "仅当表没有外键时"
+        },
+        {
+          "option": "仅当自动提交开启时"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 命令向现有表添加新列？",
+      "options": [
+        {
+          "option": "UPDATE TABLE 表名 ADD 列名；"
+        },
+        {
+          "option": "ALTER TABLE 表名 ADD 列名数据类型；",
+          "is_answer": true
+        },
+        {
+          "option": "INSERT INTO 表名 COLUMN 列名；"
+        },
+        {
+          "option": "修改表表名新列；"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 命令从现有表中删除列？",
+      "options": [
+        {
+          "option": "删除列column_name；"
+        },
+        {
+          "option": "从表名中删除列列名；"
+        },
+        {
+          "option": "ALTER TABLE 表名 DROP COLUMN 列名；",
+          "is_answer": true
+        },
+        {
+          "option": "更新表表名删除列名；"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 命令会重命名标准 SQL 中的现有表？",
+      "options": [
+        {
+          "option": "修改旧名称为新名称；"
+        },
+        {
+          "option": "更改表旧名称重命名为新名称；",
+          "is_answer": true
+        },
+        {
+          "option": "重命名旧名称设置新名称；"
+        },
+        {
+          "option": "将表旧名称更新为新名称；"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 命令用于向表中添加新行？",
+      "options": [
+        {
+          "option": "插入",
+          "is_answer": true
+        },
+        {
+          "option": "添加行"
+        },
+        {
+          "option": "追加"
+        },
+        {
+          "option": "更新"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 命令用于修改表行中的现有数据？",
+      "options": [
+        {
+          "option": "修改"
+        },
+        {
+          "option": "改变"
+        },
+        {
+          "option": "更新",
+          "is_answer": true
+        },
+        {
+          "option": "改变"
+        }
+      ]
+    },
+    {
+      "question": "如果执行 UPDATE 语句而不使用 WHERE 子句会发生什么情况？",
+      "options": [
+        {
+          "option": "仅更新第一行"
+        },
+        {
+          "option": "没有行被更新"
+        },
+        {
+          "option": "出现语法错误"
+        },
+        {
+          "option": "表中的所有行均已更新",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 命令用于从表中删除符合条件的现有行？",
+      "options": [
+        {
+          "option": "删除自",
+          "is_answer": true
+        },
+        {
+          "option": "删除行"
+        },
+        {
+          "option": "删除自"
+        },
+        {
+          "option": "截断位置"
+        }
+      ]
+    },
+    {
+      "question": "如果执行 DELETE 语句而不使用 WHERE 子句会发生什么情况？",
+      "options": [
+        {
+          "option": "表中的所有行均被删除",
+          "is_answer": true
+        },
+        {
+          "option": "仅删除最后一行"
+        },
+        {
+          "option": "引发语法错误"
+        },
+        {
+          "option": "表架构已删除"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 语句向用户或角色授予数据库权限？",
+      "options": [
+        {
+          "option": "允许"
+        },
+        {
+          "option": "许可"
+        },
+        {
+          "option": "格兰特",
+          "is_answer": true
+        },
+        {
+          "option": "授权"
+        }
+      ]
+    },
+    {
+      "question": "哪条 SQL 语句剥夺了用户先前授予的权限？",
+      "options": [
+        {
+          "option": "拒绝许可"
+        },
+        {
+          "option": "删除权限"
+        },
+        {
+          "option": "撤销",
+          "is_answer": true
+        },
+        {
+          "option": "取消访问"
+        }
+      ]
+    },
+    {
+      "question": "GRANT 中的哪个 SQL 子句允许被授予者将权限传递给其他用户？",
+      "options": [
+        {
+          "option": "具有管理员权限"
+        },
+        {
+          "option": "有补助金选项",
+          "is_answer": true
+        },
+        {
+          "option": "带级联"
+        },
+        {
+          "option": "与代表"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 命令永久保存当前事务期间所做的所有更改？",
+      "options": [
+        {
+          "option": "提交",
+          "is_answer": true
+        },
+        {
+          "option": "回滚"
+        },
+        {
+          "option": "保存点"
+        },
+        {
+          "option": "检查站"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 命令会撤消自事务或保存点开始以来所做的所有修改？",
+      "options": [
+        {
+          "option": "提交"
+        },
+        {
+          "option": "回滚",
+          "is_answer": true
+        },
+        {
+          "option": "恢复"
+        },
+        {
+          "option": "撤销"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 命令标记事务中可以发生回滚的中间点？",
+      "options": [
+        {
+          "option": "保存点",
+          "is_answer": true
+        },
+        {
+          "option": "检查站"
+        },
+        {
+          "option": "书签"
+        },
+        {
+          "option": "马克点"
+        }
+      ]
+    },
+    {
+      "question": "CREATE TABLE 语句中的哪个子句用于定义引用另一个表的外键？",
+      "options": [
+        {
+          "option": "外键（...）参考...",
+          "is_answer": true
+        },
+        {
+          "option": "链接到..."
+        },
+        {
+          "option": "连接..."
+        },
+        {
+          "option": "指向..."
+        }
+      ]
+    },
+    {
+      "question": "SQL 中的哪个关键字用于防止列中出现重复值？",
+      "options": [
+        {
+          "option": "不同的"
+        },
+        {
+          "option": "独特"
+        },
+        {
+          "option": "NO_DUPLICATE"
+        },
+        {
+          "option": "独一无二",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SQL 中使用哪种数据类型来存储最大长度的可变长度字符串？",
+      "options": [
+        {
+          "option": "VARCHAR / VARCHAR2",
+          "is_answer": true
+        },
+        {
+          "option": "字符"
+        },
+        {
+          "option": "BLOB"
+        },
+        {
+          "option": "文本静态"
+        }
+      ]
+    },
+    {
+      "question": "CHAR(10) 和 VARCHAR(10) 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "CHAR 是变长的； VARCHAR 是固定长度的"
+        },
+        {
+          "option": "CHAR 用空格填充到固定长度 10； VARCHAR 仅存储实际长度",
+          "is_answer": true
+        },
+        {
+          "option": "VARCHAR不能存储空格"
+        },
+        {
+          "option": "CHAR最多可以存储65535个字符"
+        }
+      ]
+    },
+    {
+      "question": "哪种 SQL 数据类型旨在存储大型非结构化二进制数据（例如图像或音频）？",
+      "options": [
+        {
+          "option": "CLOB（字符大对象）"
+        },
+        {
+          "option": "BLOB（二进制大对象）",
+          "is_answer": true
+        },
+        {
+          "option": "VARCHAR"
+        },
+        {
+          "option": "VARBINARY(8)"
+        }
+      ]
+    },
+    {
+      "question": "哪种 SQL 数据类型用于存储大字符文本文档？",
+      "options": [
+        {
+          "option": "字节茶"
+        },
+        {
+          "option": "BLOB"
+        },
+        {
+          "option": "原始数据"
+        },
+        {
+          "option": "CLOB/文本",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种数据类型最适合存储精确的货币金额而没有舍入误差？",
+      "options": [
+        {
+          "option": "浮动"
+        },
+        {
+          "option": "小数/数字",
+          "is_answer": true
+        },
+        {
+          "option": "双"
+        },
+        {
+          "option": "真实"
+        }
+      ]
+    },
+    {
+      "question": "在 DECIMAL(10, 2) 中，数字 2 代表什么？",
+      "options": [
+        {
+          "option": "整数个数"
+        },
+        {
+          "option": "总位数"
+        },
+        {
+          "option": "刻度（小数点后的位数）",
+          "is_answer": true
+        },
+        {
+          "option": "舍入指数"
+        }
+      ]
+    },
+    {
+      "question": "在 DECIMAL(10, 2) 中，数字 10 代表什么？",
+      "options": [
+        {
+          "option": "字节大小"
+        },
+        {
+          "option": "规模"
+        },
+        {
+          "option": "小数点后的数字"
+        },
+        {
+          "option": "精度（总最大位数）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 命令从数据库中删除现有索引？",
+      "options": [
+        {
+          "option": "删除索引索引名；"
+        },
+        {
+          "option": "删除索引索引名；",
+          "is_answer": true
+        },
+        {
+          "option": "删除索引索引名；"
+        },
+        {
+          "option": "更改表删除索引；"
+        }
+      ]
+    },
+    {
+      "question": "哪个命令在表上创建索引以加快查询检索速度？",
+      "options": [
+        {
+          "option": "在表名上建立索引；"
+        },
+        {
+          "option": "CREATE INDEX 索引名 ON 表名 (列名);",
+          "is_answer": true
+        },
+        {
+          "option": "将索引添加到表名；"
+        },
+        {
+          "option": "BUILD INDEX 表名（列）；"
+        }
+      ]
+    },
+    {
+      "question": "什么类型的索引强制索引值的唯一性并在定义 PRIMARY KEY 时自动生成？",
+      "options": [
+        {
+          "option": "全文索引"
+        },
+        {
+          "option": "聚集非唯一索引"
+        },
+        {
+          "option": "唯一索引",
+          "is_answer": true
+        },
+        {
+          "option": "空间索引"
+        }
+      ]
+    },
+    {
+      "question": "仅当对象尚不存在时，使用哪个关键字有条件地执行 DDL？",
+      "options": [
+        {
+          "option": "未找到"
+        },
+        {
+          "option": "除非存在"
+        },
+        {
+          "option": "检查是否存在"
+        },
+        {
+          "option": "如果不存在",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 命令根据 SELECT 语句的结果集创建虚拟表？",
+      "options": [
+        {
+          "option": "创建快照"
+        },
+        {
+          "option": "创建虚拟表"
+        },
+        {
+          "option": "创建视图",
+          "is_answer": true
+        },
+        {
+          "option": "创建模式"
+        }
+      ]
+    },
+    {
+      "question": "标准 SQL 视图是否将物理表数据存储在磁盘上？",
+      "options": [
+        {
+          "option": "仅当索引时"
+        },
+        {
+          "option": "是的，它复制所有基础表数据"
+        },
+        {
+          "option": "是的，但是压缩了"
+        },
+        {
+          "option": "不，它只存储查询定义",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么类型的视图将查询结果物理存储在磁盘上并且可以定期刷新？",
+      "options": [
+        {
+          "option": "没有数据的索引视图"
+        },
+        {
+          "option": "内联视图"
+        },
+        {
+          "option": "动态视图"
+        },
+        {
+          "option": "物化视图",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CREATE VIEW 语句中的哪个子句可防止违反视图 WHERE 条件的插入/更新？",
+      "options": [
+        {
+          "option": "带检查选项",
+          "is_answer": true
+        },
+        {
+          "option": "有限制"
+        },
+        {
+          "option": "经过验证"
+        },
+        {
+          "option": "强制执行"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 命令从数据库中删除视图定义？",
+      "options": [
+        {
+          "option": "删除视图视图名称；"
+        },
+        {
+          "option": "删除视图视图名称；",
+          "is_answer": true
+        },
+        {
+          "option": "删除视图视图名称；"
+        },
+        {
+          "option": "改变视图下降；"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 子句用于在分组之前过滤行？",
+      "options": [
+        {
+          "option": "拥有"
+        },
+        {
+          "option": "哪里",
+          "is_answer": true
+        },
+        {
+          "option": "订购依据"
+        },
+        {
+          "option": "分组依据"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 子句用于在聚合后过滤组？",
+      "options": [
+        {
+          "option": "拥有",
+          "is_answer": true
+        },
+        {
+          "option": "哪里"
+        },
+        {
+          "option": "分组依据"
+        },
+        {
+          "option": "资格"
+        }
+      ]
+    },
+    {
+      "question": "可以在标准 WHERE 子句中直接使用 COUNT() 或 AVG() 等聚合函数吗？",
+      "options": [
+        {
+          "option": "仅当表已索引时"
+        },
+        {
+          "option": "是的，无限制"
+        },
+        {
+          "option": "不可以，聚合函数不能出现在 WHERE 中",
+          "is_answer": true
+        },
+        {
+          "option": "仅在 JOIN 子句内"
+        }
+      ]
+    },
+    {
+      "question": "SQL 查询子句的正确逻辑计算顺序是什么？",
+      "options": [
+        {
+          "option": "从 -> 哪里 -> 分组依据 -> 有 -> 选择 -> 排序依据",
+          "is_answer": true
+        },
+        {
+          "option": "选择 -> 来自 -> 何处 -> 分组依据 -> 拥有 -> 排序依据"
+        },
+        {
+          "option": "哪里 -> 来自 -> 选择 -> 分组依据 -> 拥有 -> 排序依据"
+        },
+        {
+          "option": "从 -> 选择 -> 在哪里 -> 有 -> 排序依据"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 子句指定从中检索记录的表？",
+      "options": [
+        {
+          "option": "选择"
+        },
+        {
+          "option": "从",
+          "is_answer": true
+        },
+        {
+          "option": "消息来源"
+        },
+        {
+          "option": "表格"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 关键字用于消除查询输出中的重复行？",
+      "options": [
+        {
+          "option": "独一无二"
+        },
+        {
+          "option": "独特",
+          "is_answer": true
+        },
+        {
+          "option": "不同"
+        },
+        {
+          "option": "隔离"
+        }
+      ]
+    },
+    {
+      "question": "SQL 语句中“SELECT *”返回什么？",
+      "options": [
+        {
+          "option": "所有匹配行的所有列",
+          "is_answer": true
+        },
+        {
+          "option": "仅主键列"
+        },
+        {
+          "option": "行数"
+        },
+        {
+          "option": "表架构元数据"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 子句用于按升序或降序对结果集进行排序？",
+      "options": [
+        {
+          "option": "订购依据",
+          "is_answer": true
+        },
+        {
+          "option": "排序依据"
+        },
+        {
+          "option": "分组依据"
+        },
+        {
+          "option": "排列依据"
+        }
+      ]
+    },
+    {
+      "question": "当未指定时，ORDER BY 子句中的默认排序方向是什么？",
+      "options": [
+        {
+          "option": "升序 (ASC)",
+          "is_answer": true
+        },
+        {
+          "option": "降序 (DESC)"
+        },
+        {
+          "option": "随机"
+        },
+        {
+          "option": "创建顺序"
+        }
+      ]
+    },
+    {
+      "question": "ORDER BY 后附加哪个关键字可对值从最高到最低进行排序？",
+      "options": [
+        {
+          "option": "ASC"
+        },
+        {
+          "option": "DESC",
+          "is_answer": true
+        },
+        {
+          "option": "向下"
+        },
+        {
+          "option": "顶部"
+        }
+      ]
+    },
+    {
+      "question": "哪个运算符用于测试一个值是否在包含范围内？",
+      "options": [
+        {
+          "option": "在...和...之间",
+          "is_answer": true
+        },
+        {
+          "option": "在（...）"
+        },
+        {
+          "option": "喜欢"
+        },
+        {
+          "option": "内"
+        }
+      ]
+    },
+    {
+      "question": "表达式“salary BETWEEN 30000 AND 50000”的计算结果是什么？",
+      "options": [
+        {
+          "option": "工资 >= 30000 并且工资 <= 50000",
+          "is_answer": true
+        },
+        {
+          "option": "工资 > 30000 并且工资 < 50000"
+        },
+        {
+          "option": "工资 = 30000 或 工资 = 50000"
+        },
+        {
+          "option": "工资 < 30000 或 工资 > 50000"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 运算符检查表达式是否与指定列表中的任何值匹配？",
+      "options": [
+        {
+          "option": "存在"
+        },
+        {
+          "option": "之间"
+        },
+        {
+          "option": "在",
+          "is_answer": true
+        },
+        {
+          "option": "包含"
+        }
+      ]
+    },
+    {
+      "question": "SQL LIKE 运算符中的哪个通配符匹配零个或多个字符？",
+      "options": [
+        {
+          "option": "%（百分比）",
+          "is_answer": true
+        },
+        {
+          "option": "_（下划线）"
+        },
+        {
+          "option": "*（星号）"
+        },
+        {
+          "option": "？ （问号）"
+        }
+      ]
+    },
+    {
+      "question": "SQL LIKE 运算符中的哪一个通配符恰好匹配一个字符？",
+      "options": [
+        {
+          "option": "%（百分比）"
+        },
+        {
+          "option": "_（下划线）",
+          "is_answer": true
+        },
+        {
+          "option": "？ （问号）"
+        },
+        {
+          "option": "#（哈希）"
+        }
+      ]
+    },
+    {
+      "question": "哪种模式与以字母“A”开头的任何字符串匹配？",
+      "options": [
+        {
+          "option": "'_A%'"
+        },
+        {
+          "option": "'%A'"
+        },
+        {
+          "option": "'A%'",
+          "is_answer": true
+        },
+        {
+          "option": "“%A%”"
+        }
+      ]
+    },
+    {
+      "question": "哪种模式与以字母“z”结尾的任何字符串匹配？",
+      "options": [
+        {
+          "option": "'_z'"
+        },
+        {
+          "option": "'z%'"
+        },
+        {
+          "option": "“%z%”"
+        },
+        {
+          "option": "“%z”",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种模式与恰好包含 4 个字符的任何字符串相匹配？",
+      "options": [
+        {
+          "option": "'%4'"
+        },
+        {
+          "option": "'____'（四个下划线）",
+          "is_answer": true
+        },
+        {
+          "option": "'____%'"
+        },
+        {
+          "option": "'*4*'"
+        }
+      ]
+    },
+    {
+      "question": "哪种模式与任何包含子字符串“data”的字符串匹配？",
+      "options": [
+        {
+          "option": "'数据%'"
+        },
+        {
+          "option": "'%数据%'",
+          "is_answer": true
+        },
+        {
+          "option": "'%数据'"
+        },
+        {
+          "option": "“_数据_”"
+        }
+      ]
+    },
+    {
+      "question": "如何测试 SQL WHERE 子句中的列是否具有 NULL 值？",
+      "options": [
+        {
+          "option": "输入（空）"
+        },
+        {
+          "option": "= 空"
+        },
+        {
+          "option": "等于空"
+        },
+        {
+          "option": "为空",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SQL 比较“col = NULL”的结果是什么？",
+      "options": [
+        {
+          "option": "正确"
+        },
+        {
+          "option": "UNKNOWN（既不评估 TRUE 也不评估 FALSE）",
+          "is_answer": true
+        },
+        {
+          "option": "假"
+        },
+        {
+          "option": "语法错误"
+        }
+      ]
+    },
+    {
+      "question": "哪个函数返回其参数列表中的第一个非空表达式？",
+      "options": [
+        {
+          "option": "NULLIF()"
+        },
+        {
+          "option": "NVL2()"
+        },
+        {
+          "option": "ISNULL()"
+        },
+        {
+          "option": "合并（val1，val2，...）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果 expr1 等于 expr2，NULLIF(expr1, expr2) 返回什么？",
+      "options": [
+        {
+          "option": "正确"
+        },
+        {
+          "option": "0"
+        },
+        {
+          "option": "表达式1"
+        },
+        {
+          "option": "空值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 MySQL 和 PostgreSQL 中，哪个子句限制查询返回的行数？",
+      "options": [
+        {
+          "option": "顶部"
+        },
+        {
+          "option": "限制",
+          "is_answer": true
+        },
+        {
+          "option": "行数"
+        },
+        {
+          "option": "仅获取"
+        }
+      ]
+    },
+    {
+      "question": "哪个子句指定开始从查询返回行之前要跳过的行数？",
+      "options": [
+        {
+          "option": "偏移量",
+          "is_answer": true
+        },
+        {
+          "option": "跳过"
+        },
+        {
+          "option": "跳跃"
+        },
+        {
+          "option": "开始于"
+        }
+      ]
+    },
+    {
+      "question": "在 Microsoft SQL Server 中，SELECT 子句中使用哪个关键字来限制返回的行？",
+      "options": [
+        {
+          "option": "顶部",
+          "is_answer": true
+        },
+        {
+          "option": "限制"
+        },
+        {
+          "option": "第一"
+        },
+        {
+          "option": "最大行数"
+        }
+      ]
+    },
+    {
+      "question": "在 Oracle SQL（12c 之前的版本）中，传统上使用哪个伪列来限制行数？",
+      "options": [
+        {
+          "option": "索引号"
+        },
+        {
+          "option": "ROW_NUMBER"
+        },
+        {
+          "option": "限制"
+        },
+        {
+          "option": "行号",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 子句用于为表或列提供替代临时名称？",
+      "options": [
+        {
+          "option": "重命名"
+        },
+        {
+          "option": "喜欢"
+        },
+        {
+          "option": "AS（别名）",
+          "is_answer": true
+        },
+        {
+          "option": "别名是"
+        }
+      ]
+    },
+    {
+      "question": "COUNT(*) 聚合函数计算什么？",
+      "options": [
+        {
+          "option": "仅索引行"
+        },
+        {
+          "option": "仅所有列都不为 NULL 的行"
+        },
+        {
+          "option": "仅唯一行"
+        },
+        {
+          "option": "所有行，包括具有 NULL 值的行",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "COUNT(column_name) 返回什么？",
+      "options": [
+        {
+          "option": "列值的总和"
+        },
+        {
+          "option": "表中的总行数"
+        },
+        {
+          "option": "仅计算不同值"
+        },
+        {
+          "option": "指定列中非空值的计数",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SUM() 聚合函数如何处理 NULL 值？",
+      "options": [
+        {
+          "option": "它会引发算术错误"
+        },
+        {
+          "option": "如果任何值为 NULL，则返回 NULL"
+        },
+        {
+          "option": "它将 NULL 视为零"
+        },
+        {
+          "option": "它在求和期间忽略 NULL 值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果某个部门的工资为：100、200 和 NULL，AVG(salary) 的结果是什么？",
+      "options": [
+        {
+          "option": "150 (300 / 2)",
+          "is_answer": true
+        },
+        {
+          "option": "100 (300 / 3)"
+        },
+        {
+          "option": "空值"
+        },
+        {
+          "option": "0"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 聚合函数找到列中的最小值？",
+      "options": [
+        {
+          "option": "最小值()",
+          "is_answer": true
+        },
+        {
+          "option": "最小()"
+        },
+        {
+          "option": "最小()"
+        },
+        {
+          "option": "底部()"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 聚合函数找到列中的最大值？",
+      "options": [
+        {
+          "option": "最大()",
+          "is_answer": true
+        },
+        {
+          "option": "最伟大的()"
+        },
+        {
+          "option": "最大()"
+        },
+        {
+          "option": "峰值()"
+        }
+      ]
+    },
+    {
+      "question": "查询“SELECT COUNT(DISTINCT dept_id) FROM employee;”是什么意思做？",
+      "options": [
+        {
+          "option": "抛出语法错误"
+        },
+        {
+          "option": "统计具有唯一 ID 的所有员工"
+        },
+        {
+          "option": "计算所有部门，无论员工人数如何"
+        },
+        {
+          "option": "计算员工记录中存在的唯一部门的数量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个子句将共享共同值的行分组到汇总行中？",
+      "options": [
+        {
+          "option": "整理依据"
+        },
+        {
+          "option": "订购依据"
+        },
+        {
+          "option": "分组依据",
+          "is_answer": true
+        },
+        {
+          "option": "仅按分区"
+        }
+      ]
+    },
+    {
+      "question": "如果列与聚合函数一起出现在 SELECT 列表中，那么它还必须出现在哪里？",
+      "options": [
+        {
+          "option": "在 GROUP BY 子句中",
+          "is_answer": true
+        },
+        {
+          "option": "在 ORDER BY 子句中"
+        },
+        {
+          "option": "在 HAVING 子句中"
+        },
+        {
+          "option": "在 WHERE 子句中"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 字符串函数返回字符串的字符长度？",
+      "options": [
+        {
+          "option": "计数()"
+        },
+        {
+          "option": "LENGTH() / CHAR_LENGTH()",
+          "is_answer": true
+        },
+        {
+          "option": "尺寸()"
+        },
+        {
+          "option": "LEN_STR()"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 函数将文本转换为大写字母？",
+      "options": [
+        {
+          "option": "大写()"
+        },
+        {
+          "option": "UPPER() / UCASE()",
+          "is_answer": true
+        },
+        {
+          "option": "TO_UPPER()"
+        },
+        {
+          "option": "大()"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 函数将文本转换为小写字母？",
+      "options": [
+        {
+          "option": "向下()"
+        },
+        {
+          "option": "低（）/ LCASE（）",
+          "is_answer": true
+        },
+        {
+          "option": "TO_LOWER()"
+        },
+        {
+          "option": "小()"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 函数删除字符串中的前导空格和尾随空格？",
+      "options": [
+        {
+          "option": "REMOVE_SPACES()"
+        },
+        {
+          "option": "剥离()"
+        },
+        {
+          "option": "清洁()"
+        },
+        {
+          "option": "修剪()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 函数将两个或多个字符串连接在一起？",
+      "options": [
+        {
+          "option": "合并()"
+        },
+        {
+          "option": "连接()",
+          "is_answer": true
+        },
+        {
+          "option": "JOIN_STR()"
+        },
+        {
+          "option": "MERGE_TEXT()"
+        }
+      ]
+    },
+    {
+      "question": "在标准 SQL 中，哪个运算符连接字符串？",
+      "options": [
+        {
+          "option": "..（双点）"
+        },
+        {
+          "option": "+（加号）"
+        },
+        {
+          "option": "&（与号）"
+        },
+        {
+          "option": "|| (双管)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 函数从给定位置开始的字符串中提取子字符串？",
+      "options": [
+        {
+          "option": "提取_STR()"
+        },
+        {
+          "option": "SUBSTRING() / SUBSTR()",
+          "is_answer": true
+        },
+        {
+          "option": "部分()"
+        },
+        {
+          "option": "切片()"
+        }
+      ]
+    },
+    {
+      "question": "标准 SQL 中字符串位置的起始索引是什么（例如 SUBSTRING）？",
+      "options": [
+        {
+          "option": "-1"
+        },
+        {
+          "option": "0（从 0 开始的索引）"
+        },
+        {
+          "option": "1（基于 1 的索引）",
+          "is_answer": true
+        },
+        {
+          "option": "取决于操作系统"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 函数返回当前日期和时间？",
+      "options": [
+        {
+          "option": "获取时间()"
+        },
+        {
+          "option": "今天()"
+        },
+        {
+          "option": "SYSDATE_ONLY()"
+        },
+        {
+          "option": "NOW() / CURRENT_TIMESTAMP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 函数从日期中提取年、月或日等子部分？",
+      "options": [
+        {
+          "option": "拉()"
+        },
+        {
+          "option": "提取()",
+          "is_answer": true
+        },
+        {
+          "option": "分割日期()"
+        },
+        {
+          "option": "子日期()"
+        }
+      ]
+    },
+    {
+      "question": "SQL 中的哪个条件表达式在查询中提供 IF-THEN-ELSE 逻辑？",
+      "options": [
+        {
+          "option": "案例...何时...那么...否则...结束",
+          "is_answer": true
+        },
+        {
+          "option": "如果...那么...否则"
+        },
+        {
+          "option": "开关...案例"
+        },
+        {
+          "option": "选择()"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 数学函数将数值四舍五入到指定的小数位数？",
+      "options": [
+        {
+          "option": "CEIL()"
+        },
+        {
+          "option": "截断()"
+        },
+        {
+          "option": "楼层()"
+        },
+        {
+          "option": "圆()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 数学函数返回小于或等于给定数字的最大整数？",
+      "options": [
+        {
+          "option": "楼层()",
+          "is_answer": true
+        },
+        {
+          "option": "CEIL()"
+        },
+        {
+          "option": "圆()"
+        },
+        {
+          "option": "ABS()"
+        }
+      ]
+    },
+    {
+      "question": "哪个联接仅返回两个表中具有匹配值的行？",
+      "options": [
+        {
+          "option": "内连接",
+          "is_answer": true
+        },
+        {
+          "option": "左连接"
+        },
+        {
+          "option": "右连接"
+        },
+        {
+          "option": "全外连接"
+        }
+      ]
+    },
+    {
+      "question": "如果只指定关键字“JOIN”，SQL 中 JOIN 的默认类型是什么？",
+      "options": [
+        {
+          "option": "内连接",
+          "is_answer": true
+        },
+        {
+          "option": "外连接"
+        },
+        {
+          "option": "交叉连接"
+        },
+        {
+          "option": "自然连接"
+        }
+      ]
+    },
+    {
+      "question": "哪个连接返回左表中的所有行和右表中的匹配行，对于不匹配的右表则返回 NULL？",
+      "options": [
+        {
+          "option": "左外连接",
+          "is_answer": true
+        },
+        {
+          "option": "右外连接"
+        },
+        {
+          "option": "内连接"
+        },
+        {
+          "option": "交叉连接"
+        }
+      ]
+    },
+    {
+      "question": "哪个连接返回右表中的所有行以及左表中的匹配行，对于不匹配的左表则返回 NULL？",
+      "options": [
+        {
+          "option": "左外连接"
+        },
+        {
+          "option": "右外连接",
+          "is_answer": true
+        },
+        {
+          "option": "内连接"
+        },
+        {
+          "option": "自然连接"
+        }
+      ]
+    },
+    {
+      "question": "当左表或右表中有匹配项时，哪个连接会返回所有行，并用 NULL 填充不匹配的边？",
+      "options": [
+        {
+          "option": "内连接"
+        },
+        {
+          "option": "全外连接",
+          "is_answer": true
+        },
+        {
+          "option": "交叉连接"
+        },
+        {
+          "option": "自加入"
+        }
+      ]
+    },
+    {
+      "question": "哪个连接产生两个表的笛卡尔积（将表 1 的每一行与表 2 的每一行组合）？",
+      "options": [
+        {
+          "option": "左连接"
+        },
+        {
+          "option": "内连接"
+        },
+        {
+          "option": "自然连接"
+        },
+        {
+          "option": "交叉连接",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "表与其自身的联接称为什么？",
+      "options": [
+        {
+          "option": "递归合并"
+        },
+        {
+          "option": "交叉连接"
+        },
+        {
+          "option": "内连接"
+        },
+        {
+          "option": "自加入",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "执行 SELF JOIN 来区分同一个表的两个实例时必须执行什么操作？",
+      "options": [
+        {
+          "option": "临时表"
+        },
+        {
+          "option": "复合键"
+        },
+        {
+          "option": "索引"
+        },
+        {
+          "option": "表别名",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "通常使用 SELF JOIN 查询哪个常见业务层次结构？",
+      "options": [
+        {
+          "option": "学生和课程"
+        },
+        {
+          "option": "员工表中的员工及其经理",
+          "is_answer": true
+        },
+        {
+          "option": "订单和订单项目"
+        },
+        {
+          "option": "客户和产品"
+        }
+      ]
+    },
+    {
+      "question": "SQL 连接中 ON 子句和 USING 子句的主要区别是什么？",
+      "options": [
+        {
+          "option": "没有什么区别"
+        },
+        {
+          "option": "ON 需要相同的列名"
+        },
+        {
+          "option": "USING可以连接两个以上的表"
+        },
+        {
+          "option": "USING 要求两个表中的列名相同，并将它们括在括号中； ON 允许任意条件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果表 A 有 5 行，表 B 有 4 行，则“SELECT * FROM A CROSS JOIN B;”返回多少行？",
+      "options": [
+        {
+          "option": "20",
+          "is_answer": true
+        },
+        {
+          "option": "9"
+        },
+        {
+          "option": "5"
+        },
+        {
+          "option": "1"
+        }
+      ]
+    },
+    {
+      "question": "如何在 MySQL 中模拟 FULL OUTER JOIN（MySQL 不直接支持 FULL OUTER JOIN 语法）？",
+      "options": [
+        {
+          "option": "与 WHERE 交叉连接"
+        },
+        {
+          "option": "左连接和右连接的并集",
+          "is_answer": true
+        },
+        {
+          "option": "内连接与联合"
+        },
+        {
+          "option": "自然加入 ON"
+        }
+      ]
+    },
+    {
+      "question": "如何使用外连接查找表 A 中与表 B 中没有匹配行的行？",
+      "options": [
+        {
+          "option": "右连接“WHERE A.id IS NOT NULL”"
+        },
+        {
+          "option": "INNER JOIN 与 'WHERE B.id IS NOT NULL'"
+        },
+        {
+          "option": "使用“WHERE A.id！= B.id”进行交叉连接"
+        },
+        {
+          "option": "LEFT JOIN 与 'WHERE B.id IS NULL'",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个连接运算符会自动连接两个表中具有匹配名称的所有列？",
+      "options": [
+        {
+          "option": "自然连接",
+          "is_answer": true
+        },
+        {
+          "option": "交叉连接"
+        },
+        {
+          "option": "等值加入"
+        },
+        {
+          "option": "外连接"
+        }
+      ]
+    },
+    {
+      "question": "为什么在生产代码中通常不鼓励使用 NATURAL JOIN？",
+      "options": [
+        {
+          "option": "它不允许 WHERE 子句"
+        },
+        {
+          "option": "它以二次方时间运行"
+        },
+        {
+          "option": "无法索引"
+        },
+        {
+          "option": "架构更改（添加列）可以默默地改变连接条件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么类型的连接在其连接谓词中使用相等运算符 (=)？",
+      "options": [
+        {
+          "option": "自然非等值连接"
+        },
+        {
+          "option": "Theta 连接不等式"
+        },
+        {
+          "option": "等值连接",
+          "is_answer": true
+        },
+        {
+          "option": "笛卡尔连接"
+        }
+      ]
+    },
+    {
+      "question": "什么类型的连接在其连接条件中使用“=”以外的运算符（例如 <、>、BETWEEN）？",
+      "options": [
+        {
+          "option": "交叉连接"
+        },
+        {
+          "option": "等值连接"
+        },
+        {
+          "option": "自然连接"
+        },
+        {
+          "option": "非等值连接",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在具有多个 JOIN 语句的查询中，表的顺序对于 INNER JOIN 中的查询结果重要吗？",
+      "options": [
+        {
+          "option": "是的，列数据类型发生变化"
+        },
+        {
+          "option": "是的，行数会改变"
+        },
+        {
+          "option": "不，结果集在逻辑上是可交换的且相同的",
+          "is_answer": true
+        },
+        {
+          "option": "仅当使用别名时"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 集合运算符组合两个查询的结果并消除重复行？",
+      "options": [
+        {
+          "option": "除了"
+        },
+        {
+          "option": "联合所有"
+        },
+        {
+          "option": "相交"
+        },
+        {
+          "option": "联盟",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 集合运算符组合两个查询的结果，同时保留所有重复行？",
+      "options": [
+        {
+          "option": "减号"
+        },
+        {
+          "option": "联盟"
+        },
+        {
+          "option": "相交"
+        },
+        {
+          "option": "联合所有",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么 UNION ALL 通常比 UNION 更快？",
+      "options": [
+        {
+          "option": "因为UNION ALL压缩了数据"
+        },
+        {
+          "option": "因为 UNION ALL 不会执行昂贵的排序来消除重复项",
+          "is_answer": true
+        },
+        {
+          "option": "因为 UNION ALL 使用更少的线程"
+        },
+        {
+          "option": "因为 UNION ALL 跳过了完整性约束"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 集合运算符仅返回出现在两个查询结果中的行？",
+      "options": [
+        {
+          "option": "联盟"
+        },
+        {
+          "option": "相交",
+          "is_answer": true
+        },
+        {
+          "option": "除了"
+        },
+        {
+          "option": "交叉申请"
+        }
+      ]
+    },
+    {
+      "question": "SQL Server/PostgreSQL 中的哪个 SQL 集合运算符返回第一个查询中不在第二个查询中的行？",
+      "options": [
+        {
+          "option": "相交"
+        },
+        {
+          "option": "减号"
+        },
+        {
+          "option": "除了",
+          "is_answer": true
+        },
+        {
+          "option": "差异"
+        }
+      ]
+    },
+    {
+      "question": "在Oracle SQL中，使用哪个关键字代替EXCEPT来查找两个查询之间的差异？",
+      "options": [
+        {
+          "option": "除了"
+        },
+        {
+          "option": "减号",
+          "is_answer": true
+        },
+        {
+          "option": "减法"
+        },
+        {
+          "option": "差异"
+        }
+      ]
+    },
+    {
+      "question": "对于使用 UNION 组合的两个查询，它们的 SELECT 列表必须满足什么要求？",
+      "options": [
+        {
+          "option": "相应位置的列数相同且数据类型兼容",
+          "is_answer": true
+        },
+        {
+          "option": "完全相同的列名"
+        },
+        {
+          "option": "必须来自同一张表"
+        },
+        {
+          "option": "行数必须相等"
+        }
+      ]
+    },
+    {
+      "question": "在使用 UNION 的查询中，ORDER BY 子句必须放在哪里？",
+      "options": [
+        {
+          "option": "在最终查询的最后",
+          "is_answer": true
+        },
+        {
+          "option": "在每个单独的 SELECT 中"
+        },
+        {
+          "option": "在第一个 SELECT 的开头"
+        },
+        {
+          "option": "介于两者之间的任何地方"
+        }
+      ]
+    },
+    {
+      "question": "UNION 查询的输出被分配了哪些列名？",
+      "options": [
+        {
+          "option": "生成的编号名称（col1、col2）"
+        },
+        {
+          "option": "最后一个 SELECT 语句中的列名"
+        },
+        {
+          "option": "第一个 SELECT 语句中的列名",
+          "is_answer": true
+        },
+        {
+          "option": "组合串联名称"
+        }
+      ]
+    },
+    {
+      "question": "嵌套在另一个 SQL 查询中的查询称为什么？",
+      "options": [
+        {
+          "option": "子查询/内部查询",
+          "is_answer": true
+        },
+        {
+          "option": "超级查询"
+        },
+        {
+          "option": "影子查询"
+        },
+        {
+          "option": "并行查询"
+        }
+      ]
+    },
+    {
+      "question": "包含子查询的外部查询叫什么？",
+      "options": [
+        {
+          "option": "主查询/外部查询",
+          "is_answer": true
+        },
+        {
+          "option": "主查询"
+        },
+        {
+          "option": "超级查询"
+        },
+        {
+          "option": "根查询"
+        }
+      ]
+    },
+    {
+      "question": "什么类型的子查询恰好返回一行一列（单个值）？",
+      "options": [
+        {
+          "option": "多行子查询"
+        },
+        {
+          "option": "表子查询"
+        },
+        {
+          "option": "相关子查询"
+        },
+        {
+          "option": "标量子查询",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪些运算符可以与 WHERE 子句中的单行（标量）子查询一起使用？",
+      "options": [
+        {
+          "option": "仅在和不在"
+        },
+        {
+          "option": "单值比较运算符（=、<、>、<=、>=、!=）",
+          "is_answer": true
+        },
+        {
+          "option": "仅存在"
+        },
+        {
+          "option": "唯一联盟"
+        }
+      ]
+    },
+    {
+      "question": "如果预期返回单个值的子查询向“=”运算符返回多行，会发生什么错误？",
+      "options": [
+        {
+          "option": "子查询返回超过 1 行（基数违规）",
+          "is_answer": true
+        },
+        {
+          "option": "类型不匹配错误"
+        },
+        {
+          "option": "索引越界"
+        },
+        {
+          "option": "空指针异常"
+        }
+      ]
+    },
+    {
+      "question": "哪个运算符检查某个值是否至少与子查询返回的一个值匹配？",
+      "options": [
+        {
+          "option": "IN 或 '= ANY'",
+          "is_answer": true
+        },
+        {
+          "option": "全部"
+        },
+        {
+          "option": "仅存在"
+        },
+        {
+          "option": "相交"
+        }
+      ]
+    },
+    {
+      "question": "“薪水 > ALL（从员工中选择薪水，其中 dept_id = 5）”是什么意思？",
+      "options": [
+        {
+          "option": "薪资高于部门5的最低薪资"
+        },
+        {
+          "option": "薪资高于部门5的最高薪资",
+          "is_answer": true
+        },
+        {
+          "option": "薪资高于平均薪资"
+        },
+        {
+          "option": "工资等于部门5的所有工资"
+        }
+      ]
+    },
+    {
+      "question": "“薪水 > ANY（从员工中选择薪水，其中 dept_id = 5）”是什么意思？",
+      "options": [
+        {
+          "option": "工资至少高于部门5的最低工资",
+          "is_answer": true
+        },
+        {
+          "option": "薪资高于部门5的最高薪资"
+        },
+        {
+          "option": "工资等于部门 5 的任何工资"
+        },
+        {
+          "option": "工资低于平均工资"
+        }
+      ]
+    },
+    {
+      "question": "哪个关键字与 SQL 子查询中的 ANY 同义？",
+      "options": [
+        {
+          "option": "一些",
+          "is_answer": true
+        },
+        {
+          "option": "全部"
+        },
+        {
+          "option": "存在"
+        },
+        {
+          "option": "独一无二"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 运算符测试子查询中是否存在行，如果至少返回一行则返回 TRUE？",
+      "options": [
+        {
+          "option": "在"
+        },
+        {
+          "option": "存在",
+          "is_answer": true
+        },
+        {
+          "option": "包含"
+        },
+        {
+          "option": "HAS_ROWS"
+        }
+      ]
+    },
+    {
+      "question": "为什么在跨大型子查询数据集测试存在性时 EXISTS 通常比 IN 更快？",
+      "options": [
+        {
+          "option": "EXISTS 绕过数据库索引"
+        },
+        {
+          "option": "EXISTS 使用全表扫描"
+        },
+        {
+          "option": "EXISTS 将结果永久缓存在内存中"
+        },
+        {
+          "option": "EXISTS 在找到第一个匹配行后立即停止扫描",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "引用外部查询中的列并为每个外部行执行一次的子查询是什么？",
+      "options": [
+        {
+          "option": "相关子查询",
+          "is_answer": true
+        },
+        {
+          "option": "独立子查询"
+        },
+        {
+          "option": "标量子查询"
+        },
+        {
+          "option": "静态子查询"
+        }
+      ]
+    },
+    {
+      "question": "相关子查询可以独立于外部查询执行吗？",
+      "options": [
+        {
+          "option": "是的，任何时候"
+        },
+        {
+          "option": "否，因为它取决于外部查询提供的值",
+          "is_answer": true
+        },
+        {
+          "option": "仅当它返回数字时"
+        },
+        {
+          "option": "仅在 MySQL 中"
+        }
+      ]
+    },
+    {
+      "question": "FROM 子句中使用的子查询通常称为什么？",
+      "options": [
+        {
+          "option": "派生表/内联视图",
+          "is_answer": true
+        },
+        {
+          "option": "相关视图"
+        },
+        {
+          "option": "物化表"
+        },
+        {
+          "option": "临时表"
+        }
+      ]
+    },
+    {
+      "question": "在大多数 SQL 数据库中，必须在 FROM 子句中为派生表提供什么？",
+      "options": [
+        {
+          "option": "别名",
+          "is_answer": true
+        },
+        {
+          "option": "主键"
+        },
+        {
+          "option": "外键"
+        },
+        {
+          "option": "一个索引"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 子句引入了公共表表达式 (CTE)？",
+      "options": [
+        {
+          "option": "莱特"
+        },
+        {
+          "option": "使用"
+        },
+        {
+          "option": "热膨胀系数"
+        },
+        {
+          "option": "与",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "与深度嵌套子查询相比，公共表表达式 (CTE) 的主要优势是什么？",
+      "options": [
+        {
+          "option": "绕过安全检查"
+        },
+        {
+          "option": "结果自动索引"
+        },
+        {
+          "option": "提高了可读性、模块化和支持递归查询的能力",
+          "is_answer": true
+        },
+        {
+          "option": "更高的网络吞吐量"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的 CTE 允许查询层次结构或图形数据（例如组织结构图）？",
+      "options": [
+        {
+          "option": "在线热膨胀系数"
+        },
+        {
+          "option": "标量热膨胀系数"
+        },
+        {
+          "option": "递归 CTE（带递归）",
+          "is_answer": true
+        },
+        {
+          "option": "索引 CTE"
+        }
+      ]
+    },
+    {
+      "question": "在递归 CTE 中，由 UNION ALL 分隔的两个查询部分称为什么？",
+      "options": [
+        {
+          "option": "初始查询和最终查询"
+        },
+        {
+          "option": "锚定成员和递归成员",
+          "is_answer": true
+        },
+        {
+          "option": "父查询和子查询"
+        },
+        {
+          "option": "基块和循环块"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 窗口函数为分区内的每一行分配一个从 1 开始的唯一连续整数？",
+      "options": [
+        {
+          "option": "DENSE_RANK()"
+        },
+        {
+          "option": "排名()"
+        },
+        {
+          "option": "ROW_NUMBER()",
+          "is_answer": true
+        },
+        {
+          "option": "NTILE()"
+        }
+      ]
+    },
+    {
+      "question": "当存在重复（绑定）值时，RANK() 与 DENSE_RANK() 有何不同？",
+      "options": [
+        {
+          "option": "DENSE_RANK 留下间隙；排名不"
+        },
+        {
+          "option": "排名在并列后留下编号空白； DENSE_RANK 不留间隙",
+          "is_answer": true
+        },
+        {
+          "option": "RANK 无法降序排序"
+        },
+        {
+          "option": "没有什么区别"
+        }
+      ]
+    },
+    {
+      "question": "如果值为 100、100、80，RANK() 和 DENSE_RANK() 会为值 80 分配什么等级？",
+      "options": [
+        {
+          "option": "两者都分配2"
+        },
+        {
+          "option": "排名：2，密集排名：3"
+        },
+        {
+          "option": "排名：3，密集排名：2",
+          "is_answer": true
+        },
+        {
+          "option": "两者都分配 3"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 窗口函数在不使用自连接的情况下访问后续行的数据？",
+      "options": [
+        {
+          "option": "NTH_VALUE()"
+        },
+        {
+          "option": "滞后()"
+        },
+        {
+          "option": "FIRST_VALUE()"
+        },
+        {
+          "option": "铅()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 窗口函数在不使用自连接的情况下访问前一行的数据？",
+      "options": [
+        {
+          "option": "带领（）"
+        },
+        {
+          "option": "滞后()",
+          "is_answer": true
+        },
+        {
+          "option": "最后_值()"
+        },
+        {
+          "option": "先验()"
+        }
+      ]
+    },
+    {
+      "question": "SQL 窗口函数中的哪个子句将行分为应用该函数的组？",
+      "options": [
+        {
+          "option": "订购依据"
+        },
+        {
+          "option": "分组依据"
+        },
+        {
+          "option": "分区依据",
+          "is_answer": true
+        },
+        {
+          "option": "分割依据"
+        }
+      ]
+    },
+    {
+      "question": "哪个子句跟随窗口函数调用来定义其分区和排序？",
+      "options": [
+        {
+          "option": "申请 ()"
+        },
+        {
+          "option": "下 ()"
+        },
+        {
+          "option": "在 () 内"
+        },
+        {
+          "option": "结束 ()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个窗口函数将有序分区划分为指定数量的近似相等的桶？",
+      "options": [
+        {
+          "option": "段(n)"
+        },
+        {
+          "option": "铲斗(n)"
+        },
+        {
+          "option": "NTILE(n)",
+          "is_answer": true
+        },
+        {
+          "option": "除(n)"
+        }
+      ]
+    },
+    {
+      "question": "插入数据需要添加不相关的虚拟数据的不良数据库设计异常的术语是什么？",
+      "options": [
+        {
+          "option": "插入异常",
+          "is_answer": true
+        },
+        {
+          "option": "删除异常"
+        },
+        {
+          "option": "更新异常"
+        },
+        {
+          "option": "存储异常"
+        }
+      ]
+    },
+    {
+      "question": "无意中删除了一条数据，同时也删除了非预期的其他信息，这是什么异常现象？",
+      "options": [
+        {
+          "option": "删除异常",
+          "is_answer": true
+        },
+        {
+          "option": "插入异常"
+        },
+        {
+          "option": "更新异常"
+        },
+        {
+          "option": "参考异常"
+        }
+      ]
+    },
+    {
+      "question": "在一个地方更新数据会使其他相同条目过时，这是什么异常情况？",
+      "options": [
+        {
+          "option": "零异常"
+        },
+        {
+          "option": "插入异常"
+        },
+        {
+          "option": "删除异常"
+        },
+        {
+          "option": "更新/修改异常",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分解关系以最小化冗余并避免异常的正式过程是什么？",
+      "options": [
+        {
+          "option": "标准化",
+          "is_answer": true
+        },
+        {
+          "option": "非规范化"
+        },
+        {
+          "option": "索引"
+        },
+        {
+          "option": "碎片化"
+        }
+      ]
+    },
+    {
+      "question": "如果属性Y是由属性X唯一确定的，那么这个函数依赖怎么写呢？",
+      "options": [
+        {
+          "option": "X -> Y",
+          "is_answer": true
+        },
+        {
+          "option": "y -> X"
+        },
+        {
+          "option": "X==Y"
+        },
+        {
+          "option": "X<>Y"
+        }
+      ]
+    },
+    {
+      "question": "在函数依赖 X -> Y 中，X 叫什么？",
+      "options": [
+        {
+          "option": "依赖者"
+        },
+        {
+          "option": "行列式",
+          "is_answer": true
+        },
+        {
+          "option": "候选人"
+        },
+        {
+          "option": "关闭"
+        }
+      ]
+    },
+    {
+      "question": "在函数依赖 X -> Y 中，Y 叫什么？",
+      "options": [
+        {
+          "option": "总理"
+        },
+        {
+          "option": "行列式"
+        },
+        {
+          "option": "依赖者",
+          "is_answer": true
+        },
+        {
+          "option": "关闭"
+        }
+      ]
+    },
+    {
+      "question": "什么时候函数依赖 X -> Y 被称为微不足道的？",
+      "options": [
+        {
+          "option": "当X为空时"
+        },
+        {
+          "option": "当 Y 是 X 的子集时",
+          "is_answer": true
+        },
+        {
+          "option": "当Y是超级键时"
+        },
+        {
+          "option": "当 X 和 Y 不相交时"
+        }
+      ]
+    },
+    {
+      "question": "阿姆斯特朗的哪条公理指出：如果 Y ⊆ X，则 X -> Y？",
+      "options": [
+        {
+          "option": "传递规则"
+        },
+        {
+          "option": "增强规则"
+        },
+        {
+          "option": "自反性规则",
+          "is_answer": true
+        },
+        {
+          "option": "分解规则"
+        }
+      ]
+    },
+    {
+      "question": "阿姆斯特朗的哪条公理指出：如果 X -> Y，则 XZ -> YZ？",
+      "options": [
+        {
+          "option": "增强规则",
+          "is_answer": true
+        },
+        {
+          "option": "自反性规则"
+        },
+        {
+          "option": "传递规则"
+        },
+        {
+          "option": "联盟规则"
+        }
+      ]
+    },
+    {
+      "question": "阿姆斯特朗的哪条公理指出：如果 X -> Y 且 Y -> Z，则 X -> Z？",
+      "options": [
+        {
+          "option": "自反性规则"
+        },
+        {
+          "option": "传递规则",
+          "is_answer": true
+        },
+        {
+          "option": "增强规则"
+        },
+        {
+          "option": "伪传递规则"
+        }
+      ]
+    },
+    {
+      "question": "哪个辅助推理规则指出：如果 X -> Y 且 X -> Z，则 X -> YZ？",
+      "options": [
+        {
+          "option": "伪传递规则"
+        },
+        {
+          "option": "分解规则"
+        },
+        {
+          "option": "联盟规则",
+          "is_answer": true
+        },
+        {
+          "option": "自反性规则"
+        }
+      ]
+    },
+    {
+      "question": "哪个辅助推理规则规定：如果 X -> YZ，则 X -> Y 且 X -> Z？",
+      "options": [
+        {
+          "option": "增强规则"
+        },
+        {
+          "option": "联盟规则"
+        },
+        {
+          "option": "分解/投影规则",
+          "is_answer": true
+        },
+        {
+          "option": "自反性规则"
+        }
+      ]
+    },
+    {
+      "question": "由 表示的集合 F 在逻辑上隐含的所有函数依赖关系的集合是什么？",
+      "options": [
+        {
+          "option": "F*（F 之星）"
+        },
+        {
+          "option": "F+（F 关闭）",
+          "is_answer": true
+        },
+        {
+          "option": "F-（最小覆盖）"
+        },
+        {
+          "option": "F#（基础）"
+        }
+      ]
+    },
+    {
+      "question": "由属性集 X 在功能上确定的所有属性的集合称为什么？",
+      "options": [
+        {
+          "option": "最小覆盖范围"
+        },
+        {
+          "option": "候选集"
+        },
+        {
+          "option": "主要依据"
+        },
+        {
+          "option": "X (X+) 的属性闭包",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果X+包含关系R的所有属性，那么X保证是什么？",
+      "options": [
+        {
+          "option": "非素数属性"
+        },
+        {
+          "option": "外键"
+        },
+        {
+          "option": "关系 R 的超级键",
+          "is_answer": true
+        },
+        {
+          "option": "一个视图"
+        }
+      ]
+    },
+    {
+      "question": "第一范式 (1NF) 需要什么？",
+      "options": [
+        {
+          "option": "每个属性必须仅包含原子（不可分割）值并且不能包含重复组",
+          "is_answer": true
+        },
+        {
+          "option": "没有部分依赖"
+        },
+        {
+          "option": "没有传递依赖"
+        },
+        {
+          "option": "所有行列式都是候选键"
+        }
+      ]
+    },
+    {
+      "question": "除了 1NF 之外，第二范式 (2NF) 还需要什么？",
+      "options": [
+        {
+          "option": "没有传递依赖"
+        },
+        {
+          "option": "没有多值依赖"
+        },
+        {
+          "option": "非素数属性对任何候选键都没有部分功能依赖性",
+          "is_answer": true
+        },
+        {
+          "option": "仅无损连接"
+        }
+      ]
+    },
+    {
+      "question": "什么是部分依赖？",
+      "options": [
+        {
+          "option": "非素数属性取决于复合候选键的真子集",
+          "is_answer": true
+        },
+        {
+          "option": "一个主要属性依赖于另一个主要属性"
+        },
+        {
+          "option": "一个非主属性依赖于另一个非主属性"
+        },
+        {
+          "option": "两个不同表之间的依赖关系"
+        }
+      ]
+    },
+    {
+      "question": "如果与单属性主键的关系已经在 1NF 中，它是否会自动在 2NF 中？",
+      "options": [
+        {
+          "option": "不，从来没有"
+        },
+        {
+          "option": "是的，因为部分依赖需要存在组合键",
+          "is_answer": true
+        },
+        {
+          "option": "仅当它没有外键时"
+        },
+        {
+          "option": "仅当所有属性均为整数时"
+        }
+      ]
+    },
+    {
+      "question": "除了 2NF 之外，第三范式 (3NF) 还需要什么？",
+      "options": [
+        {
+          "option": "没有外键"
+        },
+        {
+          "option": "没有多值依赖"
+        },
+        {
+          "option": "非主属性对主键没有传递函数依赖",
+          "is_answer": true
+        },
+        {
+          "option": "表最多必须有 5 列"
+        }
+      ]
+    },
+    {
+      "question": "什么是传递依赖？",
+      "options": [
+        {
+          "option": "通过 X -> Y 和 Y -> Z 的函数依赖 X -> Z，其中 Y 不是候选键",
+          "is_answer": true
+        },
+        {
+          "option": "直接依赖 X -> Y"
+        },
+        {
+          "option": "一个键对另一个键的依赖"
+        },
+        {
+          "option": "两个表之间的循环依赖"
+        }
+      ]
+    },
+    {
+      "question": "3NF 中函数依赖 X -> A 的条件是什么？",
+      "options": [
+        {
+          "option": "X 是超级键或 A 是素数属性",
+          "is_answer": true
+        },
+        {
+          "option": "X 必须始终是主键"
+        },
+        {
+          "option": "A 必须是数字"
+        },
+        {
+          "option": "X 和 A 必须是外键"
+        }
+      ]
+    },
+    {
+      "question": "对于每个非平凡的函数依赖 X -> A，Boyce-Codd 范式 (BCNF) 严格要求什么？",
+      "options": [
+        {
+          "option": "A 必须是主要属性"
+        },
+        {
+          "option": "X 必须是超级键",
+          "is_answer": true
+        },
+        {
+          "option": "X 必须是候选键，A 必须是素数"
+        },
+        {
+          "option": "X 必须是原子的"
+        }
+      ]
+    },
+    {
+      "question": "BCNF 严格来说比 3NF 强吗？",
+      "options": [
+        {
+          "option": "它们在所有情况下都是相同的"
+        },
+        {
+          "option": "不，3NF 比 BCNF 更强"
+        },
+        {
+          "option": "是的，BCNF 中的每个关系也在 3NF 中，但反之则不然",
+          "is_answer": true
+        },
+        {
+          "option": "两者都不暗示另一个"
+        }
+      ]
+    },
+    {
+      "question": "分解为 BCNF 能否始终保留所有函数依赖关系？",
+      "options": [
+        {
+          "option": "仅在与 2 个属性的关系中"
+        },
+        {
+          "option": "是的，BCNF 始终保留依赖关系"
+        },
+        {
+          "option": "不，BCNF 分解可能并不总是保留依赖关系",
+          "is_answer": true
+        },
+        {
+          "option": "仅当没有复合键时"
+        }
+      ]
+    },
+    {
+      "question": "分解为 3NF 能否始终实现无损连接和依赖关系保留？",
+      "options": [
+        {
+          "option": "不，两者都不能保证"
+        },
+        {
+          "option": "是的，3NF综合算法保证了两者",
+          "is_answer": true
+        },
+        {
+          "option": "仅保证无损连接，而不保证依赖关系"
+        },
+        {
+          "option": "仅保留依赖关系，而不是无损连接"
+        }
+      ]
+    },
+    {
+      "question": "哪种范式涉及删除多值依赖项 (MVD)？",
+      "options": [
+        {
+          "option": "第五范式 (5NF)"
+        },
+        {
+          "option": "第三范式 (3NF)"
+        },
+        {
+          "option": "第四范式 (4NF)",
+          "is_answer": true
+        },
+        {
+          "option": "BCNF"
+        }
+      ]
+    },
+    {
+      "question": "多值依赖如何用数学表示？",
+      "options": [
+        {
+          "option": "X -> Y"
+        },
+        {
+          "option": "X->> Y",
+          "is_answer": true
+        },
+        {
+          "option": "X <=> Y"
+        },
+        {
+          "option": "X ~~> Y"
+        }
+      ]
+    },
+    {
+      "question": "哪种范式处理连接依赖关系和项目连接范式 (PJNF)？",
+      "options": [
+        {
+          "option": "第三范式 (3NF)"
+        },
+        {
+          "option": "第四范式 (4NF)"
+        },
+        {
+          "option": "第五范式 (5NF)",
+          "is_answer": true
+        },
+        {
+          "option": "第二范式 (2NF)"
+        }
+      ]
+    },
+    {
+      "question": "如果连接分解的表重新创建没有虚假元组的原始表，那么分解称为什么？",
+      "options": [
+        {
+          "option": "原子分解"
+        },
+        {
+          "option": "有损分解"
+        },
+        {
+          "option": "保持分解"
+        },
+        {
+          "option": "无损连接分解",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为了将 R 无损分解为 R1 和 R2，公共属性 (R1 ∩ R2) 必须满足什么条件？",
+      "options": [
+        {
+          "option": "R1 ∩ R2 必须是非质数"
+        },
+        {
+          "option": "R1 ∩ R2 必须为空"
+        },
+        {
+          "option": "R1 ∩ R2 必须是 R1 的超级密钥或 R2 的超级密钥",
+          "is_answer": true
+        },
+        {
+          "option": "R1 ∩ R2 必须等于 R"
+        }
+      ]
+    },
+    {
+      "question": "故意在规范化模式中引入冗余以提高读取性能的做法叫什么？",
+      "options": [
+        {
+          "option": "非规范化",
+          "is_answer": true
+        },
+        {
+          "option": "过度正常化"
+        },
+        {
+          "option": "降解"
+        },
+        {
+          "option": "碎片化"
+        }
+      ]
+    },
+    {
+      "question": "非规范化会带来什么权衡？",
+      "options": [
+        {
+          "option": "更快的读取查询是以更慢的写入速度和数据不一致风险为代价的",
+          "is_answer": true
+        },
+        {
+          "option": "写入速度较快，但读取速度较慢"
+        },
+        {
+          "option": "存储空间较小但 CPU 使用率较高"
+        },
+        {
+          "option": "丧失索引能力"
+        }
+      ]
+    },
+    {
+      "question": "包含一个或多个 SQL 操作的数据库工作的单个逻辑单元称为什么？",
+      "options": [
+        {
+          "option": "批量查询"
+        },
+        {
+          "option": "线程"
+        },
+        {
+          "option": "工艺流程"
+        },
+        {
+          "option": "交易",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "首字母缩略词 ACID 在数据库事务管理中代表什么？",
+      "options": [
+        {
+          "option": "身份验证、一致性、隔离、依赖"
+        },
+        {
+          "option": "准确性、并发性、完整性、耐用性"
+        },
+        {
+          "option": "原子性、一致性、隔离性、持久性",
+          "is_answer": true
+        },
+        {
+          "option": "可用性、一致性、身份、分布"
+        }
+      ]
+    },
+    {
+      "question": "哪个 ACID 属性保证事务的所有操作都成功，或者不应用任何操作（全有或全无）？",
+      "options": [
+        {
+          "option": "原子性",
+          "is_answer": true
+        },
+        {
+          "option": "一致性"
+        },
+        {
+          "option": "隔离"
+        },
+        {
+          "option": "耐用性"
+        }
+      ]
+    },
+    {
+      "question": "哪个 DBMS 组件主要负责确保原子性属性？",
+      "options": [
+        {
+          "option": "恢复管理器（日志/撤消）",
+          "is_answer": true
+        },
+        {
+          "option": "并发控制管理器"
+        },
+        {
+          "option": "诚信经理"
+        },
+        {
+          "option": "缓冲区管理器"
+        }
+      ]
+    },
+    {
+      "question": "哪个 ACID 属性可确保事务将数据库从一种有效状态转换为另一种有效状态？",
+      "options": [
+        {
+          "option": "隔离"
+        },
+        {
+          "option": "原子性"
+        },
+        {
+          "option": "一致性",
+          "is_answer": true
+        },
+        {
+          "option": "耐用性"
+        }
+      ]
+    },
+    {
+      "question": "哪个 ACID 属性可确保事务的并发执行使数据库处于与串行执行相同的状态？",
+      "options": [
+        {
+          "option": "原子性"
+        },
+        {
+          "option": "隔离",
+          "is_answer": true
+        },
+        {
+          "option": "一致性"
+        },
+        {
+          "option": "耐用性"
+        }
+      ]
+    },
+    {
+      "question": "哪个 DBMS 组件主要负责确保隔离性？",
+      "options": [
+        {
+          "option": "存储管理器"
+        },
+        {
+          "option": "恢复管理器"
+        },
+        {
+          "option": "并发控制管理器（锁/时间戳）",
+          "is_answer": true
+        },
+        {
+          "option": "查询解析器"
+        }
+      ]
+    },
+    {
+      "question": "哪种 ACID 属性可以保证事务提交后，其更改不会受到系统崩溃和电源故障的影响？",
+      "options": [
+        {
+          "option": "一致性"
+        },
+        {
+          "option": "耐用性",
+          "is_answer": true
+        },
+        {
+          "option": "原子性"
+        },
+        {
+          "option": "隔离"
+        }
+      ]
+    },
+    {
+      "question": "数据库通常使用哪种机制来保证持久性？",
+      "options": [
+        {
+          "option": "动态索引"
+        },
+        {
+          "option": "内存缓存"
+        },
+        {
+          "option": "虚拟内存分页"
+        },
+        {
+          "option": "预写日志记录 (WAL) 和非易失性存储",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "数据库事务在其生命周期中可能出现哪些状态？",
+      "options": [
+        {
+          "option": "待定、执行、终止"
+        },
+        {
+          "option": "打开、读取、写入、关闭"
+        },
+        {
+          "option": "启动、运行、停止"
+        },
+        {
+          "option": "活跃、部分承诺、承诺、失败、中止",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "事务什么时候进入Partially Commited状态？",
+      "options": [
+        {
+          "option": "在执行其最终语句之后，但在提交更改将刷新到磁盘之前",
+          "is_answer": true
+        },
+        {
+          "option": "当它开始时立即"
+        },
+        {
+          "option": "发生回滚后"
+        },
+        {
+          "option": "当检测到死锁时"
+        }
+      ]
+    },
+    {
+      "question": "事务什么时候进入 Aborted 状态？",
+      "options": [
+        {
+          "option": "事务失败且所有修改数据已回滚后",
+          "is_answer": true
+        },
+        {
+          "option": "当 COMMIT 成功时"
+        },
+        {
+          "option": "等待锁时"
+        },
+        {
+          "option": "在第一个语句运行之前"
+        }
+      ]
+    },
+    {
+      "question": "当一个事务读取另一个事务未提交的更改且稍后回滚时，会发生什么并发问题？",
+      "options": [
+        {
+          "option": "脏读（未提交的依赖）",
+          "is_answer": true
+        },
+        {
+          "option": "不可重复读取"
+        },
+        {
+          "option": "幻读"
+        },
+        {
+          "option": "丢失更新"
+        }
+      ]
+    },
+    {
+      "question": "当一个事务重新读取一行并发现值已被另一个已提交的事务修改时，会发生什么并发问题？",
+      "options": [
+        {
+          "option": "脏读"
+        },
+        {
+          "option": "不可重复读取",
+          "is_answer": true
+        },
+        {
+          "option": "幻读"
+        },
+        {
+          "option": "丢失更新"
+        }
+      ]
+    },
+    {
+      "question": "当查询重新读取满足条件的一组行并找到由另一个已提交事务插入的新匹配行时，会发生什么并发问题？",
+      "options": [
+        {
+          "option": "幻读",
+          "is_answer": true
+        },
+        {
+          "option": "脏读"
+        },
+        {
+          "option": "不可重复读取"
+        },
+        {
+          "option": "分析不一致"
+        }
+      ]
+    },
+    {
+      "question": "当两个事务读取相同的数据并同时更新它，覆盖彼此的更改时，会发生什么并发问题？",
+      "options": [
+        {
+          "option": "幻读"
+        },
+        {
+          "option": "脏读"
+        },
+        {
+          "option": "丢失更新",
+          "is_answer": true
+        },
+        {
+          "option": "未提交的读"
+        }
+      ]
+    },
+    {
+      "question": "最低的 ANSI SQL 事务隔离级别是多少？",
+      "options": [
+        {
+          "option": "读已提交"
+        },
+        {
+          "option": "读未提交",
+          "is_answer": true
+        },
+        {
+          "option": "可重复读取"
+        },
+        {
+          "option": "可串行化"
+        }
+      ]
+    },
+    {
+      "question": "Read Uncommissed 隔离级别下允许哪些现象？",
+      "options": [
+        {
+          "option": "无"
+        },
+        {
+          "option": "仅限脏读"
+        },
+        {
+          "option": "仅限幻读"
+        },
+        {
+          "option": "脏读、不可重复读、幻读",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "已提交读隔离级别可以防止哪种并发现象？",
+      "options": [
+        {
+          "option": "不可重复读取"
+        },
+        {
+          "option": "脏读",
+          "is_answer": true
+        },
+        {
+          "option": "幻读"
+        },
+        {
+          "option": "未提交的读取丢失更新"
+        }
+      ]
+    },
+    {
+      "question": "PostgreSQL、Oracle 和 Microsoft SQL Server 中的默认隔离级别是什么？",
+      "options": [
+        {
+          "option": "读已提交",
+          "is_answer": true
+        },
+        {
+          "option": "读未提交"
+        },
+        {
+          "option": "可重复读取"
+        },
+        {
+          "option": "可串行化"
+        }
+      ]
+    },
+    {
+      "question": "MySQL InnoDB 引擎中默认的事务隔离级别是多少？",
+      "options": [
+        {
+          "option": "读未提交"
+        },
+        {
+          "option": "读已提交"
+        },
+        {
+          "option": "可重复读取",
+          "is_answer": true
+        },
+        {
+          "option": "可串行化"
+        }
+      ]
+    },
+    {
+      "question": "哪种隔离级别可以防止脏读和不可重复读，但根据 SQL 标准仍允许幻读？",
+      "options": [
+        {
+          "option": "读未提交"
+        },
+        {
+          "option": "读已提交"
+        },
+        {
+          "option": "可重复读取",
+          "is_answer": true
+        },
+        {
+          "option": "快照"
+        }
+      ]
+    },
+    {
+      "question": "防止脏读、不可重复读和幻读的最高 ANSI SQL 事务隔离级别是多少？",
+      "options": [
+        {
+          "option": "可串行化",
+          "is_answer": true
+        },
+        {
+          "option": "可重复读取"
+        },
+        {
+          "option": "读已提交"
+        },
+        {
+          "option": "快照隔离"
+        }
+      ]
+    },
+    {
+      "question": "一个或多个并发事务的操作顺序是什么？",
+      "options": [
+        {
+          "option": "例行公事"
+        },
+        {
+          "option": "计划"
+        },
+        {
+          "option": "时间表",
+          "is_answer": true
+        },
+        {
+          "option": "管道"
+        }
+      ]
+    },
+    {
+      "question": "事务在没有交错操作的情况下逐个执行的调度表是什么？",
+      "options": [
+        {
+          "option": "并发时间表"
+        },
+        {
+          "option": "连续剧时间表",
+          "is_answer": true
+        },
+        {
+          "option": "冲突时间表"
+        },
+        {
+          "option": "并行时间表"
+        }
+      ]
+    },
+    {
+      "question": "什么时候调度中的两个操作被认为是冲突的？",
+      "options": [
+        {
+          "option": "他们访问不同的数据项"
+        },
+        {
+          "option": "它们属于不同的事务，访问相同的数据项，并且至少有一个是写",
+          "is_answer": true
+        },
+        {
+          "option": "两者都是对同一个数据项的读操作"
+        },
+        {
+          "option": "它们属于同一笔交易"
+        }
+      ]
+    },
+    {
+      "question": "如果一个调度与某个串行调度发生冲突，那么该调度被称为什么？",
+      "options": [
+        {
+          "option": "冲突可串行化时间表",
+          "is_answer": true
+        },
+        {
+          "option": "查看同等时间表"
+        },
+        {
+          "option": "严格的时间表"
+        },
+        {
+          "option": "无级联时间表"
+        }
+      ]
+    },
+    {
+      "question": "构建哪个图来测试调度是否可冲突序列化？",
+      "options": [
+        {
+          "option": "二分图"
+        },
+        {
+          "option": "等待图"
+        },
+        {
+          "option": "优先级图/序列化图",
+          "is_answer": true
+        },
+        {
+          "option": "依赖树"
+        }
+      ]
+    },
+    {
+      "question": "当且仅当其优先级图具有什么属性时，调度才是可冲突序列化的？",
+      "options": [
+        {
+          "option": "没有边缘"
+        },
+        {
+          "option": "包含一个循环"
+        },
+        {
+          "option": "已完全连接"
+        },
+        {
+          "option": "不包含循环（非循环）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "每个冲突可序列化计划也可查看可序列化吗？",
+      "options": [
+        {
+          "option": "不，从来没有"
+        },
+        {
+          "option": "是的，冲突可串行化是视图可串行化的严格子集",
+          "is_answer": true
+        },
+        {
+          "option": "仅当它有盲写时"
+        },
+        {
+          "option": "仅当非循环时"
+        }
+      ]
+    },
+    {
+      "question": "当事务写入数据项而不先读取它时，会发生什么类型的写入？",
+      "options": [
+        {
+          "option": "脏写"
+        },
+        {
+          "option": "盲写",
+          "is_answer": true
+        },
+        {
+          "option": "幻写"
+        },
+        {
+          "option": "影子写入"
+        }
+      ]
+    },
+    {
+      "question": "查看调度的可串行性测试属于哪类计算问题？",
+      "options": [
+        {
+          "option": "P（多项式时间）"
+        },
+        {
+          "option": "NP完全",
+          "is_answer": true
+        },
+        {
+          "option": "线性时间"
+        },
+        {
+          "option": "恒定时间"
+        }
+      ]
+    },
+    {
+      "question": "如果事务 Tj 读取 Ti 写入的数据，并且 Ti 在 Tj 提交之前提交，那么调度是什么？",
+      "options": [
+        {
+          "option": "无级联时间表"
+        },
+        {
+          "option": "可恢复的时间表",
+          "is_answer": true
+        },
+        {
+          "option": "严格的时间表"
+        },
+        {
+          "option": "不可恢复的时间表"
+        }
+      ]
+    },
+    {
+      "question": "当一笔交易失败导致回滚其他交易的连锁反应时会发生什么？",
+      "options": [
+        {
+          "option": "饥饿"
+        },
+        {
+          "option": "死锁"
+        },
+        {
+          "option": "活锁"
+        },
+        {
+          "option": "级联中止/级联回滚",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么条件可以避免计划中的级联中止？",
+      "options": [
+        {
+          "option": "事务仅读取已提交事务写入的数据",
+          "is_answer": true
+        },
+        {
+          "option": "事务从不写入数据"
+        },
+        {
+          "option": "所有交易串行执行"
+        },
+        {
+          "option": "不使用锁"
+        }
+      ]
+    },
+    {
+      "question": "严格时间表的特征是什么？",
+      "options": [
+        {
+          "option": "只允许读操作"
+        },
+        {
+          "option": "任何事务都不能读取或覆盖另一个事务写入的未提交数据",
+          "is_answer": true
+        },
+        {
+          "option": "优先级图没有路径"
+        },
+        {
+          "option": "交易永远不会中止"
+        }
+      ]
+    },
+    {
+      "question": "哪种锁定模式允许多个事务同时读取一个数据项但阻止修改？",
+      "options": [
+        {
+          "option": "更新锁 (U)"
+        },
+        {
+          "option": "排他锁(X)"
+        },
+        {
+          "option": "共享锁（S）",
+          "is_answer": true
+        },
+        {
+          "option": "意向锁（一）"
+        }
+      ]
+    },
+    {
+      "question": "哪种锁定模式授予独占读取和写入访问权限，防止任何其他事务锁定该项目？",
+      "options": [
+        {
+          "option": "意向共享锁"
+        },
+        {
+          "option": "共享锁（S）"
+        },
+        {
+          "option": "读锁"
+        },
+        {
+          "option": "排他锁(X)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "事务能否获得当前持有另一个事务的共享 (S) 锁的数据项的排它 (X) 锁？",
+      "options": [
+        {
+          "option": "是的，X 锁始终优先于 S 锁"
+        },
+        {
+          "option": "否，X 锁与现有 S 锁不兼容",
+          "is_answer": true
+        },
+        {
+          "option": "只要读书的话"
+        },
+        {
+          "option": "仅在 MySQL 中"
+        }
+      ]
+    },
+    {
+      "question": "两阶段锁定 (2PL) 协议的两个阶段是什么？",
+      "options": [
+        {
+          "option": "验证阶段和提交阶段"
+        },
+        {
+          "option": "读阶段和写阶段"
+        },
+        {
+          "option": "增长（锁定）阶段和收缩（解锁）阶段",
+          "is_answer": true
+        },
+        {
+          "option": "开始阶段和结束阶段"
+        }
+      ]
+    },
+    {
+      "question": "基础2PL收缩阶段的规则是什么？",
+      "options": [
+        {
+          "option": "可以随时获取新锁"
+        },
+        {
+          "option": "锁可以被释放，但不能获取新的锁",
+          "is_answer": true
+        },
+        {
+          "option": "所有的写操作都发生在这里"
+        },
+        {
+          "option": "回滚是不可能的"
+        }
+      ]
+    },
+    {
+      "question": "两相锁定（2PL）协议保证什么？",
+      "options": [
+        {
+          "option": "可串行化冲突",
+          "is_answer": true
+        },
+        {
+          "option": "摆脱僵局"
+        },
+        {
+          "option": "严格的可恢复性"
+        },
+        {
+          "option": "仅查看等效项"
+        }
+      ]
+    },
+    {
+      "question": "基本两相锁定 (2PL) 是否可以防止死锁？",
+      "options": [
+        {
+          "option": "仅适用于具有主键的表"
+        },
+        {
+          "option": "是的，2PL 完全可以防止死锁"
+        },
+        {
+          "option": "仅当使用共享锁时"
+        },
+        {
+          "option": "否，2PL 容易出现死锁",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "严格 2PL 施加了哪些额外限制？",
+      "options": [
+        {
+          "option": "必须持有所有排它 (X) 锁，直到事务提交或中止",
+          "is_answer": true
+        },
+        {
+          "option": "所有共享锁必须永久持有"
+        },
+        {
+          "option": "读取后无法获取锁"
+        },
+        {
+          "option": "交易无法中止"
+        }
+      ]
+    },
+    {
+      "question": "严格的 2PL 需要什么？",
+      "options": [
+        {
+          "option": "一次仅执行一笔交易"
+        },
+        {
+          "option": "仅持有读锁直到提交"
+        },
+        {
+          "option": "数据库关闭前不能释放锁"
+        },
+        {
+          "option": "必须持有所有锁（共享锁和独占锁）直到事务提交或中止",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "两个或多个事务循环等待彼此持有的锁的情况是什么？",
+      "options": [
+        {
+          "option": "活锁"
+        },
+        {
+          "option": "死锁",
+          "is_answer": true
+        },
+        {
+          "option": "饥饿"
+        },
+        {
+          "option": "竞赛条件"
+        }
+      ]
+    },
+    {
+      "question": "数据库引擎使用哪个有向图来检测死锁？",
+      "options": [
+        {
+          "option": "优先级图"
+        },
+        {
+          "option": "等待图 (WFG)",
+          "is_answer": true
+        },
+        {
+          "option": "ER图"
+        },
+        {
+          "option": "查询执行树"
+        }
+      ]
+    },
+    {
+      "question": "在等待图中，循环的存在表明什么？",
+      "options": [
+        {
+          "option": "交易吞吐量最优"
+        },
+        {
+          "option": "时间表是可序列化的"
+        },
+        {
+          "option": "需要级联回滚"
+        },
+        {
+          "option": "发生死锁",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在死锁预防中，当 Ti 请求 Tj 持有的锁时，非抢占式“Wait-Die”方案如何表现？",
+      "options": [
+        {
+          "option": "年轻的交易总是等待"
+        },
+        {
+          "option": "如果 Ti 年龄较大，Ti 会杀死 Tj"
+        },
+        {
+          "option": "如果 Ti 早于 Tj，则 Ti 等待；否则 Ti 死亡（中止）",
+          "is_answer": true
+        },
+        {
+          "option": "较旧的事务总是会终止"
+        }
+      ]
+    },
+    {
+      "question": "在死锁预防中，当 Ti 请求 Tj 持有的锁时，抢占式“Wound-Wait”方案如何表现？",
+      "options": [
+        {
+          "option": "Tj总是伤害Ti"
+        },
+        {
+          "option": "蒂总是等待"
+        },
+        {
+          "option": "如果 Ti 早于 Tj，Ti 会破坏（抢占/中止）Tj；否则Ti等待",
+          "is_answer": true
+        },
+        {
+          "option": "两笔交易均中止"
+        }
+      ]
+    },
+    {
+      "question": "当事务在 Wait-Die 或 Wound-Wait 下中止并重新启动时，其时间戳会发生什么情况？",
+      "options": [
+        {
+          "option": "它收到一个全新的时间戳"
+        },
+        {
+          "option": "它保留其原始时间戳以防止饥饿",
+          "is_answer": true
+        },
+        {
+          "option": "其时间戳设置为零"
+        },
+        {
+          "option": "它的时间戳乘以2"
+        }
+      ]
+    },
+    {
+      "question": "事务持续被拒绝所需的锁并反复回滚是什么情况？",
+      "options": [
+        {
+          "option": "死锁"
+        },
+        {
+          "option": "饥饿",
+          "is_answer": true
+        },
+        {
+          "option": "级联回滚"
+        },
+        {
+          "option": "严格序列化"
+        }
+      ]
+    },
+    {
+      "question": "在基于时间戳的并发控制中，为每个数据项Q维护哪两个时间戳？",
+      "options": [
+        {
+          "option": "读取时间戳 (R-TS(Q)) 和写入时间戳 (W-TS(Q))",
+          "is_answer": true
+        },
+        {
+          "option": "创建 TS 和删除 TS"
+        },
+        {
+          "option": "开始 TS 和结束 TS"
+        },
+        {
+          "option": "锁定 TS 和解锁 TS"
+        }
+      ]
+    },
+    {
+      "question": "托马斯的写入规则在时间戳排序中允许什么？",
+      "options": [
+        {
+          "option": "写入可以在没有时间戳的情况下进行"
+        },
+        {
+          "option": "可以安全地忽略过时的写入请求，而不是中止事务",
+          "is_answer": true
+        },
+        {
+          "option": "事务可以静默覆盖已提交的数据"
+        },
+        {
+          "option": "读者可以无锁地写入"
+        }
+      ]
+    },
+    {
+      "question": "乐观并发控制 (OCC) 的三个阶段是什么？",
+      "options": [
+        {
+          "option": "输入阶段、分析阶段、输出阶段"
+        },
+        {
+          "option": "锁定阶段、执行阶段、解锁阶段"
+        },
+        {
+          "option": "开始阶段、处理阶段、提交阶段"
+        },
+        {
+          "option": "读取阶段、验证阶段、写入阶段",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是多版本并发控制 (MVCC)？",
+      "options": [
+        {
+          "option": "管理多个软件版本的工具"
+        },
+        {
+          "option": "创建数据库服务器的多个副本的方法"
+        },
+        {
+          "option": "一种并发控制方法，读取查询会看到一致的数据快照，而不会阻塞写入",
+          "is_answer": true
+        },
+        {
+          "option": "备份协议"
+        }
+      ]
+    },
+    {
+      "question": "在像 PostgreSQL 这样的基于 MVCC 的数据库中，描述读写交互的关键词是什么？",
+      "options": [
+        {
+          "option": "作家总是抛弃读者"
+        },
+        {
+          "option": "读者总是锁定作者"
+        },
+        {
+          "option": "读者不会阻止写者，写者也不会阻止读者",
+          "is_answer": true
+        },
+        {
+          "option": "读者必须等待所有事务提交"
+        }
+      ]
+    },
+    {
+      "question": "在 PostgreSQL 中，哪个维护过程会删除 MVCC 创建的死行版本（垃圾收集）？",
+      "options": [
+        {
+          "option": "真空",
+          "is_answer": true
+        },
+        {
+          "option": "净化"
+        },
+        {
+          "option": "清理"
+        },
+        {
+          "option": "紧凑型"
+        }
+      ]
+    },
+    {
+      "question": "什么类型的锁被放置在锁层次结构中的较高级别以指示下面存在细粒度锁？",
+      "options": [
+        {
+          "option": "共享锁"
+        },
+        {
+          "option": "专属锁"
+        },
+        {
+          "option": "意向锁（IS / IX）",
+          "is_answer": true
+        },
+        {
+          "option": "更新锁"
+        }
+      ]
+    },
+    {
+      "question": "将多个细粒度锁组合成单个粗粒度锁的过程叫什么？",
+      "options": [
+        {
+          "option": "锁定促销"
+        },
+        {
+          "option": "锁定转换"
+        },
+        {
+          "option": "锁升级",
+          "is_answer": true
+        },
+        {
+          "option": "锁定降级"
+        }
+      ]
+    },
+    {
+      "question": "定义表中行的物理存储顺序的索引结构是什么？",
+      "options": [
+        {
+          "option": "哈希索引"
+        },
+        {
+          "option": "非聚集索引"
+        },
+        {
+          "option": "位图索引"
+        },
+        {
+          "option": "聚集索引",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "每个表可以存在多少个聚集索引？",
+      "options": [
+        {
+          "option": "无限"
+        },
+        {
+          "option": "最多 16 个"
+        },
+        {
+          "option": "正好 1",
+          "is_answer": true
+        },
+        {
+          "option": "2"
+        }
+      ]
+    },
+    {
+      "question": "一个表上可以存在多少个非聚集索引？",
+      "options": [
+        {
+          "option": "多个（数十或数百，具体取决于 RDBMS）",
+          "is_answer": true
+        },
+        {
+          "option": "只有 1 个"
+        },
+        {
+          "option": "正好 2"
+        },
+        {
+          "option": "零"
+        }
+      ]
+    },
+    {
+      "question": "在 B+ Tree 索引中，所有实际数据记录指针都存储在哪里？",
+      "options": [
+        {
+          "option": "仅在叶节点中",
+          "is_answer": true
+        },
+        {
+          "option": "仅在内部非叶节点中"
+        },
+        {
+          "option": "仅在根节点中"
+        },
+        {
+          "option": "均匀分布在各个级别"
+        }
+      ]
+    },
+    {
+      "question": "为什么 B+ 树中的叶节点以双向链表形式链接在一起？",
+      "options": [
+        {
+          "option": "防止页面分裂"
+        },
+        {
+          "option": "减少内存消耗"
+        },
+        {
+          "option": "支持快速范围查询和顺序扫描",
+          "is_answer": true
+        },
+        {
+          "option": "强制执行唯一约束"
+        }
+      ]
+    },
+    {
+      "question": "在具有 N 个条目的 B+ 树中搜索键的平均时间复杂度是多少？",
+      "options": [
+        {
+          "option": "O(N)"
+        },
+        {
+          "option": "O(logN)",
+          "is_answer": true
+        },
+        {
+          "option": "复杂度(1)"
+        },
+        {
+          "option": "O(N log N)"
+        }
+      ]
+    },
+    {
+      "question": "对于基于磁盘的数据库系统，B+ 树相对于标准 B 树的主要优势是什么？",
+      "options": [
+        {
+          "option": "B+树不需要重新平衡"
+        },
+        {
+          "option": "B+树的叶子节点较小"
+        },
+        {
+          "option": "由于内部节点仅存储路由密钥，因此具有更高的扇出和更快的范围遍历",
+          "is_answer": true
+        },
+        {
+          "option": "B+树只能存储整数"
+        }
+      ]
+    },
+    {
+      "question": "什么是数据库索引中的密集索引？",
+      "options": [
+        {
+          "option": "一个索引，其中包含数据文件中每个搜索键值的索引条目",
+          "is_answer": true
+        },
+        {
+          "option": "压缩数据的索引"
+        },
+        {
+          "option": "仅包含主键的索引"
+        },
+        {
+          "option": "条目覆盖多个页面的索引"
+        }
+      ]
+    },
+    {
+      "question": "什么是稀疏索引？",
+      "options": [
+        {
+          "option": "仅包含部分搜索键值的索引记录的索引（通常每个块一个）",
+          "is_answer": true
+        },
+        {
+          "option": "没有条目的索引"
+        },
+        {
+          "option": "NULL 值的索引"
+        },
+        {
+          "option": "文本列上的索引"
+        }
+      ]
+    },
+    {
+      "question": "稀疏索引可以用于未按搜索键排序的数据文件吗？",
+      "options": [
+        {
+          "option": "仅当文件小于 1MB 时"
+        },
+        {
+          "option": "是的，在任何无序堆文件上"
+        },
+        {
+          "option": "仅当条目是唯一的时"
+        },
+        {
+          "option": "否，稀疏索引需要对数据文件进行排序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么类型的索引对于低基数列（例如性别、婚姻状况）非常有效？",
+      "options": [
+        {
+          "option": "哈希索引"
+        },
+        {
+          "option": "B 树索引"
+        },
+        {
+          "option": "位图索引",
+          "is_answer": true
+        },
+        {
+          "option": "空间索引"
+        }
+      ]
+    },
+    {
+      "question": "什么类型的索引使用哈希函数将搜索键直接映射到存储桶地址以进行 O(1) 相等搜索？",
+      "options": [
+        {
+          "option": "聚集索引"
+        },
+        {
+          "option": "B+树索引"
+        },
+        {
+          "option": "哈希索引",
+          "is_answer": true
+        },
+        {
+          "option": "全文索引"
+        }
+      ]
+    },
+    {
+      "question": "标准哈希索引能否有效支持范围查询（例如“WHERE Age BETWEEN 20 AND 30”）？",
+      "options": [
+        {
+          "option": "仅在 MySQL 中"
+        },
+        {
+          "option": "是的，比 B+ 树更快"
+        },
+        {
+          "option": "仅适用于整数范围"
+        },
+        {
+          "option": "不，哈希函数不保留顺序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当存储桶溢出时，哪种动态哈希技术会使目录大小加倍？",
+      "options": [
+        {
+          "option": "可扩展散列",
+          "is_answer": true
+        },
+        {
+          "option": "线性哈希"
+        },
+        {
+          "option": "静态哈希"
+        },
+        {
+          "option": "开放式寻址"
+        }
+      ]
+    },
+    {
+      "question": "什么是数据库查询执行中的覆盖索引？",
+      "options": [
+        {
+          "option": "加密索引"
+        },
+        {
+          "option": "覆盖整个硬盘的索引"
+        },
+        {
+          "option": "覆盖 NULL 值的索引"
+        },
+        {
+          "option": "索引包含满足查询所需的所有列，而无需访问表数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "表上索引过多有什么负面影响？",
+      "options": [
+        {
+          "option": "查询无效"
+        },
+        {
+          "option": "由于索引维护开销，INSERT、UPDATE 和 DELETE 操作速度较慢",
+          "is_answer": true
+        },
+        {
+          "option": "外键停止工作"
+        },
+        {
+          "option": "数据库读取时崩溃"
+        }
+      ]
+    },
+    {
+      "question": "数据库查询处理的三个核心阶段是什么？",
+      "options": [
+        {
+          "option": "输入、排序、输出"
+        },
+        {
+          "option": "编译、汇编、链接"
+        },
+        {
+          "option": "解析和翻译、优化、执行",
+          "is_answer": true
+        },
+        {
+          "option": "扫描、锁定、提交"
+        }
+      ]
+    },
+    {
+      "question": "DBMS 的哪个组件为 SQL 查询选择最有效的执行计划？",
+      "options": [
+        {
+          "option": "查询优化器",
+          "is_answer": true
+        },
+        {
+          "option": "查询解析器"
+        },
+        {
+          "option": "交易经理"
+        },
+        {
+          "option": "缓冲区管理器"
+        }
+      ]
+    },
+    {
+      "question": "SQL中的什么命令用于查看查询优化器选择的执行计划？",
+      "options": [
+        {
+          "option": "分析查询"
+        },
+        {
+          "option": "演出计划"
+        },
+        {
+          "option": "调试查询"
+        },
+        {
+          "option": "解释/解释计划",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么基本数据库恢复规则规定，在写入相应的数据库修改之前，必须将日志记录写入稳定存储？",
+      "options": [
+        {
+          "option": "预写日志记录 (WAL)",
+          "is_answer": true
+        },
+        {
+          "option": "强制写入规则"
+        },
+        {
+          "option": "不强制偷盗规则"
+        },
+        {
+          "option": "酸性不变量"
+        }
+      ]
+    },
+    {
+      "question": "什么机制定期将脏缓冲区页面刷新到磁盘并在日志中记录锚点以限制恢复时间？",
+      "options": [
+        {
+          "option": "影子分页"
+        },
+        {
+          "option": "检查点",
+          "is_answer": true
+        },
+        {
+          "option": "回滚点"
+        },
+        {
+          "option": "保存点"
+        }
+      ]
+    },
+    {
+      "question": "在使用WAL进行崩溃恢复期间，对事务执行哪两个操作？",
+      "options": [
+        {
+          "option": "忽略所有日志记录"
+        },
+        {
+          "option": "删除所有交易"
+        },
+        {
+          "option": "REDO 已提交事务和 UNDO 未提交事务",
+          "is_answer": true
+        },
+        {
+          "option": "仅重试中止的事务"
+        }
+      ]
+    },
+    {
+      "question": "什么替代崩溃恢复技术可以维护两个页表（当前页表和影子页表）而不需要重做日志？",
+      "options": [
+        {
+          "option": "两阶段提交"
+        },
+        {
+          "option": "预写式记录"
+        },
+        {
+          "option": "日志镜像"
+        },
+        {
+          "option": "影子分页",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在缓冲区管理中，什么策略允许缓冲区管理器将脏帧写入磁盘，即使修改事务尚未提交？",
+      "options": [
+        {
+          "option": "偷窃政策",
+          "is_answer": true
+        },
+        {
+          "option": "禁止盗窃政策"
+        },
+        {
+          "option": "强制政策"
+        },
+        {
+          "option": "无武力政策"
+        }
+      ]
+    },
+    {
+      "question": "在缓冲区管理中，什么策略要求在事务提交之前必须将所有修改的页面写入磁盘？",
+      "options": [
+        {
+          "option": "偷窃政策"
+        },
+        {
+          "option": "无武力政策"
+        },
+        {
+          "option": "强制政策",
+          "is_answer": true
+        },
+        {
+          "option": "禁止盗窃政策"
+        }
+      ]
+    },
+    {
+      "question": "什么流行的数据库恢复算法代表恢复和隔离利用语义的算法？",
+      "options": [
+        {
+          "option": "泰坦"
+        },
+        {
+          "option": "阿波罗"
+        },
+        {
+          "option": "白羊座",
+          "is_answer": true
+        },
+        {
+          "option": "宙斯"
+        }
+      ]
+    },
+    {
+      "question": "ARIES 恢复算法的三遍是什么？",
+      "options": [
+        {
+          "option": "分析阶段、重做阶段、撤消阶段",
+          "is_answer": true
+        },
+        {
+          "option": "扫描通行证、排序通行证、提交通行证"
+        },
+        {
+          "option": "开始通行证、运行通行证、结束通行证"
+        },
+        {
+          "option": "检查站通行证、日志通行证、冲洗通行证"
+        }
+      ]
+    },
+    {
+      "question": "为 ARIES 中的每个日志记录分配什么唯一的序列号以对数据库事件进行排序？",
+      "options": [
+        {
+          "option": "RID（记录ID）"
+        },
+        {
+          "option": "TXID（交易ID）"
+        },
+        {
+          "option": "LSN（日志序列号）",
+          "is_answer": true
+        },
+        {
+          "option": "页号"
+        }
+      ]
+    },
+    {
+      "question": "什么是数据库触发器？",
+      "options": [
+        {
+          "option": "数据库索引的一种"
+        },
+        {
+          "option": "预定的备份脚本"
+        },
+        {
+          "option": "自动执行以响应指定数据库事件（INSERT、UPDATE、DELETE）的过程代码段",
+          "is_answer": true
+        },
+        {
+          "option": "安全防火墙规则"
+        }
+      ]
+    },
+    {
+      "question": "SQL 中可用的两个触发器执行时序是什么？",
+      "options": [
+        {
+          "option": "期间和最后"
+        },
+        {
+          "option": "仅前和后"
+        },
+        {
+          "option": "早和晚"
+        },
+        {
+          "option": "之前和之后（对于视图也可以代替）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在行级触发器中，哪些伪记录引用正在修改的行的旧值和新值？",
+      "options": [
+        {
+          "option": "之前和之后"
+        },
+        {
+          "option": "之前和之后"
+        },
+        {
+          "option": "新旧",
+          "is_answer": true
+        },
+        {
+          "option": "过去与未来"
+        }
+      ]
+    },
+    {
+      "question": "每个受影响的行触发一次哪个触发器级别，而不是每个 SQL 语句触发一次？",
+      "options": [
+        {
+          "option": "每笔交易"
+        },
+        {
+          "option": "FOR EACH STATEMENT（语句级触发器）"
+        },
+        {
+          "option": "每张桌子"
+        },
+        {
+          "option": "FOR EACH ROW（行级触发）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SQL 数据库中的存储过程是什么？",
+      "options": [
+        {
+          "option": "RAM 中的临时表"
+        },
+        {
+          "option": "数据库备份文件"
+        },
+        {
+          "option": "直接存储在数据库中的预编译的 SQL 语句和控制逻辑集合",
+          "is_answer": true
+        },
+        {
+          "option": "客户端 JavaScript 脚本"
+        }
+      ]
+    },
+    {
+      "question": "存储过程和用户定义函数 (UDF) 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "过程必须始终返回一个整数"
+        },
+        {
+          "option": "函数必须返回值并且不能修改数据库状态（无 DML），而过程可以执行 DML 和事务",
+          "is_answer": true
+        },
+        {
+          "option": "函数可以使用 COMMIT 管理事务"
+        },
+        {
+          "option": "没有什么区别"
+        }
+      ]
+    },
+    {
+      "question": "SQL存储过程支持哪三种参数模式？",
+      "options": [
+        {
+          "option": "读、写和执行"
+        },
+        {
+          "option": "输入、输出和输入输出",
+          "is_answer": true
+        },
+        {
+          "option": "输入、输出和静态"
+        },
+        {
+          "option": "获取、设置和放置"
+        }
+      ]
+    },
+    {
+      "question": "数据库游标在过程 SQL 中有何用途？",
+      "options": [
+        {
+          "option": "监控硬盘健康状况"
+        },
+        {
+          "option": "直观地编辑表架构"
+        },
+        {
+          "option": "增加内存缓冲区大小"
+        },
+        {
+          "option": "一次遍历并处理查询结果集的行",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用显式数据库游标的四个生命周期步骤是什么？",
+      "options": [
+        {
+          "option": "新的、绑定的、运行的、免费的"
+        },
+        {
+          "option": "启动、读取、写入、停止"
+        },
+        {
+          "option": "创建、加载、读取、删除"
+        },
+        {
+          "option": "声明、打开、获取、关闭",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当不受信任的用户输入直接连接到动态 SQL 查询中时，会出现什么安全漏洞？",
+      "options": [
+        {
+          "option": "跨站脚本 (XSS)"
+        },
+        {
+          "option": "SQL注入（SQLi）",
+          "is_answer": true
+        },
+        {
+          "option": "缓冲区溢出"
+        },
+        {
+          "option": "拒绝服务"
+        }
+      ]
+    },
+    {
+      "question": "针对 SQL 注入漏洞最有效的防御方法是什么？",
+      "options": [
+        {
+          "option": "隐藏错误消息"
+        },
+        {
+          "option": "仅输入长度验证"
+        },
+        {
+          "option": "参数化查询/准备语句",
+          "is_answer": true
+        },
+        {
+          "option": "客户端表单验证"
+        }
+      ]
+    },
+    {
+      "question": "什么安全机制根据用户角色和最小权限原则限制用户数据库访问？",
+      "options": [
+        {
+          "option": "动态数据脱敏"
+        },
+        {
+          "option": "透明数据加密"
+        },
+        {
+          "option": "数据库镜像"
+        },
+        {
+          "option": "基于角色的访问控制 (RBAC)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "透明数据加密 (TDE) 保护什么？",
+      "options": [
+        {
+          "option": "静态数据存储在数据库磁盘文件和备份上",
+          "is_answer": true
+        },
+        {
+          "option": "传输中的网络数据"
+        },
+        {
+          "option": "应用程序RAM存储器"
+        },
+        {
+          "option": "浏览器缓存"
+        }
+      ]
+    },
+    {
+      "question": "NoSQL 缩写代表什么？",
+      "options": [
+        {
+          "option": "非在线 SQL"
+        },
+        {
+          "option": "根本没有 SQL"
+        },
+        {
+          "option": "不仅仅是 SQL",
+          "is_answer": true
+        },
+        {
+          "option": "新对象SQL"
+        }
+      ]
+    },
+    {
+      "question": "NoSQL数据库有哪四大类？",
+      "options": [
+        {
+          "option": "SQL、DDL、DML、DCL"
+        },
+        {
+          "option": "关系型、分层型、网络型、扁平化"
+        },
+        {
+          "option": "键值、文档、列族、图表",
+          "is_answer": true
+        },
+        {
+          "option": "静态、动态、缓存、虚拟"
+        }
+      ]
+    },
+    {
+      "question": "哪个 NoSQL 类别将数据存储为具有动态模式的 JSON 或 BSON 结构？",
+      "options": [
+        {
+          "option": "图数据库"
+        },
+        {
+          "option": "文档存储（例如 MongoDB、CouchDB）",
+          "is_answer": true
+        },
+        {
+          "option": "宽列存储"
+        },
+        {
+          "option": "关系数据库"
+        }
+      ]
+    },
+    {
+      "question": "哪个数据库是快速内存键值存储的典型示例？",
+      "options": [
+        {
+          "option": "PostgreSQL"
+        },
+        {
+          "option": "新4j"
+        },
+        {
+          "option": "阿帕奇卡桑德拉"
+        },
+        {
+          "option": "雷迪斯",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种 NoSQL 数据库类别使用节点、边和属性来表示互连数据？",
+      "options": [
+        {
+          "option": "文件存储"
+        },
+        {
+          "option": "键值存储"
+        },
+        {
+          "option": "图数据库（例如 Neo4j）",
+          "is_answer": true
+        },
+        {
+          "option": "宽列存储"
+        }
+      ]
+    },
+    {
+      "question": "哪个分布式宽列数据库最初是 Facebook 为收件箱搜索而开发的？",
+      "options": [
+        {
+          "option": "SQLite"
+        },
+        {
+          "option": "MongoDB"
+        },
+        {
+          "option": "雷迪斯"
+        },
+        {
+          "option": "阿帕奇卡桑德拉",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Eric Brewer 的分布式系统 CAP 定理的三个属性是什么？",
+      "options": [
+        {
+          "option": "完整性、原子性、性能"
+        },
+        {
+          "option": "并发性、准确性、持久性"
+        },
+        {
+          "option": "控制、认证、保护"
+        },
+        {
+          "option": "一致性、可用性、分区容错性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Brewer 的 CAP 定理对分布式数据库有何说明？",
+      "options": [
+        {
+          "option": "数据库无法分布式"
+        },
+        {
+          "option": "三个属性同时得到保证"
+        },
+        {
+          "option": "网络分区永远不会发生"
+        },
+        {
+          "option": "分布式数据库在存在网络分区的情况下最多可以同时保证这三个属性中的两个",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么缩写词代表分布式 NoSQL 系统中常用的 ACID 软状态替代方案？",
+      "options": [
+        {
+          "option": "安全"
+        },
+        {
+          "option": "BASE（基本可用、软状态、最终一致性）",
+          "is_answer": true
+        },
+        {
+          "option": "快速"
+        },
+        {
+          "option": "休息"
+        }
+      ]
+    },
+    {
+      "question": "如果没有进行新的更新，什么一致性模型可以保证所有副本最终收敛到相同的值？",
+      "options": [
+        {
+          "option": "顺序一致性"
+        },
+        {
+          "option": "严格一致性"
+        },
+        {
+          "option": "线性度"
+        },
+        {
+          "option": "最终一致性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在多个服务器上水平分区大型数据库表的过程是什么？",
+      "options": [
+        {
+          "option": "复制"
+        },
+        {
+          "option": "分片",
+          "is_answer": true
+        },
+        {
+          "option": "标准化"
+        },
+        {
+          "option": "非规范化"
+        }
+      ]
+    },
+    {
+      "question": "什么是数据库复制？",
+      "options": [
+        {
+          "option": "跨多个服务器复制和维护数据库数据，以确保高可用性和容错能力",
+          "is_answer": true
+        },
+        {
+          "option": "压缩表以节省磁盘空间"
+        },
+        {
+          "option": "加密数据库备份"
+        },
+        {
+          "option": "删除重复记录"
+        }
+      ]
+    },
+    {
+      "question": "在Master-Slave（Primary-Replica）数据库架构中，哪个节点处理写操作？",
+      "options": [
+        {
+          "option": "所有从节点同时"
+        },
+        {
+          "option": "任意副本节点"
+        },
+        {
+          "option": "仅主节点/主节点",
+          "is_answer": true
+        },
+        {
+          "option": "负载均衡器"
+        }
+      ]
+    },
+    {
+      "question": "在向客户端提交写入之前，什么类型的复制会等待副本确认？",
+      "options": [
+        {
+          "option": "快照复制"
+        },
+        {
+          "option": "异步复制"
+        },
+        {
+          "option": "同步复制",
+          "is_answer": true
+        },
+        {
+          "option": "延迟复制"
+        }
+      ]
+    },
+    {
+      "question": "同步复制的主要缺点是什么？",
+      "options": [
+        {
+          "option": "如果副本发生故障，写入延迟会更高，并且可能会造成可用性损失",
+          "is_answer": true
+        },
+        {
+          "option": "主要崩溃时数据丢失"
+        },
+        {
+          "option": "缺乏读取可扩展性"
+        },
+        {
+          "option": "无法支持SQL"
+        }
+      ]
+    },
+    {
+      "question": "异步复制的主要风险是什么？",
+      "options": [
+        {
+          "option": "写入吞吐量极慢"
+        },
+        {
+          "option": "如果主服务器在最近的更改到达副本之前崩溃（复制延迟），则数据丢失",
+          "is_answer": true
+        },
+        {
+          "option": "高网络带宽锁定"
+        },
+        {
+          "option": "读取时出现单点故障"
+        }
+      ]
+    },
+    {
+      "question": "什么分布式协议保证跨多个分布式数据库节点的原子提交？",
+      "options": [
+        {
+          "option": "帕克索斯"
+        },
+        {
+          "option": "两相锁定 (2PL)"
+        },
+        {
+          "option": "两阶段提交 (2PC)",
+          "is_answer": true
+        },
+        {
+          "option": "一致性哈希"
+        }
+      ]
+    },
+    {
+      "question": "两阶段提交 (2PC) 协议的两个阶段是什么？",
+      "options": [
+        {
+          "option": "生长阶段和收缩阶段"
+        },
+        {
+          "option": "准备（投票）阶段和提交（执行）阶段",
+          "is_answer": true
+        },
+        {
+          "option": "读阶段和写阶段"
+        },
+        {
+          "option": "选举阶段和同步阶段"
+        }
+      ]
+    },
+    {
+      "question": "如果在准备阶段只有一个参与节点投“NO”票，那么在 2PC 中会发生什么？",
+      "options": [
+        {
+          "option": "协调器忽略该节点"
+        },
+        {
+          "option": "协调者向所有参与者发出 ABORT / ROLLBACK 命令",
+          "is_answer": true
+        },
+        {
+          "option": "协调器永远重试"
+        },
+        {
+          "option": "仅该单个节点中止"
+        }
+      ]
+    },
+    {
+      "question": "两阶段提交（2PC）协议的主要漏洞是什么？",
+      "options": [
+        {
+          "option": "它不保证一致性"
+        },
+        {
+          "option": "如果协调器在提交阶段崩溃，则这是一个阻塞协议",
+          "is_answer": true
+        },
+        {
+          "option": "它允许脏读"
+        },
+        {
+          "option": "无法在Linux上运行"
+        }
+      ]
+    },
+    {
+      "question": "哪些共识算法被设计为分布式系统中的非阻塞容错替代方案？",
+      "options": [
+        {
+          "option": "Raft 和 Paxos",
+          "is_answer": true
+        },
+        {
+          "option": "2PC 和 3PC"
+        },
+        {
+          "option": "2PL 和 OCC"
+        },
+        {
+          "option": "LRU 和 LFU"
+        }
+      ]
+    },
+    {
+      "question": "OLTP在数据库系统中代表什么？",
+      "options": [
+        {
+          "option": "在线交易处理",
+          "is_answer": true
+        },
+        {
+          "option": "在线表链接协议"
+        },
+        {
+          "option": "离线交易处理"
+        },
+        {
+          "option": "对象级传输协议"
+        }
+      ]
+    },
+    {
+      "question": "OLAP在数据库系统中代表什么？",
+      "options": [
+        {
+          "option": "在线访问层协议"
+        },
+        {
+          "option": "在线分析处理",
+          "is_answer": true
+        },
+        {
+          "option": "对象级分析处理"
+        },
+        {
+          "option": "离线日志分析平台"
+        }
+      ]
+    },
+    {
+      "question": "OLTP 数据库工作负载的主要特征是什么？",
+      "options": [
+        {
+          "option": "不允许交易"
+        },
+        {
+          "option": "扫描数百万历史行的复杂分析查询"
+        },
+        {
+          "option": "每年批量处理一次"
+        },
+        {
+          "option": "大量短时间原子插入/更新/删除事务，延迟低",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "OLAP 数据库工作负载的主要特征是什么？",
+      "options": [
+        {
+          "option": "对大型历史数据集执行多表聚合的复杂读取密集型查询",
+          "is_answer": true
+        },
+        {
+          "option": "频繁的单行插入和更新"
+        },
+        {
+          "option": "亚毫秒级写入事务"
+        },
+        {
+          "option": "无索引的平面文本存储"
+        }
+      ]
+    },
+    {
+      "question": "什么是专为查询和分析而设计的来自一个或多个不同来源的集成数据的集中存储库？",
+      "options": [
+        {
+          "option": "缓存服务器"
+        },
+        {
+          "option": "操作数据库"
+        },
+        {
+          "option": "消息队列"
+        },
+        {
+          "option": "数据仓库",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ETL过程在数据仓库中代表什么？",
+      "options": [
+        {
+          "option": "加密、终止、启动"
+        },
+        {
+          "option": "执行、传输、记录"
+        },
+        {
+          "option": "导出、翻译、链接"
+        },
+        {
+          "option": "提取、转换、加载",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "现代云数据仓库（如 Snowflake 和 BigQuery）中常见的 ETL 替代模式是什么？",
+      "options": [
+        {
+          "option": "电话"
+        },
+        {
+          "option": "ELT（提取、加载、转换）",
+          "is_answer": true
+        },
+        {
+          "option": "LTE"
+        },
+        {
+          "option": "TCL"
+        }
+      ]
+    },
+    {
+      "question": "在维度建模中，哪个表包含可量化的数字业务指标（例如销售收入、销售数量）？",
+      "options": [
+        {
+          "option": "临时表"
+        },
+        {
+          "option": "尺寸表"
+        },
+        {
+          "option": "查找表"
+        },
+        {
+          "option": "事实表",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在维度建模中，哪个表包含用于上下文过滤的描述性属性（例如客户名称、商店位置、日期）？",
+      "options": [
+        {
+          "option": "汇总表"
+        },
+        {
+          "option": "事实表"
+        },
+        {
+          "option": "桥台"
+        },
+        {
+          "option": "尺寸表",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么维度模式由直接连接到多个非规范化维度表的单个中央事实表组成？",
+      "options": [
+        {
+          "option": "星座图"
+        },
+        {
+          "option": "雪花模式"
+        },
+        {
+          "option": "银河图式"
+        },
+        {
+          "option": "星型模式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雪花模式与星型模式有何不同？",
+      "options": [
+        {
+          "option": "事实表已删除"
+        },
+        {
+          "option": "雪花模式中的维度表被规范化为多个相关表",
+          "is_answer": true
+        },
+        {
+          "option": "它不使用外键"
+        },
+        {
+          "option": "它不能存储日期"
+        }
+      ]
+    },
+    {
+      "question": "专注于特定业务线或部门（例如营销、财务）的数据仓库子集叫什么？",
+      "options": [
+        {
+          "option": "数据湖"
+        },
+        {
+          "option": "数据集市",
+          "is_answer": true
+        },
+        {
+          "option": "数据孤岛"
+        },
+        {
+          "option": "数据沼泽"
+        }
+      ]
+    },
+    {
+      "question": "什么存储库以其本机格式大规模存储原始、未处理的结构化和非结构化数据？",
+      "options": [
+        {
+          "option": "数据湖",
+          "is_answer": true
+        },
+        {
+          "option": "数据仓库"
+        },
+        {
+          "option": "关系数据库"
+        },
+        {
+          "option": "数据集市"
+        }
+      ]
+    },
+    {
+      "question": "什么架构将数据仓库的治理和 ACID 功能与数据湖的灵活性和规模相结合？",
+      "options": [
+        {
+          "option": "数据湖屋",
+          "is_answer": true
+        },
+        {
+          "option": "数据网格"
+        },
+        {
+          "option": "数据岛"
+        },
+        {
+          "option": "数据网格"
+        }
+      ]
+    },
+    {
+      "question": "在OLAP操作中，“Drill-Down”是什么意思？",
+      "options": [
+        {
+          "option": "选择单个维度切片"
+        },
+        {
+          "option": "从详细数据转向汇总数据"
+        },
+        {
+          "option": "旋转数据立方体"
+        },
+        {
+          "option": "从概要的高级数据导航到更详细的低级数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 OLAP 操作中，“Roll-Up”是什么意思？",
+      "options": [
+        {
+          "option": "导航到更深入的细节"
+        },
+        {
+          "option": "将详细数据聚合到更高的汇总级别",
+          "is_answer": true
+        },
+        {
+          "option": "过滤单个值"
+        },
+        {
+          "option": "旋转轴"
+        }
+      ]
+    },
+    {
+      "question": "在OLAP操作中，“切片”是什么意思？",
+      "options": [
+        {
+          "option": "旋转报告轴"
+        },
+        {
+          "option": "选择单个维度值来创建较低维度的子立方体",
+          "is_answer": true
+        },
+        {
+          "option": "汇总所有表"
+        },
+        {
+          "option": "将表拆分为列"
+        }
+      ]
+    },
+    {
+      "question": "在 OLAP 操作中，“Dice”是什么意思？",
+      "options": [
+        {
+          "option": "导出为 CSV"
+        },
+        {
+          "option": "旋转立方体"
+        },
+        {
+          "option": "深入记录"
+        },
+        {
+          "option": "通过在两个或多个维度上选择特定值来定义子立方体",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 OLAP 操作中，“旋转”（或旋转）有什么作用？",
+      "options": [
+        {
+          "option": "旋转视图中的数据轴以提供替代视角",
+          "is_answer": true
+        },
+        {
+          "option": "计算平均值"
+        },
+        {
+          "option": "删除多余尺寸"
+        },
+        {
+          "option": "加密列值"
+        }
+      ]
+    },
+    {
+      "question": "什么维度建模技术可以处理属性值随时间缓慢变化的维度？",
+      "options": [
+        {
+          "option": "动态星型模式"
+        },
+        {
+          "option": "缓慢变化的维度 (SCD)",
+          "is_answer": true
+        },
+        {
+          "option": "瞬态表"
+        },
+        {
+          "option": "时间视图"
+        }
+      ]
+    },
+    {
+      "question": "在SCD Type 1中，如何处理更改的属性值？",
+      "options": [
+        {
+          "option": "现有值直接覆盖，不保留历史记录",
+          "is_answer": true
+        },
+        {
+          "option": "将插入一个包含开始日期和结束日期的新行"
+        },
+        {
+          "option": "添加了新列"
+        },
+        {
+          "option": "更改被拒绝"
+        }
+      ]
+    },
+    {
+      "question": "在SCD Type 2中，如何处理更改的属性值？",
+      "options": [
+        {
+          "option": "视图已创建"
+        },
+        {
+          "option": "该列被覆盖"
+        },
+        {
+          "option": "表被删除了"
+        },
+        {
+          "option": "添加一个新行，其中包含代理键和有效日期范围，以保留完整的历史记录",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 SCD Type 3 中，如何处理更改的属性？",
+      "options": [
+        {
+          "option": "添加无限历史行"
+        },
+        {
+          "option": "将“前一个值”列添加到表中以仅保留前一个值",
+          "is_answer": true
+        },
+        {
+          "option": "所有以前的值都被删除"
+        },
+        {
+          "option": "表架构已锁定"
+        }
+      ]
+    },
+    {
+      "question": "为什么列式数据库（如 ClickHouse、Snowflake、Google BigQuery）的分析查询速度更快？",
+      "options": [
+        {
+          "option": "它们存储没有数据类型的数据"
+        },
+        {
+          "option": "他们不使用内存"
+        },
+        {
+          "option": "它们无需 CPU 即可并行执行查询"
+        },
+        {
+          "option": "它们只读取查询请求的特定列并实现高数据压缩",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么类型的现代数据库存储用于人工智能语义搜索的高维向量嵌入？",
+      "options": [
+        {
+          "option": "图数据库"
+        },
+        {
+          "option": "关系数据库"
+        },
+        {
+          "option": "矢量数据库（例如 Pinecone、Milvus、Chroma、pgvector）",
+          "is_answer": true
+        },
+        {
+          "option": "分层数据库"
+        }
+      ]
+    },
+    {
+      "question": "哪种近似最近邻 (ANN) 图算法广泛用于矢量数据库中以进行快速相似性搜索？",
+      "options": [
+        {
+          "option": "弗洛伊德·沃歇尔"
+        },
+        {
+          "option": "B树"
+        },
+        {
+          "option": "贝尔曼-福特"
+        },
+        {
+          "option": "HNSW（分层可导航小世界）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种数据库类别可以在全球区域水平扩展，同时保持完整的 ACID 事务保证（例如 Google Spanner、CockroachDB）？",
+      "options": [
+        {
+          "option": "旧版平面文件"
+        },
+        {
+          "option": "NoSQL 文档存储"
+        },
+        {
+          "option": "键值存储"
+        },
+        {
+          "option": "NewSQL/分布式SQL",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Google Spanner 使用什么技术来同步全局硬件时钟以进行可序列化事务？",
+      "options": [
+        {
+          "option": "当地石英晶体"
+        },
+        {
+          "option": "仅 NTP"
+        },
+        {
+          "option": "HTTP ping"
+        },
+        {
+          "option": "TrueTime API（原子钟和 GPS 接收器）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Neo4j图数据库使用什么查询语言？",
+      "options": [
+        {
+          "option": "SQL"
+        },
+        {
+          "option": "密码",
+          "is_answer": true
+        },
+        {
+          "option": "SPARQL"
+        },
+        {
+          "option": "GraphQL"
+        }
+      ]
+    },
+    {
+      "question": "什么类型的数据库针对时间戳和数据点随时间的序列进行了优化（例如 InfluxDB、TimescaleDB）？",
+      "options": [
+        {
+          "option": "对象数据库"
+        },
+        {
+          "option": "空间数据库"
+        },
+        {
+          "option": "文件存储"
+        },
+        {
+          "option": "时间序列数据库",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么类型的数据库备份会在特定时间点复制整个数据库中的所有数据和架构？",
+      "options": [
+        {
+          "option": "日志备份"
+        },
+        {
+          "option": "差异备份"
+        },
+        {
+          "option": "增量备份"
+        },
+        {
+          "option": "完整备份",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么类型的备份仅捕获自上次完整备份以来已更改的数据？",
+      "options": [
+        {
+          "option": "增量备份"
+        },
+        {
+          "option": "完整备份"
+        },
+        {
+          "option": "差异备份",
+          "is_answer": true
+        },
+        {
+          "option": "冷备份"
+        }
+      ]
+    },
+    {
+      "question": "什么类型的备份仅捕获自最近一次任何类型的备份以来修改的数据？",
+      "options": [
+        {
+          "option": "差异备份"
+        },
+        {
+          "option": "增量备份",
+          "is_answer": true
+        },
+        {
+          "option": "完整备份"
+        },
+        {
+          "option": "镜像备份"
+        }
+      ]
+    },
+    {
+      "question": "什么备份技术可以使用事务日志将数据库恢复到特定的秒数？",
+      "options": [
+        {
+          "option": "差别擦拭"
+        },
+        {
+          "option": "冷快照恢复"
+        },
+        {
+          "option": "时间点恢复 (PITR)",
+          "is_answer": true
+        },
+        {
+          "option": "完全覆盖"
+        }
+      ]
+    },
+    {
+      "question": "什么是冷（离线）备份？",
+      "options": [
+        {
+          "option": "压缩备份"
+        },
+        {
+          "option": "冬季备份"
+        },
+        {
+          "option": "存储在磁带上的备份"
+        },
+        {
+          "option": "数据库服务器完全关闭时进行的备份",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是热（在线）备份？",
+      "options": [
+        {
+          "option": "内存中热数据的备份"
+        },
+        {
+          "option": "在数据库运行并主动服务用户查询时进行的备份",
+          "is_answer": true
+        },
+        {
+          "option": "高 CPU 负载期间进行的备份"
+        },
+        {
+          "option": "没有写锁的备份"
+        }
+      ]
+    },
+    {
+      "question": "数据库管理中的什么工具可以维护数据库连接的缓存，以避免为每个客户端请求建立新连接的高开销？",
+      "options": [
+        {
+          "option": "仅负载均衡器"
+        },
+        {
+          "option": "查询缓存"
+        },
+        {
+          "option": "连接池（例如 PgBouncer、HikariCP）",
+          "is_answer": true
+        },
+        {
+          "option": "数据库防火墙"
+        }
+      ]
+    },
+    {
+      "question": "非池化数据库通常可以在不出现线程匮乏的情况下有效处理的最大连接数是多少？",
+      "options": [
+        {
+          "option": "正好 10"
+        },
+        {
+          "option": "数百万"
+        },
+        {
+          "option": "无限"
+        },
+        {
+          "option": "几百到几千（受 RAM 和上下文切换的限制）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 MySQL 中，哪个功能会记录执行时间超过指定持续时间 (long_query_time) 的查询？",
+      "options": [
+        {
+          "option": "慢查询日志",
+          "is_answer": true
+        },
+        {
+          "option": "通用查询日志"
+        },
+        {
+          "option": "二进制日志"
+        },
+        {
+          "option": "错误日志"
+        }
+      ]
+    },
+    {
+      "question": "在MySQL中，二进制日志（binlog）主要用于什么？",
+      "options": [
+        {
+          "option": "Logging client connection IP addresses"
+        },
+        {
+          "option": "Tracking error messages only"
+        },
+        {
+          "option": "Replication and Point-in-time recovery",
+          "is_answer": true
+        },
+        {
+          "option": "存储用户密码"
+        }
+      ]
+    },
+    {
+      "question": "PostgreSQL 中的哪些操作会更新规划器统计信息，以便优化器可以做出准确的成本估算？",
+      "options": [
+        {
+          "option": "真空"
+        },
+        {
+          "option": "分析",
+          "is_answer": true
+        },
+        {
+          "option": "重新索引"
+        },
+        {
+          "option": "解释一下"
+        }
+      ]
+    },
+    {
+      "question": "什么操作可以重建 PostgreSQL 和 SQL Server 中损坏或膨胀的索引？",
+      "options": [
+        {
+          "option": "掉落表"
+        },
+        {
+          "option": "真空"
+        },
+        {
+          "option": "重新索引/更改索引重建",
+          "is_answer": true
+        },
+        {
+          "option": "仅优化表"
+        }
+      ]
+    },
+    {
+      "question": "什么表分区方法根据特定范围的列值（例如按年份的订单日期）拆分行？",
+      "options": [
+        {
+          "option": "哈希分区"
+        },
+        {
+          "option": "列表分区"
+        },
+        {
+          "option": "范围分区",
+          "is_answer": true
+        },
+        {
+          "option": "复合分区"
+        }
+      ]
+    },
+    {
+      "question": "什么表分区方法根据显式离散值列表（例如国家/地区代码）分配行？",
+      "options": [
+        {
+          "option": "哈希分区"
+        },
+        {
+          "option": "范围分区"
+        },
+        {
+          "option": "列表分区",
+          "is_answer": true
+        },
+        {
+          "option": "键分区"
+        }
+      ]
+    },
+    {
+      "question": "什么表分区方法使用键上的数学哈希函数在分区之间均匀分布行？",
+      "options": [
+        {
+          "option": "哈希分区",
+          "is_answer": true
+        },
+        {
+          "option": "范围分区"
+        },
+        {
+          "option": "列表分区"
+        },
+        {
+          "option": "垂直分区"
+        }
+      ]
+    },
+    {
+      "question": "什么优化允许数据库查询引擎完全跳过扫描不能包含匹配行的分区？",
+      "options": [
+        {
+          "option": "索引查找"
+        },
+        {
+          "option": "分区修剪",
+          "is_answer": true
+        },
+        {
+          "option": "表扫描"
+        },
+        {
+          "option": "分区合并"
+        }
+      ]
+    },
+    {
+      "question": "将表的列划分为单独的物理表称为什么？",
+      "options": [
+        {
+          "option": "水平分区"
+        },
+        {
+          "option": "垂直分区",
+          "is_answer": true
+        },
+        {
+          "option": "范围分区"
+        },
+        {
+          "option": "列表分区"
+        }
+      ]
+    },
+    {
+      "question": "什么是由 B-Tree 组织的索引，将所有表列存储在索引叶页中，而不是 Oracle 中称为单独的堆存储？",
+      "options": [
+        {
+          "option": "堆表"
+        },
+        {
+          "option": "索引组织表 (IOT) / 聚集表",
+          "is_answer": true
+        },
+        {
+          "option": "哈希簇"
+        },
+        {
+          "option": "外部表"
+        }
+      ]
+    },
+    {
+      "question": "在 SQL 优化中，与“索引扫描”相比，“索引查找”是什么？",
+      "options": [
+        {
+          "option": "它们是相同的操作"
+        },
+        {
+          "option": "Index Seek 读取整个堆表"
+        },
+        {
+          "option": "索引扫描总是比查找快"
+        },
+        {
+          "option": "索引查找将树直接导航到符合条件的行；索引扫描读取索引的所有叶子",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当查询过滤器使用不可控制的表达式（例如 'WHERE UPPER(last_name) = 'SMITH'' 而不使用功能索引时，会发生什么情况？",
+      "options": [
+        {
+          "option": "查询优化器崩溃"
+        },
+        {
+          "option": "数据库无法对last_name使用标准索引并执行全表扫描",
+          "is_answer": true
+        },
+        {
+          "option": "索引是自动创建的"
+        },
+        {
+          "option": "查询返回NULL"
+        }
+      ]
+    },
+    {
+      "question": "什么类型的索引专门解决对计算列表达式（如“UPPER(name)”）的查询？",
+      "options": [
+        {
+          "option": "聚集索引"
+        },
+        {
+          "option": "基于函数的索引/表达式索引",
+          "is_answer": true
+        },
+        {
+          "option": "位图索引"
+        },
+        {
+          "option": "国外指数"
+        }
+      ]
+    },
+    {
+      "question": "什么是部分索引（过滤索引）？",
+      "options": [
+        {
+          "option": "在满足指定 WHERE 谓词的行子集上构建的索引",
+          "is_answer": true
+        },
+        {
+          "option": "仅索引一半列的索引"
+        },
+        {
+          "option": "指针损坏的索引"
+        },
+        {
+          "option": "未提交的索引"
+        }
+      ]
+    },
+    {
+      "question": "部分索引的主要好处是什么？",
+      "options": [
+        {
+          "option": "消除对主键的需要"
+        },
+        {
+          "option": "为数据库中的所有表建立索引"
+        },
+        {
+          "option": "防止所有死锁"
+        },
+        {
+          "option": "索引更小，创建/维护更快，普通查询的缓存命中率更高",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么数据库功能可以自动管理过时时态数据的归档和清除？",
+      "options": [
+        {
+          "option": "动态哈希"
+        },
+        {
+          "option": "连接池"
+        },
+        {
+          "option": "标准化"
+        },
+        {
+          "option": "数据生命周期管理 (DLM)/生存时间 (TTL)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "数据库分片关键选择标准是什么？",
+      "options": [
+        {
+          "option": "无论查询如何，始终使用自增 ID"
+        },
+        {
+          "option": "任何具有低基数（例如性别）的列"
+        },
+        {
+          "option": "基数高、数据分布均匀的密钥，防止热点",
+          "is_answer": true
+        },
+        {
+          "option": "NULL 计数最高的列"
+        }
+      ]
+    },
+    {
+      "question": "什么是分布式数据库系统中的“热点”？",
+      "options": [
+        {
+          "option": "A popular query cache"
+        },
+        {
+          "option": "高温运行的CPU"
+        },
+        {
+          "option": "A corrupted data block"
+        },
+        {
+          "option": "单个节点或分片接收不成比例的高读/写流量，导致瓶颈",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么技术可以在数据库节点的动态环上均匀分布哈希键，并在节点更改期间最小化键移动？",
+      "options": [
+        {
+          "option": "Linear Probing"
+        },
+        {
+          "option": "Modulo Hashing"
+        },
+        {
+          "option": "Static Array Hashing"
+        },
+        {
+          "option": "一致性哈希",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种分布式数据库架构的节点全部执行相同的角色，而无需专用的主节点？",
+      "options": [
+        {
+          "option": "点对点（无领导/多主）架构",
+          "is_answer": true
+        },
+        {
+          "option": "主从架构"
+        },
+        {
+          "option": "客户端-服务器架构"
+        },
+        {
+          "option": "Star Architecture"
+        }
+      ]
+    },
+    {
+      "question": "在 Apache Cassandra 和 DynamoDB 中，什么机制使用物理时间戳解决冲突的写入？",
+      "options": [
+        {
+          "option": "两相锁定"
+        },
+        {
+          "option": "最后写入获胜 (LWW)",
+          "is_answer": true
+        },
+        {
+          "option": "优先级图"
+        },
+        {
+          "option": "串行锁分配"
+        }
+      ]
+    },
+    {
+      "question": "NoSQL 写入密集型引擎（如 RocksDB、Cassandra）使用什么数据结构来实现快速仅追加写入？",
+      "options": [
+        {
+          "option": "特里树"
+        },
+        {
+          "option": "B+树"
+        },
+        {
+          "option": "二叉堆"
+        },
+        {
+          "option": "LSM 树（日志结构合并树）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 LSM-Tree 中，数据刷新到磁盘 SSTable 之前调用的内存写入缓冲区是什么？",
+      "options": [
+        {
+          "option": "索引块"
+        },
+        {
+          "option": "提交日志"
+        },
+        {
+          "option": "布隆过滤器"
+        },
+        {
+          "option": "内存表",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 LSM-Tree 中，什么磁盘文件格式存储不可变的排序键值对？",
+      "options": [
+        {
+          "option": "SSTable（排序字符串表）",
+          "is_answer": true
+        },
+        {
+          "option": "堆文件"
+        },
+        {
+          "option": "B 树节点"
+        },
+        {
+          "option": "沃尔玛段"
+        }
+      ]
+    },
+    {
+      "question": "使用什么节省空间的概率数据结构来快速测试某个元素是否绝对不存在于 SSTable 中？",
+      "options": [
+        {
+          "option": "红黑树"
+        },
+        {
+          "option": "哈希表"
+        },
+        {
+          "option": "跳过列表"
+        },
+        {
+          "option": "布隆过滤器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "布隆过滤器会产生误报或漏报吗？",
+      "options": [
+        {
+          "option": "它同等地产生两者"
+        },
+        {
+          "option": "它可以产生假阴性，但绝不会产生假阳性"
+        },
+        {
+          "option": "它永远不会产生错误"
+        },
+        {
+          "option": "它可能会产生误报，但绝不会产生误报",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LSM-Tree 中的哪个进程会定期合并和清理重叠的 SSTable 文件？",
+      "options": [
+        {
+          "option": "压实",
+          "is_answer": true
+        },
+        {
+          "option": "吸尘"
+        },
+        {
+          "option": "碎片整理"
+        },
+        {
+          "option": "重新索引"
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 子句允许在单个查询中评估跨多个分组的聚合？",
+      "options": [
+        {
+          "option": "按箱订购"
+        },
+        {
+          "option": "仅按分区"
+        },
+        {
+          "option": "按分组集/滚动/立方体进行分组",
+          "is_answer": true
+        },
+        {
+          "option": "有聚合"
+        }
+      ]
+    },
+    {
+      "question": "在 SQL 中，ROLLUP 运算符会生成什么？",
+      "options": [
+        {
+          "option": "仅总计"
+        },
+        {
+          "option": "所有可能的 2^N 组合"
+        },
+        {
+          "option": "从右到左的层级小计，加上总计",
+          "is_answer": true
+        },
+        {
+          "option": "随机样本"
+        }
+      ]
+    },
+    {
+      "question": "在 SQL 中，CUBE 运算符生成什么？",
+      "options": [
+        {
+          "option": "行数"
+        },
+        {
+          "option": "仅分层小计"
+        },
+        {
+          "option": "3D 图形图"
+        },
+        {
+          "option": "指定分组列的所有可能组合的小计（2^N 组合）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 函数用于区分数据中真正的 NULL 值和 ROLLUP 或 CUBE 聚合生成的 NULL？",
+      "options": [
+        {
+          "option": "NULLIF()"
+        },
+        {
+          "option": "ISNULL()"
+        },
+        {
+          "option": "合并()"
+        },
+        {
+          "option": "分组()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "数据库非规范化严格用于什么目的？",
+      "options": [
+        {
+          "option": "确保数据遵循 3NF"
+        },
+        {
+          "option": "通过减少昂贵的连接来优化读取密集型查询的性能",
+          "is_answer": true
+        },
+        {
+          "option": "消除更新异常"
+        },
+        {
+          "option": "强制引用完整性"
+        }
+      ]
+    },
+    {
+      "question": "数据库代理的作用是什么？",
+      "options": [
+        {
+          "option": "客户端操作系统内核"
+        },
+        {
+          "option": "物理硬盘控制器"
+        },
+        {
+          "option": "将服务器连接到互联网的电缆"
+        },
+        {
+          "option": "中间层管理连接路由、负载平衡、读/写分离和缓存",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "读/写分离在数据库架构中有何作用？",
+      "options": [
+        {
+          "option": "将每个表分成两半"
+        },
+        {
+          "option": "将只读 SELECT 查询路由到副本节点并将 DML 查询写入主节点",
+          "is_answer": true
+        },
+        {
+          "option": "周一执行读取，周二执行写入"
+        },
+        {
+          "option": "将数据写入两个硬盘"
+        }
+      ]
+    },
+    {
+      "question": "什么是只读副本设置中的复制延迟？",
+      "options": [
+        {
+          "option": "服务器启动时间"
+        },
+        {
+          "option": "网线延迟"
+        },
+        {
+          "option": "主数据库上的写入提交与副本上的写入变得可见之间的延迟",
+          "is_answer": true
+        },
+        {
+          "option": "磁盘旋转速度"
+        }
+      ]
+    },
+    {
+      "question": "当用户更新其个人资料并立即重新加载页面并从滞后副本读取时，会发生什么一致性问题？",
+      "options": [
+        {
+          "option": "丢失模式"
+        },
+        {
+          "option": "脏写"
+        },
+        {
+          "option": "幻影插入"
+        },
+        {
+          "option": "自己读自己写的不一致",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如何在复制数据库中保证“读自己写”的一致性？",
+      "options": [
+        {
+          "option": "仅使用本地 SQLite"
+        },
+        {
+          "option": "禁用所有副本"
+        },
+        {
+          "option": "在所有节点上按顺序运行所有查询"
+        },
+        {
+          "option": "在用户执行写入后的一小段时间内将读取定向到主服务器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是数据库联合？",
+      "options": [
+        {
+          "option": "虚拟数据库将多个自治异构数据库系统集成到单个接口中的架构",
+          "is_answer": true
+        },
+        {
+          "option": "一台服务器有多个硬盘"
+        },
+        {
+          "option": "备份存储设施"
+        },
+        {
+          "option": "政府数据库标准"
+        }
+      ]
+    },
+    {
+      "question": "在关系数据库设计中，正交设计原则说明了什么？",
+      "options": [
+        {
+          "option": "所有键必须是复合键"
+        },
+        {
+          "option": "所有表必须有 10 列"
+        },
+        {
+          "option": "每列都必须建立索引"
+        },
+        {
+          "option": "任何两个关系都不应具有重叠的含义或重复的独立事实",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "数据库查询参数绑定的目的是什么？",
+      "options": [
+        {
+          "option": "压缩数据包"
+        },
+        {
+          "option": "将 SQL 编译为 C++"
+        },
+        {
+          "option": "将 SQL 代码结构与数据值分离，优化查询重用并防止注入",
+          "is_answer": true
+        },
+        {
+          "option": "加密列名"
+        }
+      ]
+    },
+    {
+      "question": "PostgreSQL 中通常实现的合成/代理主键是什么？",
+      "options": [
+        {
+          "option": "SEQUENCE_VAL"
+        },
+        {
+          "option": "自动增量"
+        },
+        {
+          "option": "恒等式(1,1)"
+        },
+        {
+          "option": "序列号/大序列号/始终作为标识生成",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "MySQL 中通常实现的合成/代理主键是什么？",
+      "options": [
+        {
+          "option": "恒等式(1,1)"
+        },
+        {
+          "option": "自动增量",
+          "is_answer": true
+        },
+        {
+          "option": "仅串行关键字"
+        },
+        {
+          "option": "下一个序列"
+        }
+      ]
+    },
+    {
+      "question": "Microsoft SQL Server 中通常实现的合成/代理主键是什么？",
+      "options": [
+        {
+          "option": "自动键"
+        },
+        {
+          "option": "自动增量"
+        },
+        {
+          "option": "串口"
+        },
+        {
+          "option": "IDENTITY（种子，增量）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分布式系统中常用作主键的标准 128 位全局唯一标识符格式是什么？",
+      "options": [
+        {
+          "option": "BIGINT"
+        },
+        {
+          "option": "UUID/GUID",
+          "is_answer": true
+        },
+        {
+          "option": "哈希64"
+        },
+        {
+          "option": "MD5"
+        }
+      ]
+    },
+    {
+      "question": "在 B+ Tree 数据库中使用随机 UUIDv4 作为聚集主键的主要缺点是什么？",
+      "options": [
+        {
+          "option": "随机插入顺序导致严重的索引碎片和页面分裂",
+          "is_answer": true
+        },
+        {
+          "option": "UUID 无法编入索引"
+        },
+        {
+          "option": "无法搜索 UUID"
+        },
+        {
+          "option": "UUID 导致语法错误"
+        }
+      ]
+    },
+    {
+      "question": "哪个时间排序的 UUID 版本通过添加时间戳前缀来解决 B+ Tree 索引碎片？",
+      "options": [
+        {
+          "option": "UUIDv5"
+        },
+        {
+          "option": "UUIDv1"
+        },
+        {
+          "option": "UUIDv4"
+        },
+        {
+          "option": "UUIDv7（或 ULID）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是关系数据库建模中的复合主键？",
+      "options": [
+        {
+          "option": "主键由两列或多列组成，共同保证行的唯一性",
+          "is_answer": true
+        },
+        {
+          "option": "引用另一个表的主键"
+        },
+        {
+          "option": "具有自动增量的主键"
+        },
+        {
+          "option": "未索引的主键"
+        }
+      ]
+    },
+    {
+      "question": "关系数据库设计中的自然键是什么？",
+      "options": [
+        {
+          "option": "由具有固有业务含义的现实世界属性（例如 SSN、VIN）组成的候选密钥",
+          "is_answer": true
+        },
+        {
+          "option": "自动生成的整数"
+        },
+        {
+          "option": "随机 UUID"
+        },
+        {
+          "option": "时间戳"
+        }
+      ]
+    },
+    {
+      "question": "代理键相对于自然键有什么优势？",
+      "options": [
+        {
+          "option": "不占用存储空间"
+        },
+        {
+          "option": "包含商业信息"
+        },
+        {
+          "option": "永远不需要索引"
+        },
+        {
+          "option": "不受业务逻辑变化的影响，固定紧凑的数据类型，保证稳定性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SQL:2011标准中引入的哪些SQL功能支持无缝查询数据的历史版本？",
+      "options": [
+        {
+          "option": "物化视图"
+        },
+        {
+          "option": "时态表（系统版本表）",
+          "is_answer": true
+        },
+        {
+          "option": "触发器"
+        },
+        {
+          "option": "外键"
+        }
+      ]
+    },
+    {
+      "question": "时态表中使用什么 SQL 子句来查询过去特定时间点的数据状态？",
+      "options": [
+        {
+          "option": "历史观"
+        },
+        {
+          "option": "日期等于的地方"
+        },
+        {
+          "option": "过去的时间"
+        },
+        {
+          "option": "FOR SYSTEM_TIME AS OF 时间戳",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "设计关系数据库索引时最重要的规则是什么？",
+      "options": [
+        {
+          "option": "为每个表中的每一列建立索引"
+        },
+        {
+          "option": "对 WHERE 过滤器、JOIN 条件和 ORDER BY 子句中经常使用的列进行索引，同时避免过度索引",
+          "is_answer": true
+        },
+        {
+          "option": "切勿创建任何二级索引"
+        },
+        {
+          "option": "仅索引 VARCHAR 列"
+        }
+      ]
+    }
+  ]
+}

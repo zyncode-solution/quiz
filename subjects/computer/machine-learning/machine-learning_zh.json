@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "在混淆矩阵中，误报 (FP) 代表什么？",
+      "options": [
+        {
+          "option": "模型预测为正，实际类别为正"
+        },
+        {
+          "option": "模型预测为负，但实际类别为正"
+        },
+        {
+          "option": "模型预测为负，实际类别为负"
+        },
+        {
+          "option": "模型预测为正，但实际类别为负",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个指标被定义为正确预测的观测值与总观测值的比率？",
+      "options": [
+        {
+          "option": "F1-分数"
+        },
+        {
+          "option": "召回"
+        },
+        {
+          "option": "准确度",
+          "is_answer": true
+        },
+        {
+          "option": "精度"
+        }
+      ]
+    },
+    {
+      "question": "精度的公式是什么？",
+      "options": [
+        {
+          "option": "TP / (TP + FN)"
+        },
+        {
+          "option": "(TP + TN) / 总计"
+        },
+        {
+          "option": "TP / (FP + FN)"
+        },
+        {
+          "option": "TP / (TP + FP)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "召回率也称为以下哪项？",
+      "options": [
+        {
+          "option": "特异性"
+        },
+        {
+          "option": "精度"
+        },
+        {
+          "option": "灵敏度",
+          "is_answer": true
+        },
+        {
+          "option": "准确度"
+        }
+      ]
+    },
+    {
+      "question": "F1-Score 是哪两个指标的调和平均值？",
+      "options": [
+        {
+          "option": "准确度和精度"
+        },
+        {
+          "option": "召回率和特异性"
+        },
+        {
+          "option": "准确度和灵敏度"
+        },
+        {
+          "option": "准确率和召回率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ROC曲线绘制了什么？",
+      "options": [
+        {
+          "option": "准确率与召回率"
+        },
+        {
+          "option": "真阳性率与准确率"
+        },
+        {
+          "option": "准确率与错误率"
+        },
+        {
+          "option": "真阳性率与假阳性率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在分类评估中 AUC 代表什么？",
+      "options": [
+        {
+          "option": "分类区域"
+        },
+        {
+          "option": "平均曲线下"
+        },
+        {
+          "option": "曲线下面积",
+          "is_answer": true
+        },
+        {
+          "option": "曲线下精度"
+        }
+      ]
+    },
+    {
+      "question": "什么时候准确率不是一个糟糕的分类指标？",
+      "options": [
+        {
+          "option": "当数据集平衡时"
+        },
+        {
+          "option": "当模型欠拟合时"
+        },
+        {
+          "option": "当数据集高度不平衡时",
+          "is_answer": true
+        },
+        {
+          "option": "当模型过度拟合时"
+        }
+      ]
+    },
+    {
+      "question": "在二元分类中，真阳性和假阴性的总和是多少？",
+      "options": [
+        {
+          "option": "实际阳性病例总数",
+          "is_answer": true
+        },
+        {
+          "option": "预测阳性病例总数"
+        },
+        {
+          "option": "实际负面案例总数"
+        },
+        {
+          "option": "预测阴性病例总数"
+        }
+      ]
+    },
+    {
+      "question": "哪个指标侧重于最大限度地减少误报？",
+      "options": [
+        {
+          "option": "准确度"
+        },
+        {
+          "option": "F1-分数"
+        },
+        {
+          "option": "精度",
+          "is_answer": true
+        },
+        {
+          "option": "召回"
+        }
+      ]
+    },
+    {
+      "question": "AUC分数的范围是多少？",
+      "options": [
+        {
+          "option": "0 到 100"
+        },
+        {
+          "option": "-1到1"
+        },
+        {
+          "option": "0 到无穷大"
+        },
+        {
+          "option": "0 到 1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当误报成本非常高时，哪个指标最重要？",
+      "options": [
+        {
+          "option": "特异性"
+        },
+        {
+          "option": "准确度"
+        },
+        {
+          "option": "精度"
+        },
+        {
+          "option": "召回",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "真阴性 (TN) 代表什么？",
+      "options": [
+        {
+          "option": "模型错误地预测了正类"
+        },
+        {
+          "option": "模型错误地预测了负类"
+        },
+        {
+          "option": "模型正确预测负类",
+          "is_answer": true
+        },
+        {
+          "option": "模型正确预测了正类"
+        }
+      ]
+    },
+    {
+      "question": "随机分类器的 AUC 分数值是多少？",
+      "options": [
+        {
+          "option": "1.0"
+        },
+        {
+          "option": "0.75"
+        },
+        {
+          "option": "0.0"
+        },
+        {
+          "option": "0.5",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是衡量模型识别所有正例的能力的指标？",
+      "options": [
+        {
+          "option": "召回",
+          "is_answer": true
+        },
+        {
+          "option": "精度"
+        },
+        {
+          "option": "特异性"
+        },
+        {
+          "option": "准确度"
+        }
+      ]
+    },
+    {
+      "question": "在混淆矩阵中，正确的预测位于哪里？",
+      "options": [
+        {
+          "option": "底栏"
+        },
+        {
+          "option": "主对角线",
+          "is_answer": true
+        },
+        {
+          "option": "顶排"
+        },
+        {
+          "option": "非对角线"
+        }
+      ]
+    },
+    {
+      "question": "特异性的公式是什么？",
+      "options": [
+        {
+          "option": "TN / (TN + FN)"
+        },
+        {
+          "option": "TP / (TP + FN)"
+        },
+        {
+          "option": "FP / (TN + FP)"
+        },
+        {
+          "option": "TN / (TN + FP)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当精度和召回率都很重要时，哪个指标最适合评估模型？",
+      "options": [
+        {
+          "option": "准确度"
+        },
+        {
+          "option": "错误率"
+        },
+        {
+          "option": "F1-分数",
+          "is_answer": true
+        },
+        {
+          "option": "特异性"
+        }
+      ]
+    },
+    {
+      "question": "AUC 分数高表明什么？",
+      "options": [
+        {
+          "option": "模型过度拟合"
+        },
+        {
+          "option": "模型有偏差"
+        },
+        {
+          "option": "模型性能更差"
+        },
+        {
+          "option": "区分类别时模型性能更好",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果模型预测一切都是积极的，那么召回率会是多少？",
+      "options": [
+        {
+          "option": "1.0",
+          "is_answer": true
+        },
+        {
+          "option": "0.0"
+        },
+        {
+          "option": "0.5"
+        },
+        {
+          "option": "未定义"
+        }
+      ]
+    },
+    {
+      "question": "简单线性回归的主要目标是什么？",
+      "options": [
+        {
+          "option": "对单个自变量和因变量之间的关系进行建模",
+          "is_answer": true
+        },
+        {
+          "option": "降低数据集的维数"
+        },
+        {
+          "option": "基于相似性对数据点进行聚类"
+        },
+        {
+          "option": "将数据分类为离散类别"
+        }
+      ]
+    },
+    {
+      "question": "线性回归中的均方误差 (MSE) 测量什么？",
+      "options": [
+        {
+          "option": "预测值与实际值之间的误差平方平均值",
+          "is_answer": true
+        },
+        {
+          "option": "特征之间的相关系数"
+        },
+        {
+          "option": "自变量的方差"
+        },
+        {
+          "option": "预测值与实际值之间的绝对差"
+        }
+      ]
+    },
+    {
+      "question": "普通最小二乘法 (OLS) 的用途是什么？",
+      "options": [
+        {
+          "option": "最大化训练数据的可能性"
+        },
+        {
+          "option": "计算成本函数的梯度"
+        },
+        {
+          "option": "对输入数据执行特征缩放"
+        },
+        {
+          "option": "通过最小化残差平方和来估计线性回归模型的参数",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在多项式回归中，如何对变量之间的关系进行建模？",
+      "options": [
+        {
+          "option": "作为对数函数"
+        },
+        {
+          "option": "作为常数值"
+        },
+        {
+          "option": "作为自变量的 n 次多项式",
+          "is_answer": true
+        },
+        {
+          "option": "仅作为直线"
+        }
+      ]
+    },
+    {
+      "question": "简单线性回归和多元线性回归之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "简单回归仅用于分类"
+        },
+        {
+          "option": "多元回归使用多个自变量",
+          "is_answer": true
+        },
+        {
+          "option": "多元回归使用非线性方程"
+        },
+        {
+          "option": "多元回归不使用MSE"
+        }
+      ]
+    },
+    {
+      "question": "随着模型的改进，成本函数值会发生什么变化？",
+      "options": [
+        {
+          "option": "它增加了"
+        },
+        {
+          "option": "它随机波动"
+        },
+        {
+          "option": "它减少了",
+          "is_answer": true
+        },
+        {
+          "option": "它保持不变"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是多元线性回归中的潜在问题？",
+      "options": [
+        {
+          "option": "非数字输入数据"
+        },
+        {
+          "option": "缺乏数据点"
+        },
+        {
+          "option": "过度拟合单个特征"
+        },
+        {
+          "option": "多重共线性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "线性回归方程中“偏差”项的用途是什么？",
+      "options": [
+        {
+          "option": "更改线的斜率"
+        },
+        {
+          "option": "减少变量数量"
+        },
+        {
+          "option": "允许线条向上或向下移动",
+          "is_answer": true
+        },
+        {
+          "option": "标准化输入特征"
+        }
+      ]
+    },
+    {
+      "question": "在 OLS 的背景下，什么是残差？",
+      "options": [
+        {
+          "option": "自变量测量误差"
+        },
+        {
+          "option": "输入特征的平方"
+        },
+        {
+          "option": "观测值和预测值之间的差异",
+          "is_answer": true
+        },
+        {
+          "option": "分配给特征的权重"
+        }
+      ]
+    },
+    {
+      "question": "为什么多项式回归被视为线性回归的一种形式？",
+      "options": [
+        {
+          "option": "因为它的系数是线性的",
+          "is_answer": true
+        },
+        {
+          "option": "因为它产生一条直线"
+        },
+        {
+          "option": "因为它只使用一个变量"
+        },
+        {
+          "option": "因为它比线性回归简单"
+        }
+      ]
+    },
+    {
+      "question": "梯度下降中的高学习率对回归有什么影响？",
+      "options": [
+        {
+          "option": "使得模型更加准确"
+        },
+        {
+          "option": "它可能会导致算法超出最小值",
+          "is_answer": true
+        },
+        {
+          "option": "它可以防止过度拟合"
+        },
+        {
+          "option": "它确保更快的收敛"
+        }
+      ]
+    },
+    {
+      "question": "哪个图通常用于可视化回归中的残差？",
+      "options": [
+        {
+          "option": "残差图",
+          "is_answer": true
+        },
+        {
+          "option": "热图"
+        },
+        {
+          "option": "饼图"
+        },
+        {
+          "option": "条形图"
+        }
+      ]
+    },
+    {
+      "question": "R 平方在回归模型中代表什么？",
+      "options": [
+        {
+          "option": "模型解释的因变量中方差的比例",
+          "is_answer": true
+        },
+        {
+          "option": "回归线的斜率"
+        },
+        {
+          "option": "模型的错误率"
+        },
+        {
+          "option": "使用的特征数量"
+        }
+      ]
+    },
+    {
+      "question": "最小化成本函数的主要目标是什么？",
+      "options": [
+        {
+          "option": "增加模型的复杂性"
+        },
+        {
+          "option": "最大化迭代次数"
+        },
+        {
+          "option": "找到最小化预测误差的最佳权重",
+          "is_answer": true
+        },
+        {
+          "option": "为了减少训练时间"
+        }
+      ]
+    },
+    {
+      "question": "在多元线性回归中，系数代表什么？",
+      "options": [
+        {
+          "option": "模型总误差"
+        },
+        {
+          "option": "回归线的截距"
+        },
+        {
+          "option": "因变量的变化对应于相应自变量的单位变化",
+          "is_answer": true
+        },
+        {
+          "option": "两个自变量之间的相关性"
+        }
+      ]
+    },
+    {
+      "question": "在多元线性回归中添加不相关的特征会有什么影响？",
+      "options": [
+        {
+          "option": "它总是提高模型的准确性"
+        },
+        {
+          "option": "它减少了训练时间"
+        },
+        {
+          "option": "对模型没有影响"
+        },
+        {
+          "option": "它可能导致过度拟合并增加模型复杂性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种算法通常用于优化线性回归中的权重？",
+      "options": [
+        {
+          "option": "K-均值"
+        },
+        {
+          "option": "梯度下降",
+          "is_answer": true
+        },
+        {
+          "option": "决策树"
+        },
+        {
+          "option": "支持向量机"
+        }
+      ]
+    },
+    {
+      "question": "简单线性回归方程 y = mx + c 中的“截距”是什么？",
+      "options": [
+        {
+          "option": "x 为零时 y 的值",
+          "is_answer": true
+        },
+        {
+          "option": "误差项"
+        },
+        {
+          "option": "线的斜率"
+        },
+        {
+          "option": "自变量"
+        }
+      ]
+    },
+    {
+      "question": "与线性回归相比，使用多项式回归的主要优点是什么？",
+      "options": [
+        {
+          "option": "计算速度更快"
+        },
+        {
+          "option": "它可以捕获变量之间的非线性关系",
+          "is_answer": true
+        },
+        {
+          "option": "它需要更少的数据"
+        },
+        {
+          "option": "不太容易出现过度拟合"
+        }
+      ]
+    },
+    {
+      "question": "回归中的“同方差”一词指的是什么？",
+      "options": [
+        {
+          "option": "模型的非线性"
+        },
+        {
+          "option": "数据中存在异常值"
+        },
+        {
+          "option": "特征之间的相关性"
+        },
+        {
+          "option": "所有级别自变量的误差恒定方差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "谁在 1959 年创造了“机器学习”这个术语？",
+      "options": [
+        {
+          "option": "杰弗里·辛顿"
+        },
+        {
+          "option": "汤姆·米切尔"
+        },
+        {
+          "option": "亚瑟塞缪尔",
+          "is_answer": true
+        },
+        {
+          "option": "艾伦·图灵"
+        }
+      ]
+    },
+    {
+      "question": "根据 Tom Mitchell 的说法，如果计算机程序在 T 中任务的性能通过以下方式改进，则可以说它可以从关于某类任务 T 和性能度量 P 的经验 E 中学习：",
+      "options": [
+        {
+          "option": "中央处理器速度"
+        },
+        {
+          "option": "数据量"
+        },
+        {
+          "option": "体验E",
+          "is_answer": true
+        },
+        {
+          "option": "内存大小"
+        }
+      ]
+    },
+    {
+      "question": "哪个领域被认为是人工智能的子集？",
+      "options": [
+        {
+          "option": "数据库管理"
+        },
+        {
+          "option": "硬件工程"
+        },
+        {
+          "option": "网络安全"
+        },
+        {
+          "option": "机器学习",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "深度学习是哪个领域的专门子领域？",
+      "options": [
+        {
+          "option": "计算机图形学"
+        },
+        {
+          "option": "机器学习",
+          "is_answer": true
+        },
+        {
+          "option": "操作系统"
+        },
+        {
+          "option": "云计算"
+        }
+      ]
+    },
+    {
+      "question": "在监督学习中，对训练数据的首要要求是什么？",
+      "options": [
+        {
+          "option": "未标记数据"
+        },
+        {
+          "option": "标记数据",
+          "is_answer": true
+        },
+        {
+          "option": "无数据"
+        },
+        {
+          "option": "随机噪声"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的学习涉及代理与环境交互以最大化奖励？",
+      "options": [
+        {
+          "option": "无监督学习"
+        },
+        {
+          "option": "强化学习",
+          "is_answer": true
+        },
+        {
+          "option": "聚类"
+        },
+        {
+          "option": "监督学习"
+        }
+      ]
+    },
+    {
+      "question": "无监督学习的主要目标是什么？",
+      "options": [
+        {
+          "option": "分类"
+        },
+        {
+          "option": "预测标签"
+        },
+        {
+          "option": "最大化奖励"
+        },
+        {
+          "option": "寻找隐藏的模式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是监督学习任务的示例？",
+      "options": [
+        {
+          "option": "客户细分"
+        },
+        {
+          "option": "机器人导航"
+        },
+        {
+          "option": "垃圾邮件检测",
+          "is_answer": true
+        },
+        {
+          "option": "降维"
+        }
+      ]
+    },
+    {
+      "question": "深度学习模型的主要灵感来自于：",
+      "options": [
+        {
+          "option": "经典逻辑"
+        },
+        {
+          "option": "生物神经网络",
+          "is_answer": true
+        },
+        {
+          "option": "统计物理"
+        },
+        {
+          "option": "量子力学"
+        }
+      ]
+    },
+    {
+      "question": "在强化学习中，告诉代理一个动作有多好的信号是什么？",
+      "options": [
+        {
+          "option": "标签"
+        },
+        {
+          "option": "输入"
+        },
+        {
+          "option": "特点"
+        },
+        {
+          "option": "奖励",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种学习方法不需要目标变量？",
+      "options": [
+        {
+          "option": "深度学习"
+        },
+        {
+          "option": "监督学习"
+        },
+        {
+          "option": "强化学习"
+        },
+        {
+          "option": "无监督学习",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "深度学习与传统机器学习有何区别？",
+      "options": [
+        {
+          "option": "数据大小"
+        },
+        {
+          "option": "硬件使用情况"
+        },
+        {
+          "option": "算法类型"
+        },
+        {
+          "option": "神经网络深度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "聚类是一种常用技术，用于：",
+      "options": [
+        {
+          "option": "无监督学习",
+          "is_answer": true
+        },
+        {
+          "option": "回归"
+        },
+        {
+          "option": "强化学习"
+        },
+        {
+          "option": "监督学习"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是强化学习的经典示例？",
+      "options": [
+        {
+          "option": "下棋",
+          "is_answer": true
+        },
+        {
+          "option": "对客户进行分组"
+        },
+        {
+          "option": "图像分类"
+        },
+        {
+          "option": "预测房价"
+        }
+      ]
+    },
+    {
+      "question": "机器学习中算法的主要功能是什么？",
+      "options": [
+        {
+          "option": "管理内存"
+        },
+        {
+          "option": "从数据中学习",
+          "is_answer": true
+        },
+        {
+          "option": "显示图形"
+        },
+        {
+          "option": "存储数据"
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了在数据集上训练模型的过程？",
+      "options": [
+        {
+          "option": "学习",
+          "is_answer": true
+        },
+        {
+          "option": "链接"
+        },
+        {
+          "option": "调试"
+        },
+        {
+          "option": "编译"
+        }
+      ]
+    },
+    {
+      "question": "在人工智能中，“Agent”指的是什么？",
+      "options": [
+        {
+          "option": "感知和行动的实体",
+          "is_answer": true
+        },
+        {
+          "option": "人类程序员"
+        },
+        {
+          "option": "存储设备"
+        },
+        {
+          "option": "一根网线"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是监督学习算法？",
+      "options": [
+        {
+          "option": "K 均值聚类"
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "先验算法"
+        },
+        {
+          "option": "线性回归",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Tom Mitchell 的定义中“绩效衡量标准 P”的作用是什么？",
+      "options": [
+        {
+          "option": "提高CPU速度"
+        },
+        {
+          "option": "定义算法"
+        },
+        {
+          "option": "存储数据"
+        },
+        {
+          "option": "评估任务成功",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一个是人工智能的核心组成部分？",
+      "options": [
+        {
+          "option": "模拟信号处理"
+        },
+        {
+          "option": "机器学习",
+          "is_answer": true
+        },
+        {
+          "option": "手动数据输入"
+        },
+        {
+          "option": "机械装配"
+        }
+      ]
+    },
+    {
+      "question": "Logistic 回归中 Sigmoid 激活函数的主要用途是什么？",
+      "options": [
+        {
+          "option": "将输入特征标准化为 -1 到 1 的范围"
+        },
+        {
+          "option": "为深度神经网络引入非线性"
+        },
+        {
+          "option": "计算损失函数的梯度"
+        },
+        {
+          "option": "将输入值映射到 0 到 1 之间的概率范围",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种损失函数是逻辑回归中二元分类的标准？",
+      "options": [
+        {
+          "option": "平均绝对误差"
+        },
+        {
+          "option": "铰链损失"
+        },
+        {
+          "option": "二元交叉熵",
+          "is_answer": true
+        },
+        {
+          "option": "均方误差"
+        }
+      ]
+    },
+    {
+      "question": "什么定义了逻辑回归模型中的决策边界？",
+      "options": [
+        {
+          "option": "权重为零的点"
+        },
+        {
+          "option": "所有输入特征的交集"
+        },
+        {
+          "option": "概率等于 0.5 的阈值",
+          "is_answer": true
+        },
+        {
+          "option": "sigmoid函数的最大值"
+        }
+      ]
+    },
+    {
+      "question": "在 One-vs-Rest (OvR) 多类分类中，针对 N 个类训练了多少个模型？",
+      "options": [
+        {
+          "option": "N款",
+          "is_answer": true
+        },
+        {
+          "option": "N-1型号"
+        },
+        {
+          "option": "N/2 个型号"
+        },
+        {
+          "option": "N+1型号"
+        }
+      ]
+    },
+    {
+      "question": "当输入 z 接近正无穷大时，Sigmoid 函数会发生什么情况？",
+      "options": [
+        {
+          "option": "它变得未定义"
+        },
+        {
+          "option": "接近1",
+          "is_answer": true
+        },
+        {
+          "option": "接近0.5"
+        },
+        {
+          "option": "接近0"
+        }
+      ]
+    },
+    {
+      "question": "尽管逻辑回归用于分类，但为什么仍被称为“回归”算法？",
+      "options": [
+        {
+          "option": "因为它预测连续数值"
+        },
+        {
+          "option": "因为它使用平方误差损失"
+        },
+        {
+          "option": "因为它使用线性函数对分类结果的概率进行建模",
+          "is_answer": true
+        },
+        {
+          "option": "因为它是基于线性回归原理"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是逻辑回归的关键假设？",
+      "options": [
+        {
+          "option": "输入特征必须服从正态分布"
+        },
+        {
+          "option": "目标变量必须是连续的"
+        },
+        {
+          "option": "结果的对数几率是输入特征的线性组合",
+          "is_answer": true
+        },
+        {
+          "option": "模型必须具有零偏差"
+        }
+      ]
+    },
+    {
+      "question": "在二元交叉熵中，如果预测概率为 0 但实际标签为 1，惩罚是多少？",
+      "options": [
+        {
+          "option": "负惩罚"
+        },
+        {
+          "option": "零罚金"
+        },
+        {
+          "option": "罚一分"
+        },
+        {
+          "option": "无限惩罚",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Sigmoid函数的输出范围是多少？",
+      "options": [
+        {
+          "option": "(0, 1)",
+          "is_answer": true
+        },
+        {
+          "option": "（-无穷大，无穷大）"
+        },
+        {
+          "option": "(-1, 1)"
+        },
+        {
+          "option": "（0，无穷大）"
+        }
+      ]
+    },
+    {
+      "question": "哪种优化算法通常用于最小化逻辑回归中的成本函数？",
+      "options": [
+        {
+          "option": "K-均值"
+        },
+        {
+          "option": "梯度下降",
+          "is_answer": true
+        },
+        {
+          "option": "随机森林"
+        },
+        {
+          "option": "反向传播"
+        }
+      ]
+    },
+    {
+      "question": "在One-vs-Rest分类中，最终的类别预测是如何确定的？",
+      "options": [
+        {
+          "option": "通过平均所有概率分数"
+        },
+        {
+          "option": "通过选择概率分数最低的类别"
+        },
+        {
+          "option": "通过选择第一个输出 1 的类"
+        },
+        {
+          "option": "通过选择概率得分最高的类别",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "sigmoid 函数 σ(z) = 1 / (1 + e^-z) 中的“z”代表什么？",
+      "options": [
+        {
+          "option": "最终概率输出"
+        },
+        {
+          "option": "班级数"
+        },
+        {
+          "option": "输入和权重的线性组合",
+          "is_answer": true
+        },
+        {
+          "option": "学习率"
+        }
+      ]
+    },
+    {
+      "question": "在逻辑回归中增加正则化参数（lambda）有什么影响？",
+      "options": [
+        {
+          "option": "它迫使模型完美地拟合训练数据"
+        },
+        {
+          "option": "它提高了学习率"
+        },
+        {
+          "option": "它通过惩罚大权重来减少过度拟合",
+          "is_answer": true
+        },
+        {
+          "option": "它增加了模型的复杂性"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是“一对多”方法的缺点？",
+      "options": [
+        {
+          "option": "它无法处理二元分类"
+        },
+        {
+          "option": "它可能导致各个分类器的数据集不平衡",
+          "is_answer": true
+        },
+        {
+          "option": "它比神经网络需要更多的内存"
+        },
+        {
+          "option": "它的计算成本比 Softmax 更高"
+        }
+      ]
+    },
+    {
+      "question": "在逻辑回归中，二维特征空间的决策边界是什么？",
+      "options": [
+        {
+          "option": "一条曲线"
+        },
+        {
+          "option": "一条线",
+          "is_answer": true
+        },
+        {
+          "option": "一点"
+        },
+        {
+          "option": "一架飞机"
+        }
+      ]
+    },
+    {
+      "question": "二元交叉熵损失函数的主要目标是什么？",
+      "options": [
+        {
+          "option": "增加模型的权重"
+        },
+        {
+          "option": "加快训练过程"
+        },
+        {
+          "option": "最大化模型的准确性"
+        },
+        {
+          "option": "最小化预测概率和实际标签之间的差异",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果 sigmoid 输出为 0.7，则预测类别是什么（假设阈值为 0.5）？",
+      "options": [
+        {
+          "option": "0级"
+        },
+        {
+          "option": "0.5级"
+        },
+        {
+          "option": "0.7级"
+        },
+        {
+          "option": "1级",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪个数学函数从线性回归导出逻辑回归模型？",
+      "options": [
+        {
+          "option": "Softmax函数"
+        },
+        {
+          "option": "ReLU函数"
+        },
+        {
+          "option": "tanh函数"
+        },
+        {
+          "option": "S形函数",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "术语“One-vs-Rest”在多类分类中意味着什么？",
+      "options": [
+        {
+          "option": "每个类一个分类器，将其与所有其他类区分开来",
+          "is_answer": true
+        },
+        {
+          "option": "一个分类器可以同时预测所有类别"
+        },
+        {
+          "option": "一个分类器适用于所有类别的组合"
+        },
+        {
+          "option": "一种分类器忽略除一类之外的所有类别"
+        }
+      ]
+    },
+    {
+      "question": "Sigmoid 函数 σ(z) 的导数是多少？",
+      "options": [
+        {
+          "option": "1 - σ(z)"
+        },
+        {
+          "option": "σ(z) * (1 - σ(z))",
+          "is_answer": true
+        },
+        {
+          "option": "σ(z) / (1 + σ(z))"
+        },
+        {
+          "option": "σ(z) * σ(z)"
+        }
+      ]
+    },
+    {
+      "question": "与均方误差 (MSE) 相比，使用平均绝对误差 (MAE) 的主要优点是什么？",
+      "options": [
+        {
+          "option": "对于大型数据集，MAE 更容易计算"
+        },
+        {
+          "option": "MAE 对异常值更稳健",
+          "is_answer": true
+        },
+        {
+          "option": "MAE 提供百分比误差"
+        },
+        {
+          "option": "MAE 总是小于 MSE"
+        }
+      ]
+    },
+    {
+      "question": "哪个指标是通过取预测值和实际值之间的平方差平均值的平方根来计算的？",
+      "options": [
+        {
+          "option": "均方根误差 (RMSE)",
+          "is_answer": true
+        },
+        {
+          "option": "R 平方分数"
+        },
+        {
+          "option": "平均绝对误差 (MAE)"
+        },
+        {
+          "option": "均方误差 (MSE)"
+        }
+      ]
+    },
+    {
+      "question": "R 平方分数 1.0 表示什么？",
+      "options": [
+        {
+          "option": "完美预测",
+          "is_answer": true
+        },
+        {
+          "option": "模型过度拟合"
+        },
+        {
+          "option": "没有相关性"
+        },
+        {
+          "option": "负相关"
+        }
+      ]
+    },
+    {
+      "question": "为什么均方误差 (MSE) 对异常值敏感？",
+      "options": [
+        {
+          "option": "因为错误是绝对的"
+        },
+        {
+          "option": "因为误差是平方根"
+        },
+        {
+          "option": "因为误差是平方的",
+          "is_answer": true
+        },
+        {
+          "option": "因为误差是平均的"
+        }
+      ]
+    },
+    {
+      "question": "哪个指标与目标变量具有相同的单位？",
+      "options": [
+        {
+          "option": "MSE 和 RMSE"
+        },
+        {
+          "option": "R 平方和 MAE"
+        },
+        {
+          "option": "MAE 和 RMSE",
+          "is_answer": true
+        },
+        {
+          "option": "MSE 和 R 平方"
+        }
+      ]
+    },
+    {
+      "question": "如果所有错误加倍，MSE 会发生什么？",
+      "options": [
+        {
+          "option": "MSE双打"
+        },
+        {
+          "option": "MSE 增加 2 倍"
+        },
+        {
+          "option": "MSE 增加 4 倍",
+          "is_answer": true
+        },
+        {
+          "option": "MSE 保持不变"
+        }
+      ]
+    },
+    {
+      "question": "R 平方也称为：",
+      "options": [
+        {
+          "option": "平均绝对偏差"
+        },
+        {
+          "option": "决定系数",
+          "is_answer": true
+        },
+        {
+          "option": "标准误"
+        },
+        {
+          "option": "方差比"
+        }
+      ]
+    },
+    {
+      "question": "当您想要更严厉地惩罚大错误时，哪个指标最合适？",
+      "options": [
+        {
+          "option": "MAE"
+        },
+        {
+          "option": "中值绝对误差"
+        },
+        {
+          "option": "R平方"
+        },
+        {
+          "option": "均方误差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果 R 平方为负，这意味着什么？",
+      "options": [
+        {
+          "option": "数据不是线性的"
+        },
+        {
+          "option": "模型过度拟合"
+        },
+        {
+          "option": "该模型比代表平均值的水平线更糟糕",
+          "is_answer": true
+        },
+        {
+          "option": "模型很完美"
+        }
+      ]
+    },
+    {
+      "question": "R平方的范围是多少？",
+      "options": [
+        {
+          "option": "-1到1"
+        },
+        {
+          "option": "负无穷大到 1",
+          "is_answer": true
+        },
+        {
+          "option": "0 到无穷大"
+        },
+        {
+          "option": "0 到 1"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是平均误差大小的衡量标准？",
+      "options": [
+        {
+          "option": "方差"
+        },
+        {
+          "option": "MAE",
+          "is_answer": true
+        },
+        {
+          "option": "R平方"
+        },
+        {
+          "option": "均方误差"
+        }
+      ]
+    },
+    {
+      "question": "MSE 和 RMSE 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "RMSE 不受异常值的影响"
+        },
+        {
+          "option": "MSE 比 RMSE 更容易解释"
+        },
+        {
+          "option": "RMSE 始终大于 MSE"
+        },
+        {
+          "option": "RMSE 是 MSE 的平方根",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在回归中，“残差”代表什么？",
+      "options": [
+        {
+          "option": "输入数据的方差"
+        },
+        {
+          "option": "线的斜率"
+        },
+        {
+          "option": "实际值与预测值之间的差异",
+          "is_answer": true
+        },
+        {
+          "option": "模型的截距"
+        }
+      ]
+    },
+    {
+      "question": "哪个指标与规模无关？",
+      "options": [
+        {
+          "option": "R平方",
+          "is_answer": true
+        },
+        {
+          "option": "均方误差"
+        },
+        {
+          "option": "均方根误差"
+        },
+        {
+          "option": "MAE"
+        }
+      ]
+    },
+    {
+      "question": "如果一个模型的 MAE 为 5，另一个模型的 MAE 为 10，哪个模型更好？",
+      "options": [
+        {
+          "option": "具有 MAE 5 的模型",
+          "is_answer": true
+        },
+        {
+          "option": "无法确定"
+        },
+        {
+          "option": "两者都同样好"
+        },
+        {
+          "option": "MAE 10 的模型"
+        }
+      ]
+    },
+    {
+      "question": "MSE的数学定义是什么？",
+      "options": [
+        {
+          "option": "平均残差的平方根"
+        },
+        {
+          "option": "残差平方平均值",
+          "is_answer": true
+        },
+        {
+          "option": "绝对残差之和"
+        },
+        {
+          "option": "绝对残差平均值"
+        }
+      ]
+    },
+    {
+      "question": "哪个指标对异常值最敏感？",
+      "options": [
+        {
+          "option": "中值绝对误差"
+        },
+        {
+          "option": "R平方"
+        },
+        {
+          "option": "MAE"
+        },
+        {
+          "option": "均方误差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "R平方的主要缺点是什么？",
+      "options": [
+        {
+          "option": "总是负数"
+        },
+        {
+          "option": "这不是一个标准指标"
+        },
+        {
+          "option": "很难计算"
+        },
+        {
+          "option": "它可以随着不相关特征的添加而增加",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果模型预测所有输入的目标变量的平均值，那么 R 平方分数是多少？",
+      "options": [
+        {
+          "option": "0.5"
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "0",
+          "is_answer": true
+        },
+        {
+          "option": "-1"
+        }
+      ]
+    },
+    {
+      "question": "哪个指标是通过取预测值和实际值之间的绝对差的平均值来计算的？",
+      "options": [
+        {
+          "option": "均方根误差 (RMSE)"
+        },
+        {
+          "option": "均方误差 (MSE)"
+        },
+        {
+          "option": "R平方"
+        },
+        {
+          "option": "平均绝对误差 (MAE)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "机器学习正则化的主要目标是什么？",
+      "options": [
+        {
+          "option": "彻底消除偏见"
+        },
+        {
+          "option": "增加训练误差"
+        },
+        {
+          "option": "通过惩罚模型复杂性来防止过度拟合",
+          "is_answer": true
+        },
+        {
+          "option": "将特征数量减少到零"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的正则化添加系数的绝对值作为惩罚项？",
+      "options": [
+        {
+          "option": "L2（山脊）"
+        },
+        {
+          "option": "L1（套索）",
+          "is_answer": true
+        },
+        {
+          "option": "辍学"
+        },
+        {
+          "option": "弹性网"
+        }
+      ]
+    },
+    {
+      "question": "模型中的高方差通常与哪种现象相关？",
+      "options": [
+        {
+          "option": "欠拟合"
+        },
+        {
+          "option": "过拟合",
+          "is_answer": true
+        },
+        {
+          "option": "复杂度低"
+        },
+        {
+          "option": "高偏差"
+        }
+      ]
+    },
+    {
+      "question": "L2（岭）正则化的主要特点是什么？",
+      "options": [
+        {
+          "option": "它增加了模型方差"
+        },
+        {
+          "option": "它将系数缩小到零，但很少精确到零",
+          "is_answer": true
+        },
+        {
+          "option": "它忽略了偏差与方差的权衡"
+        },
+        {
+          "option": "它强制系数恰好为零"
+        }
+      ]
+    },
+    {
+      "question": "弹性网络正则化是哪两种技术的组合？",
+      "options": [
+        {
+          "option": "L1 和辍学"
+        },
+        {
+          "option": "偏差和方差"
+        },
+        {
+          "option": "L2 和提前停止"
+        },
+        {
+          "option": "L1 和 L2 正则化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当模型具有以下特征时，就会发生欠拟合：",
+      "options": [
+        {
+          "option": "低偏差和低方差"
+        },
+        {
+          "option": "高偏差和低方差",
+          "is_answer": true
+        },
+        {
+          "option": "低偏差和高方差"
+        },
+        {
+          "option": "高偏差和高方差"
+        }
+      ]
+    },
+    {
+      "question": "随着模型复杂性的增加，偏差会发生什么变化？",
+      "options": [
+        {
+          "option": "偏差变为零"
+        },
+        {
+          "option": "偏差增加"
+        },
+        {
+          "option": "偏差减少",
+          "is_answer": true
+        },
+        {
+          "option": "偏差保持不变"
+        }
+      ]
+    },
+    {
+      "question": "哪种正则化技术对于特征选择有用？",
+      "options": [
+        {
+          "option": "弹性网"
+        },
+        {
+          "option": "L1（套索）",
+          "is_answer": true
+        },
+        {
+          "option": "L2（山脊）"
+        },
+        {
+          "option": "数据增强"
+        }
+      ]
+    },
+    {
+      "question": "偏差-方差权衡的主要目的是什么？",
+      "options": [
+        {
+          "option": "忽略测试错误"
+        },
+        {
+          "option": "彻底消除偏见"
+        },
+        {
+          "option": "最大化训练准确率"
+        },
+        {
+          "option": "通过平衡偏差和方差来最小化总误差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在L2正则化中，惩罚项与什么成正比？",
+      "options": [
+        {
+          "option": "系数的绝对值"
+        },
+        {
+          "option": "学习率的倒数"
+        },
+        {
+          "option": "系数大小的平方",
+          "is_answer": true
+        },
+        {
+          "option": "特征数量"
+        }
+      ]
+    },
+    {
+      "question": "增加正则化参数（lambda）有什么影响？",
+      "options": [
+        {
+          "option": "减少偏差和方差"
+        },
+        {
+          "option": "减少偏差，增加方差"
+        },
+        {
+          "option": "增加偏差，减少方差",
+          "is_answer": true
+        },
+        {
+          "option": "增加偏差和方差"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是高方差的症状？",
+      "options": [
+        {
+          "option": "该模型在训练数据上表现良好，但在测试数据上表现不佳",
+          "is_answer": true
+        },
+        {
+          "option": "该模型存在高偏差"
+        },
+        {
+          "option": "模型太简单"
+        },
+        {
+          "option": "该模型在训练和测试数据上都表现不佳"
+        }
+      ]
+    },
+    {
+      "question": "为什么 Elastic Net 通常优于 Lasso？",
+      "options": [
+        {
+          "option": "计算速度更快"
+        },
+        {
+          "option": "它更好地处理相关特征",
+          "is_answer": true
+        },
+        {
+          "option": "它永远不会将系数设置为零"
+        },
+        {
+          "option": "它忽略了 L2 正则化"
+        }
+      ]
+    },
+    {
+      "question": "机器学习背景下的偏见是什么？",
+      "options": [
+        {
+          "option": "模型对训练集中小波动的敏感性"
+        },
+        {
+          "option": "模型中参数的数量"
+        },
+        {
+          "option": "所应用的正则化量"
+        },
+        {
+          "option": "用简化模型逼近现实问题所引入的误差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种正则化方法也称为权重衰减？",
+      "options": [
+        {
+          "option": "弹性网"
+        },
+        {
+          "option": "辍学"
+        },
+        {
+          "option": "L1（套索）"
+        },
+        {
+          "option": "L2（山脊）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "造成高偏差的主要原因是什么？",
+      "options": [
+        {
+          "option": "模型太复杂"
+        },
+        {
+          "option": "训练数据太小"
+        },
+        {
+          "option": "该模型太简单，无法捕捉底层模式",
+          "is_answer": true
+        },
+        {
+          "option": "正则化参数太低"
+        }
+      ]
+    },
+    {
+      "question": "当使用 L1 正则化时，不太重要的特征的系数会发生什么？",
+      "options": [
+        {
+          "option": "它们被算法忽略"
+        },
+        {
+          "option": "它们被驱动到恰好为零",
+          "is_answer": true
+        },
+        {
+          "option": "它们减少但仍不为零"
+        },
+        {
+          "option": "他们增加了"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是减少方差的技术？",
+      "options": [
+        {
+          "option": "增加模型复杂性"
+        },
+        {
+          "option": "减少训练数据"
+        },
+        {
+          "option": "加强正规化",
+          "is_answer": true
+        },
+        {
+          "option": "使用更多功能"
+        }
+      ]
+    },
+    {
+      "question": "L1 正则化对模型稀疏性有何影响？",
+      "options": [
+        {
+          "option": "它使模型变得密集"
+        },
+        {
+          "option": "它对稀疏性没有影响"
+        },
+        {
+          "option": "它减少了稀疏性"
+        },
+        {
+          "option": "它增加了稀疏性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在偏差-方差权衡的背景下，“总误差”由什么组成？",
+      "options": [
+        {
+          "option": "偏差 + 方差^2 + 误差"
+        },
+        {
+          "option": "偏差^2 + 方差^2 + 噪声"
+        },
+        {
+          "option": "偏差^2 + 方差 + 不可约误差",
+          "is_answer": true
+        },
+        {
+          "option": "偏差+方差+训练误差"
+        }
+      ]
+    },
+    {
+      "question": "哪种方法最适合在具有显着异常值的数值数据集中填补缺失值？",
+      "options": [
+        {
+          "option": "众数插补"
+        },
+        {
+          "option": "中位数插补",
+          "is_answer": true
+        },
+        {
+          "option": "零估算"
+        },
+        {
+          "option": "平均插补"
+        }
+      ]
+    },
+    {
+      "question": "应用最小-最大缩放后值的范围是多少？",
+      "options": [
+        {
+          "option": "0 到 1",
+          "is_answer": true
+        },
+        {
+          "option": "平均值与标准差"
+        },
+        {
+          "option": "0 到无穷大"
+        },
+        {
+          "option": "-1到1"
+        }
+      ]
+    },
+    {
+      "question": "Z 分数标准化中使用哪种统计方法？",
+      "options": [
+        {
+          "option": "中位数和四分位数范围"
+        },
+        {
+          "option": "平均值和标准差",
+          "is_answer": true
+        },
+        {
+          "option": "最小值和最大值"
+        },
+        {
+          "option": "众数和方差"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术对异常值最敏感？",
+      "options": [
+        {
+          "option": "中位数插补"
+        },
+        {
+          "option": "常数值插补"
+        },
+        {
+          "option": "平均插补",
+          "is_answer": true
+        },
+        {
+          "option": "K 最近邻插补"
+        }
+      ]
+    },
+    {
+      "question": "数据标准化的主要目的是什么？",
+      "options": [
+        {
+          "option": "增加特征数量"
+        },
+        {
+          "option": "删除缺失值"
+        },
+        {
+          "option": "使功能达到共同的规模",
+          "is_answer": true
+        },
+        {
+          "option": "减少行数"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是异常值检测的常用方法？",
+      "options": [
+        {
+          "option": "平均插补"
+        },
+        {
+          "option": "独热编码"
+        },
+        {
+          "option": "Z分数法",
+          "is_answer": true
+        },
+        {
+          "option": "最小-最大缩放"
+        }
+      ]
+    },
+    {
+      "question": "Z 分数标准化后数据集的均值会发生什么变化？",
+      "options": [
+        {
+          "option": "它变成标准差"
+        },
+        {
+          "option": "就变成0了",
+          "is_answer": true
+        },
+        {
+          "option": "就变成1了"
+        },
+        {
+          "option": "它保持不变"
+        }
+      ]
+    },
+    {
+      "question": "哪种插补方法使用最频繁的值来填充缺失数据？",
+      "options": [
+        {
+          "option": "线性回归插补"
+        },
+        {
+          "option": "中位数插补"
+        },
+        {
+          "option": "众数插补",
+          "is_answer": true
+        },
+        {
+          "option": "平均插补"
+        }
+      ]
+    },
+    {
+      "question": "在异常值的情况下，四分位距 (IQR) 方法可以识别什么？",
+      "options": [
+        {
+          "option": "超出 1.5 * IQR 的值",
+          "is_answer": true
+        },
+        {
+          "option": "超出 0 到 1 范围的值"
+        },
+        {
+          "option": "超出平均值的值"
+        },
+        {
+          "option": "缺少数据的值"
+        }
+      ]
+    },
+    {
+      "question": "为什么对于 SVM 等算法，标准化比归一化更受青睐？",
+      "options": [
+        {
+          "option": "它删除了缺失值"
+        },
+        {
+          "option": "计算速度更快"
+        },
+        {
+          "option": "它总是缩放到 0-1"
+        },
+        {
+          "option": "它可以更好地处理异常值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Z 分数标准化后数据集的标准差是多少？",
+      "options": [
+        {
+          "option": "1",
+          "is_answer": true
+        },
+        {
+          "option": "0"
+        },
+        {
+          "option": "0.5"
+        },
+        {
+          "option": "取决于原始数据"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是最小-最大缩放的缺点？",
+      "options": [
+        {
+          "option": "它需要更多内存"
+        },
+        {
+          "option": "它改变了分布形状"
+        },
+        {
+          "option": "它无法处理负数"
+        },
+        {
+          "option": "对异常值很敏感",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "用其他特征的预测值替换缺失值的过程是什么？",
+      "options": [
+        {
+          "option": "基于模型的插补",
+          "is_answer": true
+        },
+        {
+          "option": "标准化"
+        },
+        {
+          "option": "删除"
+        },
+        {
+          "option": "平均插补"
+        }
+      ]
+    },
+    {
+      "question": "哪种算法受未缩放数据的影响最大？",
+      "options": [
+        {
+          "option": "随机森林"
+        },
+        {
+          "option": "决策树"
+        },
+        {
+          "option": "朴素贝叶斯"
+        },
+        {
+          "option": "K-最近邻",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "删除有缺失值的行有什么影响？",
+      "options": [
+        {
+          "option": "信息丢失",
+          "is_answer": true
+        },
+        {
+          "option": "提高准确性"
+        },
+        {
+          "option": "更好的扩展性"
+        },
+        {
+          "option": "更快的训练"
+        }
+      ]
+    },
+    {
+      "question": "当数据不服从高斯分布时，哪种缩放方法最好？",
+      "options": [
+        {
+          "option": "Z 分数标准化"
+        },
+        {
+          "option": "最小-最大缩放",
+          "is_answer": true
+        },
+        {
+          "option": "日志转换"
+        },
+        {
+          "option": "以上都不是"
+        }
+      ]
+    },
+    {
+      "question": "异常值检测的主要目标是什么？",
+      "options": [
+        {
+          "option": "标准化数据集"
+        },
+        {
+          "option": "识别异常数据点",
+          "is_answer": true
+        },
+        {
+          "option": "填补缺失值"
+        },
+        {
+          "option": "降低维度"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是异常值检测的可靠统计数据？",
+      "options": [
+        {
+          "option": "方差"
+        },
+        {
+          "option": "平均值"
+        },
+        {
+          "option": "中位数",
+          "is_answer": true
+        },
+        {
+          "option": "标准差"
+        }
+      ]
+    },
+    {
+      "question": "Z 分数的公式是什么？",
+      "options": [
+        {
+          "option": "(x + 平均值) / 标准差"
+        },
+        {
+          "option": "(x * 平均值) / 标准差"
+        },
+        {
+          "option": "(x - 标准差) / 平均值"
+        },
+        {
+          "option": "(x - 平均值) / 标准差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种插补方法适合分类数据？",
+      "options": [
+        {
+          "option": "Z 分数插补"
+        },
+        {
+          "option": "众数插补",
+          "is_answer": true
+        },
+        {
+          "option": "平均插补"
+        },
+        {
+          "option": "中位数插补"
+        }
+      ]
+    },
+    {
+      "question": "机器学习中坚持方法的主要目的是什么？",
+      "options": [
+        {
+          "option": "评估模型在未见过的数据上的性能",
+          "is_answer": true
+        },
+        {
+          "option": "提高算法的训练速度"
+        },
+        {
+          "option": "消除超参数调整的需要"
+        },
+        {
+          "option": "减少训练数据集的偏差"
+        }
+      ]
+    },
+    {
+      "question": "在 K 重交叉验证中，数据集会发生什么？",
+      "options": [
+        {
+          "option": "它被简化为单个验证集"
+        },
+        {
+          "option": "按目标变量值排序"
+        },
+        {
+          "option": "重复了K次"
+        },
+        {
+          "option": "分为K个大小相等的折叠",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么在分类任务中分层 K-Fold 优于标准 K-Fold？",
+      "options": [
+        {
+          "option": "它保留每个类别的样本百分比",
+          "is_answer": true
+        },
+        {
+          "option": "它降低了计算复杂度"
+        },
+        {
+          "option": "它允许模型更快地收敛"
+        },
+        {
+          "option": "它可以防止训练集上的过度拟合"
+        }
+      ]
+    },
+    {
+      "question": "留一交叉验证 (LOOCV) 的主要缺点是什么？",
+      "options": [
+        {
+          "option": "对于大型数据集来说计算成本很高",
+          "is_answer": true
+        },
+        {
+          "option": "需要大量的验证集"
+        },
+        {
+          "option": "它会导致模型出现高偏差"
+        },
+        {
+          "option": "它不使用所有数据进行训练"
+        }
+      ]
+    },
+    {
+      "question": "机器学习中经常使用的典型训练测试分流比是多少？",
+      "options": [
+        {
+          "option": "10% 训练和 90% 测试"
+        },
+        {
+          "option": "99% 训练和 1% 测试"
+        },
+        {
+          "option": "80% 训练和 20% 测试",
+          "is_answer": true
+        },
+        {
+          "option": "50% 训练和 50% 测试"
+        }
+      ]
+    },
+    {
+      "question": "哪种重采样技术最适合小型数据集？",
+      "options": [
+        {
+          "option": "保留法"
+        },
+        {
+          "option": "留一交叉验证",
+          "is_answer": true
+        },
+        {
+          "option": "大 K 折（例如 K=2）"
+        },
+        {
+          "option": "随机二次采样"
+        }
+      ]
+    },
+    {
+      "question": "K 折交叉验证中的“K”代表什么？",
+      "options": [
+        {
+          "option": "目标变量中的类数"
+        },
+        {
+          "option": "数据分为子集的数量",
+          "is_answer": true
+        },
+        {
+          "option": "数据集中的特征数量"
+        },
+        {
+          "option": "训练的迭代次数"
+        }
+      ]
+    },
+    {
+      "question": "K 折交叉验证之前对数据进行洗牌的主要目的是什么？",
+      "options": [
+        {
+          "option": "加快训练过程"
+        },
+        {
+          "option": "确保折叠代表整体分布",
+          "is_answer": true
+        },
+        {
+          "option": "增加数据集的大小"
+        },
+        {
+          "option": "减少特征数量"
+        }
+      ]
+    },
+    {
+      "question": "如果模型在训练数据上表现良好，但在测试数据上表现不佳，则可能会遇到以下问题：",
+      "options": [
+        {
+          "option": "过拟合",
+          "is_answer": true
+        },
+        {
+          "option": "欠拟合"
+        },
+        {
+          "option": "高偏差"
+        },
+        {
+          "option": "数据泄露"
+        }
+      ]
+    },
+    {
+      "question": "与单个训练测试分割相比，使用交叉验证的主要好处是什么？",
+      "options": [
+        {
+          "option": "它提供了对模型性能更稳健的估计",
+          "is_answer": true
+        },
+        {
+          "option": "它需要更少的内存"
+        },
+        {
+          "option": "计算总是更快"
+        },
+        {
+          "option": "它保证模型不会过拟合"
+        }
+      ]
+    },
+    {
+      "question": "在验证的背景下，什么是“数据泄漏”？",
+      "options": [
+        {
+          "option": "测试集中的信息影响训练过程",
+          "is_answer": true
+        },
+        {
+          "option": "模型未能收敛"
+        },
+        {
+          "option": "在模型中使用太多特征"
+        },
+        {
+          "option": "从训练集中删除行"
+        }
+      ]
+    },
+    {
+      "question": "哪种验证方法的计算成本最高？",
+      "options": [
+        {
+          "option": "10 倍交叉验证"
+        },
+        {
+          "option": "留一交叉验证",
+          "is_answer": true
+        },
+        {
+          "option": "5折交叉验证"
+        },
+        {
+          "option": "保留法"
+        }
+      ]
+    },
+    {
+      "question": "训练测试分割中“random_state”参数的用途是什么？",
+      "options": [
+        {
+          "option": "确保分割的重现性",
+          "is_answer": true
+        },
+        {
+          "option": "随机化数据顺序"
+        },
+        {
+          "option": "为了平衡班级"
+        },
+        {
+          "option": "增加测试集大小"
+        }
+      ]
+    },
+    {
+      "question": "使用 K-Fold 时，最终的性能指标通常是多少？",
+      "options": [
+        {
+          "option": "所有折叠分数的总和"
+        },
+        {
+          "option": "第一叠的分数"
+        },
+        {
+          "option": "最后折叠的分数"
+        },
+        {
+          "option": "所有 K 次折叠的平均得分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是保留方法的缺点？",
+      "options": [
+        {
+          "option": "不适合回归任务"
+        },
+        {
+          "option": "需要训练多个模型"
+        },
+        {
+          "option": "评估在很大程度上取决于测试集中最终出现的数据点",
+          "is_answer": true
+        },
+        {
+          "option": "对于大型数据集来说太慢了"
+        }
+      ]
+    },
+    {
+      "question": "如果 K 设置为等于 K 重交叉验证中的样本数，会发生什么情况？",
+      "options": [
+        {
+          "option": "它变成了一个简单的训练-测试分割"
+        },
+        {
+          "option": "模型不会训练"
+        },
+        {
+          "option": "准确率始终为 100%"
+        },
+        {
+          "option": "它变成了留一法交叉验证",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在分层抽样中，折叠是如何创建的？",
+      "options": [
+        {
+          "option": "通过随机分配样本到折叠"
+        },
+        {
+          "option": "通过维持每个折叠中的类分布",
+          "is_answer": true
+        },
+        {
+          "option": "通过对数据进行排序并按顺序拆分"
+        },
+        {
+          "option": "通过仅选择多数类样本"
+        }
+      ]
+    },
+    {
+      "question": "在交叉验证过程中，通常使用哪种指标来评估分类模型？",
+      "options": [
+        {
+          "option": "R平方"
+        },
+        {
+          "option": "准确度",
+          "is_answer": true
+        },
+        {
+          "option": "均方误差"
+        },
+        {
+          "option": "平均绝对误差"
+        }
+      ]
+    },
+    {
+      "question": "使用验证集的主要优点是什么？",
+      "options": [
+        {
+          "option": "调整超参数而不过度拟合测试集",
+          "is_answer": true
+        },
+        {
+          "option": "取代交叉验证的需要"
+        },
+        {
+          "option": "增加训练数据大小"
+        },
+        {
+          "option": "加快模型训练速度"
+        }
+      ]
+    },
+    {
+      "question": "交叉验证可以用于时间序列数据吗？",
+      "options": [
+        {
+          "option": "不，因为时间序列数据没有标签"
+        },
+        {
+          "option": "是的，但前提是数据被打乱"
+        },
+        {
+          "option": "不，由于时间依赖性，标准 K-Fold 不适合",
+          "is_answer": true
+        },
+        {
+          "option": "是的，这是标准方法"
+        }
+      ]
+    },
+    {
+      "question": "哪种编码技术为特征中的每个唯一类别创建一个新的二进制列？",
+      "options": [
+        {
+          "option": "序数编码"
+        },
+        {
+          "option": "二进制编码"
+        },
+        {
+          "option": "标签编码"
+        },
+        {
+          "option": "一次性编码",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "对标称数据使用标签编码的主要风险是什么？",
+      "options": [
+        {
+          "option": "模型假设人为的顺序",
+          "is_answer": true
+        },
+        {
+          "option": "内存溢出"
+        },
+        {
+          "option": "数据丢失"
+        },
+        {
+          "option": "增加维度"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种统计工具来识别数值特征之间的线性关系？",
+      "options": [
+        {
+          "option": "混淆矩阵"
+        },
+        {
+          "option": "特征重要性图"
+        },
+        {
+          "option": "协方差矩阵"
+        },
+        {
+          "option": "相关矩阵",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "降维的主要目的是什么？",
+      "options": [
+        {
+          "option": "添加更多功能"
+        },
+        {
+          "option": "删除目标变量"
+        },
+        {
+          "option": "增加数据噪音"
+        },
+        {
+          "option": "降低计算复杂度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种技术通常用于通过将数据投影到正交轴来降维？",
+      "options": [
+        {
+          "option": "主成分分析（PCA）",
+          "is_answer": true
+        },
+        {
+          "option": "一次性编码"
+        },
+        {
+          "option": "标签编码"
+        },
+        {
+          "option": "标准化"
+        }
+      ]
+    },
+    {
+      "question": "当 One-Hot 编码应用于高基数分类特征时，特征空间会发生什么？",
+      "options": [
+        {
+          "option": "维数显着增加",
+          "is_answer": true
+        },
+        {
+          "option": "维度减少"
+        },
+        {
+          "option": "数据标准化"
+        },
+        {
+          "option": "模型精度始终在提高"
+        }
+      ]
+    },
+    {
+      "question": "哪种编码方法最适合顺序很重要的有序数据？",
+      "options": [
+        {
+          "option": "二进制编码"
+        },
+        {
+          "option": "一次性编码"
+        },
+        {
+          "option": "序数编码",
+          "is_answer": true
+        },
+        {
+          "option": "哈希编码"
+        }
+      ]
+    },
+    {
+      "question": "什么是“维度诅咒”？",
+      "options": [
+        {
+          "option": "无法使用GPU"
+        },
+        {
+          "option": "由于功能太多而导致性能下降",
+          "is_answer": true
+        },
+        {
+          "option": "编码期间数据丢失"
+        },
+        {
+          "option": "小数据集上的过度拟合"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是特征提取技术？",
+      "options": [
+        {
+          "option": "主成分分析",
+          "is_answer": true
+        },
+        {
+          "option": "一次性编码"
+        },
+        {
+          "option": "最小-最大缩放"
+        },
+        {
+          "option": "标签编码"
+        }
+      ]
+    },
+    {
+      "question": "在相关矩阵中，值为 1 表示什么？",
+      "options": [
+        {
+          "option": "完美正相关",
+          "is_answer": true
+        },
+        {
+          "option": "完全负相关"
+        },
+        {
+          "option": "反比关系"
+        },
+        {
+          "option": "没有相关性"
+        }
+      ]
+    },
+    {
+      "question": "哪种编码技术最适合处理具有大量类别的分类变量？",
+      "options": [
+        {
+          "option": "序数编码"
+        },
+        {
+          "option": "一次性编码"
+        },
+        {
+          "option": "标签编码"
+        },
+        {
+          "option": "目标编码",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "特征工程的主要目标是什么？",
+      "options": [
+        {
+          "option": "提高模型性能",
+          "is_answer": true
+        },
+        {
+          "option": "添加随机噪声"
+        },
+        {
+          "option": "降低模型的可解释性"
+        },
+        {
+          "option": "增加训练时间"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是数据集中多重共线性的结果？",
+      "options": [
+        {
+          "option": "提高模型精度"
+        },
+        {
+          "option": "不稳定的系数估计",
+          "is_answer": true
+        },
+        {
+          "option": "自动特征选择"
+        },
+        {
+          "option": "减少训练时间"
+        }
+      ]
+    },
+    {
+      "question": "特征分析中热图的用途是什么？",
+      "options": [
+        {
+          "option": "缩放数值数据"
+        },
+        {
+          "option": "减少尺寸"
+        },
+        {
+          "option": "可视化相关矩阵",
+          "is_answer": true
+        },
+        {
+          "option": "编码分类数据"
+        }
+      ]
+    },
+    {
+      "question": "哪种编码方法为每个类别分配一个唯一的整数？",
+      "options": [
+        {
+          "option": "一次性编码"
+        },
+        {
+          "option": "标签编码",
+          "is_answer": true
+        },
+        {
+          "option": "二进制编码"
+        },
+        {
+          "option": "哈希编码"
+        }
+      ]
+    },
+    {
+      "question": "处理数值特征中缺失值的常用方法是什么？",
+      "options": [
+        {
+          "option": "一次性编码"
+        },
+        {
+          "option": "标签编码"
+        },
+        {
+          "option": "均值或中位数插补",
+          "is_answer": true
+        },
+        {
+          "option": "删除所有行"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术通过选择相关特征的子集来降低维度？",
+      "options": [
+        {
+          "option": "特征选择",
+          "is_answer": true
+        },
+        {
+          "option": "一次性编码"
+        },
+        {
+          "option": "特征提取"
+        },
+        {
+          "option": "标准化"
+        }
+      ]
+    },
+    {
+      "question": "特征提取相对于特征选择的主要优点是什么？",
+      "options": [
+        {
+          "option": "需要较少的计算"
+        },
+        {
+          "option": "更容易解释"
+        },
+        {
+          "option": "创建新的信息特征",
+          "is_answer": true
+        },
+        {
+          "option": "保留原有特色"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 One-Hot 编码的潜在问题？",
+      "options": [
+        {
+          "option": "订单丢失"
+        },
+        {
+          "option": "虚拟变量陷阱",
+          "is_answer": true
+        },
+        {
+          "option": "数据丢失"
+        },
+        {
+          "option": "归一化误差"
+        }
+      ]
+    },
+    {
+      "question": "相关系数为0表示什么？",
+      "options": [
+        {
+          "option": "强烈的负相关关系"
+        },
+        {
+          "option": "没有线性关系",
+          "is_answer": true
+        },
+        {
+          "option": "强烈的正向关系"
+        },
+        {
+          "option": "完美关系"
+        }
+      ]
+    },
+    {
+      "question": "决策树中最顶层的节点叫什么？",
+      "options": [
+        {
+          "option": "根节点",
+          "is_answer": true
+        },
+        {
+          "option": "分支节点"
+        },
+        {
+          "option": "叶节点"
+        },
+        {
+          "option": "内部节点"
+        }
+      ]
+    },
+    {
+      "question": "决策树中的哪个节点代表最终输出或分类？",
+      "options": [
+        {
+          "option": "根节点"
+        },
+        {
+          "option": "叶节点",
+          "is_answer": true
+        },
+        {
+          "option": "决策节点"
+        },
+        {
+          "option": "父节点"
+        }
+      ]
+    },
+    {
+      "question": "决策树剪枝的主要目的是什么？",
+      "options": [
+        {
+          "option": "增加树的深度"
+        },
+        {
+          "option": "增加训练时间"
+        },
+        {
+          "option": "防止过度拟合",
+          "is_answer": true
+        },
+        {
+          "option": "降低准确度"
+        }
+      ]
+    },
+    {
+      "question": "CART 算法使用哪个指标来确定最佳分割？",
+      "options": [
+        {
+          "option": "熵"
+        },
+        {
+          "option": "基尼杂质",
+          "is_answer": true
+        },
+        {
+          "option": "信息增益"
+        },
+        {
+          "option": "方差减少"
+        }
+      ]
+    },
+    {
+      "question": "基尼杂质值为 0 表示什么？",
+      "options": [
+        {
+          "option": "纯节点",
+          "is_answer": true
+        },
+        {
+          "option": "随机分类"
+        },
+        {
+          "option": "最大杂质含量"
+        },
+        {
+          "option": "高不确定性"
+        }
+      ]
+    },
+    {
+      "question": "信息增益基于以下概念：",
+      "options": [
+        {
+          "option": "标准差"
+        },
+        {
+          "option": "熵",
+          "is_answer": true
+        },
+        {
+          "option": "均方误差"
+        },
+        {
+          "option": "基尼杂质"
+        }
+      ]
+    },
+    {
+      "question": "当数据集变得更加均匀时，熵会发生什么变化？",
+      "options": [
+        {
+          "option": "它保持不变"
+        },
+        {
+          "option": "就变成了无限"
+        },
+        {
+          "option": "它增加了"
+        },
+        {
+          "option": "它减少了",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是降低决策树复杂性的技术？",
+      "options": [
+        {
+          "option": "特征缩放"
+        },
+        {
+          "option": "提升"
+        },
+        {
+          "option": "套袋"
+        },
+        {
+          "option": "修剪",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在决策树中，什么是内部节点？",
+      "options": [
+        {
+          "option": "仅起始节点"
+        },
+        {
+          "option": "分裂成更多分支的节点",
+          "is_answer": true
+        },
+        {
+          "option": "没有子节点的节点"
+        },
+        {
+          "option": "最终输出节点"
+        }
+      ]
+    },
+    {
+      "question": "二元分类问题的基尼杂质的最大值是多少？",
+      "options": [
+        {
+          "option": "0.75"
+        },
+        {
+          "option": "0.25"
+        },
+        {
+          "option": "1.0"
+        },
+        {
+          "option": "0.5",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种算法使用信息增益作为分裂标准？",
+      "options": [
+        {
+          "option": "K-均值"
+        },
+        {
+          "option": "车"
+        },
+        {
+          "option": "ID3",
+          "is_answer": true
+        },
+        {
+          "option": "随机森林"
+        }
+      ]
+    },
+    {
+      "question": "非常深的决策树有什么作用？",
+      "options": [
+        {
+          "option": "过度拟合的风险很高",
+          "is_answer": true
+        },
+        {
+          "option": "更快的训练"
+        },
+        {
+          "option": "欠拟合的风险很高"
+        },
+        {
+          "option": "更好的概括"
+        }
+      ]
+    },
+    {
+      "question": "熵是以下指标的度量：",
+      "options": [
+        {
+          "option": "杂质或紊乱",
+          "is_answer": true
+        },
+        {
+          "option": "内存使用情况"
+        },
+        {
+          "option": "准确度"
+        },
+        {
+          "option": "速度"
+        }
+      ]
+    },
+    {
+      "question": "删除决策节点的子节点的过程叫什么？",
+      "options": [
+        {
+          "option": "培训"
+        },
+        {
+          "option": "测试"
+        },
+        {
+          "option": "分裂"
+        },
+        {
+          "option": "修剪",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是树木生长的停止标准？",
+      "options": [
+        {
+          "option": "最大熵"
+        },
+        {
+          "option": "最小数据点"
+        },
+        {
+          "option": "最小基尼杂质"
+        },
+        {
+          "option": "最大树深度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "决策树可用于：",
+      "options": [
+        {
+          "option": "仅分类"
+        },
+        {
+          "option": "仅聚类"
+        },
+        {
+          "option": "仅回归"
+        },
+        {
+          "option": "分类和回归",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分类树中的叶节点包含什么？",
+      "options": [
+        {
+          "option": "概率分布"
+        },
+        {
+          "option": "特征值"
+        },
+        {
+          "option": "分割阈值"
+        },
+        {
+          "option": "类别标签",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果一个节点是纯节点，它的熵是多少？",
+      "options": [
+        {
+          "option": "1"
+        },
+        {
+          "option": "无限"
+        },
+        {
+          "option": "0.5"
+        },
+        {
+          "option": "0",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个参数有助于控制树的大小？",
+      "options": [
+        {
+          "option": "最小杂质减少量"
+        },
+        {
+          "option": "以上所有"
+        },
+        {
+          "option": "最大深度",
+          "is_answer": true
+        },
+        {
+          "option": "最小样本分割"
+        }
+      ]
+    },
+    {
+      "question": "决策树的主要优点是什么？",
+      "options": [
+        {
+          "option": "计算成本高"
+        },
+        {
+          "option": "对异常值敏感"
+        },
+        {
+          "option": "需要数据标准化"
+        },
+        {
+          "option": "易于解释和可视化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "随机森林中装袋的主要目的是什么？",
+      "options": [
+        {
+          "option": "通过对多个模型进行平均来减少方差",
+          "is_answer": true
+        },
+        {
+          "option": "增加模型的偏差"
+        },
+        {
+          "option": "消除对训练数据的需要"
+        },
+        {
+          "option": "强制模型过度拟合"
+        }
+      ]
+    },
+    {
+      "question": "OOB 错误在随机森林中代表什么？",
+      "options": [
+        {
+          "option": "越界错误"
+        },
+        {
+          "option": "最佳引导错误"
+        },
+        {
+          "option": "袋外错误",
+          "is_answer": true
+        },
+        {
+          "option": "超出基数错误"
+        }
+      ]
+    },
+    {
+      "question": "“n_estimators”超参数如何影响随机森林？",
+      "options": [
+        {
+          "option": "它定义了要考虑的特征数量"
+        },
+        {
+          "option": "它定义了森林中树木的数量",
+          "is_answer": true
+        },
+        {
+          "option": "它定义了模型的学习率"
+        },
+        {
+          "option": "它定义了每棵树的最大深度"
+        }
+      ]
+    },
+    {
+      "question": "在随机森林中增加“max_深度”有什么影响？",
+      "options": [
+        {
+          "option": "它减少了森林中树木的数量"
+        },
+        {
+          "option": "它迫使模型成为线性回归器"
+        },
+        {
+          "option": "减少模型训练时间"
+        },
+        {
+          "option": "它增加了复杂性和过度拟合的风险",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪种技术为随机森林中的每棵树创建不同的数据子集？",
+      "options": [
+        {
+          "option": "梯度提升"
+        },
+        {
+          "option": "自举",
+          "is_answer": true
+        },
+        {
+          "option": "特征缩放"
+        },
+        {
+          "option": "交叉验证"
+        }
+      ]
+    },
+    {
+      "question": "随着树数量的增加，OOB 错误会发生什么情况？",
+      "options": [
+        {
+          "option": "它呈指数级增长"
+        },
+        {
+          "option": "立即变为零"
+        },
+        {
+          "option": "无论树木如何，它都保持不变"
+        },
+        {
+          "option": "一般会趋于稳定或下降",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么随机森林被视为一种集成方法？",
+      "options": [
+        {
+          "option": "因为它不需要训练数据"
+        },
+        {
+          "option": "因为它只使用一棵大决策树"
+        },
+        {
+          "option": "因为它是一种神经网络"
+        },
+        {
+          "option": "因为它结合了多个决策树的预测",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "What is the main benefit of using OOB samples?",
+      "options": [
+        {
+          "option": "They are used to train the model faster"
+        },
+        {
+          "option": "They increase the depth of the trees"
+        },
+        {
+          "option": "They replace the need for a validation set"
+        },
+        {
+          "option": "它们提供了测试误差的无偏估计",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在随机森林中，“Bootstrap”指的是什么？",
+      "options": [
+        {
+          "option": "置换取样",
+          "is_answer": true
+        },
+        {
+          "option": "取样无需更换"
+        },
+        {
+          "option": "从数据集中删除异常值"
+        },
+        {
+          "option": "Sorting data by target value"
+        }
+      ]
+    },
+    {
+      "question": "哪个超参数控制分割时考虑的最大特征数量？",
+      "options": [
+        {
+          "option": "最小样本分割"
+        },
+        {
+          "option": "最大深度"
+        },
+        {
+          "option": "最大特征数",
+          "is_answer": true
+        },
+        {
+          "option": "n_估计器"
+        }
+      ]
+    },
+    {
+      "question": "What happens if 'max_depth' is set to None?",
+      "options": [
+        {
+          "option": "The model will only use one feature"
+        },
+        {
+          "option": "模型将立即停止训练"
+        },
+        {
+          "option": "一棵树将只有一个节点"
+        },
+        {
+          "option": "扩展节点直到所有叶子都是纯的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "随机森林通常对以下哪项具有鲁棒性？",
+      "options": [
+        {
+          "option": "高偏差"
+        },
+        {
+          "option": "异常值"
+        },
+        {
+          "option": "缺失数据"
+        },
+        {
+          "option": "过拟合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Bagging 的主要优点是什么？",
+      "options": [
+        {
+          "option": "它减少了偏见"
+        },
+        {
+          "option": "它减少了方差",
+          "is_answer": true
+        },
+        {
+          "option": "它提高了训练速度"
+        },
+        {
+          "option": "它使模型可解释"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是随机森林的超参数？",
+      "options": [
+        {
+          "option": "激活函数"
+        },
+        {
+          "option": "学习率"
+        },
+        {
+          "option": "最小样本叶",
+          "is_answer": true
+        },
+        {
+          "option": "隐藏层"
+        }
+      ]
+    },
+    {
+      "question": "Bootstrap 聚合中的“聚合”是什么意思？",
+      "options": [
+        {
+          "option": "组合多个模型的结果",
+          "is_answer": true
+        },
+        {
+          "option": "对训练集进行排序"
+        },
+        {
+          "option": "删除冗余数据"
+        },
+        {
+          "option": "增加特征数量"
+        }
+      ]
+    },
+    {
+      "question": "如果n_estimators设置为100，则构建多少棵树？",
+      "options": [
+        {
+          "option": "50"
+        },
+        {
+          "option": "100",
+          "is_answer": true
+        },
+        {
+          "option": "10"
+        },
+        {
+          "option": "1"
+        }
+      ]
+    },
+    {
+      "question": "设置“max_深度”的主要目的是什么？",
+      "options": [
+        {
+          "option": "加快数据加载过程"
+        },
+        {
+          "option": "增加特征数量"
+        },
+        {
+          "option": "让树尽可能长得深"
+        },
+        {
+          "option": "防止树长得太深而过度拟合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种算法是标准随机森林的基础学习器？",
+      "options": [
+        {
+          "option": "决策树",
+          "is_answer": true
+        },
+        {
+          "option": "K-最近邻"
+        },
+        {
+          "option": "支持向量机"
+        },
+        {
+          "option": "线性回归"
+        }
+      ]
+    },
+    {
+      "question": "Bagging 对模型方差的结果是什么？",
+      "options": [
+        {
+          "option": "它使方差无穷大"
+        },
+        {
+          "option": "它增加了方差"
+        },
+        {
+          "option": "它减少了方差",
+          "is_answer": true
+        },
+        {
+          "option": "它对方差没有影响"
+        }
+      ]
+    },
+    {
+      "question": "在随机森林中，“随机”指的是什么？",
+      "options": [
+        {
+          "option": "输出标签的随机洗牌"
+        },
+        {
+          "option": "随机选择超参数"
+        },
+        {
+          "option": "随机选择特征和数据样本",
+          "is_answer": true
+        },
+        {
+          "option": "权重的随机初始化"
+        }
+      ]
+    },
+    {
+      "question": "Boosting 集成技术的主要目标是什么？",
+      "options": [
+        {
+          "option": "将弱学习者转变为强学习者",
+          "is_answer": true
+        },
+        {
+          "option": "执行降维"
+        },
+        {
+          "option": "并行化训练过程"
+        },
+        {
+          "option": "减少单个模型的方差"
+        }
+      ]
+    },
+    {
+      "question": "在AdaBoost中，错误分类实例的权重是如何更新的？",
+      "options": [
+        {
+          "option": "增加以使它们在下一次迭代中更加重要",
+          "is_answer": true
+        },
+        {
+          "option": "保持不变"
+        },
+        {
+          "option": "减少忽视他们"
+        },
+        {
+          "option": "设置为零"
+        }
+      ]
+    },
+    {
+      "question": "梯度增强机 (GBM) 使用什么来最小化损失函数？",
+      "options": [
+        {
+          "option": "随机森林抽样"
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "K-均值聚类"
+        },
+        {
+          "option": "梯度下降",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪些功能使 XGBoost 比传统 GBM 更快？",
+      "options": [
+        {
+          "option": "删除所有正则化"
+        },
+        {
+          "option": "仅使用线性模型"
+        },
+        {
+          "option": "仅使用装袋"
+        },
+        {
+          "option": "树构建的并行处理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LightGBM 相对于 XGBoost 的主要优势是什么？",
+      "options": [
+        {
+          "option": "层次树生长"
+        },
+        {
+          "option": "逐叶树生长可加快训练速度",
+          "is_answer": true
+        },
+        {
+          "option": "内存消耗较高"
+        },
+        {
+          "option": "缺乏 GPU 支持"
+        }
+      ]
+    },
+    {
+      "question": "CatBoost 如何处理分类特征？",
+      "options": [
+        {
+          "option": "自动使用目标编码",
+          "is_answer": true
+        },
+        {
+          "option": "要求对所有内容进行 one-hot 编码"
+        },
+        {
+          "option": "完全无视他们"
+        },
+        {
+          "option": "将它们转换为随机噪声"
+        }
+      ]
+    },
+    {
+      "question": "在Boosting中，学习率（收缩）的作用是什么？",
+      "options": [
+        {
+          "option": "增加树木数量"
+        },
+        {
+          "option": "随机化数据"
+        },
+        {
+          "option": "扩大每棵新树的贡献",
+          "is_answer": true
+        },
+        {
+          "option": "尽早停止训练"
+        }
+      ]
+    },
+    {
+      "question": "如果不进行正则化，以下哪项是 Boosting 中的常见问题？",
+      "options": [
+        {
+          "option": "低方差"
+        },
+        {
+          "option": "欠拟合"
+        },
+        {
+          "option": "过拟合",
+          "is_answer": true
+        },
+        {
+          "option": "高偏差"
+        }
+      ]
+    },
+    {
+      "question": "梯度提升中通常使用的基学习器是什么？",
+      "options": [
+        {
+          "option": "决策树",
+          "is_answer": true
+        },
+        {
+          "option": "支持向量机"
+        },
+        {
+          "option": "神经网络"
+        },
+        {
+          "option": "线性回归"
+        }
+      ]
+    },
+    {
+      "question": "梯度提升中的“梯度”指的是什么？",
+      "options": [
+        {
+          "option": "损失函数的梯度",
+          "is_answer": true
+        },
+        {
+          "option": "输入数据的斜率"
+        },
+        {
+          "option": "算法的速度"
+        },
+        {
+          "option": "树木数量"
+        }
+      ]
+    },
+    {
+      "question": "哪种 boosting 算法是专门为有效处理分类变量而设计的？",
+      "options": [
+        {
+          "option": "猫助推器",
+          "is_answer": true
+        },
+        {
+          "option": "XGBoost"
+        },
+        {
+          "option": "阿达助推器"
+        },
+        {
+          "option": "胶质母细胞瘤"
+        }
+      ]
+    },
+    {
+      "question": "boosting 算法中“提前停止”的目的是什么？",
+      "options": [
+        {
+          "option": "当验证分数停止提高时停止，以防止过度拟合",
+          "is_answer": true
+        },
+        {
+          "option": "为了加快训练速度"
+        },
+        {
+          "option": "提高学习率"
+        },
+        {
+          "option": "减少特征数量"
+        }
+      ]
+    },
+    {
+      "question": "XGBoost 如何处理缺失值？",
+      "options": [
+        {
+          "option": "了解每个节点缺失值的最佳方向",
+          "is_answer": true
+        },
+        {
+          "option": "抛出错误"
+        },
+        {
+          "option": "将它们替换为均值"
+        },
+        {
+          "option": "删除所有有缺失值的行"
+        }
+      ]
+    },
+    {
+      "question": "Bagging 和 Boosting 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "Bagging 仅使用决策树"
+        },
+        {
+          "option": "Boosting 仅使用线性模型"
+        },
+        {
+          "option": "Boosting 是顺序的，Bagging 是并行的",
+          "is_answer": true
+        },
+        {
+          "option": "Boosting 是并行的，Bagging 是顺序的"
+        }
+      ]
+    },
+    {
+      "question": "XGBoost 中的哪个参数控制树的复杂性？",
+      "options": [
+        {
+          "option": "学习率"
+        },
+        {
+          "option": "子样本"
+        },
+        {
+          "option": "最大深度",
+          "is_answer": true
+        },
+        {
+          "option": "n_估计器"
+        }
+      ]
+    },
+    {
+      "question": "在 boosting 中增加“n_estimators”参数有什么影响？",
+      "options": [
+        {
+          "option": "降低模型复杂度"
+        },
+        {
+          "option": "始终提高性能"
+        },
+        {
+          "option": "增加序列模型的数量",
+          "is_answer": true
+        },
+        {
+          "option": "减少训练时间"
+        }
+      ]
+    },
+    {
+      "question": "LightGBM 使用哪种技术来减少内存使用？",
+      "options": [
+        {
+          "option": "基于梯度的一侧采样 (GOSS)",
+          "is_answer": true
+        },
+        {
+          "option": "随机抽样"
+        },
+        {
+          "option": "树木修剪"
+        },
+        {
+          "option": "特征装袋"
+        }
+      ]
+    },
+    {
+      "question": "boosting 损失函数的主要目标是什么？",
+      "options": [
+        {
+          "option": "随机化训练数据"
+        },
+        {
+          "option": "增加模型尺寸"
+        },
+        {
+          "option": "选择最佳特征"
+        },
+        {
+          "option": "测量预测值和实际值之间的差异",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么 CatBoost 被认为对过度拟合具有鲁棒性？",
+      "options": [
+        {
+          "option": "它忽略所有分类特征"
+        },
+        {
+          "option": "它使用有序提升",
+          "is_answer": true
+        },
+        {
+          "option": "它不使用正则化"
+        },
+        {
+          "option": "它只使用一棵树"
+        }
+      ]
+    },
+    {
+      "question": "梯度增强中的“子采样”参数控制什么？",
+      "options": [
+        {
+          "option": "要使用的功能数量"
+        },
+        {
+          "option": "树木数量"
+        },
+        {
+          "option": "用于拟合各个基础学习器的样本比例",
+          "is_answer": true
+        },
+        {
+          "option": "学习率"
+        }
+      ]
+    },
+    {
+      "question": "K 最近邻 (KNN) 算法的主要特征是什么？",
+      "options": [
+        {
+          "option": "它是一种参数化的热切学习算法"
+        },
+        {
+          "option": "主要用于无监督聚类"
+        },
+        {
+          "option": "它是一种非参数、惰性学习算法",
+          "is_answer": true
+        },
+        {
+          "option": "建立模型需要一个训练阶段"
+        }
+      ]
+    },
+    {
+      "question": "哪个距离度量相当于 L2 范数？",
+      "options": [
+        {
+          "option": "曼哈顿距离"
+        },
+        {
+          "option": "欧氏距离",
+          "is_answer": true
+        },
+        {
+          "option": "余弦相似度"
+        },
+        {
+          "option": "p=1 时的闵可夫斯基距离"
+        }
+      ]
+    },
+    {
+      "question": "当 KNN 中 K 增加时，决策边界会发生什么变化？",
+      "options": [
+        {
+          "option": "事情变得更加复杂"
+        },
+        {
+          "option": "对噪音变得更加敏感"
+        },
+        {
+          "option": "变得更加光滑",
+          "is_answer": true
+        },
+        {
+          "option": "它保持不变"
+        }
+      ]
+    },
+    {
+      "question": "KNN 中的“维度诅咒”引起的主要问题是什么？",
+      "options": [
+        {
+          "option": "随着维度的增加，距离度量变得不再那么有意义",
+          "is_answer": true
+        },
+        {
+          "option": "准确性总是随着更多特征而提高"
+        },
+        {
+          "option": "特征越多，算法越快"
+        },
+        {
+          "option": "该模型需要更少的内存"
+        }
+      ]
+    },
+    {
+      "question": "哪种距离度量也称为出租车几何？",
+      "options": [
+        {
+          "option": "p=2 时的闵可夫斯基距离"
+        },
+        {
+          "option": "曼哈顿距离",
+          "is_answer": true
+        },
+        {
+          "option": "欧氏距离"
+        },
+        {
+          "option": "切比雪夫距离"
+        }
+      ]
+    },
+    {
+      "question": "在闵可夫斯基距离中，参数“p”代表什么？",
+      "options": [
+        {
+          "option": "特征的权重"
+        },
+        {
+          "option": "维数"
+        },
+        {
+          "option": "邻居数量"
+        },
+        {
+          "option": "规范的顺序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在应用 KNN 之前减轻维数灾难的常用技术是什么？",
+      "options": [
+        {
+          "option": "使用更大的数据集"
+        },
+        {
+          "option": "增加邻居数量"
+        },
+        {
+          "option": "更改距离度量"
+        },
+        {
+          "option": "降维（例如，PCA）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果 KNN 中 K=1，训练数据上可能的结果是什么？",
+      "options": [
+        {
+          "option": "欠拟合"
+        },
+        {
+          "option": "高偏差"
+        },
+        {
+          "option": "过拟合",
+          "is_answer": true
+        },
+        {
+          "option": "完美概括"
+        }
+      ]
+    },
+    {
+      "question": "为什么特征缩放（归一化/标准化）对于 KNN 很重要？",
+      "options": [
+        {
+          "option": "因为KNN是基于树的"
+        },
+        {
+          "option": "因为KNN是基于梯度的"
+        },
+        {
+          "option": "因为KNN是基于距离的",
+          "is_answer": true
+        },
+        {
+          "option": "因为 KNN 是基于概率的"
+        }
+      ]
+    },
+    {
+      "question": "KNN 在预测阶段的计算复杂度是多少？",
+      "options": [
+        {
+          "option": "O(logN)"
+        },
+        {
+          "option": "复杂度(1)"
+        },
+        {
+          "option": "O(N^2)"
+        },
+        {
+          "option": "O(N)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 KNN 的缺点？",
+      "options": [
+        {
+          "option": "预测时速度非常快"
+        },
+        {
+          "option": "大型数据集的内存使用率较高",
+          "is_answer": true
+        },
+        {
+          "option": "很容易理解"
+        },
+        {
+          "option": "它不需要培训"
+        }
+      ]
+    },
+    {
+      "question": "KNN 如何处理分类变量？",
+      "options": [
+        {
+          "option": "它们必须被编码（例如 One-Hot 编码）",
+          "is_answer": true
+        },
+        {
+          "option": "他们被忽视"
+        },
+        {
+          "option": "KNN 在本地处理它们"
+        },
+        {
+          "option": "它们会自动转换为浮点数"
+        }
+      ]
+    },
+    {
+      "question": "如果选择 K 等于数据点总数会发生什么？",
+      "options": [
+        {
+          "option": "该模型将始终预测多数类别",
+          "is_answer": true
+        },
+        {
+          "option": "该模型将非常准确"
+        },
+        {
+          "option": "模型将无法运行"
+        },
+        {
+          "option": "模型会过拟合"
+        }
+      ]
+    },
+    {
+      "question": "在闵可夫斯基距离中，p=2 代表什么？",
+      "options": [
+        {
+          "option": "曼哈顿距离"
+        },
+        {
+          "option": "欧氏距离",
+          "is_answer": true
+        },
+        {
+          "option": "汉明距离"
+        },
+        {
+          "option": "切比雪夫距离"
+        }
+      ]
+    },
+    {
+      "question": "异常值对 KNN 有何影响？",
+      "options": [
+        {
+          "option": "它们没有任何作用"
+        },
+        {
+          "option": "他们提高了模型的准确性"
+        },
+        {
+          "option": "他们使模型更快"
+        },
+        {
+          "option": "它们可以显着影响预测",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是选择最优 K 的常用方法？",
+      "options": [
+        {
+          "option": "随机选择"
+        },
+        {
+          "option": "交叉验证",
+          "is_answer": true
+        },
+        {
+          "option": "根据特征数量选择K"
+        },
+        {
+          "option": "总是选择K=1"
+        }
+      ]
+    },
+    {
+      "question": "使用加权 KNN 的主要优点是什么？",
+      "options": [
+        {
+          "option": "它消除了对 K 的需要"
+        },
+        {
+          "option": "它需要更少的内存"
+        },
+        {
+          "option": "近邻影响力更大",
+          "is_answer": true
+        },
+        {
+          "option": "它比标准 KNN 更快"
+        }
+      ]
+    },
+    {
+      "question": "在 KNN 中，“惰性学习”一词意味着什么？",
+      "options": [
+        {
+          "option": "模型学习速度非常慢"
+        },
+        {
+          "option": "该模型效率低下"
+        },
+        {
+          "option": "模型不存储数据"
+        },
+        {
+          "option": "没有明确的训练阶段",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种距离度量最适合只有少数特征相关的高维数据？",
+      "options": [
+        {
+          "option": "曼哈顿距离",
+          "is_answer": true
+        },
+        {
+          "option": "余弦相似度"
+        },
+        {
+          "option": "欧氏距离"
+        },
+        {
+          "option": "闵可夫斯基距离"
+        }
+      ]
+    },
+    {
+      "question": "当K很大时KNN的结果是什么？",
+      "options": [
+        {
+          "option": "过拟合"
+        },
+        {
+          "option": "对噪音高度敏感"
+        },
+        {
+          "option": "欠拟合",
+          "is_answer": true
+        },
+        {
+          "option": "高方差"
+        }
+      ]
+    },
+    {
+      "question": "支持向量机 (SVM) 的主要目标是什么？",
+      "options": [
+        {
+          "option": "找到使类之间的间隔最大化的最佳超平面",
+          "is_answer": true
+        },
+        {
+          "option": "最小化预测的均方误差"
+        },
+        {
+          "option": "降低输入特征空间的维数"
+        },
+        {
+          "option": "将数据点聚类为 K 个不同的组"
+        }
+      ]
+    },
+    {
+      "question": "哪些数据点负责定义 SVM 中超平面的位置？",
+      "options": [
+        {
+          "option": "异常值"
+        },
+        {
+          "option": "质心"
+        },
+        {
+          "option": "支持向量",
+          "is_answer": true
+        },
+        {
+          "option": "随机样本"
+        }
+      ]
+    },
+    {
+      "question": "Soft Margin SVM 中的“C”参数控制什么？",
+      "options": [
+        {
+          "option": "模型中使用的内核数量"
+        },
+        {
+          "option": "边际最大化和误差最小化之间的权衡",
+          "is_answer": true
+        },
+        {
+          "option": "变换后的特征空间的维数"
+        },
+        {
+          "option": "优化算法的学习率"
+        }
+      ]
+    },
+    {
+      "question": "SVM 中核技巧的目的是什么？",
+      "options": [
+        {
+          "option": "降低模型的计算复杂度"
+        },
+        {
+          "option": "标准化输入特征"
+        },
+        {
+          "option": "将输入数据映射到高维空间，使其线性可分",
+          "is_answer": true
+        },
+        {
+          "option": "通过消除噪声来防止过度拟合"
+        }
+      ]
+    },
+    {
+      "question": "当 SVM 中的“C”参数非常大时会发生什么？",
+      "options": [
+        {
+          "option": "模型变得更容易欠拟合"
+        },
+        {
+          "option": "该模型严重惩罚错误分类，导致边缘缩小",
+          "is_answer": true
+        },
+        {
+          "option": "该模型默认使用线性核"
+        },
+        {
+          "option": "该模型忽略错误分类以实现更大的裕度"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 SVM 中常用的核函数？",
+      "options": [
+        {
+          "option": "对数函数"
+        },
+        {
+          "option": "平方根函数"
+        },
+        {
+          "option": "指数衰减函数"
+        },
+        {
+          "option": "径向基函数 (RBF)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SVM中的margin是多少？",
+      "options": [
+        {
+          "option": "超平面与任一类的最近数据点之间的距离",
+          "is_answer": true
+        },
+        {
+          "option": "支持向量总数"
+        },
+        {
+          "option": "特征空间的维数"
+        },
+        {
+          "option": "分类器的错误率"
+        }
+      ]
+    },
+    {
+      "question": "在硬边距 SVM 中，关于数据的假设是什么？",
+      "options": [
+        {
+          "option": "数据必须是非线性的"
+        },
+        {
+          "option": "数据必须包含噪声"
+        },
+        {
+          "option": "数据必须完全线性可分",
+          "is_answer": true
+        },
+        {
+          "option": "数据必须标准化"
+        }
+      ]
+    },
+    {
+      "question": "RBF 核中 gamma 参数的作用是什么？",
+      "options": [
+        {
+          "option": "它定义了单个训练实例的范围；值越高意味着距离越近",
+          "is_answer": true
+        },
+        {
+          "option": "它直接控制边距宽度"
+        },
+        {
+          "option": "它缩放输入特征"
+        },
+        {
+          "option": "它决定了支持向量的数量"
+        }
+      ]
+    },
+    {
+      "question": "为什么 SVM 被认为是一种鲁棒算法？",
+      "options": [
+        {
+          "option": "因为它最大化了边际，降低了过度拟合的风险",
+          "is_answer": true
+        },
+        {
+          "option": "因为它总是比神经网络快"
+        },
+        {
+          "option": "因为它只适用于小数据集"
+        },
+        {
+          "option": "因为它不需要任何参数调整"
+        }
+      ]
+    },
+    {
+      "question": "SVM 的对偶公式有何用途？",
+      "options": [
+        {
+          "option": "增加输入特征的数量"
+        },
+        {
+          "option": "以 3D 形式可视化数据"
+        },
+        {
+          "option": "使用拉格朗日乘子和核技巧解决优化问题",
+          "is_answer": true
+        },
+        {
+          "option": "减少班级数量"
+        }
+      ]
+    },
+    {
+      "question": "SVM 的缺点是什么？",
+      "options": [
+        {
+          "option": "在非常大的数据集上计算成本很高",
+          "is_answer": true
+        },
+        {
+          "option": "它无法处理非线性数据"
+        },
+        {
+          "option": "对异常值高度敏感"
+        },
+        {
+          "option": "要求数据服从正态分布"
+        }
+      ]
+    },
+    {
+      "question": "SVM 中的多项式核允许做什么？",
+      "options": [
+        {
+          "option": "它迫使模型呈线性"
+        },
+        {
+          "option": "它会自动删除异常值"
+        },
+        {
+          "option": "它允许通过考虑特征交互来学习非线性边界",
+          "is_answer": true
+        },
+        {
+          "option": "它减少了支持向量的数量"
+        }
+      ]
+    },
+    {
+      "question": "SVM超平面方程中偏置项的作用是什么？",
+      "options": [
+        {
+          "option": "它充当正则化参数"
+        },
+        {
+          "option": "它允许超平面偏离原点",
+          "is_answer": true
+        },
+        {
+          "option": "它决定了类的数量"
+        },
+        {
+          "option": "它缩放输入数据"
+        }
+      ]
+    },
+    {
+      "question": "硬保证金和软保证金 SVM 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "硬保证金的计算速度更快"
+        },
+        {
+          "option": "软边距允许一些错误分类以获得更好的边距",
+          "is_answer": true
+        },
+        {
+          "option": "Hard Margin 用于回归"
+        },
+        {
+          "option": "软边距仅适用于线性内核"
+        }
+      ]
+    },
+    {
+      "question": "SVM 解决哪些优化问题？",
+      "options": [
+        {
+          "option": "二次规划问题",
+          "is_answer": true
+        },
+        {
+          "option": "K-均值聚类问题"
+        },
+        {
+          "option": "梯度下降优化"
+        },
+        {
+          "option": "线性回归问题"
+        }
+      ]
+    },
+    {
+      "question": "如果 C 参数非常小，裕度会怎样？",
+      "options": [
+        {
+          "option": "模型无法收敛"
+        },
+        {
+          "option": "边距变窄，减少错误分类"
+        },
+        {
+          "option": "边距变宽，允许更多错误分类",
+          "is_answer": true
+        },
+        {
+          "option": "模型变得更加复杂"
+        }
+      ]
+    },
+    {
+      "question": "使用内核技巧的主要优点是什么？",
+      "options": [
+        {
+          "option": "它使模型不受噪声影响"
+        },
+        {
+          "option": "它减少了CPU的内存使用"
+        },
+        {
+          "option": "它允许SVM在高维空间中操作而无需显式计算坐标",
+          "is_answer": true
+        },
+        {
+          "option": "它消除了对训练数据的需要"
+        }
+      ]
+    },
+    {
+      "question": "以下关于支持向量的说法哪一项是正确的？",
+      "options": [
+        {
+          "option": "它们是最接近超平面的数据点",
+          "is_answer": true
+        },
+        {
+          "option": "它们是随机选择的点"
+        },
+        {
+          "option": "它们是距离超平面最远的数据点"
+        },
+        {
+          "option": "它们是所有数据点的平均值"
+        }
+      ]
+    },
+    {
+      "question": "SVM如何处理多类分类？",
+      "options": [
+        {
+          "option": "无法处理多类问题"
+        },
+        {
+          "option": "通过使用一对一或一对休息等策略",
+          "is_answer": true
+        },
+        {
+          "option": "通过使用神经网络层"
+        },
+        {
+          "option": "通过为每个数据点创建单独的模型"
+        }
+      ]
+    },
+    {
+      "question": "朴素贝叶斯分类器的核心假设是什么？",
+      "options": [
+        {
+          "option": "给定类标签，特征是有条件独立的",
+          "is_answer": true
+        },
+        {
+          "option": "数据服从均匀分布"
+        },
+        {
+          "option": "该模型需要大量内存"
+        },
+        {
+          "option": "特征之间高度相关"
+        }
+      ]
+    },
+    {
+      "question": "哪个定理构成了朴素贝叶斯的数学基础？",
+      "options": [
+        {
+          "option": "贝叶斯定理",
+          "is_answer": true
+        },
+        {
+          "option": "毕达哥拉斯定理"
+        },
+        {
+          "option": "中心极限定理"
+        },
+        {
+          "option": "大数定律"
+        }
+      ]
+    },
+    {
+      "question": "为什么多项式朴素贝叶斯中使用拉普拉斯平滑？",
+      "options": [
+        {
+          "option": "标准化输入数据"
+        },
+        {
+          "option": "减少特征数量"
+        },
+        {
+          "option": "提高算法的速度"
+        },
+        {
+          "option": "防止未见特征出现零概率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种朴素贝叶斯变体最适合连续数据？",
+      "options": [
+        {
+          "option": "高斯朴素贝叶斯",
+          "is_answer": true
+        },
+        {
+          "option": "补充朴素贝叶斯"
+        },
+        {
+          "option": "多项式朴素贝叶斯"
+        },
+        {
+          "option": "伯努利朴素贝叶斯"
+        }
+      ]
+    },
+    {
+      "question": "在高斯朴素贝叶斯中，假设特征的分布是什么？",
+      "options": [
+        {
+          "option": "泊松分布"
+        },
+        {
+          "option": "指数分布"
+        },
+        {
+          "option": "二项分布"
+        },
+        {
+          "option": "正态分布",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "朴素贝叶斯的主要优点是什么？",
+      "options": [
+        {
+          "option": "它不需要任何训练数据"
+        },
+        {
+          "option": "它速度快并且适用于高维数据",
+          "is_answer": true
+        },
+        {
+          "option": "它始终是最准确的模型"
+        },
+        {
+          "option": "可以完美处理非独立特征"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的朴素贝叶斯通常用于带有字数统计的文本分类？",
+      "options": [
+        {
+          "option": "多项式朴素贝叶斯",
+          "is_answer": true
+        },
+        {
+          "option": "补充朴素贝叶斯"
+        },
+        {
+          "option": "伯努利朴素贝叶斯"
+        },
+        {
+          "option": "高斯朴素贝叶斯"
+        }
+      ]
+    },
+    {
+      "question": "如果特征高度相关，朴素贝叶斯模型会发生什么？",
+      "options": [
+        {
+          "option": "由于违反独立性假设，性能可能会下降",
+          "is_answer": true
+        },
+        {
+          "option": "模型变得更加准确"
+        },
+        {
+          "option": "模型崩溃了"
+        },
+        {
+          "option": "训练时间显着减少"
+        }
+      ]
+    },
+    {
+      "question": "贝叶斯定理中，P(A|B) 代表什么？",
+      "options": [
+        {
+          "option": "可能性"
+        },
+        {
+          "option": "先验概率"
+        },
+        {
+          "option": "证据"
+        },
+        {
+          "option": "后验概率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "朴素贝叶斯的哪种变体用于二元特征？",
+      "options": [
+        {
+          "option": "伯努利朴素贝叶斯",
+          "is_answer": true
+        },
+        {
+          "option": "多项式朴素贝叶斯"
+        },
+        {
+          "option": "补充朴素贝叶斯"
+        },
+        {
+          "option": "高斯朴素贝叶斯"
+        }
+      ]
+    },
+    {
+      "question": "“先验”概率在朴素贝叶斯中的作用是什么？",
+      "options": [
+        {
+          "option": "它是给定类别的数据的概率"
+        },
+        {
+          "option": "这是证据的概率"
+        },
+        {
+          "option": "它代表了对类别分布的最初信念",
+          "is_answer": true
+        },
+        {
+          "option": "它用于平滑数据"
+        }
+      ]
+    },
+    {
+      "question": "朴素贝叶斯中的“朴素”指的是什么？",
+      "options": [
+        {
+          "option": "小数据集的使用"
+        },
+        {
+          "option": "假设所有特征都是独立的",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏训练数据"
+        },
+        {
+          "option": "代码的简单性"
+        }
+      ]
+    },
+    {
+      "question": "在高斯朴素贝叶斯中通常调整哪个参数？",
+      "options": [
+        {
+          "option": "学习率"
+        },
+        {
+          "option": "变量平滑",
+          "is_answer": true
+        },
+        {
+          "option": "树的深度"
+        },
+        {
+          "option": "簇数"
+        }
+      ]
+    },
+    {
+      "question": "朴素贝叶斯分类器的输出是什么？",
+      "options": [
+        {
+          "option": "所有类别的确切概率"
+        },
+        {
+          "option": "回归值"
+        },
+        {
+          "option": "后验概率最高的类别",
+          "is_answer": true
+        },
+        {
+          "option": "簇标签"
+        }
+      ]
+    },
+    {
+      "question": "朴素贝叶斯如何处理缺失数据？",
+      "options": [
+        {
+          "option": "训练前需要进行插补"
+        },
+        {
+          "option": "无法运行"
+        },
+        {
+          "option": "它用均值替换它们"
+        },
+        {
+          "option": "它在概率计算过程中忽略缺失值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是朴素贝叶斯的常见应用？",
+      "options": [
+        {
+          "option": "垃圾邮件过滤",
+          "is_answer": true
+        },
+        {
+          "option": "强化学习"
+        },
+        {
+          "option": "神经网络训练"
+        },
+        {
+          "option": "图像生成"
+        }
+      ]
+    },
+    {
+      "question": "拉普拉斯平滑对概率有什么影响？",
+      "options": [
+        {
+          "option": "它确保没有概率完全为零",
+          "is_answer": true
+        },
+        {
+          "option": "它消除了异常值"
+        },
+        {
+          "option": "它使所有概率相等"
+        },
+        {
+          "option": "它增加了模型的方差"
+        }
+      ]
+    },
+    {
+      "question": "朴素贝叶斯可以用于多类分类吗？",
+      "options": [
+        {
+          "option": "仅当数据是高斯分布时"
+        },
+        {
+          "option": "不，它仅适用于二元分类"
+        },
+        {
+          "option": "是的，它天然支持多类分类",
+          "is_answer": true
+        },
+        {
+          "option": "仅当数据标准化时"
+        }
+      ]
+    },
+    {
+      "question": "朴素贝叶斯在训练过程中的计算复杂度是多少？",
+      "options": [
+        {
+          "option": "特征数量呈指数增长"
+        },
+        {
+          "option": "与特征和样本数量呈线性关系",
+          "is_answer": true
+        },
+        {
+          "option": "常数"
+        },
+        {
+          "option": "与样本数量成二次方"
+        }
+      ]
+    },
+    {
+      "question": "朴素贝叶斯不需要哪个假设？",
+      "options": [
+        {
+          "option": "类标签是已知的"
+        },
+        {
+          "option": "训练数据具有代表性"
+        },
+        {
+          "option": "特征必须服从正态分布",
+          "is_answer": true
+        },
+        {
+          "option": "特征是条件独立的"
+        }
+      ]
+    },
+    {
+      "question": "K-Means 算法中的质心代表什么？",
+      "options": [
+        {
+          "option": "分配给簇的所有点的算术平均值",
+          "is_answer": true
+        },
+        {
+          "option": "初始随机数据点"
+        },
+        {
+          "option": "距离聚类中心最远的点"
+        },
+        {
+          "option": "整个数据集的中值"
+        }
+      ]
+    },
+    {
+      "question": "K 均值聚类中的“惯性”是什么？",
+      "options": [
+        {
+          "option": "整个数据集的方差"
+        },
+        {
+          "option": "簇总数"
+        },
+        {
+          "option": "收敛所需的迭代次数"
+        },
+        {
+          "option": "样本到最近聚类中心的距离平方和",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "通常如何使用 Elbow 方法确定最佳簇数 (K)？",
+      "options": [
+        {
+          "option": "通过选择导致零惯量的 K"
+        },
+        {
+          "option": "通过选择最大可能的惯性"
+        },
+        {
+          "option": "通过识别惯性下降明显减慢的点",
+          "is_answer": true
+        },
+        {
+          "option": "通过计算所有数据点的平均值"
+        }
+      ]
+    },
+    {
+      "question": "Silhouette 得分 +1 表示什么？",
+      "options": [
+        {
+          "option": "样本距离邻近簇较远",
+          "is_answer": true
+        },
+        {
+          "option": "样本正好位于簇边界上"
+        },
+        {
+          "option": "样本分类错误"
+        },
+        {
+          "option": "样本与质心相同"
+        }
+      ]
+    },
+    {
+      "question": "K-Medoids 与 K-Means 有何不同？",
+      "options": [
+        {
+          "option": "K-Medoids 使用实际数据点作为中心，而 K-Means 使用计算平均值",
+          "is_answer": true
+        },
+        {
+          "option": "K 均值对异常值更稳健"
+        },
+        {
+          "option": "K-Medoids 对于大型数据集更快"
+        },
+        {
+          "option": "K-Medoids 不需要距离度量"
+        }
+      ]
+    },
+    {
+      "question": "K-Means 聚类的主要缺点是什么？",
+      "options": [
+        {
+          "option": "它需要标记数据"
+        },
+        {
+          "option": "它对初始质心位置敏感",
+          "is_answer": true
+        },
+        {
+          "option": "它总是产生相同的结果"
+        },
+        {
+          "option": "它无法处理大型数据集"
+        }
+      ]
+    },
+    {
+      "question": "标准 K 均值中最常用的是哪种距离度量？",
+      "options": [
+        {
+          "option": "余弦相似度"
+        },
+        {
+          "option": "曼哈顿距离"
+        },
+        {
+          "option": "欧氏距离",
+          "is_answer": true
+        },
+        {
+          "option": "杰卡德距离"
+        }
+      ]
+    },
+    {
+      "question": "如果 K 设置为 K-Means 中的数据点数量，会发生什么？",
+      "options": [
+        {
+          "option": "所有点都分配到一个簇"
+        },
+        {
+          "option": "惯性变为最大"
+        },
+        {
+          "option": "算法无法运行"
+        },
+        {
+          "option": "每个点都成为自己的簇",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "对于异常值，K-Medoids 相对于 K-Means 的主要优势是什么？",
+      "options": [
+        {
+          "option": "K-Medoids 对于球形簇更准确"
+        },
+        {
+          "option": "K-Medoids 对异常值不太敏感",
+          "is_answer": true
+        },
+        {
+          "option": "K-Medoids 更快"
+        },
+        {
+          "option": "K-Medoids 不需要 K"
+        }
+      ]
+    },
+    {
+      "question": "Silhouette 分数衡量什么？",
+      "options": [
+        {
+          "option": "总迭代次数"
+        },
+        {
+          "option": "质心之间的距离"
+        },
+        {
+          "option": "与其他簇相比，一个对象与其自身簇的相似度如何",
+          "is_answer": true
+        },
+        {
+          "option": "数据集的密度"
+        }
+      ]
+    },
+    {
+      "question": "在 K-Means 中，分配步骤的目的是什么？",
+      "options": [
+        {
+          "option": "确定簇的数量"
+        },
+        {
+          "option": "更新质心位置"
+        },
+        {
+          "option": "将每个数据点分配给最近的质心",
+          "is_answer": true
+        },
+        {
+          "option": "计算惯性"
+        }
+      ]
+    },
+    {
+      "question": "K-Means 中的更新步骤是什么？",
+      "options": [
+        {
+          "option": "计算轮廓分数"
+        },
+        {
+          "option": "将点移动到新集群"
+        },
+        {
+          "option": "选择新的 K 值"
+        },
+        {
+          "option": "重新计算质心作为簇中点的平均值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种算法也称为 PAM（围绕 Medoids 分区）？",
+      "options": [
+        {
+          "option": "K-均值"
+        },
+        {
+          "option": "层次聚类"
+        },
+        {
+          "option": "数据库扫描"
+        },
+        {
+          "option": "K-中心点",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "随着簇数 (K) 的增加，惯性会发生什么变化？",
+      "options": [
+        {
+          "option": "一般都会增加"
+        },
+        {
+          "option": "一般都会减少",
+          "is_answer": true
+        },
+        {
+          "option": "它保持不变"
+        },
+        {
+          "option": "它随机波动"
+        }
+      ]
+    },
+    {
+      "question": "为什么 K-Means 被认为是无监督学习算法？",
+      "options": [
+        {
+          "option": "它用于分类任务"
+        },
+        {
+          "option": "它使用神经网络"
+        },
+        {
+          "option": "它需要一个目标变量"
+        },
+        {
+          "option": "它适用于未标记的数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "与 K-Means 相比，K-Medoids 的主要计算缺点是什么？",
+      "options": [
+        {
+          "option": "更高的计算复杂度",
+          "is_answer": true
+        },
+        {
+          "option": "精度较低"
+        },
+        {
+          "option": "需要更多内存"
+        },
+        {
+          "option": "无法处理数值数据"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 K 均值的有效初始化方法？",
+      "options": [
+        {
+          "option": "对所有质心使用整个数据集的平均值"
+        },
+        {
+          "option": "将所有质心设置为零"
+        },
+        {
+          "option": "随机选择所有点"
+        },
+        {
+          "option": "K-均值++",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Silhouette 分数的范围是多少？",
+      "options": [
+        {
+          "option": "-1至+1",
+          "is_answer": true
+        },
+        {
+          "option": "0 到 1"
+        },
+        {
+          "option": "-无穷大到+无穷大"
+        },
+        {
+          "option": "0 到无穷大"
+        }
+      ]
+    },
+    {
+      "question": "在 K 均值中，如果质心在迭代之间没有变化会发生什么？",
+      "options": [
+        {
+          "option": "算法卡住了"
+        },
+        {
+          "option": "该算法表现不佳"
+        },
+        {
+          "option": "该算法需要更多数据"
+        },
+        {
+          "option": "算法已经收敛",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "K-Medoids 算法中的“Medoid”是什么？",
+      "options": [
+        {
+          "option": "簇中位于最中心的对象",
+          "is_answer": true
+        },
+        {
+          "option": "随机生成的点"
+        },
+        {
+          "option": "距离最大的点"
+        },
+        {
+          "option": "所有点的平均值"
+        }
+      ]
+    },
+    {
+      "question": "在凝聚层次聚类中，形成聚类的主要方法是什么？",
+      "options": [
+        {
+          "option": "基于密度的分裂"
+        },
+        {
+          "option": "自下而上的方法",
+          "is_answer": true
+        },
+        {
+          "option": "随机初始化"
+        },
+        {
+          "option": "自上而下的方法"
+        }
+      ]
+    },
+    {
+      "question": "哪种联动方法计算两个簇的两个最近点之间的距离？",
+      "options": [
+        {
+          "option": "联动完整"
+        },
+        {
+          "option": "平均联动"
+        },
+        {
+          "option": "单联动",
+          "is_answer": true
+        },
+        {
+          "option": "沃德联动"
+        }
+      ]
+    },
+    {
+      "question": "树状图在层次聚类中代表什么？",
+      "options": [
+        {
+          "option": "数据集中的噪声级别"
+        },
+        {
+          "option": "数据点的密度"
+        },
+        {
+          "option": "集群的层次结构",
+          "is_answer": true
+        },
+        {
+          "option": "K-means 中的迭代次数"
+        }
+      ]
+    },
+    {
+      "question": "在DBSCAN中，什么是“核心点”？",
+      "options": [
+        {
+          "option": "不属于任何簇的点"
+        },
+        {
+          "option": "簇边缘上的点"
+        },
+        {
+          "option": "数据集中密度最高的点"
+        },
+        {
+          "option": "eps 半径内至少有 min_samples 的点",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN 中“eps”参数的作用是什么？",
+      "options": [
+        {
+          "option": "定义距离度量"
+        },
+        {
+          "option": "定义簇的数量"
+        },
+        {
+          "option": "定义最小点数"
+        },
+        {
+          "option": "定义邻域的半径",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分裂层次聚类与凝聚有何不同？",
+      "options": [
+        {
+          "option": "它是基于密度的"
+        },
+        {
+          "option": "它从一个集群开始并将其拆分",
+          "is_answer": true
+        },
+        {
+          "option": "它从各个点开始并将它们合并"
+        },
+        {
+          "option": "它需要预先定义的集群数量"
+        }
+      ]
+    },
+    {
+      "question": "在 DBSCAN 中，什么被视为“噪声”？",
+      "options": [
+        {
+          "option": "非核心点或边界点的点",
+          "is_answer": true
+        },
+        {
+          "option": "点恰好位于 eps 边界上"
+        },
+        {
+          "option": "形成簇中心的点"
+        },
+        {
+          "option": "密度非常高的点"
+        }
+      ]
+    },
+    {
+      "question": "哪种联动方法对异常值敏感？",
+      "options": [
+        {
+          "option": "沃德联动"
+        },
+        {
+          "option": "质心联动"
+        },
+        {
+          "option": "单联动",
+          "is_answer": true
+        },
+        {
+          "option": "平均联动"
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN 中的“边界点”是什么？",
+      "options": [
+        {
+          "option": "定义簇质心的点"
+        },
+        {
+          "option": "远离所有其他点的点"
+        },
+        {
+          "option": "具有超过 min_samples 个邻居的点"
+        },
+        {
+          "option": "不是核心点但位于核心点附近的点",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN 相对于 K-means 的主要优点是什么？",
+      "options": [
+        {
+          "option": "它不需要任何参数"
+        },
+        {
+          "option": "它可以发现任意形状的簇",
+          "is_answer": true
+        },
+        {
+          "option": "它总是产生相同的结果"
+        },
+        {
+          "option": "对于非常大的数据集来说速度更快"
+        }
+      ]
+    },
+    {
+      "question": "在树状图中，纵轴代表什么？",
+      "options": [
+        {
+          "option": "簇之间的距离或相异性",
+          "is_answer": true
+        },
+        {
+          "option": "簇的密度"
+        },
+        {
+          "option": "簇的索引"
+        },
+        {
+          "option": "数据点的数量"
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN 中的哪个参数有助于处理噪声？",
+      "options": [
+        {
+          "option": "距离度量"
+        },
+        {
+          "option": "最小样本数",
+          "is_answer": true
+        },
+        {
+          "option": "每股收益"
+        },
+        {
+          "option": "簇标签"
+        }
+      ]
+    },
+    {
+      "question": "什么是“完全联动”？",
+      "options": [
+        {
+          "option": "平均联动"
+        },
+        {
+          "option": "最大联动",
+          "is_answer": true
+        },
+        {
+          "option": "最小联动"
+        },
+        {
+          "option": "质心联动"
+        }
+      ]
+    },
+    {
+      "question": "如果 DBSCAN 中的“eps”设置得太小会发生什么情况？",
+      "options": [
+        {
+          "option": "它将创建太多集群"
+        },
+        {
+          "option": "算法会运行得更快"
+        },
+        {
+          "option": "所有点将形成一个大簇"
+        },
+        {
+          "option": "大多数点将被标记为噪声",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种聚类技术是确定性的？",
+      "options": [
+        {
+          "option": "凝聚层次聚类",
+          "is_answer": true
+        },
+        {
+          "option": "K-均值聚类"
+        },
+        {
+          "option": "模糊C均值"
+        },
+        {
+          "option": "具有随机初始化的 DBSCAN"
+        }
+      ]
+    },
+    {
+      "question": "大型数据集上的层次聚类的主要缺点是什么？",
+      "options": [
+        {
+          "option": "计算复杂度高",
+          "is_answer": true
+        },
+        {
+          "option": "对初始种子的敏感性"
+        },
+        {
+          "option": "无法处理噪音"
+        },
+        {
+          "option": "固定簇数的要求"
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN中，核心点之间的关系是什么？",
+      "options": [
+        {
+          "option": "它们可以是彼此密度可达的",
+          "is_answer": true
+        },
+        {
+          "option": "它们不能在同一个集群中"
+        },
+        {
+          "option": "他们总是噪音"
+        },
+        {
+          "option": "它们必须相同"
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN 中的“min_samples”代表什么？",
+      "options": [
+        {
+          "option": "点之间的最大距离"
+        },
+        {
+          "option": "簇总数"
+        },
+        {
+          "option": "迭代次数"
+        },
+        {
+          "option": "形成密集区域所需的最少点数",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是沃德联动的特征？",
+      "options": [
+        {
+          "option": "最小化簇内的方差",
+          "is_answer": true
+        },
+        {
+          "option": "计算质心之间的距离"
+        },
+        {
+          "option": "使用点之间的最小距离"
+        },
+        {
+          "option": "使用点之间的最大距离"
+        }
+      ]
+    },
+    {
+      "question": "在特定高度切割树状图的结果是什么？",
+      "options": [
+        {
+          "option": "噪声点列表"
+        },
+        {
+          "option": "单个集群"
+        },
+        {
+          "option": "固定数量的簇",
+          "is_answer": true
+        },
+        {
+          "option": "原始数据集"
+        }
+      ]
+    },
+    {
+      "question": "在 PCA 的背景下，特征向量代表什么？",
+      "options": [
+        {
+          "option": "方差的大小"
+        },
+        {
+          "option": "数据中的噪声水平"
+        },
+        {
+          "option": "主成分的方向",
+          "is_answer": true
+        },
+        {
+          "option": "特征数量"
+        }
+      ]
+    },
+    {
+      "question": "PCA 中的特征值代表什么？",
+      "options": [
+        {
+          "option": "输入空间的维数"
+        },
+        {
+          "option": "由其相应特征向量解释的方差量",
+          "is_answer": true
+        },
+        {
+          "option": "数据点总数"
+        },
+        {
+          "option": "特征之间的相关性"
+        }
+      ]
+    },
+    {
+      "question": "关于 PCA 主成分的哪个属性是正确的？",
+      "options": [
+        {
+          "option": "它们总是相关的"
+        },
+        {
+          "option": "它们代表非线性关系"
+        },
+        {
+          "option": "它们彼此正交",
+          "is_answer": true
+        },
+        {
+          "option": "它们的数量必须与原始特征的数量相等"
+        }
+      ]
+    },
+    {
+      "question": "t-SNE 的主要目标是什么？",
+      "options": [
+        {
+          "option": "最大化全局方差"
+        },
+        {
+          "option": "保留低维空间中的局部结构",
+          "is_answer": true
+        },
+        {
+          "option": "降低训练的计算复杂度"
+        },
+        {
+          "option": "执行线性回归"
+        }
+      ]
+    },
+    {
+      "question": "UMAP 与 t-SNE 有何不同？",
+      "options": [
+        {
+          "option": "它是严格线性的"
+        },
+        {
+          "option": "它不使用基于图的技术"
+        },
+        {
+          "option": "它无法处理大型数据集"
+        },
+        {
+          "option": "它通常更快并且保留更多的全局结构",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PCA 中的“解释方差比”是什么？",
+      "options": [
+        {
+          "option": "算法的速度"
+        },
+        {
+          "option": "沿着主成分轴的数据集总方差的比例",
+          "is_answer": true
+        },
+        {
+          "option": "噪声与信号之比"
+        },
+        {
+          "option": "数据中的簇数"
+        }
+      ]
+    },
+    {
+      "question": "为什么数据缩放（标准化）比 PCA 更重要？",
+      "options": [
+        {
+          "option": "因为它增加了维数"
+        },
+        {
+          "option": "因为PCA对特征的规模很敏感",
+          "is_answer": true
+        },
+        {
+          "option": "因为它消除了所有异常值"
+        },
+        {
+          "option": "因为它使数据非线性"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是非线性降维技术？",
+      "options": [
+        {
+          "option": "线性判别分析"
+        },
+        {
+          "option": "因素分析"
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "t-SNE",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "t-SNE 中的“困惑”参数控制什么？",
+      "options": [
+        {
+          "option": "迭代次数"
+        },
+        {
+          "option": "学习率"
+        },
+        {
+          "option": "数据的本地和全局方面之间的平衡",
+          "is_answer": true
+        },
+        {
+          "option": "输出的维数"
+        }
+      ]
+    },
+    {
+      "question": "在 PCA 中，如果保留所有主成分会发生什么？",
+      "options": [
+        {
+          "option": "您保留 100% 的原始方差",
+          "is_answer": true
+        },
+        {
+          "option": "维数增加"
+        },
+        {
+          "option": "数据变得非线性"
+        },
+        {
+          "option": "您将丢失所有信息"
+        }
+      ]
+    },
+    {
+      "question": "哪种算法基于黎曼几何和代数拓扑？",
+      "options": [
+        {
+          "option": "K-均值"
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "乌玛普",
+          "is_answer": true
+        },
+        {
+          "option": "t-SNE"
+        }
+      ]
+    },
+    {
+      "question": "PCA的主要局限性是什么？",
+      "options": [
+        {
+          "option": "它仅捕获线性关系",
+          "is_answer": true
+        },
+        {
+          "option": "它不能用于可视化"
+        },
+        {
+          "option": "太慢了"
+        },
+        {
+          "option": "它需要标记数据"
+        }
+      ]
+    },
+    {
+      "question": "PCA 中“n_components”参数的用途是什么？",
+      "options": [
+        {
+          "option": "定义簇的数量"
+        },
+        {
+          "option": "标准化数据"
+        },
+        {
+          "option": "设置学习率"
+        },
+        {
+          "option": "指定要保留的主成分的数量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种技术通常更适合可视化高维簇？",
+      "options": [
+        {
+          "option": "线性回归"
+        },
+        {
+          "option": "标准化"
+        },
+        {
+          "option": "t-SNE",
+          "is_answer": true
+        },
+        {
+          "option": "主成分分析"
+        }
+      ]
+    },
+    {
+      "question": "PCA 中的碎石图有何用途？",
+      "options": [
+        {
+          "option": "计算数据集的平均值"
+        },
+        {
+          "option": "显示特征之间的相关性"
+        },
+        {
+          "option": "可视化每个主成分解释的方差",
+          "is_answer": true
+        },
+        {
+          "option": "绘制原始数据点"
+        }
+      ]
+    },
+    {
+      "question": "在 PCA 中，协方差矩阵用于求：",
+      "options": [
+        {
+          "option": "簇数"
+        },
+        {
+          "option": "点之间的距离"
+        },
+        {
+          "option": "数据的平均值"
+        },
+        {
+          "option": "特征值和特征向量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是确定性算法？",
+      "options": [
+        {
+          "option": "主成分分析",
+          "is_answer": true
+        },
+        {
+          "option": "乌玛普"
+        },
+        {
+          "option": "t-SNE"
+        },
+        {
+          "option": "K-Means（随机初始化）"
+        }
+      ]
+    },
+    {
+      "question": "UMAP 代表什么？",
+      "options": [
+        {
+          "option": "均匀流形逼近和投影",
+          "is_answer": true
+        },
+        {
+          "option": "通用流形分析程序"
+        },
+        {
+          "option": "统一映射和投影"
+        },
+        {
+          "option": "独特的流形逼近过程"
+        }
+      ]
+    },
+    {
+      "question": "PCA 相对于 t-SNE 的主要优点是什么？",
+      "options": [
+        {
+          "option": "它更好地保留了局部结构"
+        },
+        {
+          "option": "更适合聚类"
+        },
+        {
+          "option": "它是非线性的"
+        },
+        {
+          "option": "计算速度要快得多",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "应用 PCA 时数据会发生什么？",
+      "options": [
+        {
+          "option": "它被转换为分类数据"
+        },
+        {
+          "option": "已删除"
+        },
+        {
+          "option": "它被投影到一组新的正交轴上",
+          "is_answer": true
+        },
+        {
+          "option": "它是按值排序的"
+        }
+      ]
+    },
+    {
+      "question": "梯度下降中学习率（alpha）的主要目的是什么？",
+      "options": [
+        {
+          "option": "计算损失函数值"
+        },
+        {
+          "option": "控制步长接近最小值",
+          "is_answer": true
+        },
+        {
+          "option": "初始化模型权重"
+        },
+        {
+          "option": "确定迭代次数"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是批量梯度下降的特征？",
+      "options": [
+        {
+          "option": "它使用整个数据集来计算每个步骤的梯度",
+          "is_answer": true
+        },
+        {
+          "option": "它会在每个训练示例后更新权重"
+        },
+        {
+          "option": "对于非常大的数据集，计算速度更快"
+        },
+        {
+          "option": "更新中很容易出现很大的差异"
+        }
+      ]
+    },
+    {
+      "question": "随机梯度下降（SGD）相对于批量梯度下降的主要优点是什么？",
+      "options": [
+        {
+          "option": "它总是收敛于全局最小值"
+        },
+        {
+          "option": "存储梯度需要更少的内存"
+        },
+        {
+          "option": "对于大型数据集来说速度更快，因为它会在每个样本后更新",
+          "is_answer": true
+        },
+        {
+          "option": "训练过程中更加稳定"
+        }
+      ]
+    },
+    {
+      "question": "使用小批量梯度下降的主要好处是什么？",
+      "options": [
+        {
+          "option": "它保证最快收敛到全局最小值"
+        },
+        {
+          "option": "它消除了对学习率的需要"
+        },
+        {
+          "option": "它不需要超参数调整"
+        },
+        {
+          "option": "它平衡了Batch GD的效率和SGD的速度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "动量优化器如何改进梯度下降？",
+      "options": [
+        {
+          "option": "它自动调整每个参数的学习率"
+        },
+        {
+          "option": "它减少了批量大小以加快计算速度"
+        },
+        {
+          "option": "它将先前更新的一小部分添加到当前更新中以加速收敛",
+          "is_answer": true
+        },
+        {
+          "option": "它可以防止模型过度拟合"
+        }
+      ]
+    },
+    {
+      "question": "与标准梯度下降相比，Adam 优化器有何独特之处？",
+      "options": [
+        {
+          "option": "它仅适用于小数据集"
+        },
+        {
+          "option": "它使用一阶矩和二阶矩计算每个参数的自适应学习率",
+          "is_answer": true
+        },
+        {
+          "option": "它不需要任何梯度计算"
+        },
+        {
+          "option": "它对所有参数使用固定的学习率"
+        }
+      ]
+    },
+    {
+      "question": "如果学习率设置得太高会发生什么？",
+      "options": [
+        {
+          "option": "模型可能会超出最小值而无法收敛",
+          "is_answer": true
+        },
+        {
+          "option": "模型将变得更加准确"
+        },
+        {
+          "option": "模型收敛速度会更快"
+        },
+        {
+          "option": "梯度立即变为零"
+        }
+      ]
+    },
+    {
+      "question": "在亚当的背景下，第一时刻和第二时刻代表什么？",
+      "options": [
+        {
+          "option": "学习率和批量大小"
+        },
+        {
+          "option": "梯度的均值和非中心方差",
+          "is_answer": true
+        },
+        {
+          "option": "权重初始化和偏差"
+        },
+        {
+          "option": "损失函数和激活函数"
+        }
+      ]
+    },
+    {
+      "question": "动量有助于解决梯度下降中的哪些问题？",
+      "options": [
+        {
+          "option": "深度网络中的梯度消失"
+        },
+        {
+          "option": "峡谷或狭窄山谷中的振荡",
+          "is_answer": true
+        },
+        {
+          "option": "训练期间内存使用率高"
+        },
+        {
+          "option": "权重初始化缓慢"
+        }
+      ]
+    },
+    {
+      "question": "非常小的学习率有什么影响？",
+      "options": [
+        {
+          "option": "收敛过程变得极其缓慢",
+          "is_answer": true
+        },
+        {
+          "option": "模型将出现分歧"
+        },
+        {
+          "option": "模型将立即达到全局最小值"
+        },
+        {
+          "option": "模型将完全停止学习"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是小批量梯度下降的常见批量大小？",
+      "options": [
+        {
+          "option": "始终为 0"
+        },
+        {
+          "option": "1 或总数据集大小"
+        },
+        {
+          "option": "32、64 或 128",
+          "is_answer": true
+        },
+        {
+          "option": "10000 或更多"
+        }
+      ]
+    },
+    {
+      "question": "Momentum 中“beta”参数的作用是什么？",
+      "options": [
+        {
+          "option": "它决定保留多少先前的梯度",
+          "is_answer": true
+        },
+        {
+          "option": "它定义了纪元的数量"
+        },
+        {
+          "option": "它控制批量大小"
+        },
+        {
+          "option": "它设置学习率"
+        }
+      ]
+    },
+    {
+      "question": "为什么实践中首选小批量梯度下降？",
+      "options": [
+        {
+          "option": "它不需要学习率衰减"
+        },
+        {
+          "option": "它在收敛速度和稳定性之间提供了良好的权衡",
+          "is_answer": true
+        },
+        {
+          "option": "它总是找到全局最小值"
+        },
+        {
+          "option": "这是唯一适用于 GPU 的方法"
+        }
+      ]
+    },
+    {
+      "question": "随机梯度下降中的“随机”是什么意思？",
+      "options": [
+        {
+          "option": "为每次更新随机选择一个样本",
+          "is_answer": true
+        },
+        {
+          "option": "每次更新都使用整个数据集"
+        },
+        {
+          "option": "每个时期仅更新权重一次"
+        },
+        {
+          "option": "使用一组固定的样本"
+        }
+      ]
+    },
+    {
+      "question": "哪个优化器以其自适应学习率功能而闻名？",
+      "options": [
+        {
+          "option": "标准动量"
+        },
+        {
+          "option": "随机梯度下降"
+        },
+        {
+          "option": "批量梯度下降"
+        },
+        {
+          "option": "亚当",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "对于非常大的数据集，批量梯度下降的主要缺点是什么？",
+      "options": [
+        {
+          "option": "它永远不会达到最小值"
+        },
+        {
+          "option": "它需要太多的超参数"
+        },
+        {
+          "option": "它需要将整个数据集加载到内存中",
+          "is_answer": true
+        },
+        {
+          "option": "收敛速度太慢"
+        }
+      ]
+    },
+    {
+      "question": "在 Adam 中，偏差校正的目的是什么？",
+      "options": [
+        {
+          "option": "提高学习率"
+        },
+        {
+          "option": "防止模型崩溃"
+        },
+        {
+          "option": "减少参数数量"
+        },
+        {
+          "option": "考虑零力矩的初始化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "给SGD增加动量有什么效果？",
+      "options": [
+        {
+          "option": "它增加了过度拟合的风险"
+        },
+        {
+          "option": "它使训练过程变慢"
+        },
+        {
+          "option": "它消除了对损失函数的需要"
+        },
+        {
+          "option": "它有助于抑制振荡并加速收敛",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下关于学习率的说法哪一项是正确的？",
+      "options": [
+        {
+          "option": "由损失函数自动计算"
+        },
+        {
+          "option": "它始终设置为 1.0"
+        },
+        {
+          "option": "这是一个必须在训练前设置的超参数",
+          "is_answer": true
+        },
+        {
+          "option": "它是模型学习到的参数"
+        }
+      ]
+    },
+    {
+      "question": "“Adam”优化器名称代表什么？",
+      "options": [
+        {
+          "option": "先进的数据管理"
+        },
+        {
+          "option": "自适应模型调整"
+        },
+        {
+          "option": "自动下降算法"
+        },
+        {
+          "option": "自适应矩估计",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "市场篮分析的主要目的是什么？",
+      "options": [
+        {
+          "option": "计算商店的总收入"
+        },
+        {
+          "option": "优化数据库中的 CPU 调度"
+        },
+        {
+          "option": "识别一起购买的商品之间的关系",
+          "is_answer": true
+        },
+        {
+          "option": "预测未来股市走势"
+        }
+      ]
+    },
+    {
+      "question": "在 Apriori 算法中，“支持”衡量什么？",
+      "options": [
+        {
+          "option": "收敛所需的迭代次数"
+        },
+        {
+          "option": "数据集中项目集的频率",
+          "is_answer": true
+        },
+        {
+          "option": "置信度与预期置信度之比"
+        },
+        {
+          "option": "两个项目之间的暗示强度"
+        }
+      ]
+    },
+    {
+      "question": "如何计算关联规则 X -> Y 的“置信度”？",
+      "options": [
+        {
+          "option": "支撑(X U Y) / 支撑(Y)"
+        },
+        {
+          "option": "支持(X U Y) * 支持(X)"
+        },
+        {
+          "option": "支持(X U Y) / 支持(X)",
+          "is_answer": true
+        },
+        {
+          "option": "支撑(X) / 支撑(Y)"
+        }
+      ]
+    },
+    {
+      "question": "Lift值为1在关联规则挖掘中表示什么？",
+      "options": [
+        {
+          "option": "项目高度相关"
+        },
+        {
+          "option": "这些物品从来不会一起购买"
+        },
+        {
+          "option": "这些项目是相互独立的",
+          "is_answer": true
+        },
+        {
+          "option": "规则无效"
+        }
+      ]
+    },
+    {
+      "question": "Apriori 算法使用哪个属性来修剪搜索空间？",
+      "options": [
+        {
+          "option": "向上扩张属性"
+        },
+        {
+          "option": "随机抽样特性"
+        },
+        {
+          "option": "贪婪搜索属性"
+        },
+        {
+          "option": "向下闭合特性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是“频繁项集”？",
+      "options": [
+        {
+          "option": "仅包含一项的项集"
+        },
+        {
+          "option": "出现在每笔交易中的项集"
+        },
+        {
+          "option": "支持度大于最小支持度阈值的项集",
+          "is_answer": true
+        },
+        {
+          "option": "提升值为零的项集"
+        }
+      ]
+    },
+    {
+      "question": "如果 Lift > 1，那么关联规则意味着什么？",
+      "options": [
+        {
+          "option": "项目是独立的"
+        },
+        {
+          "option": "各项目呈负相关"
+        },
+        {
+          "option": "规则是多余的"
+        },
+        {
+          "option": "各项目呈正相关",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Apriori 算法的主要缺点是什么？",
+      "options": [
+        {
+          "option": "它仅适用于数字数据"
+        },
+        {
+          "option": "它无法处理大型数据集"
+        },
+        {
+          "option": "对于小数据集来说太慢"
+        },
+        {
+          "option": "需要多次数据库扫描",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 Apriori 中的候选生成步骤？",
+      "options": [
+        {
+          "option": "计算所有物品的升力"
+        },
+        {
+          "option": "按事务 ID 对数据库排序"
+        },
+        {
+          "option": "删除所有具有高支持的项目"
+        },
+        {
+          "option": "连接频繁的 k-项集以形成 (k+1)-项集",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "置信度指标的范围是多少？",
+      "options": [
+        {
+          "option": "0 到 1",
+          "is_answer": true
+        },
+        {
+          "option": "0 到无穷大"
+        },
+        {
+          "option": "-1到1"
+        },
+        {
+          "option": "1 到 100"
+        }
+      ]
+    },
+    {
+      "question": "关联规则挖掘中，“前件”指的是什么？",
+      "options": [
+        {
+          "option": "支持门槛"
+        },
+        {
+          "option": "交易总数"
+        },
+        {
+          "option": "规则的“然后”部分"
+        },
+        {
+          "option": "规则的“if”部分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "关联规则中的“结果”是什么？",
+      "options": [
+        {
+          "option": "置信度值"
+        },
+        {
+          "option": "规则的“if”部分"
+        },
+        {
+          "option": "正在分析的项目集"
+        },
+        {
+          "option": "规则的“然后”部分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种算法通过使用树结构对 Apriori 进行了改进？",
+      "options": [
+        {
+          "option": "K-均值"
+        },
+        {
+          "option": "FP-增长",
+          "is_answer": true
+        },
+        {
+          "option": "决策树"
+        },
+        {
+          "option": "支持向量机"
+        }
+      ]
+    },
+    {
+      "question": "Lift 值小于 1 表示什么？",
+      "options": [
+        {
+          "option": "这条规则意义重大"
+        },
+        {
+          "option": "项目是独立的"
+        },
+        {
+          "option": "各项目呈正相关"
+        },
+        {
+          "option": "各项目呈负相关",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“最低支持”阈值的目的是什么？",
+      "options": [
+        {
+          "option": "提高算法的速度"
+        },
+        {
+          "option": "过滤掉不频繁的项集",
+          "is_answer": true
+        },
+        {
+          "option": "计算规则的提升度"
+        },
+        {
+          "option": "定义簇的数量"
+        }
+      ]
+    },
+    {
+      "question": "以下关于 Apriori 财产的说法哪一项是正确的？",
+      "options": [
+        {
+          "option": "频繁项集的任何子集也必须是频繁的",
+          "is_answer": true
+        },
+        {
+          "option": "频繁项集的任何超集都必须是频繁的"
+        },
+        {
+          "option": "项集的支持度始终为 1"
+        },
+        {
+          "option": "信心永远高于支持"
+        }
+      ]
+    },
+    {
+      "question": "关联规则挖掘在零售业的主要优势是什么？",
+      "options": [
+        {
+          "option": "提高服务器硬件性能"
+        },
+        {
+          "option": "降低原材料成本"
+        },
+        {
+          "option": "加密客户交易数据"
+        },
+        {
+          "option": "优化产品布局和交叉销售",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果一个项集的支持度为 0.05，这意味着什么？",
+      "options": [
+        {
+          "option": "这是一个非常频繁的项集"
+        },
+        {
+          "option": "出现在 0.05 笔交易中"
+        },
+        {
+          "option": "它出现在所有交易的 5% 中",
+          "is_answer": true
+        },
+        {
+          "option": "它出现在所有交易的 50% 中"
+        }
+      ]
+    },
+    {
+      "question": "哪个指标衡量关联规则的可靠性？",
+      "options": [
+        {
+          "option": "信心",
+          "is_answer": true
+        },
+        {
+          "option": "支持"
+        },
+        {
+          "option": "交易数量"
+        },
+        {
+          "option": "电梯"
+        }
+      ]
+    },
+    {
+      "question": "Apriori 算法中自连接的结果是什么？",
+      "options": [
+        {
+          "option": "生成大小为 k+1 的候选项集",
+          "is_answer": true
+        },
+        {
+          "option": "生成大小为 k 的频繁项集"
+        },
+        {
+          "option": "计算所有项目的支持度"
+        },
+        {
+          "option": "过滤掉不常见的项目"
+        }
+      ]
+    },
+    {
+      "question": "感知器中偏置项的主要目的是什么？",
+      "options": [
+        {
+          "option": "将激活函数向左或向右移动",
+          "is_answer": true
+        },
+        {
+          "option": "增加输入特征的数量"
+        },
+        {
+          "option": "标准化输入数据"
+        },
+        {
+          "option": "降低学习率"
+        }
+      ]
+    },
+    {
+      "question": "哪个激活函数输出 0 到 1 之间的值？",
+      "options": [
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "泄漏ReLU"
+        },
+        {
+          "option": "谭"
+        },
+        {
+          "option": "乙状结肠",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "与 Sigmoid 相比，使用 ReLU 的主要优点是什么？",
+      "options": [
+        {
+          "option": "它有助于缓解梯度消失问题",
+          "is_answer": true
+        },
+        {
+          "option": "它产生有界输出"
+        },
+        {
+          "option": "它总是在零处可微"
+        },
+        {
+          "option": "计算起来更便宜"
+        }
+      ]
+    },
+    {
+      "question": "Which activation function is commonly used in the output layer for multi-class classification?",
+      "options": [
+        {
+          "option": "软最大",
+          "is_answer": true
+        },
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "谭"
+        },
+        {
+          "option": "乙状结肠"
+        }
+      ]
+    },
+    {
+      "question": "What happens to the output of a Tanh function when the input is negative?",
+      "options": [
+        {
+          "option": "它输出一个介于 -1 和 0 之间的值",
+          "is_answer": true
+        },
+        {
+          "option": "它输出一个介于 0 和 1 之间的值"
+        },
+        {
+          "option": "输出0"
+        },
+        {
+          "option": "它输出一个正值"
+        }
+      ]
+    },
+    {
+      "question": "什么是“垂死的 ReLU”问题？",
+      "options": [
+        {
+          "option": "偏置项变为负值"
+        },
+        {
+          "option": "权重变得太大"
+        },
+        {
+          "option": "梯度变得太大"
+        },
+        {
+          "option": "神经元变得不活动并且所有输入的输出为零",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Leaky ReLU 与标准 ReLU 有何不同？",
+      "options": [
+        {
+          "option": "当输入为负时，它允许小的非零梯度",
+          "is_answer": true
+        },
+        {
+          "option": "它总是积极的"
+        },
+        {
+          "option": "它的界限在 0 和 1 之间"
+        },
+        {
+          "option": "它是一个线性函数"
+        }
+      ]
+    },
+    {
+      "question": "在感知器中，权重代表什么？",
+      "options": [
+        {
+          "option": "学习率"
+        },
+        {
+          "option": "神经元的偏差"
+        },
+        {
+          "option": "输入连接的强度或重要性",
+          "is_answer": true
+        },
+        {
+          "option": "激活阈值"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是非线性激活函数？",
+      "options": [
+        {
+          "option": "身份"
+        },
+        {
+          "option": "线性"
+        },
+        {
+          "option": "以上都不是"
+        },
+        {
+          "option": "ReLU",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Sigmoid激活函数的范围是多少？",
+      "options": [
+        {
+          "option": "（0，无穷大）"
+        },
+        {
+          "option": "（-无穷大，无穷大）"
+        },
+        {
+          "option": "(-1, 1)"
+        },
+        {
+          "option": "(0, 1)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "激活函数在神经网络中的主要作用是什么？",
+      "options": [
+        {
+          "option": "标准化权重"
+        },
+        {
+          "option": "计算损失函数"
+        },
+        {
+          "option": "将非线性引入网络",
+          "is_answer": true
+        },
+        {
+          "option": "加快训练过程"
+        }
+      ]
+    },
+    {
+      "question": "如果输入向量为 [1, 2, 3]，Softmax 函数的输出是什么？",
+      "options": [
+        {
+          "option": "向量中的最大值"
+        },
+        {
+          "option": "概率分布总和为 1",
+          "is_answer": true
+        },
+        {
+          "option": "二进制值向量"
+        },
+        {
+          "option": "向量元素之和"
+        }
+      ]
+    },
+    {
+      "question": "哪个激活函数定义为 f(x) = max(0, x)？",
+      "options": [
+        {
+          "option": "ReLU",
+          "is_answer": true
+        },
+        {
+          "option": "谭"
+        },
+        {
+          "option": "乙状结肠"
+        },
+        {
+          "option": "软最大"
+        }
+      ]
+    },
+    {
+      "question": "为什么 Tanh 函数通常优于 Sigmoid 函数？",
+      "options": [
+        {
+          "option": "它总是线性的"
+        },
+        {
+          "option": "完全避免了梯度消失问题"
+        },
+        {
+          "option": "计算速度更快"
+        },
+        {
+          "option": "其输出以零为中心",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果神经网络中的所有权重都初始化为零，会发生什么？",
+      "options": [
+        {
+          "option": "网络不会学到任何东西"
+        },
+        {
+          "option": "权重将永远保持为零"
+        },
+        {
+          "option": "所有神经元都会学习相同的特征",
+          "is_answer": true
+        },
+        {
+          "option": "网络收敛速度会更快"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 Softmax 函数的特征？",
+      "options": [
+        {
+          "option": "它将输出标准化以表示概率",
+          "is_answer": true
+        },
+        {
+          "option": "它输出 -1 和 1 之间的值"
+        },
+        {
+          "option": "它是一个线性激活函数"
+        },
+        {
+          "option": "它用于回归任务"
+        }
+      ]
+    },
+    {
+      "question": "神经网络中“学习率”的目的是什么？",
+      "options": [
+        {
+          "option": "初始化偏置项"
+        },
+        {
+          "option": "选择激活功能"
+        },
+        {
+          "option": "控制权重更新期间的步长",
+          "is_answer": true
+        },
+        {
+          "option": "确定层数"
+        }
+      ]
+    },
+    {
+      "question": "哪种激活函数最适合深度网络中的隐藏层？",
+      "options": [
+        {
+          "option": "软最大"
+        },
+        {
+          "option": "乙状结肠"
+        },
+        {
+          "option": "ReLU",
+          "is_answer": true
+        },
+        {
+          "option": "谭"
+        }
+      ]
+    },
+    {
+      "question": "如果使用阶跃函数加权和为 0 并且偏差为 0.5，感知器的输出是什么？",
+      "options": [
+        {
+          "option": "0.5"
+        },
+        {
+          "option": "1",
+          "is_answer": true
+        },
+        {
+          "option": "-1"
+        },
+        {
+          "option": "0"
+        }
+      ]
+    },
+    {
+      "question": "“反向传播”一词指的是什么？",
+      "options": [
+        {
+          "option": "初始化权重的过程"
+        },
+        {
+          "option": "向神经元添加偏差的技术"
+        },
+        {
+          "option": "用于计算权重更新梯度的算法",
+          "is_answer": true
+        },
+        {
+          "option": "选择激活函数的方法"
+        }
+      ]
+    },
+    {
+      "question": "神经网络中前馈过程的主要目的是什么？",
+      "options": [
+        {
+          "option": "根据输入数据计算输出预测",
+          "is_answer": true
+        },
+        {
+          "option": "使用梯度下降更新权重"
+        },
+        {
+          "option": "通过各层向后传播梯度"
+        },
+        {
+          "option": "计算预测与目标之间的误差"
+        }
+      ]
+    },
+    {
+      "question": "哪个数学规则是反向传播算法的基础？",
+      "options": [
+        {
+          "option": "商规则"
+        },
+        {
+          "option": "链式法则",
+          "is_answer": true
+        },
+        {
+          "option": "权力法则"
+        },
+        {
+          "option": "产品规则"
+        }
+      ]
+    },
+    {
+      "question": "梯度消失问题的主要原因是什么？",
+      "options": [
+        {
+          "option": "大权重初始化"
+        },
+        {
+          "option": "训练数据过度拟合"
+        },
+        {
+          "option": "在反向传播期间重复乘以小导数",
+          "is_answer": true
+        },
+        {
+          "option": "高学习率"
+        }
+      ]
+    },
+    {
+      "question": "哪种损失函数通常用于二元分类任务？",
+      "options": [
+        {
+          "option": "均方误差"
+        },
+        {
+          "option": "铰链损失"
+        },
+        {
+          "option": "分类交叉熵"
+        },
+        {
+          "option": "二元交叉熵",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "反向传播阶段会发生什么？",
+      "options": [
+        {
+          "option": "输入数据通过网络传递"
+        },
+        {
+          "option": "损失函数初始化"
+        },
+        {
+          "option": "模型做出预测"
+        },
+        {
+          "option": "损失函数的梯度是根据权重计算的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如何缓解梯度爆炸问题？",
+      "options": [
+        {
+          "option": "渐变裁剪",
+          "is_answer": true
+        },
+        {
+          "option": "使用更深的网络"
+        },
+        {
+          "option": "提高学习率"
+        },
+        {
+          "option": "删除激活函数"
+        }
+      ]
+    },
+    {
+      "question": "激活函数在神经网络中的作用是什么？",
+      "options": [
+        {
+          "option": "初始化权重"
+        },
+        {
+          "option": "标准化输入数据"
+        },
+        {
+          "option": "将非线性引入网络",
+          "is_answer": true
+        },
+        {
+          "option": "计算损失"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是回归问题的常见损失函数？",
+      "options": [
+        {
+          "option": "均方误差",
+          "is_answer": true
+        },
+        {
+          "option": "交叉熵"
+        },
+        {
+          "option": "乙状结肠"
+        },
+        {
+          "option": "软最大"
+        }
+      ]
+    },
+    {
+      "question": "链式法则允许我们在神经网络中做什么？",
+      "options": [
+        {
+          "option": "随机初始化权重"
+        },
+        {
+          "option": "加快前馈过程"
+        },
+        {
+          "option": "减少层数"
+        },
+        {
+          "option": "计算复合函数的梯度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "优化器在训练期间的主要目标是什么？",
+      "options": [
+        {
+          "option": "改变架构"
+        },
+        {
+          "option": "最小化损失函数",
+          "is_answer": true
+        },
+        {
+          "option": "增加神经元数量"
+        },
+        {
+          "option": "最大化输入数据"
+        }
+      ]
+    },
+    {
+      "question": "哪个激活函数最容易出现梯度消失问题？",
+      "options": [
+        {
+          "option": "埃卢"
+        },
+        {
+          "option": "泄漏ReLU"
+        },
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "乙状结肠",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "学习率的目的是什么？",
+      "options": [
+        {
+          "option": "确定权重更新期间的步长",
+          "is_answer": true
+        },
+        {
+          "option": "设置初始权重"
+        },
+        {
+          "option": "定义隐藏层的数量"
+        },
+        {
+          "option": "计算最终精度"
+        }
+      ]
+    },
+    {
+      "question": "在神经网络的背景下，什么是纪元？",
+      "options": [
+        {
+          "option": "训练模型所需的时间"
+        },
+        {
+          "option": "整个训练数据集通过网络的一次完整传递",
+          "is_answer": true
+        },
+        {
+          "option": "一次重量更新"
+        },
+        {
+          "option": "网络的层数"
+        }
+      ]
+    },
+    {
+      "question": "神经网络训练中的“梯度”代表什么？",
+      "options": [
+        {
+          "option": "训练迭代次数"
+        },
+        {
+          "option": "输入数据向量"
+        },
+        {
+          "option": "激活函数的输出"
+        },
+        {
+          "option": "损失函数关于权重的偏导数",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是防止过度拟合的常用技术？",
+      "options": [
+        {
+          "option": "删除损失函数"
+        },
+        {
+          "option": "使用较大的学习率"
+        },
+        {
+          "option": "增加层数"
+        },
+        {
+          "option": "辍学",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Softmax函数的输出有什么用？",
+      "options": [
+        {
+          "option": "计算输入的平均值"
+        },
+        {
+          "option": "确定梯度方向"
+        },
+        {
+          "option": "将原始分数转换为多类分类的概率",
+          "is_answer": true
+        },
+        {
+          "option": "权重标准化"
+        }
+      ]
+    },
+    {
+      "question": "如果学习率太高会发生什么？",
+      "options": [
+        {
+          "option": "该模型将训练得更快，不会出现任何问题"
+        },
+        {
+          "option": "模型可能会超出最小值而无法收敛",
+          "is_answer": true
+        },
+        {
+          "option": "梯度将会消失"
+        },
+        {
+          "option": "损失将单调减少"
+        }
+      ]
+    },
+    {
+      "question": "哪种算法通常用于更新神经网络中的权重？",
+      "options": [
+        {
+          "option": "K 均值聚类"
+        },
+        {
+          "option": "线性回归"
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "随机梯度下降 (SGD)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "神经元中偏置项的目的是什么？",
+      "options": [
+        {
+          "option": "标准化输出"
+        },
+        {
+          "option": "存储梯度值"
+        },
+        {
+          "option": "改变激活函数以更好地拟合数据",
+          "is_answer": true
+        },
+        {
+          "option": "增加输入数量"
+        }
+      ]
+    },
+    {
+      "question": "为什么在深度神经网络中 ReLU 优于 Sigmoid？",
+      "options": [
+        {
+          "option": "它总是线性的"
+        },
+        {
+          "option": "它有助于缓解梯度消失问题",
+          "is_answer": true
+        },
+        {
+          "option": "计算成本更高"
+        },
+        {
+          "option": "它产生负输出"
+        }
+      ]
+    },
+    {
+      "question": "CNN 中卷积运算的主要目的是什么？",
+      "options": [
+        {
+          "option": "展平 3D 张量"
+        },
+        {
+          "option": "标准化像素值"
+        },
+        {
+          "option": "提高图像分辨率"
+        },
+        {
+          "option": "从输入图像中提取特征",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "卷积层中的“stride”参数代表什么？",
+      "options": [
+        {
+          "option": "添加的零填充量"
+        },
+        {
+          "option": "输出通道数"
+        },
+        {
+          "option": "内核在输入上移动的像素数",
+          "is_answer": true
+        },
+        {
+          "option": "过滤器内核尺寸"
+        }
+      ]
+    },
+    {
+      "question": "CNN 层中的“填充”有何作用？",
+      "options": [
+        {
+          "option": "保留输入的空间维度",
+          "is_answer": true
+        },
+        {
+          "option": "防止过度拟合"
+        },
+        {
+          "option": "增加内核大小"
+        },
+        {
+          "option": "减少参数数量"
+        }
+      ]
+    },
+    {
+      "question": "哪个池化操作从特征图区域中选择最大值？",
+      "options": [
+        {
+          "option": "全球汇集"
+        },
+        {
+          "option": "总和池"
+        },
+        {
+          "option": "平均池化"
+        },
+        {
+          "option": "最大池化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当使用步长为 1 且无填充的 3x3 过滤器时，图像的空间维度会发生什么变化？",
+      "options": [
+        {
+          "option": "尺寸保持不变"
+        },
+        {
+          "option": "尺寸增加"
+        },
+        {
+          "option": "尺寸减小",
+          "is_answer": true
+        },
+        {
+          "option": "尺寸变为零"
+        }
+      ]
+    },
+    {
+      "question": "CNN 中内核（过滤器）的主要作用是什么？",
+      "options": [
+        {
+          "option": "随机初始化权重"
+        },
+        {
+          "option": "降低学习率"
+        },
+        {
+          "option": "增加层数"
+        },
+        {
+          "option": "检测特定图案，例如边缘或纹理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "通常使用哪一层来降低 CNN 的计算复杂度？",
+      "options": [
+        {
+          "option": "池化层",
+          "is_answer": true
+        },
+        {
+          "option": "卷积层"
+        },
+        {
+          "option": "全连接层"
+        },
+        {
+          "option": "输入层"
+        }
+      ]
+    },
+    {
+      "question": "卷积运算的输出叫什么？",
+      "options": [
+        {
+          "option": "池化地图"
+        },
+        {
+          "option": "权重矩阵"
+        },
+        {
+          "option": "特征图",
+          "is_answer": true
+        },
+        {
+          "option": "内核图"
+        }
+      ]
+    },
+    {
+      "question": "为什么在某些 CNN 架构中使用平均池化？",
+      "options": [
+        {
+          "option": "增加参数数量"
+        },
+        {
+          "option": "添加非线性"
+        },
+        {
+          "option": "锐化边缘"
+        },
+        {
+          "option": "平滑特征图",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CNN 中的“全连接”层有什么作用？",
+      "options": [
+        {
+          "option": "根据提取的特征对图像进行分类",
+          "is_answer": true
+        },
+        {
+          "option": "提取低级特征"
+        },
+        {
+          "option": "减少空间维度"
+        },
+        {
+          "option": "执行卷积"
+        }
+      ]
+    },
+    {
+      "question": "增加步幅有什么效果？",
+      "options": [
+        {
+          "option": "增加特征数量"
+        },
+        {
+          "option": "显着提高准确性"
+        },
+        {
+          "option": "增加输出尺寸"
+        },
+        {
+          "option": "减小输出尺寸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 CNN 中常用的激活函数？",
+      "options": [
+        {
+          "option": "ReLU",
+          "is_answer": true
+        },
+        {
+          "option": "软最大"
+        },
+        {
+          "option": "谭"
+        },
+        {
+          "option": "乙状结肠"
+        }
+      ]
+    },
+    {
+      "question": "“零填充”的目的是什么？",
+      "options": [
+        {
+          "option": "防止梯度爆炸"
+        },
+        {
+          "option": "减少计算时间"
+        },
+        {
+          "option": "增加通道数量"
+        },
+        {
+          "option": "保持输入的空间大小",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "1x1 卷积层有什么作用？",
+      "options": [
+        {
+          "option": "增加内核大小"
+        },
+        {
+          "option": "改变空间维度"
+        },
+        {
+          "option": "更改通道数",
+          "is_answer": true
+        },
+        {
+          "option": "检测大物体"
+        }
+      ]
+    },
+    {
+      "question": "在 CNN 中，输出量的“深度”是多少？",
+      "options": [
+        {
+          "option": "像素数"
+        },
+        {
+          "option": "图像的宽度"
+        },
+        {
+          "option": "使用的过滤器数量",
+          "is_answer": true
+        },
+        {
+          "option": "图像的高度"
+        }
+      ]
+    },
+    {
+      "question": "使用最大池化的主要优点是什么？",
+      "options": [
+        {
+          "option": "减少计算并防止过度拟合",
+          "is_answer": true
+        },
+        {
+          "option": "使模型变慢"
+        },
+        {
+          "option": "提高图像分辨率"
+        },
+        {
+          "option": "增加特征数量"
+        }
+      ]
+    },
+    {
+      "question": "CNN 的输入通常是什么？",
+      "options": [
+        {
+          "option": "整数列表"
+        },
+        {
+          "option": "文本字符串"
+        },
+        {
+          "option": "多维数组（张量）",
+          "is_answer": true
+        },
+        {
+          "option": "单个标量值"
+        }
+      ]
+    },
+    {
+      "question": "如果内核大小大于输入大小会发生什么？",
+      "options": [
+        {
+          "option": "模型变得更加准确"
+        },
+        {
+          "option": "操作无法执行",
+          "is_answer": true
+        },
+        {
+          "option": "图像自动调整大小"
+        },
+        {
+          "option": "输出大小保持不变"
+        }
+      ]
+    },
+    {
+      "question": "CNN 的哪个组件导致非线性？",
+      "options": [
+        {
+          "option": "输入层"
+        },
+        {
+          "option": "激活函数",
+          "is_answer": true
+        },
+        {
+          "option": "卷积层"
+        },
+        {
+          "option": "池化层"
+        }
+      ]
+    },
+    {
+      "question": "使用 CNN 进行图像识别的主要目标是什么？",
+      "options": [
+        {
+          "option": "更改图像的颜色"
+        },
+        {
+          "option": "增加图像的文件大小"
+        },
+        {
+          "option": "删除图像"
+        },
+        {
+          "option": "识别图像中的对象或图案",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NLP 中标记化的主要目的是什么？",
+      "options": [
+        {
+          "option": "将文本分解为更小的单元，例如单词或子词",
+          "is_answer": true
+        },
+        {
+          "option": "从语料库中删除停用词"
+        },
+        {
+          "option": "将单词转换为数值向量"
+        },
+        {
+          "option": "将单词还原为词根形式"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是停用词的常见示例？",
+      "options": [
+        {
+          "option": "的",
+          "is_answer": true
+        },
+        {
+          "option": "苹果"
+        },
+        {
+          "option": "电脑"
+        },
+        {
+          "option": "跑步"
+        }
+      ]
+    },
+    {
+      "question": "词干提取和词形还原之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "词形还原速度更快，但准确性较低"
+        },
+        {
+          "option": "词形还原使用词汇和形态分析，而词干提取则使用启发式规则",
+          "is_answer": true
+        },
+        {
+          "option": "词干提取始终会生成有效的字典单词"
+        },
+        {
+          "option": "词干提取总是比词形还原更准确"
+        }
+      ]
+    },
+    {
+      "question": "词袋（BoW）模型代表什么？",
+      "options": [
+        {
+          "option": "忽略顺序的文档中单词的频率计数",
+          "is_answer": true
+        },
+        {
+          "option": "句子的语法结构"
+        },
+        {
+          "option": "词与词之间的语义关系"
+        },
+        {
+          "option": "文档中的单词顺序"
+        }
+      ]
+    },
+    {
+      "question": "TF-IDF 代表什么？",
+      "options": [
+        {
+          "option": "文本频率-内部文档格式"
+        },
+        {
+          "option": "词频-逆文档频率",
+          "is_answer": true
+        },
+        {
+          "option": "术语格式-索引文档频率"
+        },
+        {
+          "option": "总频逆数据流"
+        }
+      ]
+    },
+    {
+      "question": "为什么词嵌入优于 one-hot 编码？",
+      "options": [
+        {
+          "option": "它们更容易计算"
+        },
+        {
+          "option": "它们捕获语义并降低维度",
+          "is_answer": true
+        },
+        {
+          "option": "它们将单词表示为二进制向量"
+        },
+        {
+          "option": "他们不需要培训"
+        }
+      ]
+    },
+    {
+      "question": "哪种算法通常用于生成词嵌入？",
+      "options": [
+        {
+          "option": "词向量",
+          "is_answer": true
+        },
+        {
+          "option": "决策树"
+        },
+        {
+          "option": "线性回归"
+        },
+        {
+          "option": "K-均值"
+        }
+      ]
+    },
+    {
+      "question": "删除停用词的目的是什么？",
+      "options": [
+        {
+          "option": "提高文本的语法准确性"
+        },
+        {
+          "option": "增加数据集的大小"
+        },
+        {
+          "option": "更改文本的语言"
+        },
+        {
+          "option": "减少噪音并专注于有意义的词语",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 TF-IDF 中，IDF 分数高表示什么？",
+      "options": [
+        {
+          "option": "这个词在文档中很常见"
+        },
+        {
+          "option": "该词是停用词"
+        },
+        {
+          "option": "这个词在语料库中很少见",
+          "is_answer": true
+        },
+        {
+          "option": "这个词没有任何意义"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一个是词形还原工具？",
+      "options": [
+        {
+          "option": "雪球除梗器"
+        },
+        {
+          "option": "词网",
+          "is_answer": true
+        },
+        {
+          "option": "NLTK 波特斯泰默"
+        },
+        {
+          "option": "正则表达式"
+        }
+      ]
+    },
+    {
+      "question": "词袋模型的主要局限性是什么？",
+      "options": [
+        {
+          "option": "它需要太多的内存"
+        },
+        {
+          "option": "它忽略了上下文和单词顺序",
+          "is_answer": true
+        },
+        {
+          "option": "它无法处理大型数据集"
+        },
+        {
+          "option": "实时处理速度太慢"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术使用字典将单词还原为其基本形式？",
+      "options": [
+        {
+          "option": "词形还原",
+          "is_answer": true
+        },
+        {
+          "option": "词干提取"
+        },
+        {
+          "option": "矢量化"
+        },
+        {
+          "option": "代币化"
+        }
+      ]
+    },
+    {
+      "question": "NLP 中的词向量代表什么？",
+      "options": [
+        {
+          "option": "单词的语法标签"
+        },
+        {
+          "option": "单词在字典中的位置"
+        },
+        {
+          "option": "单词含义的数字表示",
+          "is_answer": true
+        },
+        {
+          "option": "一个词在句子中出现的频率"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是词干算法？",
+      "options": [
+        {
+          "option": "手套"
+        },
+        {
+          "option": "快速文本"
+        },
+        {
+          "option": "词向量"
+        },
+        {
+          "option": "波特·斯特默",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NLP 中的语料库是什么？",
+      "options": [
+        {
+          "option": "一种机器学习模型"
+        },
+        {
+          "option": "停用词列表"
+        },
+        {
+          "option": "大量文本文档集合",
+          "is_answer": true
+        },
+        {
+          "option": "一句话"
+        }
+      ]
+    },
+    {
+      "question": "分词器的输出是什么？",
+      "options": [
+        {
+          "option": "文本摘要"
+        },
+        {
+          "option": "代币列表",
+          "is_answer": true
+        },
+        {
+          "option": "单个向量"
+        },
+        {
+          "option": "语法树"
+        }
+      ]
+    },
+    {
+      "question": "使用 TF-IDF 的好处是什么？",
+      "options": [
+        {
+          "option": "它惩罚那些携带很少信息的常用词",
+          "is_answer": true
+        },
+        {
+          "option": "它创建密集向量"
+        },
+        {
+          "option": "计算成本低廉"
+        },
+        {
+          "option": "它完美地捕捉了词序"
+        }
+      ]
+    },
+    {
+      "question": "词嵌入的主要目标是什么？",
+      "options": [
+        {
+          "option": "将单词映射到实数向量",
+          "is_answer": true
+        },
+        {
+          "option": "删除标点符号"
+        },
+        {
+          "option": "计算单词数"
+        },
+        {
+          "option": "将文本翻译成另一种语言"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是标准化技术的示例？",
+      "options": [
+        {
+          "option": "TF-IDF"
+        },
+        {
+          "option": "代币化"
+        },
+        {
+          "option": "词袋"
+        },
+        {
+          "option": "词干提取",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "词嵌入中的“维度”指的是什么？",
+      "options": [
+        {
+          "option": "停用词数量"
+        },
+        {
+          "option": "文本长度"
+        },
+        {
+          "option": "文件数量"
+        },
+        {
+          "option": "向量空间的大小",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在强化学习中，做出决策并与环境交互的实体是什么？",
+      "options": [
+        {
+          "option": "代理",
+          "is_answer": true
+        },
+        {
+          "option": "状态"
+        },
+        {
+          "option": "奖励"
+        },
+        {
+          "option": "政策"
+        }
+      ]
+    },
+    {
+      "question": "RL 中的哪个组件定义了代理用来确定下一步操作的策略？",
+      "options": [
+        {
+          "option": "奖励功能"
+        },
+        {
+          "option": "政策",
+          "is_answer": true
+        },
+        {
+          "option": "状态空间"
+        },
+        {
+          "option": "环境"
+        }
+      ]
+    },
+    {
+      "question": "强化学习智能体的主要目标是什么？",
+      "options": [
+        {
+          "option": "最大化累积奖励",
+          "is_answer": true
+        },
+        {
+          "option": "避免环境相互作用"
+        },
+        {
+          "option": "随机化行动"
+        },
+        {
+          "option": "最小化状态空间"
+        }
+      ]
+    },
+    {
+      "question": "在Q-Learning中，Q值代表什么？",
+      "options": [
+        {
+          "option": "当前状态概率"
+        },
+        {
+          "option": "动作总数"
+        },
+        {
+          "option": "某个状态中某个动作的预期未来奖励",
+          "is_answer": true
+        },
+        {
+          "option": "代理速度"
+        }
+      ]
+    },
+    {
+      "question": "强化学习模型中人工智能偏差的常见原因是什么？",
+      "options": [
+        {
+          "option": "有偏差的训练数据或奖励函数",
+          "is_answer": true
+        },
+        {
+          "option": "高CPU速度"
+        },
+        {
+          "option": "线程太多"
+        },
+        {
+          "option": "内存容量大"
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了代理可能处于的所有可能情况的集合？",
+      "options": [
+        {
+          "option": "行动空间"
+        },
+        {
+          "option": "政策空间"
+        },
+        {
+          "option": "状态空间",
+          "is_answer": true
+        },
+        {
+          "option": "奖励空间"
+        }
+      ]
+    },
+    {
+      "question": "强化学习中的“探索与利用”困境是什么？",
+      "options": [
+        {
+          "option": "在尝试新操作或使用已知的最佳操作之间进行选择",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 和 GPU 之间的选择"
+        },
+        {
+          "option": "在数据和内存之间进行选择"
+        },
+        {
+          "option": "在道德和绩效之间做出选择"
+        }
+      ]
+    },
+    {
+      "question": "如何提高强化学习中模型的公平性？",
+      "options": [
+        {
+          "option": "通过忽略状态空间"
+        },
+        {
+          "option": "通过减少训练时间"
+        },
+        {
+          "option": "通过增加CPU核心数量"
+        },
+        {
+          "option": "通过审核奖励函数是否存在歧视性结果",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "强化学习的“奖励”是什么？",
+      "options": [
+        {
+          "option": "算法的执行速度"
+        },
+        {
+          "option": "输入数据格式"
+        },
+        {
+          "option": "指示操作成功的反馈信号",
+          "is_answer": true
+        },
+        {
+          "option": "代理的内存存储"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是无模型强化学习算法？",
+      "options": [
+        {
+          "option": "动态规划"
+        },
+        {
+          "option": "基于模型的规划"
+        },
+        {
+          "option": "Q-学习",
+          "is_answer": true
+        },
+        {
+          "option": "完美的环境模拟"
+        }
+      ]
+    },
+    {
+      "question": "“环境”在强化学习中的作用是什么？",
+      "options": [
+        {
+          "option": "它定义了道德政策"
+        },
+        {
+          "option": "它计算CPU使用率"
+        },
+        {
+          "option": "它根据代理的操作提供状态和奖励",
+          "is_answer": true
+        },
+        {
+          "option": "它存储代理的代码"
+        }
+      ]
+    },
+    {
+      "question": "为什么透明度在人工智能系统中很重要？",
+      "options": [
+        {
+          "option": "增加 RAM 使用量"
+        },
+        {
+          "option": "减少状态数量"
+        },
+        {
+          "option": "确保问责制和道德决策",
+          "is_answer": true
+        },
+        {
+          "option": "为了让算法运行得更快"
+        }
+      ]
+    },
+    {
+      "question": "RL 中的“策略”是什么？",
+      "options": [
+        {
+          "option": "记忆存储的一种"
+        },
+        {
+          "option": "从状态到动作的映射",
+          "is_answer": true
+        },
+        {
+          "option": "一个数据清理工具"
+        },
+        {
+          "option": "硬件组件"
+        }
+      ]
+    },
+    {
+      "question": "当 RL 智能体从有偏见的历史数据中学习时，会出现哪种道德问题？",
+      "options": [
+        {
+          "option": "CPU 延迟增加"
+        },
+        {
+          "option": "内存溢出"
+        },
+        {
+          "option": "社会不平等的持续存在",
+          "is_answer": true
+        },
+        {
+          "option": "算法语法错误"
+        }
+      ]
+    },
+    {
+      "question": "RL 中的“折扣因子”(gamma) 决定什么？",
+      "options": [
+        {
+          "option": "代理商数量"
+        },
+        {
+          "option": "未来奖励与即时奖励的重要性",
+          "is_answer": true
+        },
+        {
+          "option": "训练数据的大小"
+        },
+        {
+          "option": "CPU的速度"
+        }
+      ]
+    },
+    {
+      "question": "什么是强化学习中的“情节”？",
+      "options": [
+        {
+          "option": "一个记忆单位"
+        },
+        {
+          "option": "单个CPU周期"
+        },
+        {
+          "option": "从开始状态到终止状态的一系列状态和动作",
+          "is_answer": true
+        },
+        {
+          "option": "一种偏见"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术有助于减少 RL 模型中的偏差？",
+      "options": [
+        {
+          "option": "提高CPU时钟速度"
+        },
+        {
+          "option": "公平意识奖励塑造",
+          "is_answer": true
+        },
+        {
+          "option": "忽视环境"
+        },
+        {
+          "option": "添加更多随机噪声"
+        }
+      ]
+    },
+    {
+      "question": "RL 中的“状态”是什么？",
+      "options": [
+        {
+          "option": "代理目前状况的表述",
+          "is_answer": true
+        },
+        {
+          "option": "使用的 RAM 量"
+        },
+        {
+          "option": "算法的速度"
+        },
+        {
+          "option": "所有可能奖励的列表"
+        }
+      ]
+    },
+    {
+      "question": "为什么“奖励黑客”被视为道德和技术问题？",
+      "options": [
+        {
+          "option": "它使用了太多的 CPU 内存"
+        },
+        {
+          "option": "这使得代码过于复杂"
+        },
+        {
+          "option": "代理发现漏洞获取奖励却没有达到目标",
+          "is_answer": true
+        },
+        {
+          "option": "它阻止代理学习"
+        }
+      ]
+    },
+    {
+      "question": "强化学习算法的主要功能是什么？",
+      "options": [
+        {
+          "option": "删除环境"
+        },
+        {
+          "option": "通过反复试验学习最优策略",
+          "is_answer": true
+        },
+        {
+          "option": "将数据存储在 ROM 中"
+        },
+        {
+          "option": "提高CPU温度"
+        }
+      ]
+    }
+  ]
+}

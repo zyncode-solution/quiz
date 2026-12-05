@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "SLAM 中“循环闭合”过程的主要目的是什么？",
+      "options": [
+        {
+          "option": "压缩点云数据"
+        },
+        {
+          "option": "提高相机的帧速率"
+        },
+        {
+          "option": "校准 IMU 传感器"
+        },
+        {
+          "option": "通过识别以前访问过的位置来纠正累积的漂移",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Visual SLAM中常用哪种特征提取算法来识别关键点？",
+      "options": [
+        {
+          "option": "HTML5"
+        },
+        {
+          "option": "MPEG-4"
+        },
+        {
+          "option": "ORB（定向FAST和旋转BRIEF）",
+          "is_answer": true
+        },
+        {
+          "option": "JPEG"
+        }
+      ]
+    },
+    {
+      "question": "SLAM 中的“点云”是什么？",
+      "options": [
+        {
+          "option": "天气状况的一种"
+        },
+        {
+          "option": "一种无线通信方法"
+        },
+        {
+          "option": "基于云的存储服务"
+        },
+        {
+          "option": "空间中代表环境 3D 结构的一组数据点",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM 系统的“前端”主要处理什么？",
+      "options": [
+        {
+          "option": "全球地图优化"
+        },
+        {
+          "option": "闭环检测"
+        },
+        {
+          "option": "传感器数据处理和特征跟踪",
+          "is_answer": true
+        },
+        {
+          "option": "导航路径规划"
+        }
+      ]
+    },
+    {
+      "question": "“视觉里程计”的主要挑战是什么？",
+      "options": [
+        {
+          "option": "电池使用率高"
+        },
+        {
+          "option": "缺乏颜色支持"
+        },
+        {
+          "option": "互联网连接速度慢"
+        },
+        {
+          "option": "随着时间的推移累积误差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种传感器对于在 VIO（视觉惯性里程计）中提供方向数据至关重要？",
+      "options": [
+        {
+          "option": "麦克风"
+        },
+        {
+          "option": "温度计"
+        },
+        {
+          "option": "晴雨表"
+        },
+        {
+          "option": "陀螺仪",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM中“捆绑调整”的目的是什么？",
+      "options": [
+        {
+          "option": "删除旧地图数据"
+        },
+        {
+          "option": "增加图像的亮度"
+        },
+        {
+          "option": "同时细化 3D 结构和相机姿势",
+          "is_answer": true
+        },
+        {
+          "option": "连接到 Wi-Fi 网络"
+        }
+      ]
+    },
+    {
+      "question": "SLAM 中的“关键帧”是什么？",
+      "options": [
+        {
+          "option": "视频的第一帧"
+        },
+        {
+          "option": "损坏的数据帧"
+        },
+        {
+          "option": "用于表示地图中特定位置的选定框架",
+          "is_answer": true
+        },
+        {
+          "option": "不包含任何功能的框架"
+        }
+      ]
+    },
+    {
+      "question": "在 SLAM 中，“后端”优化通常涉及什么？",
+      "options": [
+        {
+          "option": "基于图形的优化以最大限度地减少错误",
+          "is_answer": true
+        },
+        {
+          "option": "预处理原始传感器数据"
+        },
+        {
+          "option": "从相机捕获图像"
+        },
+        {
+          "option": "向用户显示地图"
+        }
+      ]
+    },
+    {
+      "question": "在 SLAM 中使用 IMU 的主要优点是什么？",
+      "options": [
+        {
+          "option": "它取代了对相机的需求"
+        },
+        {
+          "option": "它增加了存储容量"
+        },
+        {
+          "option": "即使视觉跟踪失败，它也能提供高频运动数据",
+          "is_answer": true
+        },
+        {
+          "option": "它使相机防水"
+        }
+      ]
+    },
+    {
+      "question": "什么是视觉 SLAM 中的“特征匹配”？",
+      "options": [
+        {
+          "option": "调整相机焦距"
+        },
+        {
+          "option": "删除重复图像"
+        },
+        {
+          "option": "更改地图的颜色"
+        },
+        {
+          "option": "寻找不同帧中特征之间的对应关系",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪些是 SLAM 中的常见问题？",
+      "options": [
+        {
+          "option": "无线连接"
+        },
+        {
+          "option": "快速处理"
+        },
+        {
+          "option": "高分辨率"
+        },
+        {
+          "option": "漂移",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "加速度计在 SLAM 系统中的作用是什么？",
+      "options": [
+        {
+          "option": "测量湿度"
+        },
+        {
+          "option": "测量温度"
+        },
+        {
+          "option": "测量线性加速度",
+          "is_answer": true
+        },
+        {
+          "option": "测量光强度"
+        }
+      ]
+    },
+    {
+      "question": "SLAM 中的“姿势”是什么？",
+      "options": [
+        {
+          "option": "物体的颜色"
+        },
+        {
+          "option": "图像文件的大小"
+        },
+        {
+          "option": "处理器的速度"
+        },
+        {
+          "option": "传感器在 3D 空间中的位置和方向",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM中的“密集建图”指的是什么？",
+      "options": [
+        {
+          "option": "创建整个环境的详细 3D 重建",
+          "is_answer": true
+        },
+        {
+          "option": "仅绘制几个点"
+        },
+        {
+          "option": "仅映射天花板"
+        },
+        {
+          "option": "仅映射地板"
+        }
+      ]
+    },
+    {
+      "question": "SLAM 算法的主要输出是什么？",
+      "options": [
+        {
+          "option": "硬件规格列表"
+        },
+        {
+          "option": "环境地图和传感器轨迹",
+          "is_answer": true
+        },
+        {
+          "option": "压缩视频文件"
+        },
+        {
+          "option": "软件错误列表"
+        }
+      ]
+    },
+    {
+      "question": "什么是“视觉惯性里程计”(VIO)？",
+      "options": [
+        {
+          "option": "相机镜头的一种"
+        },
+        {
+          "option": "提高互联网速度的方法"
+        },
+        {
+          "option": "一种清洁相机传感器的方法"
+        },
+        {
+          "option": "视觉数据和惯性测量的融合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么“循环闭合”对于长期 SLAM 至关重要？",
+      "options": [
+        {
+          "option": "为了让地图看起来更好"
+        },
+        {
+          "option": "提高帧速率"
+        },
+        {
+          "option": "防止地图无限漂移",
+          "is_answer": true
+        },
+        {
+          "option": "为了节省电池寿命"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 SLAM 系统的常见输入？",
+      "options": [
+        {
+          "option": "打印机状态"
+        },
+        {
+          "option": "鼠标点击"
+        },
+        {
+          "option": "键盘输入"
+        },
+        {
+          "option": "相机图像",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "谁在 1994 年提出了“现实-虚拟连续体”？",
+      "options": [
+        {
+          "option": "保罗·米尔格拉姆",
+          "is_answer": true
+        },
+        {
+          "option": "史蒂夫·乔布斯"
+        },
+        {
+          "option": "马克·扎克伯格"
+        },
+        {
+          "option": "伊万·萨瑟兰"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术可以提供完全沉浸式的数字环境？",
+      "options": [
+        {
+          "option": "虚拟现实",
+          "is_answer": true
+        },
+        {
+          "option": "混合现实"
+        },
+        {
+          "option": "扩展现实"
+        },
+        {
+          "option": "增强现实"
+        }
+      ]
+    },
+    {
+      "question": "增强现实（AR）的主要特点是什么？",
+      "options": [
+        {
+          "option": "数字覆盖现实世界",
+          "is_answer": true
+        },
+        {
+          "option": "仅全息投影"
+        },
+        {
+          "option": "与数字对象的物理交互"
+        },
+        {
+          "option": "与现实完全隔离"
+        }
+      ]
+    },
+    {
+      "question": "在混合现实（MR）中，关键的交互功能是什么？",
+      "options": [
+        {
+          "option": "只有数字对象存在"
+        },
+        {
+          "option": "这是严格意义上的 2D 体验"
+        },
+        {
+          "option": "用户对现实世界完全视而不见"
+        },
+        {
+          "option": "数字和物理对象实时交互",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种设备是虚拟现实耳机的典型示例？",
+      "options": [
+        {
+          "option": "谷歌眼镜"
+        },
+        {
+          "option": "魔法跳跃"
+        },
+        {
+          "option": "元任务",
+          "is_answer": true
+        },
+        {
+          "option": "微软全息镜头"
+        }
+      ]
+    },
+    {
+      "question": "增强现实在现实-虚拟连续体中处于什么位置？",
+      "options": [
+        {
+          "option": "正好在中间"
+        },
+        {
+          "option": "更接近真实环境",
+          "is_answer": true
+        },
+        {
+          "option": "更接近虚拟环境"
+        },
+        {
+          "option": "连续体之外"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术要求用户佩戴与物理世界隔绝的耳机？",
+      "options": [
+        {
+          "option": "增强现实"
+        },
+        {
+          "option": "网页浏览"
+        },
+        {
+          "option": "虚拟现实",
+          "is_answer": true
+        },
+        {
+          "option": "混合现实"
+        }
+      ]
+    },
+    {
+      "question": "AR和MR的主要区别是什么？",
+      "options": [
+        {
+          "option": "没有什么区别"
+        },
+        {
+          "option": "AR比MR贵"
+        },
+        {
+          "option": "AR 始终是 3D，而 MR 是 2D"
+        },
+        {
+          "option": "MR 允许数字和物理对象之间的交互",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是增强现实的常见用例？",
+      "options": [
+        {
+          "option": "全尺寸飞行模拟"
+        },
+        {
+          "option": "VR远程手术"
+        },
+        {
+          "option": "家具放置应用程序",
+          "is_answer": true
+        },
+        {
+          "option": "完全虚拟的游戏"
+        }
+      ]
+    },
+    {
+      "question": "VR 中的“沉浸”一词指的是什么？",
+      "options": [
+        {
+          "option": "屏幕亮度"
+        },
+        {
+          "option": "互联网连接速度"
+        },
+        {
+          "option": "身临其境的虚拟世界的感觉",
+          "is_answer": true
+        },
+        {
+          "option": "耳机重量"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术经常用于在安全环境中培训外科医生？",
+      "options": [
+        {
+          "option": "虚拟现实",
+          "is_answer": true
+        },
+        {
+          "option": "增强现实"
+        },
+        {
+          "option": "标准视频"
+        },
+        {
+          "option": "静态图像"
+        }
+      ]
+    },
+    {
+      "question": "混合现实背景下的“全息图”是什么？",
+      "options": [
+        {
+          "option": "VR耳机的一种"
+        },
+        {
+          "option": "看似存在于物理空间中的 3D 数字对象",
+          "is_answer": true
+        },
+        {
+          "option": "实体机器人"
+        },
+        {
+          "option": "墙上的 2D 照片"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 VR 系统的关键组成部分？",
+      "options": [
+        {
+          "option": "头戴式显示器",
+          "is_answer": true
+        },
+        {
+          "option": "纸质地图"
+        },
+        {
+          "option": "投影仪屏幕"
+        },
+        {
+          "option": "物理键盘"
+        }
+      ]
+    },
+    {
+      "question": "现实-虚拟连续体的主要目标是什么？",
+      "options": [
+        {
+          "option": "对不同级别的数字集成进行分类",
+          "is_answer": true
+        },
+        {
+          "option": "销售更多 VR 耳机"
+        },
+        {
+          "option": "定义互联网速度"
+        },
+        {
+          "option": "测量屏幕分辨率"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术可以让用户在数字内容叠加的同时看到现实世界？",
+      "options": [
+        {
+          "option": "虚拟现实"
+        },
+        {
+          "option": "完全沉浸式体验"
+        },
+        {
+          "option": "增强现实",
+          "is_answer": true
+        },
+        {
+          "option": "闭环虚拟现实"
+        }
+      ]
+    },
+    {
+      "question": "VR 采用的常见挑战是什么？",
+      "options": [
+        {
+          "option": "缺电"
+        },
+        {
+          "option": "阳光太多"
+        },
+        {
+          "option": "晕车",
+          "is_answer": true
+        },
+        {
+          "option": "软件重量"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是 AR 应用程序的示例？",
+      "options": [
+        {
+          "option": "Oculus 主页"
+        },
+        {
+          "option": "SteamVR"
+        },
+        {
+          "option": "虚拟桌面"
+        },
+        {
+          "option": "精灵宝可梦GO",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“扩展现实”（XR）包含什么？",
+      "options": [
+        {
+          "option": "仅限虚拟现实"
+        },
+        {
+          "option": "AR、VR 和 MR",
+          "is_answer": true
+        },
+        {
+          "option": "仅限增强现实"
+        },
+        {
+          "option": "仅限 2D 游戏"
+        }
+      ]
+    },
+    {
+      "question": "VR/AR 中常用哪种传感器来跟踪头部运动？",
+      "options": [
+        {
+          "option": "陀螺仪",
+          "is_answer": true
+        },
+        {
+          "option": "扬声器"
+        },
+        {
+          "option": "麦克风"
+        },
+        {
+          "option": "触摸板"
+        }
+      ]
+    },
+    {
+      "question": "在连续体的背景下，最右端是什么？",
+      "options": [
+        {
+          "option": "增强现实"
+        },
+        {
+          "option": "虚拟现实",
+          "is_answer": true
+        },
+        {
+          "option": "真实环境"
+        },
+        {
+          "option": "混合现实"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 AR 中使用的基准标记的主要示例？",
+      "options": [
+        {
+          "option": "加速度计数据"
+        },
+        {
+          "option": "GPS坐标"
+        },
+        {
+          "option": "环境光传感器"
+        },
+        {
+          "option": "阿鲁科标记",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "与基于标记的 AR 相比，无标记 AR 的主要优势是什么？",
+      "options": [
+        {
+          "option": "更快的渲染速度"
+        },
+        {
+          "option": "更高的跟踪精度"
+        },
+        {
+          "option": "无需物理目标",
+          "is_answer": true
+        },
+        {
+          "option": "更低的电池消耗"
+        }
+      ]
+    },
+    {
+      "question": "无标记 AR 中的表面平面检测通常使用哪种技术？",
+      "options": [
+        {
+          "option": "条码识别"
+        },
+        {
+          "option": "二维码扫描"
+        },
+        {
+          "option": "SLAM（同步定位和建图）",
+          "is_answer": true
+        },
+        {
+          "option": "图像目标跟踪"
+        }
+      ]
+    },
+    {
+      "question": "基于标记的 AR 的常见限制是什么？",
+      "options": [
+        {
+          "option": "仅适用于黑暗环境"
+        },
+        {
+          "option": "无法追踪 3D 物体"
+        },
+        {
+          "option": "需要高速互联网"
+        },
+        {
+          "option": "需要预先打印的图像或图案",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "对于无标记 AR 跟踪设备在空间中的移动来说，哪个传感器最关键？",
+      "options": [
+        {
+          "option": "温度传感器"
+        },
+        {
+          "option": "IMU（惯性测量单元）",
+          "is_answer": true
+        },
+        {
+          "option": "晴雨表"
+        },
+        {
+          "option": "麦克风"
+        }
+      ]
+    },
+    {
+      "question": "QR 码在基于标记的 AR 中的主要功能是什么？",
+      "options": [
+        {
+          "option": "延长电池寿命"
+        },
+        {
+          "option": "充当跟踪锚",
+          "is_answer": true
+        },
+        {
+          "option": "压缩 3D 模型"
+        },
+        {
+          "option": "增加屏幕亮度"
+        }
+      ]
+    },
+    {
+      "question": "哪种环境对无标记 AR 最具挑战性？",
+      "options": [
+        {
+          "option": "有树的公园"
+        },
+        {
+          "option": "毫无特色的纯白色墙壁",
+          "is_answer": true
+        },
+        {
+          "option": "有家具的办公室"
+        },
+        {
+          "option": "一个有很多物品的房间"
+        }
+      ]
+    },
+    {
+      "question": "AR 背景下的“基准”指的是什么？",
+      "options": [
+        {
+          "option": "云服务器"
+        },
+        {
+          "option": "相机镜头的一种"
+        },
+        {
+          "option": "软件更新"
+        },
+        {
+          "option": "参考点或物体",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是无标记 AR 开发的流行框架？",
+      "options": [
+        {
+          "option": "HTML5"
+        },
+        {
+          "option": "CSS3"
+        },
+        {
+          "option": "ARKit",
+          "is_answer": true
+        },
+        {
+          "option": "SQL"
+        }
+      ]
+    },
+    {
+      "question": "在基于标记的 AR 中使用图像目标的主要好处是什么？",
+      "options": [
+        {
+          "option": "无限追踪范围"
+        },
+        {
+          "option": "高稳定性、易识别",
+          "is_answer": true
+        },
+        {
+          "option": "不需要相机"
+        },
+        {
+          "option": "无需灯光即可工作"
+        }
+      ]
+    },
+    {
+      "question": "无标记 AR 如何处理光照变化？",
+      "options": [
+        {
+          "option": "它立即停止工作"
+        },
+        {
+          "option": "它需要一个物理标记"
+        },
+        {
+          "option": "它只能在完全黑暗的情况下工作"
+        },
+        {
+          "option": "它使用环境光估计",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是基于标记的 AR 的要求？",
+      "options": [
+        {
+          "option": "物理控制器"
+        },
+        {
+          "option": "VR耳机"
+        },
+        {
+          "option": "高速 5G 连接"
+        },
+        {
+          "option": "用于捕捉标记的相机",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "特征点在无标记 AR 中的作用是什么？",
+      "options": [
+        {
+          "option": "播放背景音乐"
+        },
+        {
+          "option": "提高屏幕分辨率"
+        },
+        {
+          "option": "为设备充电"
+        },
+        {
+          "option": "映射环境几何图形",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种 AR 类型更适合室内导航？",
+      "options": [
+        {
+          "option": "无标记增强现实",
+          "is_answer": true
+        },
+        {
+          "option": "静态图像AR"
+        },
+        {
+          "option": "纯音频 AR"
+        },
+        {
+          "option": "基于标记的 AR"
+        }
+      ]
+    },
+    {
+      "question": "无标记 AR 中的“自然特征”是什么？",
+      "options": [
+        {
+          "option": "场景中独特的纹理或边缘",
+          "is_answer": true
+        },
+        {
+          "option": "特定颜色标记"
+        },
+        {
+          "option": "物理塑料标签"
+        },
+        {
+          "option": "打印的二维码"
+        }
+      ]
+    },
+    {
+      "question": "哪种设备组件对于标记 AR 和无标记 AR 都是必不可少的？",
+      "options": [
+        {
+          "option": "心率监测器"
+        },
+        {
+          "option": "相机",
+          "is_answer": true
+        },
+        {
+          "option": "热传感器"
+        },
+        {
+          "option": "投影仪"
+        }
+      ]
+    },
+    {
+      "question": "ArUco 和 QR 码之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "ArUco 针对姿态估计进行了优化",
+          "is_answer": true
+        },
+        {
+          "option": "QR 码是 3D 的"
+        },
+        {
+          "option": "二维码更快"
+        },
+        {
+          "option": "ArUco 仅适用于文本"
+        }
+      ]
+    },
+    {
+      "question": "为什么无标记 AR 被认为更具沉浸感？",
+      "options": [
+        {
+          "option": "它与现实世界无缝集成",
+          "is_answer": true
+        },
+        {
+          "option": "它使用更高分辨率"
+        },
+        {
+          "option": "它需要更少的处理能力"
+        },
+        {
+          "option": "无需屏幕即可工作"
+        }
+      ]
+    },
+    {
+      "question": "无标记 AR 中“遮挡”的目的是什么？",
+      "options": [
+        {
+          "option": "使物体更亮"
+        },
+        {
+          "option": "为了加快互联网速度"
+        },
+        {
+          "option": "检测用户语音"
+        },
+        {
+          "option": "将虚拟对象隐藏在真实对象后面",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是基于标记的 AR 的常见用例？",
+      "options": [
+        {
+          "option": "室内测绘"
+        },
+        {
+          "option": "天气预报"
+        },
+        {
+          "option": "实时导航"
+        },
+        {
+          "option": "产品包装互动",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 AR 跟踪的背景下，6DoF 代表什么？",
+      "options": [
+        {
+          "option": "帧的六个数据点"
+        },
+        {
+          "option": "六自由度",
+          "is_answer": true
+        },
+        {
+          "option": "六度保真度"
+        },
+        {
+          "option": "焦点的六个维度"
+        }
+      ]
+    },
+    {
+      "question": "哪种传感器主要用于移动 AR 中基于 SLAM 的跟踪？",
+      "options": [
+        {
+          "option": "晴雨表"
+        },
+        {
+          "option": "温度计"
+        },
+        {
+          "option": "湿度计"
+        },
+        {
+          "option": "相机",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 中空间锚定的主要目的是什么？",
+      "options": [
+        {
+          "option": "更改数字叠加的颜色"
+        },
+        {
+          "option": "提高设备的电池寿命"
+        },
+        {
+          "option": "将虚拟对象固定在现实世界的特定位置",
+          "is_answer": true
+        },
+        {
+          "option": "提高应用程序的帧速率"
+        }
+      ]
+    },
+    {
+      "question": "SLAM在AR技术中代表什么？",
+      "options": [
+        {
+          "option": "空间位置和运动"
+        },
+        {
+          "option": "同步镜头和运动"
+        },
+        {
+          "option": "同步定位和测绘",
+          "is_answer": true
+        },
+        {
+          "option": "系统光和区域映射"
+        }
+      ]
+    },
+    {
+      "question": "哪个组件有助于跟踪设备在 3D 空间中的方向？",
+      "options": [
+        {
+          "option": "IMU（惯性测量单元）",
+          "is_answer": true
+        },
+        {
+          "option": "麦克风"
+        },
+        {
+          "option": "手电筒"
+        },
+        {
+          "option": "扬声器"
+        }
+      ]
+    },
+    {
+      "question": "在 AR 中实现毫米级精度的主要挑战是什么？",
+      "options": [
+        {
+          "option": "音频质量"
+        },
+        {
+          "option": "传感器噪声和漂移",
+          "is_answer": true
+        },
+        {
+          "option": "屏幕亮度"
+        },
+        {
+          "option": "网速低"
+        }
+      ]
+    },
+    {
+      "question": "哪个过程涉及识别环境中的特征点？",
+      "options": [
+        {
+          "option": "音频渲染"
+        },
+        {
+          "option": "数据压缩"
+        },
+        {
+          "option": "特征提取",
+          "is_answer": true
+        },
+        {
+          "option": "网络延迟"
+        }
+      ]
+    },
+    {
+      "question": "AR 跟踪中的“漂移”是什么？",
+      "options": [
+        {
+          "option": "相机移动速度"
+        },
+        {
+          "option": "虚拟物体的亮度"
+        },
+        {
+          "option": "随着时间的推移累积的位置误差",
+          "is_answer": true
+        },
+        {
+          "option": "设备的声音"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术可以让 AR 理解现实世界的几何形状？",
+      "options": [
+        {
+          "option": "近场通信"
+        },
+        {
+          "option": "蓝牙"
+        },
+        {
+          "option": "无线网络"
+        },
+        {
+          "option": "深度传感",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“Pose”在 AR 中的作用是什么？",
+      "options": [
+        {
+          "option": "定义相机的位置和方向",
+          "is_answer": true
+        },
+        {
+          "option": "设备的电池电量"
+        },
+        {
+          "option": "虚拟物体的颜色"
+        },
+        {
+          "option": "屏幕尺寸"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一种是空间测绘的常用方法？",
+      "options": [
+        {
+          "option": "像素过滤"
+        },
+        {
+          "option": "点云生成",
+          "is_answer": true
+        },
+        {
+          "option": "音频采样"
+        },
+        {
+          "option": "网络包交换"
+        }
+      ]
+    },
+    {
+      "question": "6DoF 跟踪允许用户做什么？",
+      "options": [
+        {
+          "option": "仅放大和缩小"
+        },
+        {
+          "option": "仅旋转设备"
+        },
+        {
+          "option": "更改背景颜色"
+        },
+        {
+          "option": "在 3D 空间中自由移动，同时 AR 对象保持固定",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是计算机视觉中的“特征点”？",
+      "options": [
+        {
+          "option": "全黑的像素"
+        },
+        {
+          "option": "声音频率"
+        },
+        {
+          "option": "图像中用于跟踪的独特点",
+          "is_answer": true
+        },
+        {
+          "option": "设备上的一个按钮"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一项对于维持空间锚点至关重要？",
+      "options": [
+        {
+          "option": "蓝牙连接"
+        },
+        {
+          "option": "屏幕分辨率"
+        },
+        {
+          "option": "持续追踪",
+          "is_answer": true
+        },
+        {
+          "option": "高速互联网"
+        }
+      ]
+    },
+    {
+      "question": "IMU 在 AR 中的主要功能是什么？",
+      "options": [
+        {
+          "option": "显示图像"
+        },
+        {
+          "option": "测量加速度和角速度",
+          "is_answer": true
+        },
+        {
+          "option": "连接到 Wi-Fi"
+        },
+        {
+          "option": "录音"
+        }
+      ]
+    },
+    {
+      "question": "AR 中的“遮挡”是什么意思？",
+      "options": [
+        {
+          "option": "AR应用程序的大小"
+        },
+        {
+          "option": "虚拟物体被现实世界物体隐藏",
+          "is_answer": true
+        },
+        {
+          "option": "屏幕亮度"
+        },
+        {
+          "option": "处理器的速度"
+        }
+      ]
+    },
+    {
+      "question": "AR 中通常使用哪种坐标系？",
+      "options": [
+        {
+          "option": "球坐标系"
+        },
+        {
+          "option": "二进制坐标系"
+        },
+        {
+          "option": "极坐标系"
+        },
+        {
+          "option": "笛卡尔坐标系",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 中“重新定位”的目的是什么？",
+      "options": [
+        {
+          "option": "更新应用程序版本"
+        },
+        {
+          "option": "调节音量"
+        },
+        {
+          "option": "更改用户配置文件"
+        },
+        {
+          "option": "跟踪丢失后恢复设备的位置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种传感器有助于检测到表面的距离？",
+      "options": [
+        {
+          "option": "光传感器"
+        },
+        {
+          "option": "接近传感器"
+        },
+        {
+          "option": "磁传感器"
+        },
+        {
+          "option": "深度传感器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "6DoF 相对于 3DoF 的主要优点是什么？",
+      "options": [
+        {
+          "option": "允许在 3D 空间中移动，而不仅仅是旋转",
+          "is_answer": true
+        },
+        {
+          "option": "它需要更少的电池"
+        },
+        {
+          "option": "实施起来更便宜"
+        },
+        {
+          "option": "无需相机即可工作"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术使用透明波导将数字图像叠加到现实世界上？",
+      "options": [
+        {
+          "option": "虚拟现实"
+        },
+        {
+          "option": "光学透视",
+          "is_answer": true
+        },
+        {
+          "option": "全息投影"
+        },
+        {
+          "option": "视频直通"
+        }
+      ]
+    },
+    {
+      "question": "哪种设备是视频直通耳机的典型示例？",
+      "options": [
+        {
+          "option": "魔法飞跃2"
+        },
+        {
+          "option": "苹果视觉专业版",
+          "is_answer": true
+        },
+        {
+          "option": "Vuzix刀片"
+        },
+        {
+          "option": "微软HoloLens 2"
+        }
+      ]
+    },
+    {
+      "question": "视频直通相对于光学透视的主要优点是什么？",
+      "options": [
+        {
+          "option": "能够完美融合数字和现实世界的照明",
+          "is_answer": true
+        },
+        {
+          "option": "重量更轻"
+        },
+        {
+          "option": "更低的延迟"
+        },
+        {
+          "option": "不依赖相机"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术可以让用户直接通过玻璃或镜头看到现实世界？",
+      "options": [
+        {
+          "option": "光学透视",
+          "is_answer": true
+        },
+        {
+          "option": "投影映射"
+        },
+        {
+          "option": "视频直通"
+        },
+        {
+          "option": "全虚拟现实"
+        }
+      ]
+    },
+    {
+      "question": "光学透视耳机的常见限制是什么？",
+      "options": [
+        {
+          "option": "缺乏深度知觉"
+        },
+        {
+          "option": "需要互联网连接"
+        },
+        {
+          "option": "视野有限和透明度问题",
+          "is_answer": true
+        },
+        {
+          "option": "高功耗"
+        }
+      ]
+    },
+    {
+      "question": "视频直通耳机依靠哪个组件来捕捉现实世界？",
+      "options": [
+        {
+          "option": "全息镜"
+        },
+        {
+          "option": "波导"
+        },
+        {
+          "option": "外接摄像头",
+          "is_answer": true
+        },
+        {
+          "option": "透明玻璃"
+        }
+      ]
+    },
+    {
+      "question": "哪款耳机是光学透视技术的著名示例？",
+      "options": [
+        {
+          "option": "元任务 3"
+        },
+        {
+          "option": "PlayStation VR2"
+        },
+        {
+          "option": "微软全息镜头",
+          "is_answer": true
+        },
+        {
+          "option": "苹果视觉专业版"
+        }
+      ]
+    },
+    {
+      "question": "视频直通耳机面临的主要挑战是什么？",
+      "options": [
+        {
+          "option": "设备重量"
+        },
+        {
+          "option": "现实世界的移动和显示之间的延迟",
+          "is_answer": true
+        },
+        {
+          "option": "电池寿命"
+        },
+        {
+          "option": "屏幕分辨率"
+        }
+      ]
+    },
+    {
+      "question": "在光学透视中，数字内容如何与现实世界结合？",
+      "options": [
+        {
+          "option": "通过录制视频和叠加图形"
+        },
+        {
+          "option": "完全屏蔽现实世界"
+        },
+        {
+          "option": "通过使用镜子来反射屏幕"
+        },
+        {
+          "option": "通过波导将光投射到用户的眼睛中",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "从技术上讲，哪种类型的耳机可以用作完整的虚拟现实设备？",
+      "options": [
+        {
+          "option": "单目增强现实"
+        },
+        {
+          "option": "智能眼镜"
+        },
+        {
+          "option": "视频直通",
+          "is_answer": true
+        },
+        {
+          "option": "光学透视"
+        }
+      ]
+    },
+    {
+      "question": "光学透视耳机的主要优点是什么？",
+      "options": [
+        {
+          "option": "更好的色彩准确度"
+        },
+        {
+          "option": "无需数字处理的现实世界的自然视图",
+          "is_answer": true
+        },
+        {
+          "option": "成本更低"
+        },
+        {
+          "option": "更高分辨率的视频"
+        }
+      ]
+    },
+    {
+      "question": "为什么视频直通耳机对于混合现实通常感觉更加身临其境？",
+      "options": [
+        {
+          "option": "它们更轻"
+        },
+        {
+          "option": "它们可以完全遮挡现实世界以混合数字对象",
+          "is_answer": true
+        },
+        {
+          "option": "他们有更好的电池寿命"
+        },
+        {
+          "option": "它们的制造成本更低"
+        }
+      ]
+    },
+    {
+      "question": "光学透视中引导光线的主要部件是什么？",
+      "options": [
+        {
+          "option": "图形处理器"
+        },
+        {
+          "option": "OLED显示屏"
+        },
+        {
+          "option": "相机传感器"
+        },
+        {
+          "option": "波导",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种耳机使用摄像头将外部世界传送到用户的眼睛中？",
+      "options": [
+        {
+          "option": "谷歌眼镜"
+        },
+        {
+          "option": "魔法跳跃1"
+        },
+        {
+          "option": "元任务 3",
+          "is_answer": true
+        },
+        {
+          "option": "全息透镜2"
+        }
+      ]
+    },
+    {
+      "question": "关于数字对象的光学透视的常见问题是什么？",
+      "options": [
+        {
+          "option": "它们不可能显得真正不透明",
+          "is_answer": true
+        },
+        {
+          "option": "它们不断闪烁"
+        },
+        {
+          "option": "它们太小了"
+        },
+        {
+          "option": "它们太亮了"
+        }
+      ]
+    },
+    {
+      "question": "通常认为哪种技术对于行走来说更安全？",
+      "options": [
+        {
+          "option": "光学透视",
+          "is_answer": true
+        },
+        {
+          "option": "以上都不是"
+        },
+        {
+          "option": "全虚拟现实"
+        },
+        {
+          "option": "视频直通"
+        }
+      ]
+    },
+    {
+      "question": "视频直通耳机中摄像头的主要功能是什么？",
+      "options": [
+        {
+          "option": "给电池充电"
+        },
+        {
+          "option": "捕捉真实世界并将其显示在内部屏幕上",
+          "is_answer": true
+        },
+        {
+          "option": "追踪眼球运动"
+        },
+        {
+          "option": "提供音频反馈"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是视频直通的缺点？",
+      "options": [
+        {
+          "option": "不能在室内使用"
+        },
+        {
+          "option": "需要有线连接"
+        },
+        {
+          "option": "无法显示数字对象"
+        },
+        {
+          "option": "取决于相机质量和处理速度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的应用通常首选光学透视耳机？",
+      "options": [
+        {
+          "option": "沉浸式游戏"
+        },
+        {
+          "option": "社交媒体过滤器"
+        },
+        {
+          "option": "完整的 VR 电影"
+        },
+        {
+          "option": "工业和企业AR",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果断电，视频直通耳机中的现实世界视图会发生什么变化？",
+      "options": [
+        {
+          "option": "用户看到一条警告消息"
+        },
+        {
+          "option": "用户透过玻璃看到现实世界"
+        },
+        {
+          "option": "用户什么也看不到（黑屏）",
+          "is_answer": true
+        },
+        {
+          "option": "用户看到静态图像"
+        }
+      ]
+    },
+    {
+      "question": "Apple 开发了哪个框架用于在 iOS 上构建增强现实体验？",
+      "options": [
+        {
+          "option": "乌福里亚"
+        },
+        {
+          "option": "AR核心"
+        },
+        {
+          "option": "统一增强现实"
+        },
+        {
+          "option": "ARKit",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 Google 框架为 Android 设备提供 AR 功能？",
+      "options": [
+        {
+          "option": "场景工具包"
+        },
+        {
+          "option": "ARKit"
+        },
+        {
+          "option": "AR核心",
+          "is_answer": true
+        },
+        {
+          "option": "现实套件"
+        }
+      ]
+    },
+    {
+      "question": "现代 Apple AR 设备中 LiDAR 扫描仪的主要用途是什么？",
+      "options": [
+        {
+          "option": "电池优化"
+        },
+        {
+          "option": "实时网格生成",
+          "is_answer": true
+        },
+        {
+          "option": "音频空间化"
+        },
+        {
+          "option": "屏幕亮度控制"
+        }
+      ]
+    },
+    {
+      "question": "哪个 ARCore 功能允许设备了解相机视图中物体的距离？",
+      "options": [
+        {
+          "option": "平面检测"
+        },
+        {
+          "option": "深度API",
+          "is_answer": true
+        },
+        {
+          "option": "运动追踪"
+        },
+        {
+          "option": "云锚"
+        }
+      ]
+    },
+    {
+      "question": "哪个 Apple 框架是专为 AR 开发而设计的高级引擎？",
+      "options": [
+        {
+          "option": "雪碧套件"
+        },
+        {
+          "option": "现实套件",
+          "is_answer": true
+        },
+        {
+          "option": "金属"
+        },
+        {
+          "option": "场景工具包"
+        }
+      ]
+    },
+    {
+      "question": "ARCore 中的环境 HDR 有助于实现什么目标？",
+      "options": [
+        {
+          "option": "渲染速度更快"
+        },
+        {
+          "option": "更高分辨率"
+        },
+        {
+          "option": "更好的电池寿命"
+        },
+        {
+          "option": "真实的照明估计",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARCore 使用哪种技术来检测水平和垂直表面？",
+      "options": [
+        {
+          "option": "图像识别"
+        },
+        {
+          "option": "平面检测",
+          "is_answer": true
+        },
+        {
+          "option": "激光雷达网格"
+        },
+        {
+          "option": "人脸追踪"
+        }
+      ]
+    },
+    {
+      "question": "SceneKit在苹果生态中的主要作用是什么？",
+      "options": [
+        {
+          "option": "用户认证"
+        },
+        {
+          "option": "网络通讯"
+        },
+        {
+          "option": "3D场景渲染",
+          "is_answer": true
+        },
+        {
+          "option": "数据库管理"
+        }
+      ]
+    },
+    {
+      "question": "ARKit 主要使用哪些传感器数据进行运动跟踪？",
+      "options": [
+        {
+          "option": "晴雨表"
+        },
+        {
+          "option": "IMU（加速度计/陀螺仪）",
+          "is_answer": true
+        },
+        {
+          "option": "麦克风"
+        },
+        {
+          "option": "环境光传感器"
+        }
+      ]
+    },
+    {
+      "question": "AR 中“遮挡”的目的是什么？",
+      "options": [
+        {
+          "option": "旋转物体"
+        },
+        {
+          "option": "使对象透明"
+        },
+        {
+          "option": "缩放对象"
+        },
+        {
+          "option": "虚拟物体被真实物体隐藏",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在Android上使用ARCore需要哪个框架？",
+      "options": [
+        {
+          "option": "ARKit SDK"
+        },
+        {
+          "option": "场景套件库"
+        },
+        {
+          "option": "适用于 AR 的 Google Play 服务",
+          "is_answer": true
+        },
+        {
+          "option": "RealityKit框架"
+        }
+      ]
+    },
+    {
+      "question": "ARKit 中的“世界追踪”指的是什么？",
+      "options": [
+        {
+          "option": "跟踪电池使用情况"
+        },
+        {
+          "option": "跟踪用户眼球运动"
+        },
+        {
+          "option": "跟踪设备在现实世界中的位置",
+          "is_answer": true
+        },
+        {
+          "option": "跟踪互联网速度"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 ARCore Depth API 的关键功能？",
+      "options": [
+        {
+          "option": "基于深度的碰撞检测",
+          "is_answer": true
+        },
+        {
+          "option": "蓝牙配对"
+        },
+        {
+          "option": "语音识别"
+        },
+        {
+          "option": "云存储"
+        }
+      ]
+    },
+    {
+      "question": "RealityKit 使用哪种文件格式存储 3D 资源？",
+      "options": [
+        {
+          "option": "OBJ"
+        },
+        {
+          "option": "美元Z",
+          "is_answer": true
+        },
+        {
+          "option": "FBX"
+        },
+        {
+          "option": "STL"
+        }
+      ]
+    },
+    {
+      "question": "AR 框架中“光估计”的主要功能是什么？",
+      "options": [
+        {
+          "option": "测量室温"
+        },
+        {
+          "option": "检测用户手势"
+        },
+        {
+          "option": "计算设备方向"
+        },
+        {
+          "option": "将虚拟光与现实世界光相匹配",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪些平台支持ARKit？",
+      "options": [
+        {
+          "option": "Windows 手机"
+        },
+        {
+          "option": "黑莓操作系统"
+        },
+        {
+          "option": "安卓"
+        },
+        {
+          "option": "iOS系统",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARCore 的“云锚点”有什么功能？",
+      "options": [
+        {
+          "option": "离线数据存储"
+        },
+        {
+          "option": "更快的互联网连接"
+        },
+        {
+          "option": "跨设备共享 AR 体验",
+          "is_answer": true
+        },
+        {
+          "option": "改进的相机分辨率"
+        }
+      ]
+    },
+    {
+      "question": "RealityKit 中的哪个组件处理虚拟对象的物理特性？",
+      "options": [
+        {
+          "option": "光组件"
+        },
+        {
+          "option": "物理主体组件",
+          "is_answer": true
+        },
+        {
+          "option": "网格组件"
+        },
+        {
+          "option": "变换组件"
+        }
+      ]
+    },
+    {
+      "question": "在 ARKit 中使用 LiDAR 的主要优势是什么？",
+      "options": [
+        {
+          "option": "更好的音频质量"
+        },
+        {
+          "option": "减小应用程序大小"
+        },
+        {
+          "option": "即时表面放置",
+          "is_answer": true
+        },
+        {
+          "option": "电池寿命更长"
+        }
+      ]
+    },
+    {
+      "question": "ARCore 运行需要满足哪些条件？",
+      "options": [
+        {
+          "option": "物理键盘"
+        },
+        {
+          "option": "外置GPU"
+        },
+        {
+          "option": "高速5G"
+        },
+        {
+          "option": "运动传感器数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "增强现实中平面检测的主要目的是什么？",
+      "options": [
+        {
+          "option": "提高应用程序中的音频质量"
+        },
+        {
+          "option": "延长设备的电池寿命"
+        },
+        {
+          "option": "识别地板和墙壁等平坦表面",
+          "is_answer": true
+        },
+        {
+          "option": "跟踪用户的眼球运动"
+        }
+      ]
+    },
+    {
+      "question": "哪种传感器最常用于移动 AR 中的平面检测？",
+      "options": [
+        {
+          "option": "扬声器"
+        },
+        {
+          "option": "相机和IMU",
+          "is_answer": true
+        },
+        {
+          "option": "蓝牙"
+        },
+        {
+          "option": "麦克风"
+        }
+      ]
+    },
+    {
+      "question": "当用户的手经过启用了遮挡的 AR 对象前面时会发生什么？",
+      "options": [
+        {
+          "option": "手挡住了物体的视线",
+          "is_answer": true
+        },
+        {
+          "option": "手变得透明"
+        },
+        {
+          "option": "物体改变形状"
+        },
+        {
+          "option": "物体完全消失"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的表面通常被检测为水平面？",
+      "options": [
+        {
+          "option": "墙"
+        },
+        {
+          "option": "地板或桌子",
+          "is_answer": true
+        },
+        {
+          "option": "天花板转角"
+        },
+        {
+          "option": "弧形玻璃"
+        }
+      ]
+    },
+    {
+      "question": "准确的环境遮挡的主要挑战是什么？",
+      "options": [
+        {
+          "option": "音频延迟"
+        },
+        {
+          "option": "屏幕亮度"
+        },
+        {
+          "option": "深度估计",
+          "is_answer": true
+        },
+        {
+          "option": "网络速度"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是 AR 中的垂直平面？",
+      "options": [
+        {
+          "option": "一个桌面"
+        },
+        {
+          "option": "一层"
+        },
+        {
+          "option": "一堵墙",
+          "is_answer": true
+        },
+        {
+          "option": "一块地毯"
+        }
+      ]
+    },
+    {
+      "question": "什么技术可以帮助 AR 设备了解物体的距离？",
+      "options": [
+        {
+          "option": "Wi-Fi 三角测量"
+        },
+        {
+          "option": "触觉反馈"
+        },
+        {
+          "option": "深度传感",
+          "is_answer": true
+        },
+        {
+          "option": "蓝牙配对"
+        }
+      ]
+    },
+    {
+      "question": "为什么平面检测对于放置虚拟家具很重要？",
+      "options": [
+        {
+          "option": "从家具中播放音乐"
+        },
+        {
+          "option": "确保它正确地位于表面上",
+          "is_answer": true
+        },
+        {
+          "option": "使家具移动"
+        },
+        {
+          "option": "改变家具颜色"
+        }
+      ]
+    },
+    {
+      "question": "什么是“动态遮挡”？",
+      "options": [
+        {
+          "option": "需要绿屏的遮挡"
+        },
+        {
+          "option": "仅适用于墙壁的遮挡"
+        },
+        {
+          "option": "实时更新的遮挡",
+          "is_answer": true
+        },
+        {
+          "option": "静态遮挡"
+        }
+      ]
+    },
+    {
+      "question": "哪些因素会导致平面检测变得困难？",
+      "options": [
+        {
+          "option": "低光照条件",
+          "is_answer": true
+        },
+        {
+          "option": "清晰的音频"
+        },
+        {
+          "option": "高速互联网"
+        },
+        {
+          "option": "大屏幕尺寸"
+        }
+      ]
+    },
+    {
+      "question": "AR 背景下的“点云”是什么？",
+      "options": [
+        {
+          "option": "一种虚拟现实耳机"
+        },
+        {
+          "option": "云存储服务"
+        },
+        {
+          "option": "一款天气预报工具"
+        },
+        {
+          "option": "代表表面的一组数据点",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "遮挡如何提高 AR 沉浸感？",
+      "options": [
+        {
+          "option": "让虚拟物体感觉是现实世界的一部分",
+          "is_answer": true
+        },
+        {
+          "option": "通过提高帧速率"
+        },
+        {
+          "option": "通过添加更多虚拟对象"
+        },
+        {
+          "option": "通过改变背景音乐"
+        }
+      ]
+    },
+    {
+      "question": "特征点在平面检测中起什么作用？",
+      "options": [
+        {
+          "option": "连接到互联网"
+        },
+        {
+          "option": "播放音效"
+        },
+        {
+          "option": "跟踪用户的位置"
+        },
+        {
+          "option": "帮助识别表面的几何形状",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个表面通常最难被 AR 检测到？",
+      "options": [
+        {
+          "option": "高反射或透明表面",
+          "is_answer": true
+        },
+        {
+          "option": "铺有地毯的地板"
+        },
+        {
+          "option": "混凝土墙"
+        },
+        {
+          "option": "一块木地板"
+        }
+      ]
+    },
+    {
+      "question": "“平面估计”指的是什么？",
+      "options": [
+        {
+          "option": "预测天气"
+        },
+        {
+          "option": "估算设备的价格"
+        },
+        {
+          "option": "测量用户的速度"
+        },
+        {
+          "option": "计算表面的方向和位置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么有纹理的表面比普通的白墙更适合平面检测？",
+      "options": [
+        {
+          "option": "提供更多的追踪特征点",
+          "is_answer": true
+        },
+        {
+          "option": "更容易清洁"
+        },
+        {
+          "option": "消耗更少的电池"
+        },
+        {
+          "option": "在相机上看起来更好"
+        }
+      ]
+    },
+    {
+      "question": "垂直平面检测的主要好处是什么？",
+      "options": [
+        {
+          "option": "有助于播放音乐"
+        },
+        {
+          "option": "允许将虚拟艺术品放置在墙上",
+          "is_answer": true
+        },
+        {
+          "option": "改善互联网连接"
+        },
+        {
+          "option": "提高屏幕分辨率"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是支持平面检测的常见 AR 框架？",
+      "options": [
+        {
+          "option": "HTML5"
+        },
+        {
+          "option": "ARKit 和 ARCore",
+          "is_answer": true
+        },
+        {
+          "option": "蟒蛇"
+        },
+        {
+          "option": "SQL"
+        }
+      ]
+    },
+    {
+      "question": "如果 AR 应用程序失去对飞机的追踪会发生什么？",
+      "options": [
+        {
+          "option": "相机停止工作"
+        },
+        {
+          "option": "手机关机"
+        },
+        {
+          "option": "虚拟物体可能会漂移或消失",
+          "is_answer": true
+        },
+        {
+          "option": "应用程序立即崩溃"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 在 AR 设备中代表什么？",
+      "options": [
+        {
+          "option": "光成像和远距离记录"
+        },
+        {
+          "option": "光强检测阵列"
+        },
+        {
+          "option": "激光综合数据范围"
+        },
+        {
+          "option": "光探测和测距",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种技术通过测量光从物体反射所需的时间来确定距离？",
+      "options": [
+        {
+          "option": "摄影测量"
+        },
+        {
+          "option": "飞行时间 (ToF)",
+          "is_answer": true
+        },
+        {
+          "option": "结构光"
+        },
+        {
+          "option": "立体视觉"
+        }
+      ]
+    },
+    {
+      "question": "现代 iPhone 和 iPad 上的 LiDAR 扫描仪的主要用途是什么？",
+      "options": [
+        {
+          "option": "创建环境的实时 3D 几何网格",
+          "is_answer": true
+        },
+        {
+          "option": "提高相机变焦能力"
+        },
+        {
+          "option": "增加屏幕亮度"
+        },
+        {
+          "option": "延长视频播放期间的电池寿命"
+        }
+      ]
+    },
+    {
+      "question": "哪种方法将已知的光图案投射到表面上来计算深度？",
+      "options": [
+        {
+          "option": "雷达"
+        },
+        {
+          "option": "飞行时间"
+        },
+        {
+          "option": "超声波传感"
+        },
+        {
+          "option": "结构光",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 深度传感中的“点云”是什么？",
+      "options": [
+        {
+          "option": "表示对象 3D 形状的数据点的集合",
+          "is_answer": true
+        },
+        {
+          "option": "AR资产的一种云存储"
+        },
+        {
+          "option": "AR数据传输的网络协议"
+        },
+        {
+          "option": "AR滤镜中使用的视觉效果"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 如何改善 AR 体验？",
+      "options": [
+        {
+          "option": "通过实现更快、更准确的表面检测和遮挡",
+          "is_answer": true
+        },
+        {
+          "option": "通过提高 AR 应用程序的音频质量"
+        },
+        {
+          "option": "通过提高显示器的帧速率"
+        },
+        {
+          "option": "通过减轻设备的重量"
+        }
+      ]
+    },
+    {
+      "question": "AR 中的“遮挡”是什么？",
+      "options": [
+        {
+          "option": "AR 物体移动的速度"
+        },
+        {
+          "option": "虚拟光源的亮度"
+        },
+        {
+          "option": "当虚拟对象隐藏在现实世界对象后面时",
+          "is_answer": true
+        },
+        {
+          "option": "相机标定过程"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 传感器通常使用哪种光谱进行深度传感？",
+      "options": [
+        {
+          "option": "紫外线（UV）"
+        },
+        {
+          "option": "红外线（IR）",
+          "is_answer": true
+        },
+        {
+          "option": "可见蓝光"
+        },
+        {
+          "option": "微波炉"
+        }
+      ]
+    },
+    {
+      "question": "AR 开发中的“网格”是什么？",
+      "options": [
+        {
+          "option": "一种视频文件压缩方法"
+        },
+        {
+          "option": "由多边形组成的表面的 3D 表示",
+          "is_answer": true
+        },
+        {
+          "option": "无线连接的一种"
+        },
+        {
+          "option": "AR 软件库"
+        }
+      ]
+    },
+    {
+      "question": "为什么 ToF 通常是移动 AR 的首选？",
+      "options": [
+        {
+          "option": "它可以透过坚固的墙壁看到"
+        },
+        {
+          "option": "它结构紧凑，在各种照明条件下都能正常工作",
+          "is_answer": true
+        },
+        {
+          "option": "它不需要电源"
+        },
+        {
+          "option": "它比标准相机便宜"
+        }
+      ]
+    },
+    {
+      "question": "泛光照明器在深度传感系统中的作用是什么？",
+      "options": [
+        {
+          "option": "发射宽光束红外光照亮场景",
+          "is_answer": true
+        },
+        {
+          "option": "拍摄高分辨率照片"
+        },
+        {
+          "option": "稳定相机图像"
+        },
+        {
+          "option": "为 AR 体验录制音频"
+        }
+      ]
+    },
+    {
+      "question": "激光雷达在 AR 领域的局限性是什么？",
+      "options": [
+        {
+          "option": "与远程工业激光雷达相比，范围有限",
+          "is_answer": true
+        },
+        {
+          "option": "它需要持续的互联网连接"
+        },
+        {
+          "option": "不能很好地检测透明物体"
+        },
+        {
+          "option": "它只能在完全黑暗的情况下工作"
+        }
+      ]
+    },
+    {
+      "question": "“深度图”代表什么？",
+      "options": [
+        {
+          "option": "每个像素值代表距传感器的距离的图像",
+          "is_answer": true
+        },
+        {
+          "option": "图像的颜色强度"
+        },
+        {
+          "option": "已安装的 AR 应用程序列表"
+        },
+        {
+          "option": "用户位置的地图"
+        }
+      ]
+    },
+    {
+      "question": "哪个组件负责处理来自 LiDAR 传感器的原始数据？",
+      "options": [
+        {
+          "option": "扬声器系统"
+        },
+        {
+          "option": "该设备的图像信号处理器 (ISP) 和神经引擎",
+          "is_answer": true
+        },
+        {
+          "option": "屏幕显示驱动程序"
+        },
+        {
+          "option": "电池"
+        }
+      ]
+    },
+    {
+      "question": "与标准的基于相机的深度估计相比，使用 LiDAR 的主要优势是什么？",
+      "options": [
+        {
+          "option": "在不同的照明条件下具有更高的精度和速度",
+          "is_answer": true
+        },
+        {
+          "option": "制造成本更便宜"
+        },
+        {
+          "option": "它提供更高分辨率的彩色图像"
+        },
+        {
+          "option": "它消耗更少的电力"
+        }
+      ]
+    },
+    {
+      "question": "AR 背景下的“SLAM”是什么？",
+      "options": [
+        {
+          "option": "传感器级增强映射"
+        },
+        {
+          "option": "简单的光分析方法"
+        },
+        {
+          "option": "系统定位和运动"
+        },
+        {
+          "option": "同步定位和测绘",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 传感器如何处理反射表面？",
+      "options": [
+        {
+          "option": "它将它们变成固体"
+        },
+        {
+          "option": "它完全忽略它们"
+        },
+        {
+          "option": "由于光散射，可能很难获得准确的读数",
+          "is_answer": true
+        },
+        {
+          "option": "它适用于所有镜子"
+        }
+      ]
+    },
+    {
+      "question": "结构光系统中“点投影仪”的用途是什么？",
+      "options": [
+        {
+          "option": "测量房间的温度"
+        },
+        {
+          "option": "相机镜头对焦"
+        },
+        {
+          "option": "跟踪用户的眼球运动"
+        },
+        {
+          "option": "将红外点网格投影到场景上",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪些 AR 功能严重依赖深度传感数据？",
+      "options": [
+        {
+          "option": "改变背景颜色"
+        },
+        {
+          "option": "基于物理的交互（例如，虚拟球在真实地板上弹跳）",
+          "is_answer": true
+        },
+        {
+          "option": "播放背景音乐"
+        },
+        {
+          "option": "发送短信"
+        }
+      ]
+    },
+    {
+      "question": "AR 中实时几何网格划分的主要好处是什么？",
+      "options": [
+        {
+          "option": "它减少了应用程序的大小"
+        },
+        {
+          "option": "它允许虚拟对象与物理环境进行真实的交互",
+          "is_answer": true
+        },
+        {
+          "option": "它使设备充电速度更快"
+        },
+        {
+          "option": "它提高了互联网速度"
+        }
+      ]
+    },
+    {
+      "question": "Google Glass 首次向早期采用者提供是在哪一年？",
+      "options": [
+        {
+          "option": "2013",
+          "is_answer": true
+        },
+        {
+          "option": "2015"
+        },
+        {
+          "option": "2010"
+        },
+        {
+          "option": "2018"
+        }
+      ]
+    },
+    {
+      "question": "雷朋 Meta 智能眼镜明显缺少哪项功能？",
+      "options": [
+        {
+          "option": "语音助手"
+        },
+        {
+          "option": "音频扬声器"
+        },
+        {
+          "option": "一体化显示",
+          "is_answer": true
+        },
+        {
+          "option": "内置摄像头"
+        }
+      ]
+    },
+    {
+      "question": "Snap Spectacles 使用什么光学技术来投影图像？",
+      "options": [
+        {
+          "option": "电子墨水"
+        },
+        {
+          "option": "显像管"
+        },
+        {
+          "option": "液晶面板"
+        },
+        {
+          "option": "波导",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪家公司与 Meta 合作打造了他们广受欢迎的智能眼镜？",
+      "options": [
+        {
+          "option": "雷朋",
+          "is_answer": true
+        },
+        {
+          "option": "普拉达"
+        },
+        {
+          "option": "古驰"
+        },
+        {
+          "option": "奥克利"
+        }
+      ]
+    },
+    {
+      "question": "雷朋 Meta 眼镜上的摄像头的主要用途是什么？",
+      "options": [
+        {
+          "option": "眼球追踪"
+        },
+        {
+          "option": "夜视仪"
+        },
+        {
+          "option": "视网膜扫描"
+        },
+        {
+          "option": "拍摄照片和视频",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "智能眼镜中常用哪种传感器进行头部追踪？",
+      "options": [
+        {
+          "option": "盖革计数器"
+        },
+        {
+          "option": "温度计"
+        },
+        {
+          "option": "晴雨表"
+        },
+        {
+          "option": "IMU（惯性测量单元）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 在智能眼镜中代表什么？",
+      "options": [
+        {
+          "option": "增强现实",
+          "is_answer": true
+        },
+        {
+          "option": "人工现实"
+        },
+        {
+          "option": "先进机器人技术"
+        },
+        {
+          "option": "自动路由"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是智能眼镜电池寿命面临的常见挑战？",
+      "options": [
+        {
+          "option": "外形尺寸小",
+          "is_answer": true
+        },
+        {
+          "option": "屏幕亮度高"
+        },
+        {
+          "option": "重量级"
+        },
+        {
+          "option": "缺乏无线网络"
+        }
+      ]
+    },
+    {
+      "question": "波导技术在AR眼镜中的主要优势是什么？",
+      "options": [
+        {
+          "option": "笨重的设计"
+        },
+        {
+          "option": "高功耗"
+        },
+        {
+          "option": "薄而透明的显示屏",
+          "is_answer": true
+        },
+        {
+          "option": "低分辨率"
+        }
+      ]
+    },
+    {
+      "question": "智能眼镜常用哪种输入法？",
+      "options": [
+        {
+          "option": "鼠标"
+        },
+        {
+          "option": "语音命令",
+          "is_answer": true
+        },
+        {
+          "option": "物理键盘"
+        },
+        {
+          "option": "操纵杆"
+        }
+      ]
+    },
+    {
+      "question": "智能眼镜中骨传导音频的主要用途是什么？",
+      "options": [
+        {
+          "option": "私密聆听，不遮挡耳朵",
+          "is_answer": true
+        },
+        {
+          "option": "降噪"
+        },
+        {
+          "option": "录音"
+        },
+        {
+          "option": "放大外部声音"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司开发了“眼镜”品牌？",
+      "options": [
+        {
+          "option": "快照公司",
+          "is_answer": true
+        },
+        {
+          "option": "元"
+        },
+        {
+          "option": "苹果"
+        },
+        {
+          "option": "谷歌"
+        }
+      ]
+    },
+    {
+      "question": "带摄像头的智能眼镜常见的隐私问题是什么？",
+      "options": [
+        {
+          "option": "蓝牙范围"
+        },
+        {
+          "option": "数据存储大小"
+        },
+        {
+          "option": "电池过热"
+        },
+        {
+          "option": "未经同意对人进行录音",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Ray-Ban Meta 眼镜中的“AI”主要帮助什么？",
+      "options": [
+        {
+          "option": "上下文信息和分析",
+          "is_answer": true
+        },
+        {
+          "option": "框架调整"
+        },
+        {
+          "option": "镜片染色"
+        },
+        {
+          "option": "硬件散热"
+        }
+      ]
+    },
+    {
+      "question": "智能眼镜镜框通常使用哪种材料来保持轻量化？",
+      "options": [
+        {
+          "option": "钢"
+        },
+        {
+          "option": "TR90 尼龙",
+          "is_answer": true
+        },
+        {
+          "option": "混凝土"
+        },
+        {
+          "option": "铅"
+        }
+      ]
+    },
+    {
+      "question": "智能眼镜上的LED指示灯有什么作用？",
+      "options": [
+        {
+          "option": "蓝牙配对"
+        },
+        {
+          "option": "Wi-Fi 信号强度"
+        },
+        {
+          "option": "信令记录状态",
+          "is_answer": true
+        },
+        {
+          "option": "充电状态"
+        }
+      ]
+    },
+    {
+      "question": "智能眼镜与手机同步需要哪种连接标准？",
+      "options": [
+        {
+          "option": "红外线"
+        },
+        {
+          "option": "蓝牙",
+          "is_answer": true
+        },
+        {
+          "option": "以太网"
+        },
+        {
+          "option": "卫星"
+        }
+      ]
+    },
+    {
+      "question": "“智能眼镜”进军消费市场的首要目标是什么？",
+      "options": [
+        {
+          "option": "医疗手术"
+        },
+        {
+          "option": "重工业制造"
+        },
+        {
+          "option": "免提数字交互",
+          "is_answer": true
+        },
+        {
+          "option": "完全取代智能手机"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是现代智能眼镜的共同特征？",
+      "options": [
+        {
+          "option": "内置麦克风",
+          "is_answer": true
+        },
+        {
+          "option": "内置打印机"
+        },
+        {
+          "option": "内置投影仪"
+        },
+        {
+          "option": "内置硬盘"
+        }
+      ]
+    },
+    {
+      "question": "智能眼镜充电盒的用途是什么？",
+      "options": [
+        {
+          "option": "清洁镜片"
+        },
+        {
+          "option": "为了防雨"
+        },
+        {
+          "option": "存放眼镜并为其充电",
+          "is_answer": true
+        },
+        {
+          "option": "存储数据"
+        }
+      ]
+    },
+    {
+      "question": "HRTF 在空间音频中代表什么？",
+      "options": [
+        {
+          "option": "人体共振跟踪滤波器"
+        },
+        {
+          "option": "头部相关传递函数",
+          "is_answer": true
+        },
+        {
+          "option": "高分辨率时间频率"
+        },
+        {
+          "option": "触觉响应传输领域"
+        }
+      ]
+    },
+    {
+      "question": "哪种物理现象描述了声波如何与人耳形状相互作用以提供方向提示？",
+      "options": [
+        {
+          "option": "折射率"
+        },
+        {
+          "option": "声学共振",
+          "is_answer": true
+        },
+        {
+          "option": "多普勒效应"
+        },
+        {
+          "option": "衍射极限"
+        }
+      ]
+    },
+    {
+      "question": "在 AR 中，将虚拟声源锚定到固定的物理坐标的主要目的是什么？",
+      "options": [
+        {
+          "option": "当用户移动时保持空间一致性",
+          "is_answer": true
+        },
+        {
+          "option": "改变声音的频率"
+        },
+        {
+          "option": "增加音频的音量"
+        },
+        {
+          "option": "减少AR设备的电池消耗"
+        }
+      ]
+    },
+    {
+      "question": "哪个提示主要负责大脑在水平面上定位声音的能力？",
+      "options": [
+        {
+          "option": "视觉视差"
+        },
+        {
+          "option": "耳间时差 (ITD)",
+          "is_answer": true
+        },
+        {
+          "option": "触觉反馈"
+        },
+        {
+          "option": "环境本底噪声"
+        }
+      ]
+    },
+    {
+      "question": "耳廓在空间音频感知中的作用是什么？",
+      "options": [
+        {
+          "option": "将数字信号转换为模拟信号"
+        },
+        {
+          "option": "放大低频声音"
+        },
+        {
+          "option": "过滤声音以提供垂直定位提示",
+          "is_answer": true
+        },
+        {
+          "option": "追踪头部运动"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术对于在 AR 耳机中创建逼真的 3D 音景至关重要？",
+      "options": [
+        {
+          "option": "立体声声像"
+        },
+        {
+          "option": "双耳音频渲染",
+          "is_answer": true
+        },
+        {
+          "option": "单声道输出"
+        },
+        {
+          "option": "低通滤波"
+        }
+      ]
+    },
+    {
+      "question": "当用户佩戴耳机时，HRTF 配置文件会发生什么变化？",
+      "options": [
+        {
+          "option": "应用于音频信号来模拟3D空间",
+          "is_answer": true
+        },
+        {
+          "option": "它被单声道信号取代"
+        },
+        {
+          "option": "禁用它以节省处理能力"
+        },
+        {
+          "option": "AR软件会忽略它"
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了声源相对于听者移动时声音频率的变化？",
+      "options": [
+        {
+          "option": "相位取消"
+        },
+        {
+          "option": "多普勒效应",
+          "is_answer": true
+        },
+        {
+          "option": "声学阴影"
+        },
+        {
+          "option": "共振转移"
+        }
+      ]
+    },
+    {
+      "question": "AR 中的“声学遮挡”是什么？",
+      "options": [
+        {
+          "option": "声音从虚拟墙壁反射"
+        },
+        {
+          "option": "音频和视频的同步"
+        },
+        {
+          "option": "AR环境完全安静"
+        },
+        {
+          "option": "当虚拟物体位于物理物体后面时声音消音",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么头部跟踪对于 AR 中的空间音频很重要？",
+      "options": [
+        {
+          "option": "校准麦克风灵敏度"
+        },
+        {
+          "option": "提高AR显示的视觉分辨率"
+        },
+        {
+          "option": "提高互联网连接速度"
+        },
+        {
+          "option": "当用户转动头部时更新 HRTF 过滤器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是实现 AR 空间音频的主要挑战？",
+      "options": [
+        {
+          "option": "无法使用耳机"
+        },
+        {
+          "option": "处理 HRTF 滤波器的计算延迟",
+          "is_answer": true
+        },
+        {
+          "option": "虚拟环境中没有声音"
+        },
+        {
+          "option": "缺乏数字音频文件"
+        }
+      ]
+    },
+    {
+      "question": "什么是空间音频中的“近场效应”？",
+      "options": [
+        {
+          "option": "大房间里的回声"
+        },
+        {
+          "option": "两个扬声器之间的距离"
+        },
+        {
+          "option": "麦克风里的风声"
+        },
+        {
+          "option": "当声源非常靠近耳朵时声音感知的变化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个频率范围受外耳（耳廓）形状的影响最大？",
+      "options": [
+        {
+          "option": "次声频率"
+        },
+        {
+          "option": "低频"
+        },
+        {
+          "option": "高频",
+          "is_answer": true
+        },
+        {
+          "option": "次低音频率"
+        }
+      ]
+    },
+    {
+      "question": "AR 中“声学混响”的用途是什么？",
+      "options": [
+        {
+          "option": "模拟物理环境的声学效果",
+          "is_answer": true
+        },
+        {
+          "option": "压缩音频文件大小"
+        },
+        {
+          "option": "使音频声音更大"
+        },
+        {
+          "option": "消除背景噪音"
+        }
+      ]
+    },
+    {
+      "question": "在音频中“双耳”是什么意思？",
+      "options": [
+        {
+          "option": "用两只耳朵录制或再现声音",
+          "is_answer": true
+        },
+        {
+          "option": "一种数字音频压缩"
+        },
+        {
+          "option": "仅使用一个麦克风"
+        },
+        {
+          "option": "仅通过扬声器播放的声音"
+        }
+      ]
+    },
+    {
+      "question": "哪个因素通常不用于计算空间音频定位？",
+      "options": [
+        {
+          "option": "耳间电平差"
+        },
+        {
+          "option": "头部相关传递函数"
+        },
+        {
+          "option": "耳间时差"
+        },
+        {
+          "option": "虚拟物体的颜色",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 游戏中空间音频的主要优势是什么？",
+      "options": [
+        {
+          "option": "更快的游戏加载时间"
+        },
+        {
+          "option": "改进的图形渲染"
+        },
+        {
+          "option": "较低的硬件要求"
+        },
+        {
+          "option": "增强沉浸感和情境意识",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HRTF 如何帮助垂直声音定位？",
+      "options": [
+        {
+          "option": "通过改变声音的音量"
+        },
+        {
+          "option": "通过增加低音响应"
+        },
+        {
+          "option": "通过使用光传感器"
+        },
+        {
+          "option": "通过根据海拔修改频谱",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是“耳间高度差”(ILD)？",
+      "options": [
+        {
+          "option": "两耳之间的时间延迟"
+        },
+        {
+          "option": "音调的差异"
+        },
+        {
+          "option": "扬声器音质的差异"
+        },
+        {
+          "option": "两耳之间声音强度的差异",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个设备组件对于移动 AR 中准确的空间音频至关重要？",
+      "options": [
+        {
+          "option": "相机镜头光圈"
+        },
+        {
+          "option": "电池容量"
+        },
+        {
+          "option": "屏幕亮度传感器"
+        },
+        {
+          "option": "IMU（惯性测量单元）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在制造过程中使用 AR 进行免提装配指南的主要好处是什么？",
+      "options": [
+        {
+          "option": "纸质说明书的要求"
+        },
+        {
+          "option": "装配速度较慢"
+        },
+        {
+          "option": "降低技术人员错误率",
+          "is_answer": true
+        },
+        {
+          "option": "工具的物理重量增加"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司因使用 AR 进行复杂线束组装而闻名？",
+      "options": [
+        {
+          "option": "苹果"
+        },
+        {
+          "option": "麦当劳"
+        },
+        {
+          "option": "Netflix"
+        },
+        {
+          "option": "波音公司",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 叠加在工业维护中的主要用途是什么？",
+      "options": [
+        {
+          "option": "将数字信息投射到物理设备上",
+          "is_answer": true
+        },
+        {
+          "option": "自动对机器进行物理修复"
+        },
+        {
+          "option": "录制音频用于培训目的"
+        },
+        {
+          "option": "遮挡技术人员对机器的视线"
+        }
+      ]
+    },
+    {
+      "question": "现场服务中的免提 AR 通常使用哪些硬件？",
+      "options": [
+        {
+          "option": "标准台式电脑"
+        },
+        {
+          "option": "传统固定电话"
+        },
+        {
+          "option": "智能眼镜或AR耳机",
+          "is_answer": true
+        },
+        {
+          "option": "纸质蓝图"
+        }
+      ]
+    },
+    {
+      "question": "AR 如何减少现场服务中的出差需求？",
+      "options": [
+        {
+          "option": "通过让机器自我修复"
+        },
+        {
+          "option": "通过启用远程故障排除",
+          "is_answer": true
+        },
+        {
+          "option": "通过减少工厂中的机器数量"
+        },
+        {
+          "option": "通过将技术人员传送到现场"
+        }
+      ]
+    },
+    {
+      "question": "与传统手动相比，AR 引导装配的主要优势是什么？",
+      "options": [
+        {
+          "option": "缺乏更新"
+        },
+        {
+          "option": "物理杂乱增加"
+        },
+        {
+          "option": "印刷成本较高"
+        },
+        {
+          "option": "实时视觉引导",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种技术可以让专家利用技术人员的视野？",
+      "options": [
+        {
+          "option": "虚拟现实"
+        },
+        {
+          "option": "AR远程标注",
+          "is_answer": true
+        },
+        {
+          "option": "人工智能"
+        },
+        {
+          "option": "云计算"
+        }
+      ]
+    },
+    {
+      "question": "在工业环境中实施 AR 时常见的挑战是什么？",
+      "options": [
+        {
+          "option": "物理空间太大"
+        },
+        {
+          "option": "电池寿命过长"
+        },
+        {
+          "option": "缺乏数字数据"
+        },
+        {
+          "option": "连接和带宽要求",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 如何改善新技术人员的培训？",
+      "options": [
+        {
+          "option": "通过限制他们使用设备"
+        },
+        {
+          "option": "强迫他们阅读长篇教科书"
+        },
+        {
+          "option": "删除所有安全协议"
+        },
+        {
+          "option": "通过提供互动式、沉浸式学习",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR工业应用中的“免提”意味着什么？",
+      "options": [
+        {
+          "option": "无电运行"
+        },
+        {
+          "option": "无需软件即可操作"
+        },
+        {
+          "option": "无人操作"
+        },
+        {
+          "option": "无需手持设备即可操作",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 AR 在现场服务中改进的关键指标？",
+      "options": [
+        {
+          "option": "首次修复率",
+          "is_answer": true
+        },
+        {
+          "option": "茶歇次数"
+        },
+        {
+          "option": "纸张消耗"
+        },
+        {
+          "option": "办公室租金成本"
+        }
+      ]
+    },
+    {
+      "question": "“数字孪生”在 AR 辅助维护中的作用是什么？",
+      "options": [
+        {
+          "option": "清洁机器"
+        },
+        {
+          "option": "完全替换物理机"
+        },
+        {
+          "option": "提供用于模拟的虚拟副本",
+          "is_answer": true
+        },
+        {
+          "option": "存储物理备件"
+        }
+      ]
+    },
+    {
+      "question": "为什么 AR 对于复杂的布线任务非常有效？",
+      "options": [
+        {
+          "option": "它会阻止机器启动"
+        },
+        {
+          "option": "它消除了对电力的需求"
+        },
+        {
+          "option": "它使电线看不见"
+        },
+        {
+          "option": "它突出显示了精确的连接点",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在工业环境中使用 AR 的常见安全优势是什么？",
+      "options": [
+        {
+          "option": "忽略机器警报"
+        },
+        {
+          "option": "拆除所有安全装备"
+        },
+        {
+          "option": "增加人身危险"
+        },
+        {
+          "option": "危险视觉警告",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR如何在现场服务期间协助库存管理？",
+      "options": [
+        {
+          "option": "对技术人员隐藏库存"
+        },
+        {
+          "option": "通过视觉识别来识别零件",
+          "is_answer": true
+        },
+        {
+          "option": "通过删除库存数据库"
+        },
+        {
+          "option": "通过手动计算每个项目"
+        }
+      ]
+    },
+    {
+      "question": "远程专家协助的主要目标是什么？",
+      "options": [
+        {
+          "option": "让专家来做体力劳动"
+        },
+        {
+          "option": "增加现场技术人员数量"
+        },
+        {
+          "option": "无需出差即可更快地解决问题",
+          "is_answer": true
+        },
+        {
+          "option": "降低维修质量"
+        }
+      ]
+    },
+    {
+      "question": "AR 的哪个功能对于逐步组装最有用？",
+      "options": [
+        {
+          "option": "物理部件上的数字覆盖",
+          "is_answer": true
+        },
+        {
+          "option": "自动发送电子邮件"
+        },
+        {
+          "option": "背景音乐播放"
+        },
+        {
+          "option": "社交媒体整合"
+        }
+      ]
+    },
+    {
+      "question": "AR 背景下的“平视”显示器是什么？",
+      "options": [
+        {
+          "option": "需要鼠标的显示器"
+        },
+        {
+          "option": "显示在用户视线范围内的信息",
+          "is_answer": true
+        },
+        {
+          "option": "隐藏在视图之外的显示器"
+        },
+        {
+          "option": "仅在黑暗中工作的显示器"
+        }
+      ]
+    },
+    {
+      "question": "AR 对技术人员培训时间有何影响？",
+      "options": [
+        {
+          "option": "这使得训练变得不可能"
+        },
+        {
+          "option": "对训练时间没有影响"
+        },
+        {
+          "option": "它增加了训练时间"
+        },
+        {
+          "option": "它显着减少了训练时间",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在手术期间将 3D CT 扫描直接投影到患者解剖结构上的主要好处是什么？",
+      "options": [
+        {
+          "option": "增强外科医生的空间意识",
+          "is_answer": true
+        },
+        {
+          "option": "提高手术速度"
+        },
+        {
+          "option": "无需手术工具"
+        },
+        {
+          "option": "减少麻醉需求"
+        }
+      ]
+    },
+    {
+      "question": "AccuVein 等静脉查找器通常使用哪种技术来可视化皮下静脉？",
+      "options": [
+        {
+          "option": "磁共振"
+        },
+        {
+          "option": "X射线辐射"
+        },
+        {
+          "option": "近红外光",
+          "is_answer": true
+        },
+        {
+          "option": "超声波"
+        }
+      ]
+    },
+    {
+      "question": "AR手术模拟器如何改善医学生的培训？",
+      "options": [
+        {
+          "option": "通过降低医院电力成本"
+        },
+        {
+          "option": "完全取代医学教科书"
+        },
+        {
+          "option": "通过提供无风险的练习环境",
+          "is_answer": true
+        },
+        {
+          "option": "通过自动执行手术"
+        }
+      ]
+    },
+    {
+      "question": "“手术导航”系统的主要用途是什么？",
+      "options": [
+        {
+          "option": "引导与患者解剖结构相关的器械",
+          "is_answer": true
+        },
+        {
+          "option": "手术室消毒"
+        },
+        {
+          "option": "管理医院患者记录"
+        },
+        {
+          "option": "监测患者心率"
+        }
+      ]
+    },
+    {
+      "question": "哪种设备经常用于通过突出静脉来辅助放血？",
+      "options": [
+        {
+          "option": "精确静脉",
+          "is_answer": true
+        },
+        {
+          "option": "脉搏血氧仪"
+        },
+        {
+          "option": "核磁共振扫描仪"
+        },
+        {
+          "option": "心电图"
+        }
+      ]
+    },
+    {
+      "question": "实施 AR 进行实时手术指导的关键挑战是什么？",
+      "options": [
+        {
+          "option": "缺乏互联网接入"
+        },
+        {
+          "option": "患者隐私法"
+        },
+        {
+          "option": "手术衣成本高"
+        },
+        {
+          "option": "图像配准延迟",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR手术中的“图像配准”指的是什么？",
+      "options": [
+        {
+          "option": "将图像保存到数据库"
+        },
+        {
+          "option": "在医院登记患者"
+        },
+        {
+          "option": "打印 3D 模型"
+        },
+        {
+          "option": "将虚拟图像与物理解剖结构对齐",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 AR 在外科手术训练中的优势？",
+      "options": [
+        {
+          "option": "减少对外科医生的需求"
+        },
+        {
+          "option": "可重复的复杂场景",
+          "is_answer": true
+        },
+        {
+          "option": "消除人为错误"
+        },
+        {
+          "option": "增加手术时间"
+        }
+      ]
+    },
+    {
+      "question": "AR 手术耳机中常用什么类型的显示器？",
+      "options": [
+        {
+          "option": "光学透视显示",
+          "is_answer": true
+        },
+        {
+          "option": "不透明VR显示器"
+        },
+        {
+          "option": "标准电脑显示器"
+        },
+        {
+          "option": "投影仪屏幕"
+        }
+      ]
+    },
+    {
+      "question": "AR如何辅助微创手术？",
+      "options": [
+        {
+          "option": "用机器人取代外科医生"
+        },
+        {
+          "option": "通过冷却手术部位"
+        },
+        {
+          "option": "通过提供内部结构的“X 射线视觉”",
+          "is_answer": true
+        },
+        {
+          "option": "通过为患者提供音乐"
+        }
+      ]
+    },
+    {
+      "question": "标记在 AR 手术导航中的作用是什么？",
+      "options": [
+        {
+          "option": "为外科医生提供照明"
+        },
+        {
+          "option": "给手术器械贴上标签"
+        },
+        {
+          "option": "跟踪工具和解剖结构的位置",
+          "is_answer": true
+        },
+        {
+          "option": "出于合法目的记录手术"
+        }
+      ]
+    },
+    {
+      "question": "哪个医学领域从基于 AR 的手术导航中获益最多？",
+      "options": [
+        {
+          "option": "神经外科",
+          "is_answer": true
+        },
+        {
+          "option": "普通牙科"
+        },
+        {
+          "option": "验光"
+        },
+        {
+          "option": "皮肤科"
+        }
+      ]
+    },
+    {
+      "question": "将 AR 与 CT 扫描集成的主要目标是什么？",
+      "options": [
+        {
+          "option": "将诊断数据叠加到患者身上",
+          "is_answer": true
+        },
+        {
+          "option": "删除 CT 扫描文件"
+        },
+        {
+          "option": "将 CT 扫描打印在纸上"
+        },
+        {
+          "option": "将扫描件通过电子邮件发送给患者"
+        }
+      ]
+    },
+    {
+      "question": "为什么延迟是 AR 手术系统中的一个关键问题？",
+      "options": [
+        {
+          "option": "它可能会导致虚拟物体与真实物体之间的错位",
+          "is_answer": true
+        },
+        {
+          "option": "它使耳机太重"
+        },
+        {
+          "option": "它会增加电池消耗"
+        },
+        {
+          "option": "它阻止外科医生说话"
+        }
+      ]
+    },
+    {
+      "question": "手术模拟器中的“触觉反馈”提供什么？",
+      "options": [
+        {
+          "option": "触觉和阻力感",
+          "is_answer": true
+        },
+        {
+          "option": "视觉警报"
+        },
+        {
+          "option": "患者体温数据"
+        },
+        {
+          "option": "听觉警告"
+        }
+      ]
+    },
+    {
+      "question": "AR 在医学教育中的常见应用有哪些？",
+      "options": [
+        {
+          "option": "解剖可视化",
+          "is_answer": true
+        },
+        {
+          "option": "保险处理"
+        },
+        {
+          "option": "医院计费"
+        },
+        {
+          "option": "病人安排"
+        }
+      ]
+    },
+    {
+      "question": "使用 AR 进行静脉可视化的主要优势是什么？",
+      "options": [
+        {
+          "option": "降低针头成本"
+        },
+        {
+          "option": "更快的血液凝固"
+        },
+        {
+          "option": "提高静脉穿刺的成功率",
+          "is_answer": true
+        },
+        {
+          "option": "减少血液检查的需要"
+        }
+      ]
+    },
+    {
+      "question": "AR如何提高手术精度？",
+      "options": [
+        {
+          "option": "通过让外科医生更快"
+        },
+        {
+          "option": "通过减少照明需求"
+        },
+        {
+          "option": "通过提供实时指导覆盖",
+          "is_answer": true
+        },
+        {
+          "option": "通过自动清洁伤口"
+        }
+      ]
+    },
+    {
+      "question": "AR 手术中的“数字孪生”是什么？",
+      "options": [
+        {
+          "option": "第二手术室"
+        },
+        {
+          "option": "一套重复的手术工具"
+        },
+        {
+          "option": "患者解剖结构的虚拟复制品",
+          "is_answer": true
+        },
+        {
+          "option": "后备外科医生"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术可以让外科医生透过皮肤定位静脉？",
+      "options": [
+        {
+          "option": "红外静脉照明",
+          "is_answer": true
+        },
+        {
+          "option": "X射线成像"
+        },
+        {
+          "option": "激光手术"
+        },
+        {
+          "option": "热扫描"
+        }
+      ]
+    },
+    {
+      "question": "与原生 AR 应用程序相比，WebAR 的主要优势是什么？",
+      "options": [
+        {
+          "option": "无需互联网即可工作"
+        },
+        {
+          "option": "更高的图形保真度"
+        },
+        {
+          "option": "使用更少的电池"
+        },
+        {
+          "option": "无需安装应用程序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebAR 中的 3D 模型通常使用哪种文件格式？",
+      "options": [
+        {
+          "option": "DOCX"
+        },
+        {
+          "option": "GLTF",
+          "is_answer": true
+        },
+        {
+          "option": "可执行文件"
+        },
+        {
+          "option": "MP3"
+        }
+      ]
+    },
+    {
+      "question": "哪个平台因无需应用程序即可提供 WebAR 解决方案而广为人知？",
+      "options": [
+        {
+          "option": "Adobe Photoshop"
+        },
+        {
+          "option": "Spotify"
+        },
+        {
+          "option": "第八堵墙",
+          "is_answer": true
+        },
+        {
+          "option": "微软Excel"
+        }
+      ]
+    },
+    {
+      "question": "哪个 API 是在网络上实现 AR 和 VR 体验的标准？",
+      "options": [
+        {
+          "option": "直接X"
+        },
+        {
+          "option": "伏尔甘"
+        },
+        {
+          "option": "WebXR 设备 API",
+          "is_answer": true
+        },
+        {
+          "option": "OpenGL"
+        }
+      ]
+    },
+    {
+      "question": "iOS 设备上的 AR Quick Look 主要使用哪种文件格式？",
+      "options": [
+        {
+          "option": "巴布亚新几内亚"
+        },
+        {
+          "option": "美元Z",
+          "is_answer": true
+        },
+        {
+          "option": "邮政编码"
+        },
+        {
+          "option": "PDF"
+        }
+      ]
+    },
+    {
+      "question": "用户访问 WebAR 内容的关键要求是什么？",
+      "options": [
+        {
+          "option": "VR耳机"
+        },
+        {
+          "option": "高端游戏电脑"
+        },
+        {
+          "option": "网络浏览器",
+          "is_answer": true
+        },
+        {
+          "option": "特定的应用商店帐户"
+        }
+      ]
+    },
+    {
+      "question": "WebAR 通常使用哪种传感器来跟踪设备的位置？",
+      "options": [
+        {
+          "option": "相机和陀螺仪",
+          "is_answer": true
+        },
+        {
+          "option": "无线网络"
+        },
+        {
+          "option": "麦克风"
+        },
+        {
+          "option": "蓝牙"
+        }
+      ]
+    },
+    {
+      "question": "在 WebAR 上下文中“AR”代表什么？",
+      "options": [
+        {
+          "option": "高级渲染"
+        },
+        {
+          "option": "增强现实",
+          "is_answer": true
+        },
+        {
+          "option": "人工机器人"
+        },
+        {
+          "option": "自动响应"
+        }
+      ]
+    },
+    {
+      "question": "为什么 WebAR 被认为比原生 AR 更容易访问？",
+      "options": [
+        {
+          "option": "无需互联网"
+        },
+        {
+          "option": "离线能力"
+        },
+        {
+          "option": "更好的性能"
+        },
+        {
+          "option": "降低用户摩擦",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 WebAR 面临的常见挑战？",
+      "options": [
+        {
+          "option": "应用程序太多"
+        },
+        {
+          "option": "缺乏互联网"
+        },
+        {
+          "option": "硬件重量"
+        },
+        {
+          "option": "浏览器兼容性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebXR 设备 API 的主要作用是什么？",
+      "options": [
+        {
+          "option": "编辑 3D 模型"
+        },
+        {
+          "option": "压缩图像"
+        },
+        {
+          "option": "将网页内容连接到 AR/VR 硬件",
+          "is_answer": true
+        },
+        {
+          "option": "管理用户密码"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术允许 WebAR 将数字对象叠加到现实世界上？",
+      "options": [
+        {
+          "option": "区块链"
+        },
+        {
+          "option": "人工智能"
+        },
+        {
+          "option": "计算机视觉",
+          "is_answer": true
+        },
+        {
+          "option": "云计算"
+        }
+      ]
+    },
+    {
+      "question": "什么是“无标记”WebAR 体验？",
+      "options": [
+        {
+          "option": "使用二维码"
+        },
+        {
+          "option": "需要打印目标"
+        },
+        {
+          "option": "使用 GPS 追踪器"
+        },
+        {
+          "option": "在没有物理图像的情况下跟踪表面",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个浏览器功能对于 WebAR 的运行至关重要？",
+      "options": [
+        {
+          "option": "打印能力"
+        },
+        {
+          "option": "相机访问",
+          "is_answer": true
+        },
+        {
+          "option": "文件下载历史记录"
+        },
+        {
+          "option": "书签同步"
+        }
+      ]
+    },
+    {
+      "question": "将 glTF 用于 WebAR 的主要好处是什么？",
+      "options": [
+        {
+          "option": "高效的加载和渲染",
+          "is_answer": true
+        },
+        {
+          "option": "专有加密"
+        },
+        {
+          "option": "文件大小高"
+        },
+        {
+          "option": "仅适用于桌面"
+        }
+      ]
+    },
+    {
+      "question": "用户通常如何触发 WebAR 体验？",
+      "options": [
+        {
+          "option": "单击链接或扫描二维码",
+          "is_answer": true
+        },
+        {
+          "option": "安装软件更新"
+        },
+        {
+          "option": "创建新帐户"
+        },
+        {
+          "option": "重启手机"
+        }
+      ]
+    },
+    {
+      "question": "SLAM在WebAR中的主要功能是什么？",
+      "options": [
+        {
+          "option": "简单的语言和数学"
+        },
+        {
+          "option": "同步定位和测绘",
+          "is_answer": true
+        },
+        {
+          "option": "安全链接验证方法"
+        },
+        {
+          "option": "系统级访问管理"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 WebAR 的常见用例？",
+      "options": [
+        {
+          "option": "编写长文档"
+        },
+        {
+          "option": "发送电子邮件"
+        },
+        {
+          "option": "管理电子表格"
+        },
+        {
+          "option": "虚拟产品试穿",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当用户在 WebAR 会话中关闭浏览器时会发生什么？",
+      "options": [
+        {
+          "option": "模型保存到云端"
+        },
+        {
+          "option": "AR体验结束",
+          "is_answer": true
+        },
+        {
+          "option": "该应用程序在后台继续运行"
+        },
+        {
+          "option": "手机重启"
+        }
+      ]
+    },
+    {
+      "question": "WebAR 主要设计用于在哪种类型的设备上运行？",
+      "options": [
+        {
+          "option": "模拟手表"
+        },
+        {
+          "option": "桌面打印机"
+        },
+        {
+          "option": "移动设备",
+          "is_answer": true
+        },
+        {
+          "option": "智能冰箱"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 在汽车领域的主要用途是什么？",
+      "options": [
+        {
+          "option": "用数字显示器代替汽车发动机"
+        },
+        {
+          "option": "开车时为驾驶员播放电影"
+        },
+        {
+          "option": "自动驾驶车辆"
+        },
+        {
+          "option": "将导航提示直接投射到挡风玻璃上",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种技术允许 Google 地图实时视图在现实世界上叠加方向？",
+      "options": [
+        {
+          "option": "视觉定位系统（VPS）",
+          "is_answer": true
+        },
+        {
+          "option": "卫星无线电信号"
+        },
+        {
+          "option": "红外热成像"
+        },
+        {
+          "option": "蓝牙接近传感器"
+        }
+      ]
+    },
+    {
+      "question": "使用 AR HUD 代替智能手机屏幕的主要安全优势是什么？",
+      "options": [
+        {
+          "option": "它减轻了车辆的重量"
+        },
+        {
+          "option": "它消除了对方向盘的需要"
+        },
+        {
+          "option": "司机的眼睛始终注视着路面",
+          "is_answer": true
+        },
+        {
+          "option": "它增加了汽车的最高速度"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 需要什么传感器才能将导航箭头与道路对齐？",
+      "options": [
+        {
+          "option": "相机和 IMU（惯性测量单元）",
+          "is_answer": true
+        },
+        {
+          "option": "麦克风"
+        },
+        {
+          "option": "轮胎压力传感器"
+        },
+        {
+          "option": "车厢温度传感器"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 技术中的“视野”(FOV) 指的是什么？",
+      "options": [
+        {
+          "option": "导航箭头的亮度"
+        },
+        {
+          "option": "互联网连接速度"
+        },
+        {
+          "option": "通过显示器看到的可观察世界的范围",
+          "is_answer": true
+        },
+        {
+          "option": "本车与前车之间的距离"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 AR HUD 在明亮阳光下面临的常见挑战？",
+      "options": [
+        {
+          "option": "发动机过热"
+        },
+        {
+          "option": "保持高对比度和可见度",
+          "is_answer": true
+        },
+        {
+          "option": "油耗增加"
+        },
+        {
+          "option": "GPS 信号丢失"
+        }
+      ]
+    },
+    {
+      "question": "Google 地图中“实时视图”的主要功能是什么？",
+      "options": [
+        {
+          "option": "实时传输交通新闻"
+        },
+        {
+          "option": "录制周围环境的视频"
+        },
+        {
+          "option": "使用 AR 实时提供步行路线",
+          "is_answer": true
+        },
+        {
+          "option": "显示全世界的 3D 卫星图像"
+        }
+      ]
+    },
+    {
+      "question": "为什么低延迟对于 AR 导航系统至关重要？",
+      "options": [
+        {
+          "option": "减小 HUD 单元的尺寸"
+        },
+        {
+          "option": "确保虚拟对象与现实世界保持锁定",
+          "is_answer": true
+        },
+        {
+          "option": "提高语音提示的音质"
+        },
+        {
+          "option": "为了节省电池寿命"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 中的“虚拟图像距离”是什么？",
+      "options": [
+        {
+          "option": "驾驶员与挡风玻璃之间的物理距离"
+        },
+        {
+          "option": "汽车一秒钟行驶的距离"
+        },
+        {
+          "option": "蓝牙连接范围"
+        },
+        {
+          "option": "AR 投影看起来漂浮的视距",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个组件负责生成 AR HUD 投影的光线？",
+      "options": [
+        {
+          "option": "图片生成单元 (PGU)",
+          "is_answer": true
+        },
+        {
+          "option": "挡风玻璃"
+        },
+        {
+          "option": "发动机控制模块"
+        },
+        {
+          "option": "方向盘传感器"
+        }
+      ]
+    },
+    {
+      "question": "使用 AR 进行行人导航的主要优势是什么？",
+      "options": [
+        {
+          "option": "它允许用户边走路边玩游戏"
+        },
+        {
+          "option": "它让手机变得更轻"
+        },
+        {
+          "option": "它帮助用户在复杂的城市环境中定位自己",
+          "is_answer": true
+        },
+        {
+          "option": "它取代了指南针的需要"
+        }
+      ]
+    },
+    {
+      "question": "某些 AR HUD 系统中“组合器”的功能是什么？",
+      "options": [
+        {
+          "option": "将图像反射到驾驶员眼睛的透明表面",
+          "is_answer": true
+        },
+        {
+          "option": "结合 GPS 和 Wi-Fi 信号的设备"
+        },
+        {
+          "option": "HUD投影仪的冷却系统"
+        },
+        {
+          "option": "合并两个不同地图的软件"
+        }
+      ]
+    },
+    {
+      "question": "AR导航如何改善车道引导？",
+      "options": [
+        {
+          "option": "通过直接在驾驶员应走的车道上绘制箭头",
+          "is_answer": true
+        },
+        {
+          "option": "通过改变汽车油漆的颜色"
+        },
+        {
+          "option": "错过转弯时播放大声的音乐"
+        },
+        {
+          "option": "通过自动制动汽车"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 校准的常见要求是什么？",
+      "options": [
+        {
+          "option": "每小时更新汽车软件"
+        },
+        {
+          "option": "每天清洁汽车外部"
+        },
+        {
+          "option": "将投影与驾驶员眼睛位置对齐",
+          "is_answer": true
+        },
+        {
+          "option": "连接至 5G 网络"
+        }
+      ]
+    },
+    {
+      "question": "现代 AR HUD 中经常使用哪种类型的显示技术？",
+      "options": [
+        {
+          "option": "DLP（数字光处理）或 LCoS",
+          "is_answer": true
+        },
+        {
+          "option": "CRT（阴极射线管）"
+        },
+        {
+          "option": "等离子显示器"
+        },
+        {
+          "option": "电子墨水显示屏"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 中“信息过载”的主要风险是什么？",
+      "options": [
+        {
+          "option": "导致车子突然停下来"
+        },
+        {
+          "option": "增加仪表板重量"
+        },
+        {
+          "option": "分散驾驶员对道路的注意力",
+          "is_answer": true
+        },
+        {
+          "option": "降低显示屏的亮度"
+        }
+      ]
+    },
+    {
+      "question": "在 AR 导航中，“SLAM”代表什么？",
+      "options": [
+        {
+          "option": "系统级分析模块"
+        },
+        {
+          "option": "同步定位和测绘",
+          "is_answer": true
+        },
+        {
+          "option": "传感器位置和映射"
+        },
+        {
+          "option": "限速及自动监控"
+        }
+      ]
+    },
+    {
+      "question": "为什么配备 AR HUD 的汽车的挡风玻璃经常经过特殊涂层？",
+      "options": [
+        {
+          "option": "为了让玻璃防弹"
+        },
+        {
+          "option": "改善投影图像的反射",
+          "is_answer": true
+        },
+        {
+          "option": "为了防止车脏"
+        },
+        {
+          "option": "改变天空的颜色"
+        }
+      ]
+    },
+    {
+      "question": "使用AR进行隧道导航有什么好处？",
+      "options": [
+        {
+          "option": "即使 GPS 信号较弱也能提供指导",
+          "is_answer": true
+        },
+        {
+          "option": "它会自动提高车速"
+        },
+        {
+          "option": "它会播放音乐让驾驶员保持清醒"
+        },
+        {
+          "option": "它使隧道灯更亮"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 AR 导航的关键功能？",
+      "options": [
+        {
+          "option": "纯音频导航，没有视觉提示"
+        },
+        {
+          "option": "简单的 2D 地图滚动"
+        },
+        {
+          "option": "叠加在真实环境上的上下文感知方向",
+          "is_answer": true
+        },
+        {
+          "option": "纯文本说明"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术允许宜家商场将家具按照真实比例放置在用户家中？",
+      "options": [
+        {
+          "option": "二维码扫描"
+        },
+        {
+          "option": "GPS追踪"
+        },
+        {
+          "option": "ARKit/ARCore平面检测",
+          "is_answer": true
+        },
+        {
+          "option": "云计算"
+        }
+      ]
+    },
+    {
+      "question": "对于欧莱雅等品牌来说，虚拟试妆的主要好处是什么？",
+      "options": [
+        {
+          "option": "增强客户信心并减少退货",
+          "is_answer": true
+        },
+        {
+          "option": "完全取代实体店"
+        },
+        {
+          "option": "降低互联网速度"
+        },
+        {
+          "option": "消除对相机的需求"
+        }
+      ]
+    },
+    {
+      "question": "哪个传感器对于 AR 应用绘制物理环境地图最为关键？",
+      "options": [
+        {
+          "option": "麦克风"
+        },
+        {
+          "option": "相机和深度传感器",
+          "is_answer": true
+        },
+        {
+          "option": "蓝牙"
+        },
+        {
+          "option": "扬声器"
+        }
+      ]
+    },
+    {
+      "question": "“虚拟试穿”（VTO）主要依靠什么来将数字物品叠加到用户身上？",
+      "options": [
+        {
+          "option": "计算机视觉和面部跟踪",
+          "is_answer": true
+        },
+        {
+          "option": "磁共振"
+        },
+        {
+          "option": "热成像"
+        },
+        {
+          "option": "无线电波"
+        }
+      ]
+    },
+    {
+      "question": "在虚拟鞋码测量中，使用 AR 的主要目标是什么？",
+      "options": [
+        {
+          "option": "准确的足部测量，减少尺码误差",
+          "is_answer": true
+        },
+        {
+          "option": "增加鞋子的重量"
+        },
+        {
+          "option": "改变鞋子颜色"
+        },
+        {
+          "option": "跟踪用户的位置"
+        }
+      ]
+    },
+    {
+      "question": "AR 中物理对象的数字表示形式是什么？",
+      "options": [
+        {
+          "option": "音频文件"
+        },
+        {
+          "option": "电子表格"
+        },
+        {
+          "option": "二维文本"
+        },
+        {
+          "option": "3D模型",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 AR 零售应用面临的常见挑战？",
+      "options": [
+        {
+          "option": "光照条件和表面纹理",
+          "is_answer": true
+        },
+        {
+          "option": "屏幕亮度"
+        },
+        {
+          "option": "缺乏互联网"
+        },
+        {
+          "option": "电池使用情况"
+        }
+      ]
+    },
+    {
+      "question": "在 AR 零售背景下，“遮挡”意味着什么？",
+      "options": [
+        {
+          "option": "屏幕关闭"
+        },
+        {
+          "option": "应用程序崩溃"
+        },
+        {
+          "option": "物体消失"
+        },
+        {
+          "option": "数字对象隐藏在现实世界对象后面",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么零售商使用 AR 进行家具可视化？",
+      "options": [
+        {
+          "option": "隐藏产品缺陷"
+        },
+        {
+          "option": "帮助客户在自己的空间中可视化产品",
+          "is_answer": true
+        },
+        {
+          "option": "提高物品价格"
+        },
+        {
+          "option": "跟踪用户的银行详细信息"
+        }
+      ]
+    },
+    {
+      "question": "哪些移动平台为开发者提供ARKit？",
+      "options": [
+        {
+          "option": "iOS（苹果）",
+          "is_answer": true
+        },
+        {
+          "option": "操作系统"
+        },
+        {
+          "option": "Linux"
+        },
+        {
+          "option": "窗户"
+        }
+      ]
+    },
+    {
+      "question": "“SLAM”在 AR 中的主要作用是什么？",
+      "options": [
+        {
+          "option": "同步定位和测绘",
+          "is_answer": true
+        },
+        {
+          "option": "简单的定位和移动"
+        },
+        {
+          "option": "系统光与运动"
+        },
+        {
+          "option": "标准布局和测量"
+        }
+      ]
+    },
+    {
+      "question": "虚拟试穿对环境有哪些好处？",
+      "options": [
+        {
+          "option": "耗电量较高"
+        },
+        {
+          "option": "塑料用量增加"
+        },
+        {
+          "option": "更多纸张浪费"
+        },
+        {
+          "option": "通过减少产品退货减少碳足迹",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 应用程序要在智能手机上运行需要什么？",
+      "options": [
+        {
+          "option": "相机和运动传感器",
+          "is_answer": true
+        },
+        {
+          "option": "打印机一台"
+        },
+        {
+          "option": "固定电话连接"
+        },
+        {
+          "option": "物理键盘"
+        }
+      ]
+    },
+    {
+      "question": "AR如何增强网上购物体验？",
+      "options": [
+        {
+          "option": "通过让网站变慢"
+        },
+        {
+          "option": "通过删除所有图像"
+        },
+        {
+          "option": "通过弥合线上和线下购物之间的差距",
+          "is_answer": true
+        },
+        {
+          "option": "通过强迫用户访问商店"
+        }
+      ]
+    },
+    {
+      "question": "“无标记 AR”的目的是什么？",
+      "options": [
+        {
+          "option": "禁用相机"
+        },
+        {
+          "option": "无需特定图像目标即可跟踪物体",
+          "is_answer": true
+        },
+        {
+          "option": "要求在地板上有物理标记"
+        },
+        {
+          "option": "仅使用 QR 码"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司以其基于 AR 的家具放置应用程序而闻名？",
+      "options": [
+        {
+          "option": "Netflix"
+        },
+        {
+          "option": "宜家",
+          "is_answer": true
+        },
+        {
+          "option": "推特"
+        },
+        {
+          "option": "Spotify"
+        }
+      ]
+    },
+    {
+      "question": "使用 AR 进行虚拟鞋码测量的主要优势是什么？",
+      "options": [
+        {
+          "option": "让鞋子看起来很贵"
+        },
+        {
+          "option": "增加运输成本"
+        },
+        {
+          "option": "减少购买前是否合适的不确定性",
+          "is_answer": true
+        },
+        {
+          "option": "改变鞋子设计"
+        }
+      ]
+    },
+    {
+      "question": "AR 零售背景下的“数字孪生”是什么？",
+      "options": [
+        {
+          "option": "辅助相机"
+        },
+        {
+          "option": "应用程序的备份"
+        },
+        {
+          "option": "用户电话的副本"
+        },
+        {
+          "option": "物理产品的虚拟复制品",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是常见的 AR 零售功能？",
+      "options": [
+        {
+          "option": "虚拟试戴眼镜",
+          "is_answer": true
+        },
+        {
+          "option": "播放离线音乐"
+        },
+        {
+          "option": "计算税金"
+        },
+        {
+          "option": "发送电子邮件"
+        }
+      ]
+    },
+    {
+      "question": "AR 中的“视野”(FOV) 指的是什么？",
+      "options": [
+        {
+          "option": "通过设备看到的可观察世界的范围",
+          "is_answer": true
+        },
+        {
+          "option": "互联网的速度"
+        },
+        {
+          "option": "屏幕亮度"
+        },
+        {
+          "option": "音频的音量"
+        }
+      ]
+    },
+    {
+      "question": "Niantic Lightship ARDK 是哪家公司开发的？",
+      "options": [
+        {
+          "option": "谷歌"
+        },
+        {
+          "option": "任天堂"
+        },
+        {
+          "option": "尼安提克",
+          "is_answer": true
+        },
+        {
+          "option": "团结"
+        }
+      ]
+    },
+    {
+      "question": "《Pokémon GO》于哪一年在全球发行，成为一种文化现象？",
+      "options": [
+        {
+          "option": "2018"
+        },
+        {
+          "option": "2016",
+          "is_answer": true
+        },
+        {
+          "option": "2020"
+        },
+        {
+          "option": "2014"
+        }
+      ]
+    },
+    {
+      "question": "Pokémon GO 使用什么主要技术将虚拟对象放置在现实世界的位置？",
+      "options": [
+        {
+          "option": "近场通信"
+        },
+        {
+          "option": "红外线"
+        },
+        {
+          "option": "全球定位系统",
+          "is_answer": true
+        },
+        {
+          "option": "蓝牙"
+        }
+      ]
+    },
+    {
+      "question": "AR 中将数字内容固定到特定物理位置的过程的术语是什么？",
+      "options": [
+        {
+          "option": "地理空间锚定",
+          "is_answer": true
+        },
+        {
+          "option": "物体追踪"
+        },
+        {
+          "option": "云测绘"
+        },
+        {
+          "option": "图像识别"
+        }
+      ]
+    },
+    {
+      "question": "Lightship 引擎的哪些功能允许 AR 对象被现实世界的对象遮挡？",
+      "options": [
+        {
+          "option": "语义分割"
+        },
+        {
+          "option": "表面检测"
+        },
+        {
+          "option": "光估计"
+        },
+        {
+          "option": "深度传感",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "游戏中“PokéStops”的主要目的是什么？",
+      "options": [
+        {
+          "option": "交易神奇宝贝"
+        },
+        {
+          "option": "去健身房战斗"
+        },
+        {
+          "option": "收集物品",
+          "is_answer": true
+        },
+        {
+          "option": "更改头像"
+        }
+      ]
+    },
+    {
+      "question": "哪个传感器对于 Pokémon GO 中的基于位置的跟踪最关键？",
+      "options": [
+        {
+          "option": "全球定位系统",
+          "is_answer": true
+        },
+        {
+          "option": "陀螺仪"
+        },
+        {
+          "option": "加速度计"
+        },
+        {
+          "option": "磁力计"
+        }
+      ]
+    },
+    {
+      "question": "AR 在移动游戏领域代表什么？",
+      "options": [
+        {
+          "option": "增强现实",
+          "is_answer": true
+        },
+        {
+          "option": "高级渲染"
+        },
+        {
+          "option": "人工现实"
+        },
+        {
+          "option": "自动响应"
+        }
+      ]
+    },
+    {
+      "question": "哪个 Niantic 平台允许开发者构建自己的基于位置的 AR 游戏？",
+      "options": [
+        {
+          "option": "ARKit"
+        },
+        {
+          "option": "灯船",
+          "is_answer": true
+        },
+        {
+          "option": "AR核心"
+        },
+        {
+          "option": "统一增强现实"
+        }
+      ]
+    },
+    {
+      "question": "Pokémon GO 中多个玩家看到相同 AR 元素的“共享”方面的术语是什么？",
+      "options": [
+        {
+          "option": "离线增强现实"
+        },
+        {
+          "option": "单人模式"
+        },
+        {
+          "option": "多人增强现实",
+          "is_answer": true
+        },
+        {
+          "option": "静态增强现实"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一个是 Niantic Lightship 引擎的核心组件？",
+      "options": [
+        {
+          "option": "云存储"
+        },
+        {
+          "option": "触觉反馈"
+        },
+        {
+          "option": "语音识别"
+        },
+        {
+          "option": "网格划分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "玩家在野外与神奇宝贝互动的主要方式是什么？",
+      "options": [
+        {
+          "option": "扫描二维码"
+        },
+        {
+          "option": "投掷精灵球",
+          "is_answer": true
+        },
+        {
+          "option": "语音命令"
+        },
+        {
+          "option": "绘制形状"
+        }
+      ]
+    },
+    {
+      "question": "AR 游戏中的“地理空间”指的是什么？",
+      "options": [
+        {
+          "option": "平面设计质量"
+        },
+        {
+          "option": "音效"
+        },
+        {
+          "option": "与物理位置相关的数据",
+          "is_answer": true
+        },
+        {
+          "option": "玩家得分"
+        }
+      ]
+    },
+    {
+      "question": "哪个功能可以帮助 AR 对象看起来像是坐在桌子或地板上？",
+      "options": [
+        {
+          "option": "色彩校正"
+        },
+        {
+          "option": "人脸追踪"
+        },
+        {
+          "option": "表面检测",
+          "is_answer": true
+        },
+        {
+          "option": "音频空间化"
+        }
+      ]
+    },
+    {
+      "question": "《Pokémon GO》中的“道馆”有什么作用？",
+      "options": [
+        {
+          "option": "交易项目"
+        },
+        {
+          "option": "购买物品"
+        },
+        {
+          "option": "治疗宝可梦"
+        },
+        {
+          "option": "团队战斗",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种技术可以让 AR 了解环境的照明条件？",
+      "options": [
+        {
+          "option": "运动追踪"
+        },
+        {
+          "option": "物体检测"
+        },
+        {
+          "option": "深度映射"
+        },
+        {
+          "option": "光估计",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "户外AR游戏的主要挑战是什么？",
+      "options": [
+        {
+          "option": "电池寿命"
+        },
+        {
+          "option": "不同的光照和天气",
+          "is_answer": true
+        },
+        {
+          "option": "网速"
+        },
+        {
+          "option": "设备重量"
+        }
+      ]
+    },
+    {
+      "question": "使用 Lightship 进行 AR 开发的主要好处是什么？",
+      "options": [
+        {
+          "option": "有限的设备支持"
+        },
+        {
+          "option": "低分辨率图形"
+        },
+        {
+          "option": "仅限离线游戏"
+        },
+        {
+          "option": "真实世界比例尺测绘",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 中“语义分割”的目的是什么？",
+      "options": [
+        {
+          "option": "识别场景中对象的类型",
+          "is_answer": true
+        },
+        {
+          "option": "追踪玩家移动"
+        },
+        {
+          "option": "显示菜单"
+        },
+        {
+          "option": "录音"
+        }
+      ]
+    },
+    {
+      "question": "哪个设备组件对于 Pokémon GO 中的“相机视图”至关重要？",
+      "options": [
+        {
+          "option": "振动电机"
+        },
+        {
+          "option": "扬声器"
+        },
+        {
+          "option": "麦克风"
+        },
+        {
+          "option": "相机传感器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 中空间锚点的主要用途是什么？",
+      "options": [
+        {
+          "option": "将虚拟内容固定到特定的现实位置",
+          "is_answer": true
+        },
+        {
+          "option": "延长设备的电池寿命"
+        },
+        {
+          "option": "更改应用程序的背景颜色"
+        },
+        {
+          "option": "提高相机分辨率"
+        }
+      ]
+    },
+    {
+      "question": "哪个功能允许多个用户同时看到同一个 AR 对象？",
+      "options": [
+        {
+          "option": "本地存储"
+        },
+        {
+          "option": "离线渲染"
+        },
+        {
+          "option": "蓝牙配对"
+        },
+        {
+          "option": "云锚",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "举办云锚点会话需要什么？",
+      "options": [
+        {
+          "option": "互联网连接",
+          "is_answer": true
+        },
+        {
+          "option": "特定的 GPS 坐标"
+        },
+        {
+          "option": "高端 VR 耳机"
+        },
+        {
+          "option": "地板上的物理标记"
+        }
+      ]
+    },
+    {
+      "question": "为什么云锚被认为是“持久的”？",
+      "options": [
+        {
+          "option": "它们需要不断的用户输入"
+        },
+        {
+          "option": "他们在不同的会话中保持在同一位置",
+          "is_answer": true
+        },
+        {
+          "option": "他们会自动更新应用程序版本"
+        },
+        {
+          "option": "它们存储在用户的本地 RAM 中"
+        }
+      ]
+    },
+    {
+      "question": "如果用户在云锚点会话期间失去互联网连接会发生什么？",
+      "options": [
+        {
+          "option": "设备将自动关闭"
+        },
+        {
+          "option": "AR 对象将变得不可见"
+        },
+        {
+          "option": "锚点可能无法解析或更新",
+          "is_answer": true
+        },
+        {
+          "option": "该应用程序将删除所有用户数据"
+        }
+      ]
+    },
+    {
+      "question": "通常使用哪种技术来绘制空间锚点的环境？",
+      "options": [
+        {
+          "option": "磁传感器"
+        },
+        {
+          "option": "红外激光器"
+        },
+        {
+          "option": "视觉特征点",
+          "is_answer": true
+        },
+        {
+          "option": "音频波"
+        }
+      ]
+    },
+    {
+      "question": "检索以前保存的云锚点的过程是什么？",
+      "options": [
+        {
+          "option": "锚定"
+        },
+        {
+          "option": "托管"
+        },
+        {
+          "option": "测绘"
+        },
+        {
+          "option": "解决",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在零售业中使用云锚点的主要好处是什么？",
+      "options": [
+        {
+          "option": "增加设备电池容量"
+        },
+        {
+          "option": "提高互联网速度"
+        },
+        {
+          "option": "降低产品价格"
+        },
+        {
+          "option": "共享 AR 购物体验",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 锚点中的“特征点”是什么？",
+      "options": [
+        {
+          "option": "相机镜头的亮度"
+        },
+        {
+          "option": "用于跟踪的环境中的明显视觉点",
+          "is_answer": true
+        },
+        {
+          "option": "屏幕上的一个按钮"
+        },
+        {
+          "option": "虚拟物体的特定颜色"
+        }
+      ]
+    },
+    {
+      "question": "云锚点可以跨不同操作系统（例如 Android 和 iOS）工作吗？",
+      "options": [
+        {
+          "option": "是的，它们是跨平台的",
+          "is_answer": true
+        },
+        {
+          "option": "仅当设备是同一品牌时"
+        },
+        {
+          "option": "不，它们仅适用于 iOS"
+        },
+        {
+          "option": "不，它们仅适用于 Android"
+        }
+      ]
+    },
+    {
+      "question": "ARCore/ARKit 云服务在此背景下的主要作用是什么？",
+      "options": [
+        {
+          "option": "管理用户密码"
+        },
+        {
+          "option": "处理音频输入"
+        },
+        {
+          "option": "存储和共享锚点数据",
+          "is_answer": true
+        },
+        {
+          "option": "渲染 3D 图形"
+        }
+      ]
+    },
+    {
+      "question": "哪个因素对空间锚点的准确性影响最大？",
+      "options": [
+        {
+          "option": "地板的颜色"
+        },
+        {
+          "option": "高速互联网"
+        },
+        {
+          "option": "房间面积大"
+        },
+        {
+          "option": "光照条件差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "云锚点中的“托管”阶段是什么？",
+      "options": [
+        {
+          "option": "打开设备"
+        },
+        {
+          "option": "将锚点数据上传至云端",
+          "is_answer": true
+        },
+        {
+          "option": "拍摄用户照片"
+        },
+        {
+          "option": "下载应用程序"
+        }
+      ]
+    },
+    {
+      "question": "为什么在创建锚点时移动设备很重要？",
+      "options": [
+        {
+          "option": "从不同角度捕捉更多特征点",
+          "is_answer": true
+        },
+        {
+          "option": "校准屏幕亮度"
+        },
+        {
+          "option": "连接到更快的 Wi-Fi"
+        },
+        {
+          "option": "更快地为电池充电"
+        }
+      ]
+    },
+    {
+      "question": "什么是“共享 AR”体验？",
+      "options": [
+        {
+          "option": "在手机上观看 2D 视频"
+        },
+        {
+          "option": "多个用户与相同的虚拟内容交互",
+          "is_answer": true
+        },
+        {
+          "option": "一名用户正在玩单人游戏"
+        },
+        {
+          "option": "浏览互联网的用户"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是云锚点的常见用例？",
+      "options": [
+        {
+          "option": "检查天气更新"
+        },
+        {
+          "option": "协作室内设计",
+          "is_answer": true
+        },
+        {
+          "option": "发送电子邮件"
+        },
+        {
+          "option": "播放离线音乐"
+        }
+      ]
+    },
+    {
+      "question": "“解析”锚是什么意思？",
+      "options": [
+        {
+          "option": "通过电子邮件共享锚点"
+        },
+        {
+          "option": "重命名锚点"
+        },
+        {
+          "option": "从云端删除锚点"
+        },
+        {
+          "option": "寻找锚点在当前环境中的位置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "云锚点如何应对环境变化？",
+      "options": [
+        {
+          "option": "他们利用特征点重新识别空间",
+          "is_answer": true
+        },
+        {
+          "option": "他们自动删除自己"
+        },
+        {
+          "option": "他们完全忽视环境"
+        },
+        {
+          "option": "他们需要每小时手动重置一次"
+        }
+      ]
+    },
+    {
+      "question": "与本地锚点相比，使用云锚点的主要好处是什么？",
+      "options": [
+        {
+          "option": "跨设备持久性",
+          "is_answer": true
+        },
+        {
+          "option": "没有互联网要求"
+        },
+        {
+          "option": "更快的处理速度"
+        },
+        {
+          "option": "降低数据使用量"
+        }
+      ]
+    },
+    {
+      "question": "哪个传感器对于 AR 锚点的初始放置至关重要？",
+      "options": [
+        {
+          "option": "相机",
+          "is_answer": true
+        },
+        {
+          "option": "扬声器"
+        },
+        {
+          "option": "蓝牙"
+        },
+        {
+          "option": "麦克风"
+        }
+      ]
+    },
+    {
+      "question": "AR 耳机中 Micro-OLED 显示屏的主要优势是什么？",
+      "options": [
+        {
+          "option": "无需电力即可发光的能力"
+        },
+        {
+          "option": "比 LCD 功耗更低"
+        },
+        {
+          "option": "更大的物理屏幕尺寸"
+        },
+        {
+          "option": "高像素密度和紧凑的尺寸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "VR头显中常用哪种光学元件来折叠光路以减少厚度？",
+      "options": [
+        {
+          "option": "煎饼镜片",
+          "is_answer": true
+        },
+        {
+          "option": "凸面镜"
+        },
+        {
+          "option": "衍射光栅"
+        },
+        {
+          "option": "凹棱镜"
+        }
+      ]
+    },
+    {
+      "question": "高端 Micro-OLED 显示器的典型像素密度阈值是多少？",
+      "options": [
+        {
+          "option": "100-200 ppi 之间"
+        },
+        {
+          "option": "低于 500 ppi"
+        },
+        {
+          "option": "高于 3,000 ppi",
+          "is_answer": true
+        },
+        {
+          "option": "正好 1,000 ppi"
+        }
+      ]
+    },
+    {
+      "question": "衍射波导在 AR 眼镜中如何发挥作用？",
+      "options": [
+        {
+          "option": "通过曲面镜反射光"
+        },
+        {
+          "option": "通过使用液晶快门"
+        },
+        {
+          "option": "通过使用纳米结构将光线衍射到眼睛中",
+          "is_answer": true
+        },
+        {
+          "option": "通过将图像直接投影到视网膜上"
+        }
+      ]
+    },
+    {
+      "question": "为什么高亮度对于户外AR显示性能至关重要？",
+      "options": [
+        {
+          "option": "减轻耳机重量"
+        },
+        {
+          "option": "克服环境阳光干扰",
+          "is_answer": true
+        },
+        {
+          "option": "延长电池寿命"
+        },
+        {
+          "option": "提高音频质量"
+        }
+      ]
+    },
+    {
+      "question": "Micro-OLED显示器的基板主要使用什么材料？",
+      "options": [
+        {
+          "option": "玻璃"
+        },
+        {
+          "option": "铝"
+        },
+        {
+          "option": "硅（Si-OLED）",
+          "is_answer": true
+        },
+        {
+          "option": "塑料"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的波导使用部分反射表面来引导光？",
+      "options": [
+        {
+          "option": "衍射波导"
+        },
+        {
+          "option": "反射波导",
+          "is_answer": true
+        },
+        {
+          "option": "偏振波导"
+        },
+        {
+          "option": "全息波导"
+        }
+      ]
+    },
+    {
+      "question": "煎饼镜头在 VR 中的主要优点是什么？",
+      "options": [
+        {
+          "option": "体重增加"
+        },
+        {
+          "option": "功耗较高"
+        },
+        {
+          "option": "分辨率较低"
+        },
+        {
+          "option": "缩短焦距和更薄的外形",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "显示技术中的“ppi”代表什么？",
+      "options": [
+        {
+          "option": "每个照明的像素数"
+        },
+        {
+          "option": "每英寸像素数",
+          "is_answer": true
+        },
+        {
+          "option": "每个接口的功率"
+        },
+        {
+          "option": "每张图像的处理"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术可以让Micro-OLED实现高亮度？",
+      "options": [
+        {
+          "option": "单层OLED"
+        },
+        {
+          "option": "串联式OLED结构",
+          "is_answer": true
+        },
+        {
+          "option": "低压LED"
+        },
+        {
+          "option": "无源矩阵驱动"
+        }
+      ]
+    },
+    {
+      "question": "“出射光瞳”在波导显示器中的作用是什么？",
+      "options": [
+        {
+          "option": "电池连接器"
+        },
+        {
+          "option": "冷却机制"
+        },
+        {
+          "option": "光源强度"
+        },
+        {
+          "option": "眼睛必须定位才能看到图像的区域",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一个对衍射波导来说是一个挑战？",
+      "options": [
+        {
+          "option": "玻璃重量"
+        },
+        {
+          "option": "缺乏透明度"
+        },
+        {
+          "option": "颜色均匀性和效率",
+          "is_answer": true
+        },
+        {
+          "option": "无法显示颜色"
+        }
+      ]
+    },
+    {
+      "question": "Micro-OLED 等自发光显示器的主要优点是什么？",
+      "options": [
+        {
+          "option": "无需背光",
+          "is_answer": true
+        },
+        {
+          "option": "使用液晶"
+        },
+        {
+          "option": "仅适用于黑暗房间"
+        },
+        {
+          "option": "需要强背光"
+        }
+      ]
+    },
+    {
+      "question": "波导中“耦合光栅”的用途是什么？",
+      "options": [
+        {
+          "option": "阻挡环境光"
+        },
+        {
+          "option": "耗尽电池电量"
+        },
+        {
+          "option": "将光注入波导",
+          "is_answer": true
+        },
+        {
+          "option": "为了增加重量"
+        }
+      ]
+    },
+    {
+      "question": "反射波导利用了哪种光学现象？",
+      "options": [
+        {
+          "option": "全内反射 (TIR)",
+          "is_answer": true
+        },
+        {
+          "option": "仅衍射"
+        },
+        {
+          "option": "仅折射"
+        },
+        {
+          "option": "吸收"
+        }
+      ]
+    },
+    {
+      "question": "为什么 AR 领域 Micro-OLED 比 LCD 更受青睐？",
+      "options": [
+        {
+          "option": "LCD 的制造成本更低"
+        },
+        {
+          "option": "LCD具有更好的像素密度"
+        },
+        {
+          "option": "LCD 始终更亮"
+        },
+        {
+          "option": "更高的对比度和更快的响应",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR光学中“眼盒”的主要功能是什么？",
+      "options": [
+        {
+          "option": "供电单元"
+        },
+        {
+          "option": "冷却风扇"
+        },
+        {
+          "option": "用户可以看到虚像的空间区域",
+          "is_answer": true
+        },
+        {
+          "option": "眼镜收纳盒"
+        }
+      ]
+    },
+    {
+      "question": "Micro-OLED 技术中的“Tandem”指的是什么？",
+      "options": [
+        {
+          "option": "双处理器"
+        },
+        {
+          "option": "使用两块电池"
+        },
+        {
+          "option": "堆叠多个发光层",
+          "is_answer": true
+        },
+        {
+          "option": "两个独立的镜头"
+        }
+      ]
+    },
+    {
+      "question": "哪个因素最能限制波导显示器的视场 (FOV)？",
+      "options": [
+        {
+          "option": "框架的颜色"
+        },
+        {
+          "option": "设备重量"
+        },
+        {
+          "option": "电池尺寸"
+        },
+        {
+          "option": "全内反射角度限制",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“外耦合”光栅的主要用途是什么？",
+      "options": [
+        {
+          "option": "将光从波导直接射入眼睛",
+          "is_answer": true
+        },
+        {
+          "option": "为设备充电"
+        },
+        {
+          "option": "滤除蓝光"
+        },
+        {
+          "option": "录制视频"
+        }
+      ]
+    },
+    {
+      "question": "Apple Vision Pro 主要使用哪种交互方式来选择 UI 元素？",
+      "options": [
+        {
+          "option": "凝视和捏捏",
+          "is_answer": true
+        },
+        {
+          "option": "仅语音命令"
+        },
+        {
+          "option": "物理鼠标点击"
+        },
+        {
+          "option": "外接操纵杆"
+        }
+      ]
+    },
+    {
+      "question": "Leap Motion 用于手部追踪的主要技术是什么？",
+      "options": [
+        {
+          "option": "超声波声波"
+        },
+        {
+          "option": "压敏垫"
+        },
+        {
+          "option": "磁共振"
+        },
+        {
+          "option": "红外传感器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NUI 在 AR 交互的背景下代表什么？",
+      "options": [
+        {
+          "option": "网络用户界面"
+        },
+        {
+          "option": "神经用户交互"
+        },
+        {
+          "option": "自然的用户界面",
+          "is_answer": true
+        },
+        {
+          "option": "非线性用户输入"
+        }
+      ]
+    },
+    {
+      "question": "在眼动追踪中，“注视点渲染”技术的用途是什么？",
+      "options": [
+        {
+          "option": "校准颜色精度"
+        },
+        {
+          "option": "通过仅在用户注视的地方渲染高细节来优化性能",
+          "is_answer": true
+        },
+        {
+          "option": "调整屏幕亮度"
+        },
+        {
+          "option": "追踪眼球运动速度"
+        }
+      ]
+    },
+    {
+      "question": "在 AR 中使用环形控制器的主要优点是什么？",
+      "options": [
+        {
+          "option": "精确的手指追踪和触觉反馈",
+          "is_answer": true
+        },
+        {
+          "option": "延长电池寿命"
+        },
+        {
+          "option": "更大的视野"
+        },
+        {
+          "option": "耳机重量减轻"
+        }
+      ]
+    },
+    {
+      "question": "在 AR 中，哪种传感器类型通常用于检测用户手部的深度？",
+      "options": [
+        {
+          "option": "环境光传感器"
+        },
+        {
+          "option": "麦克风"
+        },
+        {
+          "option": "飞行时间 (ToF) 传感器",
+          "is_answer": true
+        },
+        {
+          "option": "气压传感器"
+        }
+      ]
+    },
+    {
+      "question": "眼球追踪界面中的“点石成金”问题是什么？",
+      "options": [
+        {
+          "option": "长时间使用时眼睛疲劳"
+        },
+        {
+          "option": "难以跟踪快速眼球运动"
+        },
+        {
+          "option": "与眼镜不兼容"
+        },
+        {
+          "option": "仅仅通过查看物体就意外触发动作",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 AR 中用于“滚动”的常见手势？",
+      "options": [
+        {
+          "option": "鼓掌"
+        },
+        {
+          "option": "闪烁"
+        },
+        {
+          "option": "捏并拖动",
+          "is_answer": true
+        },
+        {
+          "option": "凝视"
+        }
+      ]
+    },
+    {
+      "question": "眼球追踪系统校准的目的是什么？",
+      "options": [
+        {
+          "option": "调整耳机带"
+        },
+        {
+          "option": "将用户的视线映射到特定的屏幕坐标",
+          "is_answer": true
+        },
+        {
+          "option": "更新软件固件"
+        },
+        {
+          "option": "清洁相机镜头"
+        }
+      ]
+    },
+    {
+      "question": "哪种设备普及了“注视捏合”交互模式？",
+      "options": [
+        {
+          "option": "苹果视觉专业版",
+          "is_answer": true
+        },
+        {
+          "option": "任天堂动力手套"
+        },
+        {
+          "option": "谷歌眼镜"
+        },
+        {
+          "option": "眼裂"
+        }
+      ]
+    },
+    {
+      "question": "与物理控制器相比，使用手部追踪的主要好处是什么？",
+      "options": [
+        {
+          "option": "更高的处理速度"
+        },
+        {
+          "option": "增加自然度和沉浸感",
+          "is_answer": true
+        },
+        {
+          "option": "更好的音频质量"
+        },
+        {
+          "option": "更低的功耗"
+        }
+      ]
+    },
+    {
+      "question": "“触觉反馈”在基于手势的 AR 中提供什么？",
+      "options": [
+        {
+          "option": "动作的视觉确认"
+        },
+        {
+          "option": "触觉模拟触摸",
+          "is_answer": true
+        },
+        {
+          "option": "错误的听觉提示"
+        },
+        {
+          "option": "电池状态更新"
+        }
+      ]
+    },
+    {
+      "question": "对于基于摄像头的手部追踪来说，哪些是一个挑战？",
+      "options": [
+        {
+          "option": "遮挡（双手互相阻挡）",
+          "is_answer": true
+        },
+        {
+          "option": "高屏幕分辨率"
+        },
+        {
+          "option": "无线连接"
+        },
+        {
+          "option": "耳机重量"
+        }
+      ]
+    },
+    {
+      "question": "IMU（惯性测量单元）在环形控制器中的作用是什么？",
+      "options": [
+        {
+          "option": "冷却设备"
+        },
+        {
+          "option": "拍摄高分辨率照片"
+        },
+        {
+          "option": "跟踪方向和运动",
+          "is_answer": true
+        },
+        {
+          "option": "投影全息图像"
+        }
+      ]
+    },
+    {
+      "question": "在 AR 中，手势交互中的“延迟”指的是什么？",
+      "options": [
+        {
+          "option": "手势和系统响应之间的延迟",
+          "is_answer": true
+        },
+        {
+          "option": "显示屏的亮度"
+        },
+        {
+          "option": "手的重量"
+        },
+        {
+          "option": "互联网连接速度"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术可以让 AR 耳机绘制环境图以进行手势交互？",
+      "options": [
+        {
+          "option": "云计算"
+        },
+        {
+          "option": "SLAM（同步定位和建图）",
+          "is_answer": true
+        },
+        {
+          "option": "5G 连接"
+        },
+        {
+          "option": "蓝牙5.0"
+        }
+      ]
+    },
+    {
+      "question": "为什么“红外”光经常用于眼球追踪？",
+      "options": [
+        {
+          "option": "人眼看不见，不会分散用户的注意力",
+          "is_answer": true
+        },
+        {
+          "option": "它消耗更少的电力"
+        },
+        {
+          "option": "透过墙壁可以看到"
+        },
+        {
+          "option": "它比可见光更亮"
+        }
+      ]
+    },
+    {
+      "question": "现代 AR 中“捏合”手势的主要功能是什么？",
+      "options": [
+        {
+          "option": "改变背景"
+        },
+        {
+          "option": "调节音量"
+        },
+        {
+          "option": "删除对象"
+        },
+        {
+          "option": "选择或单击对象",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一项是有效手势交互的关键要求？",
+      "options": [
+        {
+          "option": "复杂的菜单结构"
+        },
+        {
+          "option": "持续的互联网访问"
+        },
+        {
+          "option": "低延迟、高精度",
+          "is_answer": true
+        },
+        {
+          "option": "设备重量大"
+        }
+      ]
+    },
+    {
+      "question": "什么是“注视相关”显示？",
+      "options": [
+        {
+          "option": "仅在黑暗中工作的显示器"
+        },
+        {
+          "option": "始终关闭的显示屏"
+        },
+        {
+          "option": "需要物理键盘的显示器"
+        },
+        {
+          "option": "显示根据用户正在查看的位置而变化的内容",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "标准 MediaPipe Face Mesh 模型跟踪多少个 3D 面部标志点？",
+      "options": [
+        {
+          "option": "1000"
+        },
+        {
+          "option": "100"
+        },
+        {
+          "option": "256"
+        },
+        {
+          "option": "468",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个软件平台主要用于为 Instagram 和 Facebook 创建 AR 效果？",
+      "options": [
+        {
+          "option": "搅拌机"
+        },
+        {
+          "option": "统一3D"
+        },
+        {
+          "option": "元火花工作室",
+          "is_answer": true
+        },
+        {
+          "option": "Adobe 首映"
+        }
+      ]
+    },
+    {
+      "question": "AR 滤镜中“美颜着色器”的主要用途是什么？",
+      "options": [
+        {
+          "option": "改变用户的声音"
+        },
+        {
+          "option": "追踪手势"
+        },
+        {
+          "option": "将 3D 对象添加到背景"
+        },
+        {
+          "option": "平滑皮肤纹理并调整照明",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种技术可以让 AR 滤镜将数字面具实时映射到用户的脸上？",
+      "options": [
+        {
+          "option": "云计算"
+        },
+        {
+          "option": "区块链"
+        },
+        {
+          "option": "面部标志跟踪",
+          "is_answer": true
+        },
+        {
+          "option": "GPS地理定位"
+        }
+      ]
+    },
+    {
+      "question": "Snapchat 上的交互式 AR 体验的术语是什么？",
+      "options": [
+        {
+          "option": "镜框"
+        },
+        {
+          "option": "镜片",
+          "is_answer": true
+        },
+        {
+          "option": "层数"
+        },
+        {
+          "option": "过滤器"
+        }
+      ]
+    },
+    {
+      "question": "智能手机的哪个组件对于实时 AR 面部跟踪至关重要？",
+      "options": [
+        {
+          "option": "陀螺仪"
+        },
+        {
+          "option": "指纹传感器"
+        },
+        {
+          "option": "前置摄像头",
+          "is_answer": true
+        },
+        {
+          "option": "NFC芯片"
+        }
+      ]
+    },
+    {
+      "question": "AR 背景下的“遮挡”意味着什么？",
+      "options": [
+        {
+          "option": "相机无法对焦"
+        },
+        {
+          "option": "屏幕亮度"
+        },
+        {
+          "option": "数字对象隐藏在现实世界对象后面",
+          "is_answer": true
+        },
+        {
+          "option": "过滤器滞后"
+        }
+      ]
+    },
+    {
+      "question": "Meta Spark Studio 中通常使用哪种编程语言来编写逻辑脚本？",
+      "options": [
+        {
+          "option": "蟒蛇"
+        },
+        {
+          "option": "C++"
+        },
+        {
+          "option": "斯威夫特"
+        },
+        {
+          "option": "JavaScript",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 开发中“面部追踪器”的主要功能是什么？",
+      "options": [
+        {
+          "option": "将音乐添加到剪辑"
+        },
+        {
+          "option": "录制视频"
+        },
+        {
+          "option": "检测并跟踪面部运动",
+          "is_answer": true
+        },
+        {
+          "option": "编辑照片"
+        }
+      ]
+    },
+    {
+      "question": "创建 AR 脸部滤镜时，以下哪些是常见的挑战？",
+      "options": [
+        {
+          "option": "屏幕分辨率"
+        },
+        {
+          "option": "电池寿命"
+        },
+        {
+          "option": "无线网络速度"
+        },
+        {
+          "option": "不同的照明条件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Meta Spark Studio 中“补丁编辑器”的用途是什么？",
+      "options": [
+        {
+          "option": "导出最终文件"
+        },
+        {
+          "option": "编辑 3D 模型几何形状"
+        },
+        {
+          "option": "调整音频电平"
+        },
+        {
+          "option": "无需编写代码即可创建视觉逻辑",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 滤镜中的 3D 资源通常使用哪种文件格式？",
+      "options": [
+        {
+          "option": "MP3"
+        },
+        {
+          "option": "DOCX"
+        },
+        {
+          "option": "PDF"
+        },
+        {
+          "option": "FBX 或 GLB",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 滤镜中的“实时”意味着什么？",
+      "options": [
+        {
+          "option": "当用户移动时处理立即发生",
+          "is_answer": true
+        },
+        {
+          "option": "该滤镜仅适用于录制的视频"
+        },
+        {
+          "option": "过滤器是预渲染的"
+        },
+        {
+          "option": "该过滤器需要互联网连接"
+        }
+      ]
+    },
+    {
+      "question": "AR 中的“分段”蒙版有何用途？",
+      "options": [
+        {
+          "option": "加妆"
+        },
+        {
+          "option": "追踪嘴部运动"
+        },
+        {
+          "option": "改变眼睛颜色"
+        },
+        {
+          "option": "将人物与背景分开",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个传感器可以帮助 AR 滤镜了解手机的方向？",
+      "options": [
+        {
+          "option": "蓝牙"
+        },
+        {
+          "option": "麦克风"
+        },
+        {
+          "option": "扬声器"
+        },
+        {
+          "option": "加速度计",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 AR 滤镜中使用压缩纹理的主要好处是什么？",
+      "options": [
+        {
+          "option": "提高图像质量"
+        },
+        {
+          "option": "减小文件大小以加快加载速度",
+          "is_answer": true
+        },
+        {
+          "option": "添加更多颜色"
+        },
+        {
+          "option": "提高帧率"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 AR 效果的常见触发因素？",
+      "options": [
+        {
+          "option": "给手机充电"
+        },
+        {
+          "option": "打字"
+        },
+        {
+          "option": "步行"
+        },
+        {
+          "option": "张开嘴",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“空对象”在 AR 场景层次结构中的作用是什么？",
+      "options": [
+        {
+          "option": "损坏的 3D 模型"
+        },
+        {
+          "option": "用于分组和变换其他对象的容器",
+          "is_answer": true
+        },
+        {
+          "option": "隐藏的相机"
+        },
+        {
+          "option": "背景声音文件"
+        }
+      ]
+    },
+    {
+      "question": "AR 滤镜中的“帧速率”(FPS) 衡量什么？",
+      "options": [
+        {
+          "option": "动画的流畅度",
+          "is_answer": true
+        },
+        {
+          "option": "文件大小"
+        },
+        {
+          "option": "网速"
+        },
+        {
+          "option": "滤镜亮度"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司开发了“Effect House”平台？",
+      "options": [
+        {
+          "option": "微软"
+        },
+        {
+          "option": "谷歌"
+        },
+        {
+          "option": "苹果"
+        },
+        {
+          "option": "抖音",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在工厂环境中将 IoT 传感器数据与 AR 集成的主要目的是什么？",
+      "options": [
+        {
+          "option": "断开工厂与互联网的连接"
+        },
+        {
+          "option": "增加AR耳机的物理重量"
+        },
+        {
+          "option": "可视化覆盖物理设备的实时机器性能数据",
+          "is_answer": true
+        },
+        {
+          "option": "用自动化机器人取代所有人类工人"
+        }
+      ]
+    },
+    {
+      "question": "在这种集成中，哪种技术充当物理机器的虚拟表示？",
+      "options": [
+        {
+          "option": "数字孪生",
+          "is_answer": true
+        },
+        {
+          "option": "区块链"
+        },
+        {
+          "option": "云存储"
+        },
+        {
+          "option": "量子计算"
+        }
+      ]
+    },
+    {
+      "question": "维护技术人员使用 AR 耳机的主要好处是什么？",
+      "options": [
+        {
+          "option": "免提访问诊断数据和维修说明",
+          "is_answer": true
+        },
+        {
+          "option": "减少工厂的电力需求"
+        },
+        {
+          "option": "增加机器的物理尺寸"
+        },
+        {
+          "option": "消除对互联网连接的需求"
+        }
+      ]
+    },
+    {
+      "question": "通常使用哪种协议将物联网传感器数据传输到数字孪生平台？",
+      "options": [
+        {
+          "option": "MQTT",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP/2"
+        },
+        {
+          "option": "文件传输协议"
+        },
+        {
+          "option": "邮件传输协议"
+        }
+      ]
+    },
+    {
+      "question": "在实时 AR 遥测中，“延迟”指的是什么？",
+      "options": [
+        {
+          "option": "AR显示屏的亮度"
+        },
+        {
+          "option": "物联网传感器的电池寿命"
+        },
+        {
+          "option": "平板设备的重量"
+        },
+        {
+          "option": "传感器数据捕获和 AR 可视化之间的延迟",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么边缘计算对于基于 AR 的工厂监控很重要？",
+      "options": [
+        {
+          "option": "它通过处理更靠近源的数据来减少延迟",
+          "is_answer": true
+        },
+        {
+          "option": "它让AR耳机变得更重"
+        },
+        {
+          "option": "它会阻止机器工作"
+        },
+        {
+          "option": "增加了硬件成本"
+        }
+      ]
+    },
+    {
+      "question": "AR 标记或空间锚点在工厂集成中的作用是什么？",
+      "options": [
+        {
+          "option": "将虚拟数据覆盖与物理机对齐",
+          "is_answer": true
+        },
+        {
+          "option": "存储传感器数据"
+        },
+        {
+          "option": "连接到 Wi-Fi 网络"
+        },
+        {
+          "option": "为机器供电"
+        }
+      ]
+    },
+    {
+      "question": "哪种传感器类型最有可能为数字孪生提供振动数据？",
+      "options": [
+        {
+          "option": "加速度计",
+          "is_answer": true
+        },
+        {
+          "option": "光传感器"
+        },
+        {
+          "option": "麦克风"
+        },
+        {
+          "option": "晴雨表"
+        }
+      ]
+    },
+    {
+      "question": "数字孪生实现的“预测性维护”的主要好处是什么？",
+      "options": [
+        {
+          "option": "改变机器的颜色"
+        },
+        {
+          "option": "减少员工数量"
+        },
+        {
+          "option": "增加机器的物理尺寸"
+        },
+        {
+          "option": "在潜在故障发生之前识别它们",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种 AR 功能可以让用户无需拆卸就能看到内部机器组件？",
+      "options": [
+        {
+          "option": "X射线视觉/透明模式",
+          "is_answer": true
+        },
+        {
+          "option": "语音控制"
+        },
+        {
+          "option": "触觉反馈"
+        },
+        {
+          "option": "手势识别"
+        }
+      ]
+    },
+    {
+      "question": "实时更新的物理系统的数字副本是什么术语？",
+      "options": [
+        {
+          "option": "人工智能"
+        },
+        {
+          "option": "虚拟现实"
+        },
+        {
+          "option": "数字孪生",
+          "is_answer": true
+        },
+        {
+          "option": "增强现实"
+        }
+      ]
+    },
+    {
+      "question": "高速、低延迟的 AR 工厂应用首选哪种网络技术？",
+      "options": [
+        {
+          "option": "拨号上网"
+        },
+        {
+          "option": "2G"
+        },
+        {
+          "option": "卫星"
+        },
+        {
+          "option": "5G",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "将传统机器与现代物联网传感器集成的主要挑战是什么？",
+      "options": [
+        {
+          "option": "机器太新了"
+        },
+        {
+          "option": "机器不使用电力"
+        },
+        {
+          "option": "机器太小"
+        },
+        {
+          "option": "旧机器缺乏本机数字连接",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 如何提高工厂环境的安全性？",
+      "options": [
+        {
+          "option": "通过使地板变得湿滑"
+        },
+        {
+          "option": "拆除所有安全防护装置"
+        },
+        {
+          "option": "通过突出显示危险区域并提供实时警告",
+          "is_answer": true
+        },
+        {
+          "option": "关掉所有灯"
+        }
+      ]
+    },
+    {
+      "question": "AR 维护中的“触觉反馈”是什么？",
+      "options": [
+        {
+          "option": "机器的声音"
+        },
+        {
+          "option": "在交互过程中向用户提供的触觉",
+          "is_answer": true
+        },
+        {
+          "option": "互联网的速度"
+        },
+        {
+          "option": "AR显示屏的颜色"
+        }
+      ]
+    },
+    {
+      "question": "AR 中常用哪种数据可视化技术来显示温度？",
+      "options": [
+        {
+          "option": "热图",
+          "is_answer": true
+        },
+        {
+          "option": "饼图"
+        },
+        {
+          "option": "条形图"
+        },
+        {
+          "option": "文本日志"
+        }
+      ]
+    },
+    {
+      "question": "“网关”在 IoT-AR 工厂设置中的作用是什么？",
+      "options": [
+        {
+          "option": "清洁工厂地面"
+        },
+        {
+          "option": "为AR耳机供电"
+        },
+        {
+          "option": "物理移动机器"
+        },
+        {
+          "option": "聚合数据并将其从传感器传输到云端",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是工业环境中常用的 AR 设备？",
+      "options": [
+        {
+          "option": "智能手表"
+        },
+        {
+          "option": "标准智能手机"
+        },
+        {
+          "option": "微软全息镜头",
+          "is_answer": true
+        },
+        {
+          "option": "桌面显示器"
+        }
+      ]
+    },
+    {
+      "question": "“数字孪生”同步的主要目标是什么？",
+      "options": [
+        {
+          "option": "确保虚拟模型与物理状态匹配",
+          "is_answer": true
+        },
+        {
+          "option": "增加传感器数量"
+        },
+        {
+          "option": "减轻机器重量"
+        },
+        {
+          "option": "让机器看起来更好"
+        }
+      ]
+    },
+    {
+      "question": "通常使用哪种软件架构来管理数字孪生数据？",
+      "options": [
+        {
+          "option": "单层"
+        },
+        {
+          "option": "仅限离线"
+        },
+        {
+          "option": "微服务",
+          "is_answer": true
+        },
+        {
+          "option": "整体式"
+        }
+      ]
+    },
+    {
+      "question": "对于医学生来说，在 AR 中使用 3D 解剖模型的主要好处是什么？",
+      "options": [
+        {
+          "option": "降低硬件成本"
+        },
+        {
+          "option": "减少对教科书的需求"
+        },
+        {
+          "option": "增强对复杂结构的空间理解",
+          "is_answer": true
+        },
+        {
+          "option": "更快的互联网连接"
+        }
+      ]
+    },
+    {
+      "question": "AR 如何增强课堂中太阳系的可视化？",
+      "options": [
+        {
+          "option": "通过自动打印物理模型"
+        },
+        {
+          "option": "让学生与 3D 轨道力学互动",
+          "is_answer": true
+        },
+        {
+          "option": "通过提高教室温度"
+        },
+        {
+          "option": "用机器人代替老师"
+        }
+      ]
+    },
+    {
+      "question": "使用 AR 进行历史遗址重建的主要优势是什么？",
+      "options": [
+        {
+          "option": "实体重建纪念碑"
+        },
+        {
+          "option": "消除对导游的需求"
+        },
+        {
+          "option": "将古代建筑叠加在当前废墟上",
+          "is_answer": true
+        },
+        {
+          "option": "将学生带回到过去"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术可以让互动教科书触发AR内容？",
+      "options": [
+        {
+          "option": "图像识别或二维码",
+          "is_answer": true
+        },
+        {
+          "option": "蓝牙音箱"
+        },
+        {
+          "option": "录音"
+        },
+        {
+          "option": "物理折纸"
+        }
+      ]
+    },
+    {
+      "question": "“基于标记的 AR”需要什么来显示教育内容？",
+      "options": [
+        {
+          "option": "实体 VR 耳机"
+        },
+        {
+          "option": "特定的视觉目标或图像",
+          "is_answer": true
+        },
+        {
+          "option": "GPS 信号"
+        },
+        {
+          "option": "高速互联网连接"
+        }
+      ]
+    },
+    {
+      "question": "AR 如何提高学生对科学课程的参与度？",
+      "options": [
+        {
+          "option": "通过消除实验室实验的需要"
+        },
+        {
+          "option": "仅用视频代替教科书"
+        },
+        {
+          "option": "通过使抽象概念变得具体和互动",
+          "is_answer": true
+        },
+        {
+          "option": "通过提供更长的家庭作业"
+        }
+      ]
+    },
+    {
+      "question": "在课堂上实施 AR 的主要挑战是什么？",
+      "options": [
+        {
+          "option": "学生缺乏兴趣"
+        },
+        {
+          "option": "技术太简单"
+        },
+        {
+          "option": "不需要教师培训"
+        },
+        {
+          "option": "硬件成本和设备可访问性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "学校中最常使用哪种设备访问 AR？",
+      "options": [
+        {
+          "option": "仅限台式电脑"
+        },
+        {
+          "option": "纸质地图"
+        },
+        {
+          "option": "仅投影仪"
+        },
+        {
+          "option": "智能手机和平板电脑",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 如何支持“边做边学”？",
+      "options": [
+        {
+          "option": "通过允许学生操纵虚拟物体",
+          "is_answer": true
+        },
+        {
+          "option": "通过观看被动讲座"
+        },
+        {
+          "option": "通过阅读长段落"
+        },
+        {
+          "option": "通过多项选择测试"
+        }
+      ]
+    },
+    {
+      "question": "AR 标记在交互式教科书中的作用是什么？",
+      "options": [
+        {
+          "option": "这是一个用于定价的条形码"
+        },
+        {
+          "option": "这是该页面的书签"
+        },
+        {
+          "option": "它充当数字内容的触发器",
+          "is_answer": true
+        },
+        {
+          "option": "这是一个装饰图像"
+        }
+      ]
+    },
+    {
+      "question": "哪个科目从 AR 解剖模型中受益最多？",
+      "options": [
+        {
+          "option": "生物学和医学",
+          "is_answer": true
+        },
+        {
+          "option": "文学"
+        },
+        {
+          "option": "音乐理论"
+        },
+        {
+          "option": "体育"
+        }
+      ]
+    },
+    {
+      "question": "AR 为静态教科书页面添加了什么？",
+      "options": [
+        {
+          "option": "更多文字"
+        },
+        {
+          "option": "实体玩具"
+        },
+        {
+          "option": "一个空格"
+        },
+        {
+          "option": "交互式 3D 动画和数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么 AR 对天文学教学有效？",
+      "options": [
+        {
+          "option": "它取代了对星星的需求"
+        },
+        {
+          "option": "它可视化行星的规模和运动",
+          "is_answer": true
+        },
+        {
+          "option": "它需要望远镜"
+        },
+        {
+          "option": "让教室变得昏暗"
+        }
+      ]
+    },
+    {
+      "question": "AR 背景下的“空间计算”是什么？",
+      "options": [
+        {
+          "option": "打印 3D 物体"
+        },
+        {
+          "option": "将数据存储在云端"
+        },
+        {
+          "option": "计算数学问题"
+        },
+        {
+          "option": "了解放置数字对象的物理环境",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 如何帮助参观古迹？",
+      "options": [
+        {
+          "option": "通过展示他们在巅峰时期的样子",
+          "is_answer": true
+        },
+        {
+          "option": "通过收取更高的入场费"
+        },
+        {
+          "option": "通过物理移动纪念碑"
+        },
+        {
+          "option": "挡住了废墟的视线"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是交互式教科书的关键特征？",
+      "options": [
+        {
+          "option": "高价标签"
+        },
+        {
+          "option": "嵌入式 AR 体验",
+          "is_answer": true
+        },
+        {
+          "option": "重磅纸品质"
+        },
+        {
+          "option": "缺乏图像"
+        }
+      ]
+    },
+    {
+      "question": "在教育中使用 AR 的主要目标是什么？",
+      "options": [
+        {
+          "option": "让学生对电子产品产生依赖"
+        },
+        {
+          "option": "减少教师数量"
+        },
+        {
+          "option": "整天玩游戏"
+        },
+        {
+          "option": "通过沉浸式学习提高学习成果",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪些领域使用AR来模拟复杂的手术过程？",
+      "options": [
+        {
+          "option": "艺术史"
+        },
+        {
+          "option": "地理"
+        },
+        {
+          "option": "历史"
+        },
+        {
+          "option": "医疗培训",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR在地理课上有什么好处？",
+      "options": [
+        {
+          "option": "记住首都城市"
+        },
+        {
+          "option": "观看天气预报"
+        },
+        {
+          "option": "可视化 3D 地形和地形",
+          "is_answer": true
+        },
+        {
+          "option": "手绘地图"
+        }
+      ]
+    },
+    {
+      "question": "在公共场所配备始终开启摄像头的 AR 眼镜的主要隐私问题是什么？",
+      "options": [
+        {
+          "option": "电池消耗增加"
+        },
+        {
+          "option": "未经同意无意中记录旁观者",
+          "is_answer": true
+        },
+        {
+          "option": "图像分辨率差"
+        },
+        {
+          "option": "硬件成本高"
+        }
+      ]
+    },
+    {
+      "question": "为什么私人住宅的空间测绘被视为重大安全风险？",
+      "options": [
+        {
+          "option": "它需要太多的存储空间"
+        },
+        {
+          "option": "它会减慢互联网连接速度"
+        },
+        {
+          "option": "它使 AR 设备变得更重"
+        },
+        {
+          "option": "它可以泄露有关用户私生活和布局的敏感细节",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 录音背景下的“同意悖论”是什么？",
+      "options": [
+        {
+          "option": "用户不知道如何关闭相机"
+        },
+        {
+          "option": "仅音频需要同意，视频不需要"
+        },
+        {
+          "option": "在拥挤的公共场所很难获得所有人的同意",
+          "is_answer": true
+        },
+        {
+          "option": "AR 设备太小，无法显示同意书"
+        }
+      ]
+    },
+    {
+      "question": "当 AR 设备扫描私人房间时，哪种数据类型最容易受到攻击？",
+      "options": [
+        {
+          "option": "用户的首选语言"
+        },
+        {
+          "option": "空间和环境数据",
+          "is_answer": true
+        },
+        {
+          "option": "设备序列号"
+        },
+        {
+          "option": "屏幕亮度设置"
+        }
+      ]
+    },
+    {
+      "question": "AR 隐私中的“视觉足迹”是什么？",
+      "options": [
+        {
+          "option": "AR耳机的重量"
+        },
+        {
+          "option": "设备的电池寿命"
+        },
+        {
+          "option": "AR眼镜留下的物理痕迹"
+        },
+        {
+          "option": "通过 AR 传感器收集有关用户周围环境的数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR公司如何降低空间测绘过程中的隐私风险？",
+      "options": [
+        {
+          "option": "通过使相机隐形"
+        },
+        {
+          "option": "默认记录所有交互"
+        },
+        {
+          "option": "通过在设备本地而不是云端处理数据",
+          "is_answer": true
+        },
+        {
+          "option": "通过将地图数据出售给广告商"
+        }
+      ]
+    },
+    {
+      "question": "对于旁观者来说，“永远在线”的 AR 摄像头的主要风险是什么？",
+      "options": [
+        {
+          "option": "无意中捕获私人对话或活动",
+          "is_answer": true
+        },
+        {
+          "option": "AR 显示屏可能会闪烁"
+        },
+        {
+          "option": "设备可能内存不足"
+        },
+        {
+          "option": "相机可能会过热"
+        }
+      ]
+    },
+    {
+      "question": "为什么与 AR 录音相关的元数据会成为隐私问题？",
+      "options": [
+        {
+          "option": "它使视频质量变差"
+        },
+        {
+          "option": "它会阻止设备连接到 Wi-Fi"
+        },
+        {
+          "option": "它会增加文件大小"
+        },
+        {
+          "option": "它可以揭示私人活动的位置和时间戳",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "用于指示 AR 设备正在录制的常见特征是什么？",
+      "options": [
+        {
+          "option": "用户口袋中的振动"
+        },
+        {
+          "option": "响亮的警笛声"
+        },
+        {
+          "option": "物理LED指示灯",
+          "is_answer": true
+        },
+        {
+          "option": "用户手机上的弹出通知"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项对 AR 数据安全构成潜在威胁？",
+      "options": [
+        {
+          "option": "屏幕划痕"
+        },
+        {
+          "option": "网速慢"
+        },
+        {
+          "option": "电池电量低"
+        },
+        {
+          "option": "未经授权访问云存储的空间地图",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 隐私背景下的“推断数据”是什么？",
+      "options": [
+        {
+          "option": "来自传感器数据的信息，揭示用户习惯或偏好",
+          "is_answer": true
+        },
+        {
+          "option": "立即删除的数据"
+        },
+        {
+          "option": "默认加密的数据"
+        },
+        {
+          "option": "仅用于系统更新的数据"
+        }
+      ]
+    },
+    {
+      "question": "AR用户如何在公共场合保护自己的隐私？",
+      "options": [
+        {
+          "option": "通过增加屏幕亮度"
+        },
+        {
+          "option": "通过在 AR 眼镜上佩戴太阳镜"
+        },
+        {
+          "option": "通过在不需要时禁用录音功能",
+          "is_answer": true
+        },
+        {
+          "option": "通过关闭设备的 Wi-Fi"
+        }
+      ]
+    },
+    {
+      "question": "什么是 AR 的“隐私设计”方法？",
+      "options": [
+        {
+          "option": "要求用户签署一份很长的法律文件"
+        },
+        {
+          "option": "限制设备的电池寿命"
+        },
+        {
+          "option": "产品发布后添加隐私功能"
+        },
+        {
+          "option": "在开发阶段将隐私保护集成到设备中",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么 AR 中的面部识别是一个重大的隐私问题？",
+      "options": [
+        {
+          "option": "它可以在个人不知情或同意的情况下识别他们的身份",
+          "is_answer": true
+        },
+        {
+          "option": "让 AR 眼镜显得笨重"
+        },
+        {
+          "option": "它消耗太多的互联网数据"
+        },
+        {
+          "option": "它不兼容所有 AR 应用程序"
+        }
+      ]
+    },
+    {
+      "question": "AR 中的“数据持久性”有什么风险？",
+      "options": [
+        {
+          "option": "随着时间的推移，AR 显示变得模糊"
+        },
+        {
+          "option": "设备失去互联网连接"
+        },
+        {
+          "option": "设备电池电量耗尽过快"
+        },
+        {
+          "option": "会话结束后很长时间内敏感空间数据仍保留在服务器上",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "关于 AR 中的个人数据保护，经常引用哪项法规？",
+      "options": [
+        {
+          "option": "GDPR（通用数据保护条例）",
+          "is_answer": true
+        },
+        {
+          "option": "公共摄像机法"
+        },
+        {
+          "option": "空间映射协议"
+        },
+        {
+          "option": "AR硬件法案"
+        }
+      ]
+    },
+    {
+      "question": "“边缘计算”如何帮助保护 AR 隐私？",
+      "options": [
+        {
+          "option": "它允许设备记录更长时间"
+        },
+        {
+          "option": "它提高了互联网的速度"
+        },
+        {
+          "option": "它使得 AR 眼镜的制造成本更低"
+        },
+        {
+          "option": "它允许在设备上处理数据，减少将其发送到云端的需要",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 应用程序中的“隐私政策”是什么？",
+      "options": [
+        {
+          "option": "AR电池充电指南"
+        },
+        {
+          "option": "AR功能使用手册"
+        },
+        {
+          "option": "解释应用程序如何收集、使用和保护用户数据的文档",
+          "is_answer": true
+        },
+        {
+          "option": "所有兼容 AR 设备的列表"
+        }
+      ]
+    },
+    {
+      "question": "AR 数据“匿名化”的主要目的是什么？",
+      "options": [
+        {
+          "option": "防止设备过热"
+        },
+        {
+          "option": "增加数据文件大小"
+        },
+        {
+          "option": "从收集的数据中删除个人身份信息",
+          "is_answer": true
+        },
+        {
+          "option": "让数据看起来更有吸引力"
+        }
+      ]
+    },
+    {
+      "question": "AR眼镜存在被黑客攻击的风险有哪些？",
+      "options": [
+        {
+          "option": "未经授权方远程访问摄像头和麦克风",
+          "is_answer": true
+        },
+        {
+          "option": "设备失去蓝牙连接"
+        },
+        {
+          "option": "设备变得太重而无法佩戴"
+        },
+        {
+          "option": "设备屏幕变黑"
+        }
+      ]
+    },
+    {
+      "question": "与传统摄影测量相比，3D 高斯溅射实时渲染的主要优势是什么？",
+      "options": [
+        {
+          "option": "自动纹理 UV 展开"
+        },
+        {
+          "option": "与 CAD 软件更好的兼容性"
+        },
+        {
+          "option": "高保真实时渲染性能",
+          "is_answer": true
+        },
+        {
+          "option": "降低原始数据的内存使用量"
+        }
+      ]
+    },
+    {
+      "question": "在摄影测量中，“运动结构”(SfM) 主要计算什么？",
+      "options": [
+        {
+          "option": "实时照明强度"
+        },
+        {
+          "option": "相机位置和稀疏点云",
+          "is_answer": true
+        },
+        {
+          "option": "高斯协方差矩阵"
+        },
+        {
+          "option": "最终网格纹理分辨率"
+        }
+      ]
+    },
+    {
+      "question": "3D 高斯分布中的单个高斯代表什么？",
+      "options": [
+        {
+          "option": "场景中的光源"
+        },
+        {
+          "option": "具有位置、旋转、比例和不透明度的 3D 椭球体",
+          "is_answer": true
+        },
+        {
+          "option": "多边形网格中的顶点"
+        },
+        {
+          "option": "二维图像中的单个像素"
+        }
+      ]
+    },
+    {
+      "question": "哪种文件格式通常用于导出 AR 引擎的摄影测量网格？",
+      "options": [
+        {
+          "option": "TXT 或 CSV"
+        },
+        {
+          "option": "MP3 或 WAV"
+        },
+        {
+          "option": "DOCX 或 PDF"
+        },
+        {
+          "option": "OBJ 或 FBX",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“不透明度”在 3D 高斯泼溅中的作用是什么？",
+      "options": [
+        {
+          "option": "确定有多少光穿过高斯",
+          "is_answer": true
+        },
+        {
+          "option": "控制渲染速度"
+        },
+        {
+          "option": "定义高斯的颜色"
+        },
+        {
+          "option": "设置相机焦距"
+        }
+      ]
+    },
+    {
+      "question": "为什么“图像重叠”在摄影测量中至关重要？",
+      "options": [
+        {
+          "option": "让软件找到匹配的特征点",
+          "is_answer": true
+        },
+        {
+          "option": "增加文件大小"
+        },
+        {
+          "option": "让图像看起来更有艺术感"
+        },
+        {
+          "option": "减少相机电池的使用"
+        }
+      ]
+    },
+    {
+      "question": "3D 高斯分布所需的主要输入数据是什么？",
+      "options": [
+        {
+          "option": "手绘草图"
+        },
+        {
+          "option": "一组带有相机姿势的校准图像",
+          "is_answer": true
+        },
+        {
+          "option": "一张二维照片"
+        },
+        {
+          "option": "预先构建的 3D CAD 模型"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是摄影测量中的常见伪影？",
+      "options": [
+        {
+          "option": "由于遮挡而导致网格中出现孔洞",
+          "is_answer": true
+        },
+        {
+          "option": "即时实时更新"
+        },
+        {
+          "option": "完美光滑的表面"
+        },
+        {
+          "option": "无限分辨率"
+        }
+      ]
+    },
+    {
+      "question": "摄影测量中“束平差”的目的是什么？",
+      "options": [
+        {
+          "option": "压缩最终的 3D 模型"
+        },
+        {
+          "option": "细化相机参数和 3D 点位置",
+          "is_answer": true
+        },
+        {
+          "option": "将图像转换为视频"
+        },
+        {
+          "option": "为场景添加灯光效果"
+        }
+      ]
+    },
+    {
+      "question": "高斯泼溅如何处理依赖于视图的效果（例如反射）？",
+      "options": [
+        {
+          "option": "完全忽略反射"
+        },
+        {
+          "option": "通过使用球谐函数来存储颜色变化",
+          "is_answer": true
+        },
+        {
+          "option": "通过将场景渲染为视频"
+        },
+        {
+          "option": "通过使用静态纹理贴图"
+        }
+      ]
+    },
+    {
+      "question": "什么是摄影测量中的“密集点云”？",
+      "options": [
+        {
+          "option": "代表场景几何形状的点的集合",
+          "is_answer": true
+        },
+        {
+          "option": "轻量级 3D 网格"
+        },
+        {
+          "option": "低分辨率图像"
+        },
+        {
+          "option": "相机镜头的一种"
+        }
+      ]
+    },
+    {
+      "question": "训练高斯泼溅模型通常需要哪些硬件？",
+      "options": [
+        {
+          "option": "基本的智能手机处理器"
+        },
+        {
+          "option": "标准办公打印机"
+        },
+        {
+          "option": "高速互联网路由器"
+        },
+        {
+          "option": "支持 CUDA 的强大 GPU",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "网格和高斯分布之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "网格是二维的； Splats 是一维的"
+        },
+        {
+          "option": "没有什么区别"
+        },
+        {
+          "option": "网格使用多边形； Splats 使用基于点的高斯函数",
+          "is_answer": true
+        },
+        {
+          "option": "网格始终是实时的；泼溅不是"
+        }
+      ]
+    },
+    {
+      "question": "摄影测量中的“相机校准”涉及什么？",
+      "options": [
+        {
+          "option": "清洁相机镜头"
+        },
+        {
+          "option": "确定焦距、主点和镜头畸变",
+          "is_answer": true
+        },
+        {
+          "option": "设置相机的 ISO"
+        },
+        {
+          "option": "选择合适的相机品牌"
+        }
+      ]
+    },
+    {
+      "question": "为什么高斯泼溅被认为是“依赖于视图”？",
+      "options": [
+        {
+          "option": "因为它只适用于特定的显示器"
+        },
+        {
+          "option": "因为它可以根据视角呈现不同的颜色",
+          "is_answer": true
+        },
+        {
+          "option": "因为它需要VR耳机"
+        },
+        {
+          "option": "因为从后面看不出来"
+        }
+      ]
+    },
+    {
+      "question": "摄影测量中“纹理映射”的目的是什么？",
+      "options": [
+        {
+          "option": "将 2D 图像投影到 3D 网格表面",
+          "is_answer": true
+        },
+        {
+          "option": "增加多边形数量"
+        },
+        {
+          "option": "删除不需要的背景对象"
+        },
+        {
+          "option": "计算物体的重量"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是高斯分布的局限性？",
+      "options": [
+        {
+          "option": "渲染速度慢"
+        },
+        {
+          "option": "需要手动顶点绘制"
+        },
+        {
+          "option": "大场景的 VRAM 使用率较高",
+          "is_answer": true
+        },
+        {
+          "option": "无法渲染真实的纹理"
+        }
+      ]
+    },
+    {
+      "question": "3D 扫描中的“点云”是什么？",
+      "options": [
+        {
+          "option": "天气现象的一种"
+        },
+        {
+          "option": "二维矢量线的集合"
+        },
+        {
+          "option": "基于云的存储服务"
+        },
+        {
+          "option": "代表对象的空间中的一组数据点",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用 AR 可视化摄影测量资产的主要好处是什么？",
+      "options": [
+        {
+          "option": "使 3D 模型的文件大小更小"
+        },
+        {
+          "option": "自动修复网格错误"
+        },
+        {
+          "option": "允许用户在现实环境中看到 3D 对象",
+          "is_answer": true
+        },
+        {
+          "option": "减少对互联网连接的需求"
+        }
+      ]
+    },
+    {
+      "question": "3D 高斯中的“协方差”代表什么？",
+      "options": [
+        {
+          "option": "距相机的距离"
+        },
+        {
+          "option": "高斯分布的形状和方向",
+          "is_answer": true
+        },
+        {
+          "option": "高斯亮度"
+        },
+        {
+          "option": "物体的透明度"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司因开发功能性 AR 智能隐形眼镜原型而受到广泛关注？",
+      "options": [
+        {
+          "option": "魔力愿景",
+          "is_answer": true
+        },
+        {
+          "option": "元现实实验室"
+        },
+        {
+          "option": "神经链接"
+        },
+        {
+          "option": "魔法跳跃"
+        }
+      ]
+    },
+    {
+      "question": "将神经接口与空间计算集成的主要目的是什么？",
+      "options": [
+        {
+          "option": "大脑对设备的直接控制",
+          "is_answer": true
+        },
+        {
+          "option": "增强镜片透明度"
+        },
+        {
+          "option": "延长电池寿命"
+        },
+        {
+          "option": "降低制造成本"
+        }
+      ]
+    },
+    {
+      "question": "为 AR 隐形眼镜提供动力的主要挑战是什么？",
+      "options": [
+        {
+          "option": "用户眼睛舒适度"
+        },
+        {
+          "option": "镜片材料灵活性"
+        },
+        {
+          "option": "无线数据传输"
+        },
+        {
+          "option": "小型化储能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "空间计算的目的是将数字信息叠加到哪个环境上？",
+      "options": [
+        {
+          "option": "云服务器"
+        },
+        {
+          "option": "智能手机屏幕"
+        },
+        {
+          "option": "虚拟现实耳机"
+        },
+        {
+          "option": "物质世界",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 镜头准确追踪眼球运动需要哪些技术？",
+      "options": [
+        {
+          "option": "眼球追踪传感器",
+          "is_answer": true
+        },
+        {
+          "option": "生物指纹识别"
+        },
+        {
+          "option": "GPS导航"
+        },
+        {
+          "option": "人脸识别"
+        }
+      ]
+    },
+    {
+      "question": "在智能镜头的背景下，“普适计算”意味着什么？",
+      "options": [
+        {
+          "option": "仅用于游戏的计算"
+        },
+        {
+          "option": "计算融入日常生活",
+          "is_answer": true
+        },
+        {
+          "option": "需要重型硬件的计算"
+        },
+        {
+          "option": "计算仅限于实验室"
+        }
+      ]
+    },
+    {
+      "question": "智能隐形眼镜中通常使用哪种组件来显示图像？",
+      "options": [
+        {
+          "option": "微型LED显示屏",
+          "is_answer": true
+        },
+        {
+          "option": "OLED屏幕"
+        },
+        {
+          "option": "电子墨水显示屏"
+        },
+        {
+          "option": "液晶面板"
+        }
+      ]
+    },
+    {
+      "question": "与 AR 眼镜相比，AR 隐形眼镜的主要优点是什么？",
+      "options": [
+        {
+          "option": "更高的处理能力"
+        },
+        {
+          "option": "降低生产成本"
+        },
+        {
+          "option": "外形尺寸和隐形性",
+          "is_answer": true
+        },
+        {
+          "option": "更轻松的软件更新"
+        }
+      ]
+    },
+    {
+      "question": "智能隐形眼镜通常如何与外部设备通信？",
+      "options": [
+        {
+          "option": "无线连接（蓝牙/Wi-Fi）",
+          "is_answer": true
+        },
+        {
+          "option": "有线连接"
+        },
+        {
+          "option": "超声波"
+        },
+        {
+          "option": "红外脉冲"
+        }
+      ]
+    },
+    {
+      "question": "电子隐形眼镜的关键安全要求是什么？",
+      "options": [
+        {
+          "option": "高分辨率图形"
+        },
+        {
+          "option": "防水外壳"
+        },
+        {
+          "option": "生物相容性和散热",
+          "is_answer": true
+        },
+        {
+          "option": "网速快"
+        }
+      ]
+    },
+    {
+      "question": "哪个研究领域与神经接口控制最相关？",
+      "options": [
+        {
+          "option": "脑机接口（BCI）",
+          "is_answer": true
+        },
+        {
+          "option": "机械工程"
+        },
+        {
+          "option": "土木工程"
+        },
+        {
+          "option": "农业科学"
+        }
+      ]
+    },
+    {
+      "question": "“延迟”在空间计算中的作用是什么？",
+      "options": [
+        {
+          "option": "电池充电速度"
+        },
+        {
+          "option": "镜片重量"
+        },
+        {
+          "option": "显示屏的亮度"
+        },
+        {
+          "option": "行动和数字响应之间的延迟",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "隐形眼镜中的柔性电子器件经常研究哪种材料？",
+      "options": [
+        {
+          "option": "混凝土"
+        },
+        {
+          "option": "石棉"
+        },
+        {
+          "option": "石墨烯",
+          "is_answer": true
+        },
+        {
+          "option": "铅"
+        }
+      ]
+    },
+    {
+      "question": "“无缝”计算的主要目标是什么？",
+      "options": [
+        {
+          "option": "增加设备数量"
+        },
+        {
+          "option": "让硬件可见"
+        },
+        {
+          "option": "消除用户和技术之间的摩擦",
+          "is_answer": true
+        },
+        {
+          "option": "限制用户访问"
+        }
+      ]
+    },
+    {
+      "question": "哪个监管机构可能会监督智能隐形眼镜的安全性？",
+      "options": [
+        {
+          "option": "联合国"
+        },
+        {
+          "option": "美国宇航局"
+        },
+        {
+          "option": "FDA（食品和药物管理局）",
+          "is_answer": true
+        },
+        {
+          "option": "FCC（联邦通信委员会）"
+        }
+      ]
+    },
+    {
+      "question": "智能隐形眼镜的潜在医疗应用是什么？",
+      "options": [
+        {
+          "option": "通过皮肤测量血压"
+        },
+        {
+          "option": "治疗蛀牙"
+        },
+        {
+          "option": "监测血糖水平",
+          "is_answer": true
+        },
+        {
+          "option": "检测骨折"
+        }
+      ]
+    },
+    {
+      "question": "AR 中“叠加层”的作用是什么？",
+      "options": [
+        {
+          "option": "遮挡用户视线"
+        },
+        {
+          "option": "将数字数据叠加到现实世界",
+          "is_answer": true
+        },
+        {
+          "option": "存储物理文件"
+        },
+        {
+          "option": "录音"
+        }
+      ]
+    },
+    {
+      "question": "哪种电源最适合智能镜片长期佩戴？",
+      "options": [
+        {
+          "option": "可更换 AA 电池"
+        },
+        {
+          "option": "太阳能电池板"
+        },
+        {
+          "option": "无线感应充电",
+          "is_answer": true
+        },
+        {
+          "option": "手动手摇"
+        }
+      ]
+    },
+    {
+      "question": "空间计算“小型化”的主要挑战是什么？",
+      "options": [
+        {
+          "option": "减少电池寿命"
+        },
+        {
+          "option": "将复杂的电路安装到狭小的空间中",
+          "is_answer": true
+        },
+        {
+          "option": "使设备更加昂贵"
+        },
+        {
+          "option": "增加设备的重量"
+        }
+      ]
+    },
+    {
+      "question": "“空间感知”对于 AR 设备意味着什么？",
+      "options": [
+        {
+          "option": "跟踪互联网速度"
+        },
+        {
+          "option": "了解用户的心情"
+        },
+        {
+          "option": "了解物理环境",
+          "is_answer": true
+        },
+        {
+          "option": "管理云存储"
+        }
+      ]
+    },
+    {
+      "question": "增强现实 (AR) 的主要目标是什么？",
+      "options": [
+        {
+          "option": "用虚拟世界取代物理世界"
+        },
+        {
+          "option": "将数字信息叠加到现实世界",
+          "is_answer": true
+        },
+        {
+          "option": "为远程手术提供触觉反馈"
+        },
+        {
+          "option": "创建完全身临其境的 3D 环境"
+        }
+      ]
+    },
+    {
+      "question": "AR 中常用哪些技术来跟踪用户的位置？",
+      "options": [
+        {
+          "option": "SLAM（同步定位和建图）",
+          "is_answer": true
+        },
+        {
+          "option": "区块链"
+        },
+        {
+          "option": "量子计算"
+        },
+        {
+          "option": "云存储"
+        }
+      ]
+    },
+    {
+      "question": "AR 和虚拟现实 (VR) 有什么区别？",
+      "options": [
+        {
+          "option": "AR只适合游戏，VR适合工作"
+        },
+        {
+          "option": "AR需要耳机，而VR则不需要"
+        },
+        {
+          "option": "AR 增强了现实世界，而 VR 则取代了现实世界",
+          "is_answer": true
+        },
+        {
+          "option": "它们之间没有区别"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是用于 AR 体验的常见硬件设备？",
+      "options": [
+        {
+          "option": "模拟手表"
+        },
+        {
+          "option": "智能手机",
+          "is_answer": true
+        },
+        {
+          "option": "机械键盘"
+        },
+        {
+          "option": "标准投影仪"
+        }
+      ]
+    }
+  ]
+}

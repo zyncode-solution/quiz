@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "哪种算法主要用于比特币的数字签名？",
+      "options": [
+        {
+          "option": "AES"
+        },
+        {
+          "option": "RSA"
+        },
+        {
+          "option": "SHA-256"
+        },
+        {
+          "option": "电子CDSA",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "私钥在加密货币交易中的主要作用是什么？",
+      "options": [
+        {
+          "option": "用于存储用户密码"
+        },
+        {
+          "option": "生成块哈希"
+        },
+        {
+          "option": "签署交易",
+          "is_answer": true
+        },
+        {
+          "option": "加密区块链"
+        }
+      ]
+    },
+    {
+      "question": "secp256k1 标准中具体使用哪条曲线？",
+      "options": [
+        {
+          "option": "蒙哥马利曲线"
+        },
+        {
+          "option": "维尔斯特拉斯曲线"
+        },
+        {
+          "option": "爱德华兹曲线"
+        },
+        {
+          "option": "科布利兹曲线",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "比特币的钱包地址是如何得出的？",
+      "options": [
+        {
+          "option": "从私钥"
+        },
+        {
+          "option": "从交易哈希"
+        },
+        {
+          "option": "从公钥",
+          "is_answer": true
+        },
+        {
+          "option": "从区块头"
+        }
+      ]
+    },
+    {
+      "question": "如果用户丢失私钥会发生什么？",
+      "options": [
+        {
+          "option": "公钥被删除"
+        },
+        {
+          "option": "钱包地址发生变化"
+        },
+        {
+          "option": "区块链重置"
+        },
+        {
+          "option": "资金变得无法使用",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在非对称密码学中，公钥和私钥之间的关系是什么？",
+      "options": [
+        {
+          "option": "相同"
+        },
+        {
+          "option": "独立"
+        },
+        {
+          "option": "随机生成"
+        },
+        {
+          "option": "数学关联",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "数字签名能证明什么？",
+      "options": [
+        {
+          "option": "交易速度"
+        },
+        {
+          "option": "用户身份"
+        },
+        {
+          "option": "所有权和诚信",
+          "is_answer": true
+        },
+        {
+          "option": "网络延迟"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 secp256k1 曲线的属性？",
+      "options": [
+        {
+          "option": "用于对称加密"
+        },
+        {
+          "option": "不确定性"
+        },
+        {
+          "option": "签单效率高",
+          "is_answer": true
+        },
+        {
+          "option": "无限密钥长度"
+        }
+      ]
+    },
+    {
+      "question": "公钥可以从私钥推导出来吗？",
+      "options": [
+        {
+          "option": "是的，通过椭圆曲线乘法",
+          "is_answer": true
+        },
+        {
+          "option": "仅需密码"
+        },
+        {
+          "option": "不，这是不可能的"
+        },
+        {
+          "option": "只能通过网络"
+        }
+      ]
+    },
+    {
+      "question": "公钥的主要用途是什么？",
+      "options": [
+        {
+          "option": "加密私钥"
+        },
+        {
+          "option": "存储余额"
+        },
+        {
+          "option": "验证签名",
+          "is_answer": true
+        },
+        {
+          "option": "签署交易"
+        }
+      ]
+    },
+    {
+      "question": "secp256k1 中私钥的长度是多少？",
+      "options": [
+        {
+          "option": "512位"
+        },
+        {
+          "option": "128位"
+        },
+        {
+          "option": "1024 位"
+        },
+        {
+          "option": "256位",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种数学运算是 ECDSA 安全性的基础？",
+      "options": [
+        {
+          "option": "模幂"
+        },
+        {
+          "option": "矩阵求逆"
+        },
+        {
+          "option": "质因数分解"
+        },
+        {
+          "option": "椭圆曲线离散对数问题",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "加密钱包中的“种子短语”有什么用？",
+      "options": [
+        {
+          "option": "识别用户身份"
+        },
+        {
+          "option": "加密公钥"
+        },
+        {
+          "option": "恢复私钥",
+          "is_answer": true
+        },
+        {
+          "option": "为了加快交易速度"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是公钥的有效表示？",
+      "options": [
+        {
+          "option": "一个12字的短语"
+        },
+        {
+          "option": "电子邮件地址"
+        },
+        {
+          "option": "一个简单的密码"
+        },
+        {
+          "option": "压缩或未压缩的十六进制字符串",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "secp256k1 中的“k”代表什么？",
+      "options": [
+        {
+          "option": "科布利茨",
+          "is_answer": true
+        },
+        {
+          "option": "钥匙"
+        },
+        {
+          "option": "氪"
+        },
+        {
+          "option": "内核"
+        }
+      ]
+    },
+    {
+      "question": "为什么对于区块链来说 ECDSA 比 RSA 更受青睐？",
+      "options": [
+        {
+          "option": "更简单的数学"
+        },
+        {
+          "option": "更小的钥匙尺寸",
+          "is_answer": true
+        },
+        {
+          "option": "安全性更高"
+        },
+        {
+          "option": "解密速度更快"
+        }
+      ]
+    },
+    {
+      "question": "公钥在交易中的作用是什么？",
+      "options": [
+        {
+          "option": "创建交易"
+        },
+        {
+          "option": "存储私钥"
+        },
+        {
+          "option": "开采区块"
+        },
+        {
+          "option": "验证发件人的签名",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果签名无效会怎样？",
+      "options": [
+        {
+          "option": "私钥被锁定"
+        },
+        {
+          "option": "网络关闭"
+        },
+        {
+          "option": "交易被拒绝",
+          "is_answer": true
+        },
+        {
+          "option": "公钥已更改"
+        }
+      ]
+    },
+    {
+      "question": "公钥对网络可见吗？",
+      "options": [
+        {
+          "option": "仅适用于发件人"
+        },
+        {
+          "option": "仅在采矿期间"
+        },
+        {
+          "option": "不，它是隐藏的"
+        },
+        {
+          "option": "是的，它是公开的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "非对称密码学的主要优点是什么？",
+      "options": [
+        {
+          "option": "安全密钥交换而不共享秘密",
+          "is_answer": true
+        },
+        {
+          "option": "更快的数据传输"
+        },
+        {
+          "option": "较低的存储要求"
+        },
+        {
+          "option": "无需钥匙"
+        }
+      ]
+    },
+    {
+      "question": "区块链中加密哈希的主要目的是什么？",
+      "options": [
+        {
+          "option": "确保数据完整性和链接块",
+          "is_answer": true
+        },
+        {
+          "option": "提高网络速度"
+        },
+        {
+          "option": "存储大型媒体文件"
+        },
+        {
+          "option": "对用户密码进行加密"
+        }
+      ]
+    },
+    {
+      "question": "区块链主要采用哪种网络架构？",
+      "options": [
+        {
+          "option": "点对点 (P2P)",
+          "is_answer": true
+        },
+        {
+          "option": "主机-终端"
+        },
+        {
+          "option": "集中枢纽"
+        },
+        {
+          "option": "客户端-服务器"
+        }
+      ]
+    },
+    {
+      "question": "在区块链背景下，“不变性”一词意味着什么？",
+      "options": [
+        {
+          "option": "数据会定期删除"
+        },
+        {
+          "option": "数据存储在中央数据库中"
+        },
+        {
+          "option": "数据只能由管理员访问"
+        },
+        {
+          "option": "数据一旦记录就无法更改",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "是什么将区块链中的一个区块与前一个区块连接起来？",
+      "options": [
+        {
+          "option": "共享密钥"
+        },
+        {
+          "option": "仅时间戳"
+        },
+        {
+          "option": "前一个区块的哈希值",
+          "is_answer": true
+        },
+        {
+          "option": "网络管理员的数字签名"
+        }
+      ]
+    },
+    {
+      "question": "块的哪个部分包含交易详细信息？",
+      "options": [
+        {
+          "option": "起源"
+        },
+        {
+          "option": "身体",
+          "is_answer": true
+        },
+        {
+          "option": "标题"
+        },
+        {
+          "option": "共识"
+        }
+      ]
+    },
+    {
+      "question": "什么是“分布式账本”？",
+      "options": [
+        {
+          "option": "由一个实体管理的私有数据库"
+        },
+        {
+          "option": "实体会计账簿"
+        },
+        {
+          "option": "跨多个站点共享和同步的数据库",
+          "is_answer": true
+        },
+        {
+          "option": "云存储服务"
+        }
+      ]
+    },
+    {
+      "question": "区块链的第一个区块叫什么？",
+      "options": [
+        {
+          "option": "零块"
+        },
+        {
+          "option": "根块"
+        },
+        {
+          "option": "主块"
+        },
+        {
+          "option": "创世区块",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 P2P 网络中，谁来验证交易？",
+      "options": [
+        {
+          "option": "中央银行"
+        },
+        {
+          "option": "政府"
+        },
+        {
+          "option": "网络节点",
+          "is_answer": true
+        },
+        {
+          "option": "单一管理员"
+        }
+      ]
+    },
+    {
+      "question": "区块头通常包含什么？",
+      "options": [
+        {
+          "option": "历史交易记录"
+        },
+        {
+          "option": "用户密码和私钥"
+        },
+        {
+          "option": "元数据、前一个区块的哈希值和 Merkle 根",
+          "is_answer": true
+        },
+        {
+          "option": "个人身份证明文件"
+        }
+      ]
+    },
+    {
+      "question": "区块链的哪些属性可以防止双重支出？",
+      "options": [
+        {
+          "option": "共识机制",
+          "is_answer": true
+        },
+        {
+          "option": "加密"
+        },
+        {
+          "option": "高存储容量"
+        },
+        {
+          "option": "用户匿名"
+        }
+      ]
+    },
+    {
+      "question": "什么是区块链网络中的“节点”？",
+      "options": [
+        {
+          "option": "安全漏洞"
+        },
+        {
+          "option": "参与网络的计算机",
+          "is_answer": true
+        },
+        {
+          "option": "块存储设备"
+        },
+        {
+          "option": "加密货币的一种"
+        }
+      ]
+    },
+    {
+      "question": "Merkle Tree 在区块中的作用是什么？",
+      "options": [
+        {
+          "option": "有效汇总所有交易",
+          "is_answer": true
+        },
+        {
+          "option": "管理用户帐户"
+        },
+        {
+          "option": "连接到互联网"
+        },
+        {
+          "option": "加密块内容"
+        }
+      ]
+    },
+    {
+      "question": "为什么区块链被认为是“去中心化的”？",
+      "options": [
+        {
+          "option": "没有任何一个实体控制整个网络",
+          "is_answer": true
+        },
+        {
+          "option": "它托管在单个服务器上"
+        },
+        {
+          "option": "它需要一个中央权威来运作"
+        },
+        {
+          "option": "它仅供政府使用"
+        }
+      ]
+    },
+    {
+      "question": "如果块的数据被修改会发生什么？",
+      "options": [
+        {
+          "option": "网络自动更新"
+        },
+        {
+          "option": "交易被逆转"
+        },
+        {
+          "option": "哈希改变，破坏链",
+          "is_answer": true
+        },
+        {
+          "option": "该块已被删除"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一个是共同的共识机制？",
+      "options": [
+        {
+          "option": "速度证明"
+        },
+        {
+          "option": "尺寸证明"
+        },
+        {
+          "option": "工作量证明",
+          "is_answer": true
+        },
+        {
+          "option": "存储证明"
+        }
+      ]
+    },
+    {
+      "question": "分布式账本的主要好处是什么？",
+      "options": [
+        {
+          "option": "交易费用高"
+        },
+        {
+          "option": "集中控制"
+        },
+        {
+          "option": "访问权限有限"
+        },
+        {
+          "option": "透明度和安全性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "区块链中的“区块”是什么？",
+      "options": [
+        {
+          "option": "计算机病毒的一种"
+        },
+        {
+          "option": "交易数据的容器",
+          "is_answer": true
+        },
+        {
+          "option": "一根网线"
+        },
+        {
+          "option": "软件更新"
+        }
+      ]
+    },
+    {
+      "question": "区块链中的交易如何验证？",
+      "options": [
+        {
+          "option": "通过解决复杂的数学难题",
+          "is_answer": true
+        },
+        {
+          "option": "由人类审核员"
+        },
+        {
+          "option": "由中央管理员"
+        },
+        {
+          "option": "通过密码检查"
+        }
+      ]
+    },
+    {
+      "question": "区块链中的“按时间顺序关联”是什么意思？",
+      "options": [
+        {
+          "option": "块按大小排序"
+        },
+        {
+          "option": "块按特定时间顺序添加",
+          "is_answer": true
+        },
+        {
+          "option": "块根本没有链接"
+        },
+        {
+          "option": "块是随机链接的"
+        }
+      ]
+    },
+    {
+      "question": "共识机制的主要目标是什么？",
+      "options": [
+        {
+          "option": "删除旧交易"
+        },
+        {
+          "option": "加密整个互联网"
+        },
+        {
+          "option": "增加用户数量"
+        },
+        {
+          "option": "就账本状态达成一致",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 DPoS 中，谁负责验证交易和创建新区块？",
+      "options": [
+        {
+          "option": "随机选择的矿工"
+        },
+        {
+          "option": "所有网络节点"
+        },
+        {
+          "option": "当选代表",
+          "is_answer": true
+        },
+        {
+          "option": "中央机关"
+        }
+      ]
+    },
+    {
+      "question": "权威证明（PoA）中验证者选择的主要依据是什么？",
+      "options": [
+        {
+          "option": "计算能力"
+        },
+        {
+          "option": "质押代币数量"
+        },
+        {
+          "option": "声誉和身份",
+          "is_answer": true
+        },
+        {
+          "option": "随机抽奖"
+        }
+      ]
+    },
+    {
+      "question": "哪种共识机制以其使用少量节点的高吞吐量和低延迟而闻名？",
+      "options": [
+        {
+          "option": "能力证明"
+        },
+        {
+          "option": "工作量证明"
+        },
+        {
+          "option": "燃烧证明"
+        },
+        {
+          "option": "PBFT",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 DPoS 中，如果受托人不履行职责会怎样？",
+      "options": [
+        {
+          "option": "块大小增加"
+        },
+        {
+          "option": "他们由利益相关者投票选出",
+          "is_answer": true
+        },
+        {
+          "option": "他们会自动晋升"
+        },
+        {
+          "option": "网络关闭"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 PBFT 的特点？",
+      "options": [
+        {
+          "option": "使用能源密集型采矿"
+        },
+        {
+          "option": "需要主节点和备份",
+          "is_answer": true
+        },
+        {
+          "option": "不具备容错能力"
+        },
+        {
+          "option": "允许匿名参与"
+        }
+      ]
+    },
+    {
+      "question": "PoA最适合哪种类型的区块链环境？",
+      "options": [
+        {
+          "option": "去中心化金融协议"
+        },
+        {
+          "option": "私有链或联盟链",
+          "is_answer": true
+        },
+        {
+          "option": "全球加密货币网络"
+        },
+        {
+          "option": "公共无许可链"
+        }
+      ]
+    },
+    {
+      "question": "DPoS 相对于 PoS 的主要优势是什么？",
+      "options": [
+        {
+          "option": "无投票机制"
+        },
+        {
+          "option": "能耗较高"
+        },
+        {
+          "option": "加强权力下放"
+        },
+        {
+          "option": "更快的交易确认",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在PBFT中，共识过程通常涉及几个阶段？",
+      "options": [
+        {
+          "option": "一（验证）"
+        },
+        {
+          "option": "二（提案、定稿）"
+        },
+        {
+          "option": "三（预准备、准备、提交）",
+          "is_answer": true
+        },
+        {
+          "option": "四（挖矿、哈希、签名、广播）"
+        }
+      ]
+    },
+    {
+      "question": "PoA 相关的主要风险是什么？",
+      "options": [
+        {
+          "option": "缓慢的区块时间"
+        },
+        {
+          "option": "权力集中",
+          "is_answer": true
+        },
+        {
+          "option": "电费高"
+        },
+        {
+          "option": "51%攻击漏洞"
+        }
+      ]
+    },
+    {
+      "question": "哪种共识机制允许利益相关者投票选举代表？",
+      "options": [
+        {
+          "option": "工作量证明"
+        },
+        {
+          "option": "波阿"
+        },
+        {
+          "option": "PBFT"
+        },
+        {
+          "option": "分布式权益证明",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PBFT系统最多可以容忍多少个故障节点？",
+      "options": [
+        {
+          "option": "只有一个节点"
+        },
+        {
+          "option": "超过总节点数的一半"
+        },
+        {
+          "option": "正好 50% 的节点"
+        },
+        {
+          "option": "不到节点总数的三分之一",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 PoA 中，谁是验证者？",
+      "options": [
+        {
+          "option": "任何有硬件的人"
+        },
+        {
+          "option": "随机选择的用户"
+        },
+        {
+          "option": "代币持有者"
+        },
+        {
+          "option": "预先批准的实体",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "这三种机制中哪种机制被认为是最节能的？",
+      "options": [
+        {
+          "option": "波阿",
+          "is_answer": true
+        },
+        {
+          "option": "分布式权益证明"
+        },
+        {
+          "option": "权益证明"
+        },
+        {
+          "option": "工作量证明"
+        }
+      ]
+    },
+    {
+      "question": "DPoS中的“委托”指的是什么？",
+      "options": [
+        {
+          "option": "投票选出代表",
+          "is_answer": true
+        },
+        {
+          "option": "将安全委托给第三方"
+        },
+        {
+          "option": "委托代码更新"
+        },
+        {
+          "option": "委托挖矿权"
+        }
+      ]
+    },
+    {
+      "question": "PBFT主要是为了解决哪个问题？",
+      "options": [
+        {
+          "option": "网速慢"
+        },
+        {
+          "option": "分布式系统中的拜占庭错误",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏隐私"
+        },
+        {
+          "option": "交易费用高"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 PoA 的关键特征？",
+      "options": [
+        {
+          "option": "基于身份的共识",
+          "is_answer": true
+        },
+        {
+          "option": "随机节点选择"
+        },
+        {
+          "option": "股权证明"
+        },
+        {
+          "option": "计算工作证明"
+        }
+      ]
+    },
+    {
+      "question": "在DPoS中，见证人的作用是什么？",
+      "options": [
+        {
+          "option": "生产区块",
+          "is_answer": true
+        },
+        {
+          "option": "审计代码"
+        },
+        {
+          "option": "投票选举代表"
+        },
+        {
+          "option": "购买代币"
+        }
+      ]
+    },
+    {
+      "question": "为什么 PBFT 不适合大型公链？",
+      "options": [
+        {
+          "option": "太耗能了"
+        },
+        {
+          "option": "需要质押"
+        },
+        {
+          "option": "它不安全"
+        },
+        {
+          "option": "通信开销随着节点的增加而增加",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种共识机制依赖于验证者的声誉？",
+      "options": [
+        {
+          "option": "分布式权益证明"
+        },
+        {
+          "option": "PBFT"
+        },
+        {
+          "option": "工作量证明"
+        },
+        {
+          "option": "波阿",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DPoS 中选举节点的通用术语是什么？",
+      "options": [
+        {
+          "option": "质押者"
+        },
+        {
+          "option": "代表们",
+          "is_answer": true
+        },
+        {
+          "option": "验证者"
+        },
+        {
+          "option": "矿工"
+        }
+      ]
+    },
+    {
+      "question": "节点成为权益证明中的验证者的主要要求是什么？",
+      "options": [
+        {
+          "option": "购买昂贵的高端挖矿硬件"
+        },
+        {
+          "option": "解决复杂的数学难题"
+        },
+        {
+          "option": "拥有最高的互联网带宽"
+        },
+        {
+          "option": "锁定特定数量的加密货币作为抵押品",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "对验证者恶意行为施加的处罚是什么？",
+      "options": [
+        {
+          "option": "采矿业"
+        },
+        {
+          "option": "分叉"
+        },
+        {
+          "option": "砍伐",
+          "is_answer": true
+        },
+        {
+          "option": "燃烧"
+        }
+      ]
+    },
+    {
+      "question": "以太坊是在哪一年从工作量证明过渡到权益证明的？",
+      "options": [
+        {
+          "option": "2020"
+        },
+        {
+          "option": "2023"
+        },
+        {
+          "option": "2022",
+          "is_answer": true
+        },
+        {
+          "option": "2021"
+        }
+      ]
+    },
+    {
+      "question": "在能源方面，权益证明相对于工作证明的主要优势是什么？",
+      "options": [
+        {
+          "option": "显着降低能耗",
+          "is_answer": true
+        },
+        {
+          "option": "硬件成本较高"
+        },
+        {
+          "option": "提高针对 51% 攻击的安全性"
+        },
+        {
+          "option": "更快的区块生产"
+        }
+      ]
+    },
+    {
+      "question": "验证者在 PoS 网络中的作用是什么？",
+      "options": [
+        {
+          "option": "开发智能合约代码"
+        },
+        {
+          "option": "提议并验证新区块",
+          "is_answer": true
+        },
+        {
+          "option": "管理交易所流动性"
+        },
+        {
+          "option": "解决哈希值以找到块"
+        }
+      ]
+    },
+    {
+      "question": "如果验证者长时间离线，他们的权益会怎样？",
+      "options": [
+        {
+          "option": "赌注增加了一倍"
+        },
+        {
+          "option": "立即全部损失股权"
+        },
+        {
+          "option": "不活跃泄漏（权益逐渐流失）",
+          "is_answer": true
+        },
+        {
+          "option": "股份转换为法定货币"
+        }
+      ]
+    },
+    {
+      "question": "以太坊转向 PoS 的事件名称是什么？",
+      "options": [
+        {
+          "option": "硬分叉"
+        },
+        {
+          "option": "创世记"
+        },
+        {
+          "option": "合并",
+          "is_answer": true
+        },
+        {
+          "option": "灯塔"
+        }
+      ]
+    },
+    {
+      "question": "通常如何选择验证者来提议 PoS 中的区块？",
+      "options": [
+        {
+          "option": "通过所有代币持有者的投票"
+        },
+        {
+          "option": "通过解决最快的谜题"
+        },
+        {
+          "option": "根据账户年龄抽签"
+        },
+        {
+          "option": "基于权益大小的伪随机",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "成为以太坊验证者所需的最低 ETH 数量是多少？",
+      "options": [
+        {
+          "option": "32 以太坊",
+          "is_answer": true
+        },
+        {
+          "option": "100 以太坊"
+        },
+        {
+          "option": "16 以太坊"
+        },
+        {
+          "option": "64 以太坊"
+        }
+      ]
+    },
+    {
+      "question": "哪种机制可以防止验证者在同一高度签署两个不同的区块？",
+      "options": [
+        {
+          "option": "历史证明"
+        },
+        {
+          "option": "双重签名保护",
+          "is_answer": true
+        },
+        {
+          "option": "权威证明"
+        },
+        {
+          "option": "委托投票"
+        }
+      ]
+    },
+    {
+      "question": "验证者诚实行事的主要动机是什么？",
+      "options": [
+        {
+          "option": "治理权力"
+        },
+        {
+          "option": "挖矿费"
+        },
+        {
+          "option": "免费代币"
+        },
+        {
+          "option": "质押奖励",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "协调 PoS 共识的验证者网络的术语是什么？",
+      "options": [
+        {
+          "option": "矿池"
+        },
+        {
+          "option": "共识组"
+        },
+        {
+          "option": "验证器集",
+          "is_answer": true
+        },
+        {
+          "option": "节点集群"
+        }
+      ]
+    },
+    {
+      "question": "在 PoS 中，“最终性”指的是什么？",
+      "options": [
+        {
+          "option": "最大验证者数量"
+        },
+        {
+          "option": "交易速度"
+        },
+        {
+          "option": "区块无法恢复的点",
+          "is_answer": true
+        },
+        {
+          "option": "区块链的终结"
+        }
+      ]
+    },
+    {
+      "question": "什么是“验证节点”？",
+      "options": [
+        {
+          "option": "交易所拥有的中央服务器"
+        },
+        {
+          "option": "一台运行软件参与共识的计算机",
+          "is_answer": true
+        },
+        {
+          "option": "用于接收奖励的钱包地址"
+        },
+        {
+          "option": "用于存储加密货币的硬件设备"
+        }
+      ]
+    },
+    {
+      "question": "以下哪些是权益证明中的常见风险？",
+      "options": [
+        {
+          "option": "寻找区块有困难"
+        },
+        {
+          "option": "股权集中化",
+          "is_answer": true
+        },
+        {
+          "option": "高额电费"
+        },
+        {
+          "option": "硬件过热"
+        }
+      ]
+    },
+    {
+      "question": "以太坊 PoS 中“信标链”的用途是什么？",
+      "options": [
+        {
+          "option": "存储用户钱包余额"
+        },
+        {
+          "option": "创建新代币"
+        },
+        {
+          "option": "处理智能合约交易"
+        },
+        {
+          "option": "管理验证者注册表和共识",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "验证者会失去质押资产吗？",
+      "options": [
+        {
+          "option": "不，资产永远是安全的"
+        },
+        {
+          "option": "仅当代币价格下跌时"
+        },
+        {
+          "option": "仅当网络关闭时"
+        },
+        {
+          "option": "是的，通过严厉打击恶意行为",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PoW 和 PoS 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "用户数"
+        },
+        {
+          "option": "使用的编程语言"
+        },
+        {
+          "option": "区块链的类型"
+        },
+        {
+          "option": "用于安全的资源（能源与资本）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是“验证器集”？",
+      "options": [
+        {
+          "option": "目前参与共识的活跃验证者群体",
+          "is_answer": true
+        },
+        {
+          "option": "所有加密货币交易所的列表"
+        },
+        {
+          "option": "采矿设备的集合"
+        },
+        {
+          "option": "用于创建块的软件"
+        }
+      ]
+    },
+    {
+      "question": "削减机制的主要目标是什么？",
+      "options": [
+        {
+          "option": "公平分配奖励"
+        },
+        {
+          "option": "阻止验证者进行恶意行为",
+          "is_answer": true
+        },
+        {
+          "option": "减少节点数量"
+        },
+        {
+          "option": "提高交易速度"
+        }
+      ]
+    },
+    {
+      "question": "比特币等区块链网络中工作量证明 (PoW) 的主要目的是什么？",
+      "options": [
+        {
+          "option": "完全消除对任何加密算法的需要"
+        },
+        {
+          "option": "确保网络安全并就有效交易达成共识",
+          "is_answer": true
+        },
+        {
+          "option": "减少法定货币的流通总量"
+        },
+        {
+          "option": "无限提升网络交易速度"
+        }
+      ]
+    },
+    {
+      "question": "工作量证明挖矿中的“随机数”是什么？",
+      "options": [
+        {
+          "option": "添加到块中的随机数以产生满足目标难度的哈希值",
+          "is_answer": true
+        },
+        {
+          "option": "用于加密用户钱包私钥的密码算法"
+        },
+        {
+          "option": "支付给矿工快速处理交易的费用"
+        },
+        {
+          "option": "当前连接到区块链的节点总数"
+        }
+      ]
+    },
+    {
+      "question": "矿工如何在 PoW 系统中成功验证新区块？",
+      "options": [
+        {
+          "option": "通过找到小于或等于目标难度的块哈希",
+          "is_answer": true
+        },
+        {
+          "option": "通过使用预分配股东数字证书进行投票"
+        },
+        {
+          "option": "通过猜测网络管理员的私钥"
+        },
+        {
+          "option": "通过将最多数量的加密货币转移到创世块"
+        }
+      ]
+    },
+    {
+      "question": "为什么比特币工作量证明机制经常受到批评？",
+      "options": [
+        {
+          "option": "因为它完全依赖于集中式数据库服务器"
+        },
+        {
+          "option": "由于它无法永久记录交易"
+        },
+        {
+          "option": "由于其电能消耗极高",
+          "is_answer": true
+        },
+        {
+          "option": "因为它可以让政府机构立即冻结资金"
+        }
+      ]
+    },
+    {
+      "question": "哪些硬件演变标志着比特币 PoW 挖矿的历史？",
+      "options": [
+        {
+          "option": "从专门的云服务器转向纸质账本"
+        },
+        {
+          "option": "从移动智能手机转向智能手表"
+        },
+        {
+          "option": "从 CPU 转向 GPU，然后转向专用 ASIC",
+          "is_answer": true
+        },
+        {
+          "option": "从量子计算机转向机械计算器"
+        }
+      ]
+    },
+    {
+      "question": "工作量证明谜题难度调整的主要安全优势是什么？",
+      "options": [
+        {
+          "option": "它完全阻止所有黑客尝试 51% 攻击"
+        },
+        {
+          "option": "它使用军用级密钥加密用户钱包种子短语"
+        },
+        {
+          "option": "尽管网络哈希率发生变化，它仍保持平均块生成时间相对恒定",
+          "is_answer": true
+        },
+        {
+          "option": "它将所有网络参与者的交易费用降低至零"
+        }
+      ]
+    },
+    {
+      "question": "什么是工作量证明区块链中的“51% 攻击”？",
+      "options": [
+        {
+          "option": "从去中心化网络中删除 51 个节点的攻击"
+        },
+        {
+          "option": "单个实体控制网络一半以上挖矿算力的场景",
+          "is_answer": true
+        },
+        {
+          "option": "协议规定 51% 的用户必须为其代币缴税"
+        },
+        {
+          "option": "连续挖矿每 51 天就会出现一次软件故障"
+        }
+      ]
+    },
+    {
+      "question": "SHA-256 等加密哈希函数在 PoW 中扮演什么角色？",
+      "options": [
+        {
+          "option": "他们安全地存储所有比特币持有者的真实身份"
+        },
+        {
+          "option": "他们自动将挖矿奖励分配给随机的互联网用户"
+        },
+        {
+          "option": "他们压缩区块链大小，使其适合单个软盘"
+        },
+        {
+          "option": "它们提供了一种单向数学函数，用于测试块头和随机数",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "矿工参与工作量证明网络的主要动机是什么？",
+      "options": [
+        {
+          "option": "免除传统投资的所得税"
+        },
+        {
+          "option": "保证对全球货币政策的投票权"
+        },
+        {
+          "option": "以新铸造的加密货币支付的区块奖励和交易费用",
+          "is_answer": true
+        },
+        {
+          "option": "网络开发商免费提供物理硬件升级"
+        }
+      ]
+    },
+    {
+      "question": "比特币网络通常多久调整一次挖矿难度目标？",
+      "options": [
+        {
+          "option": "每个日历年恰好一次"
+        },
+        {
+          "option": "每 2,016 个区块（大约每两周）",
+          "is_answer": true
+        },
+        {
+          "option": "每当比特币价格下跌超过10%时"
+        },
+        {
+          "option": "每开采一个区块（大约每 10 分钟）"
+        }
+      ]
+    },
+    {
+      "question": "如果矿工发现不符合目标难度的区块哈希会发生什么？",
+      "options": [
+        {
+          "option": "矿工获得常规奖励的一半作为安慰奖"
+        },
+        {
+          "option": "该区块被网络拒绝，矿工必须更改随机数并重试",
+          "is_answer": true
+        },
+        {
+          "option": "该块会自动永久存储在临时持有队列中"
+        },
+        {
+          "option": "矿工被永久禁止参与网络"
+        }
+      ]
+    },
+    {
+      "question": "PoW 区块链中“创世块”的主要功能是什么？",
+      "options": [
+        {
+          "option": "它是专门用于黑客模拟的特殊测试块"
+        },
+        {
+          "option": "它用作丢失用户密码的备份数据库服务器"
+        },
+        {
+          "option": "这是加密货币供应量为零之前开采的最后一个区块"
+        },
+        {
+          "option": "它是硬编码到软件中以初始化链的第一个块（块 0）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么 PoW 区块链上的交易在经过充分确认后可以被认为是不可逆转的？",
+      "options": [
+        {
+          "option": "因为矿工签署了禁止交易取消的法律协议"
+        },
+        {
+          "option": "因为政府对所有账本条目执行法律合同"
+        },
+        {
+          "option": "因为反转它们需要重新挖掘所有后续区块，需要大量的计算工作",
+          "is_answer": true
+        },
+        {
+          "option": "因为24小时后软件会自动删除交易记录"
+        }
+      ]
+    },
+    {
+      "question": "在工作量证明挖矿的背景下，“算力”衡量什么？",
+      "options": [
+        {
+          "option": "挖矿网络的总计算处理速度和猜测频率",
+          "is_answer": true
+        },
+        {
+          "option": "互联网数据从矿工到最近节点的传输速度"
+        },
+        {
+          "option": "矿工每小时收取的网络费用百分比"
+        },
+        {
+          "option": "所有 ASIC 矿机的总物理重量（以千克为单位）"
+        }
+      ]
+    },
+    {
+      "question": "工作量证明挖矿中的“矿池”是什么？",
+      "options": [
+        {
+          "option": "矿工协作组结合他们的计算能力来分享奖励",
+          "is_answer": true
+        },
+        {
+          "option": "附加到区块链网络的去中心化文件存储系统"
+        },
+        {
+          "option": "由央行管理的共享基金，用于稳定加密货币价格"
+        },
+        {
+          "option": "用于冷却过热图形处理单元的蓄水池"
+        }
+      ]
+    },
+    {
+      "question": "在 PoW 网络中，什么可以阻止恶意行为者更改过去的交易？",
+      "options": [
+        {
+          "option": "加密货币基金会高管的直接干预和手动阻止"
+        },
+        {
+          "option": "重新计算更改的区块和所有后续区块所需的累积工作量证明",
+          "is_answer": true
+        },
+        {
+          "option": "所有钱包所有者都需要强制密码验证系统"
+        },
+        {
+          "option": "每个去中心化网络节点上安装的自动防火墙"
+        }
+      ]
+    },
+    {
+      "question": "工作量证明如何实现去中心化？",
+      "options": [
+        {
+          "option": "通过在全球每个国家放置一个强大的服务器"
+        },
+        {
+          "option": "根据法定货币净值分配数字投票份额"
+        },
+        {
+          "option": "要求所有用户在全球注册表中注册其真实身份"
+        },
+        {
+          "option": "允许任何地方的任何人在没有中央许可的情况下连接硬件、挖掘区块并验证账本",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "工作量证明共识模型的主要权衡是什么？",
+      "options": [
+        {
+          "option": "即时交易速度与完全缺乏加密安全性之间的权衡"
+        },
+        {
+          "option": "无限的交易能力与强制性的年度订阅费之间的权衡"
+        },
+        {
+          "option": "零能耗与银行完全集中化之间的权衡"
+        },
+        {
+          "option": "高安全性和去中心化与高能耗和较慢的速度进行权衡",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么 ASIC（专用集成电路）在 PoW 挖矿方面优于 CPU？",
+      "options": [
+        {
+          "option": "它们采用可生物降解材料制造，以保护环境"
+        },
+        {
+          "option": "他们可以同时浏览互联网和运行一般办公软件"
+        },
+        {
+          "option": "它们是定制的，可以更快、更高效地执行哈希计算",
+          "is_answer": true
+        },
+        {
+          "option": "它们在运行复杂的密码谜题时消耗零电力"
+        }
+      ]
+    },
+    {
+      "question": "谁在 2014 年发布了最初的以太坊白皮书？",
+      "options": [
+        {
+          "option": "查尔斯·霍斯金森"
+        },
+        {
+          "option": "中本聪"
+        },
+        {
+          "option": "加文·伍德"
+        },
+        {
+          "option": "维塔利克·布特林",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以太坊虚拟机（EVM）的主要目的是什么？",
+      "options": [
+        {
+          "option": "管理硬件驱动程序"
+        },
+        {
+          "option": "开采比特币"
+        },
+        {
+          "option": "执行智能合约",
+          "is_answer": true
+        },
+        {
+          "option": "存储实物资产"
+        }
+      ]
+    },
+    {
+      "question": "什么机制可以防止以太坊智能合约中的无限循环？",
+      "options": [
+        {
+          "option": "工作量证明"
+        },
+        {
+          "option": "汽油费",
+          "is_answer": true
+        },
+        {
+          "option": "共识层"
+        },
+        {
+          "option": "分片"
+        }
+      ]
+    },
+    {
+      "question": "以太坊“图灵完备”意味着什么？",
+      "options": [
+        {
+          "option": "仅适用于金融交易"
+        },
+        {
+          "option": "它可以解决任何计算问题",
+          "is_answer": true
+        },
+        {
+          "option": "它不能运行循环"
+        },
+        {
+          "option": "仅限于简单的数据存储"
+        }
+      ]
+    },
+    {
+      "question": "以太坊网络的原生加密货币是什么？",
+      "options": [
+        {
+          "option": "系绳"
+        },
+        {
+          "option": "乙醚",
+          "is_answer": true
+        },
+        {
+          "option": "索拉纳"
+        },
+        {
+          "option": "比特币"
+        }
+      ]
+    },
+    {
+      "question": "用于衡量交易计算量的单位是什么？",
+      "options": [
+        {
+          "option": "瓦特"
+        },
+        {
+          "option": "赫兹"
+        },
+        {
+          "option": "字节"
+        },
+        {
+          "option": "煤气",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了以太坊作为全球去中心化平台的愿景？",
+      "options": [
+        {
+          "option": "云存储"
+        },
+        {
+          "option": "世界计算机",
+          "is_answer": true
+        },
+        {
+          "option": "全球账本"
+        },
+        {
+          "option": "物联网"
+        }
+      ]
+    },
+    {
+      "question": "如果交易耗尽 Gas 会发生什么？",
+      "options": [
+        {
+          "option": "该用户已被禁止"
+        },
+        {
+          "option": "无论如何交易都会完成"
+        },
+        {
+          "option": "交易失败并恢复",
+          "is_answer": true
+        },
+        {
+          "option": "网络费用双倍"
+        }
+      ]
+    },
+    {
+      "question": "什么是智能合约？",
+      "options": [
+        {
+          "option": "物理硬件设备"
+        },
+        {
+          "option": "区块链上自动执行的代码",
+          "is_answer": true
+        },
+        {
+          "option": "具有法律效力的纸质合同"
+        },
+        {
+          "option": "集中式数据库"
+        }
+      ]
+    },
+    {
+      "question": "哪种编程语言主要用于编写以太坊智能合约？",
+      "options": [
+        {
+          "option": "C++"
+        },
+        {
+          "option": "蟒蛇"
+        },
+        {
+          "option": "爪哇"
+        },
+        {
+          "option": "坚固性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以太坊网络中节点的作用是什么？",
+      "options": [
+        {
+          "option": "印刷实物货币"
+        },
+        {
+          "option": "出售硬件"
+        },
+        {
+          "option": "验证和存储区块链",
+          "is_answer": true
+        },
+        {
+          "option": "管理用户密码"
+        }
+      ]
+    },
+    {
+      "question": "EVM 确定性的主要好处是什么？",
+      "options": [
+        {
+          "option": "无限存储容量"
+        },
+        {
+          "option": "更快的互联网速度"
+        },
+        {
+          "option": "所有节点的结果一致",
+          "is_answer": true
+        },
+        {
+          "option": "降低硬件成本"
+        }
+      ]
+    },
+    {
+      "question": "交易中“Gas Limit”的目的是什么？",
+      "options": [
+        {
+          "option": "用户愿意花费的最大gas",
+          "is_answer": true
+        },
+        {
+          "option": "块的大小"
+        },
+        {
+          "option": "网络上的用户数量"
+        },
+        {
+          "option": "互联网的速度"
+        }
+      ]
+    },
+    {
+      "question": "哪个概念允许以太坊执行复杂的逻辑？",
+      "options": [
+        {
+          "option": "简单的算术"
+        },
+        {
+          "option": "图灵完备性",
+          "is_answer": true
+        },
+        {
+          "option": "静态数据存储"
+        },
+        {
+          "option": "线性加工"
+        }
+      ]
+    },
+    {
+      "question": "比特币和以太坊的主要区别是什么？",
+      "options": [
+        {
+          "option": "比特币更快"
+        },
+        {
+          "option": "以太坊不是区块链"
+        },
+        {
+          "option": "比特币没有价值"
+        },
+        {
+          "option": "以太坊支持智能合约",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以太坊网络的“状态”是什么？",
+      "options": [
+        {
+          "option": "矿工数量"
+        },
+        {
+          "option": "服务器的位置"
+        },
+        {
+          "option": "以太币的价格"
+        },
+        {
+          "option": "所有账户当前余额及代码",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "谁是以太坊虚拟机的主要架构师？",
+      "options": [
+        {
+          "option": "维塔利克·布特林"
+        },
+        {
+          "option": "约瑟夫·卢宾"
+        },
+        {
+          "option": "加文·伍德",
+          "is_answer": true
+        },
+        {
+          "option": "查尔斯·霍斯金森"
+        }
+      ]
+    },
+    {
+      "question": "以太坊中 Gas 费的主要作用是什么？",
+      "options": [
+        {
+          "option": "存储用户数据"
+        },
+        {
+          "option": "补偿矿工/验证者",
+          "is_answer": true
+        },
+        {
+          "option": "提高以太币的价格"
+        },
+        {
+          "option": "减慢网络速度"
+        }
+      ]
+    },
+    {
+      "question": "什么是“DApp”？",
+      "options": [
+        {
+          "option": "数字化应用"
+        },
+        {
+          "option": "分布式设备"
+        },
+        {
+          "option": "去中心化应用",
+          "is_answer": true
+        },
+        {
+          "option": "数据应用"
+        }
+      ]
+    },
+    {
+      "question": "如果交易成功，gas 费会怎样？",
+      "options": [
+        {
+          "option": "它被捐赠给慈善机构"
+        },
+        {
+          "option": "它被永远烧毁"
+        },
+        {
+          "option": "返回给用户"
+        },
+        {
+          "option": "支付给验证者",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "智能合约的主要目的是什么？",
+      "options": [
+        {
+          "option": "加密 Web 浏览器的用户密码"
+        },
+        {
+          "option": "提高互联网浏览速度"
+        },
+        {
+          "option": "自动执行协议，无需中介",
+          "is_answer": true
+        },
+        {
+          "option": "在区块链上存储大型视频文件"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中的“重入”漏洞是什么？",
+      "options": [
+        {
+          "option": "当变量被声明为私有时"
+        },
+        {
+          "option": "当函数在第一次执行完成之前被递归调用时",
+          "is_answer": true
+        },
+        {
+          "option": "当气体限制设置得太高时"
+        },
+        {
+          "option": "当合约从区块链中删除时"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中使用哪个关键字来防止重入攻击？",
+      "options": [
+        {
+          "option": "不可重入",
+          "is_answer": true
+        },
+        {
+          "option": "安全"
+        },
+        {
+          "option": "锁"
+        },
+        {
+          "option": "可重入的"
+        }
+      ]
+    },
+    {
+      "question": "以太坊智能合约中的“Gas”是什么？",
+      "options": [
+        {
+          "option": "一种用于交易的加密货币"
+        },
+        {
+          "option": "测量执行操作所需的计算量的单位",
+          "is_answer": true
+        },
+        {
+          "option": "区块链节点的存储空间"
+        },
+        {
+          "option": "钱包安全协议"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中的哪个函数修饰符限制只有合约所有者才能访问？",
+      "options": [
+        {
+          "option": "公开的"
+        },
+        {
+          "option": "内部"
+        },
+        {
+          "option": "唯一的所有者",
+          "is_answer": true
+        },
+        {
+          "option": "私人的"
+        }
+      ]
+    },
+    {
+      "question": "如果智能合约在执行过程中耗尽 Gas 会发生什么？",
+      "options": [
+        {
+          "option": "合约已从网络中删除"
+        },
+        {
+          "option": "合约继续缓慢运行"
+        },
+        {
+          "option": "事务失败并且状态更改被恢复",
+          "is_answer": true
+        },
+        {
+          "option": "用户会自动充入更多汽油"
+        }
+      ]
+    },
+    {
+      "question": "哪个数据位置用于存储未存储在区块链上的变量？",
+      "options": [
+        {
+          "option": "通话数据"
+        },
+        {
+          "option": "堆栈"
+        },
+        {
+          "option": "记忆",
+          "is_answer": true
+        },
+        {
+          "option": "存储"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中“构造函数”的用途是什么？",
+      "options": [
+        {
+          "option": "创建新用户帐户"
+        },
+        {
+          "option": "在部署时初始化合约状态变量",
+          "is_answer": true
+        },
+        {
+          "option": "从区块链中删除合约"
+        },
+        {
+          "option": "将以太币发送到另一个地址"
+        }
+      ]
+    },
+    {
+      "question": "以下哪些是智能合约中常见的安全漏洞？",
+      "options": [
+        {
+          "option": "评论风格"
+        },
+        {
+          "option": "变量命名"
+        },
+        {
+          "option": "整数上溢/下溢",
+          "is_answer": true
+        },
+        {
+          "option": "语法错误"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中的“事件”有什么用？",
+      "options": [
+        {
+          "option": "将信息记录到区块链交易日志中",
+          "is_answer": true
+        },
+        {
+          "option": "进行数学计算"
+        },
+        {
+          "option": "在区块链上存储永久数据"
+        },
+        {
+          "option": "限制对功能的访问"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中使用哪个关键字继承另一个合约？",
+      "options": [
+        {
+          "option": "实施"
+        },
+        {
+          "option": "延伸"
+        },
+        {
+          "option": "继承"
+        },
+        {
+          "option": "是",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中的“后备”功能是什么？",
+      "options": [
+        {
+          "option": "当合约收到以太币或未知函数调用时执行的函数",
+          "is_answer": true
+        },
+        {
+          "option": "删除合约的函数"
+        },
+        {
+          "option": "存储用户密码的功能"
+        },
+        {
+          "option": "创建新代币的函数"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中使用哪种数据类型来存储 20 字节的以太坊地址？",
+      "options": [
+        {
+          "option": "字符串"
+        },
+        {
+          "option": "uint256"
+        },
+        {
+          "option": "字节32"
+        },
+        {
+          "option": "地址",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "函数声明中的“view”关键字表示什么？",
+      "options": [
+        {
+          "option": "该函数读取状态变量但不修改它们",
+          "is_answer": true
+        },
+        {
+          "option": "该功能是付费的"
+        },
+        {
+          "option": "该函数是私有的"
+        },
+        {
+          "option": "该函数修改状态变量"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中“payable”关键字的用途是什么？",
+      "options": [
+        {
+          "option": "定义常量变量"
+        },
+        {
+          "option": "允许函数发送 Ether"
+        },
+        {
+          "option": "创建新合同"
+        },
+        {
+          "option": "允许函数接收以太币",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中哪个是存储位置？",
+      "options": [
+        {
+          "option": "存储",
+          "is_answer": true
+        },
+        {
+          "option": "记忆"
+        },
+        {
+          "option": "以上所有"
+        },
+        {
+          "option": "通话数据"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中“内存”和“存储”之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "存储是暂时的，而内存是持久的"
+        },
+        {
+          "option": "内存是暂时的，而存储在区块链上是持久的",
+          "is_answer": true
+        },
+        {
+          "option": "没有什么区别"
+        },
+        {
+          "option": "内存比存储更贵"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中的“require”语句有何用途？",
+      "options": [
+        {
+          "option": "导入外部库"
+        },
+        {
+          "option": "验证条件并在条件不正确时恢复",
+          "is_answer": true
+        },
+        {
+          "option": "定义新的数据类型"
+        },
+        {
+          "option": "循环遍历数组"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中的“接口”是什么？",
+      "options": [
+        {
+          "option": "编译Solidity代码的工具"
+        },
+        {
+          "option": "存储所有用户数据的合约"
+        },
+        {
+          "option": "定义函数签名但不实现的合约",
+          "is_answer": true
+        },
+        {
+          "option": "区块链的图形用户界面"
+        }
+      ]
+    },
+    {
+      "question": "在比特币减半事件发生之前，会开采多少个区块？",
+      "options": [
+        {
+          "option": "100,000"
+        },
+        {
+          "option": "50,000"
+        },
+        {
+          "option": "420,000"
+        },
+        {
+          "option": "210,000",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "2009 年比特币推出时最初的区块补贴是多少？",
+      "options": [
+        {
+          "option": "10 比特币"
+        },
+        {
+          "option": "50 比特币",
+          "is_answer": true
+        },
+        {
+          "option": "25 比特币"
+        },
+        {
+          "option": "100 比特币"
+        }
+      ]
+    },
+    {
+      "question": "比特币减半大约需要多少年？",
+      "options": [
+        {
+          "option": "4年",
+          "is_answer": true
+        },
+        {
+          "option": "2年"
+        },
+        {
+          "option": "8年"
+        },
+        {
+          "option": "6年"
+        }
+      ]
+    },
+    {
+      "question": "比特币的最大总供应量是多少？",
+      "options": [
+        {
+          "option": "1亿"
+        },
+        {
+          "option": "1000万"
+        },
+        {
+          "option": "5000万"
+        },
+        {
+          "option": "2100万",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "减半事件后区块补贴会怎样？",
+      "options": [
+        {
+          "option": "它被切成两半",
+          "is_answer": true
+        },
+        {
+          "option": "它加倍"
+        },
+        {
+          "option": "增加了50%"
+        },
+        {
+          "option": "它保持不变"
+        }
+      ]
+    },
+    {
+      "question": "比特币减半机制的主要目的是什么？",
+      "options": [
+        {
+          "option": "控制通货膨胀并限制供应",
+          "is_answer": true
+        },
+        {
+          "option": "为防止采矿"
+        },
+        {
+          "option": "提高交易速度"
+        },
+        {
+          "option": "为了降低电费"
+        }
+      ]
+    },
+    {
+      "question": "2024年减半后的区块补贴是多少？",
+      "options": [
+        {
+          "option": "1.5625 比特币"
+        },
+        {
+          "option": "12.5 比特币"
+        },
+        {
+          "option": "3.125 比特币",
+          "is_answer": true
+        },
+        {
+          "option": "6.25 比特币"
+        }
+      ]
+    },
+    {
+      "question": "比特币的供应时间表遵循哪条经济原则？",
+      "options": [
+        {
+          "option": "通货膨胀"
+        },
+        {
+          "option": "通货紧缩",
+          "is_answer": true
+        },
+        {
+          "option": "凯恩斯主义"
+        },
+        {
+          "option": "基于菲亚特"
+        }
+      ]
+    },
+    {
+      "question": "当区块补贴减少时，挖矿难度会发生什么变化？",
+      "options": [
+        {
+          "option": "就变得固定了"
+        },
+        {
+          "option": "它根据网络哈希率进行调整",
+          "is_answer": true
+        },
+        {
+          "option": "它会自动增加"
+        },
+        {
+          "option": "它会自动减少"
+        }
+      ]
+    },
+    {
+      "question": "谁控制比特币减半时间表？",
+      "options": [
+        {
+          "option": "矿池"
+        },
+        {
+          "option": "比特币协议代码",
+          "is_answer": true
+        },
+        {
+          "option": "比特币基金会"
+        },
+        {
+          "option": "中央银行"
+        }
+      ]
+    },
+    {
+      "question": "矿工因向区块链添加区块而获得的奖励是什么意思？",
+      "options": [
+        {
+          "option": "整笔补贴",
+          "is_answer": true
+        },
+        {
+          "option": "交易费"
+        },
+        {
+          "option": "矿业税"
+        },
+        {
+          "option": "权益证明"
+        }
+      ]
+    },
+    {
+      "question": "最后一个比特币什么时候被开采？",
+      "options": [
+        {
+          "option": "2140年左右",
+          "is_answer": true
+        },
+        {
+          "option": "2200年左右"
+        },
+        {
+          "option": "2050年左右"
+        },
+        {
+          "option": "2030年左右"
+        }
+      ]
+    },
+    {
+      "question": "每次减半后新比特币的发行率会发生什么变化？",
+      "options": [
+        {
+          "option": "它减少了",
+          "is_answer": true
+        },
+        {
+          "option": "它随机波动"
+        },
+        {
+          "option": "它保持不变"
+        },
+        {
+          "option": "它增加了"
+        }
+      ]
+    },
+    {
+      "question": "区块补贴为零后，矿工继续挖矿的首要动力是什么？",
+      "options": [
+        {
+          "option": "利率"
+        },
+        {
+          "option": "交易费用",
+          "is_answer": true
+        },
+        {
+          "option": "新代币创建"
+        },
+        {
+          "option": "政府补贴"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是比特币货币政策的特征？",
+      "options": [
+        {
+          "option": "可预测且透明",
+          "is_answer": true
+        },
+        {
+          "option": "主观和政治"
+        },
+        {
+          "option": "无限供应"
+        },
+        {
+          "option": "由中央机构控制"
+        }
+      ]
+    },
+    {
+      "question": "2012年减半后的区块补贴价值是多少？",
+      "options": [
+        {
+          "option": "12.5 比特币"
+        },
+        {
+          "option": "50 比特币"
+        },
+        {
+          "option": "6.25 比特币"
+        },
+        {
+          "option": "25 比特币",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "2016年减半后的区块补贴价值是多少？",
+      "options": [
+        {
+          "option": "50 比特币"
+        },
+        {
+          "option": "6.25 比特币"
+        },
+        {
+          "option": "12.5 比特币",
+          "is_answer": true
+        },
+        {
+          "option": "25 比特币"
+        }
+      ]
+    },
+    {
+      "question": "2020年减半后区块补贴价值是多少？",
+      "options": [
+        {
+          "option": "12.5 比特币"
+        },
+        {
+          "option": "3.125 比特币"
+        },
+        {
+          "option": "25 比特币"
+        },
+        {
+          "option": "6.25 比特币",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "减半对比特币的稀缺性有何影响？",
+      "options": [
+        {
+          "option": "它减少了稀缺性"
+        },
+        {
+          "option": "它增加了稀缺性",
+          "is_answer": true
+        },
+        {
+          "option": "对稀缺性没有影响"
+        },
+        {
+          "option": "让它变得无限"
+        }
+      ]
+    },
+    {
+      "question": "比特币通常被称为“数字黄金”的主要原因是什么？",
+      "options": [
+        {
+          "option": "它是由政府控制的"
+        },
+        {
+          "option": "供应有限且耐用",
+          "is_answer": true
+        },
+        {
+          "option": "它是由金制成的"
+        },
+        {
+          "option": "它没有价值"
+        }
+      ]
+    },
+    {
+      "question": "比特币白皮书是哪一年发布的？",
+      "options": [
+        {
+          "option": "2008",
+          "is_answer": true
+        },
+        {
+          "option": "2010"
+        },
+        {
+          "option": "2009"
+        },
+        {
+          "option": "2007"
+        }
+      ]
+    },
+    {
+      "question": "比特币的最大供应上限是多少？",
+      "options": [
+        {
+          "option": "1亿"
+        },
+        {
+          "option": "5000万"
+        },
+        {
+          "option": "2100万",
+          "is_answer": true
+        },
+        {
+          "option": "1000万"
+        }
+      ]
+    },
+    {
+      "question": "比特币创世块是在哪一天开采的？",
+      "options": [
+        {
+          "option": "2008 年 10 月 31 日"
+        },
+        {
+          "option": "2010 年 1 月 3 日"
+        },
+        {
+          "option": "2009 年 1 月 1 日"
+        },
+        {
+          "option": "2009 年 1 月 3 日",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "比特币的匿名创造者是谁？",
+      "options": [
+        {
+          "option": "中本聪",
+          "is_answer": true
+        },
+        {
+          "option": "维塔利克·布特林"
+        },
+        {
+          "option": "尼克·萨博"
+        },
+        {
+          "option": "哈尔芬尼"
+        }
+      ]
+    },
+    {
+      "question": "比特币白皮书的标题是什么？",
+      "options": [
+        {
+          "option": "数字货币的未来"
+        },
+        {
+          "option": "比特币协议规范"
+        },
+        {
+          "option": "去中心化账本技术"
+        },
+        {
+          "option": "比特币：点对点电子现金系统",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "创世区块的 coinbase 交易中嵌入了什么？",
+      "options": [
+        {
+          "option": "白皮书链接"
+        },
+        {
+          "option": "第一次交易的日期"
+        },
+        {
+          "option": "中本聪向世界发出的第一条信息"
+        },
+        {
+          "option": "《泰晤士报》 2009 年 1 月 3 日财政大臣濒临第二次银行救助",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "白皮书中描述的比特币的主要目的是什么？",
+      "options": [
+        {
+          "option": "点对点电子现金",
+          "is_answer": true
+        },
+        {
+          "option": "黄金的保值手段"
+        },
+        {
+          "option": "智能合约平台"
+        },
+        {
+          "option": "政府支持的货币"
+        }
+      ]
+    },
+    {
+      "question": "比特币使用哪种技术来维护其账本？",
+      "options": [
+        {
+          "option": "区块链",
+          "is_answer": true
+        },
+        {
+          "option": "集中数据库"
+        },
+        {
+          "option": "云存储"
+        },
+        {
+          "option": "SQL服务器"
+        }
+      ]
+    },
+    {
+      "question": "每个区块奖励最初创建了多少比特币？",
+      "options": [
+        {
+          "option": "12.5"
+        },
+        {
+          "option": "25"
+        },
+        {
+          "option": "50",
+          "is_answer": true
+        },
+        {
+          "option": "6.25"
+        }
+      ]
+    },
+    {
+      "question": "比特币使用什么机制来保护网络？",
+      "options": [
+        {
+          "option": "权威证明"
+        },
+        {
+          "option": "工作量证明",
+          "is_answer": true
+        },
+        {
+          "option": "权益证明"
+        },
+        {
+          "option": "历史证明"
+        }
+      ]
+    },
+    {
+      "question": "比特币区块之间的大致时间间隔是多少？",
+      "options": [
+        {
+          "option": "10分钟",
+          "is_answer": true
+        },
+        {
+          "option": "1分钟"
+        },
+        {
+          "option": "60分钟"
+        },
+        {
+          "option": "5分钟"
+        }
+      ]
+    },
+    {
+      "question": "每 210,000 个区块的区块奖励会发生什么变化？",
+      "options": [
+        {
+          "option": "它减半",
+          "is_answer": true
+        },
+        {
+          "option": "它保持不变"
+        },
+        {
+          "option": "它消失了"
+        },
+        {
+          "option": "它加倍"
+        }
+      ]
+    },
+    {
+      "question": "谁被认为是第一个从中本聪那里收到比特币交易的人？",
+      "options": [
+        {
+          "option": "戴伟"
+        },
+        {
+          "option": "尼克·萨博"
+        },
+        {
+          "option": "亚当·贝克"
+        },
+        {
+          "option": "哈尔芬尼",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "比特币的最小单位叫什么？",
+      "options": [
+        {
+          "option": "聪",
+          "is_answer": true
+        },
+        {
+          "option": "魏"
+        },
+        {
+          "option": "桂威"
+        },
+        {
+          "option": "位"
+        }
+      ]
+    },
+    {
+      "question": "比特币使用哪种加密哈希函数？",
+      "options": [
+        {
+          "option": "MD5"
+        },
+        {
+          "option": "SHA-256",
+          "is_answer": true
+        },
+        {
+          "option": "AES"
+        },
+        {
+          "option": "RSA"
+        }
+      ]
+    },
+    {
+      "question": "创建新比特币的过程的术语是什么？",
+      "options": [
+        {
+          "option": "锻造"
+        },
+        {
+          "option": "质押"
+        },
+        {
+          "option": "采矿业",
+          "is_answer": true
+        },
+        {
+          "option": "铸币"
+        }
+      ]
+    },
+    {
+      "question": "比特币通常被称为什么类型的货币？",
+      "options": [
+        {
+          "option": "法定货币"
+        },
+        {
+          "option": "数字黄金",
+          "is_answer": true
+        },
+        {
+          "option": "央行货币"
+        },
+        {
+          "option": "信用钱"
+        }
+      ]
+    },
+    {
+      "question": "比特币去中心化的主要优势是什么？",
+      "options": [
+        {
+          "option": "降低能源消耗"
+        },
+        {
+          "option": "保证匿名"
+        },
+        {
+          "option": "没有中央权威",
+          "is_answer": true
+        },
+        {
+          "option": "更快的交易速度"
+        }
+      ]
+    },
+    {
+      "question": "所有比特币交易的公共账本叫什么？",
+      "options": [
+        {
+          "option": "区块链",
+          "is_answer": true
+        },
+        {
+          "option": "数字钱包"
+        },
+        {
+          "option": "银行对账单"
+        },
+        {
+          "option": "中央账本"
+        }
+      ]
+    },
+    {
+      "question": "比特币矿工的主要角色是什么？",
+      "options": [
+        {
+          "option": "印钱"
+        },
+        {
+          "option": "管理银行账户"
+        },
+        {
+          "option": "验证交易",
+          "is_answer": true
+        },
+        {
+          "option": "发放贷款"
+        }
+      ]
+    },
+    {
+      "question": "哪种代币标准主要用于以太坊上的可互换代币？",
+      "options": [
+        {
+          "option": "ERC-1155"
+        },
+        {
+          "option": "ERC-20",
+          "is_answer": true
+        },
+        {
+          "option": "ERC-721"
+        },
+        {
+          "option": "ERC-777"
+        }
+      ]
+    },
+    {
+      "question": "ERC-721 代币的主要特征是什么？",
+      "options": [
+        {
+          "option": "多令牌"
+        },
+        {
+          "option": "不可替代",
+          "is_answer": true
+        },
+        {
+          "option": "可替代的"
+        },
+        {
+          "option": "无气体"
+        }
+      ]
+    },
+    {
+      "question": "哪个标准允许在单个合约中同时使用可替代和不可替代的代币？",
+      "options": [
+        {
+          "option": "ERC-1155",
+          "is_answer": true
+        },
+        {
+          "option": "ERC-223"
+        },
+        {
+          "option": "ERC-20"
+        },
+        {
+          "option": "ERC-721"
+        }
+      ]
+    },
+    {
+      "question": "哪种代币标准最常与 CryptoPunks 等 NFT 相关？",
+      "options": [
+        {
+          "option": "ERC-20"
+        },
+        {
+          "option": "ERC-721",
+          "is_answer": true
+        },
+        {
+          "option": "ERC-1155"
+        },
+        {
+          "option": "ERC-827"
+        }
+      ]
+    },
+    {
+      "question": "在 ERC-20 背景下，“同质化”一词意味着什么？",
+      "options": [
+        {
+          "option": "不可转让"
+        },
+        {
+          "option": "独特"
+        },
+        {
+          "option": "可互换",
+          "is_answer": true
+        },
+        {
+          "option": "供应有限"
+        }
+      ]
+    },
+    {
+      "question": "哪个标准被称为“多令牌标准”？",
+      "options": [
+        {
+          "option": "ERC-721"
+        },
+        {
+          "option": "ERC-1155",
+          "is_answer": true
+        },
+        {
+          "option": "ERC-20"
+        },
+        {
+          "option": "ERC-777"
+        }
+      ]
+    },
+    {
+      "question": "ERC-1155 相对于 ERC-721 的主要优势是什么？",
+      "options": [
+        {
+          "option": "批量转账",
+          "is_answer": true
+        },
+        {
+          "option": "仅支持可替代"
+        },
+        {
+          "option": "更高的汽油费"
+        },
+        {
+          "option": "无元数据"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是 ERC-20 代币的典型用例？",
+      "options": [
+        {
+          "option": "游戏用品"
+        },
+        {
+          "option": "稳定币",
+          "is_answer": true
+        },
+        {
+          "option": "独特的收藏品"
+        },
+        {
+          "option": "数字艺术"
+        }
+      ]
+    },
+    {
+      "question": "在ERC-721中，每个代币ID代表什么？",
+      "options": [
+        {
+          "option": "合约地址"
+        },
+        {
+          "option": "气体限制"
+        },
+        {
+          "option": "代币数量"
+        },
+        {
+          "option": "独特的资产",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Enjin 制定了哪个标准？",
+      "options": [
+        {
+          "option": "ERC-777"
+        },
+        {
+          "option": "ERC-20"
+        },
+        {
+          "option": "ERC-721"
+        },
+        {
+          "option": "ERC-1155",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ERC-20 中“转账”功能的主要目的是什么？",
+      "options": [
+        {
+          "option": "铸造新代币"
+        },
+        {
+          "option": "将代币发送到地址",
+          "is_answer": true
+        },
+        {
+          "option": "批准支出"
+        },
+        {
+          "option": "销毁代币"
+        }
+      ]
+    },
+    {
+      "question": "哪种标准最适合包含许多项目的游戏生态系统？",
+      "options": [
+        {
+          "option": "ERC-827"
+        },
+        {
+          "option": "ERC-721"
+        },
+        {
+          "option": "ERC-20"
+        },
+        {
+          "option": "ERC-1155",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ERC-721 代币可以整除吗？",
+      "options": [
+        {
+          "option": "取决于钱包"
+        },
+        {
+          "option": "是的"
+        },
+        {
+          "option": "否",
+          "is_answer": true
+        },
+        {
+          "option": "仅限批量"
+        }
+      ]
+    },
+    {
+      "question": "以太坊标准中的“ERC”代表什么？",
+      "options": [
+        {
+          "option": "以太坊征求意见",
+          "is_answer": true
+        },
+        {
+          "option": "以太坊注册中心核心"
+        },
+        {
+          "option": "以太坊资源代码"
+        },
+        {
+          "option": "以太坊中继合约"
+        }
+      ]
+    },
+    {
+      "question": "ERC-721 中使用哪个函数来查找特定代币 ID 的所有者？",
+      "options": [
+        {
+          "option": "所有者",
+          "is_answer": true
+        },
+        {
+          "option": "批准"
+        },
+        {
+          "option": "余额"
+        },
+        {
+          "option": "转自"
+        }
+      ]
+    },
+    {
+      "question": "ERC-20 代币能否代表一件独特的艺术品？",
+      "options": [
+        {
+          "option": "仅当它是稳定币时"
+        },
+        {
+          "option": "仅在第 2 层"
+        },
+        {
+          "option": "是的，总是"
+        },
+        {
+          "option": "不，它是可替代的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个标准允许“半同质”代币？",
+      "options": [
+        {
+          "option": "ERC-721"
+        },
+        {
+          "option": "ERC-777"
+        },
+        {
+          "option": "ERC-20"
+        },
+        {
+          "option": "ERC-1155",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ERC-20 和 ERC-721 的主要区别是什么？",
+      "options": [
+        {
+          "option": "天然气成本"
+        },
+        {
+          "option": "编程语言"
+        },
+        {
+          "option": "网络速度"
+        },
+        {
+          "option": "可替代性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是常见的 ERC-20 代币？",
+      "options": [
+        {
+          "option": "密码朋克"
+        },
+        {
+          "option": "Decentraland 土地"
+        },
+        {
+          "option": "ENS 域"
+        },
+        {
+          "option": "泰达币",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ERC-20 中的“balanceOf”函数有何用途？",
+      "options": [
+        {
+          "option": "转移代币"
+        },
+        {
+          "option": "删除令牌"
+        },
+        {
+          "option": "创建代币"
+        },
+        {
+          "option": "检查代币余额",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SHA-256 加密哈希函数的主要输出大小是多少（以位为单位）？",
+      "options": [
+        {
+          "option": "512位"
+        },
+        {
+          "option": "64位"
+        },
+        {
+          "option": "256位",
+          "is_answer": true
+        },
+        {
+          "option": "128位"
+        }
+      ]
+    },
+    {
+      "question": "哪种加密哈希属性可确保相同的输入始终产生完全相同的输出？",
+      "options": [
+        {
+          "option": "随机化"
+        },
+        {
+          "option": "动态"
+        },
+        {
+          "option": "可逆"
+        },
+        {
+          "option": "确定性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在加密哈希的背景下，“原像抵抗”意味着什么？",
+      "options": [
+        {
+          "option": "从给定的哈希中找到原始输入在计算上是不可行的",
+          "is_answer": true
+        },
+        {
+          "option": "很容易反转哈希得到明文"
+        },
+        {
+          "option": "两个不同的输入很容易具有相同的哈希值"
+        },
+        {
+          "option": "每次处理输入时哈希都会改变"
+        }
+      ]
+    },
+    {
+      "question": "加密哈希函数中的雪崩效应是什么？",
+      "options": [
+        {
+          "option": "哈希输出随着输入大小呈指数增长"
+        },
+        {
+          "option": "哈希函数在高计算负载下崩溃"
+        },
+        {
+          "option": "输入的微小变化会极大地改变生成的哈希输出",
+          "is_answer": true
+        },
+        {
+          "option": "哈希级联并删除区块链中的旧块"
+        }
+      ]
+    },
+    {
+      "question": "使用什么数据结构来有效地汇总区块链区块中的所有交易？",
+      "options": [
+        {
+          "option": "哈希表"
+        },
+        {
+          "option": "默克尔树",
+          "is_answer": true
+        },
+        {
+          "option": "双向链表"
+        },
+        {
+          "option": "二叉搜索树"
+        }
+      ]
+    },
+    {
+      "question": "Merkle 树最顶层的哈希值叫什么？",
+      "options": [
+        {
+          "option": "创世哈希"
+        },
+        {
+          "option": "父节点"
+        },
+        {
+          "option": "主哈希"
+        },
+        {
+          "option": "默克尔根",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Merkle 树中的叶节点通常是如何创建的？",
+      "options": [
+        {
+          "option": "通过将所有交易组合成一个巨大的字符串"
+        },
+        {
+          "option": "通过散列单个交易",
+          "is_answer": true
+        },
+        {
+          "option": "通过使用矿工的公钥"
+        },
+        {
+          "option": "通过获取块头时间戳"
+        }
+      ]
+    },
+    {
+      "question": "如果 Merkle 树中的单个交易被修改，Merkle Root 会发生什么？",
+      "options": [
+        {
+          "option": "仅该特定交易的父节点发生变化"
+        },
+        {
+          "option": "树自动更正修改的事务"
+        },
+        {
+          "option": "Merkle Root 完全不受影响"
+        },
+        {
+          "option": "由于雪崩效应，默克尔根完全改变",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在轻量级 (SPV) 加密货币客户端中使用 Merkle 树的主要好处是什么？",
+      "options": [
+        {
+          "option": "它将交易数据大小压缩到零字节"
+        },
+        {
+          "option": "它加密用户的私钥"
+        },
+        {
+          "option": "它将采矿过程加快了 100 倍"
+        },
+        {
+          "option": "它允许验证交易包含而无需下载整个区块链",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "加密哈希函数中的“抗冲突性”是什么？",
+      "options": [
+        {
+          "option": "哈希值永远不会与数据库记录发生冲突"
+        },
+        {
+          "option": "它确保散列不会与加密密钥冲突"
+        },
+        {
+          "option": "它可以防止两个区块在完全相同的毫秒内被开采"
+        },
+        {
+          "option": "找到产生相同哈希输出的两个不同输入是极其困难的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "每个中间（非叶）节点通常在标准二叉 Merkle 树中组合多少个子哈希？",
+      "options": [
+        {
+          "option": "两个",
+          "is_answer": true
+        },
+        {
+          "option": "四"
+        },
+        {
+          "option": "任意数量"
+        },
+        {
+          "option": "八"
+        }
+      ]
+    },
+    {
+      "question": "如果 Merkle 树有 4 个叶子节点（交易 A、B、C、D），则在叶子之上计算多少层哈希才能到达 Merkle 根？",
+      "options": [
+        {
+          "option": "3个级别"
+        },
+        {
+          "option": "1级"
+        },
+        {
+          "option": "2 级",
+          "is_answer": true
+        },
+        {
+          "option": "4个级别"
+        }
+      ]
+    },
+    {
+      "question": "如果构建 Merkle 树时某个区块的交易数量为奇数，会发生什么情况？",
+      "options": [
+        {
+          "option": "而是附加一个空白的虚拟字符串"
+        },
+        {
+          "option": "最后一笔交易没有伙伴并被丢弃"
+        },
+        {
+          "option": "树拒绝奇怪的交易"
+        },
+        {
+          "option": "最后一笔交易通常会被复制并与其自身进行哈希处理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了很难找到与给定输入（第二原像电阻）散列到*相同*输出的新输入的属性？",
+      "options": [
+        {
+          "option": "确定性阻力"
+        },
+        {
+          "option": "抗原像性"
+        },
+        {
+          "option": "抗碰撞能力强"
+        },
+        {
+          "option": "抗碰撞能力弱",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在比特币中，默克尔根永久存储在哪里？",
+      "options": [
+        {
+          "option": "仅在 coinbase 交易元数据中"
+        },
+        {
+          "option": "在块头中",
+          "is_answer": true
+        },
+        {
+          "option": "仅在创世块中"
+        },
+        {
+          "option": "在P2P网络配置文件中"
+        }
+      ]
+    },
+    {
+      "question": "加密哈希函数的输出通常被称为什么？",
+      "options": [
+        {
+          "option": "种子短语"
+        },
+        {
+          "option": "明文容器"
+        },
+        {
+          "option": "摘要或校验和",
+          "is_answer": true
+        },
+        {
+          "option": "加密令牌"
+        }
+      ]
+    },
+    {
+      "question": "为什么加密哈希被视为单向函数？",
+      "options": [
+        {
+          "option": "您可以轻松地从数据生成哈希，但无法通过计算对哈希数据进行逆向工程",
+          "is_answer": true
+        },
+        {
+          "option": "哈希输出只能被计算机读取一次"
+        },
+        {
+          "option": "数据只能在互联网上朝一个方向传输"
+        },
+        {
+          "option": "哈希后立即删除原始文件"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项最能描述验证具有“N”个交易的树中交易的 Merkle 证明的时间复杂度？",
+      "options": [
+        {
+          "option": "复杂度(1)"
+        },
+        {
+          "option": "O(logN)",
+          "is_answer": true
+        },
+        {
+          "option": "O(N)"
+        },
+        {
+          "option": "O(N^2)"
+        }
+      ]
+    },
+    {
+      "question": "在计算 Merkle 树中的父节点时，中间哈希对起什么作用？",
+      "options": [
+        {
+          "option": "对它们进行比较，并选择较大的哈希值作为父项"
+        },
+        {
+          "option": "对它们进行异或以加密私钥"
+        },
+        {
+          "option": "它们以数学方式相加来计算交易总和"
+        },
+        {
+          "option": "它们被连接起来，然后散列在一起以形成父散列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么 SHA-256 在区块链实现中比 MD5 或 SHA-1 等旧算法更受青睐？",
+      "options": [
+        {
+          "option": "MD5 和 SHA-1 存在已知的加密冲突漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "MD5 产生比 SHA-256 大得多的哈希输出"
+        },
+        {
+          "option": "如果您知道密码，SHA-256 是完全可逆的"
+        },
+        {
+          "option": "SHA-256 在 8 位微控制器上运行速度更快"
+        }
+      ]
+    },
+    {
+      "question": "DeFi 借贷中超额抵押的主要目的是什么？",
+      "options": [
+        {
+          "option": "消除对智能合约的需求"
+        },
+        {
+          "option": "提高交易速度"
+        },
+        {
+          "option": "降低借款人违约风险",
+          "is_answer": true
+        },
+        {
+          "option": "为用户减少gas费用"
+        }
+      ]
+    },
+    {
+      "question": "哪种 DeFi 协议因其流动性池和借贷服务而广为人知？",
+      "options": [
+        {
+          "option": "元掩码"
+        },
+        {
+          "option": "Uniswap"
+        },
+        {
+          "option": "阿夫",
+          "is_answer": true
+        },
+        {
+          "option": "开放海"
+        }
+      ]
+    },
+    {
+      "question": "DeFi 背景下的“闪电贷”是什么？",
+      "options": [
+        {
+          "option": "必须在同一区块内偿还的无抵押贷款",
+          "is_answer": true
+        },
+        {
+          "option": "传统银行提供的贷款"
+        },
+        {
+          "option": "为期一年的贷款"
+        },
+        {
+          "option": "利率极高的贷款"
+        }
+      ]
+    },
+    {
+      "question": "在 DeFi 借贷中，什么取代了传统的银行中介机构？",
+      "options": [
+        {
+          "option": "自动化智能合约",
+          "is_answer": true
+        },
+        {
+          "option": "人力信贷员"
+        },
+        {
+          "option": "政府监管机构"
+        },
+        {
+          "option": "集中清算所"
+        }
+      ]
+    },
+    {
+      "question": "如果 DeFi 中借款人的抵押品价值低于某个阈值会发生什么？",
+      "options": [
+        {
+          "option": "加息"
+        },
+        {
+          "option": "账户冻结"
+        },
+        {
+          "option": "贷款延期"
+        },
+        {
+          "option": "清算",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是流行的去中心化借贷平台？",
+      "options": [
+        {
+          "option": "系绳"
+        },
+        {
+          "option": "链环"
+        },
+        {
+          "option": "索拉纳"
+        },
+        {
+          "option": "化合物",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "预言机在 DeFi 借贷中的主要作用是什么？",
+      "options": [
+        {
+          "option": "批准贷款申请"
+        },
+        {
+          "option": "为智能合约提供实时价格反馈",
+          "is_answer": true
+        },
+        {
+          "option": "用于存储用户密码"
+        },
+        {
+          "option": "铸造新代币"
+        }
+      ]
+    },
+    {
+      "question": "什么是 DeFi 协议中的“利率模型”？",
+      "options": [
+        {
+          "option": "根据供求情况调整费率的算法",
+          "is_answer": true
+        },
+        {
+          "option": "政府设定的固定利率"
+        },
+        {
+          "option": "由银行经理确定的利率"
+        },
+        {
+          "option": "永不改变的利率"
+        }
+      ]
+    },
+    {
+      "question": "与传统借贷相比，DeFi 借贷的主要优势是什么？",
+      "options": [
+        {
+          "option": "更高的人际互动"
+        },
+        {
+          "option": "物理分支机构可用性"
+        },
+        {
+          "option": "无需许可的访问和透明度",
+          "is_answer": true
+        },
+        {
+          "option": "政府支持的保险"
+        }
+      ]
+    },
+    {
+      "question": "DeFi 借贷中的“流动性”指的是什么？",
+      "options": [
+        {
+          "option": "网站界面的颜色"
+        },
+        {
+          "option": "互联网的速度"
+        },
+        {
+          "option": "可用于借贷的资产",
+          "is_answer": true
+        },
+        {
+          "option": "平台上的用户数量"
+        }
+      ]
+    },
+    {
+      "question": "DeFi 协议中的“治理代币”是什么？",
+      "options": [
+        {
+          "option": "允许持有者对协议变更进行投票的代币",
+          "is_answer": true
+        },
+        {
+          "option": "代表实物资产的代币"
+        },
+        {
+          "option": "无法交易的代币"
+        },
+        {
+          "option": "仅用于支付 Gas 费的代币"
+        }
+      ]
+    },
+    {
+      "question": "使用 DeFi 借贷平台的主要风险是什么？",
+      "options": [
+        {
+          "option": "智能合约错误和漏洞利用",
+          "is_answer": true
+        },
+        {
+          "option": "银行假期"
+        },
+        {
+          "option": "服务器的物理盗窃"
+        },
+        {
+          "option": "缺乏互联网接入"
+        }
+      ]
+    },
+    {
+      "question": "DeFi 借贷中常用的“稳定币”是什么？",
+      "options": [
+        {
+          "option": "为贷款和抵押品提供稳定的价值",
+          "is_answer": true
+        },
+        {
+          "option": "增加波动性"
+        },
+        {
+          "option": "支付电费"
+        },
+        {
+          "option": "代表金条"
+        }
+      ]
+    },
+    {
+      "question": "DeFi 背景下的“Yield Farming”是什么？",
+      "options": [
+        {
+          "option": "提供流动性以赚取奖励",
+          "is_answer": true
+        },
+        {
+          "option": "在农场种植农作物"
+        },
+        {
+          "option": "购买公司股票"
+        },
+        {
+          "option": "挖掘比特币"
+        }
+      ]
+    },
+    {
+      "question": "“强平机器人”的功能是什么？",
+      "options": [
+        {
+          "option": "自动清算抵押不足的贷款",
+          "is_answer": true
+        },
+        {
+          "option": "更新网站设计"
+        },
+        {
+          "option": "交易股票"
+        },
+        {
+          "option": "向用户发送电子邮件"
+        }
+      ]
+    },
+    {
+      "question": "DeFi 借贷中的“APY”代表什么？",
+      "options": [
+        {
+          "option": "每年自动付款"
+        },
+        {
+          "option": "平均利润率"
+        },
+        {
+          "option": "年收益率",
+          "is_answer": true
+        },
+        {
+          "option": "年度价格 年度"
+        }
+      ]
+    },
+    {
+      "question": "哪种区块链最常用于 DeFi 借贷协议？",
+      "options": [
+        {
+          "option": "比特币"
+        },
+        {
+          "option": "莱特币"
+        },
+        {
+          "option": "以太坊",
+          "is_answer": true
+        },
+        {
+          "option": "狗狗币"
+        }
+      ]
+    },
+    {
+      "question": "什么是“附带因素”？",
+      "options": [
+        {
+          "option": "网络中的人数"
+        },
+        {
+          "option": "平台收取的费用"
+        },
+        {
+          "option": "可借入的资产价值的百分比",
+          "is_answer": true
+        },
+        {
+          "option": "交易速度"
+        }
+      ]
+    },
+    {
+      "question": "“非托管”DeFi 平台的主要好处是什么？",
+      "options": [
+        {
+          "option": "用户保留对其私钥的控制权",
+          "is_answer": true
+        },
+        {
+          "option": "平台持有所有用户资金"
+        },
+        {
+          "option": "银行批准所有交易"
+        },
+        {
+          "option": "政府管理资金"
+        }
+      ]
+    },
+    {
+      "question": "“流动性池”的目的是什么？",
+      "options": [
+        {
+          "option": "提高比特币的价格"
+        },
+        {
+          "option": "存储用户照片"
+        },
+        {
+          "option": "充当社交媒体平台"
+        },
+        {
+          "option": "持有资金用于借贷和交易",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Uniswap v2 流动性池使用的核心数学公式是什么？",
+      "options": [
+        {
+          "option": "x / y = k"
+        },
+        {
+          "option": "x * y = k",
+          "is_answer": true
+        },
+        {
+          "option": "x^2 + y^2 = k"
+        },
+        {
+          "option": "x + y = k"
+        }
+      ]
+    },
+    {
+      "question": "AMM 中的“无常损失”是什么？",
+      "options": [
+        {
+          "option": "本金全部损失"
+        },
+        {
+          "option": "黑客攻击造成的损失"
+        },
+        {
+          "option": "与持有资产相比的损失",
+          "is_answer": true
+        },
+        {
+          "option": "网络费用造成的损失"
+        }
+      ]
+    },
+    {
+      "question": "谁提供流动性池中的资产？",
+      "options": [
+        {
+          "option": "中心化交易所"
+        },
+        {
+          "option": "验证者"
+        },
+        {
+          "option": "流动性提供者",
+          "is_answer": true
+        },
+        {
+          "option": "矿工"
+        }
+      ]
+    },
+    {
+      "question": "自动做市商 (AMM) 的主要功能是什么？",
+      "options": [
+        {
+          "option": "管理集中订单簿"
+        },
+        {
+          "option": "促进去中心化交易",
+          "is_answer": true
+        },
+        {
+          "option": "批准区块链交易"
+        },
+        {
+          "option": "发行新的法定货币"
+        }
+      ]
+    },
+    {
+      "question": "当执行大额买入订单时，池中资产的价格会发生什么变化？",
+      "options": [
+        {
+          "option": "价格下降"
+        },
+        {
+          "option": "价格保持不变"
+        },
+        {
+          "option": "价格上涨",
+          "is_answer": true
+        },
+        {
+          "option": "价格变为零"
+        }
+      ]
+    },
+    {
+      "question": "什么是去中心化交易中的“滑点”？",
+      "options": [
+        {
+          "option": "预期价格与执行价格之间的差异",
+          "is_answer": true
+        },
+        {
+          "option": "私钥丢失"
+        },
+        {
+          "option": "交易速度"
+        },
+        {
+          "option": "支付给矿工的费用"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是流行的去中心化交易所？",
+      "options": [
+        {
+          "option": "币库"
+        },
+        {
+          "option": "Uniswap",
+          "is_answer": true
+        },
+        {
+          "option": "币安"
+        },
+        {
+          "option": "克拉肯"
+        }
+      ]
+    },
+    {
+      "question": "流动性提供者提供流动性会得到什么？",
+      "options": [
+        {
+          "option": "什么都没有"
+        },
+        {
+          "option": "仅治理代币"
+        },
+        {
+          "option": "固定利息"
+        },
+        {
+          "option": "交易费用",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“Oracle”在某些 DEX 协议中的作用是什么？",
+      "options": [
+        {
+          "option": "存储用户密码"
+        },
+        {
+          "option": "自动执行交易"
+        },
+        {
+          "option": "创建新代币"
+        },
+        {
+          "option": "提供外部价格数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是“LP代币”？",
+      "options": [
+        {
+          "option": "投票代币"
+        },
+        {
+          "option": "稳定币"
+        },
+        {
+          "option": "代表流动性池中份额的代币",
+          "is_answer": true
+        },
+        {
+          "option": "安全令牌"
+        }
+      ]
+    },
+    {
+      "question": "“套利”在 AMM 生态系统中有何作用？",
+      "options": [
+        {
+          "option": "阻止交易"
+        },
+        {
+          "option": "创造流动性"
+        },
+        {
+          "option": "保持价格与外部市场保持一致",
+          "is_answer": true
+        },
+        {
+          "option": "增加交易费用"
+        }
+      ]
+    },
+    {
+      "question": "DEX 和 CEX 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "交易速度"
+        },
+        {
+          "option": "用户数"
+        },
+        {
+          "option": "区块链类型"
+        },
+        {
+          "option": "资金托管",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是“流动性挖矿”？",
+      "options": [
+        {
+          "option": "在农场种植农作物"
+        },
+        {
+          "option": "通过质押或出借加密货币来赚取奖励",
+          "is_answer": true
+        },
+        {
+          "option": "挖掘比特币"
+        },
+        {
+          "option": "购买 NFT"
+        }
+      ]
+    },
+    {
+      "question": "什么是“流动性池”？",
+      "options": [
+        {
+          "option": "锁定在智能合约中的资金集合",
+          "is_answer": true
+        },
+        {
+          "option": "加密钱包"
+        },
+        {
+          "option": "一个银行账户"
+        },
+        {
+          "option": "采矿设备"
+        }
+      ]
+    },
+    {
+      "question": "哪种机制允许用户直接从钱包在 DEX 上进行交易？",
+      "options": [
+        {
+          "option": "非托管交易",
+          "is_answer": true
+        },
+        {
+          "option": "集中匹配"
+        },
+        {
+          "option": "银行转账"
+        },
+        {
+          "option": "KYC 验证"
+        }
+      ]
+    },
+    {
+      "question": "DEX 中“治理代币”的用途是什么？",
+      "options": [
+        {
+          "option": "支付电费"
+        },
+        {
+          "option": "对协议变更进行投票",
+          "is_answer": true
+        },
+        {
+          "option": "挖掘新区块"
+        },
+        {
+          "option": "购买实物商品"
+        }
+      ]
+    },
+    {
+      "question": "当交易发生时，x * y = k 中的“k”值会发生什么变化？",
+      "options": [
+        {
+          "option": "它增加了"
+        },
+        {
+          "option": "它减少了"
+        },
+        {
+          "option": "它波动剧烈"
+        },
+        {
+          "option": "它保持不变",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在去中心化交易所中，什么是“抢先交易”？",
+      "options": [
+        {
+          "option": "快速出售资产"
+        },
+        {
+          "option": "在待处理交易之前执行交易",
+          "is_answer": true
+        },
+        {
+          "option": "黑客攻击交易所"
+        },
+        {
+          "option": "以折扣价购买资产"
+        }
+      ]
+    },
+    {
+      "question": "“稳定币”在流动性池中经常用于什么？",
+      "options": [
+        {
+          "option": "支付燃气费"
+        },
+        {
+          "option": "挖掘比特币"
+        },
+        {
+          "option": "减少流动性提供者的波动性",
+          "is_answer": true
+        },
+        {
+          "option": "提高交易速度"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是与流动性供应相关的风险？",
+      "options": [
+        {
+          "option": "交易速度高"
+        },
+        {
+          "option": "低汽油费"
+        },
+        {
+          "option": "加强权力下放"
+        },
+        {
+          "option": "无常损失",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的稳定币由美元等传统货币储备支持？",
+      "options": [
+        {
+          "option": "法币抵押",
+          "is_answer": true
+        },
+        {
+          "option": "加密货币抵押"
+        },
+        {
+          "option": "算法"
+        },
+        {
+          "option": "合成衍生物"
+        }
+      ]
+    },
+    {
+      "question": "哪种稳定币是法定抵押稳定币的典型例子？",
+      "options": [
+        {
+          "option": "泰拉美元 (UST)"
+        },
+        {
+          "option": "弗拉克斯"
+        },
+        {
+          "option": "USDT（泰达币）",
+          "is_answer": true
+        },
+        {
+          "option": "戴伊"
+        }
+      ]
+    },
+    {
+      "question": "算法稳定币主要使用什么机制来维持其挂钩？",
+      "options": [
+        {
+          "option": "智能合约和供应调整",
+          "is_answer": true
+        },
+        {
+          "option": "实物黄金储备"
+        },
+        {
+          "option": "政府债券"
+        },
+        {
+          "option": "银行账户存款"
+        }
+      ]
+    },
+    {
+      "question": "哪个项目在 2022 年因算法设计而遭遇重大崩溃？",
+      "options": [
+        {
+          "option": "MakerDAO"
+        },
+        {
+          "option": "圆"
+        },
+        {
+          "option": "特拉-露娜",
+          "is_answer": true
+        },
+        {
+          "option": "系绳"
+        }
+      ]
+    },
+    {
+      "question": "DAI 稳定币的主要抵押品是什么？",
+      "options": [
+        {
+          "option": "实物美元"
+        },
+        {
+          "option": "加密货币",
+          "is_answer": true
+        },
+        {
+          "option": "房地产"
+        },
+        {
+          "option": "公司股票"
+        }
+      ]
+    },
+    {
+      "question": "算法稳定币的主要风险是什么？",
+      "options": [
+        {
+          "option": "银行破产"
+        },
+        {
+          "option": "政府对黄金的监管"
+        },
+        {
+          "option": "市场波动期间的死亡螺旋",
+          "is_answer": true
+        },
+        {
+          "option": "物理储备被盗"
+        }
+      ]
+    },
+    {
+      "question": "哪个实体发行 USDC？",
+      "options": [
+        {
+          "option": "MakerDAO"
+        },
+        {
+          "option": "圆",
+          "is_answer": true
+        },
+        {
+          "option": "地形实验室"
+        },
+        {
+          "option": "系链有限公司"
+        }
+      ]
+    },
+    {
+      "question": "在稳定币的背景下，“挂钩”意味着什么？",
+      "options": [
+        {
+          "option": "无限期增加供应"
+        },
+        {
+          "option": "去中心化网络"
+        },
+        {
+          "option": "挖掘新硬币"
+        },
+        {
+          "option": "与资产保持 1:1 的价值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是去中心化稳定币协议？",
+      "options": [
+        {
+          "option": "MakerDAO",
+          "is_answer": true
+        },
+        {
+          "option": "系绳"
+        },
+        {
+          "option": "帕克索斯"
+        },
+        {
+          "option": "圆"
+        }
+      ]
+    },
+    {
+      "question": "“预言机”在 DAI 等加密货币抵押稳定币中扮演什么角色？",
+      "options": [
+        {
+          "option": "储存实物现金"
+        },
+        {
+          "option": "印刷新货币"
+        },
+        {
+          "option": "提供实时价格数据",
+          "is_answer": true
+        },
+        {
+          "option": "审计银行账户"
+        }
+      ]
+    },
+    {
+      "question": "为什么法定支持的稳定币需要审计？",
+      "options": [
+        {
+          "option": "证明储备透明度",
+          "is_answer": true
+        },
+        {
+          "option": "提高交易速度"
+        },
+        {
+          "option": "改变区块链"
+        },
+        {
+          "option": "降低汽油费"
+        }
+      ]
+    },
+    {
+      "question": "用于稳定 TerraUSD (UST) 的原生代币是什么？",
+      "options": [
+        {
+          "option": "露娜",
+          "is_answer": true
+        },
+        {
+          "option": "以太坊"
+        },
+        {
+          "option": "索尔"
+        },
+        {
+          "option": "比特币"
+        }
+      ]
+    },
+    {
+      "question": "大多数法币支持的稳定币都有哪些共同特征？",
+      "options": [
+        {
+          "option": "完全匿名交易"
+        },
+        {
+          "option": "无限供应"
+        },
+        {
+          "option": "集中管理",
+          "is_answer": true
+        },
+        {
+          "option": "无准备金要求"
+        }
+      ]
+    },
+    {
+      "question": "如果法定支持的稳定币失去挂钩会发生什么？",
+      "options": [
+        {
+          "option": "市场信心可能下降",
+          "is_answer": true
+        },
+        {
+          "option": "区块链自动删除币"
+        },
+        {
+          "option": "政府印更多的钱"
+        },
+        {
+          "option": "价格变得无穷大"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是加密货币抵押稳定币的特征？",
+      "options": [
+        {
+          "option": "零抵押品"
+        },
+        {
+          "option": "由单一银行管理"
+        },
+        {
+          "option": "超额抵押",
+          "is_answer": true
+        },
+        {
+          "option": "由政府债务支持"
+        }
+      ]
+    },
+    {
+      "question": "稳定币的主要目的是什么？",
+      "options": [
+        {
+          "option": "仅作为投机资产"
+        },
+        {
+          "option": "提供加密货币市场的价格稳定性",
+          "is_answer": true
+        },
+        {
+          "option": "增加波动性"
+        },
+        {
+          "option": "替换所有法定货币"
+        }
+      ]
+    },
+    {
+      "question": "哪种稳定币因“过度抵押”而闻名？",
+      "options": [
+        {
+          "option": "泰达币"
+        },
+        {
+          "option": "戴伊",
+          "is_answer": true
+        },
+        {
+          "option": "巴士总站"
+        },
+        {
+          "option": "美国农业部"
+        }
+      ]
+    },
+    {
+      "question": "稳定币背景下的“银行挤兑”风险是什么？",
+      "options": [
+        {
+          "option": "用户抢先赎回储备金",
+          "is_answer": true
+        },
+        {
+          "option": "黑客窃取私钥"
+        },
+        {
+          "option": "挖矿难度增加"
+        },
+        {
+          "option": "网络速度变慢"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项不是稳定币的一种？",
+      "options": [
+        {
+          "option": "算法"
+        },
+        {
+          "option": "法定货币支持"
+        },
+        {
+          "option": "波动性支撑",
+          "is_answer": true
+        },
+        {
+          "option": "加密货币支持"
+        }
+      ]
+    },
+    {
+      "question": "法币支持的稳定币的主要优势是什么？",
+      "options": [
+        {
+          "option": "高波动性"
+        },
+        {
+          "option": "完全去中心化"
+        },
+        {
+          "option": "价格稳定性高",
+          "is_answer": true
+        },
+        {
+          "option": "无需储备"
+        }
+      ]
+    },
+    {
+      "question": "NFT 在数字资产领域的主要目的是什么？",
+      "options": [
+        {
+          "option": "提供可证明的数字稀缺性和所有权",
+          "is_answer": true
+        },
+        {
+          "option": "取代传统银行系统"
+        },
+        {
+          "option": "加密私人消息"
+        },
+        {
+          "option": "提高互联网连接速度"
+        }
+      ]
+    },
+    {
+      "question": "哪种去中心化存储系统通常用于存储 NFT 元数据？",
+      "options": [
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "IPFS",
+          "is_answer": true
+        },
+        {
+          "option": "邮件传输协议"
+        },
+        {
+          "option": "文件传输协议"
+        }
+      ]
+    },
+    {
+      "question": "谁创作了这件在佳士得拍卖行以 6900 万美元成交的数字艺术品？",
+      "options": [
+        {
+          "option": "比普尔",
+          "is_answer": true
+        },
+        {
+          "option": "帕克"
+        },
+        {
+          "option": "少有的"
+        },
+        {
+          "option": "班克斯"
+        }
+      ]
+    },
+    {
+      "question": "什么机制允许创作者从未来 NFT 销售中赚取一定比例？",
+      "options": [
+        {
+          "option": "创作者版税",
+          "is_answer": true
+        },
+        {
+          "option": "利率"
+        },
+        {
+          "option": "股息"
+        },
+        {
+          "option": "退税"
+        }
+      ]
+    },
+    {
+      "question": "NFT 缩写代表什么？",
+      "options": [
+        {
+          "option": "网络文件传输"
+        },
+        {
+          "option": "非功能性技术"
+        },
+        {
+          "option": "新金融交易"
+        },
+        {
+          "option": "不可替代的代币",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在游戏中，NFT 的主要用例是什么？",
+      "options": [
+        {
+          "option": "皮肤或武器等游戏内资产的所有权",
+          "is_answer": true
+        },
+        {
+          "option": "自动化游戏更新"
+        },
+        {
+          "option": "提高游戏图形分辨率"
+        },
+        {
+          "option": "减少服务器延迟"
+        }
+      ]
+    },
+    {
+      "question": "是什么确保 NFT 是唯一且不可复制的？",
+      "options": [
+        {
+          "option": "密码保护"
+        },
+        {
+          "option": "文件压缩"
+        },
+        {
+          "option": "云存储"
+        },
+        {
+          "option": "区块链技术",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NFT 所有权历史的数字记录是什么术语？",
+      "options": [
+        {
+          "option": "智能合约"
+        },
+        {
+          "option": "出处",
+          "is_answer": true
+        },
+        {
+          "option": "元数据"
+        },
+        {
+          "option": "钱包地址"
+        }
+      ]
+    },
+    {
+      "question": "哪种编程语言最常用于为以太坊上的 NFT 编写智能合约？",
+      "options": [
+        {
+          "option": "坚固性",
+          "is_answer": true
+        },
+        {
+          "option": "C++"
+        },
+        {
+          "option": "爪哇"
+        },
+        {
+          "option": "蟒蛇"
+        }
+      ]
+    },
+    {
+      "question": "NFT 背景下的“智能合约”是什么？",
+      "options": [
+        {
+          "option": "区块链上自动执行的代码",
+          "is_answer": true
+        },
+        {
+          "option": "由律师签署的法律文件"
+        },
+        {
+          "option": "数字商品的实物合约"
+        },
+        {
+          "option": "软件许可协议"
+        }
+      ]
+    },
+    {
+      "question": "当 NFT 被“烧毁”时会发生什么？",
+      "options": [
+        {
+          "option": "为了安全起见它被加密"
+        },
+        {
+          "option": "它已转移给新所有者"
+        },
+        {
+          "option": "它已更新为新的元数据"
+        },
+        {
+          "option": "它被永久地从流通中移除",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是买卖 NFT 的热门市场？",
+      "options": [
+        {
+          "option": "开放海",
+          "is_answer": true
+        },
+        {
+          "option": "易趣"
+        },
+        {
+          "option": "Netflix"
+        },
+        {
+          "option": "亚马逊"
+        }
+      ]
+    },
+    {
+      "question": "具有共同主题或风格的 NFT 集合的术语是什么？",
+      "options": [
+        {
+          "option": "NFT 数据库"
+        },
+        {
+          "option": "NFT 档案"
+        },
+        {
+          "option": "NFT集合",
+          "is_answer": true
+        },
+        {
+          "option": "NFT库"
+        }
+      ]
+    },
+    {
+      "question": "NFT 交易中的“gas 费”是什么？",
+      "options": [
+        {
+          "option": "NFT 平台的订阅费"
+        },
+        {
+          "option": "为处理区块链上的交易而支付的费用",
+          "is_answer": true
+        },
+        {
+          "option": "在硬盘上存储文件的费用"
+        },
+        {
+          "option": "向政府缴纳的税款"
+        }
+      ]
+    },
+    {
+      "question": "“铸造”NFT 是什么意思？",
+      "options": [
+        {
+          "option": "删除旧的 NFT"
+        },
+        {
+          "option": "在区块链上创建新的 NFT",
+          "is_answer": true
+        },
+        {
+          "option": "将 NFT 转移到钱包"
+        },
+        {
+          "option": "向买家出售 NFT"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一种是常见的 NFT 类型？",
+      "options": [
+        {
+          "option": "实物黄金"
+        },
+        {
+          "option": "现金 货币"
+        },
+        {
+          "option": "数字艺术",
+          "is_answer": true
+        },
+        {
+          "option": "银行贷款"
+        }
+      ]
+    },
+    {
+      "question": "NFT 生态系统中的加密钱包有何用途？",
+      "options": [
+        {
+          "option": "挖掘新的加密货币"
+        },
+        {
+          "option": "浏览互联网"
+        },
+        {
+          "option": "打印 NFT 的物理副本"
+        },
+        {
+          "option": "存储和管理数字资产",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NFT 中“可证明的稀缺性”有何意义？",
+      "options": [
+        {
+          "option": "它允许用户验证资产的有限供应",
+          "is_answer": true
+        },
+        {
+          "option": "它可以防止资产被出售"
+        },
+        {
+          "option": "它增加了资产的文件大小"
+        },
+        {
+          "option": "它使资产不可见"
+        }
+      ]
+    },
+    {
+      "question": "NFT 领域的“PFP”项目是什么？",
+      "options": [
+        {
+          "option": "个人资料图片项目",
+          "is_answer": true
+        },
+        {
+          "option": "个性化文件处理"
+        },
+        {
+          "option": "私人金融协议"
+        },
+        {
+          "option": "公共档案平台"
+        }
+      ]
+    },
+    {
+      "question": "哪种区块链最广泛用于 NFT 创建和交易？",
+      "options": [
+        {
+          "option": "狗狗币"
+        },
+        {
+          "option": "比特币"
+        },
+        {
+          "option": "以太坊",
+          "is_answer": true
+        },
+        {
+          "option": "莱特币"
+        }
+      ]
+    },
+    {
+      "question": "Cosmos IBC 协议的主要功能是什么？",
+      "options": [
+        {
+          "option": "存储用户私钥"
+        },
+        {
+          "option": "实现独立区块链之间的安全通信",
+          "is_answer": true
+        },
+        {
+          "option": "创造中心化交易所流动性"
+        },
+        {
+          "option": "挖掘新的比特币区块"
+        }
+      ]
+    },
+    {
+      "question": "Polygon PoS 使用什么机制来达成共识？",
+      "options": [
+        {
+          "option": "历史证明（PoH）"
+        },
+        {
+          "option": "仅授权证明 (PoA)"
+        },
+        {
+          "option": "股权证明 (PoS)",
+          "is_answer": true
+        },
+        {
+          "option": "工作量证明（PoW）"
+        }
+      ]
+    },
+    {
+      "question": "跨链桥常见的安全风险是什么？",
+      "options": [
+        {
+          "option": "桥代码中的智能合约漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "验证器太多"
+        },
+        {
+          "option": "过度分权"
+        },
+        {
+          "option": "交易速度高"
+        }
+      ]
+    },
+    {
+      "question": "在 Polkadot 生态中，什么是平行链？",
+      "options": [
+        {
+          "option": "加密货币钱包的一种"
+        },
+        {
+          "option": "集中式数据库服务器"
+        },
+        {
+          "option": "独立的第一层网络，无中心链"
+        },
+        {
+          "option": "连接到中继链的自定义区块链",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“Lock and Mint”桥机制的目的是什么？",
+      "options": [
+        {
+          "option": "加密用户数据"
+        },
+        {
+          "option": "永久燃烧资产"
+        },
+        {
+          "option": "锁定源链上的资产并在目标链上铸造包装版本",
+          "is_answer": true
+        },
+        {
+          "option": "增加交易费用"
+        }
+      ]
+    },
+    {
+      "question": "哪个组件充当 Polkadot 的中央安全中心？",
+      "options": [
+        {
+          "option": "中继链",
+          "is_answer": true
+        },
+        {
+          "option": "桥"
+        },
+        {
+          "option": "平行链"
+        },
+        {
+          "option": "验证节点"
+        }
+      ]
+    },
+    {
+      "question": "在区块链背景下，“互操作性”意味着什么？",
+      "options": [
+        {
+          "option": "不同区块链通信和共享数据的能力",
+          "is_answer": true
+        },
+        {
+          "option": "代币的总供应量"
+        },
+        {
+          "option": "单个区块链的速度"
+        },
+        {
+          "option": "网络挖矿难度"
+        }
+      ]
+    },
+    {
+      "question": "什么是“包装令牌”？",
+      "options": [
+        {
+          "option": "不可转让的代币"
+        },
+        {
+          "option": "一条链上的代币代表另一条链上的资产",
+          "is_answer": true
+        },
+        {
+          "option": "仅用于治理的代币"
+        },
+        {
+          "option": "加密的令牌"
+        }
+      ]
+    },
+    {
+      "question": "为什么桥梁经常成为黑客的攻击目标？",
+      "options": [
+        {
+          "option": "他们没有安全协议"
+        },
+        {
+          "option": "他们反应太慢"
+        },
+        {
+          "option": "他们在智能合约中持有大量锁定流动性",
+          "is_answer": true
+        },
+        {
+          "option": "他们是非法的"
+        }
+      ]
+    },
+    {
+      "question": "IBC 协议中“中继者”的作用是什么？",
+      "options": [
+        {
+          "option": "用于存储用户密码"
+        },
+        {
+          "option": "创建新令牌"
+        },
+        {
+          "option": "开采区块"
+        },
+        {
+          "option": "在区块链之间传输数据包",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是侧链的特征？",
+      "options": [
+        {
+          "option": "它无法处理交易"
+        },
+        {
+          "option": "有自己独立于主链的共识机制",
+          "is_answer": true
+        },
+        {
+          "option": "和主链一模一样"
+        },
+        {
+          "option": "它是一个集中式数据库"
+        }
+      ]
+    },
+    {
+      "question": "使用桥梁的主要好处是什么？",
+      "options": [
+        {
+          "option": "降低代币价格"
+        },
+        {
+          "option": "增加矿工数量"
+        },
+        {
+          "option": "实现不兼容区块链之间的资产转移",
+          "is_answer": true
+        },
+        {
+          "option": "删除旧的交易记录"
+        }
+      ]
+    },
+    {
+      "question": "Polygon PoS 中的“验证者”是什么？",
+      "options": [
+        {
+          "option": "一种桥梁软件"
+        },
+        {
+          "option": "购买代币的用户"
+        },
+        {
+          "option": "验证交易并保护网络安全的节点",
+          "is_answer": true
+        },
+        {
+          "option": "编写代码的开发人员"
+        }
+      ]
+    },
+    {
+      "question": "“不信任”在桥梁建筑中意味着什么？",
+      "options": [
+        {
+          "option": "系统离线"
+        },
+        {
+          "option": "系统不安全"
+        },
+        {
+          "option": "系统需要银行验证"
+        },
+        {
+          "option": "该系统依赖于数学和代码而不是人类中介",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种协议允许区块链在 Cosmos 生态系统中进行本地通信？",
+      "options": [
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "邮件传输协议"
+        },
+        {
+          "option": "文件传输协议"
+        },
+        {
+          "option": "IBC（区块链间通信）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Polkadot 中“中继链”的主要用途是什么？",
+      "options": [
+        {
+          "option": "存储用户照片"
+        },
+        {
+          "option": "为平行链提供共享安全和共识",
+          "is_answer": true
+        },
+        {
+          "option": "挖掘比特币"
+        },
+        {
+          "option": "直接运行去中心化应用程序"
+        }
+      ]
+    },
+    {
+      "question": "如果桥梁的智能合约被利用会发生什么？",
+      "options": [
+        {
+          "option": "所有代币均被烧毁"
+        },
+        {
+          "option": "互联网关闭"
+        },
+        {
+          "option": "区块链消失"
+        },
+        {
+          "option": "锁定的资产可能被盗或耗尽",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么互操作性对于 Web3 很重要？",
+      "options": [
+        {
+          "option": "它可以防止孤岛并允许无缝价值转移",
+          "is_answer": true
+        },
+        {
+          "option": "它使互联网变慢"
+        },
+        {
+          "option": "它限制了用户数量"
+        },
+        {
+          "option": "它增加了汽油费成本"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一种是常见的桥梁类型？",
+      "options": [
+        {
+          "option": "公共和私人桥梁"
+        },
+        {
+          "option": "快桥和慢桥"
+        },
+        {
+          "option": "物理和数字桥梁"
+        },
+        {
+          "option": "可信和不可信的桥梁",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "第 2 层汇总的主要目的是什么？",
+      "options": [
+        {
+          "option": "提高交易吞吐量并降低费用",
+          "is_answer": true
+        },
+        {
+          "option": "完全取代以太坊主网"
+        },
+        {
+          "option": "消除共识机制的需要"
+        },
+        {
+          "option": "增加以太坊的出块时间"
+        }
+      ]
+    },
+    {
+      "question": "Optimistic Rollups 使用什么机制来保证交易的有效性？",
+      "options": [
+        {
+          "option": "有效性证明"
+        },
+        {
+          "option": "工作量证明"
+        },
+        {
+          "option": "零知识证明"
+        },
+        {
+          "option": "欺诈证明",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ZK-Rollups 背后的核心技术是什么？",
+      "options": [
+        {
+          "option": "有效性证明（zk-SNARKs/STARKs）",
+          "is_answer": true
+        },
+        {
+          "option": "权益证明"
+        },
+        {
+          "option": "乐观的执行力"
+        },
+        {
+          "option": "欺诈证明"
+        }
+      ]
+    },
+    {
+      "question": "在 Optimistic Rollups 中，如果提交欺诈交易会发生什么？",
+      "options": [
+        {
+          "option": "验证者获得奖励"
+        },
+        {
+          "option": "提交欺诈证据以对其提出质疑",
+          "is_answer": true
+        },
+        {
+          "option": "网络永久停止"
+        },
+        {
+          "option": "交易自动删除"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是乐观汇总的示例？",
+      "options": [
+        {
+          "option": "零克同步"
+        },
+        {
+          "option": "斯塔克网"
+        },
+        {
+          "option": "仲裁",
+          "is_answer": true
+        },
+        {
+          "option": "多边形 zkEVM"
+        }
+      ]
+    },
+    {
+      "question": "在提款时间方面，ZK-Rollups 相对于 Optimistic Rollups 的主要优势是什么？",
+      "options": [
+        {
+          "option": "更轻松的智能合约部署"
+        },
+        {
+          "option": "降低汽油费"
+        },
+        {
+          "option": "更快的最终确定（无挑战期）",
+          "is_answer": true
+        },
+        {
+          "option": "更高程度的去中心化"
+        }
+      ]
+    },
+    {
+      "question": "Rollups 中的“卸载执行”是什么意思？",
+      "options": [
+        {
+          "option": "增加主网区块大小"
+        },
+        {
+          "option": "删除交易记录"
+        },
+        {
+          "option": "将数据移至冷存储"
+        },
+        {
+          "option": "处理主链外的交易",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是 ZK-Rollup 解决方案？",
+      "options": [
+        {
+          "option": "基地"
+        },
+        {
+          "option": "任意一号"
+        },
+        {
+          "option": "乐观"
+        },
+        {
+          "option": "零克同步",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "乐观汇总中的“挑战期”是什么？",
+      "options": [
+        {
+          "option": "铸造新代币的时刻"
+        },
+        {
+          "option": "提交欺诈证据的窗口",
+          "is_answer": true
+        },
+        {
+          "option": "网络离线的时候"
+        },
+        {
+          "option": "协议升级周期"
+        }
+      ]
+    },
+    {
+      "question": "Sequencer 在 Rollup 中的作用是什么？",
+      "options": [
+        {
+          "option": "订购和批量交易",
+          "is_answer": true
+        },
+        {
+          "option": "存储用户私钥"
+        },
+        {
+          "option": "创建新的以太坊区块"
+        },
+        {
+          "option": "验证整个以太坊链"
+        }
+      ]
+    },
+    {
+      "question": "ZK-Rollups 中的“zk”代表什么？",
+      "options": [
+        {
+          "option": "区域知识"
+        },
+        {
+          "option": "零键"
+        },
+        {
+          "option": "零知识",
+          "is_answer": true
+        },
+        {
+          "option": "区域键"
+        }
+      ]
+    },
+    {
+      "question": "哪个组件负责将交易数据发布到以太坊主网？",
+      "options": [
+        {
+          "option": "验证者节点"
+        },
+        {
+          "option": "用户钱包"
+        },
+        {
+          "option": "去中心化交易所"
+        },
+        {
+          "option": "汇总合约",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么 Rollup 被视为“第 2 层”解决方案？",
+      "options": [
+        {
+          "option": "它们比第 1 层更快"
+        },
+        {
+          "option": "它们构建在第 1 层（以太坊）之上",
+          "is_answer": true
+        },
+        {
+          "option": "它们比 Layer 1 便宜"
+        },
+        {
+          "option": "它们取代了第 1 层"
+        }
+      ]
+    },
+    {
+      "question": "使用有效性证明的主要好处是什么？",
+      "options": [
+        {
+          "option": "交易正确性的数学确定性",
+          "is_answer": true
+        },
+        {
+          "option": "较低的硬件要求"
+        },
+        {
+          "option": "无需缴纳汽油费"
+        },
+        {
+          "option": "更快的网络速度"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 Optimistic Rollup 的特征？",
+      "options": [
+        {
+          "option": "他们需要即时验证"
+        },
+        {
+          "option": "他们默认交易是有效的",
+          "is_answer": true
+        },
+        {
+          "option": "他们对每个区块都使用复杂的密码学"
+        },
+        {
+          "option": "它们与 EVM 不兼容"
+        }
+      ]
+    },
+    {
+      "question": "Rollups 中“批次”的目的是什么？",
+      "options": [
+        {
+          "option": "增加个人交易规模"
+        },
+        {
+          "option": "将多个事务分组到一个提交中",
+          "is_answer": true
+        },
+        {
+          "option": "加密用户数据"
+        },
+        {
+          "option": "将数据存储在单独的区块链上"
+        }
+      ]
+    },
+    {
+      "question": "以下关于 Starknet 的说法哪一项是正确的？",
+      "options": [
+        {
+          "option": "它不使用证明"
+        },
+        {
+          "option": "它是第 1 层区块链"
+        },
+        {
+          "option": "这是一个乐观的汇总"
+        },
+        {
+          "option": "这是一个 ZK-Rollup",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以太坊主网在 Rollup 架构中的主要作用是什么？",
+      "options": [
+        {
+          "option": "提供安全性和数据可用性",
+          "is_answer": true
+        },
+        {
+          "option": "执行所有交易"
+        },
+        {
+          "option": "替换 Rollup 定序器"
+        },
+        {
+          "option": "用于存储用户密码"
+        }
+      ]
+    },
+    {
+      "question": "什么是“有效性证明”？",
+      "options": [
+        {
+          "option": "一批交易正确的密码学证明",
+          "is_answer": true
+        },
+        {
+          "option": "智能合约的一种"
+        },
+        {
+          "option": "由验证者签署的文件"
+        },
+        {
+          "option": "支付给网络的费用"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是乐观主义的关键特征？",
+      "options": [
+        {
+          "option": "乐观 Rollup 架构",
+          "is_answer": true
+        },
+        {
+          "option": "工作量证明共识"
+        },
+        {
+          "option": "基于硬件的安全性"
+        },
+        {
+          "option": "零知识证明生成"
+        }
+      ]
+    },
+    {
+      "question": "IPFS 识别内容的主要方法是什么？",
+      "options": [
+        {
+          "option": "网址路径"
+        },
+        {
+          "option": "IP地址"
+        },
+        {
+          "option": "域名"
+        },
+        {
+          "option": "内容寻址 (CID)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种协议是专为在 permaweb 上永久存储数据而设计的？",
+      "options": [
+        {
+          "option": "阿韦夫",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "邮件传输协议"
+        },
+        {
+          "option": "文件传输协议"
+        }
+      ]
+    },
+    {
+      "question": "CID 在 IPFS 中代表什么？",
+      "options": [
+        {
+          "option": "通用互联网域"
+        },
+        {
+          "option": "集中指数数据"
+        },
+        {
+          "option": "内容标识符",
+          "is_answer": true
+        },
+        {
+          "option": "计算机内部目录"
+        }
+      ]
+    },
+    {
+      "question": "Arweave 如何确保数据永久保存？",
+      "options": [
+        {
+          "option": "集中式服务器"
+        },
+        {
+          "option": "云备份"
+        },
+        {
+          "option": "禀赋机制",
+          "is_answer": true
+        },
+        {
+          "option": "每月订阅"
+        }
+      ]
+    },
+    {
+      "question": "IPFS与传统HTTP的主要区别是什么？",
+      "options": [
+        {
+          "option": "仅加密"
+        },
+        {
+          "option": "内容寻址与位置寻址",
+          "is_answer": true
+        },
+        {
+          "option": "仅速度"
+        },
+        {
+          "option": "文件大小限制"
+        }
+      ]
+    },
+    {
+      "question": "Arweave 使用哪种共识机制来验证数据存储？",
+      "options": [
+        {
+          "option": "工作量证明"
+        },
+        {
+          "option": "权威证明"
+        },
+        {
+          "option": "访问证明",
+          "is_answer": true
+        },
+        {
+          "option": "权益证明"
+        }
+      ]
+    },
+    {
+      "question": "如果原始上传者离线，IPFS 文件会发生什么？",
+      "options": [
+        {
+          "option": "立即删除"
+        },
+        {
+          "option": "如果被其他人固定，它仍然可用",
+          "is_answer": true
+        },
+        {
+          "option": "它转移到中央服务器"
+        },
+        {
+          "option": "它变得损坏"
+        }
+      ]
+    },
+    {
+      "question": "什么是“永久网络”？",
+      "options": [
+        {
+          "option": "临时缓存"
+        },
+        {
+          "option": "浏览器扩展"
+        },
+        {
+          "option": "私人内联网"
+        },
+        {
+          "option": "基于 Arweave 构建的永久网络",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IPFS 中通常使用哪种加密哈希函数来生成 CID？",
+      "options": [
+        {
+          "option": "AES"
+        },
+        {
+          "option": "SHA-256",
+          "is_answer": true
+        },
+        {
+          "option": "MD5"
+        },
+        {
+          "option": "RSA"
+        }
+      ]
+    },
+    {
+      "question": "IPFS 中“固定”的作用是什么？",
+      "options": [
+        {
+          "option": "加密文件"
+        },
+        {
+          "option": "确保节点上的数据持久化",
+          "is_answer": true
+        },
+        {
+          "option": "删除旧文件"
+        },
+        {
+          "option": "压缩数据"
+        }
+      ]
+    },
+    {
+      "question": "Arweave 的原生代币被称为：",
+      "options": [
+        {
+          "option": "索尔"
+        },
+        {
+          "option": "比特币"
+        },
+        {
+          "option": "以太坊"
+        },
+        {
+          "option": "增强现实",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 IPFS 中，“内容寻址”是什么意思？",
+      "options": [
+        {
+          "option": "通过服务器IP找到数据"
+        },
+        {
+          "option": "通过文件名查找数据"
+        },
+        {
+          "option": "通过哈希值找到数据",
+          "is_answer": true
+        },
+        {
+          "option": "通过用户ID查找数据"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 Arweave 的主要功能？",
+      "options": [
+        {
+          "option": "永久存储",
+          "is_answer": true
+        },
+        {
+          "option": "基于订阅的访问"
+        },
+        {
+          "option": "集中控制"
+        },
+        {
+          "option": "高波动性"
+        }
+      ]
+    },
+    {
+      "question": "去中心化存储相对于中心化存储的主要优势是什么？",
+      "options": [
+        {
+          "option": "更轻松地恢复密码"
+        },
+        {
+          "option": "更快的上传速度"
+        },
+        {
+          "option": "抵制审查制度",
+          "is_answer": true
+        },
+        {
+          "option": "降低硬件成本"
+        }
+      ]
+    },
+    {
+      "question": "Arweave 中的“Blockweave”是什么？",
+      "options": [
+        {
+          "option": "底层数据结构",
+          "is_answer": true
+        },
+        {
+          "option": "加密钱包"
+        },
+        {
+          "option": "浏览器的一种"
+        },
+        {
+          "option": "社交媒体平台"
+        }
+      ]
+    },
+    {
+      "question": "IPFS文件上传后可以修改吗？",
+      "options": [
+        {
+          "option": "是的，通过覆盖文件"
+        },
+        {
+          "option": "仅具有管理员权限"
+        },
+        {
+          "option": "是的，通过更改哈希值"
+        },
+        {
+          "option": "不，它们是不可变的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Arweave 中“访问证明”的目的是什么？",
+      "options": [
+        {
+          "option": "加密用户数据"
+        },
+        {
+          "option": "管理用户帐户"
+        },
+        {
+          "option": "确保数据可用性",
+          "is_answer": true
+        },
+        {
+          "option": "为了加快挖矿速度"
+        }
+      ]
+    },
+    {
+      "question": "哪个网络经常用于托管去中心化网站？",
+      "options": [
+        {
+          "option": "POP3"
+        },
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "IPFS",
+          "is_answer": true
+        },
+        {
+          "option": "邮件传输协议"
+        }
+      ]
+    },
+    {
+      "question": "IPFS 背景下的“网关”是什么？",
+      "options": [
+        {
+          "option": "安全防火墙"
+        },
+        {
+          "option": "一款文件压缩工具"
+        },
+        {
+          "option": "硬件路由器"
+        },
+        {
+          "option": "IPFS 和 HTTP 之间的桥梁",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 Arweave 永久存储的主要优势？",
+      "options": [
+        {
+          "option": "数据寿命",
+          "is_answer": true
+        },
+        {
+          "option": "集中存储"
+        },
+        {
+          "option": "交易费用高"
+        },
+        {
+          "option": "有限的文件类型"
+        }
+      ]
+    },
+    {
+      "question": "DAO 的主要特征是什么？",
+      "options": [
+        {
+          "option": "社区治理，无集中领导",
+          "is_answer": true
+        },
+        {
+          "option": "由单一首席执行官控制"
+        },
+        {
+          "option": "由政府机构管理"
+        },
+        {
+          "option": "由传统的董事会运作"
+        }
+      ]
+    },
+    {
+      "question": "DAO 中通常如何做出决策？",
+      "options": [
+        {
+          "option": "行政令"
+        },
+        {
+          "option": "仅由员工多数投票"
+        },
+        {
+          "option": "随机选择"
+        },
+        {
+          "option": "代币加权投票",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 DAO 的著名示例？",
+      "options": [
+        {
+          "option": "亚马逊"
+        },
+        {
+          "option": "谷歌"
+        },
+        {
+          "option": "MakerDAO",
+          "is_answer": true
+        },
+        {
+          "option": "美联储"
+        }
+      ]
+    },
+    {
+      "question": "DAO 的规则在哪里编码？",
+      "options": [
+        {
+          "option": "政府数据库"
+        },
+        {
+          "option": "区块链上的智能合约",
+          "is_answer": true
+        },
+        {
+          "option": "私人公司服务器"
+        },
+        {
+          "option": "实物纸质合同"
+        }
+      ]
+    },
+    {
+      "question": "治理代币在 DAO 中的作用是什么？",
+      "options": [
+        {
+          "option": "授予提案投票权",
+          "is_answer": true
+        },
+        {
+          "option": "支付电费"
+        },
+        {
+          "option": "购买实体房地产"
+        },
+        {
+          "option": "向政府纳税"
+        }
+      ]
+    },
+    {
+      "question": "当治理提案在 DAO 中通过时会发生什么？",
+      "options": [
+        {
+          "option": "CEO 对此进行了审核"
+        },
+        {
+          "option": "律师必须签字"
+        },
+        {
+          "option": "智能合约自动执行更改",
+          "is_answer": true
+        },
+        {
+          "option": "它被发送给法院批准"
+        }
+      ]
+    },
+    {
+      "question": "DAO 透明度的主要好处是什么？",
+      "options": [
+        {
+          "option": "它对公众隐藏"
+        },
+        {
+          "option": "只有首席执行官才能看到数据"
+        },
+        {
+          "option": "仅政府监管机构可见"
+        },
+        {
+          "option": "所有交易和投票均可公开验证",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DAO 背景下的“提案”是什么？",
+      "options": [
+        {
+          "option": "工作申请"
+        },
+        {
+          "option": "营销广告"
+        },
+        {
+          "option": "更改协议或金库的请求",
+          "is_answer": true
+        },
+        {
+          "option": "法律诉讼"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术能够实现 DAO 的存在？",
+      "options": [
+        {
+          "option": "集中式数据库"
+        },
+        {
+          "option": "区块链",
+          "is_answer": true
+        },
+        {
+          "option": "人工智能"
+        },
+        {
+          "option": "云计算"
+        }
+      ]
+    },
+    {
+      "question": "DAO 中的“金库”是什么？",
+      "options": [
+        {
+          "option": "由社区管理的资金池",
+          "is_answer": true
+        },
+        {
+          "option": "政府税收基金"
+        },
+        {
+          "option": "首席执行官拥有的银行账户"
+        },
+        {
+          "option": "一家私人投资公司"
+        }
+      ]
+    },
+    {
+      "question": "与 DAO 相关的常见风险是什么？",
+      "options": [
+        {
+          "option": "政府监管过多"
+        },
+        {
+          "option": "智能合约漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏互联网接入"
+        },
+        {
+          "option": "员工太多"
+        }
+      ]
+    },
+    {
+      "question": "DAO 与传统公司有何不同？",
+      "options": [
+        {
+          "option": "他们有更多的经理"
+        },
+        {
+          "option": "他们缺乏集中的等级制度",
+          "is_answer": true
+        },
+        {
+          "option": "他们总是非法的"
+        },
+        {
+          "option": "他们需要实体办公室"
+        }
+      ]
+    },
+    {
+      "question": "许多 DAO 中“快照”投票的目的是什么？",
+      "options": [
+        {
+          "option": "链下信号来衡量社区情绪",
+          "is_answer": true
+        },
+        {
+          "option": "删除区块链"
+        },
+        {
+          "option": "聘请新首席执行官"
+        },
+        {
+          "option": "缴税"
+        }
+      ]
+    },
+    {
+      "question": "“链上治理”是什么意思？",
+      "options": [
+        {
+          "option": "政府做出决定"
+        },
+        {
+          "option": "投票通过电子邮件进行"
+        },
+        {
+          "option": "投票和执行直接在区块链上进行",
+          "is_answer": true
+        },
+        {
+          "option": "由董事会做出决定"
+        }
+      ]
+    },
+    {
+      "question": "DAO 中的“分叉”是什么？",
+      "options": [
+        {
+          "option": "协议或社区的分裂",
+          "is_answer": true
+        },
+        {
+          "option": "新的营销策略"
+        },
+        {
+          "option": "硬件设备"
+        },
+        {
+          "option": "一种饮食器具"
+        }
+      ]
+    },
+    {
+      "question": "谁可以参与 DAO 的治理？",
+      "options": [
+        {
+          "option": "仅政府官员"
+        },
+        {
+          "option": "任何持有治理代币的人",
+          "is_answer": true
+        },
+        {
+          "option": "仅限拥有大学学位的人"
+        },
+        {
+          "option": "只有创始人"
+        }
+      ]
+    },
+    {
+      "question": "MakerDAO 的主要目标是什么？",
+      "options": [
+        {
+          "option": "管理 DAI 稳定币",
+          "is_answer": true
+        },
+        {
+          "option": "出售实物黄金"
+        },
+        {
+          "option": "提供健康保险"
+        },
+        {
+          "option": "创建社交媒体平台"
+        }
+      ]
+    },
+    {
+      "question": "为什么 DAO 被认为是“自治的”？",
+      "options": [
+        {
+          "option": "他们不需要任何用户"
+        },
+        {
+          "option": "他们独立于互联网"
+        },
+        {
+          "option": "他们有人工智能机器人"
+        },
+        {
+          "option": "它们基于预编程的智能合约进行操作",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DAO 投票中的“法定人数”是什么？",
+      "options": [
+        {
+          "option": "DAO 领导者的姓名"
+        },
+        {
+          "option": "交易成本"
+        },
+        {
+          "option": "提案通过所需的最低票数",
+          "is_answer": true
+        },
+        {
+          "option": "允许的最大令牌数"
+        }
+      ]
+    },
+    {
+      "question": "代币加权投票的主要优点是什么？",
+      "options": [
+        {
+          "option": "它确保每个人都获得一票，无论持有多少"
+        },
+        {
+          "option": "它可以防止黑客加入"
+        },
+        {
+          "option": "这是最快的投票方式"
+        },
+        {
+          "option": "它使激励措施与那些在 DAO 中拥有股份的人保持一致",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "缩写 zk-SNARK 代表什么？",
+      "options": [
+        {
+          "option": "零知识可扩展非交互式知识算法"
+        },
+        {
+          "option": "零知识安全网络密钥论证"
+        },
+        {
+          "option": "零知识标准化网络访问请求密钥"
+        },
+        {
+          "option": "零知识简洁非交互式知识论证",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种隐私币使用环签名来隐藏发送者的身份？",
+      "options": [
+        {
+          "option": "莱特币"
+        },
+        {
+          "option": "以太坊"
+        },
+        {
+          "option": "门罗币",
+          "is_answer": true
+        },
+        {
+          "option": "比特币"
+        }
+      ]
+    },
+    {
+      "question": "zk-STARKs 相对于 zk-SNARKs 的主要优势是什么？",
+      "options": [
+        {
+          "option": "它们在移动设备上验证速度更快"
+        },
+        {
+          "option": "它们与所有智能合约兼容"
+        },
+        {
+          "option": "他们使用更少的内存进行存储"
+        },
+        {
+          "option": "它们是后量子安全的，不需要可信设置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 Zcash 中，“屏蔽”交易的目的是什么？",
+      "options": [
+        {
+          "option": "降低交易费用"
+        },
+        {
+          "option": "允许对余额进行公开审计"
+        },
+        {
+          "option": "隐藏发送者、接收者和交易金额",
+          "is_answer": true
+        },
+        {
+          "option": "提高网络速度"
+        }
+      ]
+    },
+    {
+      "question": "zk-SNARK 上下文中的“可信设置”是什么？",
+      "options": [
+        {
+          "option": "防止双重支出的协议"
+        },
+        {
+          "option": "为证明系统生成公共参数的过程",
+          "is_answer": true
+        },
+        {
+          "option": "一种保护用户私钥的方法"
+        },
+        {
+          "option": "一种验证开发者身份的方法"
+        }
+      ]
+    },
+    {
+      "question": "哪种加密原语允许用户证明他们拥有秘密而不泄露它？",
+      "options": [
+        {
+          "option": "数字签名"
+        },
+        {
+          "option": "对称加密"
+        },
+        {
+          "option": "零知识证明",
+          "is_answer": true
+        },
+        {
+          "option": "哈希函数"
+        }
+      ]
+    },
+    {
+      "question": "zk-SNARK 中的“简洁”指的是什么？",
+      "options": [
+        {
+          "option": "证明在短时间内生成"
+        },
+        {
+          "option": "网络使用很少的带宽"
+        },
+        {
+          "option": "证明尺寸小，验证速度快",
+          "is_answer": true
+        },
+        {
+          "option": "算法很容易理解"
+        }
+      ]
+    },
+    {
+      "question": "什么是注重隐私的区块链中的“隐形地址”？",
+      "options": [
+        {
+          "option": "无法追踪的隐藏钱包"
+        },
+        {
+          "option": "每天都在变化的公共地址"
+        },
+        {
+          "option": "用于匿名捐款的辅助帐户"
+        },
+        {
+          "option": "为单笔交易生成的一次性地址",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是门罗币隐私模型的关键特征？",
+      "options": [
+        {
+          "option": "权威证明共识"
+        },
+        {
+          "option": "公共账本透明度"
+        },
+        {
+          "option": "环机密交易（RingCT）",
+          "is_answer": true
+        },
+        {
+          "option": "集中验证"
+        }
+      ]
+    },
+    {
+      "question": "“验证者”在零知识证明中的作用是什么？",
+      "options": [
+        {
+          "option": "对交易数据进行加密"
+        },
+        {
+          "option": "生成密钥"
+        },
+        {
+          "option": "存储整个区块链历史记录"
+        },
+        {
+          "option": "检查Prover提供的证明的有效性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个数学概念是 zk-SNARK 的基础？",
+      "options": [
+        {
+          "option": "简单线性回归"
+        },
+        {
+          "option": "基本算术加法"
+        },
+        {
+          "option": "标准密码哈希"
+        },
+        {
+          "option": "椭圆曲线密码学",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“环签名”的主要目的是什么？",
+      "options": [
+        {
+          "option": "增加块大小"
+        },
+        {
+          "option": "防止未经授权访问钱包"
+        },
+        {
+          "option": "加快采矿过程"
+        },
+        {
+          "option": "混淆某个组的哪个成员签署了交易",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "zk-SNARK 中的“非交互式”是什么意思？",
+      "options": [
+        {
+          "option": "证明者无需与验证者通信即可生成证明",
+          "is_answer": true
+        },
+        {
+          "option": "该系统需要人工批准每笔交易"
+        },
+        {
+          "option": "证明需要多轮来回"
+        },
+        {
+          "option": "网络已离线"
+        }
+      ]
+    },
+    {
+      "question": "哪个区块链因使用 zk-SNARK 提供私密交易而闻名？",
+      "options": [
+        {
+          "option": "索拉纳"
+        },
+        {
+          "option": "卡尔达诺"
+        },
+        {
+          "option": "狗狗币"
+        },
+        {
+          "option": "零币",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是零知识证明系统中的“证明者”？",
+      "options": [
+        {
+          "option": "创建协议的开发者"
+        },
+        {
+          "option": "验证交易的一方"
+        },
+        {
+          "option": "将区块添加到链上的矿工"
+        },
+        {
+          "option": "想要证明他们知道秘密的一方",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“可信设置”仪式的主要风险是什么？",
+      "options": [
+        {
+          "option": "网络可能变得太慢"
+        },
+        {
+          "option": "如果秘密参数不被破坏，系统可能会受到损害",
+          "is_answer": true
+        },
+        {
+          "option": "交易费用可能会增加"
+        },
+        {
+          "option": "区块链可能会分叉"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是零知识证明的常见应用？",
+      "options": [
+        {
+          "option": "创建虚假交易历史"
+        },
+        {
+          "option": "绕过网络安全防火墙"
+        },
+        {
+          "option": "增加代币的总供应量"
+        },
+        {
+          "option": "身份验证，不泄露个人文件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "零知识证明中的“完整性”是什么意思？",
+      "options": [
+        {
+          "option": "证明总是 100% 准确"
+        },
+        {
+          "option": "如果陈述为真，诚实的验证者将被诚实的证明者说服",
+          "is_answer": true
+        },
+        {
+          "option": "证明涵盖了所有可能的交易"
+        },
+        {
+          "option": "该系统是完全去中心化的"
+        }
+      ]
+    },
+    {
+      "question": "保护隐私的区块链的主要目标是什么？",
+      "options": [
+        {
+          "option": "提供财务隐私，同时保持系统完整性",
+          "is_answer": true
+        },
+        {
+          "option": "向所有人公开所有交易"
+        },
+        {
+          "option": "消除共识机制的需要"
+        },
+        {
+          "option": "让政府控制所有钱包"
+        }
+      ]
+    },
+    {
+      "question": "哪个属性可以确保证明者无法让验证者相信虚假陈述？",
+      "options": [
+        {
+          "option": "零知识"
+        },
+        {
+          "option": "完整性"
+        },
+        {
+          "option": "可扩展性"
+        },
+        {
+          "option": "健全性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "中央银行数字货币（CBDC）的主要定义是什么？",
+      "options": [
+        {
+          "option": "商业银行的数字支付网关"
+        },
+        {
+          "option": "由黄金支持的私人稳定币"
+        },
+        {
+          "option": "由中央银行发行的数字形式的主权法定货币",
+          "is_answer": true
+        },
+        {
+          "option": "像比特币这样的去中心化加密货币"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的 CBDC 主要供公众使用？",
+      "options": [
+        {
+          "option": "零售 CBDC",
+          "is_answer": true
+        },
+        {
+          "option": "批发CBDC"
+        },
+        {
+          "option": "企业 CBDC"
+        },
+        {
+          "option": "银行间央行数字货币"
+        }
+      ]
+    },
+    {
+      "question": "批发 CBDC 的主要目的是什么？",
+      "options": [
+        {
+          "option": "便利银行间结算和大额交易",
+          "is_answer": true
+        },
+        {
+          "option": "替代实物现金进行日常购物"
+        },
+        {
+          "option": "向公民个人提供贷款"
+        },
+        {
+          "option": "充当投机投资资产"
+        }
+      ]
+    },
+    {
+      "question": "What is the name of India's CBDC initiative launched by the RBI?",
+      "options": [
+        {
+          "option": "数字卢比（e-Rupee）",
+          "is_answer": true
+        },
+        {
+          "option": "巴拉特硬币"
+        },
+        {
+          "option": "数字巴拉特支付"
+        },
+        {
+          "option": "印度储备银行加密货币"
+        }
+      ]
+    },
+    {
+      "question": "CBDC 与比特币等加密货币有何不同？",
+      "options": [
+        {
+          "option": "CBDC基于公链挖矿"
+        },
+        {
+          "option": "CBDC 不是法定货币"
+        },
+        {
+          "option": "CBDC 的价值波动很大"
+        },
+        {
+          "option": "CBDC is centralized and regulated by the central bank",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Which institution is responsible for issuing the Digital Rupee in India?",
+      "options": [
+        {
+          "option": "印度储备银行 (RBI)",
+          "is_answer": true
+        },
+        {
+          "option": "财政部"
+        },
+        {
+          "option": "印度证券交易委员会 (SEBI)"
+        },
+        {
+          "option": "印度国家银行 (SBI)"
+        }
+      ]
+    },
+    {
+      "question": "What is a key benefit of using CBDCs for cross-border payments?",
+      "options": [
+        {
+          "option": "降低交易成本并加快结算时间",
+          "is_answer": true
+        },
+        {
+          "option": "货币兑换费用较高"
+        },
+        {
+          "option": "文件实物验证的要求"
+        },
+        {
+          "option": "对中介银行的依赖增加"
+        }
+      ]
+    },
+    {
+      "question": "CBDC 是否被视为法定货币？",
+      "options": [
+        {
+          "option": "是的，它们是央行发行的主权货币",
+          "is_answer": true
+        },
+        {
+          "option": "仅限网上交易"
+        },
+        {
+          "option": "不，它们只是数字资产"
+        },
+        {
+          "option": "仅当被私人商人接受时"
+        }
+      ]
+    },
+    {
+      "question": "通常与 CBDC 相关的主要底层技术是什么？",
+      "options": [
+        {
+          "option": "量子计算"
+        },
+        {
+          "option": "云计算"
+        },
+        {
+          "option": "人工智能"
+        },
+        {
+          "option": "分布式账本技术（DLT）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CBDC 背景下的“可编程货币”是什么？",
+      "options": [
+        {
+          "option": "可以编程为仅用于特定目的的货币",
+          "is_answer": true
+        },
+        {
+          "option": "自动产生利息的钱"
+        },
+        {
+          "option": "根据时间改变其价值的货币"
+        },
+        {
+          "option": "可以实体印刷的数字货币"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是与 CBDC 相关的潜在风险？",
+      "options": [
+        {
+          "option": "与数字钱包不兼容"
+        },
+        {
+          "option": "增加实物现金流通"
+        },
+        {
+          "option": "隐私和数据安全问题",
+          "is_answer": true
+        },
+        {
+          "option": "中央银行失去控制"
+        }
+      ]
+    },
+    {
+      "question": "CBDC 和商业银行存款之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "CBDC是商业银行的负债"
+        },
+        {
+          "option": "CBDC 不能用于支付"
+        },
+        {
+          "option": "CBDC 仅以实物形式提供"
+        },
+        {
+          "option": "CBDC是中央银行的直接负债",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CBDC 中的“离线能力”是什么意思？",
+      "options": [
+        {
+          "option": "交易只能在银行分行进行"
+        },
+        {
+          "option": "该货币无法在线使用"
+        },
+        {
+          "option": "系统永久关闭"
+        },
+        {
+          "option": "能够在没有有效互联网连接的情况下进行交易",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么央行要发行 CBDC？",
+      "options": [
+        {
+          "option": "取消所有私人银行"
+        },
+        {
+          "option": "为了阻止人们存钱"
+        },
+        {
+          "option": "实现支付系统现代化并降低现金管理成本",
+          "is_answer": true
+        },
+        {
+          "option": "增加数字交易的成本"
+        }
+      ]
+    },
+    {
+      "question": "商业银行在两级 CBDC 模型中扮演什么角色？",
+      "options": [
+        {
+          "option": "他们被完全排除在系统之外"
+        },
+        {
+          "option": "他们充当向公众分发 CBDC 的中介人",
+          "is_answer": true
+        },
+        {
+          "option": "他们负责开采 CBDC"
+        },
+        {
+          "option": "他们发行 CBDC 而不是央行"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项不是 CBDC 的特征？",
+      "options": [
+        {
+          "option": "它是一种去中心化资产，没有发行人",
+          "is_answer": true
+        },
+        {
+          "option": "它受中央银行监管"
+        },
+        {
+          "option": "它是法定货币的数字形式"
+        },
+        {
+          "option": "它是法定货币"
+        }
+      ]
+    },
+    {
+      "question": "CBDC 对普惠金融的主要好处是什么？",
+      "options": [
+        {
+          "option": "降低储蓄账户利率"
+        },
+        {
+          "option": "让每个人都必须进行数字交易"
+        },
+        {
+          "option": "增加实体银行分支机构的数量"
+        },
+        {
+          "option": "为没有银行账户的人群提供数字货币",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "数字卢比（e-Rupee）在印度如何运作？",
+      "options": [
+        {
+          "option": "这是一个奖励积分系统"
+        },
+        {
+          "option": "它是在交易所交易的加密货币"
+        },
+        {
+          "option": "它是代表法定货币的数字代币",
+          "is_answer": true
+        },
+        {
+          "option": "它是一个股票市场指数"
+        }
+      ]
+    },
+    {
+      "question": "基于代币的 CBDC 和基于账户的 CBDC 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "Token-based依赖于token的验证，而account-based依赖于身份验证",
+          "is_answer": true
+        },
+        {
+          "option": "它们之间没有区别"
+        },
+        {
+          "option": "基于代币的是实体，基于账户的是数字"
+        },
+        {
+          "option": "Token-based仅适用于银行，account-based适用于公众"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是印度数字卢比的主要特征？",
+      "options": [
+        {
+          "option": "需要持有特定的银行账户"
+        },
+        {
+          "option": "仅适用于国际贸易"
+        },
+        {
+          "option": "它提供与实物现金相同的信任和安全性",
+          "is_answer": true
+        },
+        {
+          "option": "它是一种高风险的投机资产"
+        }
+      ]
+    },
+    {
+      "question": "IBM 开发的哪个平台被广泛用于跟踪供应链中的食品来源和安全？",
+      "options": [
+        {
+          "option": "IBM 食品安全"
+        },
+        {
+          "option": "IBM 供应分类帐"
+        },
+        {
+          "option": "IBM 食品信托基金",
+          "is_answer": true
+        },
+        {
+          "option": "IBM 农业链"
+        }
+      ]
+    },
+    {
+      "question": "使用区块链进行药品防伪的主要好处是什么？",
+      "options": [
+        {
+          "option": "增加化学效力"
+        },
+        {
+          "option": "可验证的药品来源",
+          "is_answer": true
+        },
+        {
+          "option": "自动化药物处方"
+        },
+        {
+          "option": "降低药品生产成本"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司使用区块链技术来追踪钻石的来源？",
+      "options": [
+        {
+          "option": "钻石链"
+        },
+        {
+          "option": "石帐"
+        },
+        {
+          "option": "易葳录",
+          "is_answer": true
+        },
+        {
+          "option": "宝石信托"
+        }
+      ]
+    },
+    {
+      "question": "在区块链审计追踪的背景下，“不可变”意味着什么？",
+      "options": [
+        {
+          "option": "数据无法更改或删除",
+          "is_answer": true
+        },
+        {
+          "option": "数据存储在云端"
+        },
+        {
+          "option": "数据可供所有人访问"
+        },
+        {
+          "option": "数据使用密码加密"
+        }
+      ]
+    },
+    {
+      "question": "区块链如何提高供应链透明度？",
+      "options": [
+        {
+          "option": "消除对物流的需求"
+        },
+        {
+          "option": "通过提供共享的、防篡改的账本",
+          "is_answer": true
+        },
+        {
+          "option": "通过提高互联网速度"
+        },
+        {
+          "option": "通过取代实物运输"
+        }
+      ]
+    },
+    {
+      "question": "在食品供应链中，“来源”指的是什么？",
+      "options": [
+        {
+          "option": "食品的零售价格"
+        },
+        {
+          "option": "使用的包装材料"
+        },
+        {
+          "option": "食品的起源和历史",
+          "is_answer": true
+        },
+        {
+          "option": "食物的营养价值"
+        }
+      ]
+    },
+    {
+      "question": "什么是供应链区块链中的“智能合约”？",
+      "options": [
+        {
+          "option": "由律师签署的法律文件"
+        },
+        {
+          "option": "购买硬件的合同"
+        },
+        {
+          "option": "数字付款收据"
+        },
+        {
+          "option": "触发操作的自执行代码",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一项是供应链采用区块链的主要挑战？",
+      "options": [
+        {
+          "option": "缺乏互联网接入"
+        },
+        {
+          "option": "电费高"
+        },
+        {
+          "option": "电脑太多"
+        },
+        {
+          "option": "不同系统之间的互操作性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "物联网传感器在基于区块链的供应链中发挥什么作用？",
+      "options": [
+        {
+          "option": "记录温度等实时数据",
+          "is_answer": true
+        },
+        {
+          "option": "管理人力资源"
+        },
+        {
+          "option": "打印运输标签"
+        },
+        {
+          "option": "设计产品包装"
+        }
+      ]
+    },
+    {
+      "question": "为什么区块链对于追踪奢侈品很有用？",
+      "options": [
+        {
+          "option": "更改项目的颜色"
+        },
+        {
+          "option": "为了降低生产成本"
+        },
+        {
+          "option": "证明真实性并防止欺诈",
+          "is_answer": true
+        },
+        {
+          "option": "增加物品的重量"
+        }
+      ]
+    },
+    {
+      "question": "区块链如何帮助药品召回？",
+      "options": [
+        {
+          "option": "通过识别确切的批次和位置",
+          "is_answer": true
+        },
+        {
+          "option": "通过删除产品历史记录"
+        },
+        {
+          "option": "通过改变药物配方"
+        },
+        {
+          "option": "通过阻止所有发货"
+        }
+      ]
+    },
+    {
+      "question": "供应链中“许可”区块链有什么好处？",
+      "options": [
+        {
+          "option": "任何人都可以加入，无需批准"
+        },
+        {
+          "option": "它比公共区块链更快"
+        },
+        {
+          "option": "它不需要任何安全保障"
+        },
+        {
+          "option": "授权参与者的受控访问",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个行业使用区块链来确保矿物采购的道德性？",
+      "options": [
+        {
+          "option": "房地产"
+        },
+        {
+          "option": "采矿和电子",
+          "is_answer": true
+        },
+        {
+          "option": "农业"
+        },
+        {
+          "option": "纺织与时装"
+        }
+      ]
+    },
+    {
+      "question": "为什么区块链被认为是“透明的”？",
+      "options": [
+        {
+          "option": "对所有人免费"
+        },
+        {
+          "option": "它使用透明玻璃屏幕"
+        },
+        {
+          "option": "对黑客来说是看不见的"
+        },
+        {
+          "option": "所有参与者均可查看交易历史",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "区块链中“哈希”的主要目的是什么？",
+      "options": [
+        {
+          "option": "确保数据完整性和安全性",
+          "is_answer": true
+        },
+        {
+          "option": "存储产品图像"
+        },
+        {
+          "option": "加快互联网连接速度"
+        },
+        {
+          "option": "计算运费"
+        }
+      ]
+    },
+    {
+      "question": "区块链如何防止供应链中的双重支出？",
+      "options": [
+        {
+          "option": "通过限制用户数量"
+        },
+        {
+          "option": "通过验证网络上的每笔交易",
+          "is_answer": true
+        },
+        {
+          "option": "通过使用物理锁"
+        },
+        {
+          "option": "通过删除旧记录"
+        }
+      ]
+    },
+    {
+      "question": "区块链对小农户来说有哪些好处？",
+      "options": [
+        {
+          "option": "消除对土壤的需求"
+        },
+        {
+          "option": "消除对水的需求"
+        },
+        {
+          "option": "降低种子价格"
+        },
+        {
+          "option": "直接进入全球市场",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "区块链中的“共识机制”是什么？",
+      "options": [
+        {
+          "option": "发送电子邮件的协议"
+        },
+        {
+          "option": "测量产品重量的工具"
+        },
+        {
+          "option": "投票选举公司首席执行官的方式"
+        },
+        {
+          "option": "一种就数据有效性达成一致的方法",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "区块链网络 51% 攻击的主要目标是什么？",
+      "options": [
+        {
+          "option": "提高网络交易速度"
+        },
+        {
+          "option": "永久删除所有用户钱包"
+        },
+        {
+          "option": "获得网络控制权以双花硬币",
+          "is_answer": true
+        },
+        {
+          "option": "降低矿工用电量"
+        }
+      ]
+    },
+    {
+      "question": "2016 年哪个著名事件涉及导致区块链分裂的智能合约错误？",
+      "options": [
+        {
+          "option": "比特币创世区块创建"
+        },
+        {
+          "option": "DAO 黑客攻击",
+          "is_answer": true
+        },
+        {
+          "option": "Mt. Gox 交易所崩溃"
+        },
+        {
+          "option": "丝绸之路关闭"
+        }
+      ]
+    },
+    {
+      "question": "区块链背景下什么是 Sybil 攻击？",
+      "options": [
+        {
+          "option": "交易过多导致网络超载"
+        },
+        {
+          "option": "从硬件钱包窃取私钥"
+        },
+        {
+          "option": "破解矿池服务器"
+        },
+        {
+          "option": "创建多个虚假身份以在网络上获得影响力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "双花攻击期间会发生什么？",
+      "options": [
+        {
+          "option": "块大小加倍以增加容量"
+        },
+        {
+          "option": "用户钱包余额翻倍"
+        },
+        {
+          "option": "同一种数字货币被多次使用",
+          "is_answer": true
+        },
+        {
+          "option": "矿工将交易费翻倍"
+        }
+      ]
+    },
+    {
+      "question": "The DAO 黑客事件导致区块链分裂？",
+      "options": [
+        {
+          "option": "以太坊和多边形"
+        },
+        {
+          "option": "以太坊和以太坊经典",
+          "is_answer": true
+        },
+        {
+          "option": "比特币和比特币现金"
+        },
+        {
+          "option": "比特币和莱特币"
+        }
+      ]
+    },
+    {
+      "question": "工作量证明中针对 51% 攻击的主要防御措施是什么？",
+      "options": [
+        {
+          "option": "使用集中式服务器"
+        },
+        {
+          "option": "减少节点数量"
+        },
+        {
+          "option": "增加交易费用"
+        },
+        {
+          "option": "许多矿工的高算力分布",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "区块链术语中的“重组”是什么？",
+      "options": [
+        {
+          "option": "一种网络软件升级方法"
+        },
+        {
+          "option": "删除旧块以节省空间的方法"
+        },
+        {
+          "option": "当较长的链取代较短的链时，交易可能会无效",
+          "is_answer": true
+        },
+        {
+          "option": "在硬盘驱动器上组织文件的过程"
+        }
+      ]
+    },
+    {
+      "question": "为什么较小的区块链更容易受到 51% 攻击？",
+      "options": [
+        {
+          "option": "他们的总算力较低，因此收购 51% 的成本更便宜",
+          "is_answer": true
+        },
+        {
+          "option": "他们的去中心化程度不够"
+        },
+        {
+          "option": "他们用太多电"
+        },
+        {
+          "option": "他们有太多节点"
+        }
+      ]
+    },
+    {
+      "question": "什么是“自私挖矿”攻击？",
+      "options": [
+        {
+          "option": "矿工创造了一种新的加密货币"
+        },
+        {
+          "option": "一名矿工破解了另一名矿工的钱包"
+        },
+        {
+          "option": "矿工拒绝与他人共享电力"
+        },
+        {
+          "option": "矿工将发现的区块保密以获取优势",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "51% 攻击者没有能力做什么？",
+      "options": [
+        {
+          "option": "防止新交易被确认"
+        },
+        {
+          "option": "撤销自己的交易"
+        },
+        {
+          "option": "更改所有用户的协议规则",
+          "is_answer": true
+        },
+        {
+          "option": "花费他们不拥有的硬币"
+        }
+      ]
+    },
+    {
+      "question": "智能合约错误的主要风险是什么？",
+      "options": [
+        {
+          "option": "代币的价格将会上涨"
+        },
+        {
+          "option": "互联网将断开连接"
+        },
+        {
+          "option": "区块链将完全停止工作"
+        },
+        {
+          "option": "未经授权的各方可能会耗尽或锁定资金",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在权益证明中，51% 攻击相当于什么？",
+      "options": [
+        {
+          "option": "51% 权益攻击（控制大部分币）",
+          "is_answer": true
+        },
+        {
+          "option": "51%电攻击"
+        },
+        {
+          "option": "51% 硬件攻击"
+        },
+        {
+          "option": "51% 网速攻击"
+        }
+      ]
+    },
+    {
+      "question": "什么是区块链中的“远程”攻击？",
+      "options": [
+        {
+          "option": "挖掘区块的速度快于网络平均水平"
+        },
+        {
+          "option": "攻击来自不同国家的网络"
+        },
+        {
+          "option": "从非常旧的区块创建替代链",
+          "is_answer": true
+        },
+        {
+          "option": "将交易发送到非常遥远的节点"
+        }
+      ]
+    },
+    {
+      "question": "区块链安全中“检查点”的目的是什么？",
+      "options": [
+        {
+          "option": "检查互联网连接速度"
+        },
+        {
+          "option": "验证用户的身份"
+        },
+        {
+          "option": "保存游戏进度"
+        },
+        {
+          "option": "通过修复链历史来防止远程攻击",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是“闪电贷”攻击？",
+      "options": [
+        {
+          "option": "利用大量无抵押贷款的智能合约",
+          "is_answer": true
+        },
+        {
+          "option": "从银行借钱购买加密货币"
+        },
+        {
+          "option": "破解加密货币交易所的数据库"
+        },
+        {
+          "option": "窃取用户密码"
+        }
+      ]
+    },
+    {
+      "question": "成功的 51% 攻击的主要后果是什么？",
+      "options": [
+        {
+          "option": "硬币的价格立即归零"
+        },
+        {
+          "option": "所有节点都被删除"
+        },
+        {
+          "option": "网络变得更快"
+        },
+        {
+          "option": "对网络失去信任和潜在的双重支出",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是“51% 攻击”？",
+      "options": [
+        {
+          "option": "多数攻击",
+          "is_answer": true
+        },
+        {
+          "option": "西比尔接管"
+        },
+        {
+          "option": "协议崩溃"
+        },
+        {
+          "option": "少数派攻击"
+        }
+      ]
+    },
+    {
+      "question": "哪种机制使得对比特币进行51%攻击变得困难？",
+      "options": [
+        {
+          "option": "缺乏互联网接入"
+        },
+        {
+          "option": "用户数量少"
+        },
+        {
+          "option": "密码的使用"
+        },
+        {
+          "option": "海量分布式挖矿硬件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“节点”在防止攻击方面的作用是什么？",
+      "options": [
+        {
+          "option": "连接到互联网"
+        },
+        {
+          "option": "只开采新币"
+        },
+        {
+          "option": "根据协议规则验证交易和区块",
+          "is_answer": true
+        },
+        {
+          "option": "存储用户密码"
+        }
+      ]
+    },
+    {
+      "question": "在存在漏洞的情况下，“硬分叉”通常用于什么？",
+      "options": [
+        {
+          "option": "更改用户密码"
+        },
+        {
+          "option": "为了提高硬币的价格"
+        },
+        {
+          "option": "修补严重错误或更改协议规则",
+          "is_answer": true
+        },
+        {
+          "option": "删除区块链"
+        }
+      ]
+    },
+    {
+      "question": "Web 1.0 的主要特征是什么？",
+      "options": [
+        {
+          "option": "只读",
+          "is_answer": true
+        },
+        {
+          "option": "读-写-拥有"
+        },
+        {
+          "option": "去中心化社交媒体"
+        },
+        {
+          "option": "读写"
+        }
+      ]
+    },
+    {
+      "question": "哪个互联网时代的特点是平台垄断和用户生成内容？",
+      "options": [
+        {
+          "option": "网络4.0"
+        },
+        {
+          "option": "网络3.0"
+        },
+        {
+          "option": "网络2.0",
+          "is_answer": true
+        },
+        {
+          "option": "网络1.0"
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 的核心价值主张是什么？",
+      "options": [
+        {
+          "option": "集中控制"
+        },
+        {
+          "option": "读-写-拥有",
+          "is_answer": true
+        },
+        {
+          "option": "静态页面"
+        },
+        {
+          "option": "只读"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术是 Web 3.0 去中心化的基础？",
+      "options": [
+        {
+          "option": "文件传输协议"
+        },
+        {
+          "option": "区块链",
+          "is_answer": true
+        },
+        {
+          "option": "邮件传输协议"
+        },
+        {
+          "option": "HTTP协议"
+        }
+      ]
+    },
+    {
+      "question": "在 Web 3.0 中，用户通常如何管理他们的身份和数据？",
+      "options": [
+        {
+          "option": "电子邮件密码"
+        },
+        {
+          "option": "集中式服务器"
+        },
+        {
+          "option": "社交媒体登录"
+        },
+        {
+          "option": "数字钱包",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 背景下的“去中心化”意味着什么？",
+      "options": [
+        {
+          "option": "没有单一实体控制网络",
+          "is_answer": true
+        },
+        {
+          "option": "政府控制互联网"
+        },
+        {
+          "option": "只有一家公司拥有数据"
+        },
+        {
+          "option": "数据存储在一个位置"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 Web 3.0 应用程序的关键功能？",
+      "options": [
+        {
+          "option": "无需信任且无需许可",
+          "is_answer": true
+        },
+        {
+          "option": "集中权力"
+        },
+        {
+          "option": "封闭源代码"
+        },
+        {
+          "option": "高度审查"
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 生态系统中的 DAO 是什么？",
+      "options": [
+        {
+          "option": "数据存取操作员"
+        },
+        {
+          "option": "去中心化自治组织",
+          "is_answer": true
+        },
+        {
+          "option": "分布式应用对象"
+        },
+        {
+          "option": "数字资产办公室"
+        }
+      ]
+    },
+    {
+      "question": "代币在 Web 3.0 中扮演什么角色？",
+      "options": [
+        {
+          "option": "激励参与和治理",
+          "is_answer": true
+        },
+        {
+          "option": "跟踪用户位置"
+        },
+        {
+          "option": "只为买咖啡"
+        },
+        {
+          "option": "阻止互联网访问"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是常见的 Web 3.0 存储解决方案？",
+      "options": [
+        {
+          "option": "谷歌云端硬盘"
+        },
+        {
+          "option": "IPFS",
+          "is_answer": true
+        },
+        {
+          "option": "iCloud"
+        },
+        {
+          "option": "Dropbox"
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 中用户控制数据的主要好处是什么？",
+      "options": [
+        {
+          "option": "公司更容易销售数据"
+        },
+        {
+          "option": "增加隐私和所有权",
+          "is_answer": true
+        },
+        {
+          "option": "更多广告"
+        },
+        {
+          "option": "更快的互联网速度"
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 中的“无需许可”意味着什么？",
+      "options": [
+        {
+          "option": "任何人都可以参加，无需批准",
+          "is_answer": true
+        },
+        {
+          "option": "仅限付费订阅"
+        },
+        {
+          "option": "只有管理员可以加入"
+        },
+        {
+          "option": "需要政府身份证件"
+        }
+      ]
+    },
+    {
+      "question": "哪个概念允许 Web 3.0 用户在不同区块链之间转移资产？",
+      "options": [
+        {
+          "option": "防火墙"
+        },
+        {
+          "option": "集中化"
+        },
+        {
+          "option": "数据孤岛"
+        },
+        {
+          "option": "互操作性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么 Web 3.0 被认为是“读写自有”？",
+      "options": [
+        {
+          "option": "公司拥有一切"
+        },
+        {
+          "option": "这是一个只读平台"
+        },
+        {
+          "option": "用户拥有自己的内容和数据",
+          "is_answer": true
+        },
+        {
+          "option": "仅供阅读之用"
+        }
+      ]
+    },
+    {
+      "question": "与 Web 3.0 相关的主要风险是什么？",
+      "options": [
+        {
+          "option": "缺乏互联网接入"
+        },
+        {
+          "option": "智能合约中的安全漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "政府控制过多"
+        },
+        {
+          "option": "广告太多"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是常见的 Web 3.0 钱包？",
+      "options": [
+        {
+          "option": "微软Word"
+        },
+        {
+          "option": "元掩码",
+          "is_answer": true
+        },
+        {
+          "option": "Adobe阅读器"
+        },
+        {
+          "option": "Windows媒体播放器"
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 网络中节点的作用是什么？",
+      "options": [
+        {
+          "option": "验证和存储交易",
+          "is_answer": true
+        },
+        {
+          "option": "出售用户数据"
+        },
+        {
+          "option": "增加广告收入"
+        },
+        {
+          "option": "阻止网站"
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 与 Web 2.0 在数据方面有何不同？",
+      "options": [
+        {
+          "option": "数据仅供政府使用"
+        },
+        {
+          "option": "数据对所有人公开"
+        },
+        {
+          "option": "数据是分散的还是集中的",
+          "is_answer": true
+        },
+        {
+          "option": "数据根本不存储"
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 中“语义 Web”的主要目标是什么？",
+      "options": [
+        {
+          "option": "减少网站加载时间"
+        },
+        {
+          "option": "为网站添加更多颜色"
+        },
+        {
+          "option": "提高图像分辨率"
+        },
+        {
+          "option": "使数据机器可读",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FATF 旅行规则在加密货币领域的主要目标是什么？",
+      "options": [
+        {
+          "option": "迫使所有区块链变得中心化"
+        },
+        {
+          "option": "强制对所有加密货币交易征收 30% 的统一税"
+        },
+        {
+          "option": "要求 VASP 之间交换发起人和受益人信息",
+          "is_answer": true
+        },
+        {
+          "option": "全球禁止所有匿名加密货币交易"
+        }
+      ]
+    },
+    {
+      "question": "整个欧盟的加密资产由哪个监管框架管辖？",
+      "options": [
+        {
+          "option": "巴塞尔协议III"
+        },
+        {
+          "option": "MiCA（加密资产市场）",
+          "is_answer": true
+        },
+        {
+          "option": "GDPR（通用数据保护条例）"
+        },
+        {
+          "option": "加密资产指令"
+        }
+      ]
+    },
+    {
+      "question": "KYC 在财务合规方面代表什么？",
+      "options": [
+        {
+          "option": "了解你的客户",
+          "is_answer": true
+        },
+        {
+          "option": "知识产出合规性"
+        },
+        {
+          "option": "保留您的加密货币"
+        },
+        {
+          "option": "关键收益计算"
+        }
+      ]
+    },
+    {
+      "question": "哪个美国机构最积极对加密货币公司未注册证券采取执法行动？",
+      "options": [
+        {
+          "option": "SEC（证券交易委员会）",
+          "is_answer": true
+        },
+        {
+          "option": "IRS（国税局）"
+        },
+        {
+          "option": "FBI（联邦调查局）"
+        },
+        {
+          "option": "FTC（联邦贸易委员会）"
+        }
+      ]
+    },
+    {
+      "question": "区块链中反洗钱法规的主要目的是什么？",
+      "options": [
+        {
+          "option": "促进去中心化治理"
+        },
+        {
+          "option": "提高区块链交易速度"
+        },
+        {
+          "option": "降低gas费成本"
+        },
+        {
+          "option": "防止洗钱和非法资金流动",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 MiCA 下，稳定币发行人需要维护什么？",
+      "options": [
+        {
+          "option": "至少 1000 个节点"
+        },
+        {
+          "option": "一个开源代码库"
+        },
+        {
+          "option": "去中心化的自治组织"
+        },
+        {
+          "option": "支持代币的适当储备",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FATF 指南中的“VASP”是什么？",
+      "options": [
+        {
+          "option": "虚拟资产服务商",
+          "is_answer": true
+        },
+        {
+          "option": "虚拟自动化系统平台"
+        },
+        {
+          "option": "验证帐户安全协议"
+        },
+        {
+          "option": "已验证的资产存储点"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 DeFi 协议面临的常见监管挑战？",
+      "options": [
+        {
+          "option": "区块确认时间慢"
+        },
+        {
+          "option": "缺乏中央实体来追究责任",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏智能合约开发人员"
+        },
+        {
+          "option": "交易费用高"
+        }
+      ]
+    },
+    {
+      "question": "“旅行规则”对跨境加密货币转账有何要求？",
+      "options": [
+        {
+          "option": "机构之间发送者和接收者数据的交换",
+          "is_answer": true
+        },
+        {
+          "option": "强制 24 小时等待期"
+        },
+        {
+          "option": "将加密货币转换为法定货币"
+        },
+        {
+          "option": "立即向联合国报告"
+        }
+      ]
+    },
+    {
+      "question": "在美国，豪伊测试用于确定资产是否：",
+      "options": [
+        {
+          "option": "商品"
+        },
+        {
+          "option": "货币"
+        },
+        {
+          "option": "安全性",
+          "is_answer": true
+        },
+        {
+          "option": "实用代币"
+        }
+      ]
+    },
+    {
+      "question": "“非托管钱包”监管讨论的主要目标是什么？",
+      "options": [
+        {
+          "option": "将非托管钱包置于反洗钱监管之下",
+          "is_answer": true
+        },
+        {
+          "option": "禁止使用硬件钱包"
+        },
+        {
+          "option": "限制用户可以拥有的钱包数量"
+        },
+        {
+          "option": "强制所有钱包开源"
+        }
+      ]
+    },
+    {
+      "question": "哪个国际机构制定反洗钱全球标准？",
+      "options": [
+        {
+          "option": "IMF（国际货币基金组织）"
+        },
+        {
+          "option": "WTO（世界贸易组织）"
+        },
+        {
+          "option": "FATF（金融行动特别工作组）",
+          "is_answer": true
+        },
+        {
+          "option": "世界银行"
+        }
+      ]
+    },
+    {
+      "question": "“稳定币”的主要监管目的是什么？",
+      "options": [
+        {
+          "option": "保持挂钩稳定性和消费者保护",
+          "is_answer": true
+        },
+        {
+          "option": "挖矿难度增加"
+        },
+        {
+          "option": "减少区块链去中心化"
+        },
+        {
+          "option": "促进匿名交易"
+        }
+      ]
+    },
+    {
+      "question": "在全球加密货币监管背景下，“管辖权”意味着什么？",
+      "options": [
+        {
+          "option": "硬币使用的共识机制"
+        },
+        {
+          "option": "某个地区的加密货币用户总数"
+        },
+        {
+          "option": "区块链网络的技术速度"
+        },
+        {
+          "option": "一个国家执行法律的法定权力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一个是 SEC 加密货币执法的主要重点？",
+      "options": [
+        {
+          "option": "促进隐私币的使用"
+        },
+        {
+          "option": "禁止所有区块链技术"
+        },
+        {
+          "option": "保护投资者免受欺诈性产品的侵害",
+          "is_answer": true
+        },
+        {
+          "option": "增加比特币的价格"
+        }
+      ]
+    },
+    {
+      "question": "加密货币交易所中“制裁筛选”的目的是什么？",
+      "options": [
+        {
+          "option": "验证用户的电子邮件地址"
+        },
+        {
+          "option": "计算用户的纳税义务"
+        },
+        {
+          "option": "确保用户不在禁止列表中",
+          "is_answer": true
+        },
+        {
+          "option": "检查用户的互联网速度"
+        }
+      ]
+    },
+    {
+      "question": "欧盟 MiCA 监管有关市场诚信的主要目标是什么？",
+      "options": [
+        {
+          "option": "强制所有加密货币与欧元挂钩"
+        },
+        {
+          "option": "限制加密货币交易所的数量"
+        },
+        {
+          "option": "防止市场滥用和内幕交易",
+          "is_answer": true
+        },
+        {
+          "option": "强制执行特定的区块链协议"
+        }
+      ]
+    },
+    {
+      "question": "“储备证明”旨在在加密货币监管中展示什么？",
+      "options": [
+        {
+          "option": "该交易所的交易量很高"
+        },
+        {
+          "option": "该交易所使用绿色能源"
+        },
+        {
+          "option": "交易所拥有足够的资产用于客户存款",
+          "is_answer": true
+        },
+        {
+          "option": "交易所是去中心化的"
+        }
+      ]
+    },
+    {
+      "question": "哪个实体负责在美国执行金融监管？",
+      "options": [
+        {
+          "option": "只有总统"
+        },
+        {
+          "option": "包括 SEC 和 CFTC 在内的多个机构",
+          "is_answer": true
+        },
+        {
+          "option": "全球区块链理事会"
+        },
+        {
+          "option": "联合国"
+        }
+      ]
+    },
+    {
+      "question": "什么是加密合规背景下的“白皮书”？",
+      "options": [
+        {
+          "option": "购买加密货币的法律合同"
+        },
+        {
+          "option": "政府颁发的许可证"
+        },
+        {
+          "option": "详细介绍该项目的技术和代币经济的文件",
+          "is_answer": true
+        },
+        {
+          "option": "纳税申报表"
+        }
+      ]
+    },
+    {
+      "question": "区块链中共识机制的主要目的是什么？",
+      "options": [
+        {
+          "option": "删除旧的交易历史记录"
+        },
+        {
+          "option": "就账本状态达成一致",
+          "is_answer": true
+        },
+        {
+          "option": "无限期地提高交易速度"
+        },
+        {
+          "option": "对用户密码进行加密"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种加密技术来链接区块链中的块？",
+      "options": [
+        {
+          "option": "隐写术"
+        },
+        {
+          "option": "对称加密"
+        },
+        {
+          "option": "散列",
+          "is_answer": true
+        },
+        {
+          "option": "数字水印"
+        }
+      ]
+    },
+    {
+      "question": "什么是区块链技术中的“智能合约”？",
+      "options": [
+        {
+          "option": "由律师签署的法律文件"
+        },
+        {
+          "option": "自执行代码，术语直接写入代码行",
+          "is_answer": true
+        },
+        {
+          "option": "专为区块链用户打造的私人消息应用程序"
+        },
+        {
+          "option": "用于挖掘加密货币的硬件设备"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是公共区块链的特征？",
+      "options": [
+        {
+          "option": "无需许可且去中心化",
+          "is_answer": true
+        },
+        {
+          "option": "由单一组织控制"
+        },
+        {
+          "option": "需要对所有用户进行身份验证"
+        },
+        {
+          "option": "普通公众无法接触到"
+        }
+      ]
+    },
+    {
+      "question": "什么是区块链中的“创世块”？",
+      "options": [
+        {
+          "option": "硬分叉前的最后一个区块"
+        },
+        {
+          "option": "仅包含错误的块"
+        },
+        {
+          "option": "区块链的第一个区块",
+          "is_answer": true
+        },
+        {
+          "option": "存储用户私钥的块"
+        }
+      ]
+    },
+    {
+      "question": "区块链背景下什么是“51%攻击”？",
+      "options": [
+        {
+          "option": "当51%的节点从网络中删除时"
+        },
+        {
+          "option": "当一个团体控制了超过一半的网络计算能力时",
+          "is_answer": true
+        },
+        {
+          "option": "当 51% 的用户丢失密码时"
+        },
+        {
+          "option": "当区块链网络关闭 51 分钟时"
+        }
+      ]
+    }
+  ]
+}

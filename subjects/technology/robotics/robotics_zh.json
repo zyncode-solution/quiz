@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "正向运动学的主要目标是什么？",
+      "options": [
+        {
+          "option": "确定运动所需的扭矩"
+        },
+        {
+          "option": "从末端执行器位置计算关节角度"
+        },
+        {
+          "option": "计算机器人底座的速度"
+        },
+        {
+          "option": "从关节角度计算末端执行器位置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "逆运动学的主要目标是什么？",
+      "options": [
+        {
+          "option": "计算机器人关节的加速度"
+        },
+        {
+          "option": "确定机器人手臂的材料强度"
+        },
+        {
+          "option": "计算距目标 XYZ 位置的关节角度",
+          "is_answer": true
+        },
+        {
+          "option": "从关节角度计算末端执行器位置"
+        }
+      ]
+    },
+    {
+      "question": "哪种运动学方法在计算上更复杂？",
+      "options": [
+        {
+          "option": "正向运动学"
+        },
+        {
+          "option": "两者都不是计算密集型的"
+        },
+        {
+          "option": "两者都同样简单"
+        },
+        {
+          "option": "逆运动学",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在正向运动学中，如果关节角度已知，末端执行器位置是否唯一？",
+      "options": [
+        {
+          "option": "不，有多种解决方案"
+        },
+        {
+          "option": "这取决于机器人的速度"
+        },
+        {
+          "option": "是的，有一个独特的解决方案",
+          "is_answer": true
+        },
+        {
+          "option": "无法确定"
+        }
+      ]
+    },
+    {
+      "question": "逆运动学会导致以下哪项结果？",
+      "options": [
+        {
+          "option": "始终只有一种解决方案"
+        },
+        {
+          "option": "只有一种解决方案"
+        },
+        {
+          "option": "没有任何解决办法是可能的"
+        },
+        {
+          "option": "多种可能的解决方案或无解决方案",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种数学工具通常用于表示正向运动学？",
+      "options": [
+        {
+          "option": "线性回归"
+        },
+        {
+          "option": "布尔代数"
+        },
+        {
+          "option": "概率论"
+        },
+        {
+          "option": "Denavit-Hartenberg (D-H) 参数",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是机器人的“工作空间”？",
+      "options": [
+        {
+          "option": "机器人电机的速度"
+        },
+        {
+          "option": "机器人总重量"
+        },
+        {
+          "option": "末端执行器可到达的所有点的集合",
+          "is_answer": true
+        },
+        {
+          "option": "控制器内存容量"
+        }
+      ]
+    },
+    {
+      "question": "当机器人失去一定的自由度时会出现什么问题？",
+      "options": [
+        {
+          "option": "校准错误"
+        },
+        {
+          "option": "过热"
+        },
+        {
+          "option": "奇点",
+          "is_answer": true
+        },
+        {
+          "option": "延迟"
+        }
+      ]
+    },
+    {
+      "question": "在逆向运动学中，什么是“冗余”机器人？",
+      "options": [
+        {
+          "option": "机器人的自由度超过任务所需的自由度",
+          "is_answer": true
+        },
+        {
+          "option": "移动速度太慢的机器人"
+        },
+        {
+          "option": "一个坏掉的机器人"
+        },
+        {
+          "option": "没有传感器的机器人"
+        }
+      ]
+    },
+    {
+      "question": "正向运动学主要用于以下哪项？",
+      "options": [
+        {
+          "option": "避障"
+        },
+        {
+          "option": "任务空间控制"
+        },
+        {
+          "option": "模拟机器人运动",
+          "is_answer": true
+        },
+        {
+          "option": "路径规划"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一种是求解逆运动学的常用方法？",
+      "options": [
+        {
+          "option": "随机猜测"
+        },
+        {
+          "option": "简单加法"
+        },
+        {
+          "option": "只能手动计算"
+        },
+        {
+          "option": "数值方法（例如雅可比反演）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雅可比矩阵与机器人学有什么关系？",
+      "options": [
+        {
+          "option": "温度与电机转速"
+        },
+        {
+          "option": "机器人质量与加速度"
+        },
+        {
+          "option": "关节角度与关节扭矩"
+        },
+        {
+          "option": "关节速度与末端执行器速度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么逆运动学比正运动学难？",
+      "options": [
+        {
+          "option": "因为它总是线性的"
+        },
+        {
+          "option": "因为它需要更多的电力"
+        },
+        {
+          "option": "因为它涉及求解非线性方程",
+          "is_answer": true
+        },
+        {
+          "option": "因为它不用于工业"
+        }
+      ]
+    },
+    {
+      "question": "什么是机器人的“末端执行器”？",
+      "options": [
+        {
+          "option": "电机控制器"
+        },
+        {
+          "option": "电源"
+        },
+        {
+          "option": "机器人的底座"
+        },
+        {
+          "option": "机械臂末端的装置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种坐标系通常用于逆运动学目标？",
+      "options": [
+        {
+          "option": "笛卡尔 (XYZ)",
+          "is_answer": true
+        },
+        {
+          "option": "极地"
+        },
+        {
+          "option": "二进制"
+        },
+        {
+          "option": "仅球形"
+        }
+      ]
+    },
+    {
+      "question": "什么是逆向运动学中的“封闭形式”解？",
+      "options": [
+        {
+          "option": "需要超级计算机的解决方案"
+        },
+        {
+          "option": "精确的分析数学解决方案",
+          "is_answer": true
+        },
+        {
+          "option": "仅适用于 2D 的解决方案"
+        },
+        {
+          "option": "通过猜测找到了解决方案"
+        }
+      ]
+    },
+    {
+      "question": "如果目标位置位于机器人工作空间之外会发生什么？",
+      "options": [
+        {
+          "option": "机器人移动到最近的点"
+        },
+        {
+          "option": "机器人无视命令"
+        },
+        {
+          "option": "机器人计算新路径"
+        },
+        {
+          "option": "机器人无法到达该位置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是逆运动学的常见应用？",
+      "options": [
+        {
+          "option": "机器人电池充电"
+        },
+        {
+          "option": "机器人给地板刷漆"
+        },
+        {
+          "option": "拾取和放置操作",
+          "is_answer": true
+        },
+        {
+          "option": "机器人冷却"
+        }
+      ]
+    },
+    {
+      "question": "What is the role of the 'configuration space' in kinematics?",
+      "options": [
+        {
+          "option": "代表机器人的速度"
+        },
+        {
+          "option": "代表机器人的重量"
+        },
+        {
+          "option": "代表机器人的颜色"
+        },
+        {
+          "option": "代表所有可能的关节角度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Which type of robot is most likely to have multiple Inverse Kinematics solutions?",
+      "options": [
+        {
+          "option": "具有多个关节的机器人（例如，七自由度手臂）",
+          "is_answer": true
+        },
+        {
+          "option": "一个简单的单关节机器人"
+        },
+        {
+          "option": "无关节固定底座机器人"
+        },
+        {
+          "option": "只有一个电机的机器人"
+        }
+      ]
+    },
+    {
+      "question": "Which component is responsible for the final interaction between a robot and its environment?",
+      "options": [
+        {
+          "option": "末端执行器",
+          "is_answer": true
+        },
+        {
+          "option": "底架"
+        },
+        {
+          "option": "电源"
+        },
+        {
+          "option": "控制器"
+        }
+      ]
+    },
+    {
+      "question": "机器人操纵器中谐波传动齿轮的主要功能是什么？",
+      "options": [
+        {
+          "option": "减速比高、精度高",
+          "is_answer": true
+        },
+        {
+          "option": "感应温度"
+        },
+        {
+          "option": "冷却电机"
+        },
+        {
+          "option": "速度显着提高"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的执行器通常用于高力、重型工业应用？",
+      "options": [
+        {
+          "option": "电动伺服电机"
+        },
+        {
+          "option": "压电促动器"
+        },
+        {
+          "option": "步进电机"
+        },
+        {
+          "option": "液压执行器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在机器人技术中使用气动执行器的主要优点是什么？",
+      "options": [
+        {
+          "option": "高扭矩输出"
+        },
+        {
+          "option": "维护成本低"
+        },
+        {
+          "option": "快速响应、简单设计",
+          "is_answer": true
+        },
+        {
+          "option": "高精度定位"
+        }
+      ]
+    },
+    {
+      "question": "哪种设备通常用作末端执行器，利用气压处理精致的物体？",
+      "options": [
+        {
+          "option": "机械夹爪"
+        },
+        {
+          "option": "吸盘",
+          "is_answer": true
+        },
+        {
+          "option": "焊枪"
+        },
+        {
+          "option": "钻头"
+        }
+      ]
+    },
+    {
+      "question": "机器人操纵器中的“自由度”(DOF) 代表什么？",
+      "options": [
+        {
+          "option": "机器人总重量"
+        },
+        {
+          "option": "Number of sensors"
+        },
+        {
+          "option": "独立关节数量",
+          "is_answer": true
+        },
+        {
+          "option": "Maximum speed of the arm"
+        }
+      ]
+    },
+    {
+      "question": "机器人中哪个组件将电信号转换为机械运动？",
+      "options": [
+        {
+          "option": "传感器"
+        },
+        {
+          "option": "末端执行器"
+        },
+        {
+          "option": "控制器"
+        },
+        {
+          "option": "执行器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "机器人手臂中机械连杆的主要用途是什么？",
+      "options": [
+        {
+          "option": "发电"
+        },
+        {
+          "option": "抓取物体"
+        },
+        {
+          "option": "连接接头以提供结构",
+          "is_answer": true
+        },
+        {
+          "option": "Processing data"
+        }
+      ]
+    },
+    {
+      "question": "高精度机械臂定位首选哪种电机？",
+      "options": [
+        {
+          "option": "通用电机"
+        },
+        {
+          "option": "交流感应电机"
+        },
+        {
+          "option": "伺服电机",
+          "is_answer": true
+        },
+        {
+          "option": "直流有刷电机"
+        }
+      ]
+    },
+    {
+      "question": "机器人腕关节的主要功能是什么？",
+      "options": [
+        {
+          "option": "定向末端执行器",
+          "is_answer": true
+        },
+        {
+          "option": "移动手臂底座"
+        },
+        {
+          "option": "为机器人供电"
+        },
+        {
+          "option": "感知环境"
+        }
+      ]
+    },
+    {
+      "question": "机器人连杆通常使用哪种材料来确保高强度重量比？",
+      "options": [
+        {
+          "option": "橡胶"
+        },
+        {
+          "option": "铝合金",
+          "is_answer": true
+        },
+        {
+          "option": "混凝土"
+        },
+        {
+          "option": "木头"
+        }
+      ]
+    },
+    {
+      "question": "反馈回路在机器人执行器系统中的作用是什么？",
+      "options": [
+        {
+          "option": "确保精确的位置控制",
+          "is_answer": true
+        },
+        {
+          "option": "改变机器人的颜色"
+        },
+        {
+          "option": "减少电池寿命"
+        },
+        {
+          "option": "增加机器人的重量"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一种是常见的机械夹具类型？",
+      "options": [
+        {
+          "option": "平行爪夹具",
+          "is_answer": true
+        },
+        {
+          "option": "液压泵"
+        },
+        {
+          "option": "谐波齿轮"
+        },
+        {
+          "option": "伺服控制器"
+        }
+      ]
+    },
+    {
+      "question": "与标准行星齿轮相比，使用谐波传动的主要好处是什么？",
+      "options": [
+        {
+          "option": "成本较高"
+        },
+        {
+          "option": "效率较低"
+        },
+        {
+          "option": "零间隙",
+          "is_answer": true
+        },
+        {
+          "option": "尺寸较大"
+        }
+      ]
+    },
+    {
+      "question": "哪个组件用于防止机器人手臂移动超出其预定范围？",
+      "options": [
+        {
+          "option": "电源按钮"
+        },
+        {
+          "option": "散热风扇"
+        },
+        {
+          "option": "限位开关",
+          "is_answer": true
+        },
+        {
+          "option": "润滑剂"
+        }
+      ]
+    },
+    {
+      "question": "液压执行器的主要缺点是什么？",
+      "options": [
+        {
+          "option": "低力输出"
+        },
+        {
+          "option": "响应时间慢"
+        },
+        {
+          "option": "耗电量高"
+        },
+        {
+          "option": "液体泄漏的风险",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了机器人到达空间中特定点的能力？",
+      "options": [
+        {
+          "option": "灵活性"
+        },
+        {
+          "option": "可达性",
+          "is_answer": true
+        },
+        {
+          "option": "耐用性"
+        },
+        {
+          "option": "便携性"
+        }
+      ]
+    },
+    {
+      "question": "机器人底座的作用是什么？",
+      "options": [
+        {
+          "option": "支撑整个结构",
+          "is_answer": true
+        },
+        {
+          "option": "抓取物体"
+        },
+        {
+          "option": "处理视觉数据"
+        },
+        {
+          "option": "产生热量"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的执行器最适合必须避免漏油的洁净室环境？",
+      "options": [
+        {
+          "option": "液压执行器"
+        },
+        {
+          "option": "电动执行器",
+          "is_answer": true
+        },
+        {
+          "option": "燃烧执行器"
+        },
+        {
+          "option": "气动执行器"
+        }
+      ]
+    },
+    {
+      "question": "机器人关节的主要用途是什么？",
+      "options": [
+        {
+          "option": "检测障碍物"
+        },
+        {
+          "option": "储存能量"
+        },
+        {
+          "option": "冷却系统"
+        },
+        {
+          "option": "允许链接之间的相对运动",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "机器人技术中的“自由度”(DoF) 代表什么？",
+      "options": [
+        {
+          "option": "机器人上安装的传感器数量"
+        },
+        {
+          "option": "机械臂最大速度"
+        },
+        {
+          "option": "定义机器人配置的独立参数的数量",
+          "is_answer": true
+        },
+        {
+          "option": "机器人可以举起的总重量"
+        }
+      ]
+    },
+    {
+      "question": "标准工业机器人手臂通常需要多少自由度才能以任何方向到达 3D 空间中的任何点？",
+      "options": [
+        {
+          "option": "4"
+        },
+        {
+          "option": "3"
+        },
+        {
+          "option": "6",
+          "is_answer": true
+        },
+        {
+          "option": "8"
+        }
+      ]
+    },
+    {
+      "question": "在 6 自由度机器人中，通常如何划分度数？",
+      "options": [
+        {
+          "option": "5 表示位置，1 表示方向"
+        },
+        {
+          "option": "4 表示位置，2 表示方向"
+        },
+        {
+          "option": "2 表示位置，4 表示方向"
+        },
+        {
+          "option": "3 表示位置，3 表示方向",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种接头类型提供旋转自由度？",
+      "options": [
+        {
+          "option": "固定关节"
+        },
+        {
+          "option": "旋转接头",
+          "is_answer": true
+        },
+        {
+          "option": "直线接头"
+        },
+        {
+          "option": "棱柱接头"
+        }
+      ]
+    },
+    {
+      "question": "棱柱接头有什么作用？",
+      "options": [
+        {
+          "option": "旋转运动"
+        },
+        {
+          "option": "直线运动",
+          "is_answer": true
+        },
+        {
+          "option": "无动作"
+        },
+        {
+          "option": "球面运动"
+        }
+      ]
+    },
+    {
+      "question": "什么是机器人技术中的“单一配置”？",
+      "options": [
+        {
+          "option": "机器人断电状态"
+        },
+        {
+          "option": "机器人失去一个或多个自由度的状态",
+          "is_answer": true
+        },
+        {
+          "option": "机器人完美校准的状态"
+        },
+        {
+          "option": "机器人以最大速度移动的状态"
+        }
+      ]
+    },
+    {
+      "question": "哪个因素最显着地限制了机器人的工作空间？",
+      "options": [
+        {
+          "option": "机器人底座重量"
+        },
+        {
+          "option": "机器人的颜色"
+        },
+        {
+          "option": "机器人的品牌"
+        },
+        {
+          "option": "机器人连杆的长度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是“灵巧工作空间”？",
+      "options": [
+        {
+          "option": "机器人只能直线移动的体积"
+        },
+        {
+          "option": "机器人存放区域"
+        },
+        {
+          "option": "机器人在任何方向都能到达的体积",
+          "is_answer": true
+        },
+        {
+          "option": "机器人最大可达范围"
+        }
+      ]
+    },
+    {
+      "question": "如果机器人有 7 个自由度，则通常将其称为：",
+      "options": [
+        {
+          "option": "固定"
+        },
+        {
+          "option": "冗余",
+          "is_answer": true
+        },
+        {
+          "option": "欠驱动"
+        },
+        {
+          "option": "简单"
+        }
+      ]
+    },
+    {
+      "question": "通常使用哪种坐标系来描述工作空间？",
+      "options": [
+        {
+          "option": "二元系统"
+        },
+        {
+          "option": "十进制"
+        },
+        {
+          "option": "十六进制"
+        },
+        {
+          "option": "笛卡尔坐标系",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "6 自由度机器人中腕关节的主要用途是什么？",
+      "options": [
+        {
+          "option": "为机器人提供动力"
+        },
+        {
+          "option": "将机器人移过地板"
+        },
+        {
+          "option": "增加机器人的重量"
+        },
+        {
+          "option": "控制末端执行器的方向",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "考虑自由度少于 6 个的机器人：",
+      "options": [
+        {
+          "option": "冗余"
+        },
+        {
+          "option": "通用"
+        },
+        {
+          "option": "超灵活"
+        },
+        {
+          "option": "受约束",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "机器人的“触及范围”指的是什么？",
+      "options": [
+        {
+          "option": "底座到末端执行器的最大距离",
+          "is_answer": true
+        },
+        {
+          "option": "机器人的软件版本"
+        },
+        {
+          "option": "机器人的关节数量"
+        },
+        {
+          "option": "机器人电机的速度"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一种是机器人工作空间类型？",
+      "options": [
+        {
+          "option": "可达工作空间",
+          "is_answer": true
+        },
+        {
+          "option": "数字化工作空间"
+        },
+        {
+          "option": "静态工作区"
+        },
+        {
+          "option": "隐形工作区"
+        }
+      ]
+    },
+    {
+      "question": "机器人的基本关节有什么作用？",
+      "options": [
+        {
+          "option": "计算机器人的路径"
+        },
+        {
+          "option": "将机器人手臂放置在工作空间中",
+          "is_answer": true
+        },
+        {
+          "option": "感知环境"
+        },
+        {
+          "option": "用于抓握物体"
+        }
+      ]
+    },
+    {
+      "question": "如果机器人尝试移出其工作空间会发生什么？",
+      "options": [
+        {
+          "option": "机器人将停止或触发错误",
+          "is_answer": true
+        },
+        {
+          "option": "机器人将变得更加精准"
+        },
+        {
+          "option": "机器人会移动得更快"
+        },
+        {
+          "option": "机器人将获得更多的自由度"
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了机器人通过多种配置到达某一点的能力？",
+      "options": [
+        {
+          "option": "冗余",
+          "is_answer": true
+        },
+        {
+          "option": "奇点"
+        },
+        {
+          "option": "线性度"
+        },
+        {
+          "option": "精度"
+        }
+      ]
+    },
+    {
+      "question": "在 6 自由度手臂中，前三个关节通常控制什么？",
+      "options": [
+        {
+          "option": "方向（滚动、俯仰、偏航）"
+        },
+        {
+          "option": "速度"
+        },
+        {
+          "option": "夹持力"
+        },
+        {
+          "option": "位置（X、Y、Z）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是“末端执行器”？",
+      "options": [
+        {
+          "option": "机器人的底座"
+        },
+        {
+          "option": "供电单元"
+        },
+        {
+          "option": "机器人的主计算机"
+        },
+        {
+          "option": "机器人手臂末端与环境交互的装置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SCARA 缩写代表什么？",
+      "options": [
+        {
+          "option": "顺序电路和机器人装置"
+        },
+        {
+          "option": "选择性顺应铰接式机械臂",
+          "is_answer": true
+        },
+        {
+          "option": "系统控制和机器人装配"
+        },
+        {
+          "option": "标准电脑自动化机械臂"
+        }
+      ]
+    },
+    {
+      "question": "标准多关节机器人通常有多少个自由度？",
+      "options": [
+        {
+          "option": "2"
+        },
+        {
+          "option": "10"
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "6",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种机器人类型最适合高速拾放操作？",
+      "options": [
+        {
+          "option": "达美"
+        },
+        {
+          "option": "龙门架"
+        },
+        {
+          "option": "斯卡拉",
+          "is_answer": true
+        },
+        {
+          "option": "6轴铰接式"
+        }
+      ]
+    },
+    {
+      "question": "SCARA 机器人在哪个平面上刚性最强？",
+      "options": [
+        {
+          "option": "水平的"
+        },
+        {
+          "option": "球形"
+        },
+        {
+          "option": "垂直",
+          "is_answer": true
+        },
+        {
+          "option": "对角线"
+        }
+      ]
+    },
+    {
+      "question": "6 轴关节型机器人的主要优点是什么？",
+      "options": [
+        {
+          "option": "高灵活性和覆盖范围",
+          "is_answer": true
+        },
+        {
+          "option": "高速"
+        },
+        {
+          "option": "简单的编程"
+        },
+        {
+          "option": "成本低"
+        }
+      ]
+    },
+    {
+      "question": "哪些行业常用六轴机器人进行焊接？",
+      "options": [
+        {
+          "option": "农业"
+        },
+        {
+          "option": "汽车",
+          "is_answer": true
+        },
+        {
+          "option": "纺织"
+        },
+        {
+          "option": "食品包装"
+        }
+      ]
+    },
+    {
+      "question": "SCARA 中的“选择性合规”指的是什么？",
+      "options": [
+        {
+          "option": "所有轴均兼容"
+        },
+        {
+          "option": "X-Y 平面刚性，Z 轴柔性"
+        },
+        {
+          "option": "Z 轴刚性，X-Y 平面柔性",
+          "is_answer": true
+        },
+        {
+          "option": "所有轴均为刚性"
+        }
+      ]
+    },
+    {
+      "question": "SCARA 机器人的典型关节配置是哪种？",
+      "options": [
+        {
+          "option": "三个球形接头"
+        },
+        {
+          "option": "六个旋转关节"
+        },
+        {
+          "option": "两个平行旋转接头",
+          "is_answer": true
+        },
+        {
+          "option": "仅线性轨道"
+        }
+      ]
+    },
+    {
+      "question": "6 轴关节型机器人的典型工作空间形状是什么？",
+      "options": [
+        {
+          "option": "线性"
+        },
+        {
+          "option": "长方形"
+        },
+        {
+          "option": "圆柱形"
+        },
+        {
+          "option": "球形",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种任务最适合 6 轴关节型机器人？",
+      "options": [
+        {
+          "option": "复杂喷漆",
+          "is_answer": true
+        },
+        {
+          "option": "基本码垛"
+        },
+        {
+          "option": "简单的高速装配"
+        },
+        {
+          "option": "直线输送机分拣"
+        }
+      ]
+    },
+    {
+      "question": "SCARA 机器人的主要限制是什么？",
+      "options": [
+        {
+          "option": "速度慢"
+        },
+        {
+          "option": "范围和方向有限",
+          "is_answer": true
+        },
+        {
+          "option": "高功耗"
+        },
+        {
+          "option": "复杂的编程"
+        }
+      ]
+    },
+    {
+      "question": "SCARA 机器人的哪个轴通常负责垂直运动？",
+      "options": [
+        {
+          "option": "第二轴"
+        },
+        {
+          "option": "第一轴"
+        },
+        {
+          "option": "基轴"
+        },
+        {
+          "option": "第三轴",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "关节式机器人经常被比作人体的哪个部位？",
+      "options": [
+        {
+          "option": "腿"
+        },
+        {
+          "option": "躯干"
+        },
+        {
+          "option": "手臂",
+          "is_answer": true
+        },
+        {
+          "option": "眼睛"
+        }
+      ]
+    },
+    {
+      "question": "SCARA 机器人在电子领域的常见应用是什么？",
+      "options": [
+        {
+          "option": "大零件喷漆"
+        },
+        {
+          "option": "铸造厂铸造"
+        },
+        {
+          "option": "PCB组装",
+          "is_answer": true
+        },
+        {
+          "option": "重型焊接"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的机器人对于绘制复杂曲面最有效？",
+      "options": [
+        {
+          "option": "笛卡尔"
+        },
+        {
+          "option": "6轴铰接式",
+          "is_answer": true
+        },
+        {
+          "option": "达美"
+        },
+        {
+          "option": "斯卡拉"
+        }
+      ]
+    },
+    {
+      "question": "SCARA 机器人前两个关节的主要运动类型是什么？",
+      "options": [
+        {
+          "option": "棱柱形"
+        },
+        {
+          "option": "旋转式",
+          "is_answer": true
+        },
+        {
+          "option": "线性"
+        },
+        {
+          "option": "球形"
+        }
+      ]
+    },
+    {
+      "question": "哪种机器人更擅长绕过障碍物？",
+      "options": [
+        {
+          "option": "龙门架"
+        },
+        {
+          "option": "线性"
+        },
+        {
+          "option": "斯卡拉"
+        },
+        {
+          "option": "6轴铰接式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "标准 SCARA 机器人的典型有效负载能力是多少？",
+      "options": [
+        {
+          "option": "极高"
+        },
+        {
+          "option": "无限"
+        },
+        {
+          "option": "仅微观尺度"
+        },
+        {
+          "option": "低到中",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个部件对于关节型机器人的精度至关重要？",
+      "options": [
+        {
+          "option": "简单电机"
+        },
+        {
+          "option": "手动杆"
+        },
+        {
+          "option": "基本滑轮"
+        },
+        {
+          "option": "高分辨率编码器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么装配线首选SCARA机器人？",
+      "options": [
+        {
+          "option": "高速度和重复性",
+          "is_answer": true
+        },
+        {
+          "option": "能够在深水中工作"
+        },
+        {
+          "option": "能够举起重物"
+        },
+        {
+          "option": "能耗低"
+        }
+      ]
+    },
+    {
+      "question": "Delta机器人并联运动结构的主要优点是什么？",
+      "options": [
+        {
+          "option": "工作空间大"
+        },
+        {
+          "option": "高速度和加速度",
+          "is_answer": true
+        },
+        {
+          "option": "简单的控制算法"
+        },
+        {
+          "option": "高负载能力"
+        }
+      ]
+    },
+    {
+      "question": "哪个行业最常使用 Delta 机器人来执行高速拾放任务？",
+      "options": [
+        {
+          "option": "深海采矿"
+        },
+        {
+          "option": "食品包装",
+          "is_answer": true
+        },
+        {
+          "option": "纺织织造"
+        },
+        {
+          "option": "重型建筑"
+        }
+      ]
+    },
+    {
+      "question": "Delta 机器人通常使用什么类型的连杆来保持末端执行器的方向？",
+      "options": [
+        {
+          "option": "平行四边形连杆",
+          "is_answer": true
+        },
+        {
+          "option": "液压活塞"
+        },
+        {
+          "option": "伸缩臂"
+        },
+        {
+          "option": "齿条和小齿轮"
+        }
+      ]
+    },
+    {
+      "question": "Delta 机器人设计中的电机通常位于哪里？",
+      "options": [
+        {
+          "option": "在固定底座上",
+          "is_answer": true
+        },
+        {
+          "option": "夹爪内部"
+        },
+        {
+          "option": "在末端执行器处"
+        },
+        {
+          "option": "关于活动关节"
+        }
+      ]
+    },
+    {
+      "question": "与系列机器人相比，为什么 Delta 机器人被认为是“轻量级”？",
+      "options": [
+        {
+          "option": "他们有更多的关节"
+        },
+        {
+          "option": "他们需要高功率"
+        },
+        {
+          "option": "电机安装在底座上",
+          "is_answer": true
+        },
+        {
+          "option": "他们使用重型钢框架"
+        }
+      ]
+    },
+    {
+      "question": "Delta 机器人的主要运动学约束是什么？",
+      "options": [
+        {
+          "option": "仅直线运动"
+        },
+        {
+          "option": "仅旋转运动"
+        },
+        {
+          "option": "平行运动",
+          "is_answer": true
+        },
+        {
+          "option": "串行运动"
+        }
+      ]
+    },
+    {
+      "question": "Delta 机器人的哪个组件负责“拾取”动作？",
+      "options": [
+        {
+          "option": "底板"
+        },
+        {
+          "option": "控制柜"
+        },
+        {
+          "option": "末端执行器/夹具",
+          "is_answer": true
+        },
+        {
+          "option": "上臂"
+        }
+      ]
+    },
+    {
+      "question": "Delta 机器人的典型工作空间形状是什么？",
+      "options": [
+        {
+          "option": "立方体"
+        },
+        {
+          "option": "圆顶或圆柱体",
+          "is_answer": true
+        },
+        {
+          "option": "球体"
+        },
+        {
+          "option": "平面"
+        }
+      ]
+    },
+    {
+      "question": "是什么让台达机器人能够实现极致加速？",
+      "options": [
+        {
+          "option": "高摩擦力"
+        },
+        {
+          "option": "复杂的软件"
+        },
+        {
+          "option": "重型电机"
+        },
+        {
+          "option": "低移动质量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "除了食品包装之外，台达机器人还经常应用在哪些领域？",
+      "options": [
+        {
+          "option": "采矿业"
+        },
+        {
+          "option": "船舶焊接"
+        },
+        {
+          "option": "电子组装",
+          "is_answer": true
+        },
+        {
+          "option": "桥梁建设"
+        }
+      ]
+    },
+    {
+      "question": "将电机安装在底座而不是关节上的主要好处是什么？",
+      "options": [
+        {
+          "option": "功耗较高"
+        },
+        {
+          "option": "减少惯性",
+          "is_answer": true
+        },
+        {
+          "option": "降低速度"
+        },
+        {
+          "option": "体重增加"
+        }
+      ]
+    },
+    {
+      "question": "台达机器人高速运动的常用术语是什么？",
+      "options": [
+        {
+          "option": "人工分拣"
+        },
+        {
+          "option": "拾取和放置",
+          "is_answer": true
+        },
+        {
+          "option": "重物搬运"
+        },
+        {
+          "option": "缓慢爬行"
+        }
+      ]
+    },
+    {
+      "question": "标准 Delta 机器人通常有多少只手臂？",
+      "options": [
+        {
+          "option": "零"
+        },
+        {
+          "option": "十"
+        },
+        {
+          "option": "一"
+        },
+        {
+          "option": "三",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Delta 机器人采用什么类型的运动链？",
+      "options": [
+        {
+          "option": "开环"
+        },
+        {
+          "option": "串行"
+        },
+        {
+          "option": "并行",
+          "is_answer": true
+        },
+        {
+          "option": "混合动力"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 Delta 机器人的关键性能指标？",
+      "options": [
+        {
+          "option": "每分钟挑选次数",
+          "is_answer": true
+        },
+        {
+          "option": "镜框颜色"
+        },
+        {
+          "option": "操作人员数量"
+        },
+        {
+          "option": "底座重量"
+        }
+      ]
+    },
+    {
+      "question": "Delta 机器人中平行四边形连杆机构的用途是什么？",
+      "options": [
+        {
+          "option": "保持末端执行器与底座平行",
+          "is_answer": true
+        },
+        {
+          "option": "减少触及范围"
+        },
+        {
+          "option": "让机器人移动得更慢"
+        },
+        {
+          "option": "增加机器人的重量"
+        }
+      ]
+    },
+    {
+      "question": "Delta 机器人通常安装在哪个方向？",
+      "options": [
+        {
+          "option": "壁挂式"
+        },
+        {
+          "option": "吸顶式",
+          "is_answer": true
+        },
+        {
+          "option": "落地式"
+        },
+        {
+          "option": "地下"
+        }
+      ]
+    },
+    {
+      "question": "台达机器人的设计对于食品安全的一大优势是什么？",
+      "options": [
+        {
+          "option": "有很多隐藏的缝隙"
+        },
+        {
+          "option": "需要持续上油"
+        },
+        {
+          "option": "使用有毒润滑剂"
+        },
+        {
+          "option": "易于清洁和消毒",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果有效负载显着增加，机器人的速度会发生什么变化？",
+      "options": [
+        {
+          "option": "速度增加"
+        },
+        {
+          "option": "机器人停止工作"
+        },
+        {
+          "option": "速度保持恒定"
+        },
+        {
+          "option": "速度降低",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种控制系统通常用于管理 Delta 机器人？",
+      "options": [
+        {
+          "option": "仅气动阀"
+        },
+        {
+          "option": "机械发条"
+        },
+        {
+          "option": "PLC或专用运动控制器",
+          "is_answer": true
+        },
+        {
+          "option": "手动杆"
+        }
+      ]
+    },
+    {
+      "question": "协作机器人（cobot）的主要用途是什么？",
+      "options": [
+        {
+          "option": "专门用于高速焊接"
+        },
+        {
+          "option": "取代工厂中的所有人力"
+        },
+        {
+          "option": "仅在水下环境中运行"
+        },
+        {
+          "option": "与人类工人一起安全工作",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种技术允许协作机器人检测与人类的碰撞？",
+      "options": [
+        {
+          "option": "高压电动机"
+        },
+        {
+          "option": "红外摄像机"
+        },
+        {
+          "option": "力-扭矩传感器",
+          "is_answer": true
+        },
+        {
+          "option": "液压阀"
+        }
+      ]
+    },
+    {
+      "question": "“功率和力限制”(PFL) 在协作机器人安全中意味着什么？",
+      "options": [
+        {
+          "option": "机器人使用高功率激光切割材料"
+        },
+        {
+          "option": "机器人限制其速度和力量以防止受伤",
+          "is_answer": true
+        },
+        {
+          "option": "机器人迫使人类移动得更快"
+        },
+        {
+          "option": "机器人需要大量电源才能运行"
+        }
+      ]
+    },
+    {
+      "question": "为什么协作机器人通常不需要安全笼？",
+      "options": [
+        {
+          "option": "他们太弱了，无法造成任何伤害"
+        },
+        {
+          "option": "它们具有内置安全功能，可在接触时停止",
+          "is_answer": true
+        },
+        {
+          "option": "它们在极低的温度下运行"
+        },
+        {
+          "option": "它们被编程为避开工厂车间"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司是知名的协作机器人制造商？",
+      "options": [
+        {
+          "option": "特斯拉汽车公司"
+        },
+        {
+          "option": "优傲机器人",
+          "is_answer": true
+        },
+        {
+          "option": "微软"
+        },
+        {
+          "option": "苹果"
+        }
+      ]
+    },
+    {
+      "question": "协作机器人在制造业中的常见应用是什么？",
+      "options": [
+        {
+          "option": "重型桥梁施工"
+        },
+        {
+          "option": "商用飞机驾驶"
+        },
+        {
+          "option": "深海探索"
+        },
+        {
+          "option": "挑选并放置任务",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "协作机器人与传统工业机器人有何不同？",
+      "options": [
+        {
+          "option": "传统机器人不使用电力"
+        },
+        {
+          "option": "协作机器人专为人类互动而设计",
+          "is_answer": true
+        },
+        {
+          "option": "传统机器人体积较小"
+        },
+        {
+          "option": "协作机器人总是比传统机器人更快"
+        }
+      ]
+    },
+    {
+      "question": "什么是“协作工作空间”？",
+      "options": [
+        {
+          "option": "仅限机器人进入的高度安全区域"
+        },
+        {
+          "option": "用于存放机器人的房间"
+        },
+        {
+          "option": "人类和机器人一起工作的区域",
+          "is_answer": true
+        },
+        {
+          "option": "软件开发人员的虚拟办公室"
+        }
+      ]
+    },
+    {
+      "question": "如果协作机器人检测到意外障碍物会发生什么？",
+      "options": [
+        {
+          "option": "它无视障碍并继续"
+        },
+        {
+          "option": "它立即停止移动",
+          "is_answer": true
+        },
+        {
+          "option": "它会增加速度来推动障碍物"
+        },
+        {
+          "option": "发出警报并关闭工厂"
+        }
+      ]
+    },
+    {
+      "question": "使用协作机器人的主要好处是什么？",
+      "options": [
+        {
+          "option": "它们消除了对电力的需求"
+        },
+        {
+          "option": "他们不需要编程"
+        },
+        {
+          "option": "他们可以举起无限的重量"
+        },
+        {
+          "option": "提高生产线的灵活性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“教学模式”允许用户使用协作机器人做什么？",
+      "options": [
+        {
+          "option": "使用复杂的编码语言对机器人进行编程"
+        },
+        {
+          "option": "远程控制异国机器人"
+        },
+        {
+          "option": "手动引导机械臂记录位置",
+          "is_answer": true
+        },
+        {
+          "option": "迫使机器人执行危险任务"
+        }
+      ]
+    },
+    {
+      "question": "协作机器人通常用于哪种类型的重复性任务？",
+      "options": [
+        {
+          "option": "管理人力资源"
+        },
+        {
+          "option": "写复杂的小说"
+        },
+        {
+          "option": "组装和包装",
+          "is_answer": true
+        },
+        {
+          "option": "设计新软件"
+        }
+      ]
+    },
+    {
+      "question": "协作机器人的主要安全标准是什么？",
+      "options": [
+        {
+          "option": "ISO 10218 和 ISO/TS 15066",
+          "is_answer": true
+        },
+        {
+          "option": "全球机器安全规范"
+        },
+        {
+          "option": "人机交互定律"
+        },
+        {
+          "option": "机器人速度法案"
+        }
+      ]
+    },
+    {
+      "question": "协作机器人通常如何供电？",
+      "options": [
+        {
+          "option": "核能"
+        },
+        {
+          "option": "标准电源插座",
+          "is_answer": true
+        },
+        {
+          "option": "手动手摇"
+        },
+        {
+          "option": "仅太阳能电池板"
+        }
+      ]
+    },
+    {
+      "question": "协作机器人对小型企业的主要好处是什么？",
+      "options": [
+        {
+          "option": "他们需要一个巨大的工厂车间"
+        },
+        {
+          "option": "它们取代了人力管理的需要"
+        },
+        {
+          "option": "它们仅适用于大公司"
+        },
+        {
+          "option": "经济实惠且易于集成",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种传感器类型对于协作机器人的安全至关重要？",
+      "options": [
+        {
+          "option": "湿度传感器"
+        },
+        {
+          "option": "气压传感器"
+        },
+        {
+          "option": "温度传感器"
+        },
+        {
+          "option": "力-扭矩传感器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "协作机器人可以轻松移动到不同的工作站吗？",
+      "options": [
+        {
+          "option": "不，它们被永久地固定在地板上"
+        },
+        {
+          "option": "不，他们需要起重机来移动"
+        },
+        {
+          "option": "是的，它们重量轻且灵活",
+          "is_answer": true
+        },
+        {
+          "option": "是的，但前提是它们被拆卸"
+        }
+      ]
+    },
+    {
+      "question": "“功率和力量限制”的主要目标是什么？",
+      "options": [
+        {
+          "option": "让机器人看起来更有吸引力"
+        },
+        {
+          "option": "确保与人类的安全身体接触",
+          "is_answer": true
+        },
+        {
+          "option": "提高机器人的最大速度"
+        },
+        {
+          "option": "让机器人在没有电的情况下工作"
+        }
+      ]
+    },
+    {
+      "question": "在协作机器人的背景下，“协作”意味着什么？",
+      "options": [
+        {
+          "option": "与人类隔离工作"
+        },
+        {
+          "option": "在竞争激烈的环境中工作"
+        },
+        {
+          "option": "与人类合作工作",
+          "is_answer": true
+        },
+        {
+          "option": "只与其他机器人一起工作"
+        }
+      ]
+    },
+    {
+      "question": "如果协作机器人撞到人，哪个功能可以帮助其停止？",
+      "options": [
+        {
+          "option": "内部 GPS 追踪器"
+        },
+        {
+          "option": "自动喷漆机"
+        },
+        {
+          "option": "高速冷却风扇"
+        },
+        {
+          "option": "碰撞检测系统",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "双足机器人中零力矩点 (ZMP) 的主要用途是什么？",
+      "options": [
+        {
+          "option": "减少关节摩擦"
+        },
+        {
+          "option": "提高面部识别能力"
+        },
+        {
+          "option": "行走时保持动态平衡",
+          "is_answer": true
+        },
+        {
+          "option": "延长电池寿命"
+        }
+      ]
+    },
+    {
+      "question": "著名的仿人机器人“ASIMO”是哪家公司开发的？",
+      "options": [
+        {
+          "option": "波士顿动力公司"
+        },
+        {
+          "option": "本田",
+          "is_answer": true
+        },
+        {
+          "option": "特斯拉"
+        },
+        {
+          "option": "丰田"
+        }
+      ]
+    },
+    {
+      "question": "波士顿动力公司“Atlas”机器人的最新版本经历了哪些重大转变？",
+      "options": [
+        {
+          "option": "从液压执行器到电动执行器",
+          "is_answer": true
+        },
+        {
+          "option": "从金属到碳纤维蒙皮"
+        },
+        {
+          "option": "从自主到远程控制"
+        },
+        {
+          "option": "从双足到四足"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司正在开发“擎天柱”人形机器人？",
+      "options": [
+        {
+          "option": "谷歌"
+        },
+        {
+          "option": "特斯拉",
+          "is_answer": true
+        },
+        {
+          "option": "亚马逊"
+        },
+        {
+          "option": "三星"
+        }
+      ]
+    },
+    {
+      "question": "机器人双足运动的主要挑战是什么？",
+      "options": [
+        {
+          "option": "处理高速互联网"
+        },
+        {
+          "option": "改善美学设计"
+        },
+        {
+          "option": "在不平坦的地形上保持稳定性",
+          "is_answer": true
+        },
+        {
+          "option": "减轻电池重量"
+        }
+      ]
+    },
+    {
+      "question": "哪款波士顿动力机器人以跑酷和后空翻而闻名？",
+      "options": [
+        {
+          "option": "手柄"
+        },
+        {
+          "option": "现货"
+        },
+        {
+          "option": "阿特拉斯",
+          "is_answer": true
+        },
+        {
+          "option": "拉伸"
+        }
+      ]
+    },
+    {
+      "question": "最初的 Atlas 机器人主要使用什么类型的动力系统？",
+      "options": [
+        {
+          "option": "太阳能"
+        },
+        {
+          "option": "气动"
+        },
+        {
+          "option": "液压",
+          "is_answer": true
+        },
+        {
+          "option": "核能"
+        }
+      ]
+    },
+    {
+      "question": "特斯拉擎天柱机器人的主要目标是什么？",
+      "options": [
+        {
+          "option": "充当私人厨师"
+        },
+        {
+          "option": "执行重复且危险的任务",
+          "is_answer": true
+        },
+        {
+          "option": "取代人类医生"
+        },
+        {
+          "option": "参加奥林匹克运动会"
+        }
+      ]
+    },
+    {
+      "question": "哪种传感器技术对于人形机器人在其环境中导航至关重要？",
+      "options": [
+        {
+          "option": "调幅/调频收音机"
+        },
+        {
+          "option": "蓝牙"
+        },
+        {
+          "option": "激光雷达",
+          "is_answer": true
+        },
+        {
+          "option": "红外遥控"
+        }
+      ]
+    },
+    {
+      "question": "机器人技术中的“自由度”(DoF) 指的是什么？",
+      "options": [
+        {
+          "option": "独立关节或运动轴的数量",
+          "is_answer": true
+        },
+        {
+          "option": "处理器的速度"
+        },
+        {
+          "option": "电池容量"
+        },
+        {
+          "option": "无线连接范围"
+        }
+      ]
+    },
+    {
+      "question": "为什么人形机器人采用双足外形设计？",
+      "options": [
+        {
+          "option": "尽量减少用电"
+        },
+        {
+          "option": "节省工厂空间"
+        },
+        {
+          "option": "看起来像科幻小说人物"
+        },
+        {
+          "option": "在为人类构建的环境中运行",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "仿人机器人中执行器的作用是什么？",
+      "options": [
+        {
+          "option": "将能量转化为物理运动",
+          "is_answer": true
+        },
+        {
+          "option": "存储数据"
+        },
+        {
+          "option": "冷却处理器"
+        },
+        {
+          "option": "提供无线网络"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一项是人形机器人电池寿命的主要挑战？",
+      "options": [
+        {
+          "option": "软件重量"
+        },
+        {
+          "option": "缺乏充电站"
+        },
+        {
+          "option": "网速慢"
+        },
+        {
+          "option": "执行器功耗高",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "现代人形机器人的结构主要使用什么材料？",
+      "options": [
+        {
+          "option": "铝、钢或碳纤维",
+          "is_answer": true
+        },
+        {
+          "option": "混凝土和粘土"
+        },
+        {
+          "option": "玻璃和橡胶"
+        },
+        {
+          "option": "木材和塑料"
+        }
+      ]
+    },
+    {
+      "question": "在机器人技术的背景下，“运动学”研究什么？",
+      "options": [
+        {
+          "option": "制造成本"
+        },
+        {
+          "option": "金属的化学成分"
+        },
+        {
+          "option": "计算机的历史"
+        },
+        {
+          "option": "不考虑力的机器人运动",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种控制系统通常用于保持机器人直立？",
+      "options": [
+        {
+          "option": "PID控制器",
+          "is_answer": true
+        },
+        {
+          "option": "超文本标记语言"
+        },
+        {
+          "option": "CSS"
+        },
+        {
+          "option": "SQL"
+        }
+      ]
+    },
+    {
+      "question": "在机器人中电动执行器相对于液压执行器的主要优点是什么？",
+      "options": [
+        {
+          "option": "更多原始动力"
+        },
+        {
+          "option": "更高的效率和更少的维护",
+          "is_answer": true
+        },
+        {
+          "option": "降低生产成本"
+        },
+        {
+          "option": "更好的美学外观"
+        }
+      ]
+    },
+    {
+      "question": "人形机器人中陀螺仪的用途是什么？",
+      "options": [
+        {
+          "option": "储存记忆"
+        },
+        {
+          "option": "测量方向和角速度",
+          "is_answer": true
+        },
+        {
+          "option": "连接到 Wi-Fi"
+        },
+        {
+          "option": "录制音频"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是人形机器人的常见应用？",
+      "options": [
+        {
+          "option": "烹饪复杂的饭菜"
+        },
+        {
+          "option": "深海探索"
+        },
+        {
+          "option": "协助制造和物流",
+          "is_answer": true
+        },
+        {
+          "option": "没有人类的太空旅行"
+        }
+      ]
+    },
+    {
+      "question": "“质心”对于双足机器人至关重要吗？",
+      "options": [
+        {
+          "option": "计算电池寿命"
+        },
+        {
+          "option": "提高处理速度"
+        },
+        {
+          "option": "提高相机分辨率"
+        },
+        {
+          "option": "运动时保持平衡",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "传统AGV主要采用什么导航方式？",
+      "options": [
+        {
+          "option": "GPS卫星追踪"
+        },
+        {
+          "option": "磁带或导线引导",
+          "is_answer": true
+        },
+        {
+          "option": "激光雷达SLAM"
+        },
+        {
+          "option": "计算机视觉"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术允许 AMR 在没有固定基础设施的情况下动态导航？",
+      "options": [
+        {
+          "option": "激光雷达SLAM",
+          "is_answer": true
+        },
+        {
+          "option": "磁性地板条"
+        },
+        {
+          "option": "物理导丝"
+        },
+        {
+          "option": "固定铁轨"
+        }
+      ]
+    },
+    {
+      "question": "SLAM 在机器人技术中代表什么？",
+      "options": [
+        {
+          "option": "标准化布局和绘图"
+        },
+        {
+          "option": "系统化的定位和移动"
+        },
+        {
+          "option": "基于传感器的物流和管理"
+        },
+        {
+          "option": "同步定位和测绘",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AMR 通常如何处理其路径中的意外障碍？",
+      "options": [
+        {
+          "option": "他们实时计算新路径",
+          "is_answer": true
+        },
+        {
+          "option": "他们停下来等待手动重置"
+        },
+        {
+          "option": "他们反转直到撞到墙上"
+        },
+        {
+          "option": "他们跟随障碍物直到它移动"
+        }
+      ]
+    },
+    {
+      "question": "在仓库中，AMR 相对于 AGV 的主要优势是什么？",
+      "options": [
+        {
+          "option": "灵活性和对不断变化的环境的适应性",
+          "is_answer": true
+        },
+        {
+          "option": "需要人工操作员"
+        },
+        {
+          "option": "较低的承重能力"
+        },
+        {
+          "option": "对磁带的要求"
+        }
+      ]
+    },
+    {
+      "question": "AMR 最常使用什么传感器来创建周围环境的地图？",
+      "options": [
+        {
+          "option": "气压传感器"
+        },
+        {
+          "option": "湿度传感器"
+        },
+        {
+          "option": "激光雷达",
+          "is_answer": true
+        },
+        {
+          "option": "红外测温仪"
+        }
+      ]
+    },
+    {
+      "question": "在 Kiva 式仓库系统中，机器人主要移动什么？",
+      "options": [
+        {
+          "option": "个别小包裹"
+        },
+        {
+          "option": "搁架单元（吊舱）",
+          "is_answer": true
+        },
+        {
+          "option": "重型集装箱"
+        },
+        {
+          "option": "仅托盘"
+        }
+      ]
+    },
+    {
+      "question": "如果 AGV 的磁带损坏会怎样？",
+      "options": [
+        {
+          "option": "AGV 继续沿虚拟路径行驶"
+        },
+        {
+          "option": "AGV停止移动",
+          "is_answer": true
+        },
+        {
+          "option": "AGV切换至GPS"
+        },
+        {
+          "option": "AGV利用激光雷达绕行"
+        }
+      ]
+    },
+    {
+      "question": "哪种环境最适合传统AGV？",
+      "options": [
+        {
+          "option": "不可预测的公共空间"
+        },
+        {
+          "option": "高度结构化的静态环境",
+          "is_answer": true
+        },
+        {
+          "option": "充满活力、拥挤的零售楼层"
+        },
+        {
+          "option": "户外建筑工地"
+        }
+      ]
+    },
+    {
+      "question": "AMR 车队管理系统的主要作用是什么？",
+      "options": [
+        {
+          "option": "协调多个机器人以优化交通",
+          "is_answer": true
+        },
+        {
+          "option": "给机器人的电池充电"
+        },
+        {
+          "option": "清洁仓库地面"
+        },
+        {
+          "option": "扫描产品上的条形码"
+        }
+      ]
+    },
+    {
+      "question": "AMR 是否需要物理磁道或磁带来导航？",
+      "options": [
+        {
+          "option": "不，他们使用基于软件的地图",
+          "is_answer": true
+        },
+        {
+          "option": "是的，他们需要物理导轨"
+        },
+        {
+          "option": "是的，他们总是需要磁带"
+        },
+        {
+          "option": "仅在室外环境中"
+        }
+      ]
+    },
+    {
+      "question": "AMR 路径规划中的“节点”是什么？",
+      "options": [
+        {
+          "option": "机器人导航到的地图上的一个点",
+          "is_answer": true
+        },
+        {
+          "option": "机器人的轮式电机"
+        },
+        {
+          "option": "传感器的一种"
+        },
+        {
+          "option": "物理充电站"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是现代 AMR 中常见的安全功能？",
+      "options": [
+        {
+          "option": "人工遥控"
+        },
+        {
+          "option": "紧急停止保险杠和激光雷达检测",
+          "is_answer": true
+        },
+        {
+          "option": "物理安全链"
+        },
+        {
+          "option": "手动方向盘"
+        }
+      ]
+    },
+    {
+      "question": "AMR 通常如何给电池充电？",
+      "options": [
+        {
+          "option": "他们自动返回充电座",
+          "is_answer": true
+        },
+        {
+          "option": "人类手动将它们插入"
+        },
+        {
+          "option": "他们在屋顶上使用太阳能电池板"
+        },
+        {
+          "option": "他们每小时更换一次电池"
+        }
+      ]
+    },
+    {
+      "question": "AGV 和 AMR 的主要区别是什么？",
+      "options": [
+        {
+          "option": "AMR 仅用于重物搬运"
+        },
+        {
+          "option": "AGV 比 AMR 更快"
+        },
+        {
+          "option": "AGV 使用摄像头，而 AMR 使用磁铁"
+        },
+        {
+          "option": "AGV 遵循固定路径； AMR 动态导航",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM 中“定位”的目的是什么？",
+      "options": [
+        {
+          "option": "与其他机器人通信"
+        },
+        {
+          "option": "识别货物类型"
+        },
+        {
+          "option": "确定机器人在地图内的位置",
+          "is_answer": true
+        },
+        {
+          "option": "创建房间的 3D 模型"
+        }
+      ]
+    },
+    {
+      "question": "AMR 在仓库中的常见应用是什么？",
+      "options": [
+        {
+          "option": "粉刷仓库墙壁"
+        },
+        {
+          "option": "管理员工工资单"
+        },
+        {
+          "option": "设计仓库布局"
+        },
+        {
+          "option": "拣选和运输货物",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个因素对实施 AGV 系统的成本影响最大？",
+      "options": [
+        {
+          "option": "机器人的颜色"
+        },
+        {
+          "option": "基础设施安装（胶带/电线）",
+          "is_answer": true
+        },
+        {
+          "option": "仓库窗户数量"
+        },
+        {
+          "option": "天花板高度"
+        }
+      ]
+    },
+    {
+      "question": "在弱光条件下使用激光雷达相对于摄像头进行导航的主要好处是什么？",
+      "options": [
+        {
+          "option": "激光雷达可以穿透坚固的墙壁"
+        },
+        {
+          "option": "LiDAR 使用激光脉冲，不依赖环境光",
+          "is_answer": true
+        },
+        {
+          "option": "激光雷达的制造成本更低"
+        },
+        {
+          "option": "激光雷达尺寸更小"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司开发了名为 Spot 的四足机器人？",
+      "options": [
+        {
+          "option": "波士顿动力公司",
+          "is_answer": true
+        },
+        {
+          "option": "美国宇航局"
+        },
+        {
+          "option": "特斯拉"
+        },
+        {
+          "option": "谷歌X"
+        }
+      ]
+    },
+    {
+      "question": "Spot 机器人的主要运动方式是什么？",
+      "options": [
+        {
+          "option": "航拍"
+        },
+        {
+          "option": "轮式"
+        },
+        {
+          "option": "四足动物",
+          "is_answer": true
+        },
+        {
+          "option": "双足"
+        }
+      ]
+    },
+    {
+      "question": "Spot 使用哪种步态在不平坦的地形上实现稳定移动？",
+      "options": [
+        {
+          "option": "滑行者"
+        },
+        {
+          "option": "跳跃"
+        },
+        {
+          "option": "驰骋"
+        },
+        {
+          "option": "小跑",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Spot 在建筑工地的常见应用是什么？",
+      "options": [
+        {
+          "option": "现场检查和数据收集",
+          "is_answer": true
+        },
+        {
+          "option": "粉刷墙壁"
+        },
+        {
+          "option": "搅拌混凝土"
+        },
+        {
+          "option": "钢梁的重型吊装"
+        }
+      ]
+    },
+    {
+      "question": "Spot 在被推或绊倒时如何保持平衡？",
+      "options": [
+        {
+          "option": "内部陀螺配重"
+        },
+        {
+          "option": "固定三脚架姿势"
+        },
+        {
+          "option": "磁力地板锁"
+        },
+        {
+          "option": "动态步态稳定",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Spot 可以爬楼梯吗？",
+      "options": [
+        {
+          "option": "仅当提供坡道时"
+        },
+        {
+          "option": "仅当它被拴住时"
+        },
+        {
+          "option": "不，它只能在平面上移动"
+        },
+        {
+          "option": "是的，它是为了爬楼梯而设计的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Spot 使用什么类型的传感器来绘制其环境地图？",
+      "options": [
+        {
+          "option": "激光雷达和深度相机",
+          "is_answer": true
+        },
+        {
+          "option": "仅声纳"
+        },
+        {
+          "option": "仅红外热传感器"
+        },
+        {
+          "option": "射频信标"
+        }
+      ]
+    },
+    {
+      "question": "Spot 的主要电源是什么？",
+      "options": [
+        {
+          "option": "充电电池",
+          "is_answer": true
+        },
+        {
+          "option": "太阳能电池板"
+        },
+        {
+          "option": "内燃机"
+        },
+        {
+          "option": "无线感应电源"
+        }
+      ]
+    },
+    {
+      "question": "为了安全起见，Spot 通常部署在哪些环境下？",
+      "options": [
+        {
+          "option": "商业办公隔间"
+        },
+        {
+          "option": "水下深海"
+        },
+        {
+          "option": "危险重灾区",
+          "is_answer": true
+        },
+        {
+          "option": "高空空间站"
+        }
+      ]
+    },
+    {
+      "question": "Spot 中的“爬行”步态有何用途？",
+      "options": [
+        {
+          "option": "跳过障碍"
+        },
+        {
+          "option": "在困难地形上缓慢、稳定地移动",
+          "is_answer": true
+        },
+        {
+          "option": "高速运行"
+        },
+        {
+          "option": "游泳"
+        }
+      ]
+    },
+    {
+      "question": "Spot 通常是如何控制的？",
+      "options": [
+        {
+          "option": "远程控制器或自主任务软件",
+          "is_answer": true
+        },
+        {
+          "option": "仅语音命令"
+        },
+        {
+          "option": "手动推"
+        },
+        {
+          "option": "连接到机器人的物理操纵杆"
+        }
+      ]
+    },
+    {
+      "question": "与轮式机器人相比，四足设计的主要优点是什么？",
+      "options": [
+        {
+          "option": "在不平坦的地形上具有更好的机动性",
+          "is_answer": true
+        },
+        {
+          "option": "降低制造成本"
+        },
+        {
+          "option": "减少电池消耗"
+        },
+        {
+          "option": "更高的最高速度"
+        }
+      ]
+    },
+    {
+      "question": "Spot可以携带有效载荷吗？",
+      "options": [
+        {
+          "option": "只要被拖到后面"
+        },
+        {
+          "option": "不，它不能携带任何东西"
+        },
+        {
+          "option": "仅当有效负载小于 100 公斤时"
+        },
+        {
+          "option": "是的，它有一个设备安装导轨",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果 Spot 与操作员失去联系会发生什么？",
+      "options": [
+        {
+          "option": "它可以自主地继续执行任务",
+          "is_answer": true
+        },
+        {
+          "option": "它开始绕圈旋转"
+        },
+        {
+          "option": "它返回工厂"
+        },
+        {
+          "option": "它立即关闭"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 Spot 腿的共同特征？",
+      "options": [
+        {
+          "option": "固定刚性腿"
+        },
+        {
+          "option": "配备高扭矩电机的主动关节",
+          "is_answer": true
+        },
+        {
+          "option": "末端有橡胶轮"
+        },
+        {
+          "option": "仅液压活塞"
+        }
+      ]
+    },
+    {
+      "question": "Spot 的“自我扶正”功能的目的是什么？",
+      "options": [
+        {
+          "option": "与其他机器人进行交流"
+        },
+        {
+          "option": "给自己充电"
+        },
+        {
+          "option": "跌倒后要站起来",
+          "is_answer": true
+        },
+        {
+          "option": "清洁自己的传感器"
+        }
+      ]
+    },
+    {
+      "question": "现货防水吗？",
+      "options": [
+        {
+          "option": "不，它完全没有抵抗力"
+        },
+        {
+          "option": "它具有 IP 防尘防水等级",
+          "is_answer": true
+        },
+        {
+          "option": "是的，它是完全潜水的"
+        },
+        {
+          "option": "只有腿是防水的"
+        }
+      ]
+    },
+    {
+      "question": "标准 Spot 机器人的基色是什么？",
+      "options": [
+        {
+          "option": "红色"
+        },
+        {
+          "option": "绿色"
+        },
+        {
+          "option": "黄色",
+          "is_answer": true
+        },
+        {
+          "option": "蓝色"
+        }
+      ]
+    },
+    {
+      "question": "Spot 如何处理路径中的障碍？",
+      "options": [
+        {
+          "option": "它检测并跨过或绕过它们",
+          "is_answer": true
+        },
+        {
+          "option": "它把他们推开"
+        },
+        {
+          "option": "它停止并等待手动移除"
+        },
+        {
+          "option": "它试图爬过它们"
+        }
+      ]
+    },
+    {
+      "question": "哪些行业使用 Spot 来监测气体泄漏？",
+      "options": [
+        {
+          "option": "教育"
+        },
+        {
+          "option": "零售"
+        },
+        {
+          "option": "石油和天然气",
+          "is_answer": true
+        },
+        {
+          "option": "时尚"
+        }
+      ]
+    },
+    {
+      "question": "谁创造了“机器人”这个词？",
+      "options": [
+        {
+          "option": "艾伦·图灵"
+        },
+        {
+          "option": "卡雷尔·恰佩克",
+          "is_answer": true
+        },
+        {
+          "option": "艾萨克·阿西莫夫"
+        },
+        {
+          "option": "尼古拉·特斯拉"
+        }
+      ]
+    },
+    {
+      "question": "“机器人”一词最早是在哪一年提出的？",
+      "options": [
+        {
+          "option": "1890"
+        },
+        {
+          "option": "1920",
+          "is_answer": true
+        },
+        {
+          "option": "1942"
+        },
+        {
+          "option": "1950"
+        }
+      ]
+    },
+    {
+      "question": "1920 年引入“机器人”一词的戏剧的标题是什么？",
+      "options": [
+        {
+          "option": "R.U.R.",
+          "is_answer": true
+        },
+        {
+          "option": "时间机器"
+        },
+        {
+          "option": "大都会"
+        },
+        {
+          "option": "弗兰肯斯坦"
+        }
+      ]
+    },
+    {
+      "question": "'R.U.R.' 是什么意思？在卡雷尔·恰佩克 (Karel Čapek) 的剧作中代表什么？",
+      "options": [
+        {
+          "option": "机器人联盟共和国"
+        },
+        {
+          "option": "罗森的通用机器人",
+          "is_answer": true
+        },
+        {
+          "option": "快速普遍研究"
+        },
+        {
+          "option": "机器人实用资源"
+        }
+      ]
+    },
+    {
+      "question": "著名的“机器人三定律”是谁制定的？",
+      "options": [
+        {
+          "option": "阿瑟·C·克拉克"
+        },
+        {
+          "option": "卡雷尔·恰佩克"
+        },
+        {
+          "option": "艾萨克·阿西莫夫",
+          "is_answer": true
+        },
+        {
+          "option": "埃隆·马斯克"
+        }
+      ]
+    },
+    {
+      "question": "艾萨克·阿西莫夫在哪个短篇小说中首次介绍了机器人三定律？",
+      "options": [
+        {
+          "option": "钢铁洞穴"
+        },
+        {
+          "option": "逃避",
+          "is_answer": true
+        },
+        {
+          "option": "我，机器人"
+        },
+        {
+          "option": "二百周年纪念男子"
+        }
+      ]
+    },
+    {
+      "question": "阿西莫夫机器人第一定律的主要焦点是什么？",
+      "options": [
+        {
+          "option": "不伤害人类",
+          "is_answer": true
+        },
+        {
+          "option": "保护机器人自身的存在"
+        },
+        {
+          "option": "服从人类的命令"
+        },
+        {
+          "option": "完成分配的任务"
+        }
+      ]
+    },
+    {
+      "question": "根据阿西莫夫第二定律，机器人必须做什么？",
+      "options": [
+        {
+          "option": "永远不要伤害人类"
+        },
+        {
+          "option": "服从人类下达的命令",
+          "is_answer": true
+        },
+        {
+          "option": "学习新语言"
+        },
+        {
+          "option": "保护自己的存在"
+        }
+      ]
+    },
+    {
+      "question": "阿西莫夫机器人第三定律阐述了什么？",
+      "options": [
+        {
+          "option": "机器人不得伤害人类"
+        },
+        {
+          "option": "机器人必须寻求人类的认可"
+        },
+        {
+          "option": "机器人必须服从人类"
+        },
+        {
+          "option": "机器人必须保护自己的存在",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "捷克语单词“robota”（“机器人”源自“robot”）最初的意思是什么？",
+      "options": [
+        {
+          "option": "人工大脑"
+        },
+        {
+          "option": "机械装置"
+        },
+        {
+          "option": "金属工人"
+        },
+        {
+          "option": "强迫劳动或奴役",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“机器人”一词首次在文学中使用是在什么背景下？",
+      "options": [
+        {
+          "option": "军事作战机器"
+        },
+        {
+          "option": "人造工人是为了从事人类劳动而创造的",
+          "is_answer": true
+        },
+        {
+          "option": "自主太空探索者"
+        },
+        {
+          "option": "友善的家庭伴侣"
+        }
+      ]
+    },
+    {
+      "question": "如果阿西莫夫三定律发生冲突，哪条定律优先？",
+      "options": [
+        {
+          "option": "第零定律"
+        },
+        {
+          "option": "第三定律"
+        },
+        {
+          "option": "第二定律"
+        },
+        {
+          "option": "第一定律",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果机器人意识到某个行为会伤害人类，根据第一定律会产生什么后果？",
+      "options": [
+        {
+          "option": "机器人必须向当局报告"
+        },
+        {
+          "option": "如果有订单，机器人可以继续操作"
+        },
+        {
+          "option": "机器人不得采取该行动",
+          "is_answer": true
+        },
+        {
+          "option": "机器人必须毁灭自己"
+        }
+      ]
+    },
+    {
+      "question": "根据阿西莫夫第二定律，机器人什么时候可以拒绝人类的命令？",
+      "options": [
+        {
+          "option": "如果该命令与第一定律相冲突",
+          "is_answer": true
+        },
+        {
+          "option": "如果人类不友善"
+        },
+        {
+          "option": "如果订单太难"
+        },
+        {
+          "option": "如果机器人电池电量不足"
+        }
+      ]
+    },
+    {
+      "question": "阿西莫夫第三定律的主要局限性是什么？",
+      "options": [
+        {
+          "option": "它服从第一和第二定律",
+          "is_answer": true
+        },
+        {
+          "option": "它让机器人完全不听话"
+        },
+        {
+          "option": "仅适用于军用机器人"
+        },
+        {
+          "option": "它阻止机器人移动"
+        }
+      ]
+    },
+    {
+      "question": "艾萨克·阿西莫夫后来添加了哪条定律甚至取代了第一定律？",
+      "options": [
+        {
+          "option": "欧米茄法则"
+        },
+        {
+          "option": "最高指导原则"
+        },
+        {
+          "option": "第四定律"
+        },
+        {
+          "option": "第零定律",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "阿西莫夫的第零定律对人类有何规定？",
+      "options": [
+        {
+          "option": "机器人必须保护人类政府"
+        },
+        {
+          "option": "机器人必须为人类繁衍后代"
+        },
+        {
+          "option": "机器人首先必须为人类服务"
+        },
+        {
+          "option": "机器人不得伤害人类，或者因不作为而导致人类受到伤害",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "艾萨克·阿西莫夫因对哪类小说的贡献而闻名？",
+      "options": [
+        {
+          "option": "历史奇幻"
+        },
+        {
+          "option": "古典哲学"
+        },
+        {
+          "option": "悬疑惊悚片"
+        },
+        {
+          "option": "科幻小说",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在卡雷尔·恰佩克 (Karel Čapek) 的戏剧《R.U.R.》中，人类最终会发生什么？",
+      "options": [
+        {
+          "option": "他们与机器人永远和平共处"
+        },
+        {
+          "option": "他们离开地球前往火星殖民"
+        },
+        {
+          "option": "他们将所有机器人变回人类"
+        },
+        {
+          "option": "他们大部分都被机器人消灭了",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么阿西莫夫在他的故事中创造了机器人三定律？",
+      "options": [
+        {
+          "option": "从法律上限制现实世界的机器人制造"
+        },
+        {
+          "option": "让他的故事更短更简单"
+        },
+        {
+          "option": "证明机器人比人类优越"
+        },
+        {
+          "option": "提供一个逻辑框架来管理智能机器并防止常见的科幻比喻",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "EndoWrist 器械提供多少个自由度？",
+      "options": [
+        {
+          "option": "5个自由度"
+        },
+        {
+          "option": "10个自由度"
+        },
+        {
+          "option": "7个自由度",
+          "is_answer": true
+        },
+        {
+          "option": "3个自由度"
+        }
+      ]
+    },
+    {
+      "question": "达芬奇系统对于外科医生手部运动的主要好处是什么？",
+      "options": [
+        {
+          "option": "增加手速"
+        },
+        {
+          "option": "无需麻醉"
+        },
+        {
+          "option": "更换外科医生"
+        },
+        {
+          "option": "过滤手部颤抖",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "达芬奇手术系统为外科医生提供什么类型的视野？",
+      "options": [
+        {
+          "option": "3D高清",
+          "is_answer": true
+        },
+        {
+          "option": "2D标准清晰度"
+        },
+        {
+          "option": "单眼视觉"
+        },
+        {
+          "option": "红外热成像"
+        }
+      ]
+    },
+    {
+      "question": "达芬奇系统主要用于哪种类型的手术？",
+      "options": [
+        {
+          "option": "心脏直视手术"
+        },
+        {
+          "option": "美容植皮"
+        },
+        {
+          "option": "微创手术",
+          "is_answer": true
+        },
+        {
+          "option": "紧急创伤手术"
+        }
+      ]
+    },
+    {
+      "question": "操作达芬奇系统时外科医生坐在哪里？",
+      "options": [
+        {
+          "option": "在一个单独的建筑里"
+        },
+        {
+          "option": "在遥控主控台上",
+          "is_answer": true
+        },
+        {
+          "option": "站在机械臂旁边"
+        },
+        {
+          "option": "直接在病人上方"
+        }
+      ]
+    },
+    {
+      "question": "EndoWrist 器械在手术过程中模仿什么？",
+      "options": [
+        {
+          "option": "电脑鼠标的精度"
+        },
+        {
+          "option": "激光的速度"
+        },
+        {
+          "option": "机械爪的运动"
+        },
+        {
+          "option": "人类手腕的灵巧程度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "达芬奇系统的哪个组件可以翻译外科医生的手部动作？",
+      "options": [
+        {
+          "option": "病人推车"
+        },
+        {
+          "option": "主控制台",
+          "is_answer": true
+        },
+        {
+          "option": "视觉推车"
+        },
+        {
+          "option": "麻醉监护仪"
+        }
+      ]
+    },
+    {
+      "question": "达芬奇系统中机械臂的主要用途是什么？",
+      "options": [
+        {
+          "option": "自主进行手术"
+        },
+        {
+          "option": "监测患者生命体征"
+        },
+        {
+          "option": "提供麻醉"
+        },
+        {
+          "option": "握持和操作手术器械",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "达芬奇系统可以自行进行手术吗？",
+      "options": [
+        {
+          "option": "不，它是由护士控制的"
+        },
+        {
+          "option": "是的，它是完全自主的"
+        },
+        {
+          "option": "是的，它仅使用人工智能"
+        },
+        {
+          "option": "不，它是由外科医生远程操作的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用达芬奇进行微创手术的主要优势是什么？",
+      "options": [
+        {
+          "option": "更大的切口以便更好地进入"
+        },
+        {
+          "option": "住院时间更长"
+        },
+        {
+          "option": "感染风险较高"
+        },
+        {
+          "option": "切口更小，恢复更快",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "达芬奇系统的“远程操作”性质意味着什么？",
+      "options": [
+        {
+          "option": "外科医生从远处控制机器人",
+          "is_answer": true
+        },
+        {
+          "option": "机器人通过电话进行操作"
+        },
+        {
+          "option": "外科医生不参与"
+        },
+        {
+          "option": "机器人由远程服务器控制"
+        }
+      ]
+    },
+    {
+      "question": "达芬奇系统如何处理外科医生手部颤抖？",
+      "options": [
+        {
+          "option": "它记录它们以供分析"
+        },
+        {
+          "option": "它放大了它们"
+        },
+        {
+          "option": "它过滤掉它们",
+          "is_answer": true
+        },
+        {
+          "option": "它忽略了他们"
+        }
+      ]
+    },
+    {
+      "question": "Which company manufactures the da Vinci Surgical System?",
+      "options": [
+        {
+          "option": "通用电气"
+        },
+        {
+          "option": "强生公司"
+        },
+        {
+          "option": "美敦力"
+        },
+        {
+          "option": "直观的手术",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "达芬奇系统中的3D高清视觉的用途是什么？",
+      "options": [
+        {
+          "option": "放大病人的皮肤"
+        },
+        {
+          "option": "让外科医生能够透过墙壁看到"
+        },
+        {
+          "option": "为电视录制手术过程"
+        },
+        {
+          "option": "提供深度感知和清晰度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "EndoWrist 器械可以像人的手腕一样旋转吗？",
+      "options": [
+        {
+          "option": "不，它们很僵硬"
+        },
+        {
+          "option": "是的，它们的运动范围很广",
+          "is_answer": true
+        },
+        {
+          "option": "不，它们只朝一个方向移动"
+        },
+        {
+          "option": "可以，但是只有180度"
+        }
+      ]
+    },
+    {
+      "question": "主控制台的主要作用是什么？",
+      "options": [
+        {
+          "option": "为病人提供氧气"
+        },
+        {
+          "option": "存放手术工具"
+        },
+        {
+          "option": "充当外科医生的界面",
+          "is_answer": true
+        },
+        {
+          "option": "清洁手术室"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是达芬奇系统的主要特征？",
+      "options": [
+        {
+          "option": "EndoWrist 器械",
+          "is_answer": true
+        },
+        {
+          "option": "X射线视力"
+        },
+        {
+          "option": "手动手术刀"
+        },
+        {
+          "option": "自动缝合，无人监管"
+        }
+      ]
+    },
+    {
+      "question": "达芬奇手术过程中如何控制机械臂？",
+      "options": [
+        {
+          "option": "仅通过脚踏板"
+        },
+        {
+          "option": "通过外科医生在控制台上的手部动作",
+          "is_answer": true
+        },
+        {
+          "option": "通过预先编程的计算机脚本"
+        },
+        {
+          "option": "通过语音命令"
+        }
+      ]
+    },
+    {
+      "question": "手术器械7自由度有什么好处？",
+      "options": [
+        {
+          "option": "组织损伤的风险增加"
+        },
+        {
+          "option": "手术费用较高"
+        },
+        {
+          "option": "精度较低"
+        },
+        {
+          "option": "比人手更大的运动范围",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "达芬奇系统旨在增强以下哪项？",
+      "options": [
+        {
+          "option": "外科医生的精确度和控制",
+          "is_answer": true
+        },
+        {
+          "option": "医疗保险费用"
+        },
+        {
+          "option": "所需外科医生数量"
+        },
+        {
+          "option": "减慢患者的康复时间"
+        }
+      ]
+    },
+    {
+      "question": "肌电假肢从残肢检测到什么类型的信号？",
+      "options": [
+        {
+          "option": "声振动信号"
+        },
+        {
+          "option": "射频信号"
+        },
+        {
+          "option": "肌电图 (EMG) 信号",
+          "is_answer": true
+        },
+        {
+          "option": "热辐射信号"
+        }
+      ]
+    },
+    {
+      "question": "哪个组件主要负责将肌肉信号转化为假肢运动？",
+      "options": [
+        {
+          "option": "手动拉索"
+        },
+        {
+          "option": "液压油泵"
+        },
+        {
+          "option": "微处理器控制器",
+          "is_answer": true
+        },
+        {
+          "option": "机械滑轮系统"
+        }
+      ]
+    },
+    {
+      "question": "仿生肢体皮肤上放置的电极的主要功能是什么？",
+      "options": [
+        {
+          "option": "检测肌肉的电活动",
+          "is_answer": true
+        },
+        {
+          "option": "冷却假肢马达"
+        },
+        {
+          "option": "传输无线互联网数据"
+        },
+        {
+          "option": "为肢体提供动力"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司以开发 3D 打印仿生手而闻名？",
+      "options": [
+        {
+          "option": "开放仿生学",
+          "is_answer": true
+        },
+        {
+          "option": "谷歌假肢"
+        },
+        {
+          "option": "苹果机器人"
+        },
+        {
+          "option": "特斯拉医疗"
+        }
+      ]
+    },
+    {
+      "question": "在仿生手的背景下，术语“关节”指的是什么？",
+      "options": [
+        {
+          "option": "假肢装置的重量"
+        },
+        {
+          "option": "插座所用材料"
+        },
+        {
+          "option": "假肢皮肤的颜色"
+        },
+        {
+          "option": "手指独立活动的能力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "假肢中的“插座”是什么？",
+      "options": [
+        {
+          "option": "校准软件界面"
+        },
+        {
+          "option": "电池充电端口"
+        },
+        {
+          "option": "指接机构"
+        },
+        {
+          "option": "残肢与假肢的接口",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么肌电信号校准对于仿生用户很重要？",
+      "options": [
+        {
+          "option": "改变肢体的颜色"
+        },
+        {
+          "option": "确保准确的肌肉信号解释",
+          "is_answer": true
+        },
+        {
+          "option": "增加设备的重量"
+        },
+        {
+          "option": "改善 Wi-Fi 连接"
+        }
+      ]
+    },
+    {
+      "question": "大多数现代仿生手的主要动力来源是什么？",
+      "options": [
+        {
+          "option": "可充电锂离子电池",
+          "is_answer": true
+        },
+        {
+          "option": "太阳能电池板"
+        },
+        {
+          "option": "步行产生的动能"
+        },
+        {
+          "option": "一次性碱性电池"
+        }
+      ]
+    },
+    {
+      "question": "对于仿生肢用户来说，以下哪一项是常见的挑战？",
+      "options": [
+        {
+          "option": "缺乏互联网接入"
+        },
+        {
+          "option": "选择颜色困难"
+        },
+        {
+          "option": "电池寿命和重量",
+          "is_answer": true
+        },
+        {
+          "option": "软件更新太多"
+        }
+      ]
+    },
+    {
+      "question": "“肌电”的字面意思是什么？",
+      "options": [
+        {
+          "option": "皮肤压力"
+        },
+        {
+          "option": "骨骼运动"
+        },
+        {
+          "option": "肌肉电",
+          "is_answer": true
+        },
+        {
+          "option": "神经感应"
+        }
+      ]
+    },
+    {
+      "question": "微处理器在仿生手中的作用是什么？",
+      "options": [
+        {
+          "option": "处理传感器数据以控制电机",
+          "is_answer": true
+        },
+        {
+          "option": "为用户产生热量"
+        },
+        {
+          "option": "过滤环境噪音"
+        },
+        {
+          "option": "存储个人照片"
+        }
+      ]
+    },
+    {
+      "question": "哪些功能允许仿生手抓取不同形状的物体？",
+      "options": [
+        {
+          "option": "多关节手指",
+          "is_answer": true
+        },
+        {
+          "option": "磁性底座"
+        },
+        {
+          "option": "魔术贴带"
+        },
+        {
+          "option": "仅橡胶涂层"
+        }
+      ]
+    },
+    {
+      "question": "与机械电缆相比，使用 EMG 传感器的主要好处是什么？",
+      "options": [
+        {
+          "option": "更直观、自然的控制",
+          "is_answer": true
+        },
+        {
+          "option": "降低生产成本"
+        },
+        {
+          "option": "无需电池"
+        },
+        {
+          "option": "材质更轻"
+        }
+      ]
+    },
+    {
+      "question": "什么是高级仿生肢体中的“模式识别”？",
+      "options": [
+        {
+          "option": "识别特定运动的肌肉信号模式",
+          "is_answer": true
+        },
+        {
+          "option": "识别用户的脸部"
+        },
+        {
+          "option": "跟踪电池使用模式"
+        },
+        {
+          "option": "扫描环境中的障碍物"
+        }
+      ]
+    },
+    {
+      "question": "仿生手的外壳通常使用哪种材料来提供抓握力？",
+      "options": [
+        {
+          "option": "硅胶或橡胶材料",
+          "is_answer": true
+        },
+        {
+          "option": "纸板"
+        },
+        {
+          "option": "实心钢"
+        },
+        {
+          "option": "纯玻璃"
+        }
+      ]
+    },
+    {
+      "question": "假肢“手套”或假肢套的主要用途是什么？",
+      "options": [
+        {
+          "option": "为用户提供冷却"
+        },
+        {
+          "option": "连接到互联网"
+        },
+        {
+          "option": "内部组件的美观和保护",
+          "is_answer": true
+        },
+        {
+          "option": "为了提高手的速度"
+        }
+      ]
+    },
+    {
+      "question": "仿生手通常如何处理不同的握力？",
+      "options": [
+        {
+          "option": "通过改变物理手指"
+        },
+        {
+          "option": "用扳手手动调节"
+        },
+        {
+          "option": "根据信号强度改变电机力",
+          "is_answer": true
+        },
+        {
+          "option": "通过使用不同的电池"
+        }
+      ]
+    },
+    {
+      "question": "假肢骨整合的主要目标是什么？",
+      "options": [
+        {
+          "option": "改变皮肤的颜色"
+        },
+        {
+          "option": "增加无线范围"
+        },
+        {
+          "option": "将假体直接固定在骨头上",
+          "is_answer": true
+        },
+        {
+          "option": "提高电池寿命"
+        }
+      ]
+    },
+    {
+      "question": "仿生手常用的控制方式有哪些？",
+      "options": [
+        {
+          "option": "肌肉的共同收缩",
+          "is_answer": true
+        },
+        {
+          "option": "仅语音命令"
+        },
+        {
+          "option": "脚踏板控制"
+        },
+        {
+          "option": "眼球追踪"
+        }
+      ]
+    },
+    {
+      "question": "多握点仿生手有什么好处？",
+      "options": [
+        {
+          "option": "减少充电需求"
+        },
+        {
+          "option": "让手变得更轻"
+        },
+        {
+          "option": "无需传感器"
+        },
+        {
+          "option": "允许各种手势和任务",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种机械臂在航天飞机上广泛用于部署和回收卫星？",
+      "options": [
+        {
+          "option": "月球机械手"
+        },
+        {
+          "option": "加拿大臂",
+          "is_answer": true
+        },
+        {
+          "option": "国际空间站起重机"
+        },
+        {
+          "option": "火星臂"
+        }
+      ]
+    },
+    {
+      "question": "哪款火星车配备了带有凿岩机和科学仪器转塔的机械臂？",
+      "options": [
+        {
+          "option": "寄居者"
+        },
+        {
+          "option": "机会"
+        },
+        {
+          "option": "毅力",
+          "is_answer": true
+        },
+        {
+          "option": "精神"
+        }
+      ]
+    },
+    {
+      "question": "位于国际空间站的 Canadaarm2 的主要用途是什么？",
+      "options": [
+        {
+          "option": "钻探小行星"
+        },
+        {
+          "option": "车站导航"
+        },
+        {
+          "option": "搬运设备和用品",
+          "is_answer": true
+        },
+        {
+          "option": "太阳能发电"
+        }
+      ]
+    },
+    {
+      "question": "毅力号火星车手臂上的哪个组件用于收集地质样本？",
+      "options": [
+        {
+          "option": "激光切割机"
+        },
+        {
+          "option": "旋转冲击钻",
+          "is_answer": true
+        },
+        {
+          "option": "真空吸附"
+        },
+        {
+          "option": "磁性抓取器"
+        }
+      ]
+    },
+    {
+      "question": "Canadaarm是由哪个国家的航天局开发的？",
+      "options": [
+        {
+          "option": "美国"
+        },
+        {
+          "option": "俄罗斯"
+        },
+        {
+          "option": "加拿大",
+          "is_answer": true
+        },
+        {
+          "option": "日本"
+        }
+      ]
+    },
+    {
+      "question": "好奇号火星车上使用的机械臂系统的名称是什么？",
+      "options": [
+        {
+          "option": "机械臂（RA）",
+          "is_answer": true
+        },
+        {
+          "option": "样品收集器"
+        },
+        {
+          "option": "火星机械手"
+        },
+        {
+          "option": "红色星球起重机"
+        }
+      ]
+    },
+    {
+      "question": "哪个功能允许 Canadaarm 沿着国际空间站的外部移动？",
+      "options": [
+        {
+          "option": "轮子"
+        },
+        {
+          "option": "闭锁末端执行器",
+          "is_answer": true
+        },
+        {
+          "option": "磁轨"
+        },
+        {
+          "option": "液压支腿"
+        }
+      ]
+    },
+    {
+      "question": "使用机械臂钻探火星岩石的主要科学目标是什么？",
+      "options": [
+        {
+          "option": "测试发动机燃油"
+        },
+        {
+          "option": "建造避难所"
+        },
+        {
+          "option": "开采黄金"
+        },
+        {
+          "option": "寻找远古生命的迹象",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个航天飞机任务首先测试了加拿大臂？",
+      "options": [
+        {
+          "option": "阿波罗11号"
+        },
+        {
+          "option": "STS-1"
+        },
+        {
+          "option": "米尔-1"
+        },
+        {
+          "option": "STS-2",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "火星探测器机械臂上的“炮塔”是什么？",
+      "options": [
+        {
+          "option": "防护罩"
+        },
+        {
+          "option": "一个相机镜头"
+        },
+        {
+          "option": "容纳多个仪器的旋转装置",
+          "is_answer": true
+        },
+        {
+          "option": "一个电池组"
+        }
+      ]
+    },
+    {
+      "question": "Canadaarm2 有多少个关节来模仿人类手臂的运动？",
+      "options": [
+        {
+          "option": "10"
+        },
+        {
+          "option": "5"
+        },
+        {
+          "option": "7",
+          "is_answer": true
+        },
+        {
+          "option": "3"
+        }
+      ]
+    },
+    {
+      "question": "毅力号火星车的钻头收集的主要材料是什么？",
+      "options": [
+        {
+          "option": "液态水"
+        },
+        {
+          "option": "大气气体"
+        },
+        {
+          "option": "冷冻甲烷"
+        },
+        {
+          "option": "风化层和岩芯",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个组织管理 Canadaarm 技术？",
+      "options": [
+        {
+          "option": "美国宇航局"
+        },
+        {
+          "option": "加拿大航天局 (CSA)",
+          "is_answer": true
+        },
+        {
+          "option": "欧空局"
+        },
+        {
+          "option": "印度空间研究组织"
+        }
+      ]
+    },
+    {
+      "question": "机械臂上的“末端执行器”有什么作用？",
+      "options": [
+        {
+          "option": "抓住物体或与物体互动",
+          "is_answer": true
+        },
+        {
+          "option": "传输数据"
+        },
+        {
+          "option": "提供电源"
+        },
+        {
+          "option": "给手臂降温"
+        }
+      ]
+    },
+    {
+      "question": "哪辆火星车使用其机械臂在火星上进行了首次岩石钻探？",
+      "options": [
+        {
+          "option": "好奇心",
+          "is_answer": true
+        },
+        {
+          "option": "毅力"
+        },
+        {
+          "option": "机会"
+        },
+        {
+          "option": "探路者"
+        }
+      ]
+    },
+    {
+      "question": "完全展开时 Canadaarm2 的长度是多少？",
+      "options": [
+        {
+          "option": "5米"
+        },
+        {
+          "option": "17.6米",
+          "is_answer": true
+        },
+        {
+          "option": "25米"
+        },
+        {
+          "option": "10米"
+        }
+      ]
+    },
+    {
+      "question": "为什么行星漫游车需要机械臂？",
+      "options": [
+        {
+          "option": "为了开得更快"
+        },
+        {
+          "option": "与地球沟通"
+        },
+        {
+          "option": "防止辐射"
+        },
+        {
+          "option": "分析土壤和岩石样品",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "国际空间站上用于执行精细任务的较小机械臂的名称是什么？",
+      "options": [
+        {
+          "option": "加拿大臂3"
+        },
+        {
+          "option": "德斯特雷",
+          "is_answer": true
+        },
+        {
+          "option": "火星之手"
+        },
+        {
+          "option": "梭臂"
+        }
+      ]
+    },
+    {
+      "question": "机械臂的哪一部分像人的手腕一样工作？",
+      "options": [
+        {
+          "option": "基地"
+        },
+        {
+          "option": "肩关节"
+        },
+        {
+          "option": "腕关节",
+          "is_answer": true
+        },
+        {
+          "option": "肘关节"
+        }
+      ]
+    },
+    {
+      "question": "Canadaarm2 的主要电源是什么？",
+      "options": [
+        {
+          "option": "内置电池"
+        },
+        {
+          "option": "手臂上的太阳能电池板"
+        },
+        {
+          "option": "核发电机"
+        },
+        {
+          "option": "国际空间站电力系统",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ROV 和 AUV 之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "ROV 拴在水面舰艇上，而 AUV 是自主的。",
+          "is_answer": true
+        },
+        {
+          "option": "ROV 比 AUV 更快。"
+        },
+        {
+          "option": "ROV 用于太空，而 AUV 用于水中。"
+        },
+        {
+          "option": "AUV 需要恒定电源电缆。"
+        }
+      ]
+    },
+    {
+      "question": "哪个组件为 ROV 提供电力和数据传输？",
+      "options": [
+        {
+          "option": "卫星链接"
+        },
+        {
+          "option": "太阳能电池板"
+        },
+        {
+          "option": "系绳",
+          "is_answer": true
+        },
+        {
+          "option": "内置电池"
+        }
+      ]
+    },
+    {
+      "question": "AUV 在海洋学中的主要用途是什么？",
+      "options": [
+        {
+          "option": "测深测绘和数据收集",
+          "is_answer": true
+        },
+        {
+          "option": "深海焊接"
+        },
+        {
+          "option": "人力运输"
+        },
+        {
+          "option": "电缆修复"
+        }
+      ]
+    },
+    {
+      "question": "AUV 通常使用哪种传感器来绘制海底地图？",
+      "options": [
+        {
+          "option": "红外摄像机"
+        },
+        {
+          "option": "风速传感器"
+        },
+        {
+          "option": "多波束测深仪",
+          "is_answer": true
+        },
+        {
+          "option": "晴雨表"
+        }
+      ]
+    },
+    {
+      "question": "ROV 缩写代表什么？",
+      "options": [
+        {
+          "option": "机器人远洋船舶"
+        },
+        {
+          "option": "遥控车辆",
+          "is_answer": true
+        },
+        {
+          "option": "快速海洋运输工具"
+        },
+        {
+          "option": "远程观测车"
+        }
+      ]
+    },
+    {
+      "question": "AUV 如何在没有系绳的情况下在水下航行？",
+      "options": [
+        {
+          "option": "GPS信号"
+        },
+        {
+          "option": "无线电波"
+        },
+        {
+          "option": "惯性导航系统 (INS)",
+          "is_answer": true
+        },
+        {
+          "option": "视觉标记"
+        }
+      ]
+    },
+    {
+      "question": "使用ROV进行深海勘探的主要优势是什么？",
+      "options": [
+        {
+          "option": "不需要支援船"
+        },
+        {
+          "option": "实时视频反馈和控制",
+          "is_answer": true
+        },
+        {
+          "option": "在空中飞行的能力"
+        },
+        {
+          "option": "无限电池寿命"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 ROV 的典型应用？",
+      "options": [
+        {
+          "option": "天气预报"
+        },
+        {
+          "option": "卫星维护"
+        },
+        {
+          "option": "深空探索"
+        },
+        {
+          "option": "检查水下石油管道",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "大多数 AUV 的主要动力来源是什么？",
+      "options": [
+        {
+          "option": "充电电池",
+          "is_answer": true
+        },
+        {
+          "option": "核反应堆"
+        },
+        {
+          "option": "内燃机"
+        },
+        {
+          "option": "外部电源线"
+        }
+      ]
+    },
+    {
+      "question": "缩写 AUV 代表什么？",
+      "options": [
+        {
+          "option": "先进水下航行器"
+        },
+        {
+          "option": "自动化水下容器"
+        },
+        {
+          "option": "自主水下航行器",
+          "is_answer": true
+        },
+        {
+          "option": "自主多用途车"
+        }
+      ]
+    },
+    {
+      "question": "为什么 ROV 更适合执行维修等复杂的水下任务？",
+      "options": [
+        {
+          "option": "它们允许操作员实时控制机械手。",
+          "is_answer": true
+        },
+        {
+          "option": "他们是完全自主的。"
+        },
+        {
+          "option": "它们比 AUV 便宜。"
+        },
+        {
+          "option": "它们不需要任何维护。"
+        }
+      ]
+    },
+    {
+      "question": "ROV 上的“机械臂”有什么作用？",
+      "options": [
+        {
+          "option": "执行诸如抓取或转动阀门等体力任务。",
+          "is_answer": true
+        },
+        {
+          "option": "来推动车辆前进。"
+        },
+        {
+          "option": "计算海洋的深度。"
+        },
+        {
+          "option": "录制高清音频。"
+        }
+      ]
+    },
+    {
+      "question": "哪种环境对水下机器人最具挑战性？",
+      "options": [
+        {
+          "option": "浅水淡水湖"
+        },
+        {
+          "option": "平静的游泳池"
+        },
+        {
+          "option": "高压、能见度低",
+          "is_answer": true
+        },
+        {
+          "option": "沙滩"
+        }
+      ]
+    },
+    {
+      "question": "ROV 上“系绳管理系统”(TMS) 的用途是什么？",
+      "options": [
+        {
+          "option": "有效地存储和部署系绳。",
+          "is_answer": true
+        },
+        {
+          "option": "提供额外的电池电量。"
+        },
+        {
+          "option": "自主导航 ROV。"
+        },
+        {
+          "option": "清洁相机镜头。"
+        }
+      ]
+    },
+    {
+      "question": "ROV 通常如何与地面通信？",
+      "options": [
+        {
+          "option": "通过无线网络"
+        },
+        {
+          "option": "通过卫星广播"
+        },
+        {
+          "option": "通过光纤电缆",
+          "is_answer": true
+        },
+        {
+          "option": "使用蓝牙"
+        }
+      ]
+    },
+    {
+      "question": "AUV 的主要限制是什么？",
+      "options": [
+        {
+          "option": "维护成本高"
+        },
+        {
+          "option": "电池寿命和任务持续时间有限",
+          "is_answer": true
+        },
+        {
+          "option": "无法移动"
+        },
+        {
+          "option": "缺乏传感器"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 AUV 在环境科学中的常见用途？",
+      "options": [
+        {
+          "option": "建造水下城市"
+        },
+        {
+          "option": "监测水质和温度",
+          "is_answer": true
+        },
+        {
+          "option": "运输货物"
+        },
+        {
+          "option": "商业用途捕鱼"
+        }
+      ]
+    },
+    {
+      "question": "“推进器”在水下机器人上的作用是什么？",
+      "options": [
+        {
+          "option": "提供推进力和机动性",
+          "is_answer": true
+        },
+        {
+          "option": "存储数据"
+        },
+        {
+          "option": "提供照明"
+        },
+        {
+          "option": "捕捉图像"
+        }
+      ]
+    },
+    {
+      "question": "AUV 相对于 ROV 的主要优点是什么？",
+      "options": [
+        {
+          "option": "举起重物的能力"
+        },
+        {
+          "option": "实时控制"
+        },
+        {
+          "option": "更大的活动范围和自由度",
+          "is_answer": true
+        },
+        {
+          "option": "降低建设成本"
+        }
+      ]
+    },
+    {
+      "question": "AUV 中的“侧扫声纳”有何用途？",
+      "options": [
+        {
+          "option": "与其他机器人通信"
+        },
+        {
+          "option": "测量水盐度"
+        },
+        {
+          "option": "创建海底的详细图像",
+          "is_answer": true
+        },
+        {
+          "option": "探测水下生物"
+        }
+      ]
+    },
+    {
+      "question": "软机器人技术中用于实现像章鱼一样灵活运动的主要材料是什么？",
+      "options": [
+        {
+          "option": "有机硅弹性体",
+          "is_answer": true
+        },
+        {
+          "option": "陶瓷复合材料"
+        },
+        {
+          "option": "硬质碳纤维"
+        },
+        {
+          "option": "淬火钢"
+        }
+      ]
+    },
+    {
+      "question": "哪种机制通常用于为软机器人执行器提供动力？",
+      "options": [
+        {
+          "option": "内燃"
+        },
+        {
+          "option": "流体空气通道",
+          "is_answer": true
+        },
+        {
+          "option": "磁力齿轮"
+        },
+        {
+          "option": "液压活塞"
+        }
+      ]
+    },
+    {
+      "question": "哪种生物激发了软机器人触手的设计？",
+      "options": [
+        {
+          "option": "章鱼",
+          "is_answer": true
+        },
+        {
+          "option": "蜘蛛"
+        },
+        {
+          "option": "水母"
+        },
+        {
+          "option": "蚯蚓"
+        }
+      ]
+    },
+    {
+      "question": "软体机器人中用于攀爬或抓握的粘合剂是由哪种动物启发的？",
+      "options": [
+        {
+          "option": "壁虎",
+          "is_answer": true
+        },
+        {
+          "option": "青蛙"
+        },
+        {
+          "option": "变色龙"
+        },
+        {
+          "option": "蛇"
+        }
+      ]
+    },
+    {
+      "question": "为什么软机器人非常适合抓取鸡蛋等易碎物体？",
+      "options": [
+        {
+          "option": "刚性金属爪"
+        },
+        {
+          "option": "耐高温"
+        },
+        {
+          "option": "高速电机扭矩"
+        },
+        {
+          "option": "顺应性和分布压力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "软体机器人相对于传统刚性机器人的主要优势是什么？",
+      "options": [
+        {
+          "option": "安全的人机交互",
+          "is_answer": true
+        },
+        {
+          "option": "降低能源消耗"
+        },
+        {
+          "option": "更高的有效负载能力"
+        },
+        {
+          "option": "更快的处理速度"
+        }
+      ]
+    },
+    {
+      "question": "硅胶的哪些特性可以让软机器人变形并恢复形状？",
+      "options": [
+        {
+          "option": "脆性"
+        },
+        {
+          "option": "磁性"
+        },
+        {
+          "option": "电导率"
+        },
+        {
+          "option": "弹性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "模仿生物系统的机器人的术语是什么？",
+      "options": [
+        {
+          "option": "自动化"
+        },
+        {
+          "option": "仿生学",
+          "is_answer": true
+        },
+        {
+          "option": "控制论"
+        },
+        {
+          "option": "机械"
+        }
+      ]
+    },
+    {
+      "question": "在流体软机器人中，通常用什么来驱动运动？",
+      "options": [
+        {
+          "option": "压缩空气",
+          "is_answer": true
+        },
+        {
+          "option": "无线电波"
+        },
+        {
+          "option": "电流"
+        },
+        {
+          "option": "液氮"
+        }
+      ]
+    },
+    {
+      "question": "设计软机器人传感器的关键挑战是什么？",
+      "options": [
+        {
+          "option": "将电子器件集成到软材料中",
+          "is_answer": true
+        },
+        {
+          "option": "让它们变得沉重"
+        },
+        {
+          "option": "增加刚性"
+        },
+        {
+          "option": "降低灵活性"
+        }
+      ]
+    },
+    {
+      "question": "哪个研究领域侧重于创造受自然启发的机器人？",
+      "options": [
+        {
+          "option": "地质学"
+        },
+        {
+          "option": "天体物理学"
+        },
+        {
+          "option": "化学"
+        },
+        {
+          "option": "仿生学",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "软体机器人常用于以下哪些环境？",
+      "options": [
+        {
+          "option": "非结构化且脆弱的环境",
+          "is_answer": true
+        },
+        {
+          "option": "深空真空"
+        },
+        {
+          "option": "重工业锻造"
+        },
+        {
+          "option": "高速装配线"
+        }
+      ]
+    },
+    {
+      "question": "是什么让受壁虎启发的粘合剂能够粘附在表面上？",
+      "options": [
+        {
+          "option": "化学胶"
+        },
+        {
+          "option": "磁力吸引力"
+        },
+        {
+          "option": "范德华力",
+          "is_answer": true
+        },
+        {
+          "option": "吸盘"
+        }
+      ]
+    },
+    {
+      "question": "使用软执行器进行抓取的主要好处是什么？",
+      "options": [
+        {
+          "option": "材料成本低"
+        },
+        {
+          "option": "对物体形状的适应性",
+          "is_answer": true
+        },
+        {
+          "option": "极其耐用"
+        },
+        {
+          "option": "高力量输出"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是软机器人的常见应用？",
+      "options": [
+        {
+          "option": "重型建筑"
+        },
+        {
+          "option": "医疗手术和康复",
+          "is_answer": true
+        },
+        {
+          "option": "汽车发动机制造"
+        },
+        {
+          "option": "空间站对接"
+        }
+      ]
+    },
+    {
+      "question": "流体通道在软机器人肢体中的作用是什么？",
+      "options": [
+        {
+          "option": "提供电力"
+        },
+        {
+          "option": "充当骨架"
+        },
+        {
+          "option": "引起弯曲或伸展",
+          "is_answer": true
+        },
+        {
+          "option": "存储数据"
+        }
+      ]
+    },
+    {
+      "question": "对于软体机器人来说，哪种材料特性最重要？",
+      "options": [
+        {
+          "option": "高熔点"
+        },
+        {
+          "option": "高电阻"
+        },
+        {
+          "option": "高密度"
+        },
+        {
+          "option": "杨氏模量低",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "软机器人在人类环境中的主要安全优势是什么？",
+      "options": [
+        {
+          "option": "它们在撞击时不会造成伤害",
+          "is_answer": true
+        },
+        {
+          "option": "它们由金属制成"
+        },
+        {
+          "option": "他们对病毒免疫"
+        },
+        {
+          "option": "他们比人类更快"
+        }
+      ]
+    },
+    {
+      "question": "软机器人通常如何实现复杂的运动？",
+      "options": [
+        {
+          "option": "通过控制流体压力",
+          "is_answer": true
+        },
+        {
+          "option": "通过使用刚性接头"
+        },
+        {
+          "option": "通过使用复杂的变速箱"
+        },
+        {
+          "option": "通过使用重型液压泵"
+        }
+      ]
+    },
+    {
+      "question": "扩大软机器人规模的主要挑战是什么？",
+      "options": [
+        {
+          "option": "它们太重了"
+        },
+        {
+          "option": "缺少硅胶"
+        },
+        {
+          "option": "制造和控制复杂性",
+          "is_answer": true
+        },
+        {
+          "option": "他们太死板"
+        }
+      ]
+    },
+    {
+      "question": "四轴飞行器如何实现偏航旋转？",
+      "options": [
+        {
+          "option": "同时改变所有四个螺旋桨的螺距"
+        },
+        {
+          "option": "通过提高一对对角电机的速度并降低另一对电机的速度",
+          "is_answer": true
+        },
+        {
+          "option": "通过使用尾桨"
+        },
+        {
+          "option": "通过向前倾斜整个框架"
+        }
+      ]
+    },
+    {
+      "question": "自主无人机集群常用哪种算法？",
+      "options": [
+        {
+          "option": "PID控制回路"
+        },
+        {
+          "option": "卡尔曼滤波"
+        },
+        {
+          "option": "雷诺兹 Boids 算法",
+          "is_answer": true
+        },
+        {
+          "option": "迪杰斯特拉算法"
+        }
+      ]
+    },
+    {
+      "question": "多旋翼电机差动推力的主要目的是什么？",
+      "options": [
+        {
+          "option": "控制态度和方向",
+          "is_answer": true
+        },
+        {
+          "option": "减少噪音污染"
+        },
+        {
+          "option": "延长电池寿命"
+        },
+        {
+          "option": "改善GPS信号"
+        }
+      ]
+    },
+    {
+      "question": "在群体中，“分散控制”是什么意思？",
+      "options": [
+        {
+          "option": "无人机被拴在基站上"
+        },
+        {
+          "option": "集群由中央服务器控制"
+        },
+        {
+          "option": "一名飞行员控制所有无人机"
+        },
+        {
+          "option": "每架无人机根据本地信息做出决策",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个传感器对于保持无人机高度最关键？",
+      "options": [
+        {
+          "option": "全球定位系统"
+        },
+        {
+          "option": "磁力计"
+        },
+        {
+          "option": "晴雨表",
+          "is_answer": true
+        },
+        {
+          "option": "陀螺仪"
+        }
+      ]
+    },
+    {
+      "question": "如果四轴飞行器的一个电机在飞行途中出现故障，会发生什么情况？",
+      "options": [
+        {
+          "option": "它将失去稳定性并可能崩溃",
+          "is_answer": true
+        },
+        {
+          "option": "它将切换到辅助电机"
+        },
+        {
+          "option": "它将完美悬停"
+        },
+        {
+          "option": "它将使用降落伞自动着陆"
+        }
+      ]
+    },
+    {
+      "question": "陀螺仪在无人机飞控中的作用是什么？",
+      "options": [
+        {
+          "option": "测量角速度并保持稳定性",
+          "is_answer": true
+        },
+        {
+          "option": "提供位置坐标"
+        },
+        {
+          "option": "测量距地面的距离"
+        },
+        {
+          "option": "检测障碍物"
+        }
+      ]
+    },
+    {
+      "question": "在搜救群中，什么是“覆盖路径规划”？",
+      "options": [
+        {
+          "option": "电池充电协议"
+        },
+        {
+          "option": "计算扫描区域的最有效路线",
+          "is_answer": true
+        },
+        {
+          "option": "群体的通信范围"
+        },
+        {
+          "option": "无人机飞行的速度"
+        }
+      ]
+    },
+    {
+      "question": "无人机起飞必须克服什么力？",
+      "options": [
+        {
+          "option": "离心力"
+        },
+        {
+          "option": "拖动"
+        },
+        {
+          "option": "重力",
+          "is_answer": true
+        },
+        {
+          "option": "科里奥利力"
+        }
+      ]
+    },
+    {
+      "question": "与单个大型无人机相比，使用集群的主要好处是什么？",
+      "options": [
+        {
+          "option": "更高的最大有效负载能力"
+        },
+        {
+          "option": "更容易手动驾驶"
+        },
+        {
+          "option": "降低制造成本"
+        },
+        {
+          "option": "冗余和分布式传感功能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "无人机飞行控制中的“PID”代表什么？",
+      "options": [
+        {
+          "option": "功率强度方向"
+        },
+        {
+          "option": "比例-积分-微分",
+          "is_answer": true
+        },
+        {
+          "option": "位置输入数据"
+        },
+        {
+          "option": "飞行员接口设备"
+        }
+      ]
+    },
+    {
+      "question": "无人机遥测常用哪种通信协议？",
+      "options": [
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "文件传输协议"
+        },
+        {
+          "option": "MAVLink",
+          "is_answer": true
+        },
+        {
+          "option": "邮件传输协议"
+        }
+      ]
+    },
+    {
+      "question": "无人机中 ESC（电子速度控制器）的用途是什么？",
+      "options": [
+        {
+          "option": "管理 GPS 数据"
+        },
+        {
+          "option": "稳定相机"
+        },
+        {
+          "option": "调节电机的速度",
+          "is_answer": true
+        },
+        {
+          "option": "传输视频信号"
+        }
+      ]
+    },
+    {
+      "question": "什么是“螺旋桨清洗”？",
+      "options": [
+        {
+          "option": "无人机机身振动"
+        },
+        {
+          "option": "螺旋桨的清洗流程"
+        },
+        {
+          "option": "电机发出的声音"
+        },
+        {
+          "option": "螺旋桨产生的向下气流",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种飞行模式可以让无人机保持固定的 GPS 坐标？",
+      "options": [
+        {
+          "option": "杂技模式"
+        },
+        {
+          "option": "运动模式"
+        },
+        {
+          "option": "手动模式"
+        },
+        {
+          "option": "徘徊/保持位置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "群体通信的主要挑战是什么？",
+      "options": [
+        {
+          "option": "天线的重量"
+        },
+        {
+          "option": "延迟和带宽限制",
+          "is_answer": true
+        },
+        {
+          "option": "无人机的颜色"
+        },
+        {
+          "option": "电池电压"
+        }
+      ]
+    },
+    {
+      "question": "无人机中的磁力计测量什么？",
+      "options": [
+        {
+          "option": "光照强度"
+        },
+        {
+          "option": "湿度"
+        },
+        {
+          "option": "风速"
+        },
+        {
+          "option": "磁北",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“故障安全”功能有什么作用？",
+      "options": [
+        {
+          "option": "如果信号丢失，让无人机返航",
+          "is_answer": true
+        },
+        {
+          "option": "为了提高飞行速度"
+        },
+        {
+          "option": "来表演特技"
+        },
+        {
+          "option": "录制高清视频"
+        }
+      ]
+    },
+    {
+      "question": "哪种类型的无人机最适合远程监视？",
+      "options": [
+        {
+          "option": "八轴飞行器"
+        },
+        {
+          "option": "六轴飞行器"
+        },
+        {
+          "option": "四轴飞行器"
+        },
+        {
+          "option": "固定翼无人机",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“地理围栏”的目的是什么？",
+      "options": [
+        {
+          "option": "将无人机限制在特定地理区域",
+          "is_answer": true
+        },
+        {
+          "option": "提高电池效率"
+        },
+        {
+          "option": "稳定飞行轨迹"
+        },
+        {
+          "option": "增加通讯范围"
+        }
+      ]
+    },
+    {
+      "question": "RGB-D 相机提供了哪些标准 RGB 相机所没有的功能？",
+      "options": [
+        {
+          "option": "更高的帧率"
+        },
+        {
+          "option": "自动对焦能力"
+        },
+        {
+          "option": "色彩准确度"
+        },
+        {
+          "option": "深度信息",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在点云处理中，RANSAC算法的主要目的是什么？",
+      "options": [
+        {
+          "option": "几何原始拟合",
+          "is_answer": true
+        },
+        {
+          "option": "网络培训"
+        },
+        {
+          "option": "图像压缩"
+        },
+        {
+          "option": "颜色分割"
+        }
+      ]
+    },
+    {
+      "question": "6D 抓取姿势是由什么定义的？",
+      "options": [
+        {
+          "option": "质量和重心"
+        },
+        {
+          "option": "位置（x、y、z）和方向（滚动、俯仰、偏航）",
+          "is_answer": true
+        },
+        {
+          "option": "仅旋转角度"
+        },
+        {
+          "option": "仅 x、y、z 坐标"
+        }
+      ]
+    },
+    {
+      "question": "哪种神经网络架构通常用于机器人视觉中的特征提取？",
+      "options": [
+        {
+          "option": "循环神经网络 (RNN)"
+        },
+        {
+          "option": "线性回归"
+        },
+        {
+          "option": "卷积神经网络（CNN）",
+          "is_answer": true
+        },
+        {
+          "option": "K 均值聚类"
+        }
+      ]
+    },
+    {
+      "question": "“随机拣选”的主要挑战是什么？",
+      "options": [
+        {
+          "option": "机器人速度"
+        },
+        {
+          "option": "相机分辨率"
+        },
+        {
+          "option": "物体遮挡和杂乱",
+          "is_answer": true
+        },
+        {
+          "option": "照明条件"
+        }
+      ]
+    },
+    {
+      "question": "点云在 3D 空间中代表什么？",
+      "options": [
+        {
+          "option": "视频流"
+        },
+        {
+          "option": "二维图像矩阵"
+        },
+        {
+          "option": "机器人关节角度列表"
+        },
+        {
+          "option": "坐标系中的一组数据点",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种传感器技术对于检测垃圾箱拣选中的透明物体最有效？",
+      "options": [
+        {
+          "option": "超声波传感器"
+        },
+        {
+          "option": "热像仪"
+        },
+        {
+          "option": "标准RGB相机"
+        },
+        {
+          "option": "结构光或飞行时间 (ToF)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "机器人视觉中“PointNet”的用途是什么？",
+      "options": [
+        {
+          "option": "数据存储"
+        },
+        {
+          "option": "直接处理无序点云",
+          "is_answer": true
+        },
+        {
+          "option": "仅处理 2D 图像"
+        },
+        {
+          "option": "控制机器人电机"
+        }
+      ]
+    },
+    {
+      "question": "什么是“掌握合成”？",
+      "options": [
+        {
+          "option": "生成物体的最佳抓取姿势",
+          "is_answer": true
+        },
+        {
+          "option": "校准相机"
+        },
+        {
+          "option": "清洁垃圾箱"
+        },
+        {
+          "option": "移动机器人手臂"
+        }
+      ]
+    },
+    {
+      "question": "使用哪个坐标系将相机与机器人底座关联起来？",
+      "options": [
+        {
+          "option": "像素坐标"
+        },
+        {
+          "option": "焦距"
+        },
+        {
+          "option": "外在参数",
+          "is_answer": true
+        },
+        {
+          "option": "内在参数"
+        }
+      ]
+    },
+    {
+      "question": "“体素化”对点云有什么作用？",
+      "options": [
+        {
+          "option": "删除颜色数据"
+        },
+        {
+          "option": "提高图像分辨率"
+        },
+        {
+          "option": "将点云转换为文本"
+        },
+        {
+          "option": "将空间离散化为 3D 网格单元",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“深度图”的作用是什么？",
+      "options": [
+        {
+          "option": "控制机器人速度"
+        },
+        {
+          "option": "表示相机到物体的距离",
+          "is_answer": true
+        },
+        {
+          "option": "录音"
+        },
+        {
+          "option": "存储对象名称"
+        }
+      ]
+    },
+    {
+      "question": "哪个指标通常用于评估抓取成功？",
+      "options": [
+        {
+          "option": "抓取成功率（GSR）",
+          "is_answer": true
+        },
+        {
+          "option": "相机帧率"
+        },
+        {
+          "option": "网络延迟"
+        },
+        {
+          "option": "机器人重量"
+        }
+      ]
+    },
+    {
+      "question": "什么是“手眼校准”过程？",
+      "options": [
+        {
+          "option": "更新软件"
+        },
+        {
+          "option": "将相机坐标系与机器人夹具对齐",
+          "is_answer": true
+        },
+        {
+          "option": "清洁机器人镜头"
+        },
+        {
+          "option": "调整机器人电机扭矩"
+        }
+      ]
+    },
+    {
+      "question": "在垃圾箱拣选中使用 CNN 进行对象检测的主要好处是什么？",
+      "options": [
+        {
+          "option": "不需要训练数据"
+        },
+        {
+          "option": "复杂环境下高精度",
+          "is_answer": true
+        },
+        {
+          "option": "计算成本低"
+        },
+        {
+          "option": "无需相机即可工作"
+        }
+      ]
+    },
+    {
+      "question": "“点云下采样”能实现什么效果？",
+      "options": [
+        {
+          "option": "改变相机角度"
+        },
+        {
+          "option": "为点添加颜色"
+        },
+        {
+          "option": "增加点数"
+        },
+        {
+          "option": "降低数据密度以加快处理速度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在抓取的背景下，什么是“无碰撞”路径？",
+      "options": [
+        {
+          "option": "机器人不会碰到障碍物的路径",
+          "is_answer": true
+        },
+        {
+          "option": "一条非常快的路"
+        },
+        {
+          "option": "一条完全笔直的路"
+        },
+        {
+          "option": "不消耗能量的路径"
+        }
+      ]
+    },
+    {
+      "question": "“本征矩阵”在相机标定中的作用是什么？",
+      "options": [
+        {
+          "option": "将 3D 点映射到 2D 图像像素",
+          "is_answer": true
+        },
+        {
+          "option": "检测光强度"
+        },
+        {
+          "option": "测量机器人速度"
+        },
+        {
+          "option": "计算物体重量"
+        }
+      ]
+    },
+    {
+      "question": "哪种算法通常用于点云中的点聚类？",
+      "options": [
+        {
+          "option": "欧几里得聚类",
+          "is_answer": true
+        },
+        {
+          "option": "快速傅立叶变换"
+        },
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "线性插值"
+        }
+      ]
+    },
+    {
+      "question": "与 3D 相比，使用 6D 姿态估计的主要优点是什么？",
+      "options": [
+        {
+          "option": "需要更少的内存"
+        },
+        {
+          "option": "计算速度更快"
+        },
+        {
+          "option": "色彩更准确"
+        },
+        {
+          "option": "包括方向信息",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "光学旋转编码器在机器人关节中的主要功能是什么？",
+      "options": [
+        {
+          "option": "测量角度位置",
+          "is_answer": true
+        },
+        {
+          "option": "检测环境光"
+        },
+        {
+          "option": "感应温度"
+        },
+        {
+          "option": "测量线速度"
+        }
+      ]
+    },
+    {
+      "question": "哪种传感器对于机器人中的 3D 空间映射最有效？",
+      "options": [
+        {
+          "option": "麦克风"
+        },
+        {
+          "option": "触觉传感器"
+        },
+        {
+          "option": "激光雷达",
+          "is_answer": true
+        },
+        {
+          "option": "霍尔效应传感器"
+        }
+      ]
+    },
+    {
+      "question": "6 轴 IMU 通常由哪些传感器组合组成？",
+      "options": [
+        {
+          "option": "摄像头和激光雷达"
+        },
+        {
+          "option": "温度计和气压计"
+        },
+        {
+          "option": "加速度计和陀螺仪",
+          "is_answer": true
+        },
+        {
+          "option": "编码器和电位器"
+        }
+      ]
+    },
+    {
+      "question": "机器人夹具中的触觉传感器测量什么？",
+      "options": [
+        {
+          "option": "转速"
+        },
+        {
+          "option": "身体接触和压力",
+          "is_answer": true
+        },
+        {
+          "option": "与物体的距离"
+        },
+        {
+          "option": "磁场强度"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 如何确定到物体的距离？",
+      "options": [
+        {
+          "option": "测量声音回声"
+        },
+        {
+          "option": "检测热辐射"
+        },
+        {
+          "option": "激光脉冲的飞行时间",
+          "is_answer": true
+        },
+        {
+          "option": "分析无线电波"
+        }
+      ]
+    },
+    {
+      "question": "哪个传感器用于检测机器人的倾斜或方向？",
+      "options": [
+        {
+          "option": "编码器"
+        },
+        {
+          "option": "惯性测量单元",
+          "is_answer": true
+        },
+        {
+          "option": "超声波传感器"
+        },
+        {
+          "option": "触觉传感器"
+        }
+      ]
+    },
+    {
+      "question": "机械臂中编码器的主要用途是什么？",
+      "options": [
+        {
+          "option": "检测障碍物"
+        },
+        {
+          "option": "感应环境温度"
+        },
+        {
+          "option": "测量电池电压"
+        },
+        {
+          "option": "精确关节定位的反馈",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是 3D LiDAR 传感器的常见应用？",
+      "options": [
+        {
+          "option": "录音"
+        },
+        {
+          "option": "自动驾驶车辆导航",
+          "is_answer": true
+        },
+        {
+          "option": "测量电机电流"
+        },
+        {
+          "option": "检测湿度"
+        }
+      ]
+    },
+    {
+      "question": "IMU 的“陀螺仪”组件测量什么？",
+      "options": [
+        {
+          "option": "线性加速度"
+        },
+        {
+          "option": "角速度",
+          "is_answer": true
+        },
+        {
+          "option": "离地距离"
+        },
+        {
+          "option": "磁北"
+        }
+      ]
+    },
+    {
+      "question": "哪种传感器最适合检测机器人是否撞到了物体？",
+      "options": [
+        {
+          "option": "陀螺仪"
+        },
+        {
+          "option": "编码器"
+        },
+        {
+          "option": "激光雷达"
+        },
+        {
+          "option": "触觉传感器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "与机械编码器相比，使用光学编码器的主要优点是什么？",
+      "options": [
+        {
+          "option": "成本更低"
+        },
+        {
+          "option": "更大的物理尺寸"
+        },
+        {
+          "option": "精度更高、无磨损",
+          "is_answer": true
+        },
+        {
+          "option": "比较容易坏"
+        }
+      ]
+    },
+    {
+      "question": "在 IMU 中，加速度计测量什么？",
+      "options": [
+        {
+          "option": "线性加速度",
+          "is_answer": true
+        },
+        {
+          "option": "压力"
+        },
+        {
+          "option": "光照强度"
+        },
+        {
+          "option": "转速"
+        }
+      ]
+    },
+    {
+      "question": "激光雷达背景下的“点云”是什么？",
+      "options": [
+        {
+          "option": "图形用户界面"
+        },
+        {
+          "option": "一种天气现象"
+        },
+        {
+          "option": "代表 3D 空间的一组数据点",
+          "is_answer": true
+        },
+        {
+          "option": "云存储的一种"
+        }
+      ]
+    },
+    {
+      "question": "哪种传感器可以帮助机器人保持平衡？",
+      "options": [
+        {
+          "option": "惯性测量单元",
+          "is_answer": true
+        },
+        {
+          "option": "编码器"
+        },
+        {
+          "option": "触觉传感器"
+        },
+        {
+          "option": "麦克风"
+        }
+      ]
+    },
+    {
+      "question": "增量式旋转编码器的主要输出是什么？",
+      "options": [
+        {
+          "option": "温度读数"
+        },
+        {
+          "option": "力测量"
+        },
+        {
+          "option": "绝对角度值"
+        },
+        {
+          "option": "代表旋转的脉冲",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么在远距离测绘中激光雷达比超声波传感器更受青睐？",
+      "options": [
+        {
+          "option": "雨天性能更佳"
+        },
+        {
+          "option": "更便宜的硬件"
+        },
+        {
+          "option": "更高的分辨率和准确度",
+          "is_answer": true
+        },
+        {
+          "option": "更低的功耗"
+        }
+      ]
+    },
+    {
+      "question": "6 轴 IMU 除了测量加速度之外还测量什么？",
+      "options": [
+        {
+          "option": "气压"
+        },
+        {
+          "option": "磁场"
+        },
+        {
+          "option": "角速率",
+          "is_answer": true
+        },
+        {
+          "option": "海拔高度"
+        }
+      ]
+    },
+    {
+      "question": "哪种传感器对于机器人执行精确的拾放任务至关重要？",
+      "options": [
+        {
+          "option": "晴雨表"
+        },
+        {
+          "option": "湿度传感器"
+        },
+        {
+          "option": "麦克风"
+        },
+        {
+          "option": "编码器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 传感器的主要局限性是什么？",
+      "options": [
+        {
+          "option": "透明或反光表面的困难",
+          "is_answer": true
+        },
+        {
+          "option": "数据处理速度慢"
+        },
+        {
+          "option": "高重量"
+        },
+        {
+          "option": "无法检测运动"
+        }
+      ]
+    },
+    {
+      "question": "哪个传感器提供有关机器人相对于重力的方向的反馈？",
+      "options": [
+        {
+          "option": "加速度计",
+          "is_answer": true
+        },
+        {
+          "option": "编码器"
+        },
+        {
+          "option": "激光雷达"
+        },
+        {
+          "option": "触觉传感器"
+        }
+      ]
+    },
+    {
+      "question": "ROS 中异步数据流的主要通信机制是什么？",
+      "options": [
+        {
+          "option": "服务"
+        },
+        {
+          "option": "参数"
+        },
+        {
+          "option": "行动"
+        },
+        {
+          "option": "主题",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 ROS 2 功能提供了请求-响应通信模式？",
+      "options": [
+        {
+          "option": "参数"
+        },
+        {
+          "option": "主题"
+        },
+        {
+          "option": "服务",
+          "is_answer": true
+        },
+        {
+          "option": "TF2"
+        }
+      ]
+    },
+    {
+      "question": "ROS 2 用于数据分发的中间件的名称是什么？",
+      "options": [
+        {
+          "option": "MQTT"
+        },
+        {
+          "option": "直达DS",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP协议"
+        },
+        {
+          "option": "TCP/IP"
+        }
+      ]
+    },
+    {
+      "question": "ROS 中机器人的 3D 仿真常用哪种工具？",
+      "options": [
+        {
+          "option": "凉亭",
+          "is_answer": true
+        },
+        {
+          "option": "维兹"
+        },
+        {
+          "option": "移动它"
+        },
+        {
+          "option": "rqt"
+        }
+      ]
+    },
+    {
+      "question": "ROS“节点”的用途是什么？",
+      "options": [
+        {
+          "option": "存储全局变量"
+        },
+        {
+          "option": "充当物理传感器"
+        },
+        {
+          "option": "执行特定的计算任务",
+          "is_answer": true
+        },
+        {
+          "option": "管理操作系统内核"
+        }
+      ]
+    },
+    {
+      "question": "哪个命令用于列出 ROS 中的所有活动主题？",
+      "options": [
+        {
+          "option": "ros2服务列表"
+        },
+        {
+          "option": "ros2节点列表"
+        },
+        {
+          "option": "ros2参数列表"
+        },
+        {
+          "option": "ros2主题列表",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ROS“Action”界面的主要功能是什么？",
+      "options": [
+        {
+          "option": "即时数据传输"
+        },
+        {
+          "option": "静态配置存储"
+        },
+        {
+          "option": "带反馈的长时间运行任务",
+          "is_answer": true
+        },
+        {
+          "option": "硬件驱动初始化"
+        }
+      ]
+    },
+    {
+      "question": "ROS 中通常使用哪种文件格式来描述机器人的物理结构？",
+      "options": [
+        {
+          "option": "CSV"
+        },
+        {
+          "option": "URDF",
+          "is_answer": true
+        },
+        {
+          "option": "XML"
+        },
+        {
+          "option": "JSON"
+        }
+      ]
+    },
+    {
+      "question": "ROS“Master”（在 ROS 1 中）或“Discovery”（在 ROS 2 中）负责什么？",
+      "options": [
+        {
+          "option": "节点发现和协调",
+          "is_answer": true
+        },
+        {
+          "option": "渲染 3D 图形"
+        },
+        {
+          "option": "执行机器人动作"
+        },
+        {
+          "option": "编译C++代码"
+        }
+      ]
+    },
+    {
+      "question": "ROS中使用哪种可视化工具来显示传感器数据和机器人状态？",
+      "options": [
+        {
+          "option": "凉亭"
+        },
+        {
+          "option": "维兹",
+          "is_answer": true
+        },
+        {
+          "option": "移动它"
+        },
+        {
+          "option": "rqt_graph"
+        }
+      ]
+    },
+    {
+      "question": "ROS“包”的用途是什么？",
+      "options": [
+        {
+          "option": "模拟物理"
+        },
+        {
+          "option": "组织代码和资源",
+          "is_answer": true
+        },
+        {
+          "option": "提供 GUI"
+        },
+        {
+          "option": "管理硬件电源"
+        }
+      ]
+    },
+    {
+      "question": "哪个命令用于在 ROS 中同时启动多个节点？",
+      "options": [
+        {
+          "option": "ros2发射",
+          "is_answer": true
+        },
+        {
+          "option": "ros2运行"
+        },
+        {
+          "option": "ros2节点启动"
+        },
+        {
+          "option": "ros2执行"
+        }
+      ]
+    },
+    {
+      "question": "在 ROS 中“TF”代表什么？",
+      "options": [
+        {
+          "option": "交通"
+        },
+        {
+          "option": "转乘"
+        },
+        {
+          "option": "变换",
+          "is_answer": true
+        },
+        {
+          "option": "传输"
+        }
+      ]
+    },
+    {
+      "question": "ROS 主要支持哪些编程语言？",
+      "options": [
+        {
+          "option": "C++ 和 Python",
+          "is_answer": true
+        },
+        {
+          "option": "HTML 和 CSS"
+        },
+        {
+          "option": "PHP 和 Ruby"
+        },
+        {
+          "option": "Java 和 C#"
+        }
+      ]
+    },
+    {
+      "question": "ROS“参数服务器”的功能是什么？",
+      "options": [
+        {
+          "option": "模拟传感器噪声"
+        },
+        {
+          "option": "存储配置参数",
+          "is_answer": true
+        },
+        {
+          "option": "编译源代码"
+        },
+        {
+          "option": "管理节点通信"
+        }
+      ]
+    },
+    {
+      "question": "使用哪个ROS工具来记录和重放消息数据？",
+      "options": [
+        {
+          "option": "ros2包",
+          "is_answer": true
+        },
+        {
+          "option": "ros2日志"
+        },
+        {
+          "option": "ros2重播"
+        },
+        {
+          "option": "ros2记录"
+        }
+      ]
+    },
+    {
+      "question": "与 ROS 1 相比，使用 ROS 2 的主要优点是什么？",
+      "options": [
+        {
+          "option": "仅支持Python"
+        },
+        {
+          "option": "不需要节点"
+        },
+        {
+          "option": "安装更简单"
+        },
+        {
+          "option": "更好的实时支持和安全性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 ROS 组件用于运动规划？",
+      "options": [
+        {
+          "option": "维兹"
+        },
+        {
+          "option": "TF2"
+        },
+        {
+          "option": "移动它",
+          "is_answer": true
+        },
+        {
+          "option": "凉亭"
+        }
+      ]
+    },
+    {
+      "question": "ROS 中的“主题”是什么？",
+      "options": [
+        {
+          "option": "物理硬件端口"
+        },
+        {
+          "option": "操作系统的一种"
+        },
+        {
+          "option": "具体机器人模型"
+        },
+        {
+          "option": "用于数据交换的命名总线",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个命令用于回显某个主题上发布的数据？",
+      "options": [
+        {
+          "option": "ros2主题秀"
+        },
+        {
+          "option": "ros2主题阅读"
+        },
+        {
+          "option": "ros2主题打印"
+        },
+        {
+          "option": "ros2主题回显",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "引导微型机器人通过人体血液的主要方法是什么？",
+      "options": [
+        {
+          "option": "射频干扰"
+        },
+        {
+          "option": "GPS卫星信号"
+        },
+        {
+          "option": "外部磁场",
+          "is_answer": true
+        },
+        {
+          "option": "内燃机"
+        }
+      ]
+    },
+    {
+      "question": "哪种材料通常用于涂覆纳米机器人以防止免疫系统攻击？",
+      "options": [
+        {
+          "option": "铅"
+        },
+        {
+          "option": "石棉"
+        },
+        {
+          "option": "铜"
+        },
+        {
+          "option": "聚乙二醇 (PEG)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用纳米机器人进行靶向药物输送的主要优点是什么？",
+      "options": [
+        {
+          "option": "更快的血液凝固"
+        },
+        {
+          "option": "更高的辐射暴露"
+        },
+        {
+          "option": "减少副作用",
+          "is_answer": true
+        },
+        {
+          "option": "增加手术费用"
+        }
+      ]
+    },
+    {
+      "question": "纳米机器人通常以什么规模运行？",
+      "options": [
+        {
+          "option": "毫米 到 厘米"
+        },
+        {
+          "option": "纳米到微米",
+          "is_answer": true
+        },
+        {
+          "option": "公里 到 英里"
+        },
+        {
+          "option": "厘米 到 米"
+        }
+      ]
+    },
+    {
+      "question": "哪种推进机制模仿细菌的运动？",
+      "options": [
+        {
+          "option": "喷气推进"
+        },
+        {
+          "option": "以腿为基础的行走"
+        },
+        {
+          "option": "鞭毛推进",
+          "is_answer": true
+        },
+        {
+          "option": "轮式运动"
+        }
+      ]
+    },
+    {
+      "question": "开发医用纳米机器人的主要挑战是什么？",
+      "options": [
+        {
+          "option": "尺寸过大"
+        },
+        {
+          "option": "重量太大"
+        },
+        {
+          "option": "生物相容性",
+          "is_answer": true
+        },
+        {
+          "option": "缺电"
+        }
+      ]
+    },
+    {
+      "question": "哪个科学领域专注于微/纳米尺度机器人的设计和构造？",
+      "options": [
+        {
+          "option": "宏观工程"
+        },
+        {
+          "option": "天体物理学"
+        },
+        {
+          "option": "地质学"
+        },
+        {
+          "option": "纳米技术",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "许多实验微型机器人的主要电源是什么？",
+      "options": [
+        {
+          "option": "风能"
+        },
+        {
+          "option": "内置电池"
+        },
+        {
+          "option": "外部磁场",
+          "is_answer": true
+        },
+        {
+          "option": "太阳能电池板"
+        }
+      ]
+    },
+    {
+      "question": "可以改变形状以在狭窄的船只上航行的机器人的术语是什么？",
+      "options": [
+        {
+          "option": "重型机器人"
+        },
+        {
+          "option": "刚性机器人"
+        },
+        {
+          "option": "固定式机器人"
+        },
+        {
+          "option": "软体机器人",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种成像技术常用于实时跟踪微型机器人？",
+      "options": [
+        {
+          "option": "显微镜"
+        },
+        {
+          "option": "望远镜"
+        },
+        {
+          "option": "雷达"
+        },
+        {
+          "option": "超声波或核磁共振成像",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "微型机器人进行显微手术的主要目的是什么？",
+      "options": [
+        {
+          "option": "心脏直视手术"
+        },
+        {
+          "option": "器官移植"
+        },
+        {
+          "option": "骨置换"
+        },
+        {
+          "option": "微创手术",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "大多数微型机器人在体内完成任务后会发生什么？",
+      "options": [
+        {
+          "option": "生物降解",
+          "is_answer": true
+        },
+        {
+          "option": "永久植入"
+        },
+        {
+          "option": "自我复制"
+        },
+        {
+          "option": "爆炸"
+        }
+      ]
+    },
+    {
+      "question": "哪种力在微观尺度上占主导地位，导致运动变得困难？",
+      "options": [
+        {
+          "option": "惯性"
+        },
+        {
+          "option": "离心力"
+        },
+        {
+          "option": "重力"
+        },
+        {
+          "option": "粘性阻力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "许多纳米机器人的身体主要使用什么材料？",
+      "options": [
+        {
+          "option": "木头"
+        },
+        {
+          "option": "钢"
+        },
+        {
+          "option": "混凝土"
+        },
+        {
+          "option": "生物相容性聚合物",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "微型机器人通常如何与外部控制器通信？",
+      "options": [
+        {
+          "option": "无线网络"
+        },
+        {
+          "option": "磁场调制",
+          "is_answer": true
+        },
+        {
+          "option": "蓝牙"
+        },
+        {
+          "option": "蜂窝数据"
+        }
+      ]
+    },
+    {
+      "question": "一群纳米机器人一起工作的术语是什么？",
+      "options": [
+        {
+          "option": "宏机器人"
+        },
+        {
+          "option": "隔离单元"
+        },
+        {
+          "option": "单代理系统"
+        },
+        {
+          "option": "群体机器人",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是纳米机器人在牙科领域的潜在应用？",
+      "options": [
+        {
+          "option": "剪发"
+        },
+        {
+          "option": "牙齿修复",
+          "is_answer": true
+        },
+        {
+          "option": "眼科手术"
+        },
+        {
+          "option": "植皮术"
+        }
+      ]
+    },
+    {
+      "question": "为体内纳米机器人提供动力的主要挑战是什么？",
+      "options": [
+        {
+          "option": "能量密度限制",
+          "is_answer": true
+        },
+        {
+          "option": "缺氧"
+        },
+        {
+          "option": "光线太多"
+        },
+        {
+          "option": "高温"
+        }
+      ]
+    },
+    {
+      "question": "使用磁场进行微型机器人控制的主要好处是什么？",
+      "options": [
+        {
+          "option": "高辐射"
+        },
+        {
+          "option": "需要手术"
+        },
+        {
+          "option": "贵"
+        },
+        {
+          "option": "无创且安全",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是微型机器人的关键组件？",
+      "options": [
+        {
+          "option": "煤气罐"
+        },
+        {
+          "option": "方向盘"
+        },
+        {
+          "option": "执行器",
+          "is_answer": true
+        },
+        {
+          "option": "内燃机"
+        }
+      ]
+    },
+    {
+      "question": "Ekso Bionics 在医疗康复中的主要目的是什么？",
+      "options": [
+        {
+          "option": "中风患者的步态恢复",
+          "is_answer": true
+        },
+        {
+          "option": "提高起重能力"
+        },
+        {
+          "option": "监测血压"
+        },
+        {
+          "option": "增强夜间视力"
+        }
+      ]
+    },
+    {
+      "question": "工厂工人通常使用哪种类型的外骨骼来减轻身体压力？",
+      "options": [
+        {
+          "option": "被动弹簧承载",
+          "is_answer": true
+        },
+        {
+          "option": "完全自主的人工智能驱动"
+        },
+        {
+          "option": "水下推进"
+        },
+        {
+          "option": "太空探索服"
+        }
+      ]
+    },
+    {
+      "question": "被动外骨骼在工业环境中的主要优势是什么？",
+      "options": [
+        {
+          "option": "它们不需要外部电源",
+          "is_answer": true
+        },
+        {
+          "option": "它们提供高速运动"
+        },
+        {
+          "option": "他们使用先进的神经网络"
+        },
+        {
+          "option": "它们由液态金属制成"
+        }
+      ]
+    },
+    {
+      "question": "被动外骨骼中常用哪些组件来辅助举重？",
+      "options": [
+        {
+          "option": "核电池"
+        },
+        {
+          "option": "液压泵"
+        },
+        {
+          "option": "喷气发动机"
+        },
+        {
+          "option": "斯普林斯",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "主动外骨骼需要什么才能发挥作用？",
+      "options": [
+        {
+          "option": "电源如电池",
+          "is_answer": true
+        },
+        {
+          "option": "Manual winding"
+        },
+        {
+          "option": "Human muscle power only"
+        },
+        {
+          "option": "Only sunlight"
+        }
+      ]
+    },
+    {
+      "question": "在康复中，外骨骼可以帮助患者恢复什么？",
+      "options": [
+        {
+          "option": "Gait and mobility",
+          "is_answer": true
+        },
+        {
+          "option": "Perfect vision"
+        },
+        {
+          "option": "超人的力量"
+        },
+        {
+          "option": "飞行能力"
+        }
+      ]
+    },
+    {
+      "question": "在物流和仓储中使用外骨骼的主要目标是什么？",
+      "options": [
+        {
+          "option": "减少工人疲劳和伤害",
+          "is_answer": true
+        },
+        {
+          "option": "办公室温度升高"
+        },
+        {
+          "option": "取代所有人类工人"
+        },
+        {
+          "option": "提高互联网速度"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是医疗外骨骼的常见应用？",
+      "options": [
+        {
+          "option": "赛车"
+        },
+        {
+          "option": "Cooking assistance"
+        },
+        {
+          "option": "深海潜水"
+        },
+        {
+          "option": "脊髓损伤康复",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么是“被动”外骨骼？",
+      "options": [
+        {
+          "option": "没有电机或电池的设备",
+          "is_answer": true
+        },
+        {
+          "option": "使用人工智能的设备"
+        },
+        {
+          "option": "纯粹装饰性的装置"
+        },
+        {
+          "option": "需要持续充电的设备"
+        }
+      ]
+    },
+    {
+      "question": "外骨骼如何帮助中风康复？",
+      "options": [
+        {
+          "option": "通过用激光刺激大脑"
+        },
+        {
+          "option": "赋予患者超能力"
+        },
+        {
+          "option": "通过提供重复的步态训练",
+          "is_answer": true
+        },
+        {
+          "option": "通过取代对医生的需求"
+        }
+      ]
+    },
+    {
+      "question": "现代外骨骼的框架常用什么材料？",
+      "options": [
+        {
+          "option": "实心铅"
+        },
+        {
+          "option": "重铁"
+        },
+        {
+          "option": "木头"
+        },
+        {
+          "option": "碳纤维或轻质铝",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "主动外骨骼相对于被动外骨骼的主要优点是什么？",
+      "options": [
+        {
+          "option": "无需维护"
+        },
+        {
+          "option": "重量更轻"
+        },
+        {
+          "option": "成本更低"
+        },
+        {
+          "option": "更大的力量和帮助",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个行业使用外骨骼来帮助工人举起重物？",
+      "options": [
+        {
+          "option": "时尚设计"
+        },
+        {
+          "option": "音乐制作"
+        },
+        {
+          "option": "制造和建筑",
+          "is_answer": true
+        },
+        {
+          "option": "烹饪艺术"
+        }
+      ]
+    },
+    {
+      "question": "使用外骨骼有哪些潜在风险？",
+      "options": [
+        {
+          "option": "增加智力"
+        },
+        {
+          "option": "过度依赖导致肌肉萎缩",
+          "is_answer": true
+        },
+        {
+          "option": "即时减肥"
+        },
+        {
+          "option": "读心术的能力"
+        }
+      ]
+    },
+    {
+      "question": "在医疗外骨骼中，“步态”指的是什么？",
+      "options": [
+        {
+          "option": "四肢的运动模式",
+          "is_answer": true
+        },
+        {
+          "option": "电池寿命"
+        },
+        {
+          "option": "电脑的速度"
+        },
+        {
+          "option": "设备重量"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是工业外骨骼的关键特征？",
+      "options": [
+        {
+          "option": "自动语言翻译"
+        },
+        {
+          "option": "飞行能力"
+        },
+        {
+          "option": "内置咖啡机"
+        },
+        {
+          "option": "符合人体工程学的重复任务支持",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "传感器在主动外骨骼中的作用是什么？",
+      "options": [
+        {
+          "option": "播放音乐"
+        },
+        {
+          "option": "让用户冷静下来"
+        },
+        {
+          "option": "检测用户意图和动作",
+          "is_answer": true
+        },
+        {
+          "option": "录制视频"
+        }
+      ]
+    },
+    {
+      "question": "为什么外骨骼被视为“可穿戴”技术？",
+      "options": [
+        {
+          "option": "因为它们是穿在身上的",
+          "is_answer": true
+        },
+        {
+          "option": "因为它们是看不见的"
+        },
+        {
+          "option": "因为它们足够小，可以放进口袋里"
+        },
+        {
+          "option": "因为它们是由布料制成的"
+        }
+      ]
+    },
+    {
+      "question": "采用外骨骼的常见挑战是什么？",
+      "options": [
+        {
+          "option": "颜色太多"
+        },
+        {
+          "option": "它们使用起来太简单"
+        },
+        {
+          "option": "高成本和舒适度问题",
+          "is_answer": true
+        },
+        {
+          "option": "缺电"
+        }
+      ]
+    },
+    {
+      "question": "哪个研究领域与开发外骨骼最相关？",
+      "options": [
+        {
+          "option": "烹饪艺术"
+        },
+        {
+          "option": "历史"
+        },
+        {
+          "option": "机器人和生物力学",
+          "is_answer": true
+        },
+        {
+          "option": "文学"
+        }
+      ]
+    },
+    {
+      "question": "与化学除草剂相比，使用激光除草机器人的主要优势是什么？",
+      "options": [
+        {
+          "option": "较低的初始购买成本"
+        },
+        {
+          "option": "消除化学径流和土壤污染",
+          "is_answer": true
+        },
+        {
+          "option": "同时收获农作物的能力"
+        },
+        {
+          "option": "更快的运行速度"
+        }
+      ]
+    },
+    {
+      "question": "自动拖拉机最常使用哪种传感器技术来导航田地？",
+      "options": [
+        {
+          "option": "仅热成像"
+        },
+        {
+          "option": "手动操纵杆控制"
+        },
+        {
+          "option": "激光雷达和 GPS",
+          "is_answer": true
+        },
+        {
+          "option": "仅声学传感器"
+        }
+      ]
+    },
+    {
+      "question": "草莓收割机器人通常如何识别成熟的果实？",
+      "options": [
+        {
+          "option": "计算机视觉和色彩分析",
+          "is_answer": true
+        },
+        {
+          "option": "植物上的重量传感器"
+        },
+        {
+          "option": "人工手动输入"
+        },
+        {
+          "option": "射频识别"
+        }
+      ]
+    },
+    {
+      "question": "现代农业中自动拖拉机的主要用途是什么？",
+      "options": [
+        {
+          "option": "减少灌溉需求"
+        },
+        {
+          "option": "无需人工干预即可执行重复性任务",
+          "is_answer": true
+        },
+        {
+          "option": "取代所有农场工人"
+        },
+        {
+          "option": "增加拖拉机的尺寸"
+        }
+      ]
+    },
+    {
+      "question": "对于机器人收割机来说，为了避免损坏苹果等娇嫩水果，哪个组件是必不可少的？",
+      "options": [
+        {
+          "option": "高压吸盘"
+        },
+        {
+          "option": "锋利的切割刀片"
+        },
+        {
+          "option": "软机器人抓手",
+          "is_answer": true
+        },
+        {
+          "option": "重金属爪"
+        }
+      ]
+    },
+    {
+      "question": "小型自主除草机器人最常用什么电源？",
+      "options": [
+        {
+          "option": "柴油发动机"
+        },
+        {
+          "option": "蒸汽动力"
+        },
+        {
+          "option": "压缩空气"
+        },
+        {
+          "option": "充电电池",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为不同作物类型开发机器人收割机的主要挑战是什么？",
+      "options": [
+        {
+          "option": "农场缺电"
+        },
+        {
+          "option": "机器人重量"
+        },
+        {
+          "option": "软件更新成本高"
+        },
+        {
+          "option": "果实形状、大小和位置的变化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "激光除草机器人如何区分农作物和杂草？",
+      "options": [
+        {
+          "option": "人工智能和图像识别",
+          "is_answer": true
+        },
+        {
+          "option": "水分含量分析"
+        },
+        {
+          "option": "土壤pH值测试"
+        },
+        {
+          "option": "手动遥控"
+        }
+      ]
+    },
+    {
+      "question": "使用自动拖拉机进行夜间作业有哪些好处？",
+      "options": [
+        {
+          "option": "作物产量降低"
+        },
+        {
+          "option": "更好的土壤质量"
+        },
+        {
+          "option": "提高运营效率",
+          "is_answer": true
+        },
+        {
+          "option": "减少对 GPS 的需求"
+        }
+      ]
+    },
+    {
+      "question": "“末端执行器”在机器人收割中的作用是什么？",
+      "options": [
+        {
+          "option": "抓住并分离水果",
+          "is_answer": true
+        },
+        {
+          "option": "导航拖拉机"
+        },
+        {
+          "option": "绘制该字段的地图"
+        },
+        {
+          "option": "为机器人提供动力"
+        }
+      ]
+    },
+    {
+      "question": "为什么自动拖拉机被认为比传统拖拉机更安全？",
+      "options": [
+        {
+          "option": "他们更快"
+        },
+        {
+          "option": "它们的维护成本更低"
+        },
+        {
+          "option": "他们不需要燃料"
+        },
+        {
+          "option": "它们消除了操作员的疲劳和错误",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当前激光除草技术的主要局限性是什么？",
+      "options": [
+        {
+          "option": "它只在黑暗中起作用"
+        },
+        {
+          "option": "能耗高",
+          "is_answer": true
+        },
+        {
+          "option": "需要持续的人工监督"
+        },
+        {
+          "option": "它会杀死庄稼"
+        }
+      ]
+    },
+    {
+      "question": "哪种技术可以让机器人收割机在各种光照条件下工作？",
+      "options": [
+        {
+          "option": "机械传感器"
+        },
+        {
+          "option": "人体手电筒"
+        },
+        {
+          "option": "简单的镜子"
+        },
+        {
+          "option": "多光谱相机",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用机器人技术进行精准农业的主要目标是什么？",
+      "options": [
+        {
+          "option": "优化资源利用并提高产量",
+          "is_answer": true
+        },
+        {
+          "option": "减少农作物种植数量"
+        },
+        {
+          "option": "让农业看起来现代化"
+        },
+        {
+          "option": "增加农药的使用"
+        }
+      ]
+    },
+    {
+      "question": "自动拖拉机如何与其他农机通讯？",
+      "options": [
+        {
+          "option": "手势信号"
+        },
+        {
+          "option": "无线通信协议（V2V）",
+          "is_answer": true
+        },
+        {
+          "option": "物理电缆"
+        },
+        {
+          "option": "广播电台"
+        }
+      ]
+    },
+    {
+      "question": "使用机器人收割机进行夜间收割有什么好处？",
+      "options": [
+        {
+          "option": "无需电池"
+        },
+        {
+          "option": "更容易看到果实"
+        },
+        {
+          "option": "机器人在黑暗中工作速度更快"
+        },
+        {
+          "option": "较低的温度可保持水果品质",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个功能对于机器人绕过田野中的障碍物至关重要？",
+      "options": [
+        {
+          "option": "明亮的油漆颜色"
+        },
+        {
+          "option": "大轮胎"
+        },
+        {
+          "option": "高速发动机"
+        },
+        {
+          "option": "障碍物检测和规避系统",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "用激光机器人取代化学除草机对环境的主要影响是什么？",
+      "options": [
+        {
+          "option": "噪音污染加剧"
+        },
+        {
+          "option": "土壤侵蚀加剧"
+        },
+        {
+          "option": "减少土壤和水污染",
+          "is_answer": true
+        },
+        {
+          "option": "更高的碳排放"
+        }
+      ]
+    },
+    {
+      "question": "机器人收割机在操作过程中收集哪些类型的数据？",
+      "options": [
+        {
+          "option": "天气预报"
+        },
+        {
+          "option": "产量图和水果质量数据",
+          "is_answer": true
+        },
+        {
+          "option": "股票市场价格"
+        },
+        {
+          "option": "农民个人信息"
+        }
+      ]
+    },
+    {
+      "question": "“选择性”除草机器人的主要功能是什么？",
+      "options": [
+        {
+          "option": "将化学品喷洒在所有东西上"
+        },
+        {
+          "option": "删除连续的所有植物"
+        },
+        {
+          "option": "去收获庄稼"
+        },
+        {
+          "option": "以杂草为目标，同时保持农作物不受伤害",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "群体机器人的主要特点是什么？",
+      "options": [
+        {
+          "option": "单台大功率机器人"
+        },
+        {
+          "option": "人工遥控"
+        },
+        {
+          "option": "分散控制",
+          "is_answer": true
+        },
+        {
+          "option": "集中指挥"
+        }
+      ]
+    },
+    {
+      "question": "哪种生物系统经常激发群体机器人技术？",
+      "options": [
+        {
+          "option": "植物根系生长"
+        },
+        {
+          "option": "蚁群",
+          "is_answer": true
+        },
+        {
+          "option": "哺乳动物神经系统"
+        },
+        {
+          "option": "掠夺性狩猎模式"
+        }
+      ]
+    },
+    {
+      "question": "群体机器人技术中的“千机器人”是什么？",
+      "options": [
+        {
+          "option": "一种无人机传感器"
+        },
+        {
+          "option": "一款机器人仿真软件"
+        },
+        {
+          "option": "单个大型工业机器人"
+        },
+        {
+          "option": "一大群小型、简单的机器人",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "去中心化集群系统的主要优点是什么？",
+      "options": [
+        {
+          "option": "单位能耗更低"
+        },
+        {
+          "option": "更快的个体移动速度"
+        },
+        {
+          "option": "鲁棒性和容错性",
+          "is_answer": true
+        },
+        {
+          "option": "更高的个体处理能力"
+        }
+      ]
+    },
+    {
+      "question": "群体中的各个机器人通常如何通信？",
+      "options": [
+        {
+          "option": "与邻居的本地互动",
+          "is_answer": true
+        },
+        {
+          "option": "有线网络连接"
+        },
+        {
+          "option": "集中服务器广播"
+        },
+        {
+          "option": "直接卫星链接"
+        }
+      ]
+    },
+    {
+      "question": "什么是群体机器人中的“紧急行为”？",
+      "options": [
+        {
+          "option": "预先编程的任务序列"
+        },
+        {
+          "option": "群体的物理分解"
+        },
+        {
+          "option": "机器人出现故障"
+        },
+        {
+          "option": "简单规则产生复杂模式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了在某些机器人发生故障时群体维持功能的能力？",
+      "options": [
+        {
+          "option": "线性度"
+        },
+        {
+          "option": "集中化"
+        },
+        {
+          "option": "可扩展性",
+          "is_answer": true
+        },
+        {
+          "option": "同步性"
+        }
+      ]
+    },
+    {
+      "question": "群体机器人技术的常见应用是什么？",
+      "options": [
+        {
+          "option": "人体手术"
+        },
+        {
+          "option": "深海深岩心钻探"
+        },
+        {
+          "option": "个人家庭娱乐"
+        },
+        {
+          "option": "搜救行动",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在群体机器人技术中，“自组织”指的是什么？",
+      "options": [
+        {
+          "option": "自发秩序，无需外部控制",
+          "is_answer": true
+        },
+        {
+          "option": "机器人自行充电"
+        },
+        {
+          "option": "机器人修复自己的硬件"
+        },
+        {
+          "option": "机器人选择自己的任务"
+        }
+      ]
+    },
+    {
+      "question": "群体中单个机器人的主要限制是什么？",
+      "options": [
+        {
+          "option": "复杂的内部编程"
+        },
+        {
+          "option": "每单位成本高"
+        },
+        {
+          "option": "个人能力有限",
+          "is_answer": true
+        },
+        {
+          "option": "物理尺寸大"
+        }
+      ]
+    },
+    {
+      "question": "使用数千个机器人的主要好处是什么？",
+      "options": [
+        {
+          "option": "单点故障"
+        },
+        {
+          "option": "任务的统一性"
+        },
+        {
+          "option": "个人速度"
+        },
+        {
+          "option": "集体智慧",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“stigmergy”在群体机器人技术中的作用是什么？",
+      "options": [
+        {
+          "option": "通过环境间接协调",
+          "is_answer": true
+        },
+        {
+          "option": "通过无线电直接通信"
+        },
+        {
+          "option": "集中任务分配"
+        },
+        {
+          "option": "人在环控制"
+        }
+      ]
+    },
+    {
+      "question": "Kilobots 经常展示什么形状形成能力？",
+      "options": [
+        {
+          "option": "水下导航"
+        },
+        {
+          "option": "人形行走"
+        },
+        {
+          "option": "飞行编队"
+        },
+        {
+          "option": "自组装成复杂的图案",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么群体机器人技术被认为是可扩展的？",
+      "options": [
+        {
+          "option": "添加更多单元不需要改变控制逻辑",
+          "is_answer": true
+        },
+        {
+          "option": "该系统需要一个中央超级计算机"
+        },
+        {
+          "option": "它仅适用于固定数量的机器人"
+        },
+        {
+          "option": "每个机器人都非常昂贵"
+        }
+      ]
+    },
+    {
+      "question": "Kilobots 的主要通信方式是什么？",
+      "options": [
+        {
+          "option": "超声波"
+        },
+        {
+          "option": "无线网络"
+        },
+        {
+          "option": "蓝牙"
+        },
+        {
+          "option": "红外线灯",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果群体中的一个机器人出现故障会发生什么？",
+      "options": [
+        {
+          "option": "蜂群失去记忆"
+        },
+        {
+          "option": "整个集群关闭"
+        },
+        {
+          "option": "蜂群继续发挥作用",
+          "is_answer": true
+        },
+        {
+          "option": "群需要重新启动"
+        }
+      ]
+    },
+    {
+      "question": "哪个研究领域与群体机器人技术最密切相关？",
+      "options": [
+        {
+          "option": "地质学"
+        },
+        {
+          "option": "天体物理学"
+        },
+        {
+          "option": "仿生工程",
+          "is_answer": true
+        },
+        {
+          "option": "经典力学"
+        }
+      ]
+    },
+    {
+      "question": "机器人领域集体智慧的主要目标是什么？",
+      "options": [
+        {
+          "option": "通过合作解决复杂问题",
+          "is_answer": true
+        },
+        {
+          "option": "减少所需机器人的数量"
+        },
+        {
+          "option": "消除对传感器的需求"
+        },
+        {
+          "option": "增加单个机器人的尺寸"
+        }
+      ]
+    },
+    {
+      "question": "什么是机器人技术中的“群”？",
+      "options": [
+        {
+          "option": "用于数据分析的软件程序"
+        },
+        {
+          "option": "一组由一个人控制的机器人"
+        },
+        {
+          "option": "大量自主代理",
+          "is_answer": true
+        },
+        {
+          "option": "具有多个手臂的单个机器人"
+        }
+      ]
+    },
+    {
+      "question": "在群体中使用简单的机器人有什么好处？",
+      "options": [
+        {
+          "option": "执行复杂的个人任务的能力"
+        },
+        {
+          "option": "成本低、可靠性高",
+          "is_answer": true
+        },
+        {
+          "option": "电池寿命长"
+        },
+        {
+          "option": "高处理能力"
+        }
+      ]
+    },
+    {
+      "question": "关于致命自主武器系统 (LAWS) 的主要道德问题是什么？",
+      "options": [
+        {
+          "option": "这些武器无法在极端天气下运行"
+        },
+        {
+          "option": "人类对生死决定缺乏有意义的控制",
+          "is_answer": true
+        },
+        {
+          "option": "这些武器有可能被平民黑客入侵"
+        },
+        {
+          "option": "制造这些武器的成本很高"
+        }
+      ]
+    },
+    {
+      "question": "哪项国际法原则要求武器区分战斗人员和平民？",
+      "options": [
+        {
+          "option": "军事必要性原则"
+        },
+        {
+          "option": "比例原则"
+        },
+        {
+          "option": "人道原则"
+        },
+        {
+          "option": "区分原则",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "机器取代人类劳动的经济现象用什么术语来形容？",
+      "options": [
+        {
+          "option": "技术性失业",
+          "is_answer": true
+        },
+        {
+          "option": "恶性通货膨胀"
+        },
+        {
+          "option": "市场饱和"
+        },
+        {
+          "option": "经济停滞"
+        }
+      ]
+    },
+    {
+      "question": "哪个概念表明自治系统应该对其行为负责？",
+      "options": [
+        {
+          "option": "算法问责",
+          "is_answer": true
+        },
+        {
+          "option": "人在回路"
+        },
+        {
+          "option": "数字主权"
+        },
+        {
+          "option": "技术决定论"
+        }
+      ]
+    },
+    {
+      "question": "什么是自主武器中的“人在环”模型？",
+      "options": [
+        {
+          "option": "机器由远程服务器控制"
+        },
+        {
+          "option": "每一次致命打击都必须由人类授权",
+          "is_answer": true
+        },
+        {
+          "option": "该机器仅在训练环境中运行"
+        },
+        {
+          "option": "机器完全独立运行"
+        }
+      ]
+    },
+    {
+      "question": "哪个行业最容易因人工智能和机器人技术而遭受劳动力流失？",
+      "options": [
+        {
+          "option": "制造和日常体力劳动",
+          "is_answer": true
+        },
+        {
+          "option": "高层政治外交"
+        },
+        {
+          "option": "创意艺术与哲学"
+        },
+        {
+          "option": "科学研究与开发"
+        }
+      ]
+    },
+    {
+      "question": "自治系统中“算法偏差”的主要风险是什么？",
+      "options": [
+        {
+          "option": "系统运行速度太慢"
+        },
+        {
+          "option": "基于有缺陷的数据的不公平或歧视性定位",
+          "is_answer": true
+        },
+        {
+          "option": "系统无法连接到互联网"
+        },
+        {
+          "option": "系统需要太多电力"
+        }
+      ]
+    },
+    {
+      "question": "“全民基本收入”（UBI）旨在在自动化背景下解决什么问题？",
+      "options": [
+        {
+          "option": "工业机器人升级成本"
+        },
+        {
+          "option": "工作流失造成经济不稳定",
+          "is_answer": true
+        },
+        {
+          "option": "全球贸易下降"
+        },
+        {
+          "option": "缺乏软件工程师"
+        }
+      ]
+    },
+    {
+      "question": "哪个国际机构就禁止全自动武器进行过讨论？",
+      "options": [
+        {
+          "option": "联合国（UN）",
+          "is_answer": true
+        },
+        {
+          "option": "世界卫生组织 (WHO)"
+        },
+        {
+          "option": "世界贸易组织（WTO）"
+        },
+        {
+          "option": "国际货币基金组织（IMF）"
+        }
+      ]
+    },
+    {
+      "question": "自主武器的“责任差距”是什么？",
+      "options": [
+        {
+          "option": "缺乏研究经费"
+        },
+        {
+          "option": "军用技术与民用技术的差距"
+        },
+        {
+          "option": "操作者与武器之间的距离"
+        },
+        {
+          "option": "机器造成伤害的法律责任难以追究",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "自动化如何影响工人的议价能力？",
+      "options": [
+        {
+          "option": "它通过提高工资来加强它"
+        },
+        {
+          "option": "它迫使公司雇用更多的人"
+        },
+        {
+          "option": "它常常通过使劳动力容易被替代而削弱它",
+          "is_answer": true
+        },
+        {
+          "option": "对劳动力没有影响"
+        }
+      ]
+    },
+    {
+      "question": "机器人技术中的“双重用途”技术是什么？",
+      "options": [
+        {
+          "option": "使用两种电源的技术"
+        },
+        {
+          "option": "可用于民用和军事目的的技术",
+          "is_answer": true
+        },
+        {
+          "option": "需要两名操作员的技术"
+        },
+        {
+          "option": "在两个不同国家使用的技术"
+        }
+      ]
+    },
+    {
+      "question": "哪种道德框架强调通常应用于人工智能安全的行为的后果？",
+      "options": [
+        {
+          "option": "道义论"
+        },
+        {
+          "option": "功利主义",
+          "is_answer": true
+        },
+        {
+          "option": "美德伦理"
+        },
+        {
+          "option": "存在主义"
+        }
+      ]
+    },
+    {
+      "question": "“阻止杀手机器人”活动的主要目标是什么？",
+      "options": [
+        {
+          "option": "禁止完全自主武器系统",
+          "is_answer": true
+        },
+        {
+          "option": "增加机器人研究经费"
+        },
+        {
+          "option": "鼓励开发更快的机器人"
+        },
+        {
+          "option": "推广机器人在学校的使用"
+        }
+      ]
+    },
+    {
+      "question": "人工智能驱动的自动化如何带来“再培训”？",
+      "options": [
+        {
+          "option": "让所有工作都变得过时"
+        },
+        {
+          "option": "通过提高退休年龄"
+        },
+        {
+          "option": "要求员工学习新角色的新技能",
+          "is_answer": true
+        },
+        {
+          "option": "通过消除任何人类培训的需要"
+        }
+      ]
+    },
+    {
+      "question": "人工智能决策中的“黑匣子”问题是什么？",
+      "options": [
+        {
+          "option": "机器人底盘颜色"
+        },
+        {
+          "option": "人工智能无法处理大数据"
+        },
+        {
+          "option": "AI硬件的物理尺寸"
+        },
+        {
+          "option": "无法解释人工智能如何做出特定决定",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是自主系统在战争中的潜在好处？",
+      "options": [
+        {
+          "option": "降低攻击精度"
+        },
+        {
+          "option": "让战争持续得更长久"
+        },
+        {
+          "option": "降低己方士兵的风险",
+          "is_answer": true
+        },
+        {
+          "option": "伤亡总数增加"
+        }
+      ]
+    },
+    {
+      "question": "什么是“技术性失业”？",
+      "options": [
+        {
+          "option": "因缺乏教育而失业"
+        },
+        {
+          "option": "技术变革导致失业",
+          "is_answer": true
+        },
+        {
+          "option": "经济衰退导致失业"
+        },
+        {
+          "option": "自然灾害造成的失业"
+        }
+      ]
+    },
+    {
+      "question": "关于人工智能“军备竞赛”的主要担忧是什么？",
+      "options": [
+        {
+          "option": "各国在未经安全测试的情况下急于部署人工智能武器",
+          "is_answer": true
+        },
+        {
+          "option": "AI人才招聘难点"
+        },
+        {
+          "option": "软件开发成本高"
+        },
+        {
+          "option": "打造最快超级计算机的竞赛"
+        }
+      ]
+    },
+    {
+      "question": "哪项道德原则表明人工智能的设计应该造福人类？",
+      "options": [
+        {
+          "option": "行善",
+          "is_answer": true
+        },
+        {
+          "option": "正义"
+        },
+        {
+          "option": "自主性"
+        },
+        {
+          "option": "非恶意"
+        }
+      ]
+    },
+    {
+      "question": "将 RT-2 等视觉语言模型 (VLM) 集成到移动机器人中的主要目的是什么？",
+      "options": [
+        {
+          "option": "减轻机器人底盘的重量"
+        },
+        {
+          "option": "增加机器人的电池容量"
+        },
+        {
+          "option": "提高机器人抓手的物理强度"
+        },
+        {
+          "option": "通过自然语言实现零样本任务执行",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在机器人任务执行的背景下，“零射击”意味着什么？",
+      "options": [
+        {
+          "option": "机器人零秒完成任务"
+        },
+        {
+          "option": "机器人使用零传感器进行导航"
+        },
+        {
+          "option": "机器人需要零电力才能运行"
+        },
+        {
+          "option": "机器人无需事先接受针对该任务的专门训练即可执行任务",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个组件允许机器人理解视觉输入并将其映射到动作？",
+      "options": [
+        {
+          "option": "视觉语言模型 (VLM)",
+          "is_answer": true
+        },
+        {
+          "option": "机械变速箱"
+        },
+        {
+          "option": "液压执行器"
+        },
+        {
+          "option": "热传感器"
+        }
+      ]
+    },
+    {
+      "question": "什么是“通用移动操纵”？",
+      "options": [
+        {
+          "option": "只能直线移动的机器人"
+        },
+        {
+          "option": "机器人在不同环境中导航和操纵各种物体的能力",
+          "is_answer": true
+        },
+        {
+          "option": "执行单个预编程任务的机器人"
+        },
+        {
+          "option": "专为工厂装配线设计的机器人"
+        }
+      ]
+    },
+    {
+      "question": "VLM 如何提高机器人适应性？",
+      "options": [
+        {
+          "option": "通过提供对环境的语义理解",
+          "is_answer": true
+        },
+        {
+          "option": "通过减少软件更新的需要"
+        },
+        {
+          "option": "通过使机器人防水"
+        },
+        {
+          "option": "通过提高机器人的物理速度"
+        }
+      ]
+    },
+    {
+      "question": "“体现”在现代机器人技术中的作用是什么？",
+      "options": [
+        {
+          "option": "为机器人创建一个像人一样的面孔"
+        },
+        {
+          "option": "增加机器人的内存存储"
+        },
+        {
+          "option": "将人工智能模型连接到物理硬件以进行现实世界的交互",
+          "is_answer": true
+        },
+        {
+          "option": "降低制造成本"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一项是移动操控的关键挑战？",
+      "options": [
+        {
+          "option": "处理非结构化和动态环境",
+          "is_answer": true
+        },
+        {
+          "option": "缺电"
+        },
+        {
+          "option": "机器人重量"
+        },
+        {
+          "option": "机器人的颜色"
+        }
+      ]
+    },
+    {
+      "question": "RT-2 中的“多式联运”是什么意思？",
+      "options": [
+        {
+          "option": "使用多块电池"
+        },
+        {
+          "option": "连接到多个 Wi-Fi 网络"
+        },
+        {
+          "option": "同时处理文本和图像等多种类型的数据",
+          "is_answer": true
+        },
+        {
+          "option": "拥有多个机械臂"
+        }
+      ]
+    },
+    {
+      "question": "为什么使用自然语言作为机器人的界面？",
+      "options": [
+        {
+          "option": "实现直观的人机通信",
+          "is_answer": true
+        },
+        {
+          "option": "让机器人看起来更聪明"
+        },
+        {
+          "option": "提高机器人的处理速度"
+        },
+        {
+          "option": "减少对传感器的需求"
+        }
+      ]
+    },
+    {
+      "question": "基于 VLM 的机器人技术中的“令牌”是什么？",
+      "options": [
+        {
+          "option": "机器人的安全密钥"
+        },
+        {
+          "option": "传感器的一种"
+        },
+        {
+          "option": "用于为机器人提供动力的物理硬币"
+        },
+        {
+          "option": "由模型处理的离散数据单元",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种技术使机器人能够从互联网规模的数据中学习？",
+      "options": [
+        {
+          "option": "模拟电路"
+        },
+        {
+          "option": "机械滑轮"
+        },
+        {
+          "option": "大型语言模型 (LLM)",
+          "is_answer": true
+        },
+        {
+          "option": "简单逻辑门"
+        }
+      ]
+    },
+    {
+      "question": "“零样本”泛化有什么好处？",
+      "options": [
+        {
+          "option": "机器人永远不需要充电"
+        },
+        {
+          "option": "机器人的制造成本更低"
+        },
+        {
+          "option": "机器人可以执行以前从未见过的任务",
+          "is_answer": true
+        },
+        {
+          "option": "机器人尺寸更小"
+        }
+      ]
+    },
+    {
+      "question": "移动机器人导航常用的传感器有哪些？",
+      "options": [
+        {
+          "option": "温度计"
+        },
+        {
+          "option": "仅扬声器"
+        },
+        {
+          "option": "激光雷达",
+          "is_answer": true
+        },
+        {
+          "option": "仅麦克风"
+        }
+      ]
+    },
+    {
+      "question": "为什么“语义”理解对机器人很重要？",
+      "options": [
+        {
+          "option": "让机器人看起来丰富多彩"
+        },
+        {
+          "option": "减少机器人的电池使用量"
+        },
+        {
+          "option": "理解物体和指令的含义和上下文",
+          "is_answer": true
+        },
+        {
+          "option": "增加机器人的重量"
+        }
+      ]
+    },
+    {
+      "question": "RT-2 模型的主要输出是什么？",
+      "options": [
+        {
+          "option": "打印文件"
+        },
+        {
+          "option": "机器人动作（例如电机命令）",
+          "is_answer": true
+        },
+        {
+          "option": "热图"
+        },
+        {
+          "option": "一段录音"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是移动机械手的物理组件？",
+      "options": [
+        {
+          "option": "云服务器"
+        },
+        {
+          "option": "互联网浏览器"
+        },
+        {
+          "option": "末端执行器（夹具）",
+          "is_answer": true
+        },
+        {
+          "option": "电子邮件客户端"
+        }
+      ]
+    },
+    {
+      "question": "与传统的硬编码编程相比，使用 VLM 的主要优点是什么？",
+      "options": [
+        {
+          "option": "物理尺寸更小"
+        },
+        {
+          "option": "灵活地处理新的、看不见的任务",
+          "is_answer": true
+        },
+        {
+          "option": "电池充电速度更快"
+        },
+        {
+          "option": "更低的硬件成本"
+        }
+      ]
+    },
+    {
+      "question": "机器人人工智能中的“推理”指的是什么？",
+      "options": [
+        {
+          "option": "电池充电过程"
+        },
+        {
+          "option": "建造机器人的过程"
+        },
+        {
+          "option": "运行经过训练的模型来做出预测或决策的过程",
+          "is_answer": true
+        },
+        {
+          "option": "清洁机器人的流程"
+        }
+      ]
+    },
+    {
+      "question": "机器人如何感知周围环境？",
+      "options": [
+        {
+          "option": "通过读书"
+        },
+        {
+          "option": "通过摄像头、激光雷达和深度传感器等传感器",
+          "is_answer": true
+        },
+        {
+          "option": "仅使用指南针"
+        },
+        {
+          "option": "通过听广播"
+        }
+      ]
+    },
+    {
+      "question": "“通用”机器人的目标是什么？",
+      "options": [
+        {
+          "option": "创造能够执行多种任务的机器人",
+          "is_answer": true
+        },
+        {
+          "option": "创造只清洁地板的机器人"
+        },
+        {
+          "option": "创建只粉刷墙壁的机器人"
+        },
+        {
+          "option": "创建只搬运箱子的机器人"
+        }
+      ]
+    },
+    {
+      "question": "哪个组件充当机器人的“大脑”，处理传感器数据并执行命令？",
+      "options": [
+        {
+          "option": "执行器"
+        },
+        {
+          "option": "末端执行器"
+        },
+        {
+          "option": "微控制器",
+          "is_answer": true
+        },
+        {
+          "option": "机箱"
+        }
+      ]
+    },
+    {
+      "question": "机器人系统中执行器的主要功能是什么？",
+      "options": [
+        {
+          "option": "处理逻辑"
+        },
+        {
+          "option": "产生运动",
+          "is_answer": true
+        },
+        {
+          "option": "感知环境"
+        },
+        {
+          "option": "储存电力"
+        }
+      ]
+    }
+  ]
+}
