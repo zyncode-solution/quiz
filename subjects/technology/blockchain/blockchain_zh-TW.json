@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "哪種演算法主要用於比特幣的數位簽章？",
+      "options": [
+        {
+          "option": "AES"
+        },
+        {
+          "option": "RSA"
+        },
+        {
+          "option": "SHA-256"
+        },
+        {
+          "option": "電子CDSA",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "私鑰在加密貨幣交易中的主要作用是什麼？",
+      "options": [
+        {
+          "option": "用於儲存用戶密碼"
+        },
+        {
+          "option": "生成區塊哈希"
+        },
+        {
+          "option": "簽署交易",
+          "is_answer": true
+        },
+        {
+          "option": "加密區塊鏈"
+        }
+      ]
+    },
+    {
+      "question": "secp256k1 標準中具體使用哪一條曲線？",
+      "options": [
+        {
+          "option": "蒙哥馬利曲線"
+        },
+        {
+          "option": "維爾斯特拉斯曲線"
+        },
+        {
+          "option": "愛德華茲曲線"
+        },
+        {
+          "option": "科布利茲曲線",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "比特幣的錢包地址是如何得出的？",
+      "options": [
+        {
+          "option": "從私鑰"
+        },
+        {
+          "option": "從交易哈希"
+        },
+        {
+          "option": "從公鑰",
+          "is_answer": true
+        },
+        {
+          "option": "從區塊頭"
+        }
+      ]
+    },
+    {
+      "question": "如果用戶遺失私鑰會發生什麼事？",
+      "options": [
+        {
+          "option": "公鑰被刪除"
+        },
+        {
+          "option": "錢包地址發生變化"
+        },
+        {
+          "option": "區塊鏈重置"
+        },
+        {
+          "option": "資金變得無法使用",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在非對稱密碼學中，公鑰和私鑰之間的關係是什麼？",
+      "options": [
+        {
+          "option": "相同"
+        },
+        {
+          "option": "獨立"
+        },
+        {
+          "option": "隨機生成"
+        },
+        {
+          "option": "數學關聯",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "數位簽章能證明什麼？",
+      "options": [
+        {
+          "option": "交易速度"
+        },
+        {
+          "option": "使用者身分"
+        },
+        {
+          "option": "所有權和誠信",
+          "is_answer": true
+        },
+        {
+          "option": "網路延遲"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 secp256k1 曲線的屬性？",
+      "options": [
+        {
+          "option": "用於對稱加密"
+        },
+        {
+          "option": "不確定性"
+        },
+        {
+          "option": "簽單效率高",
+          "is_answer": true
+        },
+        {
+          "option": "無限密鑰長度"
+        }
+      ]
+    },
+    {
+      "question": "公鑰可以從私鑰推導出來嗎？",
+      "options": [
+        {
+          "option": "是的，透過橢圓曲線乘法",
+          "is_answer": true
+        },
+        {
+          "option": "僅需密碼"
+        },
+        {
+          "option": "不，這是不可能的"
+        },
+        {
+          "option": "只能透過網路"
+        }
+      ]
+    },
+    {
+      "question": "公鑰的主要用途是什麼？",
+      "options": [
+        {
+          "option": "加密私鑰"
+        },
+        {
+          "option": "儲存餘額"
+        },
+        {
+          "option": "驗證簽名",
+          "is_answer": true
+        },
+        {
+          "option": "簽署交易"
+        }
+      ]
+    },
+    {
+      "question": "secp256k1 中私鑰的長度是多少？",
+      "options": [
+        {
+          "option": "512位"
+        },
+        {
+          "option": "128位"
+        },
+        {
+          "option": "1024 位"
+        },
+        {
+          "option": "256位",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種數學運算是 ECDSA 安全性的基礎？",
+      "options": [
+        {
+          "option": "模冪"
+        },
+        {
+          "option": "矩陣求逆"
+        },
+        {
+          "option": "質因數分解"
+        },
+        {
+          "option": "橢圓曲線離散對數問題",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "加密錢包中的「種子短語」有什麼用？",
+      "options": [
+        {
+          "option": "識別使用者身份"
+        },
+        {
+          "option": "加密公鑰"
+        },
+        {
+          "option": "恢復私鑰",
+          "is_answer": true
+        },
+        {
+          "option": "為了加快交易速度"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是公鑰的有效表示？",
+      "options": [
+        {
+          "option": "一個12個字的短語"
+        },
+        {
+          "option": "電子郵件地址"
+        },
+        {
+          "option": "一個簡單的密碼"
+        },
+        {
+          "option": "壓縮或未壓縮的十六進位字串",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "secp256k1 中的「k」代表什麼？",
+      "options": [
+        {
+          "option": "科布利茲",
+          "is_answer": true
+        },
+        {
+          "option": "鑰匙"
+        },
+        {
+          "option": "氪"
+        },
+        {
+          "option": "核心"
+        }
+      ]
+    },
+    {
+      "question": "為什麼對於區塊鏈來說 ECDSA 比 RSA 更受青睞？",
+      "options": [
+        {
+          "option": "更簡單的數學"
+        },
+        {
+          "option": "更小的鑰匙尺寸",
+          "is_answer": true
+        },
+        {
+          "option": "安全性更高"
+        },
+        {
+          "option": "解密速度更快"
+        }
+      ]
+    },
+    {
+      "question": "公鑰在交易中的作用是什麼？",
+      "options": [
+        {
+          "option": "建立交易"
+        },
+        {
+          "option": "儲存私鑰"
+        },
+        {
+          "option": "開採區塊"
+        },
+        {
+          "option": "驗證寄件者的簽名",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果簽章無效會怎樣？",
+      "options": [
+        {
+          "option": "私鑰被鎖定"
+        },
+        {
+          "option": "網路關閉"
+        },
+        {
+          "option": "交易被拒絕",
+          "is_answer": true
+        },
+        {
+          "option": "公鑰已更改"
+        }
+      ]
+    },
+    {
+      "question": "公鑰對網路可見嗎？",
+      "options": [
+        {
+          "option": "僅適用於寄件者"
+        },
+        {
+          "option": "僅在採礦期間"
+        },
+        {
+          "option": "不，它是隱藏的"
+        },
+        {
+          "option": "是的，它是公開的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "非對稱密碼學的主要優點是什麼？",
+      "options": [
+        {
+          "option": "安全金鑰交換而不共享秘密",
+          "is_answer": true
+        },
+        {
+          "option": "更快的資料傳輸"
+        },
+        {
+          "option": "較低的儲存要求"
+        },
+        {
+          "option": "無需鑰匙"
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈中加密哈希的主要目的是什麼？",
+      "options": [
+        {
+          "option": "確保資料完整性和連結塊",
+          "is_answer": true
+        },
+        {
+          "option": "提高網路速度"
+        },
+        {
+          "option": "儲存大型媒體文件"
+        },
+        {
+          "option": "對用戶密碼進行加密"
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈主要採用哪種網路架構？",
+      "options": [
+        {
+          "option": "點對點 (P2P)",
+          "is_answer": true
+        },
+        {
+          "option": "主機-終端"
+        },
+        {
+          "option": "集中樞紐"
+        },
+        {
+          "option": "客戶端-伺服器"
+        }
+      ]
+    },
+    {
+      "question": "在區塊鏈背景下，「不變性」一詞意味著什麼？",
+      "options": [
+        {
+          "option": "數據會定期刪除"
+        },
+        {
+          "option": "資料儲存在中央資料庫中"
+        },
+        {
+          "option": "資料只能由管理員存取"
+        },
+        {
+          "option": "資料一旦記錄就無法更改",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "是什麼將區塊鏈中的一個區塊與前一個區塊連結起來？",
+      "options": [
+        {
+          "option": "共享金鑰"
+        },
+        {
+          "option": "僅時間戳"
+        },
+        {
+          "option": "前一個區塊的哈希值",
+          "is_answer": true
+        },
+        {
+          "option": "網路管理員的數位簽名"
+        }
+      ]
+    },
+    {
+      "question": "區塊的哪個部分包含交易詳細資訊？",
+      "options": [
+        {
+          "option": "起源"
+        },
+        {
+          "option": "身體",
+          "is_answer": true
+        },
+        {
+          "option": "標題"
+        },
+        {
+          "option": "共識"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「分散式帳本」？",
+      "options": [
+        {
+          "option": "由一個實體管理的私人資料庫"
+        },
+        {
+          "option": "實體會計帳簿"
+        },
+        {
+          "option": "跨多個站點共享和同步的資料庫",
+          "is_answer": true
+        },
+        {
+          "option": "雲端儲存服務"
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈的第一個區塊叫什麼？",
+      "options": [
+        {
+          "option": "零區塊"
+        },
+        {
+          "option": "根塊"
+        },
+        {
+          "option": "主區塊"
+        },
+        {
+          "option": "創世區塊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 P2P 網路中，誰來驗證交易？",
+      "options": [
+        {
+          "option": "中央銀行"
+        },
+        {
+          "option": "政府"
+        },
+        {
+          "option": "網路節點",
+          "is_answer": true
+        },
+        {
+          "option": "單一管理員"
+        }
+      ]
+    },
+    {
+      "question": "區塊頭通常包含什麼？",
+      "options": [
+        {
+          "option": "歷史交易記錄"
+        },
+        {
+          "option": "使用者密碼和私鑰"
+        },
+        {
+          "option": "元資料、前一個區塊的雜湊值和 Merkle 根",
+          "is_answer": true
+        },
+        {
+          "option": "個人身分證明文件"
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈的哪些屬性可以防止雙重支出？",
+      "options": [
+        {
+          "option": "共識機制",
+          "is_answer": true
+        },
+        {
+          "option": "加密"
+        },
+        {
+          "option": "高儲存容量"
+        },
+        {
+          "option": "使用者匿名"
+        }
+      ]
+    },
+    {
+      "question": "什麼是區塊鏈網路中的「節點」？",
+      "options": [
+        {
+          "option": "安全漏洞"
+        },
+        {
+          "option": "參與網路的計算機",
+          "is_answer": true
+        },
+        {
+          "option": "區塊儲存設備"
+        },
+        {
+          "option": "加密貨幣的一種"
+        }
+      ]
+    },
+    {
+      "question": "Merkle Tree 在區塊中的作用是什麼？",
+      "options": [
+        {
+          "option": "有效匯總所有交易",
+          "is_answer": true
+        },
+        {
+          "option": "管理用戶帳戶"
+        },
+        {
+          "option": "連接到網路"
+        },
+        {
+          "option": "加密區塊內容"
+        }
+      ]
+    },
+    {
+      "question": "為什麼區塊鏈被認為是「去中心化的」？",
+      "options": [
+        {
+          "option": "沒有任何一個實體控制整個網絡",
+          "is_answer": true
+        },
+        {
+          "option": "它託管在單一伺服器上"
+        },
+        {
+          "option": "它需要一個中央權威來運作"
+        },
+        {
+          "option": "它僅供政府使用"
+        }
+      ]
+    },
+    {
+      "question": "如果區塊的資料被修改會發生什麼事？",
+      "options": [
+        {
+          "option": "網路自動更新"
+        },
+        {
+          "option": "交易被逆轉"
+        },
+        {
+          "option": "哈希改變，破壞鏈",
+          "is_answer": true
+        },
+        {
+          "option": "該區塊已被刪除"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個是共同的共識機制？",
+      "options": [
+        {
+          "option": "速度證明"
+        },
+        {
+          "option": "尺寸證明"
+        },
+        {
+          "option": "工作量證明",
+          "is_answer": true
+        },
+        {
+          "option": "儲存證明"
+        }
+      ]
+    },
+    {
+      "question": "分散式帳本的主要好處是什麼？",
+      "options": [
+        {
+          "option": "交易費用高"
+        },
+        {
+          "option": "集中控制"
+        },
+        {
+          "option": "存取權限有限"
+        },
+        {
+          "option": "透明度和安全性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈中的「區塊」是什麼？",
+      "options": [
+        {
+          "option": "電腦病毒的一種"
+        },
+        {
+          "option": "交易資料的容器",
+          "is_answer": true
+        },
+        {
+          "option": "一條網線"
+        },
+        {
+          "option": "軟體更新"
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈中的交易如何驗證？",
+      "options": [
+        {
+          "option": "透過解決複雜的數學難題",
+          "is_answer": true
+        },
+        {
+          "option": "由人類審核員"
+        },
+        {
+          "option": "由中央管理員"
+        },
+        {
+          "option": "透過密碼檢查"
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈中的「按時間順序關聯」是什麼意思？",
+      "options": [
+        {
+          "option": "區塊按大小排序"
+        },
+        {
+          "option": "區塊按特定時間順序添加",
+          "is_answer": true
+        },
+        {
+          "option": "塊根本沒有鏈接"
+        },
+        {
+          "option": "區塊是隨機連結的"
+        }
+      ]
+    },
+    {
+      "question": "共識機制的主要目標是什麼？",
+      "options": [
+        {
+          "option": "刪除舊交易"
+        },
+        {
+          "option": "加密整個互聯網"
+        },
+        {
+          "option": "增加用戶數量"
+        },
+        {
+          "option": "就帳本狀態達成一致",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 DPoS 中，誰負責驗證交易和創建新區塊？",
+      "options": [
+        {
+          "option": "隨機選出的礦工"
+        },
+        {
+          "option": "所有網路節點"
+        },
+        {
+          "option": "當選代表",
+          "is_answer": true
+        },
+        {
+          "option": "中央機關"
+        }
+      ]
+    },
+    {
+      "question": "權威證明（PoA）中驗證者選擇的主要依據是什麼？",
+      "options": [
+        {
+          "option": "運算能力"
+        },
+        {
+          "option": "質押代幣數量"
+        },
+        {
+          "option": "聲譽和身份",
+          "is_answer": true
+        },
+        {
+          "option": "隨機抽獎"
+        }
+      ]
+    },
+    {
+      "question": "哪種共識機制以其使用少量節點的高吞吐量和低延遲而聞名？",
+      "options": [
+        {
+          "option": "能力證明"
+        },
+        {
+          "option": "工作量證明"
+        },
+        {
+          "option": "燃燒證明"
+        },
+        {
+          "option": "PBFT",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 DPoS 中，如果受託人不履行職責會怎樣？",
+      "options": [
+        {
+          "option": "塊大小增加"
+        },
+        {
+          "option": "他們由利害關係人投票選出",
+          "is_answer": true
+        },
+        {
+          "option": "他們會自動晉升"
+        },
+        {
+          "option": "網路關閉"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 PBFT 的特性？",
+      "options": [
+        {
+          "option": "使用能源密集型採礦"
+        },
+        {
+          "option": "需要主節點和備份",
+          "is_answer": true
+        },
+        {
+          "option": "不具備容錯能力"
+        },
+        {
+          "option": "允許匿名參與"
+        }
+      ]
+    },
+    {
+      "question": "PoA最適合哪種類型的區塊鏈環境？",
+      "options": [
+        {
+          "option": "去中心化金融協議"
+        },
+        {
+          "option": "私有鍊或聯盟鏈",
+          "is_answer": true
+        },
+        {
+          "option": "全球加密貨幣網絡"
+        },
+        {
+          "option": "公共無授權鏈"
+        }
+      ]
+    },
+    {
+      "question": "DPoS 相對於 PoS 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "無投票機制"
+        },
+        {
+          "option": "能耗較高"
+        },
+        {
+          "option": "加強權力下放"
+        },
+        {
+          "option": "更快的交易確認",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在PBFT中，共識過程通常涉及幾個階段？",
+      "options": [
+        {
+          "option": "一（驗證）"
+        },
+        {
+          "option": "二（提案、定稿）"
+        },
+        {
+          "option": "三（預先準備、準備、提交）",
+          "is_answer": true
+        },
+        {
+          "option": "四（挖礦、哈希、簽名、廣播）"
+        }
+      ]
+    },
+    {
+      "question": "PoA 相關的主要風險是什麼？",
+      "options": [
+        {
+          "option": "緩慢的區塊時間"
+        },
+        {
+          "option": "權力集中",
+          "is_answer": true
+        },
+        {
+          "option": "電費高"
+        },
+        {
+          "option": "51%攻擊漏洞"
+        }
+      ]
+    },
+    {
+      "question": "哪種共識機制允許利害關係人投票選舉代表？",
+      "options": [
+        {
+          "option": "工作量證明"
+        },
+        {
+          "option": "波阿"
+        },
+        {
+          "option": "PBFT"
+        },
+        {
+          "option": "分散式權益證明",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PBFT系統最多可以容忍多少個故障節點？",
+      "options": [
+        {
+          "option": "只有一個節點"
+        },
+        {
+          "option": "超過總節點數的一半"
+        },
+        {
+          "option": "正好 50% 的節點"
+        },
+        {
+          "option": "不到節點總數的三分之一",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 PoA 中，誰是驗證者？",
+      "options": [
+        {
+          "option": "任何有硬體的人"
+        },
+        {
+          "option": "隨機選擇的用戶"
+        },
+        {
+          "option": "代幣持有者"
+        },
+        {
+          "option": "預先核准的實體",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "這三種機制中哪一種機制被認為是最節能的呢？",
+      "options": [
+        {
+          "option": "波阿",
+          "is_answer": true
+        },
+        {
+          "option": "分散式權益證明"
+        },
+        {
+          "option": "權益證明"
+        },
+        {
+          "option": "工作量證明"
+        }
+      ]
+    },
+    {
+      "question": "DPoS中的「委託」指的是什麼？",
+      "options": [
+        {
+          "option": "投票選出代表",
+          "is_answer": true
+        },
+        {
+          "option": "將安全委託給第三方"
+        },
+        {
+          "option": "委託代碼更新"
+        },
+        {
+          "option": "委託挖礦權"
+        }
+      ]
+    },
+    {
+      "question": "PBFT主要是為了解決哪個問題？",
+      "options": [
+        {
+          "option": "網速慢"
+        },
+        {
+          "option": "分散式系統中的拜占庭錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏隱私"
+        },
+        {
+          "option": "交易費用高"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 PoA 的關鍵特徵？",
+      "options": [
+        {
+          "option": "基於身分的共識",
+          "is_answer": true
+        },
+        {
+          "option": "隨機節點選擇"
+        },
+        {
+          "option": "股權證明"
+        },
+        {
+          "option": "計算工作證明"
+        }
+      ]
+    },
+    {
+      "question": "在DPoS中，見證人的作用是什麼？",
+      "options": [
+        {
+          "option": "生產區塊",
+          "is_answer": true
+        },
+        {
+          "option": "審計代碼"
+        },
+        {
+          "option": "投票選舉代表"
+        },
+        {
+          "option": "購買代幣"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 PBFT 不適合大型公鏈？",
+      "options": [
+        {
+          "option": "太耗能了"
+        },
+        {
+          "option": "需要質押"
+        },
+        {
+          "option": "它不安全"
+        },
+        {
+          "option": "通訊開銷隨著節點的增加而增加",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種共識機制依賴驗證者的聲譽？",
+      "options": [
+        {
+          "option": "分散式權益證明"
+        },
+        {
+          "option": "PBFT"
+        },
+        {
+          "option": "工作量證明"
+        },
+        {
+          "option": "波阿",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DPoS 中選舉節點的通用術語是什麼？",
+      "options": [
+        {
+          "option": "質押者"
+        },
+        {
+          "option": "代表們",
+          "is_answer": true
+        },
+        {
+          "option": "驗證者"
+        },
+        {
+          "option": "礦工"
+        }
+      ]
+    },
+    {
+      "question": "節點成為權益證明中的驗證者的主要要求是什麼？",
+      "options": [
+        {
+          "option": "購買昂貴的高端挖礦硬件"
+        },
+        {
+          "option": "解決複雜的數學難題"
+        },
+        {
+          "option": "擁有最高的網路頻寬"
+        },
+        {
+          "option": "鎖定特定數量的加密貨幣作為抵押品",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "對驗證者惡意行為施加的處罰是什麼？",
+      "options": [
+        {
+          "option": "採礦業"
+        },
+        {
+          "option": "分岔"
+        },
+        {
+          "option": "砍伐",
+          "is_answer": true
+        },
+        {
+          "option": "燃燒"
+        }
+      ]
+    },
+    {
+      "question": "以太坊是在哪一年從工作量證明過渡到權益證明的？",
+      "options": [
+        {
+          "option": "2020"
+        },
+        {
+          "option": "2023"
+        },
+        {
+          "option": "2022",
+          "is_answer": true
+        },
+        {
+          "option": "2021"
+        }
+      ]
+    },
+    {
+      "question": "在能源方面，權益證明相對於工作證明的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "顯著降低能耗",
+          "is_answer": true
+        },
+        {
+          "option": "硬體成本較高"
+        },
+        {
+          "option": "提高針對 51% 攻擊的安全性"
+        },
+        {
+          "option": "更快的區塊生產"
+        }
+      ]
+    },
+    {
+      "question": "驗證者在 PoS 網路中的作用是什麼？",
+      "options": [
+        {
+          "option": "開發智能合約程式碼"
+        },
+        {
+          "option": "提議並驗證新區塊",
+          "is_answer": true
+        },
+        {
+          "option": "管理交易所流動性"
+        },
+        {
+          "option": "解決哈希值以找到區塊"
+        }
+      ]
+    },
+    {
+      "question": "如果驗證者長時間離線，他們的權益會怎麼樣？",
+      "options": [
+        {
+          "option": "賭注增加了一倍"
+        },
+        {
+          "option": "立即全部損失股權"
+        },
+        {
+          "option": "不活躍洩漏（權益逐漸流失）",
+          "is_answer": true
+        },
+        {
+          "option": "股轉換為法定貨幣"
+        }
+      ]
+    },
+    {
+      "question": "以太坊轉向 PoS 的事件名稱是什麼？",
+      "options": [
+        {
+          "option": "硬分叉"
+        },
+        {
+          "option": "創世記"
+        },
+        {
+          "option": "合併",
+          "is_answer": true
+        },
+        {
+          "option": "燈塔"
+        }
+      ]
+    },
+    {
+      "question": "通常如何選擇驗證者來提議 PoS 中的區塊？",
+      "options": [
+        {
+          "option": "透過所有代幣持有者的投票"
+        },
+        {
+          "option": "透過解決最快的謎題"
+        },
+        {
+          "option": "根據帳戶年齡抽籤"
+        },
+        {
+          "option": "基於權益大小的偽隨機",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "成為以太坊驗證者所需的最低 ETH 數量是多少？",
+      "options": [
+        {
+          "option": "32 以太坊",
+          "is_answer": true
+        },
+        {
+          "option": "100 以太坊"
+        },
+        {
+          "option": "16 以太坊"
+        },
+        {
+          "option": "64 以太坊"
+        }
+      ]
+    },
+    {
+      "question": "哪種機制可以防止驗證者在同一高度簽署兩個不同的區塊？",
+      "options": [
+        {
+          "option": "歷史證明"
+        },
+        {
+          "option": "雙重簽名保護",
+          "is_answer": true
+        },
+        {
+          "option": "權威證明"
+        },
+        {
+          "option": "委託投票"
+        }
+      ]
+    },
+    {
+      "question": "驗證者誠實行事的主要動機是什麼？",
+      "options": [
+        {
+          "option": "治理權力"
+        },
+        {
+          "option": "挖礦費"
+        },
+        {
+          "option": "免費代幣"
+        },
+        {
+          "option": "質押獎勵",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "協調 PoS 共識的驗證者網路的術語是什麼？",
+      "options": [
+        {
+          "option": "礦池"
+        },
+        {
+          "option": "共識組"
+        },
+        {
+          "option": "驗證器集",
+          "is_answer": true
+        },
+        {
+          "option": "節點集群"
+        }
+      ]
+    },
+    {
+      "question": "在 PoS 中，「最終性」指的是什麼？",
+      "options": [
+        {
+          "option": "最大驗證者數量"
+        },
+        {
+          "option": "交易速度"
+        },
+        {
+          "option": "區塊無法恢復的點",
+          "is_answer": true
+        },
+        {
+          "option": "區塊鏈的終結"
+        }
+      ]
+    },
+    {
+      "question": "什么是“验证节点”？",
+      "options": [
+        {
+          "option": "交易所拥有的中央服务器"
+        },
+        {
+          "option": "一台运行软件参与共识的计算机",
+          "is_answer": true
+        },
+        {
+          "option": "用于接收奖励的钱包地址"
+        },
+        {
+          "option": "用於儲存加密貨幣的硬體設備"
+        }
+      ]
+    },
+    {
+      "question": "下列哪些是權益證明中常見的風險？",
+      "options": [
+        {
+          "option": "尋找區塊有困難"
+        },
+        {
+          "option": "股權集中化",
+          "is_answer": true
+        },
+        {
+          "option": "高額電費"
+        },
+        {
+          "option": "硬體過熱"
+        }
+      ]
+    },
+    {
+      "question": "以太坊 PoS 中「信標鏈」的用途是什麼？",
+      "options": [
+        {
+          "option": "存储用户钱包余额"
+        },
+        {
+          "option": "創建新代幣"
+        },
+        {
+          "option": "处理智能合约交易"
+        },
+        {
+          "option": "管理验证者注册表和共识",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "验证者会失去质押资产吗？",
+      "options": [
+        {
+          "option": "不，资产永远是安全的"
+        },
+        {
+          "option": "僅當代幣價格下跌時"
+        },
+        {
+          "option": "僅當網路關閉時"
+        },
+        {
+          "option": "是的，透過嚴厲打擊惡意行為",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PoW 和 PoS 之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "使用者數"
+        },
+        {
+          "option": "使用的程式語言"
+        },
+        {
+          "option": "區塊鏈的類型"
+        },
+        {
+          "option": "用於安全的資源（能源與資本）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是“驗證器集”？",
+      "options": [
+        {
+          "option": "目前參與共識的活躍驗證者群體",
+          "is_answer": true
+        },
+        {
+          "option": "所有加密貨幣交易所的列表"
+        },
+        {
+          "option": "採礦設備的集合"
+        },
+        {
+          "option": "用於建立區塊的軟體"
+        }
+      ]
+    },
+    {
+      "question": "削減機制的主要目標是什麼？",
+      "options": [
+        {
+          "option": "公平分配獎勵"
+        },
+        {
+          "option": "阻止驗證者進行惡意行為",
+          "is_answer": true
+        },
+        {
+          "option": "減少節點數量"
+        },
+        {
+          "option": "提高交易速度"
+        }
+      ]
+    },
+    {
+      "question": "比特幣等區塊鏈網路中工作量證明 (PoW) 的主要目的是什麼？",
+      "options": [
+        {
+          "option": "完全消除對任何加密演算法的需要"
+        },
+        {
+          "option": "確保網路安全並就有效交易達成共識",
+          "is_answer": true
+        },
+        {
+          "option": "減少法定貨幣的流通總量"
+        },
+        {
+          "option": "無限提升網路交易速度"
+        }
+      ]
+    },
+    {
+      "question": "工作量證明挖礦中的「隨機數」是什麼？",
+      "options": [
+        {
+          "option": "加到區塊中的隨機數以產生滿足目標難度的雜湊值",
+          "is_answer": true
+        },
+        {
+          "option": "用於加密用戶錢包私鑰的密碼演算法"
+        },
+        {
+          "option": "支付給礦工快速處理交易的費用"
+        },
+        {
+          "option": "目前連接到區塊鏈的節點總數"
+        }
+      ]
+    },
+    {
+      "question": "礦工如何在 PoW 系統中成功驗證新區塊？",
+      "options": [
+        {
+          "option": "透過找到小於或等於目標難度的區塊哈希",
+          "is_answer": true
+        },
+        {
+          "option": "透過使用預分配股東數位證書進行投票"
+        },
+        {
+          "option": "透過猜測網路管理員的私鑰"
+        },
+        {
+          "option": "透過將最多數量的加密貨幣轉移到創世塊"
+        }
+      ]
+    },
+    {
+      "question": "為什麼比特幣工作量證明機制常受到批評？",
+      "options": [
+        {
+          "option": "因為它完全依賴集中式資料庫伺服器"
+        },
+        {
+          "option": "由於它無法永久記錄交易"
+        },
+        {
+          "option": "由於其電能消耗極高",
+          "is_answer": true
+        },
+        {
+          "option": "因為它可以讓政府機構立即凍結資金"
+        }
+      ]
+    },
+    {
+      "question": "哪些硬體演進標誌著比特幣 PoW 挖礦的歷史？",
+      "options": [
+        {
+          "option": "從專門的雲端伺服器轉向紙本帳本"
+        },
+        {
+          "option": "從行動智慧型手機轉向智慧手錶"
+        },
+        {
+          "option": "從 CPU 轉向 GPU，然後轉向專用 ASIC",
+          "is_answer": true
+        },
+        {
+          "option": "從量子電腦轉向機械計算器"
+        }
+      ]
+    },
+    {
+      "question": "工作量證明謎題難度調整的主要安全優勢是什麼？",
+      "options": [
+        {
+          "option": "它完全阻止所有駭客嘗試 51% 攻擊"
+        },
+        {
+          "option": "它使用軍用級密鑰加密用戶錢包種子短語"
+        },
+        {
+          "option": "儘管網路哈希率發生變化，它仍保持平均區塊生成時間相對恆定",
+          "is_answer": true
+        },
+        {
+          "option": "它將所有網路參與者的交易費用降低至零"
+        }
+      ]
+    },
+    {
+      "question": "什麼是工作量證明區塊鏈中的「51% 攻擊」？",
+      "options": [
+        {
+          "option": "從去中心化網路中刪除 51 個節點的攻擊"
+        },
+        {
+          "option": "單一實體控製網路一半以上挖礦算力的場景",
+          "is_answer": true
+        },
+        {
+          "option": "協議規定 51% 的用戶必須為其代幣繳稅"
+        },
+        {
+          "option": "連續挖礦每 51 天就會出現一次軟體故障"
+        }
+      ]
+    },
+    {
+      "question": "SHA-256 等加密雜湊函數在 PoW 中扮演什麼角色？",
+      "options": [
+        {
+          "option": "他們安全地存儲所有比特幣持有者的真實身份"
+        },
+        {
+          "option": "他們會自動將挖礦獎勵分配給隨機的網路用戶"
+        },
+        {
+          "option": "他們壓縮區塊鏈大小，使其適合單一軟碟"
+        },
+        {
+          "option": "它們提供了單向數學函數，用於測試區塊頭和隨機數",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "礦工參與工作量證明網路的主要動機是什麼？",
+      "options": [
+        {
+          "option": "免除傳統投資的所得稅"
+        },
+        {
+          "option": "保證全球貨幣政策的投票權"
+        },
+        {
+          "option": "以新鑄造的加密貨幣支付的區塊獎勵和交易費用",
+          "is_answer": true
+        },
+        {
+          "option": "網路開發商免費提供實體硬體升級"
+        }
+      ]
+    },
+    {
+      "question": "比特幣網路通常多久調整一次挖礦難度目標？",
+      "options": [
+        {
+          "option": "每個日曆年恰好一次"
+        },
+        {
+          "option": "每 2,016 個區塊（約每兩週）",
+          "is_answer": true
+        },
+        {
+          "option": "每當比特幣價格下跌超過10%時"
+        },
+        {
+          "option": "每開採一個區塊（大約每 10 分鐘）"
+        }
+      ]
+    },
+    {
+      "question": "如果礦工發現不符合目標難度的區塊哈希會發生什麼？",
+      "options": [
+        {
+          "option": "礦工獲得常規獎勵的一半作為安慰獎"
+        },
+        {
+          "option": "該區塊被網路拒絕，礦工必須更改隨機數並重試",
+          "is_answer": true
+        },
+        {
+          "option": "該區塊會自動永久儲存在臨時持有佇列中"
+        },
+        {
+          "option": "礦工被永久禁止參與網絡"
+        }
+      ]
+    },
+    {
+      "question": "PoW 區塊鏈中「創世塊」的主要功能是什麼？",
+      "options": [
+        {
+          "option": "它是專門用於黑客模擬的特殊測試區塊"
+        },
+        {
+          "option": "它用作丟失用戶密碼的備份資料庫伺服器"
+        },
+        {
+          "option": "這是加密貨幣供應量為零之前開採的最後一個區塊"
+        },
+        {
+          "option": "它是硬編碼到軟體中以初始化鏈的第一個區塊（區塊 0）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼 PoW 區塊鏈上的交易在經過充分確認後可以被認為是不可逆轉的？",
+      "options": [
+        {
+          "option": "因為礦工簽署了禁止交易取消的法律協議"
+        },
+        {
+          "option": "因為政府對所有帳本條目執行法律合約"
+        },
+        {
+          "option": "因為反轉它們需要重新挖掘所有後續區塊，需要大量的計算工作",
+          "is_answer": true
+        },
+        {
+          "option": "因為24小時後軟體會自動刪除交易記錄"
+        }
+      ]
+    },
+    {
+      "question": "在工作量證明挖礦的背景下，「算力」衡量什麼？",
+      "options": [
+        {
+          "option": "挖礦網路的總計算處理速度與猜測頻率",
+          "is_answer": true
+        },
+        {
+          "option": "網路資料從礦工到最近節點的傳輸速度"
+        },
+        {
+          "option": "礦工每小時收取的網路費用百分比"
+        },
+        {
+          "option": "所有 ASIC 礦機的總物理重量（以公斤為單位）"
+        }
+      ]
+    },
+    {
+      "question": "工作量證明挖礦中的「礦池」是什麼？",
+      "options": [
+        {
+          "option": "礦工協作組結合他們的運算能力來分享獎勵",
+          "is_answer": true
+        },
+        {
+          "option": "附加到區塊鏈網路的去中心化文件儲存系統"
+        },
+        {
+          "option": "由央行管理的共享基金，用於穩定加密貨幣價格"
+        },
+        {
+          "option": "用於冷卻過熱圖形處理單元的蓄水池"
+        }
+      ]
+    },
+    {
+      "question": "在 PoW 網路中，什麼可以阻止惡意行為者更改過去的交易？",
+      "options": [
+        {
+          "option": "加密貨幣基金會高層的直接幹預和手動阻止"
+        },
+        {
+          "option": "重新計算更改的區塊和所有後續區塊所需的累積工作量證明",
+          "is_answer": true
+        },
+        {
+          "option": "所有錢包所有者都需要強制密碼驗證系統"
+        },
+        {
+          "option": "每個去中心化網路節點上安裝的自動防火牆"
+        }
+      ]
+    },
+    {
+      "question": "工作量證明如何實現去中心化？",
+      "options": [
+        {
+          "option": "透過在全球每個國家放置一個強大的伺服器"
+        },
+        {
+          "option": "根據法定貨幣淨值分配數字投票份額"
+        },
+        {
+          "option": "要求所有用戶在全球註冊表中註冊其真實身份"
+        },
+        {
+          "option": "允許任何地方的任何人在沒有中央許可的情況下連接硬體、挖掘區塊並驗證帳本",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "工作量證明共識模型的主要權衡是什麼？",
+      "options": [
+        {
+          "option": "即時交易速度與完全缺乏加密安全性之間的權衡"
+        },
+        {
+          "option": "無限的交易能力與強制性的年度訂閱費之間的權衡"
+        },
+        {
+          "option": "零能耗與銀行完全集中化之間的權衡"
+        },
+        {
+          "option": "高安全性和去中心化與高能耗和較慢的速度進行權衡",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼 ASIC（專用積體電路）在 PoW 挖礦方面優於 CPU？",
+      "options": [
+        {
+          "option": "它們採用可生物降解材料製造，以保護環境"
+        },
+        {
+          "option": "他們可以同時瀏覽互聯網和運行一般辦公室軟體"
+        },
+        {
+          "option": "它們是客製化的，可以更快、更有效率地執行哈希計算",
+          "is_answer": true
+        },
+        {
+          "option": "它們在運行複雜的密碼謎題時消耗零電力"
+        }
+      ]
+    },
+    {
+      "question": "誰在 2014 年發布了最初的以太坊白皮書？",
+      "options": [
+        {
+          "option": "查爾斯·霍斯金森"
+        },
+        {
+          "option": "中本聰"
+        },
+        {
+          "option": "加文·伍德"
+        },
+        {
+          "option": "維塔利克·布特林",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以太坊虛擬機器（EVM）的主要目的是什麼？",
+      "options": [
+        {
+          "option": "管理硬體驅動程式"
+        },
+        {
+          "option": "開採比特幣"
+        },
+        {
+          "option": "執行智能合約",
+          "is_answer": true
+        },
+        {
+          "option": "儲存實體資產"
+        }
+      ]
+    },
+    {
+      "question": "什麼機制可以防止以太坊智能合約中的無限循環？",
+      "options": [
+        {
+          "option": "工作量證明"
+        },
+        {
+          "option": "汽油費",
+          "is_answer": true
+        },
+        {
+          "option": "共識層"
+        },
+        {
+          "option": "分片"
+        }
+      ]
+    },
+    {
+      "question": "以太坊「圖靈完備」意味著什麼？",
+      "options": [
+        {
+          "option": "僅適用於金融交易"
+        },
+        {
+          "option": "它可以解決任何計算問題",
+          "is_answer": true
+        },
+        {
+          "option": "它不能運行循環"
+        },
+        {
+          "option": "僅限於簡單的資料存儲"
+        }
+      ]
+    },
+    {
+      "question": "以太坊網路的原生加密貨幣是什麼？",
+      "options": [
+        {
+          "option": "繫繩"
+        },
+        {
+          "option": "乙醚",
+          "is_answer": true
+        },
+        {
+          "option": "索拉納"
+        },
+        {
+          "option": "比特幣"
+        }
+      ]
+    },
+    {
+      "question": "用來衡量交易計算量的單位是什麼？",
+      "options": [
+        {
+          "option": "瓦特"
+        },
+        {
+          "option": "赫茲"
+        },
+        {
+          "option": "位元組"
+        },
+        {
+          "option": "瓦斯",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了以太坊作為全球去中心化平台的願景？",
+      "options": [
+        {
+          "option": "雲端儲存"
+        },
+        {
+          "option": "世界電腦",
+          "is_answer": true
+        },
+        {
+          "option": "全球帳本"
+        },
+        {
+          "option": "物聯網"
+        }
+      ]
+    },
+    {
+      "question": "如果交易耗盡 Gas 會發生什麼事？",
+      "options": [
+        {
+          "option": "該用戶已被禁止"
+        },
+        {
+          "option": "無論如何交易都會完成"
+        },
+        {
+          "option": "交易失敗並恢復",
+          "is_answer": true
+        },
+        {
+          "option": "網路費用雙倍"
+        }
+      ]
+    },
+    {
+      "question": "什麼是智能合約？",
+      "options": [
+        {
+          "option": "實體硬體設備"
+        },
+        {
+          "option": "區塊鏈上自動執行的程式碼",
+          "is_answer": true
+        },
+        {
+          "option": "具有法律效力的紙本合約"
+        },
+        {
+          "option": "集中式資料庫"
+        }
+      ]
+    },
+    {
+      "question": "哪種程式語言主要用於編寫以太坊智能合約？",
+      "options": [
+        {
+          "option": "C++"
+        },
+        {
+          "option": "蟒蛇"
+        },
+        {
+          "option": "爪哇"
+        },
+        {
+          "option": "堅固性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以太坊網路中節點的作用是什麼？",
+      "options": [
+        {
+          "option": "印刷實體貨幣"
+        },
+        {
+          "option": "出售硬體"
+        },
+        {
+          "option": "驗證和儲存區塊鏈",
+          "is_answer": true
+        },
+        {
+          "option": "管理用戶密碼"
+        }
+      ]
+    },
+    {
+      "question": "EVM 確定性的主要好處是什麼？",
+      "options": [
+        {
+          "option": "無限儲存容量"
+        },
+        {
+          "option": "更快的網路速度"
+        },
+        {
+          "option": "所有節點的結果一致",
+          "is_answer": true
+        },
+        {
+          "option": "降低硬體成本"
+        }
+      ]
+    },
+    {
+      "question": "交易中「Gas Limit」的目的是什麼？",
+      "options": [
+        {
+          "option": "用戶願意花費的最大gas",
+          "is_answer": true
+        },
+        {
+          "option": "塊的大小"
+        },
+        {
+          "option": "網路上的使用者數量"
+        },
+        {
+          "option": "網路的速度"
+        }
+      ]
+    },
+    {
+      "question": "哪個概念允許以太坊執行複雜的邏輯？",
+      "options": [
+        {
+          "option": "簡單的算術"
+        },
+        {
+          "option": "圖靈完備性",
+          "is_answer": true
+        },
+        {
+          "option": "靜態資料儲存"
+        },
+        {
+          "option": "線性加工"
+        }
+      ]
+    },
+    {
+      "question": "比特幣和以太坊的主要區別是什麼？",
+      "options": [
+        {
+          "option": "比特幣更快"
+        },
+        {
+          "option": "以太坊不是區塊鏈"
+        },
+        {
+          "option": "比特幣沒有價值"
+        },
+        {
+          "option": "以太坊支援智能合約",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以太坊網路的「狀態」是什麼？",
+      "options": [
+        {
+          "option": "礦工數量"
+        },
+        {
+          "option": "伺服器的位置"
+        },
+        {
+          "option": "以太幣的價格"
+        },
+        {
+          "option": "所有帳戶當前餘額及代碼",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "誰是以太坊虛擬機器的主要架構師？",
+      "options": [
+        {
+          "option": "維塔利克·布特林"
+        },
+        {
+          "option": "約瑟夫·盧賓"
+        },
+        {
+          "option": "加文·伍德",
+          "is_answer": true
+        },
+        {
+          "option": "查爾斯·霍斯金森"
+        }
+      ]
+    },
+    {
+      "question": "以太坊中 Gas 費的主要作用是什麼？",
+      "options": [
+        {
+          "option": "儲存用戶數據"
+        },
+        {
+          "option": "補償礦工/驗證者",
+          "is_answer": true
+        },
+        {
+          "option": "提高以太幣的價格"
+        },
+        {
+          "option": "減慢網路速度"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「DApp」？",
+      "options": [
+        {
+          "option": "數位化應用"
+        },
+        {
+          "option": "分散式裝置"
+        },
+        {
+          "option": "去中心化應用",
+          "is_answer": true
+        },
+        {
+          "option": "數據應用"
+        }
+      ]
+    },
+    {
+      "question": "如果交易成功，gas 費會怎麼樣？",
+      "options": [
+        {
+          "option": "它被捐贈給慈善機構"
+        },
+        {
+          "option": "它被永遠燒毀"
+        },
+        {
+          "option": "返回給用戶"
+        },
+        {
+          "option": "支付給驗證者",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "智能合約的主要目的是什麼？",
+      "options": [
+        {
+          "option": "加密 Web 瀏覽器的使用者密碼"
+        },
+        {
+          "option": "提高網路瀏覽速度"
+        },
+        {
+          "option": "自動執行協議，無需中介",
+          "is_answer": true
+        },
+        {
+          "option": "在區塊鏈上儲存大型視訊文件"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中的「重入」漏洞是什麼？",
+      "options": [
+        {
+          "option": "當變數被宣告為私有時"
+        },
+        {
+          "option": "當函數在第一次執行完成之前被遞歸呼叫時",
+          "is_answer": true
+        },
+        {
+          "option": "當氣體限制設定得太高時"
+        },
+        {
+          "option": "當合約從區塊鏈中刪除時"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中使用哪個關鍵字來防止重入攻擊？",
+      "options": [
+        {
+          "option": "不可重入",
+          "is_answer": true
+        },
+        {
+          "option": "安全"
+        },
+        {
+          "option": "鎖"
+        },
+        {
+          "option": "可重入的"
+        }
+      ]
+    },
+    {
+      "question": "以太坊智能合約中的「Gas」是什麼？",
+      "options": [
+        {
+          "option": "一種用於交易的加密貨幣"
+        },
+        {
+          "option": "測量執行操作所需的計算量的單位",
+          "is_answer": true
+        },
+        {
+          "option": "區塊鏈節點的儲存空間"
+        },
+        {
+          "option": "錢包安全協議"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中的哪個函數修飾符限制只有合約所有者才能存取？",
+      "options": [
+        {
+          "option": "公開的"
+        },
+        {
+          "option": "內部"
+        },
+        {
+          "option": "唯一的所有者",
+          "is_answer": true
+        },
+        {
+          "option": "私人的"
+        }
+      ]
+    },
+    {
+      "question": "如果智慧合約在執行過程中耗盡 Gas 會發生什麼事？",
+      "options": [
+        {
+          "option": "合約已從網路中刪除"
+        },
+        {
+          "option": "合約繼續緩慢運行"
+        },
+        {
+          "option": "事務失敗並且狀態變更被恢復",
+          "is_answer": true
+        },
+        {
+          "option": "用戶會自動充入更多汽油"
+        }
+      ]
+    },
+    {
+      "question": "哪個資料位置用於儲存未儲存在區塊鏈上的變數？",
+      "options": [
+        {
+          "option": "通話數據"
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "記憶",
+          "is_answer": true
+        },
+        {
+          "option": "儲存"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中「建構函數」的用途是什麼？",
+      "options": [
+        {
+          "option": "建立新使用者帳戶"
+        },
+        {
+          "option": "在部署時初始化合約狀態變數",
+          "is_answer": true
+        },
+        {
+          "option": "從區塊鏈中刪除合約"
+        },
+        {
+          "option": "將以太幣發送到另一個地址"
+        }
+      ]
+    },
+    {
+      "question": "下列哪些是智能合約中常見的安全漏洞？",
+      "options": [
+        {
+          "option": "評論風格"
+        },
+        {
+          "option": "變數命名"
+        },
+        {
+          "option": "整數上溢/下溢",
+          "is_answer": true
+        },
+        {
+          "option": "語法錯誤"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中的「事件」有什麼用？",
+      "options": [
+        {
+          "option": "將資訊記錄到區塊鏈交易日誌中",
+          "is_answer": true
+        },
+        {
+          "option": "進行數學計算"
+        },
+        {
+          "option": "在區塊鏈上儲存永久數據"
+        },
+        {
+          "option": "限制對功能的訪問"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中使用哪个关键字继承另一个合约？",
+      "options": [
+        {
+          "option": "實施"
+        },
+        {
+          "option": "延伸"
+        },
+        {
+          "option": "繼承"
+        },
+        {
+          "option": "是",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中的「後備」功能是什麼？",
+      "options": [
+        {
+          "option": "当合约收到以太币或未知函数调用时执行的函数",
+          "is_answer": true
+        },
+        {
+          "option": "刪除合約的函數"
+        },
+        {
+          "option": "儲存用戶密碼的功能"
+        },
+        {
+          "option": "創建新代幣的函數"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中使用哪种数据类型来存储 20 字节的以太坊地址？",
+      "options": [
+        {
+          "option": "字串"
+        },
+        {
+          "option": "uint256"
+        },
+        {
+          "option": "位元組32"
+        },
+        {
+          "option": "地址",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "函數宣告中的「view」關鍵字表示什麼？",
+      "options": [
+        {
+          "option": "函數讀取狀態變數但不修改它們",
+          "is_answer": true
+        },
+        {
+          "option": "該功能是付費的"
+        },
+        {
+          "option": "該函數是私有的"
+        },
+        {
+          "option": "此函數修改狀態變數"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中「payable」關鍵字的用途是什麼？",
+      "options": [
+        {
+          "option": "定義常數變數"
+        },
+        {
+          "option": "允許函數發送 Ether"
+        },
+        {
+          "option": "建立新合約"
+        },
+        {
+          "option": "允許函數接收以太幣",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中哪個是儲存位置？",
+      "options": [
+        {
+          "option": "儲存",
+          "is_answer": true
+        },
+        {
+          "option": "記憶"
+        },
+        {
+          "option": "以上所有"
+        },
+        {
+          "option": "通話數據"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中「記憶體」和「儲存」之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "儲存是暫時的，而記憶體是持久的"
+        },
+        {
+          "option": "記憶體是暫時的，而儲存在區塊鏈上是持久的",
+          "is_answer": true
+        },
+        {
+          "option": "沒有什麼區別"
+        },
+        {
+          "option": "記憶體比儲存更貴"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中的「require」語句有何用途？",
+      "options": [
+        {
+          "option": "導入外部函式庫"
+        },
+        {
+          "option": "驗證條件並在條件不正確時恢復",
+          "is_answer": true
+        },
+        {
+          "option": "定義新的資料類型"
+        },
+        {
+          "option": "循環遍歷數組"
+        }
+      ]
+    },
+    {
+      "question": "Solidity 中的「介面」是什麼？",
+      "options": [
+        {
+          "option": "編譯Solidity程式碼的工具"
+        },
+        {
+          "option": "儲存所有用戶資料的合約"
+        },
+        {
+          "option": "定義函數簽名但不實現的合約",
+          "is_answer": true
+        },
+        {
+          "option": "區塊鏈的圖形使用者介面"
+        }
+      ]
+    },
+    {
+      "question": "在比特幣減半事件發生之前，會開採多少個區塊？",
+      "options": [
+        {
+          "option": "100,000"
+        },
+        {
+          "option": "50,000"
+        },
+        {
+          "option": "420,000"
+        },
+        {
+          "option": "210,000",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "2009 年比特幣推出時最初的區塊補貼是多少？",
+      "options": [
+        {
+          "option": "10 比特幣"
+        },
+        {
+          "option": "50 比特幣",
+          "is_answer": true
+        },
+        {
+          "option": "25 比特幣"
+        },
+        {
+          "option": "100 比特幣"
+        }
+      ]
+    },
+    {
+      "question": "比特幣減半大約要幾年？",
+      "options": [
+        {
+          "option": "4年",
+          "is_answer": true
+        },
+        {
+          "option": "2年"
+        },
+        {
+          "option": "8年"
+        },
+        {
+          "option": "6年"
+        }
+      ]
+    },
+    {
+      "question": "比特幣的最大總供應量是多少？",
+      "options": [
+        {
+          "option": "1億"
+        },
+        {
+          "option": "1000萬"
+        },
+        {
+          "option": "5000萬"
+        },
+        {
+          "option": "2100萬",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "減半事件後區塊補貼會怎樣？",
+      "options": [
+        {
+          "option": "它被切成兩半",
+          "is_answer": true
+        },
+        {
+          "option": "它加倍"
+        },
+        {
+          "option": "增加了50%"
+        },
+        {
+          "option": "它保持不變"
+        }
+      ]
+    },
+    {
+      "question": "比特幣減半機制的主要目的是什麼？",
+      "options": [
+        {
+          "option": "控制通貨膨脹並限制供應",
+          "is_answer": true
+        },
+        {
+          "option": "為防止採礦"
+        },
+        {
+          "option": "提高交易速度"
+        },
+        {
+          "option": "為了降低電費"
+        }
+      ]
+    },
+    {
+      "question": "2024年減半後的區塊補貼是多少？",
+      "options": [
+        {
+          "option": "1.5625 比特幣"
+        },
+        {
+          "option": "12.5 比特幣"
+        },
+        {
+          "option": "3.125 比特幣",
+          "is_answer": true
+        },
+        {
+          "option": "6.25 比特幣"
+        }
+      ]
+    },
+    {
+      "question": "比特幣的供應時間表遵循哪一條經濟原則？",
+      "options": [
+        {
+          "option": "通貨膨脹"
+        },
+        {
+          "option": "通貨緊縮",
+          "is_answer": true
+        },
+        {
+          "option": "凱因斯主義"
+        },
+        {
+          "option": "基於菲亞特"
+        }
+      ]
+    },
+    {
+      "question": "當區塊補貼減少時，挖礦難度會發生什麼變化？",
+      "options": [
+        {
+          "option": "就變成固定了"
+        },
+        {
+          "option": "它根據網路哈希率進行調整",
+          "is_answer": true
+        },
+        {
+          "option": "它會自動增加"
+        },
+        {
+          "option": "它會自動減少"
+        }
+      ]
+    },
+    {
+      "question": "誰控制比特幣減半時間表？",
+      "options": [
+        {
+          "option": "礦池"
+        },
+        {
+          "option": "比特幣協議代碼",
+          "is_answer": true
+        },
+        {
+          "option": "比特幣基金會"
+        },
+        {
+          "option": "中央銀行"
+        }
+      ]
+    },
+    {
+      "question": "礦工因向區塊鏈添加區塊而獲得的獎勵是什麼意思？",
+      "options": [
+        {
+          "option": "整筆補貼",
+          "is_answer": true
+        },
+        {
+          "option": "交易費"
+        },
+        {
+          "option": "礦業稅"
+        },
+        {
+          "option": "權益證明"
+        }
+      ]
+    },
+    {
+      "question": "最後一個比特幣什麼時候被開採？",
+      "options": [
+        {
+          "option": "2140年左右",
+          "is_answer": true
+        },
+        {
+          "option": "2200年左右"
+        },
+        {
+          "option": "2050年左右"
+        },
+        {
+          "option": "2030年左右"
+        }
+      ]
+    },
+    {
+      "question": "每次減半後新比特幣的發行率會發生什麼變化？",
+      "options": [
+        {
+          "option": "它減少了",
+          "is_answer": true
+        },
+        {
+          "option": "它隨機波動"
+        },
+        {
+          "option": "它保持不變"
+        },
+        {
+          "option": "它增加了"
+        }
+      ]
+    },
+    {
+      "question": "區塊補貼為零後，礦工繼續挖礦的首要動力是什麼？",
+      "options": [
+        {
+          "option": "利率"
+        },
+        {
+          "option": "交易費用",
+          "is_answer": true
+        },
+        {
+          "option": "新代幣創建"
+        },
+        {
+          "option": "政府補貼"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是比特幣貨幣政策的特徵？",
+      "options": [
+        {
+          "option": "可預測且透明",
+          "is_answer": true
+        },
+        {
+          "option": "主觀和政治"
+        },
+        {
+          "option": "無限供應"
+        },
+        {
+          "option": "由中央機構控制"
+        }
+      ]
+    },
+    {
+      "question": "2012年減半後的區塊補貼價值是多少？",
+      "options": [
+        {
+          "option": "12.5 比特幣"
+        },
+        {
+          "option": "50 比特幣"
+        },
+        {
+          "option": "6.25 比特幣"
+        },
+        {
+          "option": "25 比特幣",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "2016年減半後的區塊補貼價值是多少？",
+      "options": [
+        {
+          "option": "50 比特幣"
+        },
+        {
+          "option": "6.25 比特幣"
+        },
+        {
+          "option": "12.5 比特幣",
+          "is_answer": true
+        },
+        {
+          "option": "25 比特幣"
+        }
+      ]
+    },
+    {
+      "question": "2020年減半後區塊補貼價值是多少？",
+      "options": [
+        {
+          "option": "12.5 比特幣"
+        },
+        {
+          "option": "3.125 比特幣"
+        },
+        {
+          "option": "25 比特幣"
+        },
+        {
+          "option": "6.25 比特幣",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "減半對比特幣的稀缺性有何影響？",
+      "options": [
+        {
+          "option": "它減少了稀缺性"
+        },
+        {
+          "option": "它增加了稀缺性",
+          "is_answer": true
+        },
+        {
+          "option": "對稀缺性沒有影響"
+        },
+        {
+          "option": "讓它變得無限"
+        }
+      ]
+    },
+    {
+      "question": "比特幣通常被稱為「數位黃金」的主要原因是什麼？",
+      "options": [
+        {
+          "option": "它是由政府控制的"
+        },
+        {
+          "option": "供應有限且耐用",
+          "is_answer": true
+        },
+        {
+          "option": "它是由金製成的"
+        },
+        {
+          "option": "它沒有價值"
+        }
+      ]
+    },
+    {
+      "question": "比特幣白皮書是哪一年發布的？",
+      "options": [
+        {
+          "option": "2008",
+          "is_answer": true
+        },
+        {
+          "option": "2010"
+        },
+        {
+          "option": "2009"
+        },
+        {
+          "option": "2007"
+        }
+      ]
+    },
+    {
+      "question": "比特幣的最大供應上限是多少？",
+      "options": [
+        {
+          "option": "1億"
+        },
+        {
+          "option": "5000萬"
+        },
+        {
+          "option": "2100萬",
+          "is_answer": true
+        },
+        {
+          "option": "1000萬"
+        }
+      ]
+    },
+    {
+      "question": "比特幣創世塊是在哪一天開採的？",
+      "options": [
+        {
+          "option": "2008 年 10 月 31 日"
+        },
+        {
+          "option": "2010 年 1 月 3 日"
+        },
+        {
+          "option": "2009 年 1 月 1 日"
+        },
+        {
+          "option": "2009 年 1 月 3 日",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "比特幣的匿名創造者是誰？",
+      "options": [
+        {
+          "option": "中本聰",
+          "is_answer": true
+        },
+        {
+          "option": "維塔利克·布特林"
+        },
+        {
+          "option": "尼克·薩博"
+        },
+        {
+          "option": "哈爾芬尼"
+        }
+      ]
+    },
+    {
+      "question": "比特幣白皮書的標題是什麼？",
+      "options": [
+        {
+          "option": "數位貨幣的未來"
+        },
+        {
+          "option": "比特幣協議規範"
+        },
+        {
+          "option": "去中心化帳本技術"
+        },
+        {
+          "option": "比特幣：點對點電子現金系統",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "創世區塊的 coinbase 交易中嵌入了什麼？",
+      "options": [
+        {
+          "option": "白皮書連結"
+        },
+        {
+          "option": "第一次交易的日期"
+        },
+        {
+          "option": "中本聰向世界發出的第一則訊息"
+        },
+        {
+          "option": "《泰晤士報》 2009 年 1 月 3 日財政大臣瀕臨第二次銀行救助",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "白皮書中所描述的比特幣的主要目的是什麼？",
+      "options": [
+        {
+          "option": "點對點電子現金",
+          "is_answer": true
+        },
+        {
+          "option": "黃金的保值手段"
+        },
+        {
+          "option": "智慧合約平台"
+        },
+        {
+          "option": "政府支持的貨幣"
+        }
+      ]
+    },
+    {
+      "question": "比特幣使用哪種技術來維護其帳本？",
+      "options": [
+        {
+          "option": "區塊鏈",
+          "is_answer": true
+        },
+        {
+          "option": "集中資料庫"
+        },
+        {
+          "option": "雲端儲存"
+        },
+        {
+          "option": "SQL伺服器"
+        }
+      ]
+    },
+    {
+      "question": "每個區塊獎勵最初創建了多少比特幣？",
+      "options": [
+        {
+          "option": "12.5"
+        },
+        {
+          "option": "25"
+        },
+        {
+          "option": "50",
+          "is_answer": true
+        },
+        {
+          "option": "6.25"
+        }
+      ]
+    },
+    {
+      "question": "比特幣使用什麼機制來保護網路？",
+      "options": [
+        {
+          "option": "權威證明"
+        },
+        {
+          "option": "工作量證明",
+          "is_answer": true
+        },
+        {
+          "option": "權益證明"
+        },
+        {
+          "option": "歷史證明"
+        }
+      ]
+    },
+    {
+      "question": "比特幣區塊之間的大致時間間隔是多少？",
+      "options": [
+        {
+          "option": "10分鐘",
+          "is_answer": true
+        },
+        {
+          "option": "1分鐘"
+        },
+        {
+          "option": "60分鐘"
+        },
+        {
+          "option": "5分鐘"
+        }
+      ]
+    },
+    {
+      "question": "每 210,000 個區塊的區塊獎勵會發生什麼變化？",
+      "options": [
+        {
+          "option": "它減半",
+          "is_answer": true
+        },
+        {
+          "option": "它保持不變"
+        },
+        {
+          "option": "它消失了"
+        },
+        {
+          "option": "它加倍"
+        }
+      ]
+    },
+    {
+      "question": "誰被認為是第一個從中本聰那裡收到比特幣交易的人？",
+      "options": [
+        {
+          "option": "戴偉"
+        },
+        {
+          "option": "尼克·薩博"
+        },
+        {
+          "option": "亞當貝克"
+        },
+        {
+          "option": "哈爾芬尼",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "比特幣的最小單位叫什麼？",
+      "options": [
+        {
+          "option": "聰",
+          "is_answer": true
+        },
+        {
+          "option": "魏"
+        },
+        {
+          "option": "桂威"
+        },
+        {
+          "option": "位元"
+        }
+      ]
+    },
+    {
+      "question": "比特幣使用哪種加密哈希函數？",
+      "options": [
+        {
+          "option": "MD5"
+        },
+        {
+          "option": "SHA-256",
+          "is_answer": true
+        },
+        {
+          "option": "AES"
+        },
+        {
+          "option": "RSA"
+        }
+      ]
+    },
+    {
+      "question": "創建新比特幣的過程的術語是什麼？",
+      "options": [
+        {
+          "option": "鍛造"
+        },
+        {
+          "option": "質押"
+        },
+        {
+          "option": "採礦業",
+          "is_answer": true
+        },
+        {
+          "option": "鑄幣"
+        }
+      ]
+    },
+    {
+      "question": "比特幣通常被稱為什麼類型的貨幣？",
+      "options": [
+        {
+          "option": "法定貨幣"
+        },
+        {
+          "option": "數位黃金",
+          "is_answer": true
+        },
+        {
+          "option": "央行貨幣"
+        },
+        {
+          "option": "信用錢"
+        }
+      ]
+    },
+    {
+      "question": "比特幣去中心化的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "降低能源消耗"
+        },
+        {
+          "option": "保證匿名"
+        },
+        {
+          "option": "沒有中央權威",
+          "is_answer": true
+        },
+        {
+          "option": "更快的交易速度"
+        }
+      ]
+    },
+    {
+      "question": "所有比特幣交易的公共帳本叫什麼？",
+      "options": [
+        {
+          "option": "區塊鏈",
+          "is_answer": true
+        },
+        {
+          "option": "數位錢包"
+        },
+        {
+          "option": "銀行對帳單"
+        },
+        {
+          "option": "中央帳本"
+        }
+      ]
+    },
+    {
+      "question": "比特幣礦工的主要角色是什麼？",
+      "options": [
+        {
+          "option": "印錢"
+        },
+        {
+          "option": "管理銀行帳戶"
+        },
+        {
+          "option": "驗證交易",
+          "is_answer": true
+        },
+        {
+          "option": "發放貸款"
+        }
+      ]
+    },
+    {
+      "question": "哪種代幣標準主要用於以太坊上的可互換代幣？",
+      "options": [
+        {
+          "option": "ERC-1155"
+        },
+        {
+          "option": "ERC-20",
+          "is_answer": true
+        },
+        {
+          "option": "ERC-721"
+        },
+        {
+          "option": "ERC-777"
+        }
+      ]
+    },
+    {
+      "question": "ERC-721 代幣的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "多令牌"
+        },
+        {
+          "option": "不可替代",
+          "is_answer": true
+        },
+        {
+          "option": "可替代的"
+        },
+        {
+          "option": "無氣體"
+        }
+      ]
+    },
+    {
+      "question": "哪個標準允許在單一合約中同時使用可替代和不可替代的代幣？",
+      "options": [
+        {
+          "option": "ERC-1155",
+          "is_answer": true
+        },
+        {
+          "option": "ERC-223"
+        },
+        {
+          "option": "ERC-20"
+        },
+        {
+          "option": "ERC-721"
+        }
+      ]
+    },
+    {
+      "question": "哪種代幣標準最常與 CryptoPunks 等 NFT 相關？",
+      "options": [
+        {
+          "option": "ERC-20"
+        },
+        {
+          "option": "ERC-721",
+          "is_answer": true
+        },
+        {
+          "option": "ERC-1155"
+        },
+        {
+          "option": "ERC-827"
+        }
+      ]
+    },
+    {
+      "question": "在 ERC-20 背景下，「同質化」一詞意味著什麼？",
+      "options": [
+        {
+          "option": "不可轉讓"
+        },
+        {
+          "option": "獨特"
+        },
+        {
+          "option": "可互換",
+          "is_answer": true
+        },
+        {
+          "option": "供應有限"
+        }
+      ]
+    },
+    {
+      "question": "哪一個標準被稱為「多令牌標準」？",
+      "options": [
+        {
+          "option": "ERC-721"
+        },
+        {
+          "option": "ERC-1155",
+          "is_answer": true
+        },
+        {
+          "option": "ERC-20"
+        },
+        {
+          "option": "ERC-777"
+        }
+      ]
+    },
+    {
+      "question": "ERC-1155 相對於 ERC-721 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "批量轉帳",
+          "is_answer": true
+        },
+        {
+          "option": "僅支援可替代"
+        },
+        {
+          "option": "更高的汽油費"
+        },
+        {
+          "option": "無元數據"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是 ERC-20 代幣的典型用例？",
+      "options": [
+        {
+          "option": "遊戲用品"
+        },
+        {
+          "option": "穩定幣",
+          "is_answer": true
+        },
+        {
+          "option": "獨特的收藏品"
+        },
+        {
+          "option": "數位藝術"
+        }
+      ]
+    },
+    {
+      "question": "在ERC-721中，每個代幣ID代表什麼？",
+      "options": [
+        {
+          "option": "合約地址"
+        },
+        {
+          "option": "氣體限制"
+        },
+        {
+          "option": "代幣數量"
+        },
+        {
+          "option": "獨特的資產",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Enjin 制定了哪個標準？",
+      "options": [
+        {
+          "option": "ERC-777"
+        },
+        {
+          "option": "ERC-20"
+        },
+        {
+          "option": "ERC-721"
+        },
+        {
+          "option": "ERC-1155",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ERC-20 中「轉帳」功能的主要目的是什麼？",
+      "options": [
+        {
+          "option": "鑄造新代幣"
+        },
+        {
+          "option": "將代幣發送到地址",
+          "is_answer": true
+        },
+        {
+          "option": "批准支出"
+        },
+        {
+          "option": "銷毀代幣"
+        }
+      ]
+    },
+    {
+      "question": "哪種標準最適合包含許多項目的遊戲生態系統？",
+      "options": [
+        {
+          "option": "ERC-827"
+        },
+        {
+          "option": "ERC-721"
+        },
+        {
+          "option": "ERC-20"
+        },
+        {
+          "option": "ERC-1155",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ERC-721 代幣可以整除嗎？",
+      "options": [
+        {
+          "option": "取決於錢包"
+        },
+        {
+          "option": "是的"
+        },
+        {
+          "option": "否",
+          "is_answer": true
+        },
+        {
+          "option": "僅限批量"
+        }
+      ]
+    },
+    {
+      "question": "以太坊標準中的「ERC」代表什麼？",
+      "options": [
+        {
+          "option": "以太坊徵求意見",
+          "is_answer": true
+        },
+        {
+          "option": "以太坊註冊中心核心"
+        },
+        {
+          "option": "以太坊資源程式碼"
+        },
+        {
+          "option": "以太坊中繼合約"
+        }
+      ]
+    },
+    {
+      "question": "ERC-721 中使用哪個函數來尋找特定代幣 ID 的擁有者？",
+      "options": [
+        {
+          "option": "擁有者",
+          "is_answer": true
+        },
+        {
+          "option": "核准"
+        },
+        {
+          "option": "餘額"
+        },
+        {
+          "option": "轉自"
+        }
+      ]
+    },
+    {
+      "question": "ERC-20 代幣能否代表一件獨特的藝術品？",
+      "options": [
+        {
+          "option": "只有當它是穩定幣時"
+        },
+        {
+          "option": "僅在第 2 層"
+        },
+        {
+          "option": "是的，總是"
+        },
+        {
+          "option": "不，它是可替代的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個標準允許「半同質」代幣？",
+      "options": [
+        {
+          "option": "ERC-721"
+        },
+        {
+          "option": "ERC-777"
+        },
+        {
+          "option": "ERC-20"
+        },
+        {
+          "option": "ERC-1155",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ERC-20 和 ERC-721 的主要差異是什麼？",
+      "options": [
+        {
+          "option": "天然氣成本"
+        },
+        {
+          "option": "程式設計語言"
+        },
+        {
+          "option": "網路速度"
+        },
+        {
+          "option": "可替代性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是常見的 ERC-20 代幣？",
+      "options": [
+        {
+          "option": "密碼龐克"
+        },
+        {
+          "option": "Decentraland 土地"
+        },
+        {
+          "option": "ENS 域"
+        },
+        {
+          "option": "泰達幣",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ERC-20 中的「balanceOf」函數有何用途？",
+      "options": [
+        {
+          "option": "轉移代幣"
+        },
+        {
+          "option": "刪除令牌"
+        },
+        {
+          "option": "創建代幣"
+        },
+        {
+          "option": "檢查代幣餘額",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SHA-256 加密雜湊函數的主要輸出大小是多少（以位元為單位）？",
+      "options": [
+        {
+          "option": "512位"
+        },
+        {
+          "option": "64位"
+        },
+        {
+          "option": "256位",
+          "is_answer": true
+        },
+        {
+          "option": "128位"
+        }
+      ]
+    },
+    {
+      "question": "哪種加密雜湊屬性可確保相同的輸入始終產生完全相同的輸出？",
+      "options": [
+        {
+          "option": "隨機化"
+        },
+        {
+          "option": "動態"
+        },
+        {
+          "option": "可逆"
+        },
+        {
+          "option": "確定性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在加密雜湊的背景下，「原像抵抗」意味著什麼？",
+      "options": [
+        {
+          "option": "從給定的雜湊中找到原始輸入在計算上是不可行的",
+          "is_answer": true
+        },
+        {
+          "option": "很容易反轉哈希得到明文"
+        },
+        {
+          "option": "兩個不同的輸入很容易具有相同的雜湊值"
+        },
+        {
+          "option": "每次處理輸入時雜湊都會改變"
+        }
+      ]
+    },
+    {
+      "question": "加密雜湊函數中的雪崩效應是什麼？",
+      "options": [
+        {
+          "option": "哈希輸出隨著輸入大小呈指數成長"
+        },
+        {
+          "option": "哈希函數在高計算負載下崩潰"
+        },
+        {
+          "option": "輸入的微小變化會大幅改變產生的雜湊輸出",
+          "is_answer": true
+        },
+        {
+          "option": "哈希級聯並刪除區塊鏈中的舊區塊"
+        }
+      ]
+    },
+    {
+      "question": "使用什麼資料結構來有效地匯總區塊鏈區塊中的所有交易？",
+      "options": [
+        {
+          "option": "哈希表"
+        },
+        {
+          "option": "梅克爾樹",
+          "is_answer": true
+        },
+        {
+          "option": "雙向鍊錶"
+        },
+        {
+          "option": "二元搜尋樹"
+        }
+      ]
+    },
+    {
+      "question": "Merkle 樹最頂層的雜湊值叫什麼？",
+      "options": [
+        {
+          "option": "創世哈希"
+        },
+        {
+          "option": "父節點"
+        },
+        {
+          "option": "主哈希"
+        },
+        {
+          "option": "梅克爾根",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Merkle 樹中的葉節點通常是如何創建的？",
+      "options": [
+        {
+          "option": "透過將所有交易組合成一個巨大的字串"
+        },
+        {
+          "option": "透過散列單一交易",
+          "is_answer": true
+        },
+        {
+          "option": "透過使用礦工的公鑰"
+        },
+        {
+          "option": "透過取得塊頭時間戳"
+        }
+      ]
+    },
+    {
+      "question": "如果 Merkle 樹中的單一交易被修改，Merkle Root 會發生什麼事？",
+      "options": [
+        {
+          "option": "僅該特定交易的父節點發生變化"
+        },
+        {
+          "option": "樹自動更正修改的事務"
+        },
+        {
+          "option": "Merkle Root 完全不受影響"
+        },
+        {
+          "option": "由於雪崩效應，梅克爾根完全改變",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在輕量級 (SPV) 加密貨幣用戶端中使用 Merkle 樹的主要好處是什麼？",
+      "options": [
+        {
+          "option": "它將交易資料大小壓縮到零位元組"
+        },
+        {
+          "option": "它加密用戶的私鑰"
+        },
+        {
+          "option": "它將採礦過程加快了 100 倍"
+        },
+        {
+          "option": "它允許驗證交易包含而無需下載整個區塊鏈",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "加密雜湊函數中的“抗衝突性”是什麼？",
+      "options": [
+        {
+          "option": "哈希值永遠不會與資料庫記錄發生衝突"
+        },
+        {
+          "option": "它確保散列不會與加密金鑰衝突"
+        },
+        {
+          "option": "它可以防止兩個區塊在完全相同的毫秒內被開採"
+        },
+        {
+          "option": "要找到產生相同雜湊輸出的兩個不同輸入是極為困難的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "每個中間（非葉）節點通常在標準二叉 Merkle 樹中組合多少個子雜湊？",
+      "options": [
+        {
+          "option": "兩個",
+          "is_answer": true
+        },
+        {
+          "option": "四"
+        },
+        {
+          "option": "任意數量"
+        },
+        {
+          "option": "八"
+        }
+      ]
+    },
+    {
+      "question": "如果 Merkle 樹有 4 個葉子節點（交易 A、B、C、D），則在葉子之上計算多少層雜湊才能到達 Merkle 根？",
+      "options": [
+        {
+          "option": "3個級別"
+        },
+        {
+          "option": "1級"
+        },
+        {
+          "option": "2 級",
+          "is_answer": true
+        },
+        {
+          "option": "4個級別"
+        }
+      ]
+    },
+    {
+      "question": "如果建構 Merkle 樹時某個區塊的交易數量為奇數，會發生什麼事？",
+      "options": [
+        {
+          "option": "而是附加一個空白的虛擬字串"
+        },
+        {
+          "option": "最後一筆交易沒有夥伴並被丟棄"
+        },
+        {
+          "option": "樹拒絕奇怪的交易"
+        },
+        {
+          "option": "最後一筆交易通常會被複製並與其自身進行哈希處理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了很難找到與給定輸入（第二原像電阻）散列到*相同*輸出的新輸入的屬性？",
+      "options": [
+        {
+          "option": "確定性阻力"
+        },
+        {
+          "option": "抗原像性"
+        },
+        {
+          "option": "抗碰撞能力強"
+        },
+        {
+          "option": "抗碰撞能力弱",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在比特幣中，梅克爾根永久儲存在哪裡？",
+      "options": [
+        {
+          "option": "僅在 coinbase 交易元資料中"
+        },
+        {
+          "option": "在塊頭中",
+          "is_answer": true
+        },
+        {
+          "option": "僅在創世塊中"
+        },
+        {
+          "option": "在P2P網路設定檔中"
+        }
+      ]
+    },
+    {
+      "question": "加密雜湊函數的輸出通常被稱為什麼？",
+      "options": [
+        {
+          "option": "種子短語"
+        },
+        {
+          "option": "明文容器"
+        },
+        {
+          "option": "摘要或校驗和",
+          "is_answer": true
+        },
+        {
+          "option": "加密令牌"
+        }
+      ]
+    },
+    {
+      "question": "為什麼加密雜湊被視為單向函數？",
+      "options": [
+        {
+          "option": "您可以輕鬆地從資料生成哈希，但無法透過計算對哈希資料進行逆向工程",
+          "is_answer": true
+        },
+        {
+          "option": "哈希輸出只能被計算機讀取一次"
+        },
+        {
+          "option": "資料只能在網路上朝一個方向傳輸"
+        },
+        {
+          "option": "哈希後立即刪除原始文件"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項最能描述驗證具有「N」個交易的樹中交易的 Merkle 證明的時間複雜度？",
+      "options": [
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(logN)",
+          "is_answer": true
+        },
+        {
+          "option": "O(N)"
+        },
+        {
+          "option": "O(N^2)"
+        }
+      ]
+    },
+    {
+      "question": "在計算 Merkle 樹中的父節點時，中間雜湊對起什麼作用？",
+      "options": [
+        {
+          "option": "對它們進行比較，並選擇較大的雜湊值作為父項"
+        },
+        {
+          "option": "對它們進行異或以加密私鑰"
+        },
+        {
+          "option": "它們以數學方式相加來計算交易總和"
+        },
+        {
+          "option": "它們被連接起來，然後散列在一起以形成父散列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼 SHA-256 在區塊鏈實作中比 MD5 或 SHA-1 等舊演算法更受青睞？",
+      "options": [
+        {
+          "option": "MD5 和 SHA-1 存在已知的加密衝突漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "MD5 產生比 SHA-256 大得多的雜湊輸出"
+        },
+        {
+          "option": "如果您知道密碼，SHA-256 是完全可逆的"
+        },
+        {
+          "option": "SHA-256 在 8 位元微控制器上運作速度更快"
+        }
+      ]
+    },
+    {
+      "question": "DeFi 借貸中超額抵押的主要目的是什麼？",
+      "options": [
+        {
+          "option": "消除對智能合約的需求"
+        },
+        {
+          "option": "提高交易速度"
+        },
+        {
+          "option": "降低借款人違約風險",
+          "is_answer": true
+        },
+        {
+          "option": "為用戶減少gas費用"
+        }
+      ]
+    },
+    {
+      "question": "哪種 DeFi 協議因其流動性池和借貸服務而廣為人知？",
+      "options": [
+        {
+          "option": "元遮罩"
+        },
+        {
+          "option": "Uniswap"
+        },
+        {
+          "option": "阿夫",
+          "is_answer": true
+        },
+        {
+          "option": "開放海"
+        }
+      ]
+    },
+    {
+      "question": "DeFi 背景下的「閃電貸」是什麼？",
+      "options": [
+        {
+          "option": "必須在同一區塊內償還的無抵押貸款",
+          "is_answer": true
+        },
+        {
+          "option": "傳統銀行提供的貸款"
+        },
+        {
+          "option": "為期一年的貸款"
+        },
+        {
+          "option": "利率極高的貸款"
+        }
+      ]
+    },
+    {
+      "question": "在 DeFi 借貸中，什麼取代了傳統的銀行中介機構？",
+      "options": [
+        {
+          "option": "自動化智能合約",
+          "is_answer": true
+        },
+        {
+          "option": "人力信貸員"
+        },
+        {
+          "option": "政府監管機構"
+        },
+        {
+          "option": "集中清算所"
+        }
+      ]
+    },
+    {
+      "question": "如果 DeFi 中藉款人的抵押品價值低於某個門檻會發生什麼？",
+      "options": [
+        {
+          "option": "加息"
+        },
+        {
+          "option": "帳戶凍結"
+        },
+        {
+          "option": "貸款延期"
+        },
+        {
+          "option": "清算",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是流行的去中心化借貸平台？",
+      "options": [
+        {
+          "option": "繫繩"
+        },
+        {
+          "option": "鏈環"
+        },
+        {
+          "option": "索拉納"
+        },
+        {
+          "option": "化合物",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "預言機在 DeFi 借貸中的主要角色是什麼？",
+      "options": [
+        {
+          "option": "核准貸款申請"
+        },
+        {
+          "option": "為智能合約提供即時價格回饋",
+          "is_answer": true
+        },
+        {
+          "option": "用於儲存用戶密碼"
+        },
+        {
+          "option": "鑄造新代幣"
+        }
+      ]
+    },
+    {
+      "question": "什麼是 DeFi 協議中的「利率模型」？",
+      "options": [
+        {
+          "option": "根據供給與需求調整費率的演算法",
+          "is_answer": true
+        },
+        {
+          "option": "政府設定的固定利率"
+        },
+        {
+          "option": "由銀行經理決定的利率"
+        },
+        {
+          "option": "永不改變的利率"
+        }
+      ]
+    },
+    {
+      "question": "與傳統借貸相比，DeFi 借貸的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "更高的人際互動"
+        },
+        {
+          "option": "物理分支機構可用性"
+        },
+        {
+          "option": "無需許可的存取和透明度",
+          "is_answer": true
+        },
+        {
+          "option": "政府支持的保險"
+        }
+      ]
+    },
+    {
+      "question": "DeFi 借貸中的「流動性」指的是什麼？",
+      "options": [
+        {
+          "option": "網站介面的顏色"
+        },
+        {
+          "option": "網路的速度"
+        },
+        {
+          "option": "可用於借貸的資產",
+          "is_answer": true
+        },
+        {
+          "option": "平台上的使用者數量"
+        }
+      ]
+    },
+    {
+      "question": "DeFi 協議中的「治理代幣」是什麼？",
+      "options": [
+        {
+          "option": "允許持有者對協議變更進行投票的代幣",
+          "is_answer": true
+        },
+        {
+          "option": "代表實體資產的代幣"
+        },
+        {
+          "option": "無法交易的代幣"
+        },
+        {
+          "option": "僅用於支付 Gas 費的代幣"
+        }
+      ]
+    },
+    {
+      "question": "使用 DeFi 借貸平台的主要風險是什麼？",
+      "options": [
+        {
+          "option": "智能合約錯誤與漏洞利用",
+          "is_answer": true
+        },
+        {
+          "option": "銀行假期"
+        },
+        {
+          "option": "伺服器的實體盜竊"
+        },
+        {
+          "option": "缺乏網路存取"
+        }
+      ]
+    },
+    {
+      "question": "DeFi 借貸中常用的「穩定幣」是什麼？",
+      "options": [
+        {
+          "option": "為貸款和抵押品提供穩定的價值",
+          "is_answer": true
+        },
+        {
+          "option": "增加波動性"
+        },
+        {
+          "option": "支付電費"
+        },
+        {
+          "option": "代表金條"
+        }
+      ]
+    },
+    {
+      "question": "DeFi 背景下的「Yield Farming」是什麼？",
+      "options": [
+        {
+          "option": "提供流動性以賺取獎勵",
+          "is_answer": true
+        },
+        {
+          "option": "在農場種植農作物"
+        },
+        {
+          "option": "買公司股票"
+        },
+        {
+          "option": "挖土比特幣"
+        }
+      ]
+    },
+    {
+      "question": "「強平機器人」的功能是什麼？",
+      "options": [
+        {
+          "option": "自動清算抵押不足的貸款",
+          "is_answer": true
+        },
+        {
+          "option": "更新網站設計"
+        },
+        {
+          "option": "交易股票"
+        },
+        {
+          "option": "向使用者發送電子郵件"
+        }
+      ]
+    },
+    {
+      "question": "DeFi 借貸中的「APY」代表什麼？",
+      "options": [
+        {
+          "option": "每年自動付款"
+        },
+        {
+          "option": "平均利潤率"
+        },
+        {
+          "option": "年報酬率",
+          "is_answer": true
+        },
+        {
+          "option": "年度價格 年度"
+        }
+      ]
+    },
+    {
+      "question": "哪種區塊鏈最常用於 DeFi 借貸協議？",
+      "options": [
+        {
+          "option": "比特幣"
+        },
+        {
+          "option": "萊特幣"
+        },
+        {
+          "option": "以太坊",
+          "is_answer": true
+        },
+        {
+          "option": "狗狗幣"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「附帶因素」？",
+      "options": [
+        {
+          "option": "網路中的人數"
+        },
+        {
+          "option": "平台收取的費用"
+        },
+        {
+          "option": "可借入的资产价值的百分比",
+          "is_answer": true
+        },
+        {
+          "option": "交易速度"
+        }
+      ]
+    },
+    {
+      "question": "“非托管”DeFi 平台的主要好处是什么？",
+      "options": [
+        {
+          "option": "使用者保留對其私鑰的控制權",
+          "is_answer": true
+        },
+        {
+          "option": "平台持有所有用户资金"
+        },
+        {
+          "option": "銀行批准所有交易"
+        },
+        {
+          "option": "政府管理資金"
+        }
+      ]
+    },
+    {
+      "question": "“流动性池”的目的是什么？",
+      "options": [
+        {
+          "option": "提高比特幣的價格"
+        },
+        {
+          "option": "儲存用戶照片"
+        },
+        {
+          "option": "充当社交媒体平台"
+        },
+        {
+          "option": "持有资金用于借贷和交易",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Uniswap v2 流动性池使用的核心数学公式是什么？",
+      "options": [
+        {
+          "option": "x / y = k"
+        },
+        {
+          "option": "x * y = k",
+          "is_answer": true
+        },
+        {
+          "option": "x^2 + y^2 = k"
+        },
+        {
+          "option": "x + y = k"
+        }
+      ]
+    },
+    {
+      "question": "AMM 中的「無常損失」是什麼？",
+      "options": [
+        {
+          "option": "本金全部損失"
+        },
+        {
+          "option": "駭客攻擊造成的損失"
+        },
+        {
+          "option": "與持有資產相比的損失",
+          "is_answer": true
+        },
+        {
+          "option": "網路費用造成的損失"
+        }
+      ]
+    },
+    {
+      "question": "誰提供流動性池中的資產？",
+      "options": [
+        {
+          "option": "中心化交易所"
+        },
+        {
+          "option": "驗證者"
+        },
+        {
+          "option": "流動性提供者",
+          "is_answer": true
+        },
+        {
+          "option": "礦工"
+        }
+      ]
+    },
+    {
+      "question": "自动做市商 (AMM) 的主要功能是什么？",
+      "options": [
+        {
+          "option": "管理集中訂單簿"
+        },
+        {
+          "option": "促進去中心化交易",
+          "is_answer": true
+        },
+        {
+          "option": "批准區塊鏈交易"
+        },
+        {
+          "option": "發行新的法定貨幣"
+        }
+      ]
+    },
+    {
+      "question": "当执行大额买入订单时，池中资产的价格会发生什么变化？",
+      "options": [
+        {
+          "option": "價格下降"
+        },
+        {
+          "option": "價格不變"
+        },
+        {
+          "option": "價格上漲",
+          "is_answer": true
+        },
+        {
+          "option": "價格變為零"
+        }
+      ]
+    },
+    {
+      "question": "什麼是去中心化交易中的「滑點」？",
+      "options": [
+        {
+          "option": "預期價格與執行價格之間的差異",
+          "is_answer": true
+        },
+        {
+          "option": "私鑰遺失"
+        },
+        {
+          "option": "交易速度"
+        },
+        {
+          "option": "支付給礦工的費用"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是流行的去中心化交易所？",
+      "options": [
+        {
+          "option": "幣庫"
+        },
+        {
+          "option": "Uniswap",
+          "is_answer": true
+        },
+        {
+          "option": "幣安"
+        },
+        {
+          "option": "克拉肯"
+        }
+      ]
+    },
+    {
+      "question": "流動性提供者提供流動性會得到什麼？",
+      "options": [
+        {
+          "option": "什麼都沒有"
+        },
+        {
+          "option": "僅治理代幣"
+        },
+        {
+          "option": "固定利息"
+        },
+        {
+          "option": "交易費用",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「Oracle」在某些 DEX 協議中的作用是什麼？",
+      "options": [
+        {
+          "option": "儲存用戶密碼"
+        },
+        {
+          "option": "自動執行交易"
+        },
+        {
+          "option": "創建新代幣"
+        },
+        {
+          "option": "提供外部價格數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是「LP代幣」？",
+      "options": [
+        {
+          "option": "投票代幣"
+        },
+        {
+          "option": "穩定幣"
+        },
+        {
+          "option": "代表流動性池中份額的代幣",
+          "is_answer": true
+        },
+        {
+          "option": "安全令牌"
+        }
+      ]
+    },
+    {
+      "question": "「套利」在 AMM 生態系中有何作用？",
+      "options": [
+        {
+          "option": "阻止交易"
+        },
+        {
+          "option": "創造流動性"
+        },
+        {
+          "option": "保持價格與外部市場一致",
+          "is_answer": true
+        },
+        {
+          "option": "增加交易費用"
+        }
+      ]
+    },
+    {
+      "question": "DEX 和 CEX 之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "交易速度"
+        },
+        {
+          "option": "使用者數"
+        },
+        {
+          "option": "區塊鏈類型"
+        },
+        {
+          "option": "資金託管",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是「流動性挖礦」？",
+      "options": [
+        {
+          "option": "在農場種植農作物"
+        },
+        {
+          "option": "通过质押或出借加密货币来赚取奖励",
+          "is_answer": true
+        },
+        {
+          "option": "挖土比特幣"
+        },
+        {
+          "option": "購買 NFT"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「流動性池」？",
+      "options": [
+        {
+          "option": "鎖定在智能合約中的資金集合",
+          "is_answer": true
+        },
+        {
+          "option": "加密錢包"
+        },
+        {
+          "option": "一個銀行帳戶"
+        },
+        {
+          "option": "採礦設備"
+        }
+      ]
+    },
+    {
+      "question": "哪种机制允许用户直接从钱包在 DEX 上进行交易？",
+      "options": [
+        {
+          "option": "非託管交易",
+          "is_answer": true
+        },
+        {
+          "option": "集中匹配"
+        },
+        {
+          "option": "銀行轉帳"
+        },
+        {
+          "option": "KYC 驗證"
+        }
+      ]
+    },
+    {
+      "question": "DEX 中「治理代幣」的用途是什麼？",
+      "options": [
+        {
+          "option": "支付電費"
+        },
+        {
+          "option": "對協議變更進行投票",
+          "is_answer": true
+        },
+        {
+          "option": "挖掘新區塊"
+        },
+        {
+          "option": "購買實體商品"
+        }
+      ]
+    },
+    {
+      "question": "當交易發生時，x * y = k 中的「k」值會發生什麼變化？",
+      "options": [
+        {
+          "option": "它增加了"
+        },
+        {
+          "option": "它減少了"
+        },
+        {
+          "option": "它波動劇烈"
+        },
+        {
+          "option": "它保持不變",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在去中心化交易所中，什麼是「搶先交易」？",
+      "options": [
+        {
+          "option": "快速出售資產"
+        },
+        {
+          "option": "在待處理交易之前執行交易",
+          "is_answer": true
+        },
+        {
+          "option": "駭客攻擊交易所"
+        },
+        {
+          "option": "以折扣價購買資產"
+        }
+      ]
+    },
+    {
+      "question": "「穩定幣」在流動性池中常用於什麼？",
+      "options": [
+        {
+          "option": "支付瓦斯費"
+        },
+        {
+          "option": "挖土比特幣"
+        },
+        {
+          "option": "減少流動性提供者的波動性",
+          "is_answer": true
+        },
+        {
+          "option": "提高交易速度"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是與流動性供應相關的風險？",
+      "options": [
+        {
+          "option": "交易速度高"
+        },
+        {
+          "option": "低汽油費"
+        },
+        {
+          "option": "加強權力下放"
+        },
+        {
+          "option": "無常損失",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的穩定幣由美元等傳統貨幣儲備支持？",
+      "options": [
+        {
+          "option": "法幣抵押",
+          "is_answer": true
+        },
+        {
+          "option": "加密貨幣抵押"
+        },
+        {
+          "option": "演算法"
+        },
+        {
+          "option": "合成衍生物"
+        }
+      ]
+    },
+    {
+      "question": "哪一種穩定幣是法定抵押穩定幣的典型例子？",
+      "options": [
+        {
+          "option": "泰拉美元 (UST)"
+        },
+        {
+          "option": "弗拉克斯"
+        },
+        {
+          "option": "USDT（泰達幣）",
+          "is_answer": true
+        },
+        {
+          "option": "戴伊"
+        }
+      ]
+    },
+    {
+      "question": "演算法穩定幣主要使用什麼機制來維持其掛鉤？",
+      "options": [
+        {
+          "option": "智能合约和供应调整",
+          "is_answer": true
+        },
+        {
+          "option": "實體黃金儲備"
+        },
+        {
+          "option": "政府公債"
+        },
+        {
+          "option": "銀行帳戶存款"
+        }
+      ]
+    },
+    {
+      "question": "哪個專案在 2022 年因演算法設計而遭遇重大崩盤？",
+      "options": [
+        {
+          "option": "MakerDAO"
+        },
+        {
+          "option": "圓"
+        },
+        {
+          "option": "特拉-露娜",
+          "is_answer": true
+        },
+        {
+          "option": "繫繩"
+        }
+      ]
+    },
+    {
+      "question": "DAI 穩定幣的主要抵押品是什麼？",
+      "options": [
+        {
+          "option": "實體美元"
+        },
+        {
+          "option": "加密貨幣",
+          "is_answer": true
+        },
+        {
+          "option": "房地產"
+        },
+        {
+          "option": "公司股票"
+        }
+      ]
+    },
+    {
+      "question": "演算法穩定幣的主要風險是什麼？",
+      "options": [
+        {
+          "option": "銀行破產"
+        },
+        {
+          "option": "政府對黃金的監管"
+        },
+        {
+          "option": "市場波動期間的死亡螺旋",
+          "is_answer": true
+        },
+        {
+          "option": "物理儲備被盜"
+        }
+      ]
+    },
+    {
+      "question": "哪個實體發行 USDC？",
+      "options": [
+        {
+          "option": "MakerDAO"
+        },
+        {
+          "option": "圓",
+          "is_answer": true
+        },
+        {
+          "option": "地形實驗室"
+        },
+        {
+          "option": "系鏈有限公司"
+        }
+      ]
+    },
+    {
+      "question": "在穩定幣的背景下，「掛鉤」意味著什麼？",
+      "options": [
+        {
+          "option": "無限期增加供應"
+        },
+        {
+          "option": "去中心化網絡"
+        },
+        {
+          "option": "挖掘新硬幣"
+        },
+        {
+          "option": "與資產保持 1:1 的價值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是去中心化穩定幣協議？",
+      "options": [
+        {
+          "option": "MakerDAO",
+          "is_answer": true
+        },
+        {
+          "option": "繫繩"
+        },
+        {
+          "option": "帕克索斯"
+        },
+        {
+          "option": "圓"
+        }
+      ]
+    },
+    {
+      "question": "「預言機」在 DAI 等加密貨幣抵押穩定幣中扮演什麼角色？",
+      "options": [
+        {
+          "option": "儲存實體現金"
+        },
+        {
+          "option": "印製新貨幣"
+        },
+        {
+          "option": "提供即時價格數據",
+          "is_answer": true
+        },
+        {
+          "option": "審計銀行帳戶"
+        }
+      ]
+    },
+    {
+      "question": "為什麼法定支持的穩定幣需要審計？",
+      "options": [
+        {
+          "option": "證明儲備透明度",
+          "is_answer": true
+        },
+        {
+          "option": "提高交易速度"
+        },
+        {
+          "option": "改變區塊鏈"
+        },
+        {
+          "option": "降低汽油費"
+        }
+      ]
+    },
+    {
+      "question": "用於穩定 TerraUSD (UST) 的原生代幣是什麼？",
+      "options": [
+        {
+          "option": "露娜",
+          "is_answer": true
+        },
+        {
+          "option": "以太坊"
+        },
+        {
+          "option": "索爾"
+        },
+        {
+          "option": "比特幣"
+        }
+      ]
+    },
+    {
+      "question": "大多數法幣支持的穩定幣都有哪些共同特徵？",
+      "options": [
+        {
+          "option": "完全匿名交易"
+        },
+        {
+          "option": "無限供應"
+        },
+        {
+          "option": "集中管理",
+          "is_answer": true
+        },
+        {
+          "option": "無準備金要求"
+        }
+      ]
+    },
+    {
+      "question": "如果法定支持的穩定幣失去掛鉤會發生什麼？",
+      "options": [
+        {
+          "option": "市場信心可能下降",
+          "is_answer": true
+        },
+        {
+          "option": "區塊鏈自動刪除幣"
+        },
+        {
+          "option": "政府印更多的錢"
+        },
+        {
+          "option": "價格變成無窮大"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是加密貨幣抵押穩定幣的特徵？",
+      "options": [
+        {
+          "option": "零抵押品"
+        },
+        {
+          "option": "由單一銀行管理"
+        },
+        {
+          "option": "超額抵押",
+          "is_answer": true
+        },
+        {
+          "option": "由政府債務支持"
+        }
+      ]
+    },
+    {
+      "question": "穩定幣的主要目的是什麼？",
+      "options": [
+        {
+          "option": "僅作為投機資產"
+        },
+        {
+          "option": "提供加密貨幣市場的價格穩定性",
+          "is_answer": true
+        },
+        {
+          "option": "增加波動性"
+        },
+        {
+          "option": "替換所有法定貨幣"
+        }
+      ]
+    },
+    {
+      "question": "哪種穩定幣因“過度抵押”而聞名？",
+      "options": [
+        {
+          "option": "泰達幣"
+        },
+        {
+          "option": "戴伊",
+          "is_answer": true
+        },
+        {
+          "option": "巴士總站"
+        },
+        {
+          "option": "美國農業部"
+        }
+      ]
+    },
+    {
+      "question": "穩定幣背景下的「銀行擠兌」風險是什麼？",
+      "options": [
+        {
+          "option": "用戶搶先贖回儲備金",
+          "is_answer": true
+        },
+        {
+          "option": "駭客竊取私鑰"
+        },
+        {
+          "option": "挖礦難度增加"
+        },
+        {
+          "option": "網路速度變慢"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項不是穩定幣的一種？",
+      "options": [
+        {
+          "option": "演算法"
+        },
+        {
+          "option": "法定貨幣支持"
+        },
+        {
+          "option": "波動性支撐",
+          "is_answer": true
+        },
+        {
+          "option": "加密貨幣支持"
+        }
+      ]
+    },
+    {
+      "question": "法幣支持的穩定幣的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "高波動性"
+        },
+        {
+          "option": "完全去中心化"
+        },
+        {
+          "option": "價格穩定性高",
+          "is_answer": true
+        },
+        {
+          "option": "無需儲備"
+        }
+      ]
+    },
+    {
+      "question": "NFT 在數位資產領域的主要目的是什麼？",
+      "options": [
+        {
+          "option": "提供可證明的數位稀缺性和所有權",
+          "is_answer": true
+        },
+        {
+          "option": "取代傳統銀行系統"
+        },
+        {
+          "option": "加密私人訊息"
+        },
+        {
+          "option": "提高網路連線速度"
+        }
+      ]
+    },
+    {
+      "question": "哪種去中心化儲存系統通常用於儲存 NFT 元資料？",
+      "options": [
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "IPFS",
+          "is_answer": true
+        },
+        {
+          "option": "郵件傳輸協定"
+        },
+        {
+          "option": "文件傳輸協定"
+        }
+      ]
+    },
+    {
+      "question": "誰創作了這件在佳士得拍賣行以 6,900 萬美元成交的數位藝術品？",
+      "options": [
+        {
+          "option": "比普爾",
+          "is_answer": true
+        },
+        {
+          "option": "帕克"
+        },
+        {
+          "option": "少有的"
+        },
+        {
+          "option": "班克斯"
+        }
+      ]
+    },
+    {
+      "question": "什麼機制允許創作者從未來 NFT 銷售中賺取一定比例？",
+      "options": [
+        {
+          "option": "創作者版稅",
+          "is_answer": true
+        },
+        {
+          "option": "利率"
+        },
+        {
+          "option": "股利"
+        },
+        {
+          "option": "退稅"
+        }
+      ]
+    },
+    {
+      "question": "NFT 縮寫代表什麼？",
+      "options": [
+        {
+          "option": "網路檔案傳輸"
+        },
+        {
+          "option": "非功能性技術"
+        },
+        {
+          "option": "新金融交易"
+        },
+        {
+          "option": "不可替代的代幣",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在遊戲中，NFT 的主要用例是什麼？",
+      "options": [
+        {
+          "option": "皮膚或武器等遊戲內資產的所有權",
+          "is_answer": true
+        },
+        {
+          "option": "自動化遊戲更新"
+        },
+        {
+          "option": "提高遊戲圖形分辨率"
+        },
+        {
+          "option": "減少伺服器延遲"
+        }
+      ]
+    },
+    {
+      "question": "是什么确保 NFT 是唯一且不可复制的？",
+      "options": [
+        {
+          "option": "密碼保護"
+        },
+        {
+          "option": "文件壓縮"
+        },
+        {
+          "option": "雲端儲存"
+        },
+        {
+          "option": "區塊鏈技術",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NFT 所有权历史的数字记录是什么术语？",
+      "options": [
+        {
+          "option": "智能合約"
+        },
+        {
+          "option": "出處",
+          "is_answer": true
+        },
+        {
+          "option": "元數據"
+        },
+        {
+          "option": "錢包地址"
+        }
+      ]
+    },
+    {
+      "question": "哪種程式語言最常用於為以太坊上的 NFT 編寫智能合約？",
+      "options": [
+        {
+          "option": "堅固性",
+          "is_answer": true
+        },
+        {
+          "option": "C++"
+        },
+        {
+          "option": "爪哇"
+        },
+        {
+          "option": "蟒蛇"
+        }
+      ]
+    },
+    {
+      "question": "NFT 背景下的「智能合約」是什麼？",
+      "options": [
+        {
+          "option": "區塊鏈上自動執行的程式碼",
+          "is_answer": true
+        },
+        {
+          "option": "由律師簽署的法律文件"
+        },
+        {
+          "option": "數位商品的實體合約"
+        },
+        {
+          "option": "軟體授權協議"
+        }
+      ]
+    },
+    {
+      "question": "當 NFT 被「燒毀」時會發生什麼？",
+      "options": [
+        {
+          "option": "為了安全起見它被加密"
+        },
+        {
+          "option": "它已轉移給新所有者"
+        },
+        {
+          "option": "它已更新為新的元數據"
+        },
+        {
+          "option": "它被永久地從流通中移除",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是買賣 NFT 的熱門市場？",
+      "options": [
+        {
+          "option": "開放海",
+          "is_answer": true
+        },
+        {
+          "option": "易趣"
+        },
+        {
+          "option": "Netflix"
+        },
+        {
+          "option": "亞馬遜"
+        }
+      ]
+    },
+    {
+      "question": "具有共同主題或風格的 NFT 集合的術語是什麼？",
+      "options": [
+        {
+          "option": "NFT 資料庫"
+        },
+        {
+          "option": "NFT 檔案"
+        },
+        {
+          "option": "NFT集合",
+          "is_answer": true
+        },
+        {
+          "option": "NFT函式庫"
+        }
+      ]
+    },
+    {
+      "question": "NFT 交易中的「gas 費用」是什麼？",
+      "options": [
+        {
+          "option": "NFT 平台的訂閱費"
+        },
+        {
+          "option": "為處理區塊鏈上的交易而支付的費用",
+          "is_answer": true
+        },
+        {
+          "option": "在硬碟上儲存檔案的費用"
+        },
+        {
+          "option": "向政府繳納的稅款"
+        }
+      ]
+    },
+    {
+      "question": "「鑄造」NFT 是什麼意思？",
+      "options": [
+        {
+          "option": "刪除舊的 NFT"
+        },
+        {
+          "option": "在區塊鏈上創建新的 NFT",
+          "is_answer": true
+        },
+        {
+          "option": "將 NFT 轉移到錢包"
+        },
+        {
+          "option": "向買家出售 NFT"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是常見的 NFT 類型？",
+      "options": [
+        {
+          "option": "實體黃金"
+        },
+        {
+          "option": "現金 貨幣"
+        },
+        {
+          "option": "數位藝術",
+          "is_answer": true
+        },
+        {
+          "option": "銀行貸款"
+        }
+      ]
+    },
+    {
+      "question": "NFT 生態系統中的加密錢包有何用途？",
+      "options": [
+        {
+          "option": "挖掘新的加密貨幣"
+        },
+        {
+          "option": "瀏覽網路"
+        },
+        {
+          "option": "列印 NFT 的實體副本"
+        },
+        {
+          "option": "儲存和管理數位資產",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NFT 中「可證明的稀缺性」有何意義？",
+      "options": [
+        {
+          "option": "它允許用戶驗證資產的有限供應",
+          "is_answer": true
+        },
+        {
+          "option": "它可以防止資產被出售"
+        },
+        {
+          "option": "它增加了資產的文件大小"
+        },
+        {
+          "option": "它使資產不可見"
+        }
+      ]
+    },
+    {
+      "question": "NFT 領域的「PFP」計畫是什麼？",
+      "options": [
+        {
+          "option": "個人資料圖片項目",
+          "is_answer": true
+        },
+        {
+          "option": "個人化文件處理"
+        },
+        {
+          "option": "私人金融協議"
+        },
+        {
+          "option": "公共檔案平台"
+        }
+      ]
+    },
+    {
+      "question": "哪種區塊鏈最廣泛用於 NFT 創建和交易？",
+      "options": [
+        {
+          "option": "狗狗幣"
+        },
+        {
+          "option": "比特幣"
+        },
+        {
+          "option": "以太坊",
+          "is_answer": true
+        },
+        {
+          "option": "萊特幣"
+        }
+      ]
+    },
+    {
+      "question": "Cosmos IBC 協議的主要功能是什麼？",
+      "options": [
+        {
+          "option": "儲存用戶私鑰"
+        },
+        {
+          "option": "實現獨立區塊鏈之間的安全通信",
+          "is_answer": true
+        },
+        {
+          "option": "創造中心化交易所流動性"
+        },
+        {
+          "option": "挖掘新的比特幣區塊"
+        }
+      ]
+    },
+    {
+      "question": "Polygon PoS 使用什麼機制來達成共識？",
+      "options": [
+        {
+          "option": "歷史證明（PoH）"
+        },
+        {
+          "option": "僅授權證明 (PoA)"
+        },
+        {
+          "option": "股權證明 (PoS)",
+          "is_answer": true
+        },
+        {
+          "option": "工作量證明（PoW）"
+        }
+      ]
+    },
+    {
+      "question": "跨鏈橋常見的安全風險是什麼？",
+      "options": [
+        {
+          "option": "橋程式碼中的智慧合約漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "驗證器太多"
+        },
+        {
+          "option": "過度分權"
+        },
+        {
+          "option": "交易速度高"
+        }
+      ]
+    },
+    {
+      "question": "在 Polkadot 生態中，什麼是平行鏈？",
+      "options": [
+        {
+          "option": "加密貨幣錢包的一種"
+        },
+        {
+          "option": "集中式資料庫伺服器"
+        },
+        {
+          "option": "獨立的第一層網絡，無中心鏈"
+        },
+        {
+          "option": "連接到中繼鏈的自訂區塊鏈",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“Lock and Mint”橋機制的目的是什麼？",
+      "options": [
+        {
+          "option": "加密用戶數據"
+        },
+        {
+          "option": "永久燃燒資產"
+        },
+        {
+          "option": "鎖定源鏈上的資產並在目標鏈上鑄造包裝版本",
+          "is_answer": true
+        },
+        {
+          "option": "增加交易費用"
+        }
+      ]
+    },
+    {
+      "question": "哪個元件充當 Polkadot 的中央安全中心？",
+      "options": [
+        {
+          "option": "中繼鏈",
+          "is_answer": true
+        },
+        {
+          "option": "橋"
+        },
+        {
+          "option": "平行鏈"
+        },
+        {
+          "option": "驗證節點"
+        }
+      ]
+    },
+    {
+      "question": "在區塊鏈背景下，「互通性」意味著什麼？",
+      "options": [
+        {
+          "option": "不同區塊鏈通訊和共享數據的能力",
+          "is_answer": true
+        },
+        {
+          "option": "代幣的總供應量"
+        },
+        {
+          "option": "單一區塊鏈的速度"
+        },
+        {
+          "option": "網路挖礦難度"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「包裝令牌」？",
+      "options": [
+        {
+          "option": "不可轉讓的代幣"
+        },
+        {
+          "option": "一條鏈上的代幣代表另一條鏈上的資產",
+          "is_answer": true
+        },
+        {
+          "option": "僅用於治理的代幣"
+        },
+        {
+          "option": "加密的令牌"
+        }
+      ]
+    },
+    {
+      "question": "為什麼橋樑經常成為駭客的攻擊目標？",
+      "options": [
+        {
+          "option": "他們沒有安全協議"
+        },
+        {
+          "option": "他們反應太慢"
+        },
+        {
+          "option": "他們在智能合約中持有大量鎖定流動性",
+          "is_answer": true
+        },
+        {
+          "option": "他們是非法的"
+        }
+      ]
+    },
+    {
+      "question": "IBC 協議中「中繼者」的作用是什麼？",
+      "options": [
+        {
+          "option": "用於儲存用戶密碼"
+        },
+        {
+          "option": "建立新令牌"
+        },
+        {
+          "option": "開採區塊"
+        },
+        {
+          "option": "在區塊鏈之間傳輸資料包",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是側鏈的特徵？",
+      "options": [
+        {
+          "option": "它無法處理交易"
+        },
+        {
+          "option": "有自己獨立於主鏈的共識機制",
+          "is_answer": true
+        },
+        {
+          "option": "和主鏈一模一樣"
+        },
+        {
+          "option": "它是一個集中式資料庫"
+        }
+      ]
+    },
+    {
+      "question": "使用橋樑的主要好處是什麼？",
+      "options": [
+        {
+          "option": "降低代幣價格"
+        },
+        {
+          "option": "增加礦工數量"
+        },
+        {
+          "option": "實現不相容區塊鏈之間的資產轉移",
+          "is_answer": true
+        },
+        {
+          "option": "刪除舊的交易記錄"
+        }
+      ]
+    },
+    {
+      "question": "Polygon PoS 中的「驗證者」是什麼？",
+      "options": [
+        {
+          "option": "一種橋樑軟體"
+        },
+        {
+          "option": "購買代幣的用戶"
+        },
+        {
+          "option": "驗證交易並保護網路安全的節點",
+          "is_answer": true
+        },
+        {
+          "option": "編寫程式碼的開發人員"
+        }
+      ]
+    },
+    {
+      "question": "「不信任」在橋樑建築中意味著什麼？",
+      "options": [
+        {
+          "option": "系統離線"
+        },
+        {
+          "option": "系統不安全"
+        },
+        {
+          "option": "系統需要銀行驗證"
+        },
+        {
+          "option": "該系統依賴數學和程式碼而不是人類中介",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種協議允許區塊鏈在 Cosmos 生態系統中進行本地通訊？",
+      "options": [
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "郵件傳輸協定"
+        },
+        {
+          "option": "文件傳輸協定"
+        },
+        {
+          "option": "IBC（區塊鏈間通訊）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Polkadot 中「中繼鏈」的主要用途是什麼？",
+      "options": [
+        {
+          "option": "儲存用戶照片"
+        },
+        {
+          "option": "為平行鏈提供共享安全和共識",
+          "is_answer": true
+        },
+        {
+          "option": "挖土比特幣"
+        },
+        {
+          "option": "直接運行去中心化應用程式"
+        }
+      ]
+    },
+    {
+      "question": "如果橋樑的智能合約被利用會發生什麼事？",
+      "options": [
+        {
+          "option": "所有代幣均被燒毀"
+        },
+        {
+          "option": "網路關閉"
+        },
+        {
+          "option": "區塊鏈消失"
+        },
+        {
+          "option": "鎖定的資產可能被盜或耗盡",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼互通性對於 Web3 很重要？",
+      "options": [
+        {
+          "option": "它可以防止孤島並允許無縫價值轉移",
+          "is_answer": true
+        },
+        {
+          "option": "它使互聯網變慢"
+        },
+        {
+          "option": "它限制了用戶數量"
+        },
+        {
+          "option": "它增加了汽油費成本"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是常見的橋樑類型？",
+      "options": [
+        {
+          "option": "公共和私人橋樑"
+        },
+        {
+          "option": "快橋和慢橋"
+        },
+        {
+          "option": "實體和數位橋樑"
+        },
+        {
+          "option": "可信與不可信的橋樑",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "第 2 層總結的主要目的是什麼？",
+      "options": [
+        {
+          "option": "提高交易吞吐量並降低費用",
+          "is_answer": true
+        },
+        {
+          "option": "完全取代以太坊主網"
+        },
+        {
+          "option": "消除共識機制的需要"
+        },
+        {
+          "option": "增加以太坊的出塊時間"
+        }
+      ]
+    },
+    {
+      "question": "Optimistic Rollups 使用什麼機制來確保交易的有效性？",
+      "options": [
+        {
+          "option": "有效性證明"
+        },
+        {
+          "option": "工作量證明"
+        },
+        {
+          "option": "零知識證明"
+        },
+        {
+          "option": "詐欺證明",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ZK-Rollups 背後的核心技術是什麼？",
+      "options": [
+        {
+          "option": "有效性證明（zk-SNARKs/STARKs）",
+          "is_answer": true
+        },
+        {
+          "option": "權益證明"
+        },
+        {
+          "option": "樂觀的執行力"
+        },
+        {
+          "option": "詐欺證明"
+        }
+      ]
+    },
+    {
+      "question": "在 Optimistic Rollups 中，如果提交詐騙交易會發生什麼？",
+      "options": [
+        {
+          "option": "驗證者獲得獎勵"
+        },
+        {
+          "option": "提交詐欺證據以對其提出質疑",
+          "is_answer": true
+        },
+        {
+          "option": "網路永久停止"
+        },
+        {
+          "option": "交易自動刪除"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是樂觀總結的範例？",
+      "options": [
+        {
+          "option": "零克同步"
+        },
+        {
+          "option": "斯塔克網"
+        },
+        {
+          "option": "仲裁",
+          "is_answer": true
+        },
+        {
+          "option": "多邊形 zkEVM"
+        }
+      ]
+    },
+    {
+      "question": "在提款時間方面，ZK-Rollups 相對於 Optimistic Rollups 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "更輕鬆的智能合約部署"
+        },
+        {
+          "option": "降低汽油費"
+        },
+        {
+          "option": "更快的最終確定（無挑戰期）",
+          "is_answer": true
+        },
+        {
+          "option": "更高程度的去中心化"
+        }
+      ]
+    },
+    {
+      "question": "Rollups 中的「卸載執行」是什麼意思？",
+      "options": [
+        {
+          "option": "增加主網區塊大小"
+        },
+        {
+          "option": "刪除交易記錄"
+        },
+        {
+          "option": "將資料移至冷存儲"
+        },
+        {
+          "option": "處理主鏈外的交易",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是 ZK-Rollup 解決方案？",
+      "options": [
+        {
+          "option": "基地"
+        },
+        {
+          "option": "任一號"
+        },
+        {
+          "option": "樂觀"
+        },
+        {
+          "option": "零克同步",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "樂觀總結中的「挑戰期」是什麼？",
+      "options": [
+        {
+          "option": "鑄造新代幣的時刻"
+        },
+        {
+          "option": "提交詐欺證據的窗口",
+          "is_answer": true
+        },
+        {
+          "option": "網路離線的時候"
+        },
+        {
+          "option": "協定升級週期"
+        }
+      ]
+    },
+    {
+      "question": "Sequencer 在 Rollup 中的作用是什麼？",
+      "options": [
+        {
+          "option": "訂購和批量交易",
+          "is_answer": true
+        },
+        {
+          "option": "儲存用戶私鑰"
+        },
+        {
+          "option": "創造新的以太坊區塊"
+        },
+        {
+          "option": "驗證整個以太坊鏈"
+        }
+      ]
+    },
+    {
+      "question": "ZK-Rollups 中的「zk」代表什麼？",
+      "options": [
+        {
+          "option": "區域知識"
+        },
+        {
+          "option": "零鍵"
+        },
+        {
+          "option": "零知識",
+          "is_answer": true
+        },
+        {
+          "option": "區域鍵"
+        }
+      ]
+    },
+    {
+      "question": "哪個元件負責將交易資料發佈到以太坊主網？",
+      "options": [
+        {
+          "option": "驗證者節點"
+        },
+        {
+          "option": "使用者錢包"
+        },
+        {
+          "option": "去中心化交易所"
+        },
+        {
+          "option": "匯總合約",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼 Rollup 被視為「第 2 層」解決方案？",
+      "options": [
+        {
+          "option": "它們比第 1 層更快"
+        },
+        {
+          "option": "它們建構在第 1 層（以太坊）之上",
+          "is_answer": true
+        },
+        {
+          "option": "它們比 Layer 1 便宜"
+        },
+        {
+          "option": "它們取代了第 1 層"
+        }
+      ]
+    },
+    {
+      "question": "使用有效性證明的主要好處是什麼？",
+      "options": [
+        {
+          "option": "交易正確性的數學確定性",
+          "is_answer": true
+        },
+        {
+          "option": "較低的硬體需求"
+        },
+        {
+          "option": "無需繳汽油費"
+        },
+        {
+          "option": "更快的網路速度"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 Optimistic Rollup 的特徵？",
+      "options": [
+        {
+          "option": "他們需要即時驗證"
+        },
+        {
+          "option": "他們默認交易是有效的",
+          "is_answer": true
+        },
+        {
+          "option": "他們對每個區塊都使用複雜的密碼學"
+        },
+        {
+          "option": "它們與 EVM 不相容"
+        }
+      ]
+    },
+    {
+      "question": "Rollups 中「批次」的目的是什麼？",
+      "options": [
+        {
+          "option": "增加個人交易規模"
+        },
+        {
+          "option": "將多個事務分組到一個提交中",
+          "is_answer": true
+        },
+        {
+          "option": "加密用戶數據"
+        },
+        {
+          "option": "將數據儲存在單獨的區塊鏈上"
+        }
+      ]
+    },
+    {
+      "question": "以下關於 Starknet 的敘述哪一項是正確的？",
+      "options": [
+        {
+          "option": "它不使用證明"
+        },
+        {
+          "option": "它是第 1 層區塊鏈"
+        },
+        {
+          "option": "這是一個樂觀的總結"
+        },
+        {
+          "option": "這是一個 ZK-Rollup",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以太坊主網在 Rollup 架構中的主要作用是什麼？",
+      "options": [
+        {
+          "option": "提供安全性和資料可用性",
+          "is_answer": true
+        },
+        {
+          "option": "執行所有交易"
+        },
+        {
+          "option": "替換 Rollup 定序器"
+        },
+        {
+          "option": "用於儲存用戶密碼"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「有效性證明」？",
+      "options": [
+        {
+          "option": "一批交易正確的密碼證明",
+          "is_answer": true
+        },
+        {
+          "option": "智能合約的一種"
+        },
+        {
+          "option": "由驗證者簽署的文件"
+        },
+        {
+          "option": "支付給網路的費用"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是樂觀主義的關鍵特徵？",
+      "options": [
+        {
+          "option": "樂觀 Rollup 架構",
+          "is_answer": true
+        },
+        {
+          "option": "工作量證明共識"
+        },
+        {
+          "option": "基於硬體的安全性"
+        },
+        {
+          "option": "零知識證明生成"
+        }
+      ]
+    },
+    {
+      "question": "IPFS 識別內容的主要方法是什麼？",
+      "options": [
+        {
+          "option": "網址路徑"
+        },
+        {
+          "option": "IP位址"
+        },
+        {
+          "option": "網域"
+        },
+        {
+          "option": "內容尋址 (CID)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種協定是專為在 permaweb 上永久儲存資料而設計的？",
+      "options": [
+        {
+          "option": "阿韋夫",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "郵件傳輸協定"
+        },
+        {
+          "option": "文件傳輸協定"
+        }
+      ]
+    },
+    {
+      "question": "CID 在 IPFS 中代表什麼？",
+      "options": [
+        {
+          "option": "通用網域"
+        },
+        {
+          "option": "集中指數數據"
+        },
+        {
+          "option": "內容標識符",
+          "is_answer": true
+        },
+        {
+          "option": "電腦內部目錄"
+        }
+      ]
+    },
+    {
+      "question": "Arweave 如何確保資料永久保存？",
+      "options": [
+        {
+          "option": "集中式伺服器"
+        },
+        {
+          "option": "雲端備份"
+        },
+        {
+          "option": "禀賦機制",
+          "is_answer": true
+        },
+        {
+          "option": "每月訂閱"
+        }
+      ]
+    },
+    {
+      "question": "IPFS與傳統HTTP的主要差異是什麼？",
+      "options": [
+        {
+          "option": "僅加密"
+        },
+        {
+          "option": "內容尋址與位置尋址",
+          "is_answer": true
+        },
+        {
+          "option": "僅速度"
+        },
+        {
+          "option": "檔案大小限制"
+        }
+      ]
+    },
+    {
+      "question": "Arweave 使用哪種共識機制來驗證資料儲存？",
+      "options": [
+        {
+          "option": "工作量證明"
+        },
+        {
+          "option": "權威證明"
+        },
+        {
+          "option": "訪問證明",
+          "is_answer": true
+        },
+        {
+          "option": "權益證明"
+        }
+      ]
+    },
+    {
+      "question": "如果原始上傳者離線，IPFS 檔案會發生什麼？",
+      "options": [
+        {
+          "option": "立即刪除"
+        },
+        {
+          "option": "如果被其他人固定，它仍然可用",
+          "is_answer": true
+        },
+        {
+          "option": "它轉移到中央伺服器"
+        },
+        {
+          "option": "它變得損壞"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「永久網路」？",
+      "options": [
+        {
+          "option": "臨時緩存"
+        },
+        {
+          "option": "瀏覽器擴充"
+        },
+        {
+          "option": "私人內部網路"
+        },
+        {
+          "option": "基於 Arweave 建構的永久網絡",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IPFS 中通常使用哪一種加密雜湊函數來產生 CID？",
+      "options": [
+        {
+          "option": "AES"
+        },
+        {
+          "option": "SHA-256",
+          "is_answer": true
+        },
+        {
+          "option": "MD5"
+        },
+        {
+          "option": "RSA"
+        }
+      ]
+    },
+    {
+      "question": "IPFS 中「固定」的作用是什麼？",
+      "options": [
+        {
+          "option": "加密檔案"
+        },
+        {
+          "option": "確保節點上的資料持久化",
+          "is_answer": true
+        },
+        {
+          "option": "刪除舊文件"
+        },
+        {
+          "option": "壓縮數據"
+        }
+      ]
+    },
+    {
+      "question": "Arweave 的原生代幣被稱為：",
+      "options": [
+        {
+          "option": "索爾"
+        },
+        {
+          "option": "比特幣"
+        },
+        {
+          "option": "以太坊"
+        },
+        {
+          "option": "擴增實境",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 IPFS 中，「內容尋址」是什麼意思？",
+      "options": [
+        {
+          "option": "透過伺服器IP找到數據"
+        },
+        {
+          "option": "透過檔案名稱查找數據"
+        },
+        {
+          "option": "透過哈希值找到數據",
+          "is_answer": true
+        },
+        {
+          "option": "透過用戶ID查找數據"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 Arweave 的主要功能？",
+      "options": [
+        {
+          "option": "永久存儲",
+          "is_answer": true
+        },
+        {
+          "option": "基於訂閱的訪問"
+        },
+        {
+          "option": "集中控制"
+        },
+        {
+          "option": "高波動性"
+        }
+      ]
+    },
+    {
+      "question": "去中心化儲存相對於中心化儲存的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "更輕鬆地恢復密碼"
+        },
+        {
+          "option": "更快的上傳速度"
+        },
+        {
+          "option": "抵制審查制度",
+          "is_answer": true
+        },
+        {
+          "option": "降低硬體成本"
+        }
+      ]
+    },
+    {
+      "question": "Arweave 中的「Blockweave」是什麼？",
+      "options": [
+        {
+          "option": "底層資料結構",
+          "is_answer": true
+        },
+        {
+          "option": "加密錢包"
+        },
+        {
+          "option": "瀏覽器的一種"
+        },
+        {
+          "option": "社群媒體平台"
+        }
+      ]
+    },
+    {
+      "question": "IPFS檔案上傳後可以修改嗎？",
+      "options": [
+        {
+          "option": "是的，透過覆蓋文件"
+        },
+        {
+          "option": "僅具有管理員權限"
+        },
+        {
+          "option": "是的，透過更改哈希值"
+        },
+        {
+          "option": "不，它們是不可變的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Arweave 中「訪問證明」的目的是什麼？",
+      "options": [
+        {
+          "option": "加密用戶數據"
+        },
+        {
+          "option": "管理用戶帳戶"
+        },
+        {
+          "option": "確保數據可用性",
+          "is_answer": true
+        },
+        {
+          "option": "為了加快挖礦速度"
+        }
+      ]
+    },
+    {
+      "question": "哪個網路經常用於託管去中心化網站？",
+      "options": [
+        {
+          "option": "POP3"
+        },
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "IPFS",
+          "is_answer": true
+        },
+        {
+          "option": "郵件傳輸協定"
+        }
+      ]
+    },
+    {
+      "question": "IPFS 背景下的「網關」是什麼？",
+      "options": [
+        {
+          "option": "安全防火牆"
+        },
+        {
+          "option": "一款檔案壓縮工具"
+        },
+        {
+          "option": "硬體路由器"
+        },
+        {
+          "option": "IPFS 和 HTTP 之間的橋樑",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 Arweave 永久儲存的主要優勢？",
+      "options": [
+        {
+          "option": "數據壽命",
+          "is_answer": true
+        },
+        {
+          "option": "集中儲存"
+        },
+        {
+          "option": "交易費用高"
+        },
+        {
+          "option": "有限的文件類型"
+        }
+      ]
+    },
+    {
+      "question": "DAO 的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "社區治理，無集中領導",
+          "is_answer": true
+        },
+        {
+          "option": "由單一執行長控制"
+        },
+        {
+          "option": "由政府機構管理"
+        },
+        {
+          "option": "由傳統的董事會運作"
+        }
+      ]
+    },
+    {
+      "question": "DAO 中通常如何做出決策？",
+      "options": [
+        {
+          "option": "行政令"
+        },
+        {
+          "option": "僅由員工多數投票"
+        },
+        {
+          "option": "隨機選擇"
+        },
+        {
+          "option": "代幣加權投票",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 DAO 的著名範例？",
+      "options": [
+        {
+          "option": "亞馬遜"
+        },
+        {
+          "option": "Google"
+        },
+        {
+          "option": "MakerDAO",
+          "is_answer": true
+        },
+        {
+          "option": "聯準會"
+        }
+      ]
+    },
+    {
+      "question": "DAO 的規則在哪裡編碼？",
+      "options": [
+        {
+          "option": "政府資料庫"
+        },
+        {
+          "option": "區塊鏈上的智能合約",
+          "is_answer": true
+        },
+        {
+          "option": "私人公司伺服器"
+        },
+        {
+          "option": "實體紙質合約"
+        }
+      ]
+    },
+    {
+      "question": "治理代幣在 DAO 中的作用是什麼？",
+      "options": [
+        {
+          "option": "授予提案投票權",
+          "is_answer": true
+        },
+        {
+          "option": "支付電費"
+        },
+        {
+          "option": "購買實體房地產"
+        },
+        {
+          "option": "向政府納稅"
+        }
+      ]
+    },
+    {
+      "question": "當治理提案在 DAO 中通過時會發生什麼？",
+      "options": [
+        {
+          "option": "CEO 對此進行了審核"
+        },
+        {
+          "option": "律師必須簽字"
+        },
+        {
+          "option": "智能合約自動執行更改",
+          "is_answer": true
+        },
+        {
+          "option": "它被發送給法院批准"
+        }
+      ]
+    },
+    {
+      "question": "DAO 透明度的主要好處是什麼？",
+      "options": [
+        {
+          "option": "它對公眾隱藏"
+        },
+        {
+          "option": "只有執行長才能看到數據"
+        },
+        {
+          "option": "僅政府監管機構可見"
+        },
+        {
+          "option": "所有交易和投票均可公開驗證",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DAO 背景下的「提案」是什麼？",
+      "options": [
+        {
+          "option": "工作申請"
+        },
+        {
+          "option": "行銷廣告"
+        },
+        {
+          "option": "更改協議或金庫的請求",
+          "is_answer": true
+        },
+        {
+          "option": "法律訴訟"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術能夠實現 DAO 的存在？",
+      "options": [
+        {
+          "option": "集中式資料庫"
+        },
+        {
+          "option": "區塊鏈",
+          "is_answer": true
+        },
+        {
+          "option": "人工智慧"
+        },
+        {
+          "option": "雲端運算"
+        }
+      ]
+    },
+    {
+      "question": "DAO 中的「金庫」是什麼？",
+      "options": [
+        {
+          "option": "由社區管理的資金池",
+          "is_answer": true
+        },
+        {
+          "option": "政府稅收基金"
+        },
+        {
+          "option": "執行長擁有的銀行帳戶"
+        },
+        {
+          "option": "一家私人投資公司"
+        }
+      ]
+    },
+    {
+      "question": "與 DAO 相關的常見風險是什麼？",
+      "options": [
+        {
+          "option": "政府監管過多"
+        },
+        {
+          "option": "智能合約漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏網路存取"
+        },
+        {
+          "option": "員工太多"
+        }
+      ]
+    },
+    {
+      "question": "DAO 與傳統公司有何不同？",
+      "options": [
+        {
+          "option": "他們有更多的經理"
+        },
+        {
+          "option": "他們缺乏集中的等級制度",
+          "is_answer": true
+        },
+        {
+          "option": "他們總是非法的"
+        },
+        {
+          "option": "他們需要實體辦公室"
+        }
+      ]
+    },
+    {
+      "question": "許多 DAO 中「快照」投票的目的是什麼？",
+      "options": [
+        {
+          "option": "鏈下訊號來衡量社區情緒",
+          "is_answer": true
+        },
+        {
+          "option": "刪除區塊鏈"
+        },
+        {
+          "option": "聘請新首席執行官"
+        },
+        {
+          "option": "繳稅"
+        }
+      ]
+    },
+    {
+      "question": "「鏈上治理」是什麼意思？",
+      "options": [
+        {
+          "option": "政府做出決定"
+        },
+        {
+          "option": "投票透過電子郵件進行"
+        },
+        {
+          "option": "投票和執行直接在區塊鏈上進行",
+          "is_answer": true
+        },
+        {
+          "option": "由董事會做出決定"
+        }
+      ]
+    },
+    {
+      "question": "DAO 中的「分叉」是什麼？",
+      "options": [
+        {
+          "option": "協議或社區的分裂",
+          "is_answer": true
+        },
+        {
+          "option": "新的行銷策略"
+        },
+        {
+          "option": "硬體設備"
+        },
+        {
+          "option": "一種飲食器具"
+        }
+      ]
+    },
+    {
+      "question": "誰可以參與 DAO 的治理？",
+      "options": [
+        {
+          "option": "僅政府官員"
+        },
+        {
+          "option": "任何持有治理代幣的人",
+          "is_answer": true
+        },
+        {
+          "option": "僅限擁有大學學位的人"
+        },
+        {
+          "option": "只有創辦人"
+        }
+      ]
+    },
+    {
+      "question": "MakerDAO 的主要目標是什麼？",
+      "options": [
+        {
+          "option": "管理 DAI 穩定幣",
+          "is_answer": true
+        },
+        {
+          "option": "出售實體黃金"
+        },
+        {
+          "option": "提供健康保險"
+        },
+        {
+          "option": "創建社群媒體平台"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 DAO 被認為是「自治的」？",
+      "options": [
+        {
+          "option": "他們不需要任何用戶"
+        },
+        {
+          "option": "他們獨立於互聯網"
+        },
+        {
+          "option": "他們有人工智慧機器人"
+        },
+        {
+          "option": "它們基於預先編程的智能合約進行操作",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DAO 投票中的「法定人數」是什麼？",
+      "options": [
+        {
+          "option": "DAO 領導者的姓名"
+        },
+        {
+          "option": "交易成本"
+        },
+        {
+          "option": "提案通過所需的最低票數",
+          "is_answer": true
+        },
+        {
+          "option": "允許的最大令牌數"
+        }
+      ]
+    },
+    {
+      "question": "代幣加權投票的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它確保每個人都獲得一票，無論持有多少"
+        },
+        {
+          "option": "它可以防止駭客加入"
+        },
+        {
+          "option": "這是最快的投票方式"
+        },
+        {
+          "option": "它使激勵措施與那些在 DAO 中擁有股份的人保持一致",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "縮寫 zk-SNARK 代表什麼？",
+      "options": [
+        {
+          "option": "零知識可擴展非互動式知識演算法"
+        },
+        {
+          "option": "零知識安全網路金鑰論證"
+        },
+        {
+          "option": "零知識標準化網路存取請求金鑰"
+        },
+        {
+          "option": "零知識簡潔非互動式知識論證",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種隱私幣使用環簽名來隱藏發送者的身分？",
+      "options": [
+        {
+          "option": "萊特幣"
+        },
+        {
+          "option": "以太坊"
+        },
+        {
+          "option": "門羅幣",
+          "is_answer": true
+        },
+        {
+          "option": "比特幣"
+        }
+      ]
+    },
+    {
+      "question": "zk-STARKs 相對於 zk-SNARKs 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "它們在行動裝置上驗證速度更快"
+        },
+        {
+          "option": "它們與所有智能合約相容"
+        },
+        {
+          "option": "他們使用更少的內存進行存儲"
+        },
+        {
+          "option": "它們是後量子安全的，不需要可信設置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 Zcash 中，「屏蔽」交易的目的是什麼？",
+      "options": [
+        {
+          "option": "降低交易費用"
+        },
+        {
+          "option": "允許對餘額進行公開審計"
+        },
+        {
+          "option": "隱藏發送者、接收者和交易金額",
+          "is_answer": true
+        },
+        {
+          "option": "提高網路速度"
+        }
+      ]
+    },
+    {
+      "question": "zk-SNARK 上下文中的「可信設定」是什麼？",
+      "options": [
+        {
+          "option": "防止雙重支出的協議"
+        },
+        {
+          "option": "為證明系統產生公共參數的過程",
+          "is_answer": true
+        },
+        {
+          "option": "一種保護用戶私鑰的方法"
+        },
+        {
+          "option": "一種驗證開發者身分的方法"
+        }
+      ]
+    },
+    {
+      "question": "哪種加密原語允許用戶證明他們擁有秘密而不洩露它？",
+      "options": [
+        {
+          "option": "數位簽名"
+        },
+        {
+          "option": "對稱加密"
+        },
+        {
+          "option": "零知識證明",
+          "is_answer": true
+        },
+        {
+          "option": "哈希函數"
+        }
+      ]
+    },
+    {
+      "question": "zk-SNARK 中的「簡潔」指的是什麼？",
+      "options": [
+        {
+          "option": "證明在短時間內生成"
+        },
+        {
+          "option": "網路使用很少的頻寬"
+        },
+        {
+          "option": "證明尺寸小，驗證速度快",
+          "is_answer": true
+        },
+        {
+          "option": "演算法很容易理解"
+        }
+      ]
+    },
+    {
+      "question": "什麼是注重隱私的區塊鏈中的「隱形位址」？",
+      "options": [
+        {
+          "option": "無法追蹤的隱藏錢包"
+        },
+        {
+          "option": "每天都在變化的公共地址"
+        },
+        {
+          "option": "用於匿名捐款的輔助帳戶"
+        },
+        {
+          "option": "為單筆交易產生的一次性地址",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是門羅幣隱私模型的關鍵特徵？",
+      "options": [
+        {
+          "option": "權威證明共識"
+        },
+        {
+          "option": "公共帳本透明度"
+        },
+        {
+          "option": "環機密交易（RingCT）",
+          "is_answer": true
+        },
+        {
+          "option": "集中驗證"
+        }
+      ]
+    },
+    {
+      "question": "「驗證者」在零知識證明中的作用是什麼？",
+      "options": [
+        {
+          "option": "對交易資料進行加密"
+        },
+        {
+          "option": "產生金鑰"
+        },
+        {
+          "option": "儲存整個區塊鏈歷史記錄"
+        },
+        {
+          "option": "檢查Prover提供的證明的有效性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個數學概念是 zk-SNARK 的基礎？",
+      "options": [
+        {
+          "option": "簡單線性迴歸"
+        },
+        {
+          "option": "基本算術加法"
+        },
+        {
+          "option": "標準密碼哈希"
+        },
+        {
+          "option": "橢圓曲線密碼學",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「環簽名」的主要目的是什麼？",
+      "options": [
+        {
+          "option": "增加區塊大小"
+        },
+        {
+          "option": "防止未經授權存取錢包"
+        },
+        {
+          "option": "加快採礦過程"
+        },
+        {
+          "option": "混淆某個群組的哪個成員簽署了交易",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "zk-SNARK 中的「非互動式」是什麼意思？",
+      "options": [
+        {
+          "option": "證明者無需與驗證者通訊即可產生證明",
+          "is_answer": true
+        },
+        {
+          "option": "該系統需要人工批准每筆交易"
+        },
+        {
+          "option": "證明需要多輪來回"
+        },
+        {
+          "option": "網路已離線"
+        }
+      ]
+    },
+    {
+      "question": "哪個區塊鏈因使用 zk-SNARK 提供私人交易而聞名？",
+      "options": [
+        {
+          "option": "索拉納"
+        },
+        {
+          "option": "卡爾達諾"
+        },
+        {
+          "option": "狗狗幣"
+        },
+        {
+          "option": "零幣",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是零知識證明系統中的「證明者」？",
+      "options": [
+        {
+          "option": "創建協議的開發者"
+        },
+        {
+          "option": "驗證交易的一方"
+        },
+        {
+          "option": "將區塊添加到鏈上的礦工"
+        },
+        {
+          "option": "想要證明他們知道秘密的一方",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「可信設置」儀式的主要風險是什麼？",
+      "options": [
+        {
+          "option": "網路可能會變得太慢"
+        },
+        {
+          "option": "如果秘密參數不被破壞，系統可能會受到損害",
+          "is_answer": true
+        },
+        {
+          "option": "交易費用可能會增加"
+        },
+        {
+          "option": "區塊鏈可能會分叉"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是零知識證明的常見應用？",
+      "options": [
+        {
+          "option": "創建虛假交易歷史"
+        },
+        {
+          "option": "繞過網路安全防火牆"
+        },
+        {
+          "option": "增加代幣的總供應量"
+        },
+        {
+          "option": "身份驗證，不洩漏個人文件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "零知識證明中的「完整性」是什麼意思？",
+      "options": [
+        {
+          "option": "證明總是 100% 準確"
+        },
+        {
+          "option": "如果陳述為真，誠實的驗證者將被誠實的證明者說服",
+          "is_answer": true
+        },
+        {
+          "option": "證明涵蓋了所有可能的交易"
+        },
+        {
+          "option": "這個系統是完全去中心化的"
+        }
+      ]
+    },
+    {
+      "question": "保護隱私的區塊鏈的主要目標是什麼？",
+      "options": [
+        {
+          "option": "提供財務隱私，同時保持系統完整性",
+          "is_answer": true
+        },
+        {
+          "option": "向所有人公開所有交易"
+        },
+        {
+          "option": "消除共識機制的需要"
+        },
+        {
+          "option": "讓政府控制所有錢包"
+        }
+      ]
+    },
+    {
+      "question": "哪一個屬性可以確保證明者無法讓驗證者相信虛假陳述？",
+      "options": [
+        {
+          "option": "零知識"
+        },
+        {
+          "option": "完整性"
+        },
+        {
+          "option": "可擴展性"
+        },
+        {
+          "option": "健全性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "中央銀行數位貨幣（CBDC）的主要定義是什麼？",
+      "options": [
+        {
+          "option": "商業銀行的數位支付網關"
+        },
+        {
+          "option": "由黃金支持的私人穩定幣"
+        },
+        {
+          "option": "由中央銀行發行的數位形式的主權法定貨幣",
+          "is_answer": true
+        },
+        {
+          "option": "像比特幣這樣的去中心化加密貨幣"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的 CBDC 主要供公眾使用？",
+      "options": [
+        {
+          "option": "零售 CBDC",
+          "is_answer": true
+        },
+        {
+          "option": "批發CBDC"
+        },
+        {
+          "option": "企業 CBDC"
+        },
+        {
+          "option": "銀行間央行數位貨幣"
+        }
+      ]
+    },
+    {
+      "question": "批發 CBDC 的主要目的是什麼？",
+      "options": [
+        {
+          "option": "便利銀行間結算與大額交易",
+          "is_answer": true
+        },
+        {
+          "option": "替代實體現金進行日常購物"
+        },
+        {
+          "option": "向公民個人提供貸款"
+        },
+        {
+          "option": "充當投機投資資產"
+        }
+      ]
+    },
+    {
+      "question": "印度央行發起的印度 CBDC 倡議叫什麼名字？",
+      "options": [
+        {
+          "option": "數位盧比（e-Rupee）",
+          "is_answer": true
+        },
+        {
+          "option": "巴拉特硬幣"
+        },
+        {
+          "option": "數位巴拉特支付"
+        },
+        {
+          "option": "印度儲備銀行加密貨幣"
+        }
+      ]
+    },
+    {
+      "question": "CBDC 與比特幣等加密貨幣有何不同？",
+      "options": [
+        {
+          "option": "CBDC基於公鏈挖礦"
+        },
+        {
+          "option": "CBDC 不是法定貨幣"
+        },
+        {
+          "option": "CBDC 的價值波動很大"
+        },
+        {
+          "option": "CBDC由中央銀行集中管理和監管",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個機構負責在印度發行數位盧比？",
+      "options": [
+        {
+          "option": "印度儲備銀行 (RBI)",
+          "is_answer": true
+        },
+        {
+          "option": "財政部"
+        },
+        {
+          "option": "印度證券交易委員會 (SEBI)"
+        },
+        {
+          "option": "印度國家銀行 (SBI)"
+        }
+      ]
+    },
+    {
+      "question": "使用 CBDC 進行跨境支付的主要好處是什麼？",
+      "options": [
+        {
+          "option": "降低交易成本並加快結算時間",
+          "is_answer": true
+        },
+        {
+          "option": "貨幣兌換費用較高"
+        },
+        {
+          "option": "文件實物驗證的要求"
+        },
+        {
+          "option": "對中介銀行的依賴增加"
+        }
+      ]
+    },
+    {
+      "question": "CBDC 是否被視為法定貨幣？",
+      "options": [
+        {
+          "option": "是的，它們是央行發行的主權貨幣",
+          "is_answer": true
+        },
+        {
+          "option": "限網上交易"
+        },
+        {
+          "option": "不，它們只是數位資產"
+        },
+        {
+          "option": "僅當被私人商人接受時"
+        }
+      ]
+    },
+    {
+      "question": "通常與 CBDC 相關的主要底層技術是什麼？",
+      "options": [
+        {
+          "option": "量子計算"
+        },
+        {
+          "option": "雲端運算"
+        },
+        {
+          "option": "人工智慧"
+        },
+        {
+          "option": "分散式帳本技術（DLT）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CBDC 背景下的「可程式貨幣」是什麼？",
+      "options": [
+        {
+          "option": "可編程為僅用於特定目的的貨幣",
+          "is_answer": true
+        },
+        {
+          "option": "自動產生利息的錢"
+        },
+        {
+          "option": "根據時間改變其價值的貨幣"
+        },
+        {
+          "option": "可以實體印刷的數位貨幣"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是與 CBDC 相關的潛在風險？",
+      "options": [
+        {
+          "option": "與數位錢包不相容"
+        },
+        {
+          "option": "增加實體現金流通"
+        },
+        {
+          "option": "隱私和資料安全問題",
+          "is_answer": true
+        },
+        {
+          "option": "中央銀行失去控制"
+        }
+      ]
+    },
+    {
+      "question": "CBDC 和商業銀行存款之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "CBDC是商業銀行的負債"
+        },
+        {
+          "option": "CBDC 不能用於支付"
+        },
+        {
+          "option": "CBDC 僅以實物形式提供"
+        },
+        {
+          "option": "CBDC是中央銀行的直接負債",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CBDC 中的「離線能力」是什麼意思？",
+      "options": [
+        {
+          "option": "交易只能在銀行分行進行"
+        },
+        {
+          "option": "該貨幣無法在線使用"
+        },
+        {
+          "option": "系統永久關閉"
+        },
+        {
+          "option": "能夠在沒有有效網路連線的情況下進行交易",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼央行要發行 CBDC？",
+      "options": [
+        {
+          "option": "取消所有私人銀行"
+        },
+        {
+          "option": "為了阻止人們存錢"
+        },
+        {
+          "option": "實現支付系統現代化並降低現金管理成本",
+          "is_answer": true
+        },
+        {
+          "option": "增加數位交易的成本"
+        }
+      ]
+    },
+    {
+      "question": "商業銀行在兩級 CBDC 模型中扮演什麼角色？",
+      "options": [
+        {
+          "option": "他們被完全排除在系統之外"
+        },
+        {
+          "option": "他們充當向公眾分發 CBDC 的中介人",
+          "is_answer": true
+        },
+        {
+          "option": "他們負責開採 CBDC"
+        },
+        {
+          "option": "他們發行 CBDC 而不是央行"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項不是 CBDC 的特徵？",
+      "options": [
+        {
+          "option": "它是一種去中心化資產，沒有發行人",
+          "is_answer": true
+        },
+        {
+          "option": "它受中央銀行監管"
+        },
+        {
+          "option": "它是法定貨幣的數位形式"
+        },
+        {
+          "option": "它是法定貨幣"
+        }
+      ]
+    },
+    {
+      "question": "CBDC 對普惠金融的主要好處是什麼？",
+      "options": [
+        {
+          "option": "降低儲蓄帳戶利率"
+        },
+        {
+          "option": "讓每個人都必須進行數位交易"
+        },
+        {
+          "option": "增加實體銀行分行的數量"
+        },
+        {
+          "option": "為沒有銀行帳戶的人提供數位貨幣",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "數位盧比（e-Rupee）在印度如何運作？",
+      "options": [
+        {
+          "option": "這是一個獎勵積分系統"
+        },
+        {
+          "option": "它是在交易所交易的加密貨幣"
+        },
+        {
+          "option": "它是代表法定貨幣的數位代幣",
+          "is_answer": true
+        },
+        {
+          "option": "它是一個股票市場指數"
+        }
+      ]
+    },
+    {
+      "question": "基於代幣的 CBDC 和基於帳戶的 CBDC 之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "Token-based依賴token的驗證，而account-based依賴身份驗證",
+          "is_answer": true
+        },
+        {
+          "option": "它們之間沒有區別"
+        },
+        {
+          "option": "基於代幣的是實體，基於帳戶的是數字"
+        },
+        {
+          "option": "Token-based僅適用於銀行，account-based適用於大眾"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是印度數字盧比的主要特徵？",
+      "options": [
+        {
+          "option": "需要持有特定的銀行帳戶"
+        },
+        {
+          "option": "僅適用於國際貿易"
+        },
+        {
+          "option": "它提供與實體現金相同的信任和安全性",
+          "is_answer": true
+        },
+        {
+          "option": "它是一種高風險的投機資產"
+        }
+      ]
+    },
+    {
+      "question": "IBM 開發的哪個平台被廣泛用於追蹤供應鏈中的食品來源和安全性？",
+      "options": [
+        {
+          "option": "IBM 食品安全"
+        },
+        {
+          "option": "IBM 供應分類帳"
+        },
+        {
+          "option": "IBM 食品信託基金",
+          "is_answer": true
+        },
+        {
+          "option": "IBM 農業鏈"
+        }
+      ]
+    },
+    {
+      "question": "使用區塊鏈進行藥品防偽的主要好處是什麼？",
+      "options": [
+        {
+          "option": "增加化學效力"
+        },
+        {
+          "option": "可驗證的藥品來源",
+          "is_answer": true
+        },
+        {
+          "option": "自動化藥物處方"
+        },
+        {
+          "option": "降低藥品生產成本"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司使用區塊鏈技術來追蹤鑽石的來源？",
+      "options": [
+        {
+          "option": "鑽石鏈"
+        },
+        {
+          "option": "石帳"
+        },
+        {
+          "option": "易葳錄",
+          "is_answer": true
+        },
+        {
+          "option": "寶石信託"
+        }
+      ]
+    },
+    {
+      "question": "在區塊鏈審計追蹤的背景下，「不可變」意味著什麼？",
+      "options": [
+        {
+          "option": "數據無法更改或刪除",
+          "is_answer": true
+        },
+        {
+          "option": "資料儲存在雲端"
+        },
+        {
+          "option": "數據可供所有人存取"
+        },
+        {
+          "option": "資料使用密碼加密"
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈如何提高供應鏈透明度？",
+      "options": [
+        {
+          "option": "消除對物流的需求"
+        },
+        {
+          "option": "透過提供共享的、防篡改的帳本",
+          "is_answer": true
+        },
+        {
+          "option": "透過提高網路速度"
+        },
+        {
+          "option": "透過取代實體運輸"
+        }
+      ]
+    },
+    {
+      "question": "在食品供應鏈中，「來源」指的是什麼？",
+      "options": [
+        {
+          "option": "食品的零售價格"
+        },
+        {
+          "option": "使用的包裝材料"
+        },
+        {
+          "option": "食品的起源和歷史",
+          "is_answer": true
+        },
+        {
+          "option": "食物的營養價值"
+        }
+      ]
+    },
+    {
+      "question": "什麼是供應鏈區塊鏈中的「智能合約」？",
+      "options": [
+        {
+          "option": "由律師簽署的法律文件"
+        },
+        {
+          "option": "購買硬體的合約"
+        },
+        {
+          "option": "數位付款收據"
+        },
+        {
+          "option": "觸發操作的自執行程式碼",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一項是供應鏈採用區塊鏈的主要挑戰？",
+      "options": [
+        {
+          "option": "缺乏網路存取"
+        },
+        {
+          "option": "電費高"
+        },
+        {
+          "option": "電腦太多"
+        },
+        {
+          "option": "不同系統之間的互通性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "物聯網感測器在基於區塊鏈的供應鏈中發揮什麼作用？",
+      "options": [
+        {
+          "option": "記錄溫度等即時數據",
+          "is_answer": true
+        },
+        {
+          "option": "管理人力資源"
+        },
+        {
+          "option": "列印運輸標籤"
+        },
+        {
+          "option": "設計產品包裝"
+        }
+      ]
+    },
+    {
+      "question": "為什麼區塊鏈對於追蹤奢侈品很有用？",
+      "options": [
+        {
+          "option": "更改項目的顏色"
+        },
+        {
+          "option": "為了降低生產成本"
+        },
+        {
+          "option": "證明真實性並防止欺詐",
+          "is_answer": true
+        },
+        {
+          "option": "增加物品的重量"
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈如何幫助藥品召回？",
+      "options": [
+        {
+          "option": "透過識別確切的批次和位置",
+          "is_answer": true
+        },
+        {
+          "option": "透過刪除產品歷史記錄"
+        },
+        {
+          "option": "透過改變藥物配方"
+        },
+        {
+          "option": "透過阻止所有發貨"
+        }
+      ]
+    },
+    {
+      "question": "供應鏈中「許可」區塊鏈有什麼好處？",
+      "options": [
+        {
+          "option": "任何人都可以加入，無需批准"
+        },
+        {
+          "option": "它比公共區塊鏈更快"
+        },
+        {
+          "option": "它不需要任何安全保障"
+        },
+        {
+          "option": "授權參與者的受控訪問",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個產業使用區塊鏈來確保礦物採購的道德性？",
+      "options": [
+        {
+          "option": "房地產"
+        },
+        {
+          "option": "採礦和電子",
+          "is_answer": true
+        },
+        {
+          "option": "農業"
+        },
+        {
+          "option": "紡織與時裝"
+        }
+      ]
+    },
+    {
+      "question": "為什麼區塊鏈被認為是「透明的」？",
+      "options": [
+        {
+          "option": "對所有人免費"
+        },
+        {
+          "option": "它使用透明玻璃螢幕"
+        },
+        {
+          "option": "對駭客來說是看不見的"
+        },
+        {
+          "option": "所有參與者均可查看交易紀錄",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈中「哈希」的主要目的是什麼？",
+      "options": [
+        {
+          "option": "確保資料完整性和安全性",
+          "is_answer": true
+        },
+        {
+          "option": "儲存產品影像"
+        },
+        {
+          "option": "加速網路連線速度"
+        },
+        {
+          "option": "計算運費"
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈如何防止供應鏈中的雙重支出？",
+      "options": [
+        {
+          "option": "透過限制用戶數量"
+        },
+        {
+          "option": "透過驗證網路上的每筆交易",
+          "is_answer": true
+        },
+        {
+          "option": "透過使用物理鎖"
+        },
+        {
+          "option": "透過刪除舊記錄"
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈對小農戶有哪些好處？",
+      "options": [
+        {
+          "option": "消除對土壤的需求"
+        },
+        {
+          "option": "消除對水的需求"
+        },
+        {
+          "option": "降低種子價格"
+        },
+        {
+          "option": "直接進入全球市場",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈中的「共識機制」是什麼？",
+      "options": [
+        {
+          "option": "發送電子郵件的協議"
+        },
+        {
+          "option": "測量產品重量的工具"
+        },
+        {
+          "option": "投票選舉公司執行長的方式"
+        },
+        {
+          "option": "一種就數據有效性達成一致的方法",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈網路 51% 攻擊的主要目標是什麼？",
+      "options": [
+        {
+          "option": "提高網路交易速度"
+        },
+        {
+          "option": "永久刪除所有用戶錢包"
+        },
+        {
+          "option": "取得網路控制權以雙花硬幣",
+          "is_answer": true
+        },
+        {
+          "option": "降低礦工用電量"
+        }
+      ]
+    },
+    {
+      "question": "2016 年哪個著名事件涉及導致區塊鏈分裂的智慧合約錯誤？",
+      "options": [
+        {
+          "option": "比特幣創世區塊創建"
+        },
+        {
+          "option": "DAO 駭客攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "Mt. Gox 交易所崩潰"
+        },
+        {
+          "option": "絲路關閉"
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈背景下什麼是 Sybil 攻擊？",
+      "options": [
+        {
+          "option": "交易過多導致網路超載"
+        },
+        {
+          "option": "從硬體錢包竊取私鑰"
+        },
+        {
+          "option": "破解礦池伺服器"
+        },
+        {
+          "option": "創造多個虛假身分以在網路上獲得影響力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雙花攻擊期間會發生什麼？",
+      "options": [
+        {
+          "option": "塊大小加倍以增加容量"
+        },
+        {
+          "option": "用戶錢包餘額翻倍"
+        },
+        {
+          "option": "同一種數位貨幣被多次使用",
+          "is_answer": true
+        },
+        {
+          "option": "礦工將交易費翻倍"
+        }
+      ]
+    },
+    {
+      "question": "The DAO 黑客事件導致區塊鏈分裂？",
+      "options": [
+        {
+          "option": "以太坊和多邊形"
+        },
+        {
+          "option": "以太坊和以太坊經典",
+          "is_answer": true
+        },
+        {
+          "option": "比特幣和比特幣現金"
+        },
+        {
+          "option": "比特幣和萊特幣"
+        }
+      ]
+    },
+    {
+      "question": "工作量證明中針對 51% 攻擊的主要防禦措施是什麼？",
+      "options": [
+        {
+          "option": "使用集中式伺服器"
+        },
+        {
+          "option": "減少節點數量"
+        },
+        {
+          "option": "增加交易費用"
+        },
+        {
+          "option": "許多礦工的高算力分佈",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈術語中的「重組」是什麼？",
+      "options": [
+        {
+          "option": "一種網路軟體升級方法"
+        },
+        {
+          "option": "刪除舊區塊以節省空間的方法"
+        },
+        {
+          "option": "當較長的鏈取代較短的鏈時，交易可能會無效",
+          "is_answer": true
+        },
+        {
+          "option": "在硬碟上組織文件的過程"
+        }
+      ]
+    },
+    {
+      "question": "為什麼較小的區塊鏈更容易受到 51% 攻擊？",
+      "options": [
+        {
+          "option": "他們的總算力較低，因此收購 51% 的成本更便宜",
+          "is_answer": true
+        },
+        {
+          "option": "他們的去中心化程度不夠"
+        },
+        {
+          "option": "他們用太多電"
+        },
+        {
+          "option": "他們有太多節點"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「自私挖礦」攻擊？",
+      "options": [
+        {
+          "option": "礦工創造了一種新的加密貨幣"
+        },
+        {
+          "option": "一名礦工破解了另一名礦工的錢包"
+        },
+        {
+          "option": "礦工拒絕與他人共享電力"
+        },
+        {
+          "option": "礦工將發現的區塊保密以獲取優勢",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "51% 攻擊者沒有能力做什麼？",
+      "options": [
+        {
+          "option": "防止新交易被確認"
+        },
+        {
+          "option": "撤銷自己的交易"
+        },
+        {
+          "option": "更改所有使用者的協定規則",
+          "is_answer": true
+        },
+        {
+          "option": "花費他們不擁有的硬幣"
+        }
+      ]
+    },
+    {
+      "question": "智能合約錯誤的主要風險是什麼？",
+      "options": [
+        {
+          "option": "代幣的價格將會上漲"
+        },
+        {
+          "option": "網路將斷開連接"
+        },
+        {
+          "option": "區塊鏈將完全停止運作"
+        },
+        {
+          "option": "未經授權的各方可能會耗盡或鎖定資金",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在權益證明中，51% 攻擊相當於什麼？",
+      "options": [
+        {
+          "option": "51% 權益攻擊（控制大部分幣）",
+          "is_answer": true
+        },
+        {
+          "option": "51%電攻擊"
+        },
+        {
+          "option": "51% 硬體攻擊"
+        },
+        {
+          "option": "51% 網路速度攻擊"
+        }
+      ]
+    },
+    {
+      "question": "什麼是區塊鏈中的「遠程」攻擊？",
+      "options": [
+        {
+          "option": "挖掘區塊的速度快於網路平均水平"
+        },
+        {
+          "option": "攻擊來自不同國家的網絡"
+        },
+        {
+          "option": "從非常舊的區塊創建替代鏈",
+          "is_answer": true
+        },
+        {
+          "option": "將交易發送到非常遙遠的節點"
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈安全中「檢查點」的目的是什麼？",
+      "options": [
+        {
+          "option": "檢查網路連線速度"
+        },
+        {
+          "option": "驗證使用者的身份"
+        },
+        {
+          "option": "保存遊戲進度"
+        },
+        {
+          "option": "透過修復鏈歷史來防止遠程攻擊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是「閃電貸」攻擊？",
+      "options": [
+        {
+          "option": "利用大量無抵押貸款的智能合約",
+          "is_answer": true
+        },
+        {
+          "option": "向銀行借錢購買加密貨幣"
+        },
+        {
+          "option": "破解加密貨幣交易所的資料庫"
+        },
+        {
+          "option": "竊取使用者密碼"
+        }
+      ]
+    },
+    {
+      "question": "成功的 51% 攻擊的主要後果是什麼？",
+      "options": [
+        {
+          "option": "硬幣的價格立即歸零"
+        },
+        {
+          "option": "所有節點都被刪除"
+        },
+        {
+          "option": "網路變得更快"
+        },
+        {
+          "option": "對網路失去信任和潛在的雙重支出",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是「51% 攻擊」？",
+      "options": [
+        {
+          "option": "多數攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "西比爾接管"
+        },
+        {
+          "option": "協議崩潰"
+        },
+        {
+          "option": "少數派攻擊"
+        }
+      ]
+    },
+    {
+      "question": "哪一種機制使得對比特幣進行51%攻擊變得困難？",
+      "options": [
+        {
+          "option": "缺乏網路存取"
+        },
+        {
+          "option": "用戶數量少"
+        },
+        {
+          "option": "密碼的使用"
+        },
+        {
+          "option": "海量分散式挖礦硬件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「節點」在防止攻擊方面的作用是什麼？",
+      "options": [
+        {
+          "option": "連接到網路"
+        },
+        {
+          "option": "只開採新幣"
+        },
+        {
+          "option": "根據協議規則驗證交易和區塊",
+          "is_answer": true
+        },
+        {
+          "option": "儲存用戶密碼"
+        }
+      ]
+    },
+    {
+      "question": "在存在漏洞的情況下，「硬分叉」通常用於什麼？",
+      "options": [
+        {
+          "option": "更改使用者密碼"
+        },
+        {
+          "option": "為了提高硬幣的價格"
+        },
+        {
+          "option": "修補嚴重錯誤或更改協議規則",
+          "is_answer": true
+        },
+        {
+          "option": "刪除區塊鏈"
+        }
+      ]
+    },
+    {
+      "question": "Web 1.0 的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "只讀",
+          "is_answer": true
+        },
+        {
+          "option": "讀-寫-擁有"
+        },
+        {
+          "option": "去中心化社群媒體"
+        },
+        {
+          "option": "讀寫"
+        }
+      ]
+    },
+    {
+      "question": "哪個網路時代的特色是平台壟斷和使用者生成內容？",
+      "options": [
+        {
+          "option": "網路4.0"
+        },
+        {
+          "option": "網路3.0"
+        },
+        {
+          "option": "網路2.0",
+          "is_answer": true
+        },
+        {
+          "option": "網路1.0"
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 的核心價值主張是什麼？",
+      "options": [
+        {
+          "option": "集中控制"
+        },
+        {
+          "option": "讀-寫-擁有",
+          "is_answer": true
+        },
+        {
+          "option": "靜態頁面"
+        },
+        {
+          "option": "只讀"
+        }
+      ]
+    },
+    {
+      "question": "哪一種技術是 Web 3.0 去中心化的基礎？",
+      "options": [
+        {
+          "option": "文件傳輸協定"
+        },
+        {
+          "option": "區塊鏈",
+          "is_answer": true
+        },
+        {
+          "option": "郵件傳輸協定"
+        },
+        {
+          "option": "HTTP協定"
+        }
+      ]
+    },
+    {
+      "question": "在 Web 3.0 中，使用者通常如何管理他們的身分和資料？",
+      "options": [
+        {
+          "option": "電子郵件密碼"
+        },
+        {
+          "option": "集中式伺服器"
+        },
+        {
+          "option": "社群媒體登入"
+        },
+        {
+          "option": "數位錢包",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 背景下的「去中心化」意味著什麼？",
+      "options": [
+        {
+          "option": "沒有單一實體控製網絡",
+          "is_answer": true
+        },
+        {
+          "option": "政府控制網路"
+        },
+        {
+          "option": "只有一家公司擁有數據"
+        },
+        {
+          "option": "資料儲存在一個位置"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 Web 3.0 應用程式的關鍵功能？",
+      "options": [
+        {
+          "option": "無需信任且無需許可",
+          "is_answer": true
+        },
+        {
+          "option": "集中權力"
+        },
+        {
+          "option": "封閉原始碼"
+        },
+        {
+          "option": "高度審查"
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 生態系中的 DAO 是什麼？",
+      "options": [
+        {
+          "option": "資料存取操作員"
+        },
+        {
+          "option": "去中心化自治組織",
+          "is_answer": true
+        },
+        {
+          "option": "分散式應用程式物件"
+        },
+        {
+          "option": "數位資產辦公室"
+        }
+      ]
+    },
+    {
+      "question": "代幣在 Web 3.0 中扮演什麼角色？",
+      "options": [
+        {
+          "option": "激勵參與和治理",
+          "is_answer": true
+        },
+        {
+          "option": "追蹤用戶位置"
+        },
+        {
+          "option": "只為買咖啡"
+        },
+        {
+          "option": "阻止互聯網訪問"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是常見的 Web 3.0 儲存解決方案？",
+      "options": [
+        {
+          "option": "Google雲端硬碟"
+        },
+        {
+          "option": "IPFS",
+          "is_answer": true
+        },
+        {
+          "option": "iCloud"
+        },
+        {
+          "option": "Dropbox"
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 中使用者控制資料的主要好處是什麼？",
+      "options": [
+        {
+          "option": "公司更容易銷售數據"
+        },
+        {
+          "option": "增加隱私和所有權",
+          "is_answer": true
+        },
+        {
+          "option": "更多廣告"
+        },
+        {
+          "option": "更快的網路速度"
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 中的「無需許可」意味著什麼？",
+      "options": [
+        {
+          "option": "任何人都可以參加，無需批准",
+          "is_answer": true
+        },
+        {
+          "option": "限付費訂閱"
+        },
+        {
+          "option": "只有管理員可以加入"
+        },
+        {
+          "option": "需要政府身分證件"
+        }
+      ]
+    },
+    {
+      "question": "哪個概念允許 Web 3.0 用戶在不同區塊鏈之間轉移資產？",
+      "options": [
+        {
+          "option": "防火牆"
+        },
+        {
+          "option": "集中化"
+        },
+        {
+          "option": "數據孤島"
+        },
+        {
+          "option": "互通性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼 Web 3.0 被認為是「讀寫自有」？",
+      "options": [
+        {
+          "option": "公司擁有一切"
+        },
+        {
+          "option": "這是一個唯讀平台"
+        },
+        {
+          "option": "用戶擁有自己的內容和數據",
+          "is_answer": true
+        },
+        {
+          "option": "僅供閱讀之用"
+        }
+      ]
+    },
+    {
+      "question": "與 Web 3.0 相關的主要風險是什麼？",
+      "options": [
+        {
+          "option": "缺乏網路存取"
+        },
+        {
+          "option": "智能合約中的安全漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "政府控製過多"
+        },
+        {
+          "option": "廣告太多"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是常見的 Web 3.0 皮夾？",
+      "options": [
+        {
+          "option": "微軟Word"
+        },
+        {
+          "option": "元遮罩",
+          "is_answer": true
+        },
+        {
+          "option": "Adobe閱讀器"
+        },
+        {
+          "option": "Windows媒體播放器"
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 網路中節點的作用是什麼？",
+      "options": [
+        {
+          "option": "驗證和儲存交易",
+          "is_answer": true
+        },
+        {
+          "option": "出售用戶數據"
+        },
+        {
+          "option": "增加廣告收入"
+        },
+        {
+          "option": "封鎖網站"
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 與 Web 2.0 在資料方面有何不同？",
+      "options": [
+        {
+          "option": "數據僅供政府使用"
+        },
+        {
+          "option": "數據對所有人公開"
+        },
+        {
+          "option": "數據是分散的還是集中的",
+          "is_answer": true
+        },
+        {
+          "option": "資料根本不存儲"
+        }
+      ]
+    },
+    {
+      "question": "Web 3.0 中「語意 Web」的主要目標是什麼？",
+      "options": [
+        {
+          "option": "減少網站載入時間"
+        },
+        {
+          "option": "為網站添加更多顏色"
+        },
+        {
+          "option": "提高影像解析度"
+        },
+        {
+          "option": "讓數據機器可讀",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FATF 旅行規則在加密貨幣領域的主要目標是什麼？",
+      "options": [
+        {
+          "option": "迫使所有區塊鏈變得中心化"
+        },
+        {
+          "option": "強制對所有加密貨幣交易徵收 30% 的統一稅"
+        },
+        {
+          "option": "要求 VASP 之間交換發起人和受益人資訊",
+          "is_answer": true
+        },
+        {
+          "option": "全球禁止所有匿名加密貨幣交易"
+        }
+      ]
+    },
+    {
+      "question": "整個歐盟的加密資產由哪個監管框架管轄？",
+      "options": [
+        {
+          "option": "巴塞爾協議III"
+        },
+        {
+          "option": "MiCA（加密資產市場）",
+          "is_answer": true
+        },
+        {
+          "option": "GDPR（一般資料保護規範）"
+        },
+        {
+          "option": "加密資產指令"
+        }
+      ]
+    },
+    {
+      "question": "KYC 在財務合規方面代表什麼？",
+      "options": [
+        {
+          "option": "了解你的客戶",
+          "is_answer": true
+        },
+        {
+          "option": "知識產出合規性"
+        },
+        {
+          "option": "保留您的加密貨幣"
+        },
+        {
+          "option": "關鍵收益計算"
+        }
+      ]
+    },
+    {
+      "question": "哪個美國機構最積極對加密貨幣公司未註冊證券採取執法行動？",
+      "options": [
+        {
+          "option": "SEC（證券交易委員會）",
+          "is_answer": true
+        },
+        {
+          "option": "IRS（國稅局）"
+        },
+        {
+          "option": "FBI（聯邦調查局）"
+        },
+        {
+          "option": "FTC（聯邦貿易委員會）"
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈中反洗錢法規的主要目的是什麼？",
+      "options": [
+        {
+          "option": "促進去中心化治理"
+        },
+        {
+          "option": "提高區塊鏈交易速度"
+        },
+        {
+          "option": "降低gas費成本"
+        },
+        {
+          "option": "防止洗錢和非法資金流動",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 MiCA 下，穩定幣發行人需要維護什麼？",
+      "options": [
+        {
+          "option": "至少 1000 個節點"
+        },
+        {
+          "option": "一個開源程式碼庫"
+        },
+        {
+          "option": "去中心化的自治組織"
+        },
+        {
+          "option": "支持代幣的適當儲備",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FATF 指南中的「VASP」是什麼？",
+      "options": [
+        {
+          "option": "虚拟资产服务商",
+          "is_answer": true
+        },
+        {
+          "option": "虛擬自動化系統平台"
+        },
+        {
+          "option": "驗證帳戶安全協議"
+        },
+        {
+          "option": "已驗證的資產儲存點"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 DeFi 协议面临的常见监管挑战？",
+      "options": [
+        {
+          "option": "区块确认时间慢"
+        },
+        {
+          "option": "缺乏中央實體來追究責任",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏智能合約開發人員"
+        },
+        {
+          "option": "交易費用高"
+        }
+      ]
+    },
+    {
+      "question": "“旅行规则”对跨境加密货币转账有何要求？",
+      "options": [
+        {
+          "option": "机构之间发送者和接收者数据的交换",
+          "is_answer": true
+        },
+        {
+          "option": "強制 24 小時等待期"
+        },
+        {
+          "option": "將加密貨幣轉換為法定貨幣"
+        },
+        {
+          "option": "立即向聯合國報告"
+        }
+      ]
+    },
+    {
+      "question": "在美国，豪伊测试用于确定资产是否：",
+      "options": [
+        {
+          "option": "商品"
+        },
+        {
+          "option": "貨幣"
+        },
+        {
+          "option": "安全性",
+          "is_answer": true
+        },
+        {
+          "option": "實用代幣"
+        }
+      ]
+    },
+    {
+      "question": "「非託管錢包」監管討論的主要目標是什麼？",
+      "options": [
+        {
+          "option": "將非託管錢包置於反洗錢監管之下",
+          "is_answer": true
+        },
+        {
+          "option": "禁止使用硬體錢包"
+        },
+        {
+          "option": "限制用戶可以擁有的錢包數量"
+        },
+        {
+          "option": "強制所有錢包開源"
+        }
+      ]
+    },
+    {
+      "question": "哪個國際機構制定反洗錢全球標準？",
+      "options": [
+        {
+          "option": "IMF（國際貨幣基金組織）"
+        },
+        {
+          "option": "WTO（世界貿易組織）"
+        },
+        {
+          "option": "FATF（金融行動特別工作小組）",
+          "is_answer": true
+        },
+        {
+          "option": "世界銀行"
+        }
+      ]
+    },
+    {
+      "question": "「穩定幣」的主要監管目的是什麼？",
+      "options": [
+        {
+          "option": "保持掛鉤穩定性和消費者保護",
+          "is_answer": true
+        },
+        {
+          "option": "挖礦難度增加"
+        },
+        {
+          "option": "減少區塊鏈去中心化"
+        },
+        {
+          "option": "促成匿名交易"
+        }
+      ]
+    },
+    {
+      "question": "在全球加密貨幣監管背景下，「管轄權」意味著什麼？",
+      "options": [
+        {
+          "option": "硬幣使用的共識機制"
+        },
+        {
+          "option": "某地區的加密貨幣用戶總數"
+        },
+        {
+          "option": "區塊鏈網路的技術速度"
+        },
+        {
+          "option": "一個國家執行法律的法定權力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個是 SEC 加密貨幣執法的主要重點？",
+      "options": [
+        {
+          "option": "促進隱私幣的使用"
+        },
+        {
+          "option": "禁止所有區塊鏈技術"
+        },
+        {
+          "option": "保護投資者免受欺詐性產品的侵害",
+          "is_answer": true
+        },
+        {
+          "option": "增加比特幣的價格"
+        }
+      ]
+    },
+    {
+      "question": "加密貨幣交易所中「制裁篩選」的目的是什麼？",
+      "options": [
+        {
+          "option": "驗證使用者的電子郵件地址"
+        },
+        {
+          "option": "計算使用者的納稅義務"
+        },
+        {
+          "option": "確保使用者不在禁止清單中",
+          "is_answer": true
+        },
+        {
+          "option": "檢查使用者的網路速度"
+        }
+      ]
+    },
+    {
+      "question": "歐盟 MiCA 監管有關市場誠信的主要目標是什麼？",
+      "options": [
+        {
+          "option": "強制所有加密貨幣與歐元掛鉤"
+        },
+        {
+          "option": "限制加密貨幣交易所的數量"
+        },
+        {
+          "option": "防止市場濫用和內線交易",
+          "is_answer": true
+        },
+        {
+          "option": "強制執行特定的區塊鏈協議"
+        }
+      ]
+    },
+    {
+      "question": "「儲備證明」旨在加密貨幣監管中展示什麼？",
+      "options": [
+        {
+          "option": "該交易所的交易量很高"
+        },
+        {
+          "option": "該交易所使用綠色能源"
+        },
+        {
+          "option": "交易所擁有足夠的資產用於客戶存款",
+          "is_answer": true
+        },
+        {
+          "option": "交易所是去中心化的"
+        }
+      ]
+    },
+    {
+      "question": "哪個實體負責在美國執行金融監理？",
+      "options": [
+        {
+          "option": "只有總統"
+        },
+        {
+          "option": "包括 SEC 和 CFTC 在內的多個機構",
+          "is_answer": true
+        },
+        {
+          "option": "全球區塊鏈理事會"
+        },
+        {
+          "option": "聯合國"
+        }
+      ]
+    },
+    {
+      "question": "什麼是加密合規背景下的「白皮書」？",
+      "options": [
+        {
+          "option": "購買加密貨幣的法律合約"
+        },
+        {
+          "option": "政府核發的許可證"
+        },
+        {
+          "option": "詳細介紹該項目的技術和代幣經濟的文件",
+          "is_answer": true
+        },
+        {
+          "option": "報稅表"
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈中共識機制的主要目的是什麼？",
+      "options": [
+        {
+          "option": "刪除舊的交易記錄"
+        },
+        {
+          "option": "就帳本狀態達成一致",
+          "is_answer": true
+        },
+        {
+          "option": "無限期地提高交易速度"
+        },
+        {
+          "option": "對用戶密碼進行加密"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種加密技術來連結區塊鏈中的區塊？",
+      "options": [
+        {
+          "option": "隱寫術"
+        },
+        {
+          "option": "對稱加密"
+        },
+        {
+          "option": "散列",
+          "is_answer": true
+        },
+        {
+          "option": "數位浮水印"
+        }
+      ]
+    },
+    {
+      "question": "什麼是區塊鏈技術中的「智能合約」？",
+      "options": [
+        {
+          "option": "由律師簽署的法律文件"
+        },
+        {
+          "option": "自執行程式碼，術語直接寫入程式碼行",
+          "is_answer": true
+        },
+        {
+          "option": "專為區塊鏈用戶打造的私人訊息應用程式"
+        },
+        {
+          "option": "用於挖掘加密貨幣的硬體設備"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是公共區塊鏈的特徵？",
+      "options": [
+        {
+          "option": "無需許可且去中心化",
+          "is_answer": true
+        },
+        {
+          "option": "由單一組織控制"
+        },
+        {
+          "option": "需要對所有使用者進行身份驗證"
+        },
+        {
+          "option": "一般公眾無法接觸到"
+        }
+      ]
+    },
+    {
+      "question": "什麼是區塊鏈中的「創世塊」？",
+      "options": [
+        {
+          "option": "硬分叉前的最後一個區塊"
+        },
+        {
+          "option": "僅包含錯誤的區塊"
+        },
+        {
+          "option": "區塊鏈的第一個區塊",
+          "is_answer": true
+        },
+        {
+          "option": "儲存用戶私鑰的區塊"
+        }
+      ]
+    },
+    {
+      "question": "區塊鏈背景下什麼是「51%攻擊」？",
+      "options": [
+        {
+          "option": "當51%的節點從網路中刪除時"
+        },
+        {
+          "option": "當一個團體控制了超過一半的網路運算能力時",
+          "is_answer": true
+        },
+        {
+          "option": "當 51% 的用戶遺失密碼時"
+        },
+        {
+          "option": "當區塊鏈網路關閉 51 分鐘時"
+        }
+      ]
+    }
+  ]
+}

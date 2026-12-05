@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "下列哪一個是 Java 中的原始資料型別？",
+      "options": [
+        {
+          "option": "陣列"
+        },
+        {
+          "option": "字串"
+        },
+        {
+          "option": "物件"
+        },
+        {
+          "option": "整數",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "將引用類型變數指派給另一個引用類型變數時會發生什麼？",
+      "options": [
+        {
+          "option": "創建了一個新對象"
+        },
+        {
+          "option": "原變數被刪除"
+        },
+        {
+          "option": "兩個變數都指向相同的記憶體位置",
+          "is_answer": true
+        },
+        {
+          "option": "該值被複製到新的記憶體位置"
+        }
+      ]
+    },
+    {
+      "question": "哪種程式語言被視為「強型別」？",
+      "options": [
+        {
+          "option": "JavaScript"
+        },
+        {
+          "option": "蟒蛇"
+        },
+        {
+          "option": "PHP"
+        },
+        {
+          "option": "爪哇",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "動態類型語言的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "變數類型必須明確聲明"
+        },
+        {
+          "option": "變數不能改變其類型"
+        },
+        {
+          "option": "變數類型在運行時檢查",
+          "is_answer": true
+        },
+        {
+          "option": "內存在編譯時分配"
+        }
+      ]
+    },
+    {
+      "question": "方法內宣告的變數的範圍是什麼？",
+      "options": [
+        {
+          "option": "全球範圍"
+        },
+        {
+          "option": "類別範圍"
+        },
+        {
+          "option": "靜態範圍"
+        },
+        {
+          "option": "本地範圍",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在靜態類型中，什麼時候檢查變數類型？",
+      "options": [
+        {
+          "option": "運行時"
+        },
+        {
+          "option": "在連結時"
+        },
+        {
+          "option": "執行期間"
+        },
+        {
+          "option": "編譯時",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是引用型別？",
+      "options": [
+        {
+          "option": "布林值"
+        },
+        {
+          "option": "整數"
+        },
+        {
+          "option": "班級",
+          "is_answer": true
+        },
+        {
+          "option": "雙"
+        }
+      ]
+    },
+    {
+      "question": "當方法執行完成時，局部變數會發生什麼？",
+      "options": [
+        {
+          "option": "它仍留在記憶中"
+        },
+        {
+          "option": "它被移動到堆中"
+        },
+        {
+          "option": "它被摧毀了",
+          "is_answer": true
+        },
+        {
+          "option": "它變得全球化"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的變數在類別的所有實例之間共用？",
+      "options": [
+        {
+          "option": "靜態變數",
+          "is_answer": true
+        },
+        {
+          "option": "局部變數"
+        },
+        {
+          "option": "實例變數"
+        },
+        {
+          "option": "參數變數"
+        }
+      ]
+    },
+    {
+      "question": "原始類型和引用類型之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "原始值大於參考值"
+        },
+        {
+          "option": "參考總是更快"
+        },
+        {
+          "option": "原語儲存值，引用儲存位址",
+          "is_answer": true
+        },
+        {
+          "option": "原語儲存位址，引用儲存值"
+        }
+      ]
+    },
+    {
+      "question": "「弱類型」是什麼意思？",
+      "options": [
+        {
+          "option": "變數不能重新賦值"
+        },
+        {
+          "option": "類型嚴格執行"
+        },
+        {
+          "option": "記憶體是手動管理的"
+        },
+        {
+          "option": "允許隱式類型轉換",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在許多語言中使用哪個關鍵字來定義常數變數？",
+      "options": [
+        {
+          "option": "公開的"
+        },
+        {
+          "option": "無效"
+        },
+        {
+          "option": "靜態的"
+        },
+        {
+          "option": "決賽",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "類別級變數的範圍是什麼？",
+      "options": [
+        {
+          "option": "全域到程式"
+        },
+        {
+          "option": "僅限內部方法"
+        },
+        {
+          "option": "全班",
+          "is_answer": true
+        },
+        {
+          "option": "僅在區塊內"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是動態語言？",
+      "options": [
+        {
+          "option": "爪哇"
+        },
+        {
+          "option": "鐵鏽"
+        },
+        {
+          "option": "C++"
+        },
+        {
+          "option": "蟒蛇",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "未初始化的物件引用的預設值是多少？",
+      "options": [
+        {
+          "option": "無效的",
+          "is_answer": true
+        },
+        {
+          "option": "0"
+        },
+        {
+          "option": "假的"
+        },
+        {
+          "option": "未定義"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的作用域允許在程式中的任何位置存取變數？",
+      "options": [
+        {
+          "option": "方法範圍"
+        },
+        {
+          "option": "全球範圍",
+          "is_answer": true
+        },
+        {
+          "option": "區塊作用域"
+        },
+        {
+          "option": "本地範圍"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「區塊作用域」變數？",
+      "options": [
+        {
+          "option": "全班均可訪問"
+        },
+        {
+          "option": "只能在主方法中訪問"
+        },
+        {
+          "option": "全球均可訪問"
+        },
+        {
+          "option": "只能在花括號 {} 內訪問",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在強類型語言中，如果嘗試將字串指派給整數變數會發生什麼？",
+      "options": [
+        {
+          "option": "隱式轉換"
+        },
+        {
+          "option": "運行時警告"
+        },
+        {
+          "option": "編譯錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "值變為空"
+        }
+      ]
+    },
+    {
+      "question": "哪個記憶體區域儲存方法內定義的原始變數？",
+      "options": [
+        {
+          "option": "註冊"
+        },
+        {
+          "option": "靜態池"
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "堆疊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "靜態類型的主要優點是什麼？",
+      "options": [
+        {
+          "option": "早期錯誤檢測",
+          "is_answer": true
+        },
+        {
+          "option": "執行速度更快"
+        },
+        {
+          "option": "更少的記憶體使用"
+        },
+        {
+          "option": "更簡單的語法"
+        }
+      ]
+    },
+    {
+      "question": "無論條件如何，哪個循環都保證至少執行一次？",
+      "options": [
+        {
+          "option": "do-while 循環",
+          "is_answer": true
+        },
+        {
+          "option": "while 循環"
+        },
+        {
+          "option": "無限循環"
+        },
+        {
+          "option": "for迴圈"
+        }
+      ]
+    },
+    {
+      "question": "迴圈中「break」語句的主要目的是什麼？",
+      "options": [
+        {
+          "option": "立即終止循環",
+          "is_answer": true
+        },
+        {
+          "option": "暫停循環執行"
+        },
+        {
+          "option": "重新啟動循環"
+        },
+        {
+          "option": "跳過當前迭代"
+        }
+      ]
+    },
+    {
+      "question": "哪個語句用於跳過目前迭代中的剩餘程式碼並移至下一個迭代？",
+      "options": [
+        {
+          "option": "打破"
+        },
+        {
+          "option": "退出"
+        },
+        {
+          "option": "返回"
+        },
+        {
+          "option": "繼續",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果 while 迴圈中的條件始終為 true 會發生什麼事？",
+      "options": [
+        {
+          "option": "編譯錯誤"
+        },
+        {
+          "option": "內存洩漏"
+        },
+        {
+          "option": "無限循環",
+          "is_answer": true
+        },
+        {
+          "option": "語法錯誤"
+        }
+      ]
+    },
+    {
+      "question": "在for迴圈中，哪一部分在開始時只執行一次？",
+      "options": [
+        {
+          "option": "遞增/遞減"
+        },
+        {
+          "option": "初始化",
+          "is_answer": true
+        },
+        {
+          "option": "條件"
+        },
+        {
+          "option": "循環體"
+        }
+      ]
+    },
+    {
+      "question": "什麼是嵌套循環？",
+      "options": [
+        {
+          "option": "永遠不會結束的循環"
+        },
+        {
+          "option": "使用遞歸的循環"
+        },
+        {
+          "option": "一個循環套在另一個循環中",
+          "is_answer": true
+        },
+        {
+          "option": "具有多個條件的循環"
+        }
+      ]
+    },
+    {
+      "question": "當預先知道迭代次數時，哪一種循環結構最適合？",
+      "options": [
+        {
+          "option": "無限循環"
+        },
+        {
+          "option": "do-while 循環"
+        },
+        {
+          "option": "while 循環"
+        },
+        {
+          "option": "for迴圈",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "for迴圈中的空迴圈體的結果是什麼？",
+      "options": [
+        {
+          "option": "語法錯誤"
+        },
+        {
+          "option": "循環立即終止"
+        },
+        {
+          "option": "循環運行而不執行任何操作",
+          "is_answer": true
+        },
+        {
+          "option": "程式崩潰"
+        }
+      ]
+    },
+    {
+      "question": "哪個關鍵字用於提前退出循環？",
+      "options": [
+        {
+          "option": "退出"
+        },
+        {
+          "option": "繼續"
+        },
+        {
+          "option": "打破",
+          "is_answer": true
+        },
+        {
+          "option": "停止"
+        }
+      ]
+    },
+    {
+      "question": "在嵌套循環中，哪個循環更快完成迭代？",
+      "options": [
+        {
+          "option": "內循環",
+          "is_answer": true
+        },
+        {
+          "option": "外循環"
+        },
+        {
+          "option": "兩者速度相同"
+        },
+        {
+          "option": "視情況而定"
+        }
+      ]
+    },
+    {
+      "question": "循環被視為無限循環的條件是什麼？",
+      "options": [
+        {
+          "option": "迴圈使用break語句"
+        },
+        {
+          "option": "循環條件永遠不會變成假",
+          "is_answer": true
+        },
+        {
+          "option": "循環只運行一次"
+        },
+        {
+          "option": "循環沒有主體"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是入口控制循環？",
+      "options": [
+        {
+          "option": "while 循環",
+          "is_answer": true
+        },
+        {
+          "option": "嵌套循環"
+        },
+        {
+          "option": "無限循環"
+        },
+        {
+          "option": "do-while 循環"
+        }
+      ]
+    },
+    {
+      "question": "循環中的「繼續」語句有什麼作用？",
+      "options": [
+        {
+          "option": "跳過當前迭代並跳到下一個迭代",
+          "is_answer": true
+        },
+        {
+          "option": "終止整個循環"
+        },
+        {
+          "option": "暫停循環執行"
+        },
+        {
+          "option": "從頭開始重新開始循環"
+        }
+      ]
+    },
+    {
+      "question": "哪個循環也稱為測試後循環？",
+      "options": [
+        {
+          "option": "for迴圈"
+        },
+        {
+          "option": "嵌套循環"
+        },
+        {
+          "option": "do-while 循環",
+          "is_answer": true
+        },
+        {
+          "option": "while 循環"
+        }
+      ]
+    },
+    {
+      "question": "如果 while 迴圈中迴圈條件最初為 false 會發生什麼事？",
+      "options": [
+        {
+          "option": "循環運行一次"
+        },
+        {
+          "option": "語法錯誤"
+        },
+        {
+          "option": "循環體永遠不會被執行",
+          "is_answer": true
+        },
+        {
+          "option": "無限循環"
+        }
+      ]
+    },
+    {
+      "question": "for迴圈的哪一部分用於更新迴圈控制變數？",
+      "options": [
+        {
+          "option": "初始化"
+        },
+        {
+          "option": "條件"
+        },
+        {
+          "option": "循環體"
+        },
+        {
+          "option": "遞增/遞減",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "一個for迴圈中可以包含另一個for迴圈嗎？",
+      "options": [
+        {
+          "option": "不，這是不允許的"
+        },
+        {
+          "option": "是的，這稱為嵌套循環",
+          "is_answer": true
+        },
+        {
+          "option": "僅當條件不同時"
+        },
+        {
+          "option": "僅限特定程式語言"
+        }
+      ]
+    },
+    {
+      "question": "while 和 do-while 迴圈之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "條件檢查的順序",
+          "is_answer": true
+        },
+        {
+          "option": "循環的語法"
+        },
+        {
+          "option": "迭代次數"
+        },
+        {
+          "option": "記憶體使用情況"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是在 C/C++ 中建立無限迴圈的有效方法？",
+      "options": [
+        {
+          "option": "同時（假）"
+        },
+        {
+          "option": "對於(;;)",
+          "is_answer": true
+        },
+        {
+          "option": "for(int i=0; i<10; i++)"
+        },
+        {
+          "option": "一邊做(0)"
+        }
+      ]
+    },
+    {
+      "question": "條件在循環中的作用是什麼？",
+      "options": [
+        {
+          "option": "定義循環體"
+        },
+        {
+          "option": "初始化循環變數"
+        },
+        {
+          "option": "增加循環計數器"
+        },
+        {
+          "option": "判斷是否繼續或終止循環",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "邏輯運算子中短路求值的主要目的是什麼？",
+      "options": [
+        {
+          "option": "同時執行所有條件"
+        },
+        {
+          "option": "強製程式因錯誤而崩潰"
+        },
+        {
+          "option": "透過跳過不必要的評估來提高效能",
+          "is_answer": true
+        },
+        {
+          "option": "增加記憶體使用量"
+        }
+      ]
+    },
+    {
+      "question": "哪一個運算子被稱為三元運算子？",
+      "options": [
+        {
+          "option": "||"
+        },
+        {
+          "option": "&&"
+        },
+        {
+          "option": "?:",
+          "is_answer": true
+        },
+        {
+          "option": "if-else"
+        }
+      ]
+    },
+    {
+      "question": "在大多數程式語言中 (true || false && false) 的結果是什麼？",
+      "options": [
+        {
+          "option": "未定義"
+        },
+        {
+          "option": "假的"
+        },
+        {
+          "option": "空"
+        },
+        {
+          "option": "真實",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種控制結構最適合根據多個常數值檢查單一變數？",
+      "options": [
+        {
+          "option": "嵌套循環"
+        },
+        {
+          "option": "開關盒",
+          "is_answer": true
+        },
+        {
+          "option": "三元運算符"
+        },
+        {
+          "option": "if-else"
+        }
+      ]
+    },
+    {
+      "question": "在 if-else if-else 鏈中，執行了多少個區塊？",
+      "options": [
+        {
+          "option": "所有真實區塊"
+        },
+        {
+          "option": "正好一個",
+          "is_answer": true
+        },
+        {
+          "option": "沒有任何塊"
+        },
+        {
+          "option": "僅第一個區塊"
+        }
+      ]
+    },
+    {
+      "question": "三元運算子的語法是什麼？",
+      "options": [
+        {
+          "option": "表達式 1 ?條件：expr2"
+        },
+        {
+          "option": "條件？表達式 1 : 表達式 2",
+          "is_answer": true
+        },
+        {
+          "option": "if 條件 then expr1 else expr2"
+        },
+        {
+          "option": "條件：expr1？表達式2"
+        }
+      ]
+    },
+    {
+      "question": "如果「if」語句中的條件為 0（在 C/C++ 中），會發生什麼情況？",
+      "options": [
+        {
+          "option": "程式崩潰"
+        },
+        {
+          "option": "if 區塊內的程式碼執行"
+        },
+        {
+          "option": "編譯器拋出語法錯誤"
+        },
+        {
+          "option": "if 區塊內的程式碼被跳過",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果左邊的運算元為真，哪個邏輯運算子使用短路來跳過右邊的運算元？",
+      "options": [
+        {
+          "option": "&&"
+        },
+        {
+          "option": "!"
+        },
+        {
+          "option": "||",
+          "is_answer": true
+        },
+        {
+          "option": "^"
+        }
+      ]
+    },
+    {
+      "question": "switch 語句可以比較所有程式語言中的字串嗎？",
+      "options": [
+        {
+          "option": "僅在Python中"
+        },
+        {
+          "option": "不，這取決於語言",
+          "is_answer": true
+        },
+        {
+          "option": "是的，總是"
+        },
+        {
+          "option": "限爪哇語"
+        }
+      ]
+    },
+    {
+      "question": "switch 語句中「default」情況的目的是什麼？",
+      "options": [
+        {
+          "option": "終止開關"
+        },
+        {
+          "option": "定義起點"
+        },
+        {
+          "option": "處理錯誤"
+        },
+        {
+          "option": "處理與任何其他情況不符的情況",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是編寫 if-else 條件的有效方法？",
+      "options": [
+        {
+          "option": "如果 {x > 0} ...否則..."
+        },
+        {
+          "option": "如果 x > 0 則 { ... }"
+        },
+        {
+          "option": "如果 (x > 0) [ ... ]"
+        },
+        {
+          "option": "如果 (x > 0) { ... } 否則 { ... }",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "由於短路，(false && true) 的結果是什麼？",
+      "options": [
+        {
+          "option": "真實"
+        },
+        {
+          "option": "錯誤"
+        },
+        {
+          "option": "空"
+        },
+        {
+          "option": "假的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在三元運算子中，如果條件為假會發生什麼事？",
+      "options": [
+        {
+          "option": "計算第二個表達式",
+          "is_answer": true
+        },
+        {
+          "option": "什麼也沒發生"
+        },
+        {
+          "option": "程式停止"
+        },
+        {
+          "option": "第一個表達式被求值"
+        }
+      ]
+    },
+    {
+      "question": "可以存在沒有「else」區塊的「if」語句嗎？",
+      "options": [
+        {
+          "option": "是的",
+          "is_answer": true
+        },
+        {
+          "option": "僅限特定語言"
+        },
+        {
+          "option": "僅當它在循環內時"
+        },
+        {
+          "option": "否"
+        }
+      ]
+    },
+    {
+      "question": "與多個 if-else 語句相比，使用 switch 語句的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它總是更安全"
+        },
+        {
+          "option": "許多離散值具有更好的可讀性",
+          "is_answer": true
+        },
+        {
+          "option": "更少的記憶體使用"
+        },
+        {
+          "option": "在所有情況下執行速度更快"
+        }
+      ]
+    },
+    {
+      "question": "使用哪個運算子來檢查不等式？",
+      "options": [
+        {
+          "option": "!=",
+          "is_answer": true
+        },
+        {
+          "option": "<>"
+        },
+        {
+          "option": "=="
+        },
+        {
+          "option": "==="
+        }
+      ]
+    },
+    {
+      "question": "如果兩個運算元都為 true，「&&」運算子會回傳什麼？",
+      "options": [
+        {
+          "option": "真的",
+          "is_answer": true
+        },
+        {
+          "option": "假的"
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "0"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是邏輯 NOT 運算子？",
+      "options": [
+        {
+          "option": "&&"
+        },
+        {
+          "option": "||"
+        },
+        {
+          "option": "~"
+        },
+        {
+          "option": "!",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在布林上下文中 (true && false) 的結果是什麼？",
+      "options": [
+        {
+          "option": "空"
+        },
+        {
+          "option": "未定義"
+        },
+        {
+          "option": "真實"
+        },
+        {
+          "option": "假的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種程式設計範式著重於描述程式「如何」透過一系列語句實現結果？",
+      "options": [
+        {
+          "option": "邏輯"
+        },
+        {
+          "option": "勢在必行",
+          "is_answer": true
+        },
+        {
+          "option": "功能性"
+        },
+        {
+          "option": "聲明式"
+        }
+      ]
+    },
+    {
+      "question": "哪一個範例是基於程式應該完成「什麼」的概念，而沒有明確列出控制流？",
+      "options": [
+        {
+          "option": "勢在必行"
+        },
+        {
+          "option": "程序性的"
+        },
+        {
+          "option": "物件導向"
+        },
+        {
+          "option": "聲明式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種範例將程式碼組織成可重複使用的區塊（稱為過程或子程式）？",
+      "options": [
+        {
+          "option": "聲明式"
+        },
+        {
+          "option": "功能性"
+        },
+        {
+          "option": "程序性的",
+          "is_answer": true
+        },
+        {
+          "option": "邏輯"
+        }
+      ]
+    },
+    {
+      "question": "物件導向程式設計 (OOP) 主要基於下列哪些概念？",
+      "options": [
+        {
+          "option": "純函數"
+        },
+        {
+          "option": "順序語句"
+        },
+        {
+          "option": "類別和對象",
+          "is_answer": true
+        },
+        {
+          "option": "邏輯事實"
+        }
+      ]
+    },
+    {
+      "question": "函數式程式設計將計算視為對什麼的評估？",
+      "options": [
+        {
+          "option": "數學函數",
+          "is_answer": true
+        },
+        {
+          "option": "可變狀態變化"
+        },
+        {
+          "option": "邏輯查詢"
+        },
+        {
+          "option": "程式調用"
+        }
+      ]
+    },
+    {
+      "question": "哪一種範式使用形式邏輯來表達有關問題域的事實和規則？",
+      "options": [
+        {
+          "option": "物件導向程式設計"
+        },
+        {
+          "option": "邏輯程式設計",
+          "is_answer": true
+        },
+        {
+          "option": "流程化程式設計"
+        },
+        {
+          "option": "命令式程式設計"
+        }
+      ]
+    },
+    {
+      "question": "在OOP中，向外界隱藏內部實現細節的機制是什麼？",
+      "options": [
+        {
+          "option": "多態性"
+        },
+        {
+          "option": "繼承"
+        },
+        {
+          "option": "封裝",
+          "is_answer": true
+        },
+        {
+          "option": "抽象"
+        }
+      ]
+    },
+    {
+      "question": "哪種範式避免改變狀態和可變資料？",
+      "options": [
+        {
+          "option": "勢在必行"
+        },
+        {
+          "option": "程序性的"
+        },
+        {
+          "option": "功能性",
+          "is_answer": true
+        },
+        {
+          "option": "物件導向"
+        }
+      ]
+    },
+    {
+      "question": "程序範式的主要目標是什麼？",
+      "options": [
+        {
+          "option": "評估數學表達式"
+        },
+        {
+          "option": "用行為定義對象"
+        },
+        {
+          "option": "聲明邏輯約束"
+        },
+        {
+          "option": "將程式分解為模組化程式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "OOP 中哪個功能允許一個類別從另一個類別派生屬性？",
+      "options": [
+        {
+          "option": "繼承",
+          "is_answer": true
+        },
+        {
+          "option": "抽象"
+        },
+        {
+          "option": "封裝"
+        },
+        {
+          "option": "多態性"
+        }
+      ]
+    },
+    {
+      "question": "邏輯程式設計最常與哪種程式語言相關？",
+      "options": [
+        {
+          "option": "爪哇"
+        },
+        {
+          "option": "序言",
+          "is_answer": true
+        },
+        {
+          "option": "C"
+        },
+        {
+          "option": "蟒蛇"
+        }
+      ]
+    },
+    {
+      "question": "哪一個範例允許將物件視為其父類別的實例？",
+      "options": [
+        {
+          "option": "繼承"
+        },
+        {
+          "option": "封裝"
+        },
+        {
+          "option": "抽象"
+        },
+        {
+          "option": "多態性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在函數式程式設計中，「一流函數」是什麼意思？",
+      "options": [
+        {
+          "option": "函數必須用彙編語言編寫"
+        },
+        {
+          "option": "函數僅用於數學計算"
+        },
+        {
+          "option": "函數可以作為參數傳遞",
+          "is_answer": true
+        },
+        {
+          "option": "函數不能傳回值"
+        }
+      ]
+    },
+    {
+      "question": "哪一種範式的特徵是使用無副作用函數？",
+      "options": [
+        {
+          "option": "程序性的"
+        },
+        {
+          "option": "邏輯"
+        },
+        {
+          "option": "功能性",
+          "is_answer": true
+        },
+        {
+          "option": "勢在必行"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是命令式程式設計的核心原則？",
+      "options": [
+        {
+          "option": "避免可變數據"
+        },
+        {
+          "option": "透過賦值改變程序狀態",
+          "is_answer": true
+        },
+        {
+          "option": "注重邏輯關係"
+        },
+        {
+          "option": "使用聲明性規則"
+        }
+      ]
+    },
+    {
+      "question": "使用聲明性範例的主要優點是什麼？",
+      "options": [
+        {
+          "option": "明確控制流程管理"
+        },
+        {
+          "option": "更高層次的抽象",
+          "is_answer": true
+        },
+        {
+          "option": "直接控制CPU暫存器"
+        },
+        {
+          "option": "手動記憶體管理"
+        }
+      ]
+    },
+    {
+      "question": "哪一種範例最適合資料庫查詢和專家系統？",
+      "options": [
+        {
+          "option": "物件導向程式設計"
+        },
+        {
+          "option": "命令式程式設計"
+        },
+        {
+          "option": "流程化程式設計"
+        },
+        {
+          "option": "邏輯程式設計",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 OOP 中，不同類別響應同一方法呼叫的能力的術語是什麼？",
+      "options": [
+        {
+          "option": "封裝"
+        },
+        {
+          "option": "抽象"
+        },
+        {
+          "option": "繼承"
+        },
+        {
+          "option": "多態性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種範式通常被描述為「透過定義系統狀態進行程式設計」？",
+      "options": [
+        {
+          "option": "程序性的"
+        },
+        {
+          "option": "勢在必行"
+        },
+        {
+          "option": "物件導向"
+        },
+        {
+          "option": "聲明式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是過程式編程的特徵？",
+      "options": [
+        {
+          "option": "由上而下的設計",
+          "is_answer": true
+        },
+        {
+          "option": "邏輯推理"
+        },
+        {
+          "option": "以數據為中心的設計"
+        },
+        {
+          "option": "不可變狀態"
+        }
+      ]
+    },
+    {
+      "question": "參數和實參之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "它們是相同的術語"
+        },
+        {
+          "option": "參數是函數定義中的變量，參數是傳遞給它的值",
+          "is_answer": true
+        },
+        {
+          "option": "C++ 中使用參數，Python 中使用參數"
+        },
+        {
+          "option": "參數是值，參數是變數"
+        }
+      ]
+    },
+    {
+      "question": "在「按值傳遞」中，原始變數會發生什麼？",
+      "options": [
+        {
+          "option": "原始變數已更新"
+        },
+        {
+          "option": "原變數維持不變",
+          "is_answer": true
+        },
+        {
+          "option": "原來的變數被移動到堆中"
+        },
+        {
+          "option": "原變數被刪除"
+        }
+      ]
+    },
+    {
+      "question": "哪一種機制允許函數修改傳遞給它的原始變數？",
+      "options": [
+        {
+          "option": "透過引用傳遞",
+          "is_answer": true
+        },
+        {
+          "option": "透過常數"
+        },
+        {
+          "option": "按值傳遞"
+        },
+        {
+          "option": "透過返回"
+        }
+      ]
+    },
+    {
+      "question": "什麼是函數重載？",
+      "options": [
+        {
+          "option": "多個具有相同名稱但不同參數的函數",
+          "is_answer": true
+        },
+        {
+          "option": "傳回多個值的函數"
+        },
+        {
+          "option": "多個名稱不同但參數相同的函數"
+        },
+        {
+          "option": "一個呼叫自身的函數"
+        }
+      ]
+    },
+    {
+      "question": "函數中 return 語句的用途是什麼？",
+      "options": [
+        {
+          "option": "將輸出列印到控制台"
+        },
+        {
+          "option": "定義一個新變數"
+        },
+        {
+          "option": "將值傳回呼叫者",
+          "is_answer": true
+        },
+        {
+          "option": "終止程式"
+        }
+      ]
+    },
+    {
+      "question": "在 C++ 中，通常如何實作引用傳遞？",
+      "options": [
+        {
+          "option": "使用箭頭 (->) 運算符"
+        },
+        {
+          "option": "使用點 (.) 運算符"
+        },
+        {
+          "option": "使用與號 (&) 運算符",
+          "is_answer": true
+        },
+        {
+          "option": "使用星號 (*) 運算符"
+        }
+      ]
+    },
+    {
+      "question": "如果函數沒有 return 語句會發生什麼事？",
+      "options": [
+        {
+          "option": "預設回傳0"
+        },
+        {
+          "option": "它會傳回最後定義的變數"
+        },
+        {
+          "option": "它不傳回任何內容或無效",
+          "is_answer": true
+        },
+        {
+          "option": "它拋出一個錯誤"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是使用函數重載的正當理由？",
+      "options": [
+        {
+          "option": "增加記憶體使用量"
+        },
+        {
+          "option": "對不同資料類型執行類似操作",
+          "is_answer": true
+        },
+        {
+          "option": "讓程式碼更難閱讀"
+        },
+        {
+          "option": "避免使用循環"
+        }
+      ]
+    },
+    {
+      "question": "一個函數可以傳回多個值嗎？",
+      "options": [
+        {
+          "option": "不，這是不可能的"
+        },
+        {
+          "option": "僅在Python中"
+        },
+        {
+          "option": "僅當它是遞歸函數時"
+        },
+        {
+          "option": "是的，透過使用結構體、元組或數組",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "函數內參數的作用域是什麼？",
+      "options": [
+        {
+          "option": "所有其他功能均可存取"
+        },
+        {
+          "option": "只能透過 main 函數訪問"
+        },
+        {
+          "option": "函數的局部",
+          "is_answer": true
+        },
+        {
+          "option": "整個程式的全局"
+        }
+      ]
+    },
+    {
+      "question": "透過引用傳遞的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它可以防止資料修改"
+        },
+        {
+          "option": "透過避免複製大物件來提高效率",
+          "is_answer": true
+        },
+        {
+          "option": "對於小整數來說速度更快"
+        },
+        {
+          "option": "調試起來更容易"
+        }
+      ]
+    },
+    {
+      "question": "在函數重載中，兩個函數可以具有相同的名稱和相同的參數但返回類型不同嗎？",
+      "options": [
+        {
+          "option": "只有當它們是靜態的時"
+        },
+        {
+          "option": "不，傳回類型不是函數簽名的一部分",
+          "is_answer": true
+        },
+        {
+          "option": "僅當他們在不同班級時"
+        },
+        {
+          "option": "是的，這是允許的"
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了在呼叫期間傳遞給函數的實際值？",
+      "options": [
+        {
+          "option": "常數"
+        },
+        {
+          "option": "變數"
+        },
+        {
+          "option": "參數"
+        },
+        {
+          "option": "論證",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "函數中的預設參數是什麼？",
+      "options": [
+        {
+          "option": "強制參數"
+        },
+        {
+          "option": "無法變更的參數"
+        },
+        {
+          "option": "如果未提供則接受一個值的參數",
+          "is_answer": true
+        },
+        {
+          "option": "始終為零的參數"
+        }
+      ]
+    },
+    {
+      "question": "當使用按值傳遞呼叫函數時，記憶體會發生什麼情況？",
+      "options": [
+        {
+          "option": "在記憶體中建立資料的副本",
+          "is_answer": true
+        },
+        {
+          "option": "記憶體被清空了"
+        },
+        {
+          "option": "變數被移動到CPU暫存器"
+        },
+        {
+          "option": "使用原始記憶體位址"
+        }
+      ]
+    },
+    {
+      "question": "以下關於函數重載的敘述哪一項是正確的？",
+      "options": [
+        {
+          "option": "這是編譯時多態性的特性",
+          "is_answer": true
+        },
+        {
+          "option": "需要相同數量的參數"
+        },
+        {
+          "option": "C++ 不支援它"
+        },
+        {
+          "option": "這是運行時多態性的特性"
+        }
+      ]
+    },
+    {
+      "question": "不傳回任何值的函數的傳回類型是什麼？",
+      "options": [
+        {
+          "option": "整數"
+        },
+        {
+          "option": "無效",
+          "is_answer": true
+        },
+        {
+          "option": "空"
+        },
+        {
+          "option": "空的"
+        }
+      ]
+    },
+    {
+      "question": "為什麼您可能更喜歡按值傳遞而不是按引用傳遞？",
+      "options": [
+        {
+          "option": "允許函數修改呼叫者的變數"
+        },
+        {
+          "option": "為了節省內存"
+        },
+        {
+          "option": "提高大型結構的性能"
+        },
+        {
+          "option": "確保原始資料受到保護",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "函數簽名的作用是什麼？",
+      "options": [
+        {
+          "option": "僅定義傳回值"
+        },
+        {
+          "option": "宣告全域變數"
+        },
+        {
+          "option": "指定記憶體位址"
+        },
+        {
+          "option": "透過名稱和參數唯一識別函數",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "一個函數可以呼叫另一個函數嗎？",
+      "options": [
+        {
+          "option": "只有當它們是遞歸的時"
+        },
+        {
+          "option": "不，功能必須是獨立的"
+        },
+        {
+          "option": "是的，這就是所謂的巢狀函數調用",
+          "is_answer": true
+        },
+        {
+          "option": "僅當它們位於同一文件中時"
+        }
+      ]
+    },
+    {
+      "question": "遞歸函數中基本情況的主要目的是什麼？",
+      "options": [
+        {
+          "option": "優化記憶體使用"
+        },
+        {
+          "option": "增加堆疊大小"
+        },
+        {
+          "option": "處理遞迴調用"
+        },
+        {
+          "option": "終止遞迴",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當遞歸函數缺少基本情況時會發生什麼？",
+      "options": [
+        {
+          "option": "CPU過熱"
+        },
+        {
+          "option": "記憶體分配無限循環"
+        },
+        {
+          "option": "堆疊溢位錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "編譯錯誤"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種資料結構來管理遞歸函數呼叫？",
+      "options": [
+        {
+          "option": "佇列"
+        },
+        {
+          "option": "堆疊",
+          "is_answer": true
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "鍊錶"
+        }
+      ]
+    },
+    {
+      "question": "遞歸上下文中的堆疊幀是什麼？",
+      "options": [
+        {
+          "option": "指向下一個函數的指針"
+        },
+        {
+          "option": "包含局部變數和返回位址的記憶體區塊",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 中的硬體組件"
+        },
+        {
+          "option": "全域變數存儲"
+        }
+      ]
+    },
+    {
+      "question": "什麼是尾調用優化 (TCO)？",
+      "options": [
+        {
+          "option": "一種防止遞歸的方法"
+        },
+        {
+          "option": "一種為下一次呼叫重複使用目前堆疊幀的技術",
+          "is_answer": true
+        },
+        {
+          "option": "循環的編譯器最佳化"
+        },
+        {
+          "option": "增加堆疊大小的方法"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是遞歸函數的特徵？",
+      "options": [
+        {
+          "option": "它僅使用全域變數"
+        },
+        {
+          "option": "它比迭代程式碼運行得更快"
+        },
+        {
+          "option": "不能用圓環代替"
+        },
+        {
+          "option": "它稱自己為",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "是什麼導致堆疊溢位錯誤？",
+      "options": [
+        {
+          "option": "程式碼中的語法不正確"
+        },
+        {
+          "option": "超出為堆疊分配的記憶體限制",
+          "is_answer": true
+        },
+        {
+          "option": "全域變數過多"
+        },
+        {
+          "option": "CPU快取未命中"
+        }
+      ]
+    },
+    {
+      "question": "在遞歸中，什麼是「遞歸步驟」？",
+      "options": [
+        {
+          "option": "記憶體分配過程"
+        },
+        {
+          "option": "最終回傳值"
+        },
+        {
+          "option": "函數使用修改後的參數呼叫自身的部分",
+          "is_answer": true
+        },
+        {
+          "option": "基本情況定義"
+        }
+      ]
+    },
+    {
+      "question": "為什麼遞歸通常被認為比迭代的記憶體效率低？",
+      "options": [
+        {
+          "option": "因為它需要更多的磁碟空間"
+        },
+        {
+          "option": "因為每次呼叫都會在堆疊中新增一個幀",
+          "is_answer": true
+        },
+        {
+          "option": "因為它使用更多的CPU週期"
+        },
+        {
+          "option": "因為無法優化"
+        }
+      ]
+    },
+    {
+      "question": "函數無限期地呼叫自身的結果是什麼？",
+      "options": [
+        {
+          "option": "程式終止"
+        },
+        {
+          "option": "內存洩漏"
+        },
+        {
+          "option": "CPU 週期無限循環"
+        },
+        {
+          "option": "堆疊溢位",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的遞歸最適合尾調用最佳化？",
+      "options": [
+        {
+          "option": "間接遞迴"
+        },
+        {
+          "option": "樹遞迴"
+        },
+        {
+          "option": "尾遞迴",
+          "is_answer": true
+        },
+        {
+          "option": "嵌套遞迴"
+        }
+      ]
+    },
+    {
+      "question": "函數返回後堆疊幀會發生什麼？",
+      "options": [
+        {
+          "option": "由CPU清零"
+        },
+        {
+          "option": "它仍留在記憶中"
+        },
+        {
+          "option": "它從堆疊中彈出",
+          "is_answer": true
+        },
+        {
+          "option": "它被移動到堆中"
+        }
+      ]
+    },
+    {
+      "question": "每個遞歸函數都可以轉換為迭代函數嗎？",
+      "options": [
+        {
+          "option": "是的",
+          "is_answer": true
+        },
+        {
+          "option": "僅當它使用全域變數時"
+        },
+        {
+          "option": "僅當尾遞歸時"
+        },
+        {
+          "option": "否"
+        }
+      ]
+    },
+    {
+      "question": "什麼是間接遞迴？",
+      "options": [
+        {
+          "option": "函數A呼叫自身"
+        },
+        {
+          "option": "函數A呼叫B，B呼叫A",
+          "is_answer": true
+        },
+        {
+          "option": "函數A呼叫B，B呼叫C"
+        },
+        {
+          "option": "呼叫函數的循環"
+        }
+      ]
+    },
+    {
+      "question": "遞歸的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更快的執行速度"
+        },
+        {
+          "option": "降低記憶體使用量"
+        },
+        {
+          "option": "直接硬體存取"
+        },
+        {
+          "option": "將複雜問題簡化為較小的子問題",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是堆疊指標？",
+      "options": [
+        {
+          "option": "儲存遞歸深度的變數"
+        },
+        {
+          "option": "清除堆疊的命令"
+        },
+        {
+          "option": "指向堆記憶體的指針"
+        },
+        {
+          "option": "存放堆疊頂位址的暫存器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是遞歸的常見用例？",
+      "options": [
+        {
+          "option": "簡單的算術加法"
+        },
+        {
+          "option": "讀取單一整數"
+        },
+        {
+          "option": "樹遍歷",
+          "is_answer": true
+        },
+        {
+          "option": "列印常數字串"
+        }
+      ]
+    },
+    {
+      "question": "當一個函數呼叫另一個函數時，堆疊會發生什麼？",
+      "options": [
+        {
+          "option": "堆疊指標重置為零"
+        },
+        {
+          "option": "新的堆疊幀被壓入堆疊中",
+          "is_answer": true
+        },
+        {
+          "option": "堆疊被清空"
+        },
+        {
+          "option": "堆疊大小減小"
+        }
+      ]
+    },
+    {
+      "question": "遞歸的「深度」是多少？",
+      "options": [
+        {
+          "option": "程式使用的總內存"
+        },
+        {
+          "option": "執行函數所花費的時間"
+        },
+        {
+          "option": "到達基本情況之前進行的遞歸呼叫的次數",
+          "is_answer": true
+        },
+        {
+          "option": "傳遞的參數數量"
+        }
+      ]
+    },
+    {
+      "question": "在遞歸函數中，回傳位址的作用是什麼？",
+      "options": [
+        {
+          "option": "識別函數名稱"
+        },
+        {
+          "option": "指向基本情況"
+        },
+        {
+          "option": "儲存計算結果"
+        },
+        {
+          "option": "了解被呼叫函數完成後從哪裡恢復執行",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 Java 中，字串不可變的主要原因是什麼？",
+      "options": [
+        {
+          "option": "允許直接修改字符"
+        },
+        {
+          "option": "防止堆中記憶體洩漏"
+        },
+        {
+          "option": "允許字串駐留和記憶體效率",
+          "is_answer": true
+        },
+        {
+          "option": "使字串連線速度更快"
+        }
+      ]
+    },
+    {
+      "question": "哪種字元編碼方案使用可變數量的位元組來表示字元？",
+      "options": [
+        {
+          "option": "ISO-8859-1"
+        },
+        {
+          "option": "UTF-8",
+          "is_answer": true
+        },
+        {
+          "option": "UTF-32"
+        },
+        {
+          "option": "ASCII碼"
+        }
+      ]
+    },
+    {
+      "question": "在大多數現代程式語言中，將字串與空值連接起來會產生什麼結果？",
+      "options": [
+        {
+          "option": "附加字串“null”",
+          "is_answer": true
+        },
+        {
+          "option": "運算結果為空字串"
+        },
+        {
+          "option": "原字串保持不變"
+        },
+        {
+          "option": "拋出 NullPointerException"
+        }
+      ]
+    },
+    {
+      "question": "哪個正規表示式元字元與字串的開頭相符？",
+      "options": [
+        {
+          "option": "$"
+        },
+        {
+          "option": "^",
+          "is_answer": true
+        },
+        {
+          "option": "."
+        },
+        {
+          "option": "*"
+        }
+      ]
+    },
+    {
+      "question": "通常使用多少位元來表示一個標準 ASCII 字元？",
+      "options": [
+        {
+          "option": "8位"
+        },
+        {
+          "option": "32位"
+        },
+        {
+          "option": "7位",
+          "is_answer": true
+        },
+        {
+          "option": "16位"
+        }
+      ]
+    },
+    {
+      "question": "對於循環中頻繁的字串連接，哪種資料結構最有效？",
+      "options": [
+        {
+          "option": "數組列表"
+        },
+        {
+          "option": "字串"
+        },
+        {
+          "option": "字串產生器",
+          "is_answer": true
+        },
+        {
+          "option": "鍊錶"
+        }
+      ]
+    },
+    {
+      "question": "正規表示式量詞「+」代表什麼？",
+      "options": [
+        {
+          "option": "出現零次或一次"
+        },
+        {
+          "option": "恰好出現一次"
+        },
+        {
+          "option": "一次或多次出現",
+          "is_answer": true
+        },
+        {
+          "option": "零次或多次出現"
+        }
+      ]
+    },
+    {
+      "question": "哪種 Unicode 轉換格式每個字元剛好使用 32 位元？",
+      "options": [
+        {
+          "option": "UCS-2"
+        },
+        {
+          "option": "UTF-32",
+          "is_answer": true
+        },
+        {
+          "option": "UTF-16"
+        },
+        {
+          "option": "UTF-8"
+        }
+      ]
+    },
+    {
+      "question": "當您用字串不可變的語言修改字串時會發生什麼？",
+      "options": [
+        {
+          "option": "修改被忽略"
+        },
+        {
+          "option": "原始字串的記憶體位址發生變化"
+        },
+        {
+          "option": "在記憶體中建立一個新的字串對象",
+          "is_answer": true
+        },
+        {
+          "option": "現有字串物件已更新"
+        }
+      ]
+    },
+    {
+      "question": "哪個正規表示式字元類別符合任何數字？",
+      "options": [
+        {
+          "option": "\\d",
+          "is_answer": true
+        },
+        {
+          "option": "\\s"
+        },
+        {
+          "option": "\\w"
+        },
+        {
+          "option": "\\D"
+        }
+      ]
+    },
+    {
+      "question": "ASCII 和 Unicode 之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "ASCII 僅是 UTF-16 的子集"
+        },
+        {
+          "option": "Unicode 僅使用 8 位"
+        },
+        {
+          "option": "ASCII 處理速度更快"
+        },
+        {
+          "option": "Unicode 支援更大的字元集",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在正規表示式中，點「.」的作用是什麼？元字元匹配？",
+      "options": [
+        {
+          "option": "除換行符之外的任何單一字符",
+          "is_answer": true
+        },
+        {
+          "option": "任何字符，包括換行符"
+        },
+        {
+          "option": "限字母數字字符"
+        },
+        {
+          "option": "僅空白字符"
+        }
+      ]
+    },
+    {
+      "question": "哪種方法通常用於提取字串的一部分？",
+      "options": [
+        {
+          "option": "分割（）"
+        },
+        {
+          "option": "切片（）"
+        },
+        {
+          "option": "部分（）"
+        },
+        {
+          "option": "子字串()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "正規表示式中「轉義」字元的用途是什麼？",
+      "options": [
+        {
+          "option": "將元字符視為文字字符",
+          "is_answer": true
+        },
+        {
+          "option": "忽略大寫"
+        },
+        {
+          "option": "啟動新的捕獲組"
+        },
+        {
+          "option": "終止正規表示式模式"
+        }
+      ]
+    },
+    {
+      "question": "哪一種編碼是萬維網的標準？",
+      "options": [
+        {
+          "option": "UTF-32"
+        },
+        {
+          "option": "ASCII碼"
+        },
+        {
+          "option": "Windows-1252"
+        },
+        {
+          "option": "UTF-8",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 Java 中使用「==」比較兩個相同的字串文字的結果是什麼？",
+      "options": [
+        {
+          "option": "True（由於字串駐留）",
+          "is_answer": true
+        },
+        {
+          "option": "錯誤（因為它們是不同的物件）"
+        },
+        {
+          "option": "運行時異常"
+        },
+        {
+          "option": "編譯錯誤"
+        }
+      ]
+    },
+    {
+      "question": "哪一個正規表示式量詞符合零次或一次出現？",
+      "options": [
+        {
+          "option": "*"
+        },
+        {
+          "option": "?",
+          "is_answer": true
+        },
+        {
+          "option": "+"
+        },
+        {
+          "option": "{1}"
+        }
+      ]
+    },
+    {
+      "question": "「字串實習」一詞指的是什麼？",
+      "options": [
+        {
+          "option": "將字串轉換為整數"
+        },
+        {
+          "option": "在記憶體中僅儲存每個不同字串值的一個副本",
+          "is_answer": true
+        },
+        {
+          "option": "壓縮字串以節省空間"
+        },
+        {
+          "option": "加密字串以確保安全"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是 Java 中的可變字串類別？",
+      "options": [
+        {
+          "option": "StringBuffer（已棄用）"
+        },
+        {
+          "option": "字串"
+        },
+        {
+          "option": "字串產生器",
+          "is_answer": true
+        },
+        {
+          "option": "性格"
+        }
+      ]
+    },
+    {
+      "question": "單字邊界的正規表示式元字元是什麼？",
+      "options": [
+        {
+          "option": "\\w"
+        },
+        {
+          "option": "\\B"
+        },
+        {
+          "option": "\\s"
+        },
+        {
+          "option": "\\b",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "數組中從 0 開始的索引系統的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "記憶體僅在運行時分配"
+        },
+        {
+          "option": "第一個元素在索引 0 處訪問",
+          "is_answer": true
+        },
+        {
+          "option": "第一個元素在索引 1 處訪問"
+        },
+        {
+          "option": "數組大小必須是 2 的冪"
+        }
+      ]
+    },
+    {
+      "question": "哪種資料結構最適合僅儲存唯一元素？",
+      "options": [
+        {
+          "option": "套裝",
+          "is_answer": true
+        },
+        {
+          "option": "清單"
+        },
+        {
+          "option": "陣列"
+        },
+        {
+          "option": "元組"
+        }
+      ]
+    },
+    {
+      "question": "Python 中列表和元組的主要差異是什麼？",
+      "options": [
+        {
+          "option": "元組支援動態調整大小"
+        },
+        {
+          "option": "列表是不可變的，而元組是可變的"
+        },
+        {
+          "option": "列表比元組使用更多內存"
+        },
+        {
+          "option": "列表是可變的，而元組是不可變的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在二維數組中，通常如何存取元素？",
+      "options": [
+        {
+          "option": "使用兩個索引（行和列）",
+          "is_answer": true
+        },
+        {
+          "option": "使用單一索引"
+        },
+        {
+          "option": "使用鍵值對"
+        },
+        {
+          "option": "使用指針地址"
+        }
+      ]
+    },
+    {
+      "question": "哪種集合類型使用鍵值對進行資料儲存？",
+      "options": [
+        {
+          "option": "字典",
+          "is_answer": true
+        },
+        {
+          "option": "元組"
+        },
+        {
+          "option": "套裝"
+        },
+        {
+          "option": "清單"
+        }
+      ]
+    },
+    {
+      "question": "當動態數組超出其容量時會發生什麼？",
+      "options": [
+        {
+          "option": "它會自動刪除第一個元素"
+        },
+        {
+          "option": "它轉換成鍊錶"
+        },
+        {
+          "option": "它分配更大的記憶體區塊並複製元素",
+          "is_answer": true
+        },
+        {
+          "option": "它拋出一個錯誤並停止"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是不可變集合？",
+      "options": [
+        {
+          "option": "清單"
+        },
+        {
+          "option": "元組",
+          "is_answer": true
+        },
+        {
+          "option": "字典"
+        },
+        {
+          "option": "套裝"
+        }
+      ]
+    },
+    {
+      "question": "透過索引存取數組中的元素的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "哪一種資料結構維護元素的插入順序？",
+      "options": [
+        {
+          "option": "哈希表"
+        },
+        {
+          "option": "清單",
+          "is_answer": true
+        },
+        {
+          "option": "套裝"
+        },
+        {
+          "option": "字典（舊版）"
+        }
+      ]
+    },
+    {
+      "question": "使用 Set 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "快速會員測試",
+          "is_answer": true
+        },
+        {
+          "option": "維護排序順序"
+        },
+        {
+          "option": "儲存重複值"
+        },
+        {
+          "option": "索引訪問"
+        }
+      ]
+    },
+    {
+      "question": "在二維數組中，「行主序」指的是什麼？",
+      "options": [
+        {
+          "option": "將元素逐行儲存在記憶體中",
+          "is_answer": true
+        },
+        {
+          "option": "對角線訪問元素"
+        },
+        {
+          "option": "逐列儲存元素"
+        },
+        {
+          "option": "按字母順序對行進行排序"
+        }
+      ]
+    },
+    {
+      "question": "標準 Set 通常不支援哪種操作？",
+      "options": [
+        {
+          "option": "透過索引存取元素",
+          "is_answer": true
+        },
+        {
+          "option": "檢查是否存在"
+        },
+        {
+          "option": "刪除元素"
+        },
+        {
+          "option": "新增元素"
+        }
+      ]
+    },
+    {
+      "question": "插入重複鍵時字典的預設行為是什麼？",
+      "options": [
+        {
+          "option": "它為該鍵創建一個值列表"
+        },
+        {
+          "option": "舊值被新值覆蓋",
+          "is_answer": true
+        },
+        {
+          "option": "它忽略新的鍵值對"
+        },
+        {
+          "option": "它拋出一個錯誤"
+        }
+      ]
+    },
+    {
+      "question": "對於兩端頻繁的插入和刪除，哪種資料結構最有效率？",
+      "options": [
+        {
+          "option": "Deque（雙端隊列）",
+          "is_answer": true
+        },
+        {
+          "option": "陣列"
+        },
+        {
+          "option": "套裝"
+        },
+        {
+          "option": "元組"
+        }
+      ]
+    },
+    {
+      "question": "元组的主要用途是什么？",
+      "options": [
+        {
+          "option": "進行數學計算"
+        },
+        {
+          "option": "儲存可變數據"
+        },
+        {
+          "option": "手動管理記憶體"
+        },
+        {
+          "option": "存储异构、不可变的数据",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一个是动态集合？",
+      "options": [
+        {
+          "option": "字符串（在某些语言中）"
+        },
+        {
+          "option": "元組"
+        },
+        {
+          "option": "清單",
+          "is_answer": true
+        },
+        {
+          "option": "数组（固定大小）"
+        }
+      ]
+    },
+    {
+      "question": "一维数组的内存布局是什么？",
+      "options": [
+        {
+          "option": "隨機儲存位置"
+        },
+        {
+          "option": "連結節點"
+        },
+        {
+          "option": "鍵值映射"
+        },
+        {
+          "option": "連續的記憶體位置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個集合最適合將唯一識別碼對應到值？",
+      "options": [
+        {
+          "option": "清單"
+        },
+        {
+          "option": "字典",
+          "is_answer": true
+        },
+        {
+          "option": "套裝"
+        },
+        {
+          "option": "元組"
+        }
+      ]
+    },
+    {
+      "question": "在動態數組的上下文中「動態」是什麼意思？",
+      "options": [
+        {
+          "option": "該數組儲存在雲端"
+        },
+        {
+          "option": "數組可以在運行時調整自身大小",
+          "is_answer": true
+        },
+        {
+          "option": "數組元素總是在變化"
+        },
+        {
+          "option": "數組僅使用指針"
+        }
+      ]
+    },
+    {
+      "question": "以下關於 Set 的敘述哪一項是正確的？",
+      "options": [
+        {
+          "option": "集合不允許有重複的元素",
+          "is_answer": true
+        },
+        {
+          "option": "集允許索引訪問"
+        },
+        {
+          "option": "集合是有序集合"
+        },
+        {
+          "option": "集合總是可變的"
+        }
+      ]
+    },
+    {
+      "question": "OOP 中類的主要用途是什麼？",
+      "options": [
+        {
+          "option": "替換功能的需要"
+        },
+        {
+          "option": "在不分配記憶體的情況下執行程式碼"
+        },
+        {
+          "option": "作為創建物件的藍圖",
+          "is_answer": true
+        },
+        {
+          "option": "僅儲存靜態數據"
+        }
+      ]
+    },
+    {
+      "question": "使用哪個關鍵字來建立類別的實例？",
+      "options": [
+        {
+          "option": "實例"
+        },
+        {
+          "option": "使"
+        },
+        {
+          "option": "創造"
+        },
+        {
+          "option": "新的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "OOP 中的物件是什麼？",
+      "options": [
+        {
+          "option": "一個類別的實例",
+          "is_answer": true
+        },
+        {
+          "option": "編譯器的一種"
+        },
+        {
+          "option": "靜態變數"
+        },
+        {
+          "option": "方法定義"
+        }
+      ]
+    },
+    {
+      "question": "構造函數的作用是什麼？",
+      "options": [
+        {
+          "option": "從記憶體中刪除對象"
+        },
+        {
+          "option": "從方法傳回值"
+        },
+        {
+          "option": "定義類別結構"
+        },
+        {
+          "option": "建立物件時對其進行初始化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「this」關鍵字的目的是什麼？",
+      "options": [
+        {
+          "option": "宣告靜態變數"
+        },
+        {
+          "option": "終止程式"
+        },
+        {
+          "option": "呼叫父類別方法"
+        },
+        {
+          "option": "引用類別的當前實例",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "析構函數有什麼用？",
+      "options": [
+        {
+          "option": "當物件被銷毀時清理資源",
+          "is_answer": true
+        },
+        {
+          "option": "初始化類別字段"
+        },
+        {
+          "option": "建立一個新對象"
+        },
+        {
+          "option": "複製對象"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項描述了類別中的欄位？",
+      "options": [
+        {
+          "option": "儲存物件資料的變數",
+          "is_answer": true
+        },
+        {
+          "option": "執行某個動作的函數"
+        },
+        {
+          "option": "啟動時運行的程式碼區塊"
+        },
+        {
+          "option": "用於繼承的關鍵字"
+        }
+      ]
+    },
+    {
+      "question": "OOP中的方法是什麼？",
+      "options": [
+        {
+          "option": "一種對象"
+        },
+        {
+          "option": "類別內部定義的變數"
+        },
+        {
+          "option": "類別內部定義的函數",
+          "is_answer": true
+        },
+        {
+          "option": "一種記憶體分配技術"
+        }
+      ]
+    },
+    {
+      "question": "一個類別可以有多個建構函數嗎？",
+      "options": [
+        {
+          "option": "僅當它們具有不同的返回類型時"
+        },
+        {
+          "option": "是的，透過構造函數重載",
+          "is_answer": true
+        },
+        {
+          "option": "不可以，只允許有一個"
+        },
+        {
+          "option": "只有當它們是靜態的時"
+        }
+      ]
+    },
+    {
+      "question": "當一個物件被實例化時會發生什麼？",
+      "options": [
+        {
+          "option": "為對象分配記憶體",
+          "is_answer": true
+        },
+        {
+          "option": "班級已刪除"
+        },
+        {
+          "option": "創建了一個新類別"
+        },
+        {
+          "option": "程式終止"
+        }
+      ]
+    },
+    {
+      "question": "哪個存取修飾符使字段只能在類別內存取？",
+      "options": [
+        {
+          "option": "私人的",
+          "is_answer": true
+        },
+        {
+          "option": "受保護的"
+        },
+        {
+          "option": "內部"
+        },
+        {
+          "option": "公開的"
+        }
+      ]
+    },
+    {
+      "question": "構造函數的預設回傳類型是什麼？",
+      "options": [
+        {
+          "option": "類別類型本身"
+        },
+        {
+          "option": "無效"
+        },
+        {
+          "option": "整數"
+        },
+        {
+          "option": "建構函數沒有回傳類型",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是物體的特徵？",
+      "options": [
+        {
+          "option": "狀態和行為",
+          "is_answer": true
+        },
+        {
+          "option": "僅方法"
+        },
+        {
+          "option": "編譯器設定"
+        },
+        {
+          "option": "僅數據"
+        }
+      ]
+    },
+    {
+      "question": "類別和物件之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "類別是實例，物件是模板"
+        },
+        {
+          "option": "類別是模板，物件是實例",
+          "is_answer": true
+        },
+        {
+          "option": "類別是變量，物件是方法"
+        },
+        {
+          "option": "它們是同一個東西"
+        }
+      ]
+    },
+    {
+      "question": "什麼是靜態場？",
+      "options": [
+        {
+          "option": "自動刪除的字段"
+        },
+        {
+          "option": "無法存取的字段"
+        },
+        {
+          "option": "類別的所有實例共享的字段",
+          "is_answer": true
+        },
+        {
+          "option": "每個物件唯一的字段"
+        }
+      ]
+    },
+    {
+      "question": "預設構造函數的目的是什麼？",
+      "options": [
+        {
+          "option": "執行複雜的計算"
+        },
+        {
+          "option": "使用預設值初始化對象",
+          "is_answer": true
+        },
+        {
+          "option": "刪除所有對象"
+        },
+        {
+          "option": "定義類別名"
+        }
+      ]
+    },
+    {
+      "question": "使用哪个关键字来定义类？",
+      "options": [
+        {
+          "option": "物件"
+        },
+        {
+          "option": "定義"
+        },
+        {
+          "option": "類別",
+          "is_answer": true
+        },
+        {
+          "option": "結構體"
+        }
+      ]
+    },
+    {
+      "question": "什麼是類別上下文中的封裝？",
+      "options": [
+        {
+          "option": "将数据和方法捆绑到一个单元中",
+          "is_answer": true
+        },
+        {
+          "option": "删除未使用的内存"
+        },
+        {
+          "option": "建立多個對象"
+        },
+        {
+          "option": "從另一個類別繼承屬性"
+        }
+      ]
+    },
+    {
+      "question": "方法可以访问它所属类的字段吗？",
+      "options": [
+        {
+          "option": "不，從來沒有"
+        },
+        {
+          "option": "只有當它們是靜態的時"
+        },
+        {
+          "option": "是的，直接",
+          "is_answer": true
+        },
+        {
+          "option": "僅當它們作為參數傳遞時"
+        }
+      ]
+    },
+    {
+      "question": "方法內局部變數的作用域是什麼？",
+      "options": [
+        {
+          "option": "全域到程式"
+        },
+        {
+          "option": "僅在該方法內",
+          "is_answer": true
+        },
+        {
+          "option": "貫穿整個班級"
+        },
+        {
+          "option": "僅在構造函數內"
+        }
+      ]
+    },
+    {
+      "question": "OOP 中封裝的主要目的是什麼？",
+      "options": [
+        {
+          "option": "允許多重繼承"
+        },
+        {
+          "option": "捆綁資料和方法並限制直接訪問",
+          "is_answer": true
+        },
+        {
+          "option": "提高程式的執行速度"
+        },
+        {
+          "option": "啟用多態性"
+        }
+      ]
+    },
+    {
+      "question": "哪個存取修飾符使成員只能在其自己的類別中存取？",
+      "options": [
+        {
+          "option": "私人的",
+          "is_answer": true
+        },
+        {
+          "option": "預設"
+        },
+        {
+          "option": "公開的"
+        },
+        {
+          "option": "受保護的"
+        }
+      ]
+    },
+    {
+      "question": "使用 Getter 和 Setter 的主要好處是什麼？",
+      "options": [
+        {
+          "option": "更快的記憶體分配"
+        },
+        {
+          "option": "對私有資料成員的受控訪問",
+          "is_answer": true
+        },
+        {
+          "option": "自動垃圾收集"
+        },
+        {
+          "option": "降低程式碼複雜性"
+        }
+      ]
+    },
+    {
+      "question": "哪個存取修飾符允許存取同一包和子類別中的成員？",
+      "options": [
+        {
+          "option": "公開的"
+        },
+        {
+          "option": "私人的"
+        },
+        {
+          "option": "受保護的",
+          "is_answer": true
+        },
+        {
+          "option": "靜態的"
+        }
+      ]
+    },
+    {
+      "question": "OOP 中的「資料隱藏」指的是什麼？",
+      "options": [
+        {
+          "option": "加密資料庫中的數據"
+        },
+        {
+          "option": "隱藏內部狀態並需要透過方法進行交互",
+          "is_answer": true
+        },
+        {
+          "option": "從記憶體中刪除數據"
+        },
+        {
+          "option": "公開所有變數"
+        }
+      ]
+    },
+    {
+      "question": "如果成員是「公共」的，那麼可以在哪裡存取它？",
+      "options": [
+        {
+          "option": "從程式中的任何位置",
+          "is_answer": true
+        },
+        {
+          "option": "只能在同一個包內"
+        },
+        {
+          "option": "限同一班級內"
+        },
+        {
+          "option": "僅透過子類"
+        }
+      ]
+    },
+    {
+      "question": "為什麼資料成員應該保密？",
+      "options": [
+        {
+          "option": "減小可執行檔的大小"
+        },
+        {
+          "option": "防止未經授權的修改並保持完整性",
+          "is_answer": true
+        },
+        {
+          "option": "允許全域訪問"
+        },
+        {
+          "option": "為了讓程式碼運行得更快"
+        }
+      ]
+    },
+    {
+      "question": "“Setter”方法的作用是什麼？",
+      "options": [
+        {
+          "option": "刪除對象"
+        },
+        {
+          "option": "初始化一個類別"
+        },
+        {
+          "option": "檢索私有欄位的值"
+        },
+        {
+          "option": "更新私有欄位的值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“Getter”方法的作用是什麼？",
+      "options": [
+        {
+          "option": "摧毀一個物體"
+        },
+        {
+          "option": "修改私有欄位的值"
+        },
+        {
+          "option": "建立新實例"
+        },
+        {
+          "option": "傳回私有欄位的值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是封裝的好處？",
+      "options": [
+        {
+          "option": "消除錯誤"
+        },
+        {
+          "option": "提高可維護性和靈活性",
+          "is_answer": true
+        },
+        {
+          "option": "更快的編譯時間"
+        },
+        {
+          "option": "減少記憶體使用"
+        }
+      ]
+    },
+    {
+      "question": "如果在 Java 中不指定存取修飾符會發生什麼？",
+      "options": [
+        {
+          "option": "預設是受保護的"
+        },
+        {
+          "option": "預設為私有"
+        },
+        {
+          "option": "預設為公開"
+        },
+        {
+          "option": "預設為包私有訪問",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "封裝通常被稱為：",
+      "options": [
+        {
+          "option": "資料多態性"
+        },
+        {
+          "option": "資料抽象"
+        },
+        {
+          "option": "資料隱藏",
+          "is_answer": true
+        },
+        {
+          "option": "資料繼承"
+        }
+      ]
+    },
+    {
+      "question": "哪個存取修飾符最受限制？",
+      "options": [
+        {
+          "option": "私人的",
+          "is_answer": true
+        },
+        {
+          "option": "預設"
+        },
+        {
+          "option": "受保護的"
+        },
+        {
+          "option": "公開的"
+        }
+      ]
+    },
+    {
+      "question": "子類別可以存取私有成員嗎？",
+      "options": [
+        {
+          "option": "否",
+          "is_answer": true
+        },
+        {
+          "option": "只有當它是靜態的時"
+        },
+        {
+          "option": "是的，如果它在同一個包中"
+        },
+        {
+          "option": "是的，總是"
+        }
+      ]
+    },
+    {
+      "question": "使用存取修飾符的主要目標是什麼？",
+      "options": [
+        {
+          "option": "管理記憶體分配"
+        },
+        {
+          "option": "定義類別結構"
+        },
+        {
+          "option": "最佳化 CPU 使用率"
+        },
+        {
+          "option": "控制類別成員的可見性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是使用封裝的正當理由？",
+      "options": [
+        {
+          "option": "避免使用類別"
+        },
+        {
+          "option": "增加程式碼行數"
+        },
+        {
+          "option": "讓程式碼變得更複雜"
+        },
+        {
+          "option": "保護對象的內部狀態",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「受保護」存取允許什麼？",
+      "options": [
+        {
+          "option": "只能在同一個類別內訪問"
+        },
+        {
+          "option": "只能在同一個包內訪問"
+        },
+        {
+          "option": "從任何地方訪問"
+        },
+        {
+          "option": "在同一包內以及透過其他包中的子類訪問",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "封裝有助於實現下列哪一項？",
+      "options": [
+        {
+          "option": "多重繼承"
+        },
+        {
+          "option": "動態綁定"
+        },
+        {
+          "option": "記憶體管理"
+        },
+        {
+          "option": "訊息隱藏",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼二傳手往往比公共領域更受青睞？",
+      "options": [
+        {
+          "option": "他們更快"
+        },
+        {
+          "option": "它們更容易寫"
+        },
+        {
+          "option": "他們使用更少的內存"
+        },
+        {
+          "option": "它們允許在設定值之前驗證邏輯",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果所有類別成員都是公共的，違反了哪一項原則？",
+      "options": [
+        {
+          "option": "繼承"
+        },
+        {
+          "option": "抽象"
+        },
+        {
+          "option": "封裝",
+          "is_answer": true
+        },
+        {
+          "option": "多態性"
+        }
+      ]
+    },
+    {
+      "question": "OOP 中繼承的主要目的是什麼？",
+      "options": [
+        {
+          "option": "隱藏內部數據"
+        },
+        {
+          "option": "防止方法覆蓋"
+        },
+        {
+          "option": "增加記憶體使用量"
+        },
+        {
+          "option": "促進程式碼的可重複使用性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪個關鍵字來引用直接父類別物件？",
+      "options": [
+        {
+          "option": "超",
+          "is_answer": true
+        },
+        {
+          "option": "這個"
+        },
+        {
+          "option": "家長"
+        },
+        {
+          "option": "基地"
+        }
+      ]
+    },
+    {
+      "question": "什麼是多層繼承？",
+      "options": [
+        {
+          "option": "一個類別繼承多個類別"
+        },
+        {
+          "option": "沒有家長的班級"
+        },
+        {
+          "option": "從衍生類別派生的類別",
+          "is_answer": true
+        },
+        {
+          "option": "多個類別繼承一個類別"
+        }
+      ]
+    },
+    {
+      "question": "哪個功能允許子類別提供其超類別中已定義的方法的特定實作？",
+      "options": [
+        {
+          "option": "封裝"
+        },
+        {
+          "option": "方法重寫",
+          "is_answer": true
+        },
+        {
+          "option": "抽象"
+        },
+        {
+          "option": "方法重載"
+        }
+      ]
+    },
+    {
+      "question": "在Java中，哪個類別是所有其他類別的超類別？",
+      "options": [
+        {
+          "option": "根"
+        },
+        {
+          "option": "系統"
+        },
+        {
+          "option": "主要"
+        },
+        {
+          "option": "物件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "子类和超类之间是什么关系？",
+      "options": [
+        {
+          "option": "HAS-A 關係"
+        },
+        {
+          "option": "IS-A關係",
+          "is_answer": true
+        },
+        {
+          "option": "使用-A關係"
+        },
+        {
+          "option": "無關係"
+        }
+      ]
+    },
+    {
+      "question": "Java 类不直接支持哪种类型的继承？",
+      "options": [
+        {
+          "option": "單一繼承"
+        },
+        {
+          "option": "層次繼承"
+        },
+        {
+          "option": "多級繼承"
+        },
+        {
+          "option": "多重繼承",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果一個方法在超類別中被宣告為“final”，會發生什麼？",
+      "options": [
+        {
+          "option": "只能是私人的"
+        },
+        {
+          "option": "它不能被繼承"
+        },
+        {
+          "option": "一定是抽象的"
+        },
+        {
+          "option": "它不能被覆蓋",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個關鍵字用於在子類別中呼叫超類別建構函式？",
+      "options": [
+        {
+          "option": "這個（）"
+        },
+        {
+          "option": "基數()"
+        },
+        {
+          "option": "父級（）"
+        },
+        {
+          "option": "超（）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是層次繼承？",
+      "options": [
+        {
+          "option": "多個子類別繼承一個超類別",
+          "is_answer": true
+        },
+        {
+          "option": "一個類別繼承多個類別"
+        },
+        {
+          "option": "無繼承權"
+        },
+        {
+          "option": "一條繼承鏈"
+        }
+      ]
+    },
+    {
+      "question": "超類別的私有成員可以在子類別中直接存取嗎？",
+      "options": [
+        {
+          "option": "僅當最終"
+        },
+        {
+          "option": "是的"
+        },
+        {
+          "option": "否",
+          "is_answer": true
+        },
+        {
+          "option": "僅當靜態時"
+        }
+      ]
+    },
+    {
+      "question": "哪個存取修飾符允許成員被不同套件中的子類別繼承？",
+      "options": [
+        {
+          "option": "靜態的"
+        },
+        {
+          "option": "預設"
+        },
+        {
+          "option": "私人的"
+        },
+        {
+          "option": "受保護的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "方法重寫的結果是什麼？",
+      "options": [
+        {
+          "option": "抽象"
+        },
+        {
+          "option": "封裝"
+        },
+        {
+          "option": "編譯時多態性"
+        },
+        {
+          "option": "運行時多態性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在繼承中，「基底類別」又稱為什麼？",
+      "options": [
+        {
+          "option": "子類別"
+        },
+        {
+          "option": "超類",
+          "is_answer": true
+        },
+        {
+          "option": "衍生類別"
+        },
+        {
+          "option": "兒童班"
+        }
+      ]
+    },
+    {
+      "question": "關於繼承中的構造函數，下列哪一項是正確的？",
+      "options": [
+        {
+          "option": "僅繼承預設建構函數"
+        },
+        {
+          "option": "構造函數總是被繼承的"
+        },
+        {
+          "option": "建構函數不被繼承",
+          "is_answer": true
+        },
+        {
+          "option": "如果建構函式是公共的，則建構函式會被繼承"
+        }
+      ]
+    },
+    {
+      "question": "使用“super”關鍵字的主要優點是什麼？",
+      "options": [
+        {
+          "option": "訪問超類別成員",
+          "is_answer": true
+        },
+        {
+          "option": "隱藏數據"
+        },
+        {
+          "option": "建立新對象"
+        },
+        {
+          "option": "定義介面"
+        }
+      ]
+    },
+    {
+      "question": "哪一個概念允許一個類別從多個類別繼承屬性？",
+      "options": [
+        {
+          "option": "層次繼承"
+        },
+        {
+          "option": "多重繼承",
+          "is_answer": true
+        },
+        {
+          "option": "單一繼承"
+        },
+        {
+          "option": "多級繼承"
+        }
+      ]
+    },
+    {
+      "question": "從另一個類別繼承的類別的術語是什麼？",
+      "options": [
+        {
+          "option": "家長班"
+        },
+        {
+          "option": "基底類"
+        },
+        {
+          "option": "超類"
+        },
+        {
+          "option": "子類別",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "子類別可以重寫靜態方法嗎？",
+      "options": [
+        {
+          "option": "不",
+          "is_answer": true
+        },
+        {
+          "option": "僅當公開時"
+        },
+        {
+          "option": "僅當最終"
+        },
+        {
+          "option": "是的"
+        }
+      ]
+    },
+    {
+      "question": "方法重寫的主要好處是什麼？",
+      "options": [
+        {
+          "option": "程式碼安全"
+        },
+        {
+          "option": "執行速度更快"
+        },
+        {
+          "option": "動態方法調度",
+          "is_answer": true
+        },
+        {
+          "option": "記憶體優化"
+        }
+      ]
+    },
+    {
+      "question": "哪一種機制允許子類別提供其超類別中已定義的方法的特定實作？",
+      "options": [
+        {
+          "option": "動態綁定"
+        },
+        {
+          "option": "方法重載"
+        },
+        {
+          "option": "方法重寫",
+          "is_answer": true
+        },
+        {
+          "option": "運算符重載"
+        }
+      ]
+    },
+    {
+      "question": "抽象類別和介面之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "抽象類別可以有建構函數，而介面則不能。",
+          "is_answer": true
+        },
+        {
+          "option": "抽象類別支援多重繼承，而介面則不支援。"
+        },
+        {
+          "option": "介面總是比抽象類別更快。"
+        },
+        {
+          "option": "介面可以有狀態，而抽象類別則不能。"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的多態性是透過方法重載實現的？",
+      "options": [
+        {
+          "option": "編譯時多態性",
+          "is_answer": true
+        },
+        {
+          "option": "亞型多態性"
+        },
+        {
+          "option": "運行時多態性"
+        },
+        {
+          "option": "動態多態性"
+        }
+      ]
+    },
+    {
+      "question": "運行時解析一個方法呼叫的過程是怎麼樣的？",
+      "options": [
+        {
+          "option": "靜態綁定"
+        },
+        {
+          "option": "方法重載"
+        },
+        {
+          "option": "編譯時解析"
+        },
+        {
+          "option": "動態調度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "抽象類別可以直接實例化嗎？",
+      "options": [
+        {
+          "option": "僅當它沒有抽象方法時。"
+        },
+        {
+          "option": "是的，可以。"
+        },
+        {
+          "option": "僅當它被標記為公開時。"
+        },
+        {
+          "option": "不，不能。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Java 中使用哪個關鍵字來實作介面？",
+      "options": [
+        {
+          "option": "延伸"
+        },
+        {
+          "option": "實施",
+          "is_answer": true
+        },
+        {
+          "option": "繼承"
+        },
+        {
+          "option": "用途"
+        }
+      ]
+    },
+    {
+      "question": "OOP 中介面的用途是什麼？",
+      "options": [
+        {
+          "option": "定義類別要遵循的契約。",
+          "is_answer": true
+        },
+        {
+          "option": "將資料儲存在記憶體中。"
+        },
+        {
+          "option": "提供一個用於繼承的基底類別。"
+        },
+        {
+          "option": "以優化CPU效能。"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是運行時多態性的特徵？",
+      "options": [
+        {
+          "option": "方法重載"
+        },
+        {
+          "option": "運算符重載"
+        },
+        {
+          "option": "方法重寫",
+          "is_answer": true
+        },
+        {
+          "option": "靜態綁定"
+        }
+      ]
+    },
+    {
+      "question": "如果一個類別實現了一個介面但沒有提供其所有方法的實現，會發生什麼情況？",
+      "options": [
+        {
+          "option": "這些方法將被忽略。"
+        },
+        {
+          "option": "該程式碼將無法編譯。"
+        },
+        {
+          "option": "該類別必須聲明為抽象的。",
+          "is_answer": true
+        },
+        {
+          "option": "程式會在運行時崩潰。"
+        }
+      ]
+    },
+    {
+      "question": "哪個概念允許單一介面表示不同的底層形式（資料類型）？",
+      "options": [
+        {
+          "option": "多態性",
+          "is_answer": true
+        },
+        {
+          "option": "繼承"
+        },
+        {
+          "option": "抽象"
+        },
+        {
+          "option": "封裝"
+        }
+      ]
+    },
+    {
+      "question": "在Java中，一個介面可以擴充另一個介面嗎？",
+      "options": [
+        {
+          "option": "是的，可以。",
+          "is_answer": true
+        },
+        {
+          "option": "不，不能。"
+        },
+        {
+          "option": "僅當它是抽象類別時。"
+        },
+        {
+          "option": "僅當介面為空時。"
+        }
+      ]
+    },
+    {
+      "question": "使用介面的主要好處是什麼？",
+      "options": [
+        {
+          "option": "實現松耦合。",
+          "is_answer": true
+        },
+        {
+          "option": "增加記憶體使用量。"
+        },
+        {
+          "option": "減少 CPU 週期。"
+        },
+        {
+          "option": "簡化編譯器。"
+        }
+      ]
+    },
+    {
+      "question": "關於抽象方法，下列哪一項是正確的？",
+      "options": [
+        {
+          "option": "他們沒有身體。",
+          "is_answer": true
+        },
+        {
+          "option": "它們必須是私有的。"
+        },
+        {
+          "option": "它們是在具體類別中定義的。"
+        },
+        {
+          "option": "它們可以是靜態的。"
+        }
+      ]
+    },
+    {
+      "question": "變數在不同時間保存不同類型物件的能力是什麼術語？",
+      "options": [
+        {
+          "option": "多態性",
+          "is_answer": true
+        },
+        {
+          "option": "裝訂"
+        },
+        {
+          "option": "繼承"
+        },
+        {
+          "option": "封裝"
+        }
+      ]
+    },
+    {
+      "question": "靜態綁定什麼時候發生？",
+      "options": [
+        {
+          "option": "在垃圾收集期間。"
+        },
+        {
+          "option": "在物件創建期間。"
+        },
+        {
+          "option": "在編譯時。",
+          "is_answer": true
+        },
+        {
+          "option": "在運行時。"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是使用抽象類別而不是介面的正當理由？",
+      "options": [
+        {
+          "option": "當你想支持多重繼承。"
+        },
+        {
+          "option": "當您想避免使用記憶體時。"
+        },
+        {
+          "option": "當您需要在幾個緊密相關的類別之間共用程式碼時。",
+          "is_answer": true
+        },
+        {
+          "option": "當您想要定義嚴格的合約時。"
+        }
+      ]
+    },
+    {
+      "question": "介面中方法的預設存取修飾符是什麼？",
+      "options": [
+        {
+          "option": "受保護的"
+        },
+        {
+          "option": "包私有"
+        },
+        {
+          "option": "公開的",
+          "is_answer": true
+        },
+        {
+          "option": "私人的"
+        }
+      ]
+    },
+    {
+      "question": "Java中使用什麼機制來實現動態調度？",
+      "options": [
+        {
+          "option": "方法重寫",
+          "is_answer": true
+        },
+        {
+          "option": "方法重載"
+        },
+        {
+          "option": "抽象類別擴展"
+        },
+        {
+          "option": "介面實現"
+        }
+      ]
+    },
+    {
+      "question": "介面可以包含欄位嗎？",
+      "options": [
+        {
+          "option": "是的，它們可以是私有的且可變的。"
+        },
+        {
+          "option": "不可以，介面不能包含欄位。"
+        },
+        {
+          "option": "僅當它們被定義為抽象時。"
+        },
+        {
+          "option": "是的，但它們必須是公開的、靜態的和最終的。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "動態綁定的主要目的是什麼？",
+      "options": [
+        {
+          "option": "減少可執行檔的大小。"
+        },
+        {
+          "option": "確定在運行時呼叫哪個方法實作。",
+          "is_answer": true
+        },
+        {
+          "option": "防止未經授權的方法存取。"
+        },
+        {
+          "option": "在編譯過程中最佳化程式碼。"
+        }
+      ]
+    },
+    {
+      "question": "哪個記憶體區域通常用於儲存局部變數和函數呼叫幀？",
+      "options": [
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "程式碼段"
+        },
+        {
+          "option": "堆疊",
+          "is_answer": true
+        },
+        {
+          "option": "數據段"
+        }
+      ]
+    },
+    {
+      "question": "堆分配的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "按範圍自動釋放"
+        },
+        {
+          "option": "後進先出訪問模式"
+        },
+        {
+          "option": "運行時動態記憶體分配",
+          "is_answer": true
+        },
+        {
+          "option": "編譯時確定的固定大小"
+        }
+      ]
+    },
+    {
+      "question": "當程式無法釋放在堆上分配的記憶體時會發生什麼？",
+      "options": [
+        {
+          "option": "懸空指針"
+        },
+        {
+          "option": "內存洩漏",
+          "is_answer": true
+        },
+        {
+          "option": "分段錯誤"
+        },
+        {
+          "option": "堆疊溢位"
+        }
+      ]
+    },
+    {
+      "question": "什麼是懸空指針？",
+      "options": [
+        {
+          "option": "未初始化的指針"
+        },
+        {
+          "option": "指向空值的指針"
+        },
+        {
+          "option": "指向已釋放記憶體位置的指針",
+          "is_answer": true
+        },
+        {
+          "option": "超出堆疊限制的指針"
+        }
+      ]
+    },
+    {
+      "question": "以下關於堆疊記憶體的說法哪一項是正確的？",
+      "options": [
+        {
+          "option": "由CPU自動管理",
+          "is_answer": true
+        },
+        {
+          "option": "函數返回後它仍然存在"
+        },
+        {
+          "option": "它比堆記憶體慢"
+        },
+        {
+          "option": "它用於大物件存儲"
+        }
+      ]
+    },
+    {
+      "question": "哪種資料結構遵循 LIFO 原則進行記憶體管理？",
+      "options": [
+        {
+          "option": "佇列"
+        },
+        {
+          "option": "堆疊",
+          "is_answer": true
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "鍊錶"
+        }
+      ]
+    },
+    {
+      "question": "堆疊溢位錯誤的主要原因是什麼？",
+      "options": [
+        {
+          "option": "懸空指針"
+        },
+        {
+          "option": "內存洩漏"
+        },
+        {
+          "option": "堆分配過多"
+        },
+        {
+          "option": "深度或無限遞歸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在C++中，哪個運算子用於在堆上分配記憶體？",
+      "options": [
+        {
+          "option": "分配"
+        },
+        {
+          "option": "分配記憶體"
+        },
+        {
+          "option": "創造"
+        },
+        {
+          "option": "新的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個記憶體區域的大小通常較大？",
+      "options": [
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "暫存器"
+        },
+        {
+          "option": "堆疊",
+          "is_answer": true
+        },
+        {
+          "option": "快取"
+        }
+      ]
+    },
+    {
+      "question": "當您嘗試存取懸空指標時會發生什麼？",
+      "options": [
+        {
+          "option": "堆疊清理"
+        },
+        {
+          "option": "堆疊壓縮"
+        },
+        {
+          "option": "未定義的行為",
+          "is_answer": true
+        },
+        {
+          "option": "自動記憶體恢復"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是記憶體洩漏的結果？",
+      "options": [
+        {
+          "option": "執行速度更快"
+        },
+        {
+          "option": "增加堆疊空間"
+        },
+        {
+          "option": "減少堆碎片"
+        },
+        {
+          "option": "系統效能下降",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "局部變數儲存在哪個記憶體段？",
+      "options": [
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "堆疊",
+          "is_answer": true
+        },
+        {
+          "option": "靜態"
+        },
+        {
+          "option": "全球"
+        }
+      ]
+    },
+    {
+      "question": "以下關於堆內存的說法哪一項是正確的？",
+      "options": [
+        {
+          "option": "需要用C/C++等語言手動管理",
+          "is_answer": true
+        },
+        {
+          "option": "它比堆疊記憶體更快"
+        },
+        {
+          "option": "函數結束時自動清零"
+        },
+        {
+          "option": "它受到堆疊大小的限制"
+        }
+      ]
+    },
+    {
+      "question": "堆疊分配的主要優點是什麼？",
+      "options": [
+        {
+          "option": "快速分配和釋放",
+          "is_answer": true
+        },
+        {
+          "option": "能夠儲存大型物體"
+        },
+        {
+          "option": "尺寸靈活"
+        },
+        {
+          "option": "跨函數呼叫的持久性"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是懸空指標的常見原因？",
+      "options": [
+        {
+          "option": "使用new分配記憶體"
+        },
+        {
+          "option": "傳回局部變數的地址",
+          "is_answer": true
+        },
+        {
+          "option": "按值傳遞參數"
+        },
+        {
+          "option": "使用全域變數"
+        }
+      ]
+    },
+    {
+      "question": "在堆疊上分配的變數的範圍是什麼？",
+      "options": [
+        {
+          "option": "整個程式的全局"
+        },
+        {
+          "option": "直到程式終止"
+        },
+        {
+          "option": "所有執行緒均可存取"
+        },
+        {
+          "option": "僅限於功能塊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個記憶體管理問題與堆特別相關？",
+      "options": [
+        {
+          "option": "堆疊溢位"
+        },
+        {
+          "option": "記憶體碎片",
+          "is_answer": true
+        },
+        {
+          "option": "違反後進先出法"
+        },
+        {
+          "option": "函數呼叫開銷"
+        }
+      ]
+    },
+    {
+      "question": "“免費”或“刪除”關鍵字的目的是什麼？",
+      "options": [
+        {
+          "option": "初始化一個指針"
+        },
+        {
+          "option": "分配新記憶體"
+        },
+        {
+          "option": "釋放堆記憶體",
+          "is_answer": true
+        },
+        {
+          "option": "清空堆疊"
+        }
+      ]
+    },
+    {
+      "question": "程式設計師在 C 等語言中管理哪種記憶體類型？",
+      "options": [
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "暫存器"
+        },
+        {
+          "option": "程式碼"
+        },
+        {
+          "option": "堆疊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "堆疊和堆分配之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "堆疊是自動的，堆疊是手動的",
+          "is_answer": true
+        },
+        {
+          "option": "堆疊用於對象，堆疊用於基元"
+        },
+        {
+          "option": "堆疊是手動的，堆疊是自動的"
+        },
+        {
+          "option": "堆疊較慢，堆疊較快"
+        }
+      ]
+    },
+    {
+      "question": "哪個運算子用於取得變數的記憶體位址？",
+      "options": [
+        {
+          "option": "*（解引用運算子）"
+        },
+        {
+          "option": "。 （點運算子）"
+        },
+        {
+          "option": "&（運算符位址）",
+          "is_answer": true
+        },
+        {
+          "option": "->（箭頭運算子）"
+        }
+      ]
+    },
+    {
+      "question": "解引用運算子 (*) 應用於指標時會做什麼？",
+      "options": [
+        {
+          "option": "存取儲存在指標中的位址處的值",
+          "is_answer": true
+        },
+        {
+          "option": "返回指標本身的記憶體位址"
+        },
+        {
+          "option": "刪除指針"
+        },
+        {
+          "option": "增加指針地址"
+        }
+      ]
+    },
+    {
+      "question": "空指標的值是多少？",
+      "options": [
+        {
+          "option": "隨機記憶體地址"
+        },
+        {
+          "option": "RAM第一個位元組的位址"
+        },
+        {
+          "option": "0 或 NULL",
+          "is_answer": true
+        },
+        {
+          "option": "堆疊指標的位址"
+        }
+      ]
+    },
+    {
+      "question": "如果「p」是整數指針，那麼「p++」做什麼？",
+      "options": [
+        {
+          "option": "將 p 指向的值增加 1"
+        },
+        {
+          "option": "將位址增加一個整數的大小",
+          "is_answer": true
+        },
+        {
+          "option": "導致編譯錯誤"
+        },
+        {
+          "option": "將指標位址增加 1 個位元組"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是宣告整數指標的有效方法？",
+      "options": [
+        {
+          "option": "ptr int *；"
+        },
+        {
+          "option": "int 指標；"
+        },
+        {
+          "option": "int *ptr；",
+          "is_answer": true
+        },
+        {
+          "option": "*int 指標；"
+        }
+      ]
+    },
+    {
+      "question": "64位元系統中指標變數的大小是多少？",
+      "options": [
+        {
+          "option": "2位元組"
+        },
+        {
+          "option": "8位元組",
+          "is_answer": true
+        },
+        {
+          "option": "16字節"
+        },
+        {
+          "option": "4位元組"
+        }
+      ]
+    },
+    {
+      "question": "當取消引用空指標時會發生什麼？",
+      "options": [
+        {
+          "option": "它返回 0"
+        },
+        {
+          "option": "它指向記憶的開始"
+        },
+        {
+          "option": "它分配新的記憶體"
+        },
+        {
+          "option": "未定義的行為（通常是崩潰）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下關於指針算術的敘述哪一項是正確的？",
+      "options": [
+        {
+          "option": "這取決於指標指向的資料類型",
+          "is_answer": true
+        },
+        {
+          "option": "它總是以位元組為單位完成"
+        },
+        {
+          "option": "它僅適用於浮點數"
+        },
+        {
+          "option": "C 中不允許"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「懸空指針」？",
+      "options": [
+        {
+          "option": "指向空值的指針"
+        },
+        {
+          "option": "未初始化的指針"
+        },
+        {
+          "option": "指向已釋放記憶體位置的指針",
+          "is_answer": true
+        },
+        {
+          "option": "指針太大"
+        }
+      ]
+    },
+    {
+      "question": "可以對兩個相同類型的指標進行減法嗎？",
+      "options": [
+        {
+          "option": "是的，它給出了它們之間的元素數量",
+          "is_answer": true
+        },
+        {
+          "option": "不，這是非法的"
+        },
+        {
+          "option": "僅當它們指向同一地址時"
+        },
+        {
+          "option": "是的，它給出了位元組差異"
+        }
+      ]
+    },
+    {
+      "question": "什麼是指向指標的指標？",
+      "options": [
+        {
+          "option": "儲存另一個指標位址的變數",
+          "is_answer": true
+        },
+        {
+          "option": "一個指向兩個變數的指針"
+        },
+        {
+          "option": "指向常量的指針"
+        },
+        {
+          "option": "兩倍大小的指針"
+        }
+      ]
+    },
+    {
+      "question": "使用哪個關鍵字來宣告常數指標？",
+      "options": [
+        {
+          "option": "靜態的"
+        },
+        {
+          "option": "易揮發的"
+        },
+        {
+          "option": "常量",
+          "is_answer": true
+        },
+        {
+          "option": "外部的"
+        }
+      ]
+    },
+    {
+      "question": "將整數“n”加到指標“p”的結果是什麼？",
+      "options": [
+        {
+          "option": "地址向前移動 n * sizeof(type)",
+          "is_answer": true
+        },
+        {
+          "option": "地址向前移動n個位元組"
+        },
+        {
+          "option": "該地址的值增加n"
+        },
+        {
+          "option": "指針無效"
+        }
+      ]
+    },
+    {
+      "question": "哪個運算子用於使用指標存取結構體的成員？",
+      "options": [
+        {
+          "option": "."
+        },
+        {
+          "option": "&"
+        },
+        {
+          "option": "->",
+          "is_answer": true
+        },
+        {
+          "option": "::"
+        }
+      ]
+    },
+    {
+      "question": "什麼是空指針？",
+      "options": [
+        {
+          "option": "保存函數位址的指針"
+        },
+        {
+          "option": "可以指向任何資料類型的指針",
+          "is_answer": true
+        },
+        {
+          "option": "被刪除的指針"
+        },
+        {
+          "option": "一個不指向任何東西的指針"
+        }
+      ]
+    },
+    {
+      "question": "可以直接取消引用 void 指標嗎？",
+      "options": [
+        {
+          "option": "是的，它的工作方式與任何其他指針一樣"
+        },
+        {
+          "option": "不，必須先進行型別轉換",
+          "is_answer": true
+        },
+        {
+          "option": "僅在 C++ 中"
+        },
+        {
+          "option": "僅當它指向整數時"
+        }
+      ]
+    },
+    {
+      "question": "'p = &x' 是什麼意思？",
+      "options": [
+        {
+          "option": "將 x 的位址分配給指標 p",
+          "is_answer": true
+        },
+        {
+          "option": "比較 x 和 p"
+        },
+        {
+          "option": "將 p 的值複製到 x"
+        },
+        {
+          "option": "將 x 的值賦給 p"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是有效的指標初始化？",
+      "options": [
+        {
+          "option": "int *p = *x;"
+        },
+        {
+          "option": "int *p = x;"
+        },
+        {
+          "option": "int *p = &x;",
+          "is_answer": true
+        },
+        {
+          "option": "int p = &x;"
+        }
+      ]
+    },
+    {
+      "question": "C 中指針的主要用途是什麼？",
+      "options": [
+        {
+          "option": "提高CPU速度"
+        },
+        {
+          "option": "讓程式碼更難閱讀"
+        },
+        {
+          "option": "動態記憶體分配和高效的數組處理",
+          "is_answer": true
+        },
+        {
+          "option": "完全替換變數"
+        }
+      ]
+    },
+    {
+      "question": "數組「arr」的第一個元素的位址是什麼？",
+      "options": [
+        {
+          "option": "arr 或 &arr[0]",
+          "is_answer": true
+        },
+        {
+          "option": "&arr"
+        },
+        {
+          "option": "到達[0]"
+        },
+        {
+          "option": "*arr"
+        }
+      ]
+    },
+    {
+      "question": "標記和清除演算法的哪個階段識別從根集開始的所有可達物件？",
+      "options": [
+        {
+          "option": "掃頻階段"
+        },
+        {
+          "option": "標記階段",
+          "is_answer": true
+        },
+        {
+          "option": "分配階段"
+        },
+        {
+          "option": "緻密相"
+        }
+      ]
+    },
+    {
+      "question": "垃圾收集中引用計數的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "無法處理循環引用",
+          "is_answer": true
+        },
+        {
+          "option": "記憶體碎片"
+        },
+        {
+          "option": "分配速度慢"
+        },
+        {
+          "option": "CPU 開銷高"
+        }
+      ]
+    },
+    {
+      "question": "在分代GC中，新建立的物件通常分配在哪裡？",
+      "options": [
+        {
+          "option": "年輕一代（托兒所）",
+          "is_answer": true
+        },
+        {
+          "option": "永久生成"
+        },
+        {
+          "option": "老一輩（終身）"
+        },
+        {
+          "option": "元空間"
+        }
+      ]
+    },
+    {
+      "question": "在 C++ 記憶體管理上下文中，RAII 代表什麼？",
+      "options": [
+        {
+          "option": "初始化時的運行時訪問"
+        },
+        {
+          "option": "實作中的讀取訪問"
+        },
+        {
+          "option": "實施中的資源分配"
+        },
+        {
+          "option": "資源獲取即初始化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是標記和清除中清除階段的好處？",
+      "options": [
+        {
+          "option": "從無法存取的物件中回收內存",
+          "is_answer": true
+        },
+        {
+          "option": "減少CPU使用率"
+        },
+        {
+          "option": "辨識活體物體"
+        },
+        {
+          "option": "防止記憶體洩漏"
+        }
+      ]
+    },
+    {
+      "question": "當物件的引用計數降至零時會發生什麼？",
+      "options": [
+        {
+          "option": "它被標記為下一個GC週期"
+        },
+        {
+          "option": "它被收集器忽略"
+        },
+        {
+          "option": "它被移動到老一代"
+        },
+        {
+          "option": "它立即被釋放",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼分代 GC 演算法比非分代演算法效能更好？",
+      "options": [
+        {
+          "option": "他們避免使用CPU"
+        },
+        {
+          "option": "大多數物體在年輕時就會死亡",
+          "is_answer": true
+        },
+        {
+          "option": "他們使用更少的內存"
+        },
+        {
+          "option": "他們不需要根集"
+        }
+      ]
+    },
+    {
+      "question": "在C++中，什麼時候會自動呼叫析構函式？",
+      "options": [
+        {
+          "option": "當物件超出範圍時",
+          "is_answer": true
+        },
+        {
+          "option": "當記憶體已滿時"
+        },
+        {
+          "option": "當CPU空閒時"
+        },
+        {
+          "option": "當程式啟動時"
+        }
+      ]
+    },
+    {
+      "question": "「標記」階段的主要目的是什麼？",
+      "options": [
+        {
+          "option": "遍歷對象圖並標記可達對象",
+          "is_answer": true
+        },
+        {
+          "option": "清除記憶體"
+        },
+        {
+          "option": "壓縮堆"
+        },
+        {
+          "option": "計算參考文獻"
+        }
+      ]
+    },
+    {
+      "question": "哪種垃圾收集技術容易產生記憶體碎片？",
+      "options": [
+        {
+          "option": "複製GC"
+        },
+        {
+          "option": "標記和壓縮"
+        },
+        {
+          "option": "分代GC"
+        },
+        {
+          "option": "標記和清除",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RAII的主要優點是什麼？",
+      "options": [
+        {
+          "option": "自動資源管理",
+          "is_answer": true
+        },
+        {
+          "option": "減少記憶體使用"
+        },
+        {
+          "option": "簡化語法"
+        },
+        {
+          "option": "更快的執行速度"
+        }
+      ]
+    },
+    {
+      "question": "什麼是垃圾回收中的「Stop-the-world」事件？",
+      "options": [
+        {
+          "option": "節目結束"
+        },
+        {
+          "option": "記憶中的崩潰"
+        },
+        {
+          "option": "暫停應用程式線程以執行 GC",
+          "is_answer": true
+        },
+        {
+          "option": "硬體故障"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是在引用計數中處理循環引用的常用方法？",
+      "options": [
+        {
+          "option": "使用標記和清除收集器"
+        },
+        {
+          "option": "使用弱指針",
+          "is_answer": true
+        },
+        {
+          "option": "刪除對象"
+        },
+        {
+          "option": "增加計數器"
+        }
+      ]
+    },
+    {
+      "question": "GC 中「緊湊」階段的目的是什麼？",
+      "options": [
+        {
+          "option": "刪除所有對象"
+        },
+        {
+          "option": "將物件移動到一起以減少碎片",
+          "is_answer": true
+        },
+        {
+          "option": "將物件複製到新線程"
+        },
+        {
+          "option": "增加記憶體大小"
+        }
+      ]
+    },
+    {
+      "question": "在分代GC中，什麼是「提升」？",
+      "options": [
+        {
+          "option": "建立一個新對象"
+        },
+        {
+          "option": "刪除對象"
+        },
+        {
+          "option": "將物件從年輕代移動到老年代",
+          "is_answer": true
+        },
+        {
+          "option": "調整堆疊大小"
+        }
+      ]
+    },
+    {
+      "question": "哪種語言因使用 RAII 而聞名？",
+      "options": [
+        {
+          "option": "蟒蛇"
+        },
+        {
+          "option": "JavaScript"
+        },
+        {
+          "option": "爪哇"
+        },
+        {
+          "option": "C++",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "垃圾收集中的「根」是什麼？",
+      "options": [
+        {
+          "option": "可達性分析的起點",
+          "is_answer": true
+        },
+        {
+          "option": "CPU快取"
+        },
+        {
+          "option": "作業系統"
+        },
+        {
+          "option": "主記憶體"
+        }
+      ]
+    },
+    {
+      "question": "「複製」GC 演算法的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "需要雙倍的記憶體空間",
+          "is_answer": true
+        },
+        {
+          "option": "它不支援線程"
+        },
+        {
+          "option": "速度很慢"
+        },
+        {
+          "option": "它無法處理循環引用"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個不是典型標記和清除收集器中的一個階段？",
+      "options": [
+        {
+          "option": "掃地"
+        },
+        {
+          "option": "標記"
+        },
+        {
+          "option": "引用計數",
+          "is_answer": true
+        },
+        {
+          "option": "壓實"
+        }
+      ]
+    },
+    {
+      "question": "如果 C++ 中的析構函式拋出例外狀況會發生什麼事？",
+      "options": [
+        {
+          "option": "異常被忽略"
+        },
+        {
+          "option": "它可能導致程式終止",
+          "is_answer": true
+        },
+        {
+          "option": "記憶體自動釋放"
+        },
+        {
+          "option": "程序正常繼續"
+        }
+      ]
+    },
+    {
+      "question": "當程式碼違反程式語言的語法規則時，會發生哪種類型的錯誤？",
+      "options": [
+        {
+          "option": "邏輯錯誤"
+        },
+        {
+          "option": "語意錯誤"
+        },
+        {
+          "option": "語法錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "運行時錯誤"
+        }
+      ]
+    },
+    {
+      "question": "無論是否拋出例外，try-catch 結構中的哪個區塊都保證執行？",
+      "options": [
+        {
+          "option": "最後",
+          "is_answer": true
+        },
+        {
+          "option": "嘗試"
+        },
+        {
+          "option": "抓住"
+        },
+        {
+          "option": "丟"
+        }
+      ]
+    },
+    {
+      "question": "「拋出」或「提高」語句的主要目的是什麼？",
+      "options": [
+        {
+          "option": "定義一個新變數"
+        },
+        {
+          "option": "立即終止程序"
+        },
+        {
+          "option": "捕獲現有錯誤"
+        },
+        {
+          "option": "明確觸發異常",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "程式執行過程中會發生哪一種錯誤，例如除以零？",
+      "options": [
+        {
+          "option": "編譯時錯誤"
+        },
+        {
+          "option": "語法錯誤"
+        },
+        {
+          "option": "運行時錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "連結器錯誤"
+        }
+      ]
+    },
+    {
+      "question": "創建自訂異常的主要原因是什麼？",
+      "options": [
+        {
+          "option": "為特定應用場景提供特定錯誤訊息",
+          "is_answer": true
+        },
+        {
+          "option": "繞過編譯器檢查"
+        },
+        {
+          "option": "為了讓程式碼運行得更快"
+        },
+        {
+          "option": "減少記憶體使用"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是邏輯錯誤？",
+      "options": [
+        {
+          "option": "使用錯誤的計算公式",
+          "is_answer": true
+        },
+        {
+          "option": "除以零"
+        },
+        {
+          "option": "缺分號"
+        },
+        {
+          "option": "存取越界數組索引"
+        }
+      ]
+    },
+    {
+      "question": "如果拋出異常但沒有被任何 catch 區塊捕獲會發生什麼？",
+      "options": [
+        {
+          "option": "異常被忽略"
+        },
+        {
+          "option": "程式異常終止",
+          "is_answer": true
+        },
+        {
+          "option": "編譯器會自動修復"
+        },
+        {
+          "option": "程序正常繼續"
+        }
+      ]
+    },
+    {
+      "question": "哪個關鍵字用來定義可能引發異常的程式碼區塊？",
+      "options": [
+        {
+          "option": "丟"
+        },
+        {
+          "option": "抓住"
+        },
+        {
+          "option": "嘗試",
+          "is_answer": true
+        },
+        {
+          "option": "最後"
+        }
+      ]
+    },
+    {
+      "question": "“catch”區塊的目的是什麼？",
+      "options": [
+        {
+          "option": "聲明一個新的異常類"
+        },
+        {
+          "option": "強制發生錯誤"
+        },
+        {
+          "option": "定義始終運行的程式碼"
+        },
+        {
+          "option": "處理try區塊拋出的例外",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下關於自訂異常的說法哪一項是正確的？",
+      "options": [
+        {
+          "option": "它們由作業系統自動處理"
+        },
+        {
+          "option": "它們必須從異常基底類別繼承",
+          "is_answer": true
+        },
+        {
+          "option": "它們不能手動投擲"
+        },
+        {
+          "option": "它們僅用於語法錯誤"
+        }
+      ]
+    },
+    {
+      "question": "錯誤和異常之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "異常比錯誤更嚴重"
+        },
+        {
+          "option": "錯誤發生在執行時，異常發生在編譯時"
+        },
+        {
+          "option": "錯誤通常是不可恢復的，而異常是可以處理的",
+          "is_answer": true
+        },
+        {
+          "option": "沒有什麼區別"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是執行時期錯誤的常見原因？",
+      "options": [
+        {
+          "option": "縮排不正確"
+        },
+        {
+          "option": "缺少右大括號"
+        },
+        {
+          "option": "訪問空引用",
+          "is_answer": true
+        },
+        {
+          "option": "關鍵字拼字錯誤"
+        }
+      ]
+    },
+    {
+      "question": "「finally」區塊的目的是什麼？",
+      "options": [
+        {
+          "option": "拋出一個新的例外"
+        },
+        {
+          "option": "捕獲特定異常"
+        },
+        {
+          "option": "定義程式的邏輯"
+        },
+        {
+          "option": "執行清理操作，例如關閉檔案或連接",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "一個try區塊可以有多個catch區塊嗎？",
+      "options": [
+        {
+          "option": "不，只允許有一個 catch 區塊"
+        },
+        {
+          "option": "僅當沒有finally區塊時"
+        },
+        {
+          "option": "僅當異常屬於同一類型時"
+        },
+        {
+          "option": "是的，處理不同類型的異常",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是編譯時錯誤？",
+      "options": [
+        {
+          "option": "除以零"
+        },
+        {
+          "option": "語法錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "空指針異常"
+        },
+        {
+          "option": "邏輯錯誤"
+        }
+      ]
+    },
+    {
+      "question": "如果您嘗試捕捉未引發的異常，會發生什麼情況？",
+      "options": [
+        {
+          "option": "跳過finally區塊"
+        },
+        {
+          "option": "編譯器拋出錯誤"
+        },
+        {
+          "option": "程式崩潰"
+        },
+        {
+          "option": "catch 區塊被簡單地忽略",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "處理異常的最佳實踐是什麼？",
+      "options": [
+        {
+          "option": "捕獲特定異常而不是一般異常",
+          "is_answer": true
+        },
+        {
+          "option": "用一個區塊捕獲所有異常"
+        },
+        {
+          "option": "只捕捉main方法中的異常"
+        },
+        {
+          "option": "忽略所有異常"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是邏輯錯誤？",
+      "options": [
+        {
+          "option": "未定義的變數"
+        },
+        {
+          "option": "類型不匹配"
+        },
+        {
+          "option": "缺少支架"
+        },
+        {
+          "option": "無限循環",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "catch 區塊中的「throw」關鍵字的用途是什麼？",
+      "options": [
+        {
+          "option": "重新拋出捕獲的異常以由更高級別的呼叫者處理",
+          "is_answer": true
+        },
+        {
+          "option": "停止程式"
+        },
+        {
+          "option": "定義新錯誤"
+        },
+        {
+          "option": "清除記憶體"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項不是錯誤類型？",
+      "options": [
+        {
+          "option": "語法錯誤"
+        },
+        {
+          "option": "邏輯錯誤"
+        },
+        {
+          "option": "運行時錯誤"
+        },
+        {
+          "option": "記憶體錯誤",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 C# 中使用「using」語句進行檔案 I/O 的主要目的是什麼？",
+      "options": [
+        {
+          "option": "確保檔案句柄自動關閉並處理",
+          "is_answer": true
+        },
+        {
+          "option": "允許多個線程同時寫入"
+        },
+        {
+          "option": "加密文件內容"
+        },
+        {
+          "option": "提高檔案讀取速度"
+        }
+      ]
+    },
+    {
+      "question": "應使用哪種模式將資料寫入檔案而不覆蓋現有內容？",
+      "options": [
+        {
+          "option": "截斷模式"
+        },
+        {
+          "option": "追加模式",
+          "is_answer": true
+        },
+        {
+          "option": "創建模式"
+        },
+        {
+          "option": "寫入模式"
+        }
+      ]
+    },
+    {
+      "question": "使用 BufferedStream 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它會自動壓縮文件"
+        },
+        {
+          "option": "它可以防止檔案損壞"
+        },
+        {
+          "option": "它透過對 I/O 操作進行分組來減少系統呼叫的數量",
+          "is_answer": true
+        },
+        {
+          "option": "它允許隨機存取文件中的任何位元組"
+        }
+      ]
+    },
+    {
+      "question": "哪個類別通常用於以逐行方式讀取文字檔案？",
+      "options": [
+        {
+          "option": "二進位閱讀器"
+        },
+        {
+          "option": "文件流"
+        },
+        {
+          "option": "流閱讀器",
+          "is_answer": true
+        },
+        {
+          "option": "文字編寫器"
+        }
+      ]
+    },
+    {
+      "question": "如果您嘗試開啟一個不存在的檔案進行讀取，會發生什麼情況？",
+      "options": [
+        {
+          "option": "建立一個新的空文件"
+        },
+        {
+          "option": "程式立即崩潰"
+        },
+        {
+          "option": "系統回傳null"
+        },
+        {
+          "option": "拋出 FileNotFoundException",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下關於二進位檔案的說法哪一項是正確的？",
+      "options": [
+        {
+          "option": "它們不需要文件句柄"
+        },
+        {
+          "option": "它們總是比文字檔案小"
+        },
+        {
+          "option": "它們只能在記事本中打開"
+        },
+        {
+          "option": "它們包含不適合人類閱讀的格式的數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是文件句柄？",
+      "options": [
+        {
+          "option": "特定類型的檔案副檔名"
+        },
+        {
+          "option": "對作業系統管理的開啟檔案的抽象引用",
+          "is_answer": true
+        },
+        {
+          "option": "連接到硬碟的實體手柄"
+        },
+        {
+          "option": "儲存文件內容的變數"
+        }
+      ]
+    },
+    {
+      "question": "哪個流類別最適合從檔案中讀取原始位元組？",
+      "options": [
+        {
+          "option": "文件流",
+          "is_answer": true
+        },
+        {
+          "option": "文字閱讀器"
+        },
+        {
+          "option": "字串讀取器"
+        },
+        {
+          "option": "流閱讀器"
+        }
+      ]
+    },
+    {
+      "question": "「Flush」方法在流程處理中的作用是什麼？",
+      "options": [
+        {
+          "option": "清除CPU記憶體"
+        },
+        {
+          "option": "關閉流"
+        },
+        {
+          "option": "強制將緩衝資料寫入底層存儲",
+          "is_answer": true
+        },
+        {
+          "option": "刪除文件"
+        }
+      ]
+    },
+    {
+      "question": "文字檔案最常使用哪種編碼來支援國際字符？",
+      "options": [
+        {
+          "option": "二進位"
+        },
+        {
+          "option": "ASCII碼"
+        },
+        {
+          "option": "美國國家標準協會"
+        },
+        {
+          "option": "UTF-8",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "文件 I/O 中「Seek」方法的用途是什麼？",
+      "options": [
+        {
+          "option": "重新命名文件"
+        },
+        {
+          "option": "移動文件指針的目前位置",
+          "is_answer": true
+        },
+        {
+          "option": "更改檔案權限"
+        },
+        {
+          "option": "在文件中搜尋特定字串"
+        }
+      ]
+    },
+    {
+      "question": "為什麼應該避免文件句柄打開時間超過必要的時間？",
+      "options": [
+        {
+          "option": "它可以阻止其他進程存取該文件",
+          "is_answer": true
+        },
+        {
+          "option": "它會減慢 RAM 速度"
+        },
+        {
+          "option": "它會導致檔案自動損壞"
+        },
+        {
+          "option": "它消耗過多的 CPU 功率"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是處理文件異常的常用方法？",
+      "options": [
+        {
+          "option": "Switch-Case 語句"
+        },
+        {
+          "option": "Try-Catch 區塊",
+          "is_answer": true
+        },
+        {
+          "option": "If-Else 語句"
+        },
+        {
+          "option": "For循環"
+        }
+      ]
+    },
+    {
+      "question": "在計算環境中「I/O」代表什麼？",
+      "options": [
+        {
+          "option": "互聯網/對象"
+        },
+        {
+          "option": "輸入/輸出",
+          "is_answer": true
+        },
+        {
+          "option": "內部/操作"
+        },
+        {
+          "option": "整數/運算"
+        }
+      ]
+    },
+    {
+      "question": "使用 StreamWriter 將字串寫入檔案的方法是什麼？",
+      "options": [
+        {
+          "option": "店（）"
+        },
+        {
+          "option": "追加文字()"
+        },
+        {
+          "option": "保存（）"
+        },
+        {
+          "option": "Write() 或 WriteLine()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "開啟檔案時文件流的預設行為是什麼？",
+      "options": [
+        {
+          "option": "只讀訪問",
+          "is_answer": true
+        },
+        {
+          "option": "讀寫訪問"
+        },
+        {
+          "option": "獨家訪問權"
+        },
+        {
+          "option": "只寫訪問"
+        }
+      ]
+    },
+    {
+      "question": "哪個類別用於讀寫二進位資料？",
+      "options": [
+        {
+          "option": "BinaryReader 與 BinaryWriter",
+          "is_answer": true
+        },
+        {
+          "option": "位元組讀取器和位元組寫入器"
+        },
+        {
+          "option": "StreamReader 和 StreamWriter"
+        },
+        {
+          "option": "文件流和文字寫入器"
+        }
+      ]
+    },
+    {
+      "question": "文件 I/O 中緩衝的目的是什麼？",
+      "options": [
+        {
+          "option": "透過將資料暫時儲存在記憶體中來最小化磁碟訪問",
+          "is_answer": true
+        },
+        {
+          "option": "為了安全起見對資料進行加密"
+        },
+        {
+          "option": "格式化檔案結構"
+        },
+        {
+          "option": "增加檔案大小"
+        }
+      ]
+    },
+    {
+      "question": "文件流的哪個屬性指示該流是否支援讀取？",
+      "options": [
+        {
+          "option": "支持閱讀"
+        },
+        {
+          "option": "可讀"
+        },
+        {
+          "option": "讀使能"
+        },
+        {
+          "option": "可以閱讀",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "讀取操作後文件指針會發生什麼變化？",
+      "options": [
+        {
+          "option": "它按讀取的位元組數前進",
+          "is_answer": true
+        },
+        {
+          "option": "它重置到檔案的開頭"
+        },
+        {
+          "option": "它保持在相同的位置"
+        },
+        {
+          "option": "它移動到文件末尾"
+        }
+      ]
+    },
+    {
+      "question": "什麼是純函數？",
+      "options": [
+        {
+          "option": "依賴外部狀態的函數。"
+        },
+        {
+          "option": "修改全域變數的函數。"
+        },
+        {
+          "option": "對於相同的輸入始終返回相同的輸出並且沒有副作用的函數。",
+          "is_answer": true
+        },
+        {
+          "option": "在其體內執行 I/O 操作的函數。"
+        }
+      ]
+    },
+    {
+      "question": "哪一條原則規定資料創建後不應修改？",
+      "options": [
+        {
+          "option": "封裝"
+        },
+        {
+          "option": "繼承"
+        },
+        {
+          "option": "不變性",
+          "is_answer": true
+        },
+        {
+          "option": "多態性"
+        }
+      ]
+    },
+    {
+      "question": "什麼是一等函數？",
+      "options": [
+        {
+          "option": "在類別內部定義的函數。"
+        },
+        {
+          "option": "被視為變數並可以作為參數傳遞的函數。",
+          "is_answer": true
+        },
+        {
+          "option": "只能從 main 方法呼叫的函數。"
+        },
+        {
+          "option": "無法傳回其他函數的函數。"
+        }
+      ]
+    },
+    {
+      "question": "使用哪個高階函數來轉換列表中的每個元素？",
+      "options": [
+        {
+          "option": "過濾器"
+        },
+        {
+          "option": "排序"
+        },
+        {
+          "option": "地圖",
+          "is_answer": true
+        },
+        {
+          "option": "減少"
+        }
+      ]
+    },
+    {
+      "question": "什麼是 lambda 表達式？",
+      "options": [
+        {
+          "option": "具有特定名稱和返回類型的函數。"
+        },
+        {
+          "option": "可以內聯定義的匿名函數。",
+          "is_answer": true
+        },
+        {
+          "option": "不能接受任何參數的函數。"
+        },
+        {
+          "option": "必須儲存在類別中的函數。"
+        }
+      ]
+    },
+    {
+      "question": "哪個函數用於根據條件從清單中選擇元素？",
+      "options": [
+        {
+          "option": "地圖"
+        },
+        {
+          "option": "對於每個"
+        },
+        {
+          "option": "減少"
+        },
+        {
+          "option": "過濾器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「減少」功能的主要目的是什麼？",
+      "options": [
+        {
+          "option": "按升序對清單進行排序。"
+        },
+        {
+          "option": "將清單的所有元素組合成一個值。",
+          "is_answer": true
+        },
+        {
+          "option": "從清單中刪除元素。"
+        },
+        {
+          "option": "將列表中的值加倍。"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是不變性的好處？",
+      "options": [
+        {
+          "option": "更快的記憶體分配。"
+        },
+        {
+          "option": "更輕鬆的調試和線程安全。",
+          "is_answer": true
+        },
+        {
+          "option": "自動垃圾收集。"
+        },
+        {
+          "option": "減少了 CPU 使用率。"
+        }
+      ]
+    },
+    {
+      "question": "什麼是高階函數？",
+      "options": [
+        {
+          "option": "沒有參數的函數。"
+        },
+        {
+          "option": "在模組頂層定義的函數。"
+        },
+        {
+          "option": "遞歸呼叫自身的函數。"
+        },
+        {
+          "option": "一種函數，它接受另一個函數作為參數或傳回一個函數。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在函數式程式設計中，什麼是副作用？",
+      "options": [
+        {
+          "option": "函數的返回值。"
+        },
+        {
+          "option": "傳遞給函數的參數。"
+        },
+        {
+          "option": "函數範圍之外的任何狀態變更。",
+          "is_answer": true
+        },
+        {
+          "option": "函數內部定義的局部變數。"
+        }
+      ]
+    },
+    {
+      "question": "哪個概念允許將函數分配給變數？",
+      "options": [
+        {
+          "option": "一流的功能",
+          "is_answer": true
+        },
+        {
+          "option": "抽象"
+        },
+        {
+          "option": "繼承"
+        },
+        {
+          "option": "封裝"
+        }
+      ]
+    },
+    {
+      "question": "當您在數組上使用“map”時會發生什麼？",
+      "options": [
+        {
+          "option": "該數組被轉換為字串。"
+        },
+        {
+          "option": "原數組被就地修改。"
+        },
+        {
+          "option": "使用對每個元素呼叫函數的結果建立一個新數組。",
+          "is_answer": true
+        },
+        {
+          "option": "該數組將從記憶體中刪除。"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是函數式程式設計的關鍵特徵？",
+      "options": [
+        {
+          "option": "聲明式風格",
+          "is_answer": true
+        },
+        {
+          "option": "大量使用可變狀態"
+        },
+        {
+          "option": "命令式風格"
+        },
+        {
+          "option": "關注物件層次結構"
+        }
+      ]
+    },
+    {
+      "question": "使用 lambda 表達式的主要優點是什麼？",
+      "options": [
+        {
+          "option": "自動記憶體管理。"
+        },
+        {
+          "option": "能夠存取私有類別成員。"
+        },
+        {
+          "option": "比標準功能更好的性能。"
+        },
+        {
+          "option": "簡潔易讀的程式碼，適合簡短的操作。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“過濾器”函數回傳什麼？",
+      "options": [
+        {
+          "option": "一個布林值，指示是否有任何元素匹配。"
+        },
+        {
+          "option": "原始集合已修改。"
+        },
+        {
+          "option": "僅包含滿足條件的元素的新集合。",
+          "is_answer": true
+        },
+        {
+          "option": "滿足條件的元素的數量。"
+        }
+      ]
+    },
+    {
+      "question": "哪種原則可以避免共享狀態和可變資料？",
+      "options": [
+        {
+          "option": "封裝"
+        },
+        {
+          "option": "繼承"
+        },
+        {
+          "option": "不變性",
+          "is_answer": true
+        },
+        {
+          "option": "多態性"
+        }
+      ]
+    },
+    {
+      "question": "函數式程式設計中一個函數可以回傳另一個函數嗎？",
+      "options": [
+        {
+          "option": "僅當語言支援類別時。"
+        },
+        {
+          "option": "不，它會導致堆疊溢位。"
+        },
+        {
+          "option": "不可以，函數只能傳回原始值。"
+        },
+        {
+          "option": "是的，這就是高階函數的一個核心概念。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "將“reduce”應用於沒有初始值的空列表會產生什麼結果？",
+      "options": [
+        {
+          "option": "錯誤或異常。",
+          "is_answer": true
+        },
+        {
+          "option": "無效的。"
+        },
+        {
+          "option": "零。"
+        },
+        {
+          "option": "一個空列表。"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是「地圖」的常見用例？",
+      "options": [
+        {
+          "option": "將字串列表轉換為大寫。",
+          "is_answer": true
+        },
+        {
+          "option": "求列表中所有數字的總和。"
+        },
+        {
+          "option": "從清單中刪除重複項。"
+        },
+        {
+          "option": "檢查所有元素是否均為正。"
+        }
+      ]
+    },
+    {
+      "question": "為什麼函數式程式設計被認為有利於並發？",
+      "options": [
+        {
+          "option": "因為它使用了更多的線程。"
+        },
+        {
+          "option": "因為它需要手動管理記憶體。"
+        },
+        {
+          "option": "因為它強制使用全域變數。"
+        },
+        {
+          "option": "因為不可變數據消除了競爭條件。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個翻譯器在執行之前將高級原始程式碼一次轉換為機器碼？",
+      "options": [
+        {
+          "option": "彙編器"
+        },
+        {
+          "option": "口譯員"
+        },
+        {
+          "option": "編譯器",
+          "is_answer": true
+        },
+        {
+          "option": "連結器"
+        }
+      ]
+    },
+    {
+      "question": "Java 編譯器的主要輸出是什麼？",
+      "options": [
+        {
+          "option": "彙編程式碼"
+        },
+        {
+          "option": "位元組碼",
+          "is_answer": true
+        },
+        {
+          "option": "原始碼"
+        },
+        {
+          "option": "機器碼"
+        }
+      ]
+    },
+    {
+      "question": "Java 平台上哪個元件執行字節碼？",
+      "options": [
+        {
+          "option": "虛擬機",
+          "is_answer": true
+        },
+        {
+          "option": "準時生產"
+        },
+        {
+          "option": "彙編器"
+        },
+        {
+          "option": "編譯器"
+        }
+      ]
+    },
+    {
+      "question": "JIT 在編譯器上下文中代表什麼？",
+      "options": [
+        {
+          "option": "Java即時"
+        },
+        {
+          "option": "聯合內部翻譯員"
+        },
+        {
+          "option": "準時制",
+          "is_answer": true
+        },
+        {
+          "option": "剛剛整合的工具"
+        }
+      ]
+    },
+    {
+      "question": "哪個翻譯器在執行過程中逐行處理程式碼？",
+      "options": [
+        {
+          "option": "彙編器"
+        },
+        {
+          "option": "編譯器"
+        },
+        {
+          "option": "連結器"
+        },
+        {
+          "option": "口譯員",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "JIT 編譯器的主要優點是什麼？",
+      "options": [
+        {
+          "option": "降低記憶體使用量"
+        },
+        {
+          "option": "較小的二進位大小"
+        },
+        {
+          "option": "提高執行速度",
+          "is_answer": true
+        },
+        {
+          "option": "調試更容易"
+        }
+      ]
+    },
+    {
+      "question": "哪個工具可以將組合語言轉換為機器碼？",
+      "options": [
+        {
+          "option": "裝載機"
+        },
+        {
+          "option": "彙編器",
+          "is_answer": true
+        },
+        {
+          "option": "口譯員"
+        },
+        {
+          "option": "編譯器"
+        }
+      ]
+    },
+    {
+      "question": "編譯器的輸入是什麼？",
+      "options": [
+        {
+          "option": "原始碼",
+          "is_answer": true
+        },
+        {
+          "option": "位元組碼"
+        },
+        {
+          "option": "機器碼"
+        },
+        {
+          "option": "目標程式碼"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是解釋性語言的特徵？",
+      "options": [
+        {
+          "option": "執行速度更快"
+        },
+        {
+          "option": "平台獨立性",
+          "is_answer": true
+        },
+        {
+          "option": "直接硬體存取"
+        },
+        {
+          "option": "靜態型別"
+        }
+      ]
+    },
+    {
+      "question": ".NET 框架中的 CLR 代表什麼？",
+      "options": [
+        {
+          "option": "編譯器語言執行時期"
+        },
+        {
+          "option": "公共語言執行階段",
+          "is_answer": true
+        },
+        {
+          "option": "通用邏輯運行時"
+        },
+        {
+          "option": "中央語言運行時"
+        }
+      ]
+    },
+    {
+      "question": "哪個翻譯器會建立可執行檔？",
+      "options": [
+        {
+          "option": "編譯器",
+          "is_answer": true
+        },
+        {
+          "option": "口譯員"
+        },
+        {
+          "option": "彙編器"
+        },
+        {
+          "option": "偵錯工具"
+        }
+      ]
+    },
+    {
+      "question": "連結器的主要作用是什麼？",
+      "options": [
+        {
+          "option": "偵錯程式碼"
+        },
+        {
+          "option": "翻譯原始碼"
+        },
+        {
+          "option": "合併目標文件",
+          "is_answer": true
+        },
+        {
+          "option": "執行程式碼"
+        }
+      ]
+    },
+    {
+      "question": "通常解释哪种语言？",
+      "options": [
+        {
+          "option": "蟒蛇",
+          "is_answer": true
+        },
+        {
+          "option": "C"
+        },
+        {
+          "option": "鐵鏽"
+        },
+        {
+          "option": "C++"
+        }
+      ]
+    },
+    {
+      "question": "汇编器的输出是什么？",
+      "options": [
+        {
+          "option": "原始碼"
+        },
+        {
+          "option": "機器碼",
+          "is_answer": true
+        },
+        {
+          "option": "進階程式碼"
+        },
+        {
+          "option": "位元組碼"
+        }
+      ]
+    },
+    {
+      "question": "為什麼字節碼被認為是可移植的？",
+      "options": [
+        {
+          "option": "它可以在任何 JVM 上運行",
+          "is_answer": true
+        },
+        {
+          "option": "是機器碼"
+        },
+        {
+          "option": "它被編譯為硬體"
+        },
+        {
+          "option": "它是人類可讀的"
+        }
+      ]
+    },
+    {
+      "question": "口譯員的缺點是什麼？",
+      "options": [
+        {
+          "option": "需要連結"
+        },
+        {
+          "option": "複雜編譯"
+        },
+        {
+          "option": "記憶體使用率高"
+        },
+        {
+          "option": "執行速度較慢",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果编译器发现语法错误，它会做什么？",
+      "options": [
+        {
+          "option": "忽略錯誤"
+        },
+        {
+          "option": "轉換為字節碼"
+        },
+        {
+          "option": "報告錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "執行程式碼"
+        }
+      ]
+    },
+    {
+      "question": "Java 中哪个组件负责将类加载到内存中？",
+      "options": [
+        {
+          "option": "即時編譯器"
+        },
+        {
+          "option": "彙編器"
+        },
+        {
+          "option": "垃圾收集器"
+        },
+        {
+          "option": "類別載入器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "JVM 的主要用途是什麼？",
+      "options": [
+        {
+          "option": "代碼加密"
+        },
+        {
+          "option": "硬體優化"
+        },
+        {
+          "option": "僅記憶體管理"
+        },
+        {
+          "option": "平台獨立性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個是編譯語言？",
+      "options": [
+        {
+          "option": "紅寶石"
+        },
+        {
+          "option": "JavaScript"
+        },
+        {
+          "option": "C++",
+          "is_answer": true
+        },
+        {
+          "option": "蟒蛇"
+        }
+      ]
+    },
+    {
+      "question": "最壞情況下線性搜尋演算法的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "對數組執行二分查找必須滿足哪個條件？",
+      "options": [
+        {
+          "option": "數組必須為空"
+        },
+        {
+          "option": "數組必須有偶數個元素"
+        },
+        {
+          "option": "數組必須已排序",
+          "is_answer": true
+        },
+        {
+          "option": "數組必須僅包含整數"
+        }
+      ]
+    },
+    {
+      "question": "冒泡排序演算法的平均時間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n^2)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "哪一種演算法對於尋找未排序數組中的最大值最有效？",
+      "options": [
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "遞歸階乘"
+        },
+        {
+          "option": "線性掃描",
+          "is_answer": true
+        },
+        {
+          "option": "冒泡排序"
+        }
+      ]
+    },
+    {
+      "question": "如果一個字串向前和向後讀取相同，則該字串是回文。哪種方法最適合檢查這一點？",
+      "options": [
+        {
+          "option": "冒泡排序"
+        },
+        {
+          "option": "斐波那契數列"
+        },
+        {
+          "option": "兩指針技術",
+          "is_answer": true
+        },
+        {
+          "option": "線性搜尋"
+        }
+      ]
+    },
+    {
+      "question": "遞歸階乘函數的基本狀況是什麼？",
+      "options": [
+        {
+          "option": "n = 2"
+        },
+        {
+          "option": "n = -1"
+        },
+        {
+          "option": "n = 10"
+        },
+        {
+          "option": "n = 0 或 n = 1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在斐波那契數列中，每個數字都是前兩個數字的總和。第 5 個斐波那契數（從 0、1 開始）是多少？",
+      "options": [
+        {
+          "option": "2"
+        },
+        {
+          "option": "5"
+        },
+        {
+          "option": "3",
+          "is_answer": true
+        },
+        {
+          "option": "8"
+        }
+      ]
+    },
+    {
+      "question": "冒泡排序演算法的每次傳遞都會發生什麼事？",
+      "options": [
+        {
+          "option": "數組被分成兩半"
+        },
+        {
+          "option": "最小的元素移到最後"
+        },
+        {
+          "option": "在數組中搜尋目標值"
+        },
+        {
+          "option": "如果相鄰元素的順序錯誤，則交換相鄰元素",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是分而治之的演算法？",
+      "options": [
+        {
+          "option": "冒泡排序"
+        },
+        {
+          "option": "線性搜尋"
+        },
+        {
+          "option": "最小發現"
+        },
+        {
+          "option": "二分查找",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "簡單迭代階乘函數的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種搜尋演算法最適合未排序的列表？",
+      "options": [
+        {
+          "option": "線性搜尋",
+          "is_answer": true
+        },
+        {
+          "option": "插值搜尋"
+        },
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "指數搜尋"
+        }
+      ]
+    },
+    {
+      "question": "需要多少次比較才能找到大小為 n 的陣列中的最大元素？",
+      "options": [
+        {
+          "option": "n/2"
+        },
+        {
+          "option": "日誌n"
+        },
+        {
+          "option": "n"
+        },
+        {
+          "option": "n-1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種排序演算法以其簡單而聞名，但在大型資料集上效率低？",
+      "options": [
+        {
+          "option": "堆排序"
+        },
+        {
+          "option": "快速排序"
+        },
+        {
+          "option": "歸併排序"
+        },
+        {
+          "option": "冒泡排序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "輸入 0 的遞歸斐波那契函數的結果是什麼？",
+      "options": [
+        {
+          "option": "1"
+        },
+        {
+          "option": "0",
+          "is_answer": true
+        },
+        {
+          "option": "未定義"
+        },
+        {
+          "option": "錯誤"
+        }
+      ]
+    },
+    {
+      "question": "在二分查找中，如果目標比中間元素小，那麼接下來我們要去哪裡找？",
+      "options": [
+        {
+          "option": "無所不在"
+        },
+        {
+          "option": "整個數組"
+        },
+        {
+          "option": "右半邊"
+        },
+        {
+          "option": "左半邊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是冒泡排序演算法的特徵？",
+      "options": [
+        {
+          "option": "分而治之"
+        },
+        {
+          "option": "穩定分選",
+          "is_answer": true
+        },
+        {
+          "option": "遞迴性質"
+        },
+        {
+          "option": "對數時間"
+        }
+      ]
+    },
+    {
+      "question": "4 的階乘是多少？",
+      "options": [
+        {
+          "option": "24",
+          "is_answer": true
+        },
+        {
+          "option": "12"
+        },
+        {
+          "option": "16"
+        },
+        {
+          "option": "20"
+        }
+      ]
+    },
+    {
+      "question": "哪一種演算法用於尋找數組中的最小值和最大值？",
+      "options": [
+        {
+          "option": "冒泡排序"
+        },
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "斐波那契搜尋"
+        },
+        {
+          "option": "線性掃描",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在最佳情況下，二分查找的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "哪一種資料結構通常用於實現遞歸階乘函數？",
+      "options": [
+        {
+          "option": "堆疊",
+          "is_answer": true
+        },
+        {
+          "option": "佇列"
+        },
+        {
+          "option": "哈希表"
+        },
+        {
+          "option": "鍊錶"
+        }
+      ]
+    },
+    {
+      "question": "模組化程式設計的主要目的是什麼？",
+      "options": [
+        {
+          "option": "將大型程式分解為更小的、可管理的、獨立的部分",
+          "is_answer": true
+        },
+        {
+          "option": "提高CPU的執行速度"
+        },
+        {
+          "option": "減少應用程式使用的 RAM 量"
+        },
+        {
+          "option": "消除對文檔的需要"
+        }
+      ]
+    },
+    {
+      "question": "Python 中通常使用哪個關鍵字來包含模組？",
+      "options": [
+        {
+          "option": "進口",
+          "is_answer": true
+        },
+        {
+          "option": "包括"
+        },
+        {
+          "option": "要求"
+        },
+        {
+          "option": "負載"
+        }
+      ]
+    },
+    {
+      "question": "程式設計中的命名空間是什麼？",
+      "options": [
+        {
+          "option": "用於儲存全域變數的記憶體位置"
+        },
+        {
+          "option": "一個調試程式碼的工具"
+        },
+        {
+          "option": "用於排序的特定類型的資料結構"
+        },
+        {
+          "option": "儲存一組識別碼以避免命名衝突的容器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "模組化程式設計中的循環依賴是什麼？",
+      "options": [
+        {
+          "option": "當兩個或多個模組直接或間接相互依賴時",
+          "is_answer": true
+        },
+        {
+          "option": "當程式的任何其他部分未使用模組時"
+        },
+        {
+          "option": "當模組沒有定義函數時"
+        },
+        {
+          "option": "當模組導入自身時"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是程式碼重用的好處？",
+      "options": [
+        {
+          "option": "減少開發時間並最大限度地減少錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "使程式碼更難理解"
+        },
+        {
+          "option": "需要更多硬體資源"
+        },
+        {
+          "option": "增加原始碼的大小"
+        }
+      ]
+    },
+    {
+      "question": "模組化程式設計中的套件是什麼？",
+      "options": [
+        {
+          "option": "包含多個模組和初始化檔案的目錄",
+          "is_answer": true
+        },
+        {
+          "option": "僅用於GUI開發的程式庫"
+        },
+        {
+          "option": "僅包含一個函數的單一文件"
+        },
+        {
+          "option": "儲存多個值的變數類型"
+        }
+      ]
+    },
+    {
+      "question": "命名空間如何幫助大規模軟體開發？",
+      "options": [
+        {
+          "option": "它們取代了對文件的需求"
+        },
+        {
+          "option": "他們自動優化記憶體使用"
+        },
+        {
+          "option": "它們提高了編譯器的速度"
+        },
+        {
+          "option": "它們防止不同模組之間的命名衝突",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用模組的主要優點是什麼？",
+      "options": [
+        {
+          "option": "封裝性和可維護性",
+          "is_answer": true
+        },
+        {
+          "option": "增加程式碼的複雜性"
+        },
+        {
+          "option": "將程式碼行數減少到零"
+        },
+        {
+          "option": "強制使用全域變數"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是處理循環相依的常用方法？",
+      "options": [
+        {
+          "option": "增加記憶體限制"
+        },
+        {
+          "option": "刪除其中一個模組"
+        },
+        {
+          "option": "重構程式碼以將共享邏輯移至第三個模組",
+          "is_answer": true
+        },
+        {
+          "option": "僅使用全域變數"
+        }
+      ]
+    },
+    {
+      "question": "程式中的「import」語句有什麼作用？",
+      "options": [
+        {
+          "option": "它從磁碟中刪除模組"
+        },
+        {
+          "option": "它將模組編譯成機器碼"
+        },
+        {
+          "option": "它重命名模組"
+        },
+        {
+          "option": "它使來自另一個模組的程式碼在當前腳本中可用",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼模組化被認為是一種好的實踐？",
+      "options": [
+        {
+          "option": "它確保程式碼永遠不會改變"
+        },
+        {
+          "option": "它消除了測試的需要"
+        },
+        {
+          "option": "它使程式在任何CPU上運行得更快"
+        },
+        {
+          "option": "它允許團隊獨立處理專案的不同部分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "包中初始化檔案（例如 __init__.py）的用途是什麼？",
+      "options": [
+        {
+          "option": "存放程式的主要邏輯"
+        },
+        {
+          "option": "提高CPU時脈速度"
+        },
+        {
+          "option": "将目录标记为 Python 包",
+          "is_answer": true
+        },
+        {
+          "option": "刪除臨時文件"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是過度模組化的缺點？",
+      "options": [
+        {
+          "option": "減少程式碼重複使用"
+        },
+        {
+          "option": "管理許多小文件的複雜性增加",
+          "is_answer": true
+        },
+        {
+          "option": "無法使用命名空間"
+        },
+        {
+          "option": "執行速度較慢"
+        }
+      ]
+    },
+    {
+      "question": "「從模組導入功能」有什麼作用？",
+      "options": [
+        {
+          "option": "仅从模块导入特定函数",
+          "is_answer": true
+        },
+        {
+          "option": "從模組中刪除該函數"
+        },
+        {
+          "option": "導入整個模組"
+        },
+        {
+          "option": "重新命名模組"
+        }
+      ]
+    },
+    {
+      "question": "哪個概念允許多個模組共享相同的名稱而不發生衝突？",
+      "options": [
+        {
+          "option": "硬編碼"
+        },
+        {
+          "option": "循環依賴"
+        },
+        {
+          "option": "全域變數"
+        },
+        {
+          "option": "命名空間",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用包包的主要好處是什麼？",
+      "options": [
+        {
+          "option": "減少作業系統的 RAM 使用量"
+        },
+        {
+          "option": "消除對編譯器的需要"
+        },
+        {
+          "option": "將模組組織成層次結構",
+          "is_answer": true
+        },
+        {
+          "option": "增加CPU核心數量"
+        }
+      ]
+    },
+    {
+      "question": "什麼時候該避免循環依賴？",
+      "options": [
+        {
+          "option": "總是如此，因為它們使程式碼難以維護和測試",
+          "is_answer": true
+        },
+        {
+          "option": "當您使用單一文件時"
+        },
+        {
+          "option": "當你想提高執行速度時"
+        },
+        {
+          "option": "僅當程式較小時"
+        }
+      ]
+    },
+    {
+      "question": "什麼是程式設計中的「模組」？",
+      "options": [
+        {
+          "option": "資料庫管理系統的一種"
+        },
+        {
+          "option": "特定類型的CPU指令"
+        },
+        {
+          "option": "包含 Python 定義和語句的文件",
+          "is_answer": true
+        },
+        {
+          "option": "電腦的硬體組件"
+        }
+      ]
+    },
+    {
+      "question": "模組化如何提高程式碼可讀性？",
+      "options": [
+        {
+          "option": "透過刪除程式碼中的所有註釋"
+        },
+        {
+          "option": "透過增加程式碼行數"
+        },
+        {
+          "option": "透過將複雜的實作細節隱藏在簡單的介面後面",
+          "is_answer": true
+        },
+        {
+          "option": "透過使用更多的全域變量"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是 Python 中管理套件的常用工具？",
+      "options": [
+        {
+          "option": "RAM優化器"
+        },
+        {
+          "option": "點",
+          "is_answer": true
+        },
+        {
+          "option": "命名空間清理器"
+        },
+        {
+          "option": "CPU管理器"
+        }
+      ]
+    },
+    {
+      "question": "哪個建置系統主要用於 C++ 專案來產生像 Makefiles 這樣的本機構建置檔案？",
+      "options": [
+        {
+          "option": "梅文"
+        },
+        {
+          "option": "點"
+        },
+        {
+          "option": "CMake",
+          "is_answer": true
+        },
+        {
+          "option": "新專案管理"
+        }
+      ]
+    },
+    {
+      "question": "Maven 使用哪個檔案來定義專案依賴項和建置配置？",
+      "options": [
+        {
+          "option": "pom.xml",
+          "is_answer": true
+        },
+        {
+          "option": "建構.gradle"
+        },
+        {
+          "option": "Cargo.toml"
+        },
+        {
+          "option": "包.json"
+        }
+      ]
+    },
+    {
+      "question": "Rust 程式語言的主要套件管理器是什麼？",
+      "options": [
+        {
+          "option": "努格特"
+        },
+        {
+          "option": "貨物",
+          "is_answer": true
+        },
+        {
+          "option": "新專案管理"
+        },
+        {
+          "option": "點"
+        }
+      ]
+    },
+    {
+      "question": "npm 中使用哪個指令來安裝 package.json 中所列的依賴項？",
+      "options": [
+        {
+          "option": "npm 運行"
+        },
+        {
+          "option": "npm 啟動"
+        },
+        {
+          "option": "npm 安裝",
+          "is_answer": true
+        },
+        {
+          "option": "npm 建構"
+        }
+      ]
+    },
+    {
+      "question": "在Gradle中，通常會使用哪種語言來編寫建置腳本？",
+      "options": [
+        {
+          "option": "超文本標記語言"
+        },
+        {
+          "option": "CSS"
+        },
+        {
+          "option": "SQL"
+        },
+        {
+          "option": "格羅維",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個工具是 Python 的標準套件管理器？",
+      "options": [
+        {
+          "option": "新專案管理"
+        },
+        {
+          "option": "貨物"
+        },
+        {
+          "option": "梅文"
+        },
+        {
+          "option": "點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "make 建置系統中「Makefile」的主要用途是什麼？",
+      "options": [
+        {
+          "option": "定義建構規則和依賴關係",
+          "is_answer": true
+        },
+        {
+          "option": "管理系統記憶體"
+        },
+        {
+          "option": "儲存用戶數據"
+        },
+        {
+          "option": "編譯Python程式碼"
+        }
+      ]
+    },
+    {
+      "question": "哪個套件管理器主要用於 .NET 應用程式？",
+      "options": [
+        {
+          "option": "酒吧"
+        },
+        {
+          "option": "點"
+        },
+        {
+          "option": "努格特",
+          "is_answer": true
+        },
+        {
+          "option": "新專案管理"
+        }
+      ]
+    },
+    {
+      "question": "Dart 程式語言的套件管理器是什麼？",
+      "options": [
+        {
+          "option": "酒吧",
+          "is_answer": true
+        },
+        {
+          "option": "新專案管理"
+        },
+        {
+          "option": "貨物"
+        },
+        {
+          "option": "點"
+        }
+      ]
+    },
+    {
+      "question": "Cargo 通常使用哪種文件格式來管理專案元資料和相依性？",
+      "options": [
+        {
+          "option": "JSON"
+        },
+        {
+          "option": "XML"
+        },
+        {
+          "option": "YAML"
+        },
+        {
+          "option": "TOML",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 Gradle 或 Maven 等建置系統中，「clean」任務通常做什麼？",
+      "options": [
+        {
+          "option": "部署應用程式"
+        },
+        {
+          "option": "刪除建置工件和輸出文件",
+          "is_answer": true
+        },
+        {
+          "option": "運行單元測試"
+        },
+        {
+          "option": "更新依賴項"
+        }
+      ]
+    },
+    {
+      "question": "哪種建置工具以其加速編譯的「增量建置」功能而聞名？",
+      "options": [
+        {
+          "option": "SQL"
+        },
+        {
+          "option": "CSS"
+        },
+        {
+          "option": "超文本標記語言"
+        },
+        {
+          "option": "製造",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 npm 的上下文中，「node_modules」資料夾的用途是什麼？",
+      "options": [
+        {
+          "option": "儲存已安裝的套件依賴項",
+          "is_answer": true
+        },
+        {
+          "option": "儲存建置日誌"
+        },
+        {
+          "option": "儲存原始碼"
+        },
+        {
+          "option": "儲存用戶設定"
+        }
+      ]
+    },
+    {
+      "question": "Android 開發的預設建置系統是什麼？",
+      "options": [
+        {
+          "option": "梅文"
+        },
+        {
+          "option": "搖籃",
+          "is_answer": true
+        },
+        {
+          "option": "製造"
+        },
+        {
+          "option": "新專案管理"
+        }
+      ]
+    },
+    {
+      "question": "套件管理器的主要功能是什麼？",
+      "options": [
+        {
+          "option": "管理硬體驅動程式"
+        },
+        {
+          "option": "設計使用者介面"
+        },
+        {
+          "option": "編寫原始碼"
+        },
+        {
+          "option": "自動安裝、升級和設定軟體",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "pip 中使用哪個指令來安裝特定的套件？",
+      "options": [
+        {
+          "option": "pip 下載 <package_name>"
+        },
+        {
+          "option": "pip get <包名>"
+        },
+        {
+          "option": "pip add <包名>"
+        },
+        {
+          "option": "pip install <軟體包名稱>",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「鎖定檔案」（如 package-lock.json 或 Cargo.lock）的用途是什麼？",
+      "options": [
+        {
+          "option": "加密原始碼"
+        },
+        {
+          "option": "加速網路連線速度"
+        },
+        {
+          "option": "确保跨环境的依赖版本一致",
+          "is_answer": true
+        },
+        {
+          "option": "用於儲存用戶密碼"
+        }
+      ]
+    },
+    {
+      "question": "哪個建置系統使用“build.gradle”檔案？",
+      "options": [
+        {
+          "option": "梅文"
+        },
+        {
+          "option": "搖籃",
+          "is_answer": true
+        },
+        {
+          "option": "製造"
+        },
+        {
+          "option": "新專案管理"
+        }
+      ]
+    },
+    {
+      "question": "使用构建工具的主要优点是什么？",
+      "options": [
+        {
+          "option": "提高硬體效能"
+        },
+        {
+          "option": "更快地編寫程式碼"
+        },
+        {
+          "option": "減少記憶體使用"
+        },
+        {
+          "option": "自動執行重複性任務，例如編譯和測試",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是流行的 Java 專案建立自動化工具？",
+      "options": [
+        {
+          "option": "新專案管理"
+        },
+        {
+          "option": "貨物"
+        },
+        {
+          "option": "梅文",
+          "is_answer": true
+        },
+        {
+          "option": "點"
+        }
+      ]
+    },
+    {
+      "question": "哪種偵錯操作允許您執行目前行並移至下一行而不輸入函數？",
+      "options": [
+        {
+          "option": "履歷"
+        },
+        {
+          "option": "跨過",
+          "is_answer": true
+        },
+        {
+          "option": "步入"
+        },
+        {
+          "option": "走出去"
+        }
+      ]
+    },
+    {
+      "question": "調試中堆疊追蹤的主要目的是什麼？",
+      "options": [
+        {
+          "option": "在運行時更改變數的值"
+        },
+        {
+          "option": "最佳化變數的記憶體分配"
+        },
+        {
+          "option": "測量應用程式的 CPU 使用率"
+        },
+        {
+          "option": "顯示導致特定點的函數呼叫順序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "通常使用哪種日誌記錄等級來記錄用於診斷目的的詳細資訊？",
+      "options": [
+        {
+          "option": "資訊"
+        },
+        {
+          "option": "警告"
+        },
+        {
+          "option": "偵錯",
+          "is_answer": true
+        },
+        {
+          "option": "錯誤"
+        }
+      ]
+    },
+    {
+      "question": "分析器主要測量應用程式中的什麼內容？",
+      "options": [
+        {
+          "option": "執行時間和記憶體使用等效能指標",
+          "is_answer": true
+        },
+        {
+          "option": "資料庫的安全漏洞"
+        },
+        {
+          "option": "專案中的程式碼行數"
+        },
+        {
+          "option": "原始碼的語法正確性"
+        }
+      ]
+    },
+    {
+      "question": "當您在調試時使用“Step Into”時會發生什麼？",
+      "options": [
+        {
+          "option": "調試器完成當前函數並傳回給呼叫者"
+        },
+        {
+          "option": "調試器完全停止程式執行"
+        },
+        {
+          "option": "調試器跳過當前函數調用"
+        },
+        {
+          "option": "調試器進入當前行調用的函數",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "應使用哪種日誌記錄等級來報告阻止特定操作完成的嚴重問題？",
+      "options": [
+        {
+          "option": "偵錯"
+        },
+        {
+          "option": "資訊"
+        },
+        {
+          "option": "錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "追蹤"
+        }
+      ]
+    },
+    {
+      "question": "什麼是條件斷點？",
+      "options": [
+        {
+          "option": "一次點擊後自行刪除的斷點"
+        },
+        {
+          "option": "僅在發布模式下起作用的斷點"
+        },
+        {
+          "option": "每次運行時都會暫停程式的斷點"
+        },
+        {
+          "option": "僅當特定表達式計算結果為 true 時才會觸發的斷點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是列印偵錯的缺點？",
+      "options": [
+        {
+          "option": "它會使輸出混亂並需要手動清理",
+          "is_answer": true
+        },
+        {
+          "option": "速度太快了，沒啥用處"
+        },
+        {
+          "option": "它會自動修復錯誤"
+        },
+        {
+          "option": "它需要專門的硬體調試器"
+        }
+      ]
+    },
+    {
+      "question": "「Step Out」在除錯器中扮演什麼角色？",
+      "options": [
+        {
+          "option": "重新啟動整個偵錯會話"
+        },
+        {
+          "option": "在下一行停止程式"
+        },
+        {
+          "option": "执行当前函数的剩余部分并返回给调用者",
+          "is_answer": true
+        },
+        {
+          "option": "進入下一個函數調用"
+        }
+      ]
+    },
+    {
+      "question": "哪种工具最适合识别应用程序中的内存泄漏？",
+      "options": [
+        {
+          "option": "編譯器"
+        },
+        {
+          "option": "文字編輯器"
+        },
+        {
+          "option": "偵錯工具"
+        },
+        {
+          "option": "記憶體分析器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "调试器中“观察”窗口的用途是什么？",
+      "options": [
+        {
+          "option": "在执行期间监视特定变量或表达式的值",
+          "is_answer": true
+        },
+        {
+          "option": "在程式運行時更改原始程式碼"
+        },
+        {
+          "option": "查看項目中設定的所有斷點列表"
+        },
+        {
+          "option": "記錄應用程式的網路流量"
+        }
+      ]
+    },
+    {
+      "question": "哪種日誌記錄等級用於通常僅在開發期間有用的低階診斷資訊？",
+      "options": [
+        {
+          "option": "警告"
+        },
+        {
+          "option": "錯誤"
+        },
+        {
+          "option": "資訊"
+        },
+        {
+          "option": "追蹤",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "調試器和分析器之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "調試器發現邏輯錯誤；分析器分析性能",
+          "is_answer": true
+        },
+        {
+          "option": "調試器用於生產；開發中使用分析器"
+        },
+        {
+          "option": "它們之間沒有區別"
+        },
+        {
+          "option": "調試器是針對硬體的；分析器用於軟體"
+        }
+      ]
+    },
+    {
+      "question": "「繼續」或「恢復」在偵錯器中有何作用？",
+      "options": [
+        {
+          "option": "進入下一行程式碼"
+        },
+        {
+          "option": "退出調試器並關閉應用程式"
+        },
+        {
+          "option": "從頭開始重新啟動程序"
+        },
+        {
+          "option": "復原程式執行直到遇到下一個斷點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個日誌記錄等級表明存在可能在將來導致問題的潛在問題？",
+      "options": [
+        {
+          "option": "致命的"
+        },
+        {
+          "option": "資訊"
+        },
+        {
+          "option": "警告",
+          "is_answer": true
+        },
+        {
+          "option": "偵錯"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「呼叫堆疊」？",
+      "options": [
+        {
+          "option": "執行期間遇到的所有錯誤的日誌"
+        },
+        {
+          "option": "提供給應用程式的所有使用者輸入的記錄"
+        },
+        {
+          "option": "已呼叫但尚未完成的活動子例程或函數的列表",
+          "is_answer": true
+        },
+        {
+          "option": "在目前作用域中定義的所有變數的列表"
+        }
+      ]
+    },
+    {
+      "question": "為什麼要使用分析器而不是調試器？",
+      "options": [
+        {
+          "option": "識別效能瓶頸和資源密集型程式碼",
+          "is_answer": true
+        },
+        {
+          "option": "在運行時更改變數的值"
+        },
+        {
+          "option": "逐行單步執行程式碼"
+        },
+        {
+          "option": "修復程式碼中的語法錯誤"
+        }
+      ]
+    },
+    {
+      "question": "斷點的目的是什麼？",
+      "options": [
+        {
+          "option": "自動將所有變數記錄到檔案中"
+        },
+        {
+          "option": "為了加快程式碼的執行速度"
+        },
+        {
+          "option": "在特定點暫停程序執行以進行檢查",
+          "is_answer": true
+        },
+        {
+          "option": "立即終止程序"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是用來提供一般操作資訊的常見日誌記錄等級？",
+      "options": [
+        {
+          "option": "追蹤"
+        },
+        {
+          "option": "資訊",
+          "is_answer": true
+        },
+        {
+          "option": "致命的"
+        },
+        {
+          "option": "偵錯"
+        }
+      ]
+    },
+    {
+      "question": "什麼是“遠端調試”？",
+      "options": [
+        {
+          "option": "透過將訊息列印到控制台來調試程式碼"
+        },
+        {
+          "option": "調試在不同機器或環境上運行的應用程式",
+          "is_answer": true
+        },
+        {
+          "option": "調試已經刪除的程式碼"
+        },
+        {
+          "option": "無需使用任何工具即可調試程式碼"
+        }
+      ]
+    },
+    {
+      "question": "使用哪個命令將變更儲存到本機儲存庫？",
+      "options": [
+        {
+          "option": "git新增"
+        },
+        {
+          "option": "儲存"
+        },
+        {
+          "option": "git 推送"
+        },
+        {
+          "option": "git 提交",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個命令創建一個新分支並立即切換到它？",
+      "options": [
+        {
+          "option": "git 結帳-b",
+          "is_answer": true
+        },
+        {
+          "option": "git分支"
+        },
+        {
+          "option": "git 切換到"
+        },
+        {
+          "option": "git 新分支"
+        }
+      ]
+    },
+    {
+      "question": ".gitignore 檔案的主要用途是什麼？",
+      "options": [
+        {
+          "option": "排除 Git 追蹤的特定文件",
+          "is_answer": true
+        },
+        {
+          "option": "忽略程式碼中的所有錯誤"
+        },
+        {
+          "option": "對其他人隱藏儲存庫"
+        },
+        {
+          "option": "從伺服器刪除文件"
+        }
+      ]
+    },
+    {
+      "question": "哪個命令將遠端儲存庫中的變更整合到目前分支中？",
+      "options": [
+        {
+          "option": "git 獲取"
+        },
+        {
+          "option": "git拉",
+          "is_answer": true
+        },
+        {
+          "option": "git合併"
+        },
+        {
+          "option": "git 推送"
+        }
+      ]
+    },
+    {
+      "question": "合併衝突期間會發生什麼事？",
+      "options": [
+        {
+          "option": "Git 無法自動解決文件內容的差異",
+          "is_answer": true
+        },
+        {
+          "option": "伺服器宕機了"
+        },
+        {
+          "option": "代碼有語法錯誤"
+        },
+        {
+          "option": "兩個用戶同時推播"
+        }
+      ]
+    },
+    {
+      "question": "使用哪個命令將本地提交上傳到遠端儲存庫？",
+      "options": [
+        {
+          "option": "git上傳"
+        },
+        {
+          "option": "git 推送",
+          "is_answer": true
+        },
+        {
+          "option": "git同步"
+        },
+        {
+          "option": "git 提交"
+        }
+      ]
+    },
+    {
+      "question": "「git merge」和「git rebase」之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "合併比變基更快"
+        },
+        {
+          "option": "Rebase 重寫專案歷史，而 merge 保留它",
+          "is_answer": true
+        },
+        {
+          "option": "合併建立一個新分支"
+        },
+        {
+          "option": "Rebase 刪除文件"
+        }
+      ]
+    },
+    {
+      "question": "哪個指令顯示工作目錄中文件的狀態？",
+      "options": [
+        {
+          "option": "git 狀態",
+          "is_answer": true
+        },
+        {
+          "option": "git 列表"
+        },
+        {
+          "option": "git 日誌"
+        },
+        {
+          "option": "git顯示"
+        }
+      ]
+    },
+    {
+      "question": "編寫提交訊息的最佳實踐是什麼？",
+      "options": [
+        {
+          "option": "僅使用數字"
+        },
+        {
+          "option": "寫長段落"
+        },
+        {
+          "option": "將它們留空"
+        },
+        {
+          "option": "保持簡潔和描述性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪個命令可以查看提交歷史記錄？",
+      "options": [
+        {
+          "option": "git 歷史記錄"
+        },
+        {
+          "option": "git 列表"
+        },
+        {
+          "option": "git 日誌",
+          "is_answer": true
+        },
+        {
+          "option": "git顯示"
+        }
+      ]
+    },
+    {
+      "question": "「git add」有什麼作用？",
+      "options": [
+        {
+          "option": "將變更推送到伺服器"
+        },
+        {
+          "option": "為下次提交暫存更改",
+          "is_answer": true
+        },
+        {
+          "option": "將更改提交到儲存庫"
+        },
+        {
+          "option": "刪除文件"
+        }
+      ]
+    },
+    {
+      "question": "哪個命令用於在分支之間切換？",
+      "options": [
+        {
+          "option": "git 切換分支"
+        },
+        {
+          "option": "git 結帳",
+          "is_answer": true
+        },
+        {
+          "option": "git 更改"
+        },
+        {
+          "option": "git 分支移動"
+        }
+      ]
+    },
+    {
+      "question": "Git 中的「遠端」是什麼？",
+      "options": [
+        {
+          "option": "託管在網際網路或網路上的儲存庫版本",
+          "is_answer": true
+        },
+        {
+          "option": "本地備份資料夾"
+        },
+        {
+          "option": "被刪除的分支"
+        },
+        {
+          "option": "臨時檔案"
+        }
+      ]
+    },
+    {
+      "question": "哪個指令建立一個新的儲存庫？",
+      "options": [
+        {
+          "option": "新建"
+        },
+        {
+          "option": "git 開始"
+        },
+        {
+          "option": "git初始化",
+          "is_answer": true
+        },
+        {
+          "option": "git 創建"
+        }
+      ]
+    },
+    {
+      "question": "「git分支」命令的目的是什麼？",
+      "options": [
+        {
+          "option": "推送程式碼"
+        },
+        {
+          "option": "刪除儲存庫"
+        },
+        {
+          "option": "合併程式碼"
+        },
+        {
+          "option": "列出、建立或刪除分支",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個指令用於放棄工作目錄中的變更？",
+      "options": [
+        {
+          "option": "git 撤銷"
+        },
+        {
+          "option": "git 刪除"
+        },
+        {
+          "option": "git checkout -- <文件>",
+          "is_answer": true
+        },
+        {
+          "option": "git 刪除"
+        }
+      ]
+    },
+    {
+      "question": "Git 中的「HEAD」指什麼？",
+      "options": [
+        {
+          "option": "使用者的計算機"
+        },
+        {
+          "option": "對目前分支中最新提交的引用",
+          "is_answer": true
+        },
+        {
+          "option": "主伺服器"
+        },
+        {
+          "option": "根目錄"
+        }
+      ]
+    },
+    {
+      "question": "哪個命令用於從遠端獲取更改而不合併？",
+      "options": [
+        {
+          "option": "git 獲取",
+          "is_answer": true
+        },
+        {
+          "option": "git同步"
+        },
+        {
+          "option": "git拉"
+        },
+        {
+          "option": "git 更新"
+        }
+      ]
+    },
+    {
+      "question": "Git 中的「提交」是什麼？",
+      "options": [
+        {
+          "option": "專案在特定時間點的快照",
+          "is_answer": true
+        },
+        {
+          "option": "網路連線"
+        },
+        {
+          "option": "一個備份文件"
+        },
+        {
+          "option": "一個分支名稱"
+        }
+      ]
+    },
+    {
+      "question": "如何解決合併衝突？",
+      "options": [
+        {
+          "option": "運行 git 重置"
+        },
+        {
+          "option": "刪除儲存庫"
+        },
+        {
+          "option": "重新啟動計算機"
+        },
+        {
+          "option": "手動編輯衝突文件並提交",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一項 SOLID 原則規定一個類別應該只有一個改變的理由？",
+      "options": [
+        {
+          "option": "里氏替換原則"
+        },
+        {
+          "option": "介面隔離原則"
+        },
+        {
+          "option": "開閉原理"
+        },
+        {
+          "option": "單一責任原則",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "軟體開發中的 DRY 原則代表什麼？",
+      "options": [
+        {
+          "option": "不要重複自己",
+          "is_answer": true
+        },
+        {
+          "option": "資料檢索率"
+        },
+        {
+          "option": "重複自己"
+        },
+        {
+          "option": "動態資源產量"
+        }
+      ]
+    },
+    {
+      "question": "KISS 原則的主要目標是什麼？",
+      "options": [
+        {
+          "option": "軟體結構知識"
+        },
+        {
+          "option": "保持簡單，愚蠢",
+          "is_answer": true
+        },
+        {
+          "option": "核心整合系統服務"
+        },
+        {
+          "option": "保持介面系統安全"
+        }
+      ]
+    },
+    {
+      "question": "哪一個 SOLID 原則顯示軟體實體應該對擴充開放，但對修改關閉？",
+      "options": [
+        {
+          "option": "開閉原理",
+          "is_answer": true
+        },
+        {
+          "option": "依賴倒置原則"
+        },
+        {
+          "option": "介面隔離原則"
+        },
+        {
+          "option": "單一責任原則"
+        }
+      ]
+    },
+    {
+      "question": "程式碼重構的主要目的是什麼？",
+      "options": [
+        {
+          "option": "在應用程式中新增功能"
+        },
+        {
+          "option": "僅修復安全漏洞"
+        },
+        {
+          "option": "改善內部結構而不改變外部行為",
+          "is_answer": true
+        },
+        {
+          "option": "優化硬體效能"
+        }
+      ]
+    },
+    {
+      "question": "哪一條原則規定超類別的物件應該可以用其子類別的物件替換而不破壞應用程式？",
+      "options": [
+        {
+          "option": "里氏替換原則",
+          "is_answer": true
+        },
+        {
+          "option": "依賴倒置原則"
+        },
+        {
+          "option": "介面隔離原則"
+        },
+        {
+          "option": "單一責任原則"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「代碼氣味」？",
+      "options": [
+        {
+          "option": "阻止編譯的語法錯誤"
+        },
+        {
+          "option": "伺服器中的硬體故障"
+        },
+        {
+          "option": "通常對應於系統中更深層問題的表面跡象",
+          "is_answer": true
+        },
+        {
+          "option": "資料庫的效能瓶頸"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SOLID 原則建議客戶端不應被迫依賴他們不使用的介面？",
+      "options": [
+        {
+          "option": "介面隔離原則",
+          "is_answer": true
+        },
+        {
+          "option": "依賴倒置原則"
+        },
+        {
+          "option": "單一責任原則"
+        },
+        {
+          "option": "開閉原理"
+        }
+      ]
+    },
+    {
+      "question": "進行程式碼審查的主要好處是什麼？",
+      "options": [
+        {
+          "option": "取代對文件的需求"
+        },
+        {
+          "option": "增加程式碼行數"
+        },
+        {
+          "option": "減少單元測試的需要"
+        },
+        {
+          "option": "識別錯誤並提高程式碼品質",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一條原則顯示高階模組不應依賴低階模組，而兩者都應依賴抽象？",
+      "options": [
+        {
+          "option": "單一責任原則"
+        },
+        {
+          "option": "里氏替換原則"
+        },
+        {
+          "option": "依賴倒置原則",
+          "is_answer": true
+        },
+        {
+          "option": "介面隔離原則"
+        }
+      ]
+    },
+    {
+      "question": "什麼是程式設計中的「神奇數字」？",
+      "options": [
+        {
+          "option": "產生隨機結果的數字"
+        },
+        {
+          "option": "用於加密的常數"
+        },
+        {
+          "option": "沒有明確解釋的硬編碼數值",
+          "is_answer": true
+        },
+        {
+          "option": "儲存記憶體位址的變數"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是重構過程中常用的技術？",
+      "options": [
+        {
+          "option": "硬編碼值"
+        },
+        {
+          "option": "增加複雜性"
+        },
+        {
+          "option": "提取方法",
+          "is_answer": true
+        },
+        {
+          "option": "刪除整個項目"
+        }
+      ]
+    },
+    {
+      "question": "「技術債」指什麼？",
+      "options": [
+        {
+          "option": "購買新硬體的成本"
+        },
+        {
+          "option": "花在文件上的時間"
+        },
+        {
+          "option": "現在選擇簡單的解決方案而不是更好的方法而導致額外返工的隱含成本",
+          "is_answer": true
+        },
+        {
+          "option": "軟體許可費所產生的債務"
+        }
+      ]
+    },
+    {
+      "question": "為什麼「死代碼」被認為對程式碼品質不利？",
+      "options": [
+        {
+          "option": "它會減慢CPU的執行速度"
+        },
+        {
+          "option": "它增加了維護工作量和混亂",
+          "is_answer": true
+        },
+        {
+          "option": "它會導致安全漏洞"
+        },
+        {
+          "option": "它消耗太多內存"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是乾淨程式碼的特徵？",
+      "options": [
+        {
+          "option": "高度複雜且神秘"
+        },
+        {
+          "option": "包含許多神奇的數字"
+        },
+        {
+          "option": "可讀、可維護",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏文檔"
+        }
+      ]
+    },
+    {
+      "question": "「程式碼審查」清單的目的是什麼？",
+      "options": [
+        {
+          "option": "取代自動化測試的需要"
+        },
+        {
+          "option": "確保一致性並遵守標準",
+          "is_answer": true
+        },
+        {
+          "option": "減緩開發流程"
+        },
+        {
+          "option": "增加錯誤數量"
+        }
+      ]
+    },
+    {
+      "question": "哪種做法有助於透過減少重複來保持程式碼整潔？",
+      "options": [
+        {
+          "option": "緊耦合"
+        },
+        {
+          "option": "硬編碼"
+        },
+        {
+          "option": "重構",
+          "is_answer": true
+        },
+        {
+          "option": "忽略警告"
+        }
+      ]
+    },
+    {
+      "question": "什麼是軟體設計中的「緊密耦合」？",
+      "options": [
+        {
+          "option": "當組件彼此獨立時"
+        },
+        {
+          "option": "當組件彼此高度依賴時",
+          "is_answer": true
+        },
+        {
+          "option": "當系統沒有bug時"
+        },
+        {
+          "option": "當程式碼完美優化後"
+        }
+      ]
+    },
+    {
+      "question": "遵循 SOLID 原則有下列哪些好處？",
+      "options": [
+        {
+          "option": "更輕鬆的維護和可擴展性",
+          "is_answer": true
+        },
+        {
+          "option": "程式碼複雜度增加"
+        },
+        {
+          "option": "硬體退化速度更快"
+        },
+        {
+          "option": "可讀性降低"
+        }
+      ]
+    },
+    {
+      "question": "在程式碼品質方面「單元測試」的主要目標是什麼？",
+      "options": [
+        {
+          "option": "測試整個系統效能"
+        },
+        {
+          "option": "檢查硬體相容性"
+        },
+        {
+          "option": "驗證各個組件是否如預期運作",
+          "is_answer": true
+        },
+        {
+          "option": "為程式碼編寫文檔"
+        }
+      ]
+    },
+    {
+      "question": "在 C++ 中，基底類別中「virtual」關鍵字的主要用途是什麼？",
+      "options": [
+        {
+          "option": "限制私人成員的訪問"
+        },
+        {
+          "option": "啟用動態多態性",
+          "is_answer": true
+        },
+        {
+          "option": "為了防止記憶體洩漏"
+        },
+        {
+          "option": "優化 CPU 緩存使用"
+        }
+      ]
+    }
+  ]
+}

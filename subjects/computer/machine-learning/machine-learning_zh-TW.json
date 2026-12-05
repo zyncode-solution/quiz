@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "在混淆矩陣中，誤報 (FP) 代表什麼？",
+      "options": [
+        {
+          "option": "模型預測為正，實際類別為正"
+        },
+        {
+          "option": "模型預測為負，但實際類別為正"
+        },
+        {
+          "option": "模型預測為負，實際類別為負"
+        },
+        {
+          "option": "模型預測為正，但實際類別為負",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一個指標被定義為正確預測的觀測值與總觀測值的比率？",
+      "options": [
+        {
+          "option": "F1-分數"
+        },
+        {
+          "option": "召回"
+        },
+        {
+          "option": "準確度",
+          "is_answer": true
+        },
+        {
+          "option": "精確度"
+        }
+      ]
+    },
+    {
+      "question": "精度的公式是什麼？",
+      "options": [
+        {
+          "option": "TP / (TP + FN)"
+        },
+        {
+          "option": "(TP + TN) / 總計"
+        },
+        {
+          "option": "TP / (FP + FN)"
+        },
+        {
+          "option": "TP / (TP + FP)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "召回率也稱為下列哪一項？",
+      "options": [
+        {
+          "option": "特異性"
+        },
+        {
+          "option": "精確度"
+        },
+        {
+          "option": "靈敏度",
+          "is_answer": true
+        },
+        {
+          "option": "準確度"
+        }
+      ]
+    },
+    {
+      "question": "F1-Score 是哪兩個指標的調和平均值？",
+      "options": [
+        {
+          "option": "準確度和精度"
+        },
+        {
+          "option": "召回率和特異性"
+        },
+        {
+          "option": "準確度和靈敏度"
+        },
+        {
+          "option": "準確率和召回率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ROC曲線繪製了什麼？",
+      "options": [
+        {
+          "option": "準確率與召回率"
+        },
+        {
+          "option": "真陽性率與準確率"
+        },
+        {
+          "option": "準確率與錯誤率"
+        },
+        {
+          "option": "真陽性率與假陽性率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在分類評估中 AUC 代表什麼？",
+      "options": [
+        {
+          "option": "分類區域"
+        },
+        {
+          "option": "平均曲線下"
+        },
+        {
+          "option": "曲線下面積",
+          "is_answer": true
+        },
+        {
+          "option": "曲線下精度"
+        }
+      ]
+    },
+    {
+      "question": "什麼時候準確率不是一個糟糕的分類指標？",
+      "options": [
+        {
+          "option": "當資料集平衡時"
+        },
+        {
+          "option": "當模型欠擬合時"
+        },
+        {
+          "option": "當資料集高度不平衡時",
+          "is_answer": true
+        },
+        {
+          "option": "當模型過度擬合時"
+        }
+      ]
+    },
+    {
+      "question": "在二元分類中，真陽性和假陰性的總和是多少？",
+      "options": [
+        {
+          "option": "實際陽性病例總數",
+          "is_answer": true
+        },
+        {
+          "option": "預測陽性病例總數"
+        },
+        {
+          "option": "實際負面個案總數"
+        },
+        {
+          "option": "預測陰性病例總數"
+        }
+      ]
+    },
+    {
+      "question": "哪個指標著重於最大限度地減少誤報？",
+      "options": [
+        {
+          "option": "準確度"
+        },
+        {
+          "option": "F1-分數"
+        },
+        {
+          "option": "精確度",
+          "is_answer": true
+        },
+        {
+          "option": "召回"
+        }
+      ]
+    },
+    {
+      "question": "AUC分數的範圍是多少？",
+      "options": [
+        {
+          "option": "0 到 100"
+        },
+        {
+          "option": "-1到1"
+        },
+        {
+          "option": "0 到無窮大"
+        },
+        {
+          "option": "0 到 1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當誤報成本非常高時，哪個指標最重要？",
+      "options": [
+        {
+          "option": "特異性"
+        },
+        {
+          "option": "準確度"
+        },
+        {
+          "option": "精確度"
+        },
+        {
+          "option": "召回",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "真陰性 (TN) 代表什麼？",
+      "options": [
+        {
+          "option": "模型錯誤地預測了正類"
+        },
+        {
+          "option": "模型錯誤地預測了負類"
+        },
+        {
+          "option": "模型正確預測負類",
+          "is_answer": true
+        },
+        {
+          "option": "模型正確預測了正類"
+        }
+      ]
+    },
+    {
+      "question": "隨機分類器的 AUC 分數值是多少？",
+      "options": [
+        {
+          "option": "1.0"
+        },
+        {
+          "option": "0.75"
+        },
+        {
+          "option": "0.0"
+        },
+        {
+          "option": "0.5",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是衡量模型辨識所有正例的能力的指標？",
+      "options": [
+        {
+          "option": "召回",
+          "is_answer": true
+        },
+        {
+          "option": "精確度"
+        },
+        {
+          "option": "特異性"
+        },
+        {
+          "option": "準確度"
+        }
+      ]
+    },
+    {
+      "question": "在混淆矩陣中，正確的預測位於哪裡？",
+      "options": [
+        {
+          "option": "底欄"
+        },
+        {
+          "option": "主對角線",
+          "is_answer": true
+        },
+        {
+          "option": "頂排"
+        },
+        {
+          "option": "非對角線"
+        }
+      ]
+    },
+    {
+      "question": "特異性的公式是什麼？",
+      "options": [
+        {
+          "option": "TN / (TN + FN)"
+        },
+        {
+          "option": "TP / (TP + FN)"
+        },
+        {
+          "option": "FP / (TN + FP)"
+        },
+        {
+          "option": "TN / (TN + FP)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當精確度和召回率都很重要時，哪個指標最適合評估模型？",
+      "options": [
+        {
+          "option": "準確度"
+        },
+        {
+          "option": "錯誤率"
+        },
+        {
+          "option": "F1-分數",
+          "is_answer": true
+        },
+        {
+          "option": "特異性"
+        }
+      ]
+    },
+    {
+      "question": "AUC 分數高表示什麼？",
+      "options": [
+        {
+          "option": "模型過度擬合"
+        },
+        {
+          "option": "模型有偏差"
+        },
+        {
+          "option": "模型性能更差"
+        },
+        {
+          "option": "區分類別時模型表現較好",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果模型預測一切都是正面的，那麼召回率會是多少？",
+      "options": [
+        {
+          "option": "1.0",
+          "is_answer": true
+        },
+        {
+          "option": "0.0"
+        },
+        {
+          "option": "0.5"
+        },
+        {
+          "option": "未定義"
+        }
+      ]
+    },
+    {
+      "question": "簡單線性迴歸的主要目標是什麼？",
+      "options": [
+        {
+          "option": "對單一自變數和因變數之間的關係進行建模",
+          "is_answer": true
+        },
+        {
+          "option": "降低資料集的維數"
+        },
+        {
+          "option": "基於相似性對資料點進行聚類"
+        },
+        {
+          "option": "將資料分類為離散類別"
+        }
+      ]
+    },
+    {
+      "question": "線性迴歸中的均方誤差 (MSE) 測量什麼？",
+      "options": [
+        {
+          "option": "預測值與實際值之間的誤差平方平均值",
+          "is_answer": true
+        },
+        {
+          "option": "特徵之間的相關係數"
+        },
+        {
+          "option": "自變數的方差"
+        },
+        {
+          "option": "預測值與實際值之間的絕對差"
+        }
+      ]
+    },
+    {
+      "question": "一般最小平方法 (OLS) 的用途是什麼？",
+      "options": [
+        {
+          "option": "最大化訓練資料的可能性"
+        },
+        {
+          "option": "計算成本函數的梯度"
+        },
+        {
+          "option": "對輸入資料執行特徵縮放"
+        },
+        {
+          "option": "透過最小化殘差平方和來估計線性迴歸模型的參數",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在多項式迴歸中，如何對變數之間的關係進行建模？",
+      "options": [
+        {
+          "option": "作為對數函數"
+        },
+        {
+          "option": "作為常數值"
+        },
+        {
+          "option": "作為自變數的 n 次多項式",
+          "is_answer": true
+        },
+        {
+          "option": "僅作為直線"
+        }
+      ]
+    },
+    {
+      "question": "簡單線性迴歸和多元線性迴歸之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "簡單迴歸僅用於分類"
+        },
+        {
+          "option": "多元迴歸使用多個自變量",
+          "is_answer": true
+        },
+        {
+          "option": "多元迴歸使用非線性方程"
+        },
+        {
+          "option": "多元迴歸不使用MSE"
+        }
+      ]
+    },
+    {
+      "question": "隨著模型的改進，成本函數值會發生什麼變化？",
+      "options": [
+        {
+          "option": "它增加了"
+        },
+        {
+          "option": "它隨機波動"
+        },
+        {
+          "option": "它減少了",
+          "is_answer": true
+        },
+        {
+          "option": "它保持不變"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是多元線性迴歸中的潛在問題？",
+      "options": [
+        {
+          "option": "非數字輸入數據"
+        },
+        {
+          "option": "缺乏數據點"
+        },
+        {
+          "option": "過度擬合單一特徵"
+        },
+        {
+          "option": "多重共線性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "線性迴歸方程中「偏差」項的用途是什麼？",
+      "options": [
+        {
+          "option": "更改線的斜率"
+        },
+        {
+          "option": "減少變數數量"
+        },
+        {
+          "option": "允許線條向上或向下移動",
+          "is_answer": true
+        },
+        {
+          "option": "標準化輸入特徵"
+        }
+      ]
+    },
+    {
+      "question": "在 OLS 的背景下，什麼是殘差？",
+      "options": [
+        {
+          "option": "自變數測量誤差"
+        },
+        {
+          "option": "輸入特徵的平方"
+        },
+        {
+          "option": "觀測值和預測值之間的差異",
+          "is_answer": true
+        },
+        {
+          "option": "分配給特徵的權重"
+        }
+      ]
+    },
+    {
+      "question": "為什麼多項式迴歸被視為線性迴歸的一種形式？",
+      "options": [
+        {
+          "option": "因為它的係數是線性的",
+          "is_answer": true
+        },
+        {
+          "option": "因為它產生一條直線"
+        },
+        {
+          "option": "因為它只使用一個變數"
+        },
+        {
+          "option": "因為它比線性迴歸簡單"
+        }
+      ]
+    },
+    {
+      "question": "梯度下降中的高學習率對迴歸有什麼影響？",
+      "options": [
+        {
+          "option": "使得模型更加準確"
+        },
+        {
+          "option": "它可能會導致演算法超出最小值",
+          "is_answer": true
+        },
+        {
+          "option": "它可以防止過度擬合"
+        },
+        {
+          "option": "它確保更快的收斂"
+        }
+      ]
+    },
+    {
+      "question": "哪一個圖通常用於可視化迴歸中的殘差？",
+      "options": [
+        {
+          "option": "殘差圖",
+          "is_answer": true
+        },
+        {
+          "option": "熱圖"
+        },
+        {
+          "option": "圓餅圖"
+        },
+        {
+          "option": "長條圖"
+        }
+      ]
+    },
+    {
+      "question": "R 平方在迴歸模型中代表什麼？",
+      "options": [
+        {
+          "option": "模型解釋的因變數中變異數的比例",
+          "is_answer": true
+        },
+        {
+          "option": "迴歸線的斜率"
+        },
+        {
+          "option": "模型的錯誤率"
+        },
+        {
+          "option": "使用的特徵數量"
+        }
+      ]
+    },
+    {
+      "question": "最小化成本函數的主要目標是什麼？",
+      "options": [
+        {
+          "option": "增加模型的複雜性"
+        },
+        {
+          "option": "最大化迭代次數"
+        },
+        {
+          "option": "找出最小化預測誤差的最佳權重",
+          "is_answer": true
+        },
+        {
+          "option": "為了減少訓練時間"
+        }
+      ]
+    },
+    {
+      "question": "在多元線性迴歸中，係數代表什麼？",
+      "options": [
+        {
+          "option": "模型總誤差"
+        },
+        {
+          "option": "迴歸線的截距"
+        },
+        {
+          "option": "因變數的變化對應於對應自變數的單位變化",
+          "is_answer": true
+        },
+        {
+          "option": "兩個自變數之間的相關性"
+        }
+      ]
+    },
+    {
+      "question": "在多元線性迴歸中加入不相關的特徵會有什麼影響？",
+      "options": [
+        {
+          "option": "它總是提高模型的準確性"
+        },
+        {
+          "option": "它減少了訓練時間"
+        },
+        {
+          "option": "對模型沒有影響"
+        },
+        {
+          "option": "它可能導致過度擬合並增加模型複雜性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種演算法通常用於優化線性迴歸中的權重？",
+      "options": [
+        {
+          "option": "K-均值"
+        },
+        {
+          "option": "梯度下降",
+          "is_answer": true
+        },
+        {
+          "option": "決策樹"
+        },
+        {
+          "option": "支援向量機"
+        }
+      ]
+    },
+    {
+      "question": "簡單線性迴歸方程式 y = mx + c 中的「截距」是什麼？",
+      "options": [
+        {
+          "option": "x 為零時 y 的值",
+          "is_answer": true
+        },
+        {
+          "option": "誤差項"
+        },
+        {
+          "option": "線的斜率"
+        },
+        {
+          "option": "自變數"
+        }
+      ]
+    },
+    {
+      "question": "與線性迴歸相比，使用多項式迴歸的主要優點是什麼？",
+      "options": [
+        {
+          "option": "計算速度更快"
+        },
+        {
+          "option": "它可以捕捉變數之間的非線性關係",
+          "is_answer": true
+        },
+        {
+          "option": "它需要更少的數據"
+        },
+        {
+          "option": "不太容易出現過度擬合"
+        }
+      ]
+    },
+    {
+      "question": "迴歸中的「同方差」一詞指的是什麼？",
+      "options": [
+        {
+          "option": "模型的非線性"
+        },
+        {
+          "option": "數據中存在異常值"
+        },
+        {
+          "option": "特徵之間的相關性"
+        },
+        {
+          "option": "所有等級自變數的誤差恆定方差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "誰在 1959 年創造了“機器學習”這個術語？",
+      "options": [
+        {
+          "option": "傑弗裡·辛頓"
+        },
+        {
+          "option": "湯姆·米切爾"
+        },
+        {
+          "option": "亞瑟塞繆爾",
+          "is_answer": true
+        },
+        {
+          "option": "艾倫圖靈"
+        }
+      ]
+    },
+    {
+      "question": "根據 Tom Mitchell 的說法，如果電腦程式在 T 中任務的表現透過以下方式改進，則可以說它可以從關於某類任務 T 和效能測量 P 的經驗 E 中學習：",
+      "options": [
+        {
+          "option": "中央處理器速度"
+        },
+        {
+          "option": "數據量"
+        },
+        {
+          "option": "體驗E",
+          "is_answer": true
+        },
+        {
+          "option": "記憶體大小"
+        }
+      ]
+    },
+    {
+      "question": "哪個領域被認為是人工智慧的子集？",
+      "options": [
+        {
+          "option": "資料庫管理"
+        },
+        {
+          "option": "硬體工程"
+        },
+        {
+          "option": "網路安全"
+        },
+        {
+          "option": "機器學習",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "深度學習是哪個領域的專門子領域？",
+      "options": [
+        {
+          "option": "電腦圖形學"
+        },
+        {
+          "option": "機器學習",
+          "is_answer": true
+        },
+        {
+          "option": "作業系統"
+        },
+        {
+          "option": "雲端運算"
+        }
+      ]
+    },
+    {
+      "question": "在監督式學習中，對訓練資料的首要要求是什麼？",
+      "options": [
+        {
+          "option": "未標記數據"
+        },
+        {
+          "option": "標記數據",
+          "is_answer": true
+        },
+        {
+          "option": "無數據"
+        },
+        {
+          "option": "隨機噪音"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的學習涉及代理與環境互動以最大化獎勵？",
+      "options": [
+        {
+          "option": "無監督學習"
+        },
+        {
+          "option": "強化學習",
+          "is_answer": true
+        },
+        {
+          "option": "聚類"
+        },
+        {
+          "option": "監督學習"
+        }
+      ]
+    },
+    {
+      "question": "無監督學習的主要目標是什麼？",
+      "options": [
+        {
+          "option": "分類"
+        },
+        {
+          "option": "預測標籤"
+        },
+        {
+          "option": "最大化獎勵"
+        },
+        {
+          "option": "尋找隱藏的模式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是監督學習任務的範例？",
+      "options": [
+        {
+          "option": "客戶區隔"
+        },
+        {
+          "option": "機器人導航"
+        },
+        {
+          "option": "垃圾郵件偵測",
+          "is_answer": true
+        },
+        {
+          "option": "降維"
+        }
+      ]
+    },
+    {
+      "question": "深度學習模型的主要靈感來自於：",
+      "options": [
+        {
+          "option": "經典邏輯"
+        },
+        {
+          "option": "生物神經網絡",
+          "is_answer": true
+        },
+        {
+          "option": "統計物理"
+        },
+        {
+          "option": "量子力學"
+        }
+      ]
+    },
+    {
+      "question": "在強化學習中，告訴代理人一個動作有多好的訊號是什麼？",
+      "options": [
+        {
+          "option": "標籤"
+        },
+        {
+          "option": "輸入"
+        },
+        {
+          "option": "特點"
+        },
+        {
+          "option": "獎勵",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種學習方法不需要目標變數？",
+      "options": [
+        {
+          "option": "深度學習"
+        },
+        {
+          "option": "監督學習"
+        },
+        {
+          "option": "強化學習"
+        },
+        {
+          "option": "無監督學習",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "深度學習與傳統機器學習有何不同？",
+      "options": [
+        {
+          "option": "數據大小"
+        },
+        {
+          "option": "硬體使用情況"
+        },
+        {
+          "option": "演算法類型"
+        },
+        {
+          "option": "神經網路深度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "聚類是一種常用技術，用於：",
+      "options": [
+        {
+          "option": "無監督學習",
+          "is_answer": true
+        },
+        {
+          "option": "回歸"
+        },
+        {
+          "option": "強化學習"
+        },
+        {
+          "option": "監督學習"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是強化學習的經典範例？",
+      "options": [
+        {
+          "option": "下棋",
+          "is_answer": true
+        },
+        {
+          "option": "將客戶分組"
+        },
+        {
+          "option": "影像分類"
+        },
+        {
+          "option": "預測房價"
+        }
+      ]
+    },
+    {
+      "question": "機器學習中演算法的主要功能是什麼？",
+      "options": [
+        {
+          "option": "管理記憶體"
+        },
+        {
+          "option": "從數據中學習",
+          "is_answer": true
+        },
+        {
+          "option": "顯示圖形"
+        },
+        {
+          "option": "儲存數據"
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了在資料集上訓練模型的過程？",
+      "options": [
+        {
+          "option": "學習",
+          "is_answer": true
+        },
+        {
+          "option": "連結"
+        },
+        {
+          "option": "偵錯"
+        },
+        {
+          "option": "編譯"
+        }
+      ]
+    },
+    {
+      "question": "在人工智慧中，「Agent」指的是什麼？",
+      "options": [
+        {
+          "option": "感知和行動的實體",
+          "is_answer": true
+        },
+        {
+          "option": "人類程式設計師"
+        },
+        {
+          "option": "儲存裝置"
+        },
+        {
+          "option": "一條網線"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是監督學習演算法？",
+      "options": [
+        {
+          "option": "K 均值聚類"
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "先驗演算法"
+        },
+        {
+          "option": "線性迴歸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Tom Mitchell 的定義中「績效衡量標準 P」的作用是什麼？",
+      "options": [
+        {
+          "option": "提高CPU速度"
+        },
+        {
+          "option": "定義演算法"
+        },
+        {
+          "option": "儲存數據"
+        },
+        {
+          "option": "評估任務成功",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個是人工智慧的核心組成部分？",
+      "options": [
+        {
+          "option": "類比信號處理"
+        },
+        {
+          "option": "機器學習",
+          "is_answer": true
+        },
+        {
+          "option": "手動數據輸入"
+        },
+        {
+          "option": "機械組裝"
+        }
+      ]
+    },
+    {
+      "question": "Logistic 迴歸中 Sigmoid 活化函數的主要用途是什麼？",
+      "options": [
+        {
+          "option": "將輸入特徵標準化為 -1 到 1 的範圍"
+        },
+        {
+          "option": "為深度神經網路引入非線性"
+        },
+        {
+          "option": "計算損失函數的梯度"
+        },
+        {
+          "option": "將輸入值對應到 0 到 1 之間的機率範圍",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種損失函數是邏輯迴歸中二元分類的標準？",
+      "options": [
+        {
+          "option": "平均絕對誤差"
+        },
+        {
+          "option": "鉸鏈損失"
+        },
+        {
+          "option": "二元交叉熵",
+          "is_answer": true
+        },
+        {
+          "option": "均方誤差"
+        }
+      ]
+    },
+    {
+      "question": "什麼定義了邏輯迴歸模型中的決策邊界？",
+      "options": [
+        {
+          "option": "權重為零的點"
+        },
+        {
+          "option": "所有輸入特徵的交集"
+        },
+        {
+          "option": "機率等於 0.5 的閾值",
+          "is_answer": true
+        },
+        {
+          "option": "sigmoid函數的最大值"
+        }
+      ]
+    },
+    {
+      "question": "在 One-vs-Rest (OvR) 多類別分類中，針對 N 個類別訓練了多少個模型？",
+      "options": [
+        {
+          "option": "N款",
+          "is_answer": true
+        },
+        {
+          "option": "N-1型號"
+        },
+        {
+          "option": "N/2 種型號"
+        },
+        {
+          "option": "N+1型號"
+        }
+      ]
+    },
+    {
+      "question": "當輸入 z 接近正無窮大時，Sigmoid 函數會發生什麼情況？",
+      "options": [
+        {
+          "option": "它變得未定義"
+        },
+        {
+          "option": "接近1",
+          "is_answer": true
+        },
+        {
+          "option": "接近0.5"
+        },
+        {
+          "option": "接近0"
+        }
+      ]
+    },
+    {
+      "question": "儘管邏輯迴歸用於分類，但為什麼仍被稱為“回歸”演算法？",
+      "options": [
+        {
+          "option": "因為它預測連續數值"
+        },
+        {
+          "option": "因為它使用平方誤差損失"
+        },
+        {
+          "option": "因為它使用線性函數對分類結果的機率進行建模",
+          "is_answer": true
+        },
+        {
+          "option": "因為它是基於線性迴歸原理"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是邏輯迴歸的關鍵假設？",
+      "options": [
+        {
+          "option": "輸入特徵必須服從常態分佈"
+        },
+        {
+          "option": "目標變數必須是連續的"
+        },
+        {
+          "option": "結果的對數幾率是輸入特徵的線性組合",
+          "is_answer": true
+        },
+        {
+          "option": "模型必須具有零偏差"
+        }
+      ]
+    },
+    {
+      "question": "在二元交叉熵中，如果預測機率為 0 但實際標籤為 1，懲罰是多少？",
+      "options": [
+        {
+          "option": "負懲罰"
+        },
+        {
+          "option": "零罰金"
+        },
+        {
+          "option": "罰一分"
+        },
+        {
+          "option": "無限懲罰",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Sigmoid函數的輸出範圍是多少？",
+      "options": [
+        {
+          "option": "(0, 1)",
+          "is_answer": true
+        },
+        {
+          "option": "（-無窮大，無窮大）"
+        },
+        {
+          "option": "(-1, 1)"
+        },
+        {
+          "option": "（0，無窮大）"
+        }
+      ]
+    },
+    {
+      "question": "哪一種最佳化演算法通常用於最小化邏輯迴歸中的成本函數？",
+      "options": [
+        {
+          "option": "K-均值"
+        },
+        {
+          "option": "梯度下降",
+          "is_answer": true
+        },
+        {
+          "option": "隨機森林"
+        },
+        {
+          "option": "反向傳播"
+        }
+      ]
+    },
+    {
+      "question": "在One-vs-Rest分類中，最終的類別預測是如何決定的？",
+      "options": [
+        {
+          "option": "通過平均所有機率分數"
+        },
+        {
+          "option": "透過選擇機率分數最低的類別"
+        },
+        {
+          "option": "透過選擇第一個輸出 1 的類"
+        },
+        {
+          "option": "透過選擇機率得分最高的類別",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "sigmoid 函數 σ(z) = 1 / (1 + e^-z) 中的「z」代表什麼？",
+      "options": [
+        {
+          "option": "最終機率輸出"
+        },
+        {
+          "option": "班級數"
+        },
+        {
+          "option": "輸入和權重的線性組合",
+          "is_answer": true
+        },
+        {
+          "option": "學習率"
+        }
+      ]
+    },
+    {
+      "question": "在邏輯迴歸中增加正規化參數（lambda）有什麼影響？",
+      "options": [
+        {
+          "option": "它迫使模型完美地擬合訓練數據"
+        },
+        {
+          "option": "它提高了學習率"
+        },
+        {
+          "option": "它透過懲罰大權重來減少過度擬合",
+          "is_answer": true
+        },
+        {
+          "option": "它增加了模型的複雜性"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是「一對多」方法的缺點？",
+      "options": [
+        {
+          "option": "它無法處理二元分類"
+        },
+        {
+          "option": "它可能導致各個分類器的資料集不平衡",
+          "is_answer": true
+        },
+        {
+          "option": "它比神經網路需要更多的內存"
+        },
+        {
+          "option": "它的計算成本比 Softmax 更高"
+        }
+      ]
+    },
+    {
+      "question": "在邏輯迴歸中，二維特徵空間的決策邊界是什麼？",
+      "options": [
+        {
+          "option": "一條曲線"
+        },
+        {
+          "option": "一條線",
+          "is_answer": true
+        },
+        {
+          "option": "一點"
+        },
+        {
+          "option": "一架飛機"
+        }
+      ]
+    },
+    {
+      "question": "二元交叉熵損失函數的主要目標是什麼？",
+      "options": [
+        {
+          "option": "增加模型的權重"
+        },
+        {
+          "option": "加快訓練過程"
+        },
+        {
+          "option": "最大化模型的準確性"
+        },
+        {
+          "option": "最小化預測機率和實際標籤之間的差異",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果 sigmoid 輸出為 0.7，則預測類別是什麼（假設閾值為 0.5）？",
+      "options": [
+        {
+          "option": "0級"
+        },
+        {
+          "option": "0.5級"
+        },
+        {
+          "option": "0.7級"
+        },
+        {
+          "option": "1級",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪個數學函數從線性迴歸導出邏輯迴歸模型？",
+      "options": [
+        {
+          "option": "Softmax函數"
+        },
+        {
+          "option": "ReLU函數"
+        },
+        {
+          "option": "tanh函數"
+        },
+        {
+          "option": "S形函數",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "術語“One-vs-Rest”在多類別分類中意味著什麼？",
+      "options": [
+        {
+          "option": "每個類別一個分類器，將其與所有其他類別區分開來",
+          "is_answer": true
+        },
+        {
+          "option": "一個分類器可以同時預測所有類別"
+        },
+        {
+          "option": "一個分類器適用於所有類別的組合"
+        },
+        {
+          "option": "一種分類器忽略除一類之外的所有類別"
+        }
+      ]
+    },
+    {
+      "question": "Sigmoid 函數 σ(z) 的導數是多少？",
+      "options": [
+        {
+          "option": "1 - σ(z)"
+        },
+        {
+          "option": "σ(z) * (1 - σ(z))",
+          "is_answer": true
+        },
+        {
+          "option": "σ(z) / (1 + σ(z))"
+        },
+        {
+          "option": "σ(z) * σ(z)"
+        }
+      ]
+    },
+    {
+      "question": "與均方誤差 (MSE) 相比，使用平均絕對誤差 (MAE) 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "對於大型資料集，MAE 更容易計算"
+        },
+        {
+          "option": "MAE 對異常值較穩健",
+          "is_answer": true
+        },
+        {
+          "option": "MAE 提供百分比誤差"
+        },
+        {
+          "option": "MAE 總是小於 MSE"
+        }
+      ]
+    },
+    {
+      "question": "哪一個指標是透過取預測值和實際值之間的平方差平均值的平方根來計算的？",
+      "options": [
+        {
+          "option": "均方根誤差 (RMSE)",
+          "is_answer": true
+        },
+        {
+          "option": "R 平方分數"
+        },
+        {
+          "option": "平均絕對誤差 (MAE)"
+        },
+        {
+          "option": "均方誤差 (MSE)"
+        }
+      ]
+    },
+    {
+      "question": "R 平方分數 1.0 表示什麼？",
+      "options": [
+        {
+          "option": "完美預測",
+          "is_answer": true
+        },
+        {
+          "option": "模型過度擬合"
+        },
+        {
+          "option": "沒有相關性"
+        },
+        {
+          "option": "負相關"
+        }
+      ]
+    },
+    {
+      "question": "為什麼均方誤差 (MSE) 對異常值敏感？",
+      "options": [
+        {
+          "option": "因為錯誤是絕對的"
+        },
+        {
+          "option": "因為誤差是平方根"
+        },
+        {
+          "option": "因為誤差是平方的",
+          "is_answer": true
+        },
+        {
+          "option": "因為誤差是平均的"
+        }
+      ]
+    },
+    {
+      "question": "哪一個指標與目標變數具有相同的單位？",
+      "options": [
+        {
+          "option": "MSE 和 RMSE"
+        },
+        {
+          "option": "R 平方和 MAE"
+        },
+        {
+          "option": "MAE 和 RMSE",
+          "is_answer": true
+        },
+        {
+          "option": "MSE 和 R 平方"
+        }
+      ]
+    },
+    {
+      "question": "如果所有錯誤加倍，MSE 會發生什麼？",
+      "options": [
+        {
+          "option": "MSE雙打"
+        },
+        {
+          "option": "MSE 增加 2 倍"
+        },
+        {
+          "option": "MSE 增加 4 倍",
+          "is_answer": true
+        },
+        {
+          "option": "MSE 維持不變"
+        }
+      ]
+    },
+    {
+      "question": "R 平方也稱為：",
+      "options": [
+        {
+          "option": "平均絕對偏差"
+        },
+        {
+          "option": "決定係數",
+          "is_answer": true
+        },
+        {
+          "option": "標準誤"
+        },
+        {
+          "option": "方差比"
+        }
+      ]
+    },
+    {
+      "question": "當您想要更嚴厲地懲罰大錯誤時，哪個指標最適合？",
+      "options": [
+        {
+          "option": "MAE"
+        },
+        {
+          "option": "中位數絕對誤差"
+        },
+        {
+          "option": "R平方"
+        },
+        {
+          "option": "均方誤差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果 R 平方為負，這代表什麼？",
+      "options": [
+        {
+          "option": "數據不是線性的"
+        },
+        {
+          "option": "模型過度擬合"
+        },
+        {
+          "option": "該模型比代表平均值的水平線更糟糕",
+          "is_answer": true
+        },
+        {
+          "option": "模型很完美"
+        }
+      ]
+    },
+    {
+      "question": "R平方的範圍是多少？",
+      "options": [
+        {
+          "option": "-1到1"
+        },
+        {
+          "option": "負無窮大到 1",
+          "is_answer": true
+        },
+        {
+          "option": "0 到無窮大"
+        },
+        {
+          "option": "0 到 1"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是平均誤差大小的衡量標準？",
+      "options": [
+        {
+          "option": "變異數"
+        },
+        {
+          "option": "MAE",
+          "is_answer": true
+        },
+        {
+          "option": "R平方"
+        },
+        {
+          "option": "均方誤差"
+        }
+      ]
+    },
+    {
+      "question": "MSE 和 RMSE 之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "RMSE 不受異常值的影響"
+        },
+        {
+          "option": "MSE 比 RMSE 更容易解釋"
+        },
+        {
+          "option": "RMSE 始終大於 MSE"
+        },
+        {
+          "option": "RMSE 是 MSE 的平方根",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在迴歸中，「殘差」代表什麼？",
+      "options": [
+        {
+          "option": "輸入資料的方差"
+        },
+        {
+          "option": "線的斜率"
+        },
+        {
+          "option": "實際值與預測值之間的差異",
+          "is_answer": true
+        },
+        {
+          "option": "模型的截距"
+        }
+      ]
+    },
+    {
+      "question": "哪個指標與規模無關？",
+      "options": [
+        {
+          "option": "R平方",
+          "is_answer": true
+        },
+        {
+          "option": "均方誤差"
+        },
+        {
+          "option": "均方根誤差"
+        },
+        {
+          "option": "MAE"
+        }
+      ]
+    },
+    {
+      "question": "如果一個模型的 MAE 為 5，另一個模型的 MAE 為 10，哪個模型比較好？",
+      "options": [
+        {
+          "option": "具有 MAE 5 的模型",
+          "is_answer": true
+        },
+        {
+          "option": "無法確定"
+        },
+        {
+          "option": "兩者都一樣好"
+        },
+        {
+          "option": "MAE 10 的模型"
+        }
+      ]
+    },
+    {
+      "question": "MSE的數學定義是什麼？",
+      "options": [
+        {
+          "option": "平均殘差的平方根"
+        },
+        {
+          "option": "殘差平方平均值",
+          "is_answer": true
+        },
+        {
+          "option": "絕對是殘差之和"
+        },
+        {
+          "option": "絕對殘差平均值"
+        }
+      ]
+    },
+    {
+      "question": "哪個指標對異常值最敏感？",
+      "options": [
+        {
+          "option": "中位數絕對誤差"
+        },
+        {
+          "option": "R平方"
+        },
+        {
+          "option": "MAE"
+        },
+        {
+          "option": "均方誤差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "R平方的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "總是負數"
+        },
+        {
+          "option": "這不是一個標準指標"
+        },
+        {
+          "option": "很難計算"
+        },
+        {
+          "option": "它可以隨著不相關特徵的添加而增加",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果模型預測所有輸入的目標變數的平均值，那麼 R 平方分數是多少？",
+      "options": [
+        {
+          "option": "0.5"
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "0",
+          "is_answer": true
+        },
+        {
+          "option": "-1"
+        }
+      ]
+    },
+    {
+      "question": "哪一個指標是透過取預測值和實際值之間的絕對差的平均值來計算的？",
+      "options": [
+        {
+          "option": "均方根誤差 (RMSE)"
+        },
+        {
+          "option": "均方誤差 (MSE)"
+        },
+        {
+          "option": "R平方"
+        },
+        {
+          "option": "平均絕對誤差 (MAE)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "機器學習正規化的主要目標是什麼？",
+      "options": [
+        {
+          "option": "徹底消除偏見"
+        },
+        {
+          "option": "增加訓練誤差"
+        },
+        {
+          "option": "透過懲罰模型複雜性來防止過度擬合",
+          "is_answer": true
+        },
+        {
+          "option": "將特徵數量減少到零"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的正規化添加係數的絕對值作為懲罰項？",
+      "options": [
+        {
+          "option": "L2（山脊）"
+        },
+        {
+          "option": "L1（套索）",
+          "is_answer": true
+        },
+        {
+          "option": "輟學"
+        },
+        {
+          "option": "彈性網"
+        }
+      ]
+    },
+    {
+      "question": "模型中的高方差通常與哪一種現象相關？",
+      "options": [
+        {
+          "option": "欠擬合"
+        },
+        {
+          "option": "過擬合",
+          "is_answer": true
+        },
+        {
+          "option": "複雜度低"
+        },
+        {
+          "option": "高偏差"
+        }
+      ]
+    },
+    {
+      "question": "L2（嶺）正規化的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "它增加了模型方差"
+        },
+        {
+          "option": "它將係數縮小到零，但很少精確到零",
+          "is_answer": true
+        },
+        {
+          "option": "它忽略了偏差與方差的權衡"
+        },
+        {
+          "option": "它強制係數恰好為零"
+        }
+      ]
+    },
+    {
+      "question": "彈性網路正規化是哪兩種技術的組合？",
+      "options": [
+        {
+          "option": "L1 和輟學"
+        },
+        {
+          "option": "偏差和方差"
+        },
+        {
+          "option": "L2 和提前停止"
+        },
+        {
+          "option": "L1 和 L2 正規化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當模型具有以下特徵時，就會發生欠擬合：",
+      "options": [
+        {
+          "option": "低偏差和低方差"
+        },
+        {
+          "option": "高偏差和低方差",
+          "is_answer": true
+        },
+        {
+          "option": "低偏差和高方差"
+        },
+        {
+          "option": "高偏差和高方差"
+        }
+      ]
+    },
+    {
+      "question": "隨著模型複雜性的增加，偏差會發生什麼變化？",
+      "options": [
+        {
+          "option": "偏差變為零"
+        },
+        {
+          "option": "偏差增加"
+        },
+        {
+          "option": "偏差減少",
+          "is_answer": true
+        },
+        {
+          "option": "偏差保持不變"
+        }
+      ]
+    },
+    {
+      "question": "哪一種正則化技術對於特徵選擇有用？",
+      "options": [
+        {
+          "option": "彈性網"
+        },
+        {
+          "option": "L1（套索）",
+          "is_answer": true
+        },
+        {
+          "option": "L2（山脊）"
+        },
+        {
+          "option": "數據增強"
+        }
+      ]
+    },
+    {
+      "question": "偏差-方差權衡的主要目的是什麼？",
+      "options": [
+        {
+          "option": "忽略測試錯誤"
+        },
+        {
+          "option": "徹底消除偏見"
+        },
+        {
+          "option": "最大化訓練準確率"
+        },
+        {
+          "option": "透過平衡偏差和變異數來最小化總誤差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在L2正則化中，懲罰項與什麼成正比？",
+      "options": [
+        {
+          "option": "係數的絕對值"
+        },
+        {
+          "option": "學習率的倒數"
+        },
+        {
+          "option": "係數大小的平方",
+          "is_answer": true
+        },
+        {
+          "option": "特徵數量"
+        }
+      ]
+    },
+    {
+      "question": "增加正規化參數（lambda）有什麼影響？",
+      "options": [
+        {
+          "option": "減少偏差和方差"
+        },
+        {
+          "option": "減少偏差，增加方差"
+        },
+        {
+          "option": "增加偏差，減少方差",
+          "is_answer": true
+        },
+        {
+          "option": "增加偏差和方差"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是高方差的症狀？",
+      "options": [
+        {
+          "option": "該模型在訓練資料上表現良好，但在測試資料上表現不佳",
+          "is_answer": true
+        },
+        {
+          "option": "該模型存在高偏差"
+        },
+        {
+          "option": "模型太簡單"
+        },
+        {
+          "option": "該模型在訓練和測試資料上都表現不佳"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 Elastic Net 通常優於 Lasso？",
+      "options": [
+        {
+          "option": "計算速度更快"
+        },
+        {
+          "option": "它更好地處理相關特徵",
+          "is_answer": true
+        },
+        {
+          "option": "它永遠不會將係數設為零"
+        },
+        {
+          "option": "它忽略了 L2 正規化"
+        }
+      ]
+    },
+    {
+      "question": "機器學習背景下的偏見是什麼？",
+      "options": [
+        {
+          "option": "模型對訓練集中小波動的敏感性"
+        },
+        {
+          "option": "模型中參數的數量"
+        },
+        {
+          "option": "所應用的正則化量"
+        },
+        {
+          "option": "用簡化模型逼近現實問題所引入的誤差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種正則化方法也稱為權重衰減？",
+      "options": [
+        {
+          "option": "彈性網"
+        },
+        {
+          "option": "輟學"
+        },
+        {
+          "option": "L1（套索）"
+        },
+        {
+          "option": "L2（山脊）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "造成高偏差的主要原因是什麼？",
+      "options": [
+        {
+          "option": "模型太複雜"
+        },
+        {
+          "option": "訓練資料太小"
+        },
+        {
+          "option": "模型太簡單，無法捕捉底層模式",
+          "is_answer": true
+        },
+        {
+          "option": "正規化參數太低"
+        }
+      ]
+    },
+    {
+      "question": "當使用 L1 正規化時，不太重要的特徵的係數會發生什麼？",
+      "options": [
+        {
+          "option": "它們被演算法忽略"
+        },
+        {
+          "option": "它們被驅動到恰好為零",
+          "is_answer": true
+        },
+        {
+          "option": "它們減少但仍不為零"
+        },
+        {
+          "option": "他們增加了"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是減少變異數的技術？",
+      "options": [
+        {
+          "option": "增加模型複雜性"
+        },
+        {
+          "option": "減少訓練數據"
+        },
+        {
+          "option": "加強正規化",
+          "is_answer": true
+        },
+        {
+          "option": "使用更多功能"
+        }
+      ]
+    },
+    {
+      "question": "L1 正規化對模型稀疏性有何影響？",
+      "options": [
+        {
+          "option": "它使模型變得密集"
+        },
+        {
+          "option": "它對稀疏性沒有影響"
+        },
+        {
+          "option": "它減少了稀疏性"
+        },
+        {
+          "option": "它增加了稀疏性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在偏差-方差權衡的背景下，「總誤差」由什麼組成？",
+      "options": [
+        {
+          "option": "偏差 + 變異數^2 + 誤差"
+        },
+        {
+          "option": "偏差^2 + 方差^2 + 噪聲"
+        },
+        {
+          "option": "偏差^2 + 變異數 + 不可約誤差",
+          "is_answer": true
+        },
+        {
+          "option": "偏差+方差+訓練誤差"
+        }
+      ]
+    },
+    {
+      "question": "哪種方法最適合在具有顯著異常值的數值資料集中填補缺失值？",
+      "options": [
+        {
+          "option": "眾數插補"
+        },
+        {
+          "option": "中位數插補",
+          "is_answer": true
+        },
+        {
+          "option": "零估算"
+        },
+        {
+          "option": "平均插補"
+        }
+      ]
+    },
+    {
+      "question": "應用最小-最大縮放後值的範圍是多少？",
+      "options": [
+        {
+          "option": "0 到 1",
+          "is_answer": true
+        },
+        {
+          "option": "平均值與標準差"
+        },
+        {
+          "option": "0 到無窮大"
+        },
+        {
+          "option": "-1到1"
+        }
+      ]
+    },
+    {
+      "question": "Z 分數標準化使用哪一種統計方法？",
+      "options": [
+        {
+          "option": "中位數和四分位數範圍"
+        },
+        {
+          "option": "平均值和標準差",
+          "is_answer": true
+        },
+        {
+          "option": "最小值和最大值"
+        },
+        {
+          "option": "眾數和方差"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術對異常值最敏感？",
+      "options": [
+        {
+          "option": "中位數插補"
+        },
+        {
+          "option": "常數值插補"
+        },
+        {
+          "option": "平均插補",
+          "is_answer": true
+        },
+        {
+          "option": "K 最近鄰插補"
+        }
+      ]
+    },
+    {
+      "question": "數據標準化的主要目的是什麼？",
+      "options": [
+        {
+          "option": "增加特徵數量"
+        },
+        {
+          "option": "刪除缺失值"
+        },
+        {
+          "option": "使功能達到共同的規模",
+          "is_answer": true
+        },
+        {
+          "option": "減少行數"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是異常值檢測的常用方法？",
+      "options": [
+        {
+          "option": "平均插補"
+        },
+        {
+          "option": "獨熱編碼"
+        },
+        {
+          "option": "Z分數法",
+          "is_answer": true
+        },
+        {
+          "option": "最小-最大縮放"
+        }
+      ]
+    },
+    {
+      "question": "Z 分數標準化後資料集的平均值會發生什麼變化？",
+      "options": [
+        {
+          "option": "它變成標準差"
+        },
+        {
+          "option": "就變成0了",
+          "is_answer": true
+        },
+        {
+          "option": "就變成1了"
+        },
+        {
+          "option": "它保持不變"
+        }
+      ]
+    },
+    {
+      "question": "哪一種插補方法使用最頻繁的值來填入缺失資料？",
+      "options": [
+        {
+          "option": "線性迴歸插補"
+        },
+        {
+          "option": "中位數插補"
+        },
+        {
+          "option": "眾數插補",
+          "is_answer": true
+        },
+        {
+          "option": "平均插補"
+        }
+      ]
+    },
+    {
+      "question": "在異常值的情況下，四分位數間距 (IQR) 方法可以識別什麼？",
+      "options": [
+        {
+          "option": "超出 1.5 * IQR 的值",
+          "is_answer": true
+        },
+        {
+          "option": "超出 0 到 1 範圍的值"
+        },
+        {
+          "option": "超出平均值的值"
+        },
+        {
+          "option": "缺少數據的值"
+        }
+      ]
+    },
+    {
+      "question": "為什麼對於 SVM 等演算法，標準化比歸一化更受青睞？",
+      "options": [
+        {
+          "option": "它刪除了缺失值"
+        },
+        {
+          "option": "計算速度更快"
+        },
+        {
+          "option": "它總是縮放到 0-1"
+        },
+        {
+          "option": "它可以更好地處理異常值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Z 分數標準化後資料集的標準差是多少？",
+      "options": [
+        {
+          "option": "1",
+          "is_answer": true
+        },
+        {
+          "option": "0"
+        },
+        {
+          "option": "0.5"
+        },
+        {
+          "option": "取決於原始數據"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是最小-最大縮放的缺點？",
+      "options": [
+        {
+          "option": "它需要更多內存"
+        },
+        {
+          "option": "它改變了分佈形狀"
+        },
+        {
+          "option": "它無法處理負數"
+        },
+        {
+          "option": "對異常值很敏感",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "用其他特徵的預測值來取代缺失值的過程是什麼？",
+      "options": [
+        {
+          "option": "基於模型的插補",
+          "is_answer": true
+        },
+        {
+          "option": "標準化"
+        },
+        {
+          "option": "刪除"
+        },
+        {
+          "option": "平均插補"
+        }
+      ]
+    },
+    {
+      "question": "哪種演算法受未縮放資料的影響最大？",
+      "options": [
+        {
+          "option": "隨機森林"
+        },
+        {
+          "option": "決策樹"
+        },
+        {
+          "option": "樸素貝葉斯"
+        },
+        {
+          "option": "K-最近鄰",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "刪除有缺失值的行有什麼影響？",
+      "options": [
+        {
+          "option": "資訊遺失",
+          "is_answer": true
+        },
+        {
+          "option": "提高準確性"
+        },
+        {
+          "option": "更好的擴展性"
+        },
+        {
+          "option": "更快的訓練"
+        }
+      ]
+    },
+    {
+      "question": "當資料不服從高斯分佈時，哪種縮放方法最好？",
+      "options": [
+        {
+          "option": "Z 分數標準化"
+        },
+        {
+          "option": "最小-最大縮放",
+          "is_answer": true
+        },
+        {
+          "option": "紀錄轉換"
+        },
+        {
+          "option": "以上都不是"
+        }
+      ]
+    },
+    {
+      "question": "異常值檢測的主要目標是什麼？",
+      "options": [
+        {
+          "option": "標準化數據集"
+        },
+        {
+          "option": "識別異常數據點",
+          "is_answer": true
+        },
+        {
+          "option": "填補缺失值"
+        },
+        {
+          "option": "降低維度"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是異常值檢測的可靠統計資料？",
+      "options": [
+        {
+          "option": "變異數"
+        },
+        {
+          "option": "平均值"
+        },
+        {
+          "option": "中位數",
+          "is_answer": true
+        },
+        {
+          "option": "標準差"
+        }
+      ]
+    },
+    {
+      "question": "Z 分數的公式是什麼？",
+      "options": [
+        {
+          "option": "(x + 平均值) / 標準差"
+        },
+        {
+          "option": "(x * 平均值) / 標準差"
+        },
+        {
+          "option": "(x - 標準差) / 平均值"
+        },
+        {
+          "option": "(x - 平均值) / 標準差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種插補方法適合分類資料？",
+      "options": [
+        {
+          "option": "Z 分數插補"
+        },
+        {
+          "option": "眾數插補",
+          "is_answer": true
+        },
+        {
+          "option": "平均插補"
+        },
+        {
+          "option": "中位數插補"
+        }
+      ]
+    },
+    {
+      "question": "機器學習中堅持方法的主要目的是什麼？",
+      "options": [
+        {
+          "option": "評估模型在未見過的數據上的性能",
+          "is_answer": true
+        },
+        {
+          "option": "提高演算法的訓練速度"
+        },
+        {
+          "option": "消除超參數調整的需要"
+        },
+        {
+          "option": "減少訓練資料集的偏差"
+        }
+      ]
+    },
+    {
+      "question": "在 K 重交叉驗證中，資料集會發生什麼？",
+      "options": [
+        {
+          "option": "它被簡化為單一驗證集"
+        },
+        {
+          "option": "按目標變數值排序"
+        },
+        {
+          "option": "重複了K次"
+        },
+        {
+          "option": "分成K個大小相等的折疊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼在分類任務中分層 K-Fold 優於標準 K-Fold？",
+      "options": [
+        {
+          "option": "它保留每個類別的樣本百分比",
+          "is_answer": true
+        },
+        {
+          "option": "它降低了計算複雜度"
+        },
+        {
+          "option": "它允許模型更快地收斂"
+        },
+        {
+          "option": "它可以防止訓練集上的過度擬合"
+        }
+      ]
+    },
+    {
+      "question": "留一交叉驗證 (LOOCV) 的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "對於大型資料集來說計算成本很高",
+          "is_answer": true
+        },
+        {
+          "option": "需要大量的驗證集"
+        },
+        {
+          "option": "它會導致模型出現高偏差"
+        },
+        {
+          "option": "它不使用所有數據進行訓練"
+        }
+      ]
+    },
+    {
+      "question": "機器學習中常用的典型訓練測試分流比是多少？",
+      "options": [
+        {
+          "option": "10% 訓練和 90% 測試"
+        },
+        {
+          "option": "99% 訓練和 1% 測試"
+        },
+        {
+          "option": "80% 訓練和 20% 測試",
+          "is_answer": true
+        },
+        {
+          "option": "50% 訓練和 50% 測試"
+        }
+      ]
+    },
+    {
+      "question": "哪種重採樣技術最適合小型資料集？",
+      "options": [
+        {
+          "option": "保留法"
+        },
+        {
+          "option": "留一交叉驗證",
+          "is_answer": true
+        },
+        {
+          "option": "大 K 折（例如 K=2）"
+        },
+        {
+          "option": "隨機二次取樣"
+        }
+      ]
+    },
+    {
+      "question": "K 折交叉驗證中的「K」代表什麼？",
+      "options": [
+        {
+          "option": "目標變數中的類別數"
+        },
+        {
+          "option": "資料分為子集的數量",
+          "is_answer": true
+        },
+        {
+          "option": "資料集中的特徵數量"
+        },
+        {
+          "option": "訓練的迭代次數"
+        }
+      ]
+    },
+    {
+      "question": "K 折交叉驗證之前對資料洗牌的主要目的是什麼？",
+      "options": [
+        {
+          "option": "加快訓練過程"
+        },
+        {
+          "option": "確保折疊代表整體分佈",
+          "is_answer": true
+        },
+        {
+          "option": "增加資料集的大小"
+        },
+        {
+          "option": "減少特徵數量"
+        }
+      ]
+    },
+    {
+      "question": "如果模型在訓練資料上表現良好，但在測試資料上表現不佳，則可能會遇到以下問題：",
+      "options": [
+        {
+          "option": "過擬合",
+          "is_answer": true
+        },
+        {
+          "option": "欠擬合"
+        },
+        {
+          "option": "高偏差"
+        },
+        {
+          "option": "資料外洩"
+        }
+      ]
+    },
+    {
+      "question": "與單一訓練測試分割相比，使用交叉驗證的主要好處是什麼？",
+      "options": [
+        {
+          "option": "它提供了對模型性能更穩健的估計",
+          "is_answer": true
+        },
+        {
+          "option": "它需要更少的內存"
+        },
+        {
+          "option": "計算總是更快"
+        },
+        {
+          "option": "它保證模型不會過度擬合"
+        }
+      ]
+    },
+    {
+      "question": "在驗證的背景下，什麼是「資料外洩」？",
+      "options": [
+        {
+          "option": "測試集中的資訊影響訓練過程",
+          "is_answer": true
+        },
+        {
+          "option": "模型未能收斂"
+        },
+        {
+          "option": "在模型中使用太多特徵"
+        },
+        {
+          "option": "從訓練集中刪除行"
+        }
+      ]
+    },
+    {
+      "question": "哪一種驗證方法的計算成本最高？",
+      "options": [
+        {
+          "option": "10 倍交叉驗證"
+        },
+        {
+          "option": "留一交叉驗證",
+          "is_answer": true
+        },
+        {
+          "option": "5折交叉驗證"
+        },
+        {
+          "option": "保留法"
+        }
+      ]
+    },
+    {
+      "question": "訓練測試分割中「random_state」參數的用途是什麼？",
+      "options": [
+        {
+          "option": "確保分割的重現性",
+          "is_answer": true
+        },
+        {
+          "option": "隨機化資料順序"
+        },
+        {
+          "option": "為了平衡班級"
+        },
+        {
+          "option": "增加測試集大小"
+        }
+      ]
+    },
+    {
+      "question": "使用 K-Fold 時，最終的效能指標通常是多少？",
+      "options": [
+        {
+          "option": "所有折疊分數的總和"
+        },
+        {
+          "option": "第一疊的分數"
+        },
+        {
+          "option": "最後折疊的分數"
+        },
+        {
+          "option": "所有 K 次折疊的平均得分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是保留方法的缺點？",
+      "options": [
+        {
+          "option": "不適合回歸任務"
+        },
+        {
+          "option": "需要訓練多個模型"
+        },
+        {
+          "option": "評估在很大程度上取決於測試集中最終出現的數據點",
+          "is_answer": true
+        },
+        {
+          "option": "對於大型資料集來說太慢了"
+        }
+      ]
+    },
+    {
+      "question": "如果 K 設定為等於 K 重交叉驗證中的樣本數，會發生什麼情況？",
+      "options": [
+        {
+          "option": "它變成了一個簡單的訓練-測試分割"
+        },
+        {
+          "option": "模型不會訓練"
+        },
+        {
+          "option": "準確率始終為 100%"
+        },
+        {
+          "option": "它變成了留一法交叉驗證",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在分層抽樣中，折疊是如何創建的？",
+      "options": [
+        {
+          "option": "透過隨機分配樣本到折疊"
+        },
+        {
+          "option": "透過維持每個折疊中的類別分佈",
+          "is_answer": true
+        },
+        {
+          "option": "透過對資料進行排序並依序拆分"
+        },
+        {
+          "option": "透過僅選擇多數類別樣本"
+        }
+      ]
+    },
+    {
+      "question": "在交叉驗證過程中，通常會使用哪一個指標來評估分類模型？",
+      "options": [
+        {
+          "option": "R平方"
+        },
+        {
+          "option": "準確度",
+          "is_answer": true
+        },
+        {
+          "option": "均方誤差"
+        },
+        {
+          "option": "平均絕對誤差"
+        }
+      ]
+    },
+    {
+      "question": "使用驗證集的主要優點是什麼？",
+      "options": [
+        {
+          "option": "調整超參數而不過度擬合測試集",
+          "is_answer": true
+        },
+        {
+          "option": "取代交叉驗證的需要"
+        },
+        {
+          "option": "增加訓練資料大小"
+        },
+        {
+          "option": "加快模型訓練速度"
+        }
+      ]
+    },
+    {
+      "question": "交叉驗證可以用於時間序列資料嗎？",
+      "options": [
+        {
+          "option": "不，因為時間序列資料沒有標籤"
+        },
+        {
+          "option": "是的，但前提是資料被打亂"
+        },
+        {
+          "option": "不，由於時間依賴性，標準 K-Fold 不適合",
+          "is_answer": true
+        },
+        {
+          "option": "是的，這是標準方法"
+        }
+      ]
+    },
+    {
+      "question": "哪種編碼技術為特徵中的每個唯一類別建立一個新的二進位列？",
+      "options": [
+        {
+          "option": "序數編碼"
+        },
+        {
+          "option": "二進位編碼"
+        },
+        {
+          "option": "標籤編碼"
+        },
+        {
+          "option": "一次性編碼",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "對標稱資料使用標籤編碼的主要風險是什麼？",
+      "options": [
+        {
+          "option": "模型假設人為的順序",
+          "is_answer": true
+        },
+        {
+          "option": "記憶體溢出"
+        },
+        {
+          "option": "資料遺失"
+        },
+        {
+          "option": "增加維度"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種統計工具來識別數值特徵之間的線性關係？",
+      "options": [
+        {
+          "option": "混淆矩陣"
+        },
+        {
+          "option": "特徵重要性圖"
+        },
+        {
+          "option": "協方差矩陣"
+        },
+        {
+          "option": "相關矩陣",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "降維的主要目的是什麼？",
+      "options": [
+        {
+          "option": "增加更多功能"
+        },
+        {
+          "option": "刪除目標變數"
+        },
+        {
+          "option": "增加數據噪音"
+        },
+        {
+          "option": "降低計算複雜度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種技術通常用於透過將資料投影到正交軸來降維？",
+      "options": [
+        {
+          "option": "主成分分析（PCA）",
+          "is_answer": true
+        },
+        {
+          "option": "一次性編碼"
+        },
+        {
+          "option": "標籤編碼"
+        },
+        {
+          "option": "標準化"
+        }
+      ]
+    },
+    {
+      "question": "當 One-Hot 編碼應用於高基數分類特徵時，特徵空間會發生什麼？",
+      "options": [
+        {
+          "option": "維數顯著增加",
+          "is_answer": true
+        },
+        {
+          "option": "維度減少"
+        },
+        {
+          "option": "數據標準化"
+        },
+        {
+          "option": "模型精度始終在提高"
+        }
+      ]
+    },
+    {
+      "question": "哪一種編碼方法最適合順序很重要的有序資料？",
+      "options": [
+        {
+          "option": "二進位編碼"
+        },
+        {
+          "option": "一次性編碼"
+        },
+        {
+          "option": "序數編碼",
+          "is_answer": true
+        },
+        {
+          "option": "哈希編碼"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「維度詛咒」？",
+      "options": [
+        {
+          "option": "無法使用GPU"
+        },
+        {
+          "option": "由於功能太多而導致性能下降",
+          "is_answer": true
+        },
+        {
+          "option": "編碼期間資料遺失"
+        },
+        {
+          "option": "小數據集上的過度擬合"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是特徵提取技術？",
+      "options": [
+        {
+          "option": "主成分分析",
+          "is_answer": true
+        },
+        {
+          "option": "一次性編碼"
+        },
+        {
+          "option": "最小-最大縮放"
+        },
+        {
+          "option": "標籤編碼"
+        }
+      ]
+    },
+    {
+      "question": "在相關矩陣中，值為 1 表示什麼？",
+      "options": [
+        {
+          "option": "完美正相關",
+          "is_answer": true
+        },
+        {
+          "option": "完全負相關"
+        },
+        {
+          "option": "反比關係"
+        },
+        {
+          "option": "沒有相關性"
+        }
+      ]
+    },
+    {
+      "question": "哪種編碼技術最適合處理具有大量類別的分類變數？",
+      "options": [
+        {
+          "option": "序數編碼"
+        },
+        {
+          "option": "一次性編碼"
+        },
+        {
+          "option": "標籤編碼"
+        },
+        {
+          "option": "目標編碼",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "特徵工程的主要目標是什麼？",
+      "options": [
+        {
+          "option": "提高模型性能",
+          "is_answer": true
+        },
+        {
+          "option": "添加隨機噪音"
+        },
+        {
+          "option": "降低模型的可解釋性"
+        },
+        {
+          "option": "增加訓練時間"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是資料集中多重共線性的結果？",
+      "options": [
+        {
+          "option": "提高模型精度"
+        },
+        {
+          "option": "不穩定的係數估計",
+          "is_answer": true
+        },
+        {
+          "option": "自動特徵選擇"
+        },
+        {
+          "option": "減少訓練時間"
+        }
+      ]
+    },
+    {
+      "question": "特徵分析中熱圖的用途是什麼？",
+      "options": [
+        {
+          "option": "縮放數值數據"
+        },
+        {
+          "option": "減少尺寸"
+        },
+        {
+          "option": "可視化相關矩陣",
+          "is_answer": true
+        },
+        {
+          "option": "編碼分類資料"
+        }
+      ]
+    },
+    {
+      "question": "哪一種編碼方法為每個類別分配一個唯一的整數？",
+      "options": [
+        {
+          "option": "一次性編碼"
+        },
+        {
+          "option": "標籤編碼",
+          "is_answer": true
+        },
+        {
+          "option": "二進位編碼"
+        },
+        {
+          "option": "哈希編碼"
+        }
+      ]
+    },
+    {
+      "question": "處理數值特徵中缺失值的常用方法是什麼？",
+      "options": [
+        {
+          "option": "一次性編碼"
+        },
+        {
+          "option": "標籤編碼"
+        },
+        {
+          "option": "平均數或中位數插補",
+          "is_answer": true
+        },
+        {
+          "option": "刪除所有行"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術透過選擇相關特徵的子集來降低維度？",
+      "options": [
+        {
+          "option": "特徵選擇",
+          "is_answer": true
+        },
+        {
+          "option": "一次性編碼"
+        },
+        {
+          "option": "特徵提取"
+        },
+        {
+          "option": "標準化"
+        }
+      ]
+    },
+    {
+      "question": "特徵提取相對於特徵選擇的主要優點是什麼？",
+      "options": [
+        {
+          "option": "需要較少的計算"
+        },
+        {
+          "option": "更容易解釋"
+        },
+        {
+          "option": "建立新的資訊特徵",
+          "is_answer": true
+        },
+        {
+          "option": "保留原有特色"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 One-Hot 編碼的潛在問題？",
+      "options": [
+        {
+          "option": "訂單遺失"
+        },
+        {
+          "option": "虛擬變數陷阱",
+          "is_answer": true
+        },
+        {
+          "option": "資料遺失"
+        },
+        {
+          "option": "歸一化誤差"
+        }
+      ]
+    },
+    {
+      "question": "相關係數為0表示什麼？",
+      "options": [
+        {
+          "option": "強烈的負相關關係"
+        },
+        {
+          "option": "沒有線性關係",
+          "is_answer": true
+        },
+        {
+          "option": "強烈的正向關係"
+        },
+        {
+          "option": "完美關係"
+        }
+      ]
+    },
+    {
+      "question": "決策樹中最頂層的節點叫什麼？",
+      "options": [
+        {
+          "option": "根節點",
+          "is_answer": true
+        },
+        {
+          "option": "分支節點"
+        },
+        {
+          "option": "葉節點"
+        },
+        {
+          "option": "內部節點"
+        }
+      ]
+    },
+    {
+      "question": "決策樹中的哪個節點代表最終輸出或分類？",
+      "options": [
+        {
+          "option": "根節點"
+        },
+        {
+          "option": "葉節點",
+          "is_answer": true
+        },
+        {
+          "option": "決策節點"
+        },
+        {
+          "option": "父節點"
+        }
+      ]
+    },
+    {
+      "question": "決策樹剪枝的主要目的是什麼？",
+      "options": [
+        {
+          "option": "增加樹的深度"
+        },
+        {
+          "option": "增加訓練時間"
+        },
+        {
+          "option": "防止過度擬合",
+          "is_answer": true
+        },
+        {
+          "option": "降低準確度"
+        }
+      ]
+    },
+    {
+      "question": "CART 演算法使用哪個指標來決定最佳分割？",
+      "options": [
+        {
+          "option": "熵"
+        },
+        {
+          "option": "基尼雜質",
+          "is_answer": true
+        },
+        {
+          "option": "資訊增益"
+        },
+        {
+          "option": "變異數減少"
+        }
+      ]
+    },
+    {
+      "question": "基尼雜質值為 0 表示什麼？",
+      "options": [
+        {
+          "option": "純節點",
+          "is_answer": true
+        },
+        {
+          "option": "隨機分類"
+        },
+        {
+          "option": "最大雜質含量"
+        },
+        {
+          "option": "高不確定性"
+        }
+      ]
+    },
+    {
+      "question": "資訊增益基於以下概念：",
+      "options": [
+        {
+          "option": "標準差"
+        },
+        {
+          "option": "熵",
+          "is_answer": true
+        },
+        {
+          "option": "均方誤差"
+        },
+        {
+          "option": "基尼雜質"
+        }
+      ]
+    },
+    {
+      "question": "當資料集變得更加均勻時，熵會發生什麼變化？",
+      "options": [
+        {
+          "option": "它保持不變"
+        },
+        {
+          "option": "就變成了無限"
+        },
+        {
+          "option": "它增加了"
+        },
+        {
+          "option": "它減少了",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是降低決策樹複雜度的技術？",
+      "options": [
+        {
+          "option": "特徵縮放"
+        },
+        {
+          "option": "提升"
+        },
+        {
+          "option": "套袋"
+        },
+        {
+          "option": "修剪",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在決策樹中，什麼是內部節點？",
+      "options": [
+        {
+          "option": "僅起始節點"
+        },
+        {
+          "option": "分裂成更多分支的節點",
+          "is_answer": true
+        },
+        {
+          "option": "沒有子節點的節點"
+        },
+        {
+          "option": "最終輸出節點"
+        }
+      ]
+    },
+    {
+      "question": "二元分類問題的基尼雜質的最大值是多少？",
+      "options": [
+        {
+          "option": "0.75"
+        },
+        {
+          "option": "0.25"
+        },
+        {
+          "option": "1.0"
+        },
+        {
+          "option": "0.5",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種演算法使用資訊增益作為分裂標準？",
+      "options": [
+        {
+          "option": "K-均值"
+        },
+        {
+          "option": "車"
+        },
+        {
+          "option": "ID3",
+          "is_answer": true
+        },
+        {
+          "option": "隨機森林"
+        }
+      ]
+    },
+    {
+      "question": "非常深的決策樹有什麼作用？",
+      "options": [
+        {
+          "option": "過度擬合的風險很高",
+          "is_answer": true
+        },
+        {
+          "option": "更快的訓練"
+        },
+        {
+          "option": "欠擬合的風險很高"
+        },
+        {
+          "option": "更好的概括"
+        }
+      ]
+    },
+    {
+      "question": "熵是以下指標的量測：",
+      "options": [
+        {
+          "option": "雜質或紊亂",
+          "is_answer": true
+        },
+        {
+          "option": "記憶體使用情況"
+        },
+        {
+          "option": "準確度"
+        },
+        {
+          "option": "速度"
+        }
+      ]
+    },
+    {
+      "question": "刪除決策節點的子節點的過程叫什麼？",
+      "options": [
+        {
+          "option": "訓練"
+        },
+        {
+          "option": "測試"
+        },
+        {
+          "option": "分裂"
+        },
+        {
+          "option": "修剪",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是樹木生長的停止標準？",
+      "options": [
+        {
+          "option": "最大熵"
+        },
+        {
+          "option": "最小數據點"
+        },
+        {
+          "option": "最小基尼雜質"
+        },
+        {
+          "option": "最大樹木深度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "決策樹可用於：",
+      "options": [
+        {
+          "option": "僅分類"
+        },
+        {
+          "option": "僅聚類"
+        },
+        {
+          "option": "僅回歸"
+        },
+        {
+          "option": "分類和回歸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分類樹中的葉節點包含什麼？",
+      "options": [
+        {
+          "option": "機率分佈"
+        },
+        {
+          "option": "特徵值"
+        },
+        {
+          "option": "分割閾值"
+        },
+        {
+          "option": "類別標籤",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果一個節點是純節點，它的熵是多少？",
+      "options": [
+        {
+          "option": "1"
+        },
+        {
+          "option": "無限"
+        },
+        {
+          "option": "0.5"
+        },
+        {
+          "option": "0",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一個參數有助於控制樹的大小？",
+      "options": [
+        {
+          "option": "最小雜質減少量"
+        },
+        {
+          "option": "以上所有"
+        },
+        {
+          "option": "最大深度",
+          "is_answer": true
+        },
+        {
+          "option": "最小樣本分割"
+        }
+      ]
+    },
+    {
+      "question": "決策樹的主要優點是什麼？",
+      "options": [
+        {
+          "option": "計算成本高"
+        },
+        {
+          "option": "對異常值敏感"
+        },
+        {
+          "option": "需要數據標準化"
+        },
+        {
+          "option": "易於解釋和可視化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "隨機森林中裝袋的主要目的是什麼？",
+      "options": [
+        {
+          "option": "透過對多個模型進行平均來減少方差",
+          "is_answer": true
+        },
+        {
+          "option": "增加模型的偏差"
+        },
+        {
+          "option": "消除對訓練資料的需要"
+        },
+        {
+          "option": "強制模型過度擬合"
+        }
+      ]
+    },
+    {
+      "question": "OOB 錯誤在隨機森林中代表什麼？",
+      "options": [
+        {
+          "option": "越界錯誤"
+        },
+        {
+          "option": "最佳引導錯誤"
+        },
+        {
+          "option": "袋外錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "超出基數錯誤"
+        }
+      ]
+    },
+    {
+      "question": "“n_estimators”超參數如何影響隨機森林？",
+      "options": [
+        {
+          "option": "它定義了要考慮的特徵數量"
+        },
+        {
+          "option": "它定義了森林中樹木的數量",
+          "is_answer": true
+        },
+        {
+          "option": "它定義了模型的學習率"
+        },
+        {
+          "option": "它定義了每棵樹的最大深度"
+        }
+      ]
+    },
+    {
+      "question": "在隨機森林中增加「max_深度」有什麼影響？",
+      "options": [
+        {
+          "option": "它減少了森林中樹木的數量"
+        },
+        {
+          "option": "它迫使模型成為線性迴歸器"
+        },
+        {
+          "option": "減少模型訓練時間"
+        },
+        {
+          "option": "它增加了複雜性和過度擬合的風險",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪種技術為隨機森林中的每棵樹創建不同的資料子集？",
+      "options": [
+        {
+          "option": "梯度提升"
+        },
+        {
+          "option": "自舉",
+          "is_answer": true
+        },
+        {
+          "option": "特徵縮放"
+        },
+        {
+          "option": "交叉驗證"
+        }
+      ]
+    },
+    {
+      "question": "隨著樹數量的增加，OOB 錯誤會發生什麼情況？",
+      "options": [
+        {
+          "option": "它呈指數級增長"
+        },
+        {
+          "option": "立即變成零"
+        },
+        {
+          "option": "無論樹木如何，它都保持不變"
+        },
+        {
+          "option": "一般會趨於穩定或下降",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼隨機森林被視為一種整合方法？",
+      "options": [
+        {
+          "option": "因為它不需要訓練數據"
+        },
+        {
+          "option": "因為它只使用一棵大決策樹"
+        },
+        {
+          "option": "因為它是一種神經網絡"
+        },
+        {
+          "option": "因為它結合了多個決策樹的預測",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用 OOB 樣本的主要好處是什麼？",
+      "options": [
+        {
+          "option": "它們用於更快地訓練模型"
+        },
+        {
+          "option": "它們增加了樹木的深度"
+        },
+        {
+          "option": "它們取代了對驗證集的需求"
+        },
+        {
+          "option": "它們提供了測試誤差的無偏估計",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在隨機森林中，「Bootstrap」指的是什麼？",
+      "options": [
+        {
+          "option": "置換取樣",
+          "is_answer": true
+        },
+        {
+          "option": "取樣無需更換"
+        },
+        {
+          "option": "從資料集中刪除異常值"
+        },
+        {
+          "option": "按目標值對資料排序"
+        }
+      ]
+    },
+    {
+      "question": "哪一個超參數控制分割時考慮的最大特徵數量？",
+      "options": [
+        {
+          "option": "最小樣本分割"
+        },
+        {
+          "option": "最大深度"
+        },
+        {
+          "option": "最大特徵數",
+          "is_answer": true
+        },
+        {
+          "option": "n_估計器"
+        }
+      ]
+    },
+    {
+      "question": "如果「max_depth」設定為 None 會發生什麼事？",
+      "options": [
+        {
+          "option": "該模型將僅使用一項特徵"
+        },
+        {
+          "option": "模型將立即停止訓練"
+        },
+        {
+          "option": "一棵樹將只有一個節點"
+        },
+        {
+          "option": "擴展節點直到所有葉子都是純的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "隨機森林通常對下列哪一項具有穩健性？",
+      "options": [
+        {
+          "option": "高偏差"
+        },
+        {
+          "option": "異常值"
+        },
+        {
+          "option": "缺失資料"
+        },
+        {
+          "option": "過擬合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Bagging 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它減少了偏見"
+        },
+        {
+          "option": "它減少了方差",
+          "is_answer": true
+        },
+        {
+          "option": "它提高了訓練速度"
+        },
+        {
+          "option": "它使模型可解釋"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是隨機森林的超參數？",
+      "options": [
+        {
+          "option": "激活函數"
+        },
+        {
+          "option": "學習率"
+        },
+        {
+          "option": "最小樣本葉",
+          "is_answer": true
+        },
+        {
+          "option": "隱藏層"
+        }
+      ]
+    },
+    {
+      "question": "Bootstrap 聚合中的「聚合」是什麼意思？",
+      "options": [
+        {
+          "option": "組合多個模型的結果",
+          "is_answer": true
+        },
+        {
+          "option": "對訓練集進行排序"
+        },
+        {
+          "option": "刪除冗餘數據"
+        },
+        {
+          "option": "增加特徵數量"
+        }
+      ]
+    },
+    {
+      "question": "如果n_estimators設定為100，則建構多少棵樹？",
+      "options": [
+        {
+          "option": "50"
+        },
+        {
+          "option": "100",
+          "is_answer": true
+        },
+        {
+          "option": "10"
+        },
+        {
+          "option": "1"
+        }
+      ]
+    },
+    {
+      "question": "設定“max_深度”的主要目的是什麼？",
+      "options": [
+        {
+          "option": "加快資料載入過程"
+        },
+        {
+          "option": "增加特徵數量"
+        },
+        {
+          "option": "讓樹盡可能長得深"
+        },
+        {
+          "option": "防止樹木長得太深而過度擬合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種演算法是標準隨機森林的基礎學習器？",
+      "options": [
+        {
+          "option": "決策樹",
+          "is_answer": true
+        },
+        {
+          "option": "K-最近鄰"
+        },
+        {
+          "option": "支援向量機"
+        },
+        {
+          "option": "線性迴歸"
+        }
+      ]
+    },
+    {
+      "question": "Bagging 對模型變異數的結果是什麼？",
+      "options": [
+        {
+          "option": "它使方差無窮大"
+        },
+        {
+          "option": "它增加了方差"
+        },
+        {
+          "option": "它減少了方差",
+          "is_answer": true
+        },
+        {
+          "option": "它對方差沒有影響"
+        }
+      ]
+    },
+    {
+      "question": "在隨機森林中，「隨機」指的是什麼？",
+      "options": [
+        {
+          "option": "輸出標籤的隨機洗牌"
+        },
+        {
+          "option": "隨機選擇超參數"
+        },
+        {
+          "option": "隨機選擇特徵和資料樣本",
+          "is_answer": true
+        },
+        {
+          "option": "權重的隨機初始化"
+        }
+      ]
+    },
+    {
+      "question": "Boosting 整合技術的主要目標是什麼？",
+      "options": [
+        {
+          "option": "將弱學習者轉變為強學習者",
+          "is_answer": true
+        },
+        {
+          "option": "執行降維"
+        },
+        {
+          "option": "並行化訓練過程"
+        },
+        {
+          "option": "減少單一模型的方差"
+        }
+      ]
+    },
+    {
+      "question": "在AdaBoost中，錯誤分類實例的權重是如何更新的？",
+      "options": [
+        {
+          "option": "增加以使它們在下一個迭代中更加重要",
+          "is_answer": true
+        },
+        {
+          "option": "保持不變"
+        },
+        {
+          "option": "減少忽視他們"
+        },
+        {
+          "option": "設定為零"
+        }
+      ]
+    },
+    {
+      "question": "梯度增強機 (GBM) 使用什麼來最小化損失函數？",
+      "options": [
+        {
+          "option": "隨機森林抽樣"
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "K-均值聚類"
+        },
+        {
+          "option": "梯度下降",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪些功能讓 XGBoost 比傳統 GBM 更快？",
+      "options": [
+        {
+          "option": "刪除所有正規化"
+        },
+        {
+          "option": "僅使用線性模型"
+        },
+        {
+          "option": "僅使用裝袋"
+        },
+        {
+          "option": "樹建構的平行處理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LightGBM 相對於 XGBoost 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "層次樹生長"
+        },
+        {
+          "option": "逐葉樹生長可加速訓練速度",
+          "is_answer": true
+        },
+        {
+          "option": "記憶體消耗較高"
+        },
+        {
+          "option": "缺乏 GPU 支援"
+        }
+      ]
+    },
+    {
+      "question": "CatBoost 如何處理分類特徵？",
+      "options": [
+        {
+          "option": "自動使用目標編碼",
+          "is_answer": true
+        },
+        {
+          "option": "要求對所有內容進行 one-hot 編碼"
+        },
+        {
+          "option": "完全無視他們"
+        },
+        {
+          "option": "將它們轉換為隨機噪聲"
+        }
+      ]
+    },
+    {
+      "question": "在Boosting中，学习率（收缩）的作用是什么？",
+      "options": [
+        {
+          "option": "增加樹木數量"
+        },
+        {
+          "option": "隨機化數據"
+        },
+        {
+          "option": "擴大每棵新樹的貢獻",
+          "is_answer": true
+        },
+        {
+          "option": "儘早停止訓練"
+        }
+      ]
+    },
+    {
+      "question": "如果不进行正则化，以下哪项是 Boosting 中的常见问题？",
+      "options": [
+        {
+          "option": "低方差"
+        },
+        {
+          "option": "欠擬合"
+        },
+        {
+          "option": "過擬合",
+          "is_answer": true
+        },
+        {
+          "option": "高偏差"
+        }
+      ]
+    },
+    {
+      "question": "梯度提升中通常使用的基学习器是什么？",
+      "options": [
+        {
+          "option": "決策樹",
+          "is_answer": true
+        },
+        {
+          "option": "支援向量機"
+        },
+        {
+          "option": "神經網路"
+        },
+        {
+          "option": "線性迴歸"
+        }
+      ]
+    },
+    {
+      "question": "梯度提升中的「梯度」指的是什麼？",
+      "options": [
+        {
+          "option": "損失函數的梯度",
+          "is_answer": true
+        },
+        {
+          "option": "輸入資料的斜率"
+        },
+        {
+          "option": "演算法的速度"
+        },
+        {
+          "option": "樹木數量"
+        }
+      ]
+    },
+    {
+      "question": "哪種 boosting 演算法是專門為有效處理分類變數而設計的？",
+      "options": [
+        {
+          "option": "貓助推器",
+          "is_answer": true
+        },
+        {
+          "option": "XGBoost"
+        },
+        {
+          "option": "阿達助推器"
+        },
+        {
+          "option": "膠質母細胞瘤"
+        }
+      ]
+    },
+    {
+      "question": "boosting 演算法中「提前停止」的目的是什麼？",
+      "options": [
+        {
+          "option": "當驗證分數停止提高時停止，以防止過度擬合",
+          "is_answer": true
+        },
+        {
+          "option": "為了加快訓練速度"
+        },
+        {
+          "option": "提高學習率"
+        },
+        {
+          "option": "減少特徵數量"
+        }
+      ]
+    },
+    {
+      "question": "XGBoost 如何處理缺失值？",
+      "options": [
+        {
+          "option": "了解每個節點缺失值的最佳方向",
+          "is_answer": true
+        },
+        {
+          "option": "拋出錯誤"
+        },
+        {
+          "option": "將它們替換為均值"
+        },
+        {
+          "option": "刪除所有有缺失值的行"
+        }
+      ]
+    },
+    {
+      "question": "Bagging 和 Boosting 之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "Bagging 僅使用決策樹"
+        },
+        {
+          "option": "Boosting 僅使用線性模型"
+        },
+        {
+          "option": "Boosting 是順序的，Bagging 是並行的",
+          "is_answer": true
+        },
+        {
+          "option": "Boosting 是並行的，Bagging 是順序的"
+        }
+      ]
+    },
+    {
+      "question": "XGBoost 中的哪一個參數控制樹的複雜度？",
+      "options": [
+        {
+          "option": "學習率"
+        },
+        {
+          "option": "子樣本"
+        },
+        {
+          "option": "最大深度",
+          "is_answer": true
+        },
+        {
+          "option": "n_估計器"
+        }
+      ]
+    },
+    {
+      "question": "在 boosting 中增加「n_estimators」參數有什麼影響？",
+      "options": [
+        {
+          "option": "降低模型複雜度"
+        },
+        {
+          "option": "始終提高性能"
+        },
+        {
+          "option": "增加序列模型的數量",
+          "is_answer": true
+        },
+        {
+          "option": "減少訓練時間"
+        }
+      ]
+    },
+    {
+      "question": "LightGBM 使用哪種技術來減少記憶體使用？",
+      "options": [
+        {
+          "option": "基於梯度的一側採樣 (GOSS)",
+          "is_answer": true
+        },
+        {
+          "option": "隨機抽樣"
+        },
+        {
+          "option": "樹木修剪"
+        },
+        {
+          "option": "特徵裝袋"
+        }
+      ]
+    },
+    {
+      "question": "boosting 損失函數的主要目標是什麼？",
+      "options": [
+        {
+          "option": "隨機化訓練數據"
+        },
+        {
+          "option": "增加模型尺寸"
+        },
+        {
+          "option": "選擇最佳特徵"
+        },
+        {
+          "option": "測量預測值和實際值之間的差異",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼 CatBoost 被認為對過度擬合具有穩健性？",
+      "options": [
+        {
+          "option": "它忽略所有分類特徵"
+        },
+        {
+          "option": "它使用有序提升",
+          "is_answer": true
+        },
+        {
+          "option": "它不使用正則化"
+        },
+        {
+          "option": "它只使用一棵樹"
+        }
+      ]
+    },
+    {
+      "question": "梯度增强中的“子采样”参数控制什么？",
+      "options": [
+        {
+          "option": "要使用的功能數量"
+        },
+        {
+          "option": "樹木數量"
+        },
+        {
+          "option": "用於擬合各個基礎學習器的樣本比例",
+          "is_answer": true
+        },
+        {
+          "option": "學習率"
+        }
+      ]
+    },
+    {
+      "question": "K 最近鄰 (KNN) 演算法的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "它是一種參數化的熱切學習演算法"
+        },
+        {
+          "option": "主要用於無監督聚類"
+        },
+        {
+          "option": "它是一種非參數、惰性學習演算法",
+          "is_answer": true
+        },
+        {
+          "option": "建立模型需要一個訓練階段"
+        }
+      ]
+    },
+    {
+      "question": "哪一個距離量測相當於 L2 範數？",
+      "options": [
+        {
+          "option": "曼哈頓距離"
+        },
+        {
+          "option": "歐氏距離",
+          "is_answer": true
+        },
+        {
+          "option": "餘弦相似度"
+        },
+        {
+          "option": "p=1 時的閔可夫斯基距離"
+        }
+      ]
+    },
+    {
+      "question": "當 KNN 中 K 增加時，決策邊界會發生什麼變化？",
+      "options": [
+        {
+          "option": "事情變得更加複雜"
+        },
+        {
+          "option": "對噪音變得更加敏感"
+        },
+        {
+          "option": "變得更加光滑",
+          "is_answer": true
+        },
+        {
+          "option": "它保持不變"
+        }
+      ]
+    },
+    {
+      "question": "KNN 中的「維度詛咒」引起的主要問題是什麼？",
+      "options": [
+        {
+          "option": "隨著維度的增加，距離測量變得不再那麼有意義",
+          "is_answer": true
+        },
+        {
+          "option": "準確性總是隨著更多特徵而提高"
+        },
+        {
+          "option": "特徵越多，演算法越快"
+        },
+        {
+          "option": "該模型需要更少的內存"
+        }
+      ]
+    },
+    {
+      "question": "哪種距離測量也稱為計程車幾何？",
+      "options": [
+        {
+          "option": "p=2 時的閔可夫斯基距離"
+        },
+        {
+          "option": "曼哈頓距離",
+          "is_answer": true
+        },
+        {
+          "option": "歐氏距離"
+        },
+        {
+          "option": "切比雪夫距離"
+        }
+      ]
+    },
+    {
+      "question": "在閔可夫斯基距離中，參數「p」代表什麼？",
+      "options": [
+        {
+          "option": "特徵的權重"
+        },
+        {
+          "option": "維數"
+        },
+        {
+          "option": "鄰居數量"
+        },
+        {
+          "option": "規範的順序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在應用 KNN 之前減輕維數災難的常用技術是什麼？",
+      "options": [
+        {
+          "option": "使用更大的數據集"
+        },
+        {
+          "option": "增加鄰居數量"
+        },
+        {
+          "option": "更改距離測量"
+        },
+        {
+          "option": "降維（例如，PCA）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果 KNN 中 K=1，訓練資料上可能的結果是什麼？",
+      "options": [
+        {
+          "option": "欠擬合"
+        },
+        {
+          "option": "高偏差"
+        },
+        {
+          "option": "過擬合",
+          "is_answer": true
+        },
+        {
+          "option": "完美概括"
+        }
+      ]
+    },
+    {
+      "question": "為什麼特徵縮放（歸一化/標準化）對 KNN 很重要？",
+      "options": [
+        {
+          "option": "因為KNN是基於樹的"
+        },
+        {
+          "option": "因為KNN是基於梯度的"
+        },
+        {
+          "option": "因為KNN是基於距離的",
+          "is_answer": true
+        },
+        {
+          "option": "因為 KNN 是基於機率的"
+        }
+      ]
+    },
+    {
+      "question": "KNN 在預測階段的計算複雜度是多少？",
+      "options": [
+        {
+          "option": "O(logN)"
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(N^2)"
+        },
+        {
+          "option": "O(N)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 KNN 的缺點？",
+      "options": [
+        {
+          "option": "預測時速度非常快"
+        },
+        {
+          "option": "大型資料集的記憶體使用率較高",
+          "is_answer": true
+        },
+        {
+          "option": "很容易理解"
+        },
+        {
+          "option": "它不需要培訓"
+        }
+      ]
+    },
+    {
+      "question": "KNN 如何處理分類變數？",
+      "options": [
+        {
+          "option": "它們必須被編碼（例如 One-Hot 編碼）",
+          "is_answer": true
+        },
+        {
+          "option": "他們被忽視"
+        },
+        {
+          "option": "KNN 在本地處理它們"
+        },
+        {
+          "option": "它們會自動轉換為浮點數"
+        }
+      ]
+    },
+    {
+      "question": "如果選擇 K 等於資料點總數會發生什麼？",
+      "options": [
+        {
+          "option": "該模型將始終預測多數類別",
+          "is_answer": true
+        },
+        {
+          "option": "該模型將非常準確"
+        },
+        {
+          "option": "模型將無法運行"
+        },
+        {
+          "option": "模型會過度擬合"
+        }
+      ]
+    },
+    {
+      "question": "在閔可夫斯基距離中，p=2 代表什麼？",
+      "options": [
+        {
+          "option": "曼哈頓距離"
+        },
+        {
+          "option": "歐氏距離",
+          "is_answer": true
+        },
+        {
+          "option": "漢明距離"
+        },
+        {
+          "option": "切比雪夫距離"
+        }
+      ]
+    },
+    {
+      "question": "異常值對 KNN 有何影響？",
+      "options": [
+        {
+          "option": "它們沒有任何作用"
+        },
+        {
+          "option": "他們提高了模型的準確性"
+        },
+        {
+          "option": "他們使模型更快"
+        },
+        {
+          "option": "它們可以顯著影響預測",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是選擇最優 K 的常用方法？",
+      "options": [
+        {
+          "option": "隨機選擇"
+        },
+        {
+          "option": "交叉驗證",
+          "is_answer": true
+        },
+        {
+          "option": "根據特徵數量選擇K"
+        },
+        {
+          "option": "總是選擇K=1"
+        }
+      ]
+    },
+    {
+      "question": "使用加權 KNN 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它消除了對 K 的需要"
+        },
+        {
+          "option": "它需要更少的內存"
+        },
+        {
+          "option": "近鄰影響力較大",
+          "is_answer": true
+        },
+        {
+          "option": "它比標準 KNN 更快"
+        }
+      ]
+    },
+    {
+      "question": "在 KNN 中，「惰性學習」一詞意味著什麼？",
+      "options": [
+        {
+          "option": "模型學習速度非常緩慢"
+        },
+        {
+          "option": "此模型效率低下"
+        },
+        {
+          "option": "模型不儲存數據"
+        },
+        {
+          "option": "沒有明確的訓練階段",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種距離測量最適合只有少數特徵相關的高維度資料？",
+      "options": [
+        {
+          "option": "曼哈頓距離",
+          "is_answer": true
+        },
+        {
+          "option": "餘弦相似度"
+        },
+        {
+          "option": "歐氏距離"
+        },
+        {
+          "option": "閔可夫斯基距離"
+        }
+      ]
+    },
+    {
+      "question": "當K很大時KNN的結果是什麼？",
+      "options": [
+        {
+          "option": "過擬合"
+        },
+        {
+          "option": "對噪音高度敏感"
+        },
+        {
+          "option": "欠擬合",
+          "is_answer": true
+        },
+        {
+          "option": "高方差"
+        }
+      ]
+    },
+    {
+      "question": "支援向量機 (SVM) 的主要目標是什麼？",
+      "options": [
+        {
+          "option": "找到使類別之間的間隔最大化的最佳超平面",
+          "is_answer": true
+        },
+        {
+          "option": "最小化預測的均方誤差"
+        },
+        {
+          "option": "降低輸入特徵空間的維數"
+        },
+        {
+          "option": "將資料點聚類為 K 個不同的群組"
+        }
+      ]
+    },
+    {
+      "question": "哪些資料點負責定義 SVM 中超平面的位置？",
+      "options": [
+        {
+          "option": "異常值"
+        },
+        {
+          "option": "質心"
+        },
+        {
+          "option": "支援向量",
+          "is_answer": true
+        },
+        {
+          "option": "隨機樣本"
+        }
+      ]
+    },
+    {
+      "question": "Soft Margin SVM 中的「C」參數控制什麼？",
+      "options": [
+        {
+          "option": "模型中使用的內核數量"
+        },
+        {
+          "option": "邊際最大化和誤差最小化之間的權衡",
+          "is_answer": true
+        },
+        {
+          "option": "變換後的特徵空間的維度"
+        },
+        {
+          "option": "優化演算法的學習率"
+        }
+      ]
+    },
+    {
+      "question": "SVM 中核子技巧的目的是什麼？",
+      "options": [
+        {
+          "option": "降低模型的計算複雜度"
+        },
+        {
+          "option": "標準化輸入特徵"
+        },
+        {
+          "option": "將輸入資料映射到高維空間，使其線性可分",
+          "is_answer": true
+        },
+        {
+          "option": "透過消除雜訊來防止過度擬合"
+        }
+      ]
+    },
+    {
+      "question": "當 SVM 中的“C”參數非常大時會發生什麼？",
+      "options": [
+        {
+          "option": "模型變得更容易欠擬合"
+        },
+        {
+          "option": "模型嚴重懲罰錯誤分類，導致邊緣縮小",
+          "is_answer": true
+        },
+        {
+          "option": "此模型預設使用線性核"
+        },
+        {
+          "option": "該模型忽略錯誤分類以實現更大的裕度"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 SVM 中常用的核函數？",
+      "options": [
+        {
+          "option": "對數函數"
+        },
+        {
+          "option": "平方根函數"
+        },
+        {
+          "option": "指數衰減函數"
+        },
+        {
+          "option": "徑向基底函數 (RBF)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SVM中的margin是多少？",
+      "options": [
+        {
+          "option": "超平面與任一類的最近數據點之間的距離",
+          "is_answer": true
+        },
+        {
+          "option": "支援向量總數"
+        },
+        {
+          "option": "特徵空間的維數"
+        },
+        {
+          "option": "分類器的錯誤率"
+        }
+      ]
+    },
+    {
+      "question": "在硬邊距 SVM 中，關於資料的假設是什麼？",
+      "options": [
+        {
+          "option": "數據必須是非線性的"
+        },
+        {
+          "option": "數據必須包含噪聲"
+        },
+        {
+          "option": "數據必須完全線性可分",
+          "is_answer": true
+        },
+        {
+          "option": "數據必須標準化"
+        }
+      ]
+    },
+    {
+      "question": "RBF 核中 gamma 參數的作用是什麼？",
+      "options": [
+        {
+          "option": "它定義了單一訓練實例的範圍；值越高意味著距離越近",
+          "is_answer": true
+        },
+        {
+          "option": "它直接控制邊距寬度"
+        },
+        {
+          "option": "它縮放輸入特徵"
+        },
+        {
+          "option": "它決定了支持向量的數量"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 SVM 被認為是一種穩健演算法？",
+      "options": [
+        {
+          "option": "因為它最大化了邊際，降低了過度擬合的風險",
+          "is_answer": true
+        },
+        {
+          "option": "因為它總是比神經網路快"
+        },
+        {
+          "option": "因為它只適用於小數據集"
+        },
+        {
+          "option": "因為它不需要任何參數調整"
+        }
+      ]
+    },
+    {
+      "question": "SVM 的對偶公式有何用途？",
+      "options": [
+        {
+          "option": "增加輸入特徵的數量"
+        },
+        {
+          "option": "以 3D 形式視覺化數據"
+        },
+        {
+          "option": "使用拉格朗日乘子和核子技巧解決最佳化問題",
+          "is_answer": true
+        },
+        {
+          "option": "減少班級數量"
+        }
+      ]
+    },
+    {
+      "question": "SVM 的缺點是什麼？",
+      "options": [
+        {
+          "option": "在非常大的資料集上計算成本很高",
+          "is_answer": true
+        },
+        {
+          "option": "它無法處理非線性數據"
+        },
+        {
+          "option": "對異常值高度敏感"
+        },
+        {
+          "option": "要求資料服從常態分佈"
+        }
+      ]
+    },
+    {
+      "question": "SVM 中的多項式核允許做什麼？",
+      "options": [
+        {
+          "option": "它迫使模型呈線性"
+        },
+        {
+          "option": "它會自動刪除異常值"
+        },
+        {
+          "option": "它允許透過考慮特徵交互來學習非線性邊界",
+          "is_answer": true
+        },
+        {
+          "option": "它減少了支持向量的數量"
+        }
+      ]
+    },
+    {
+      "question": "SVM超平面方程中偏壓項的作用是什麼？",
+      "options": [
+        {
+          "option": "它充當正則化參數"
+        },
+        {
+          "option": "它允許超平面偏離原點",
+          "is_answer": true
+        },
+        {
+          "option": "它決定了類別的數量"
+        },
+        {
+          "option": "它縮放輸入數據"
+        }
+      ]
+    },
+    {
+      "question": "硬保證金和軟保證金 SVM 之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "硬保證金的計算速度更快"
+        },
+        {
+          "option": "軟邊距允許一些錯誤分類以獲得更好的邊距",
+          "is_answer": true
+        },
+        {
+          "option": "Hard Margin 用於回歸"
+        },
+        {
+          "option": "軟邊距僅適用於線性內核"
+        }
+      ]
+    },
+    {
+      "question": "SVM 解決哪些最佳化問題？",
+      "options": [
+        {
+          "option": "二次規劃問題",
+          "is_answer": true
+        },
+        {
+          "option": "K-均值聚類問題"
+        },
+        {
+          "option": "梯度下降優化"
+        },
+        {
+          "option": "線性迴歸問題"
+        }
+      ]
+    },
+    {
+      "question": "如果 C 參數非常小，裕度會怎麼樣？",
+      "options": [
+        {
+          "option": "模型無法收斂"
+        },
+        {
+          "option": "邊距變窄，減少錯誤分類"
+        },
+        {
+          "option": "邊距變寬，允許更多錯誤分類",
+          "is_answer": true
+        },
+        {
+          "option": "模型變得更加複雜"
+        }
+      ]
+    },
+    {
+      "question": "使用內核技巧的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它使模型不受雜訊影響"
+        },
+        {
+          "option": "它減少了CPU的記憶體使用"
+        },
+        {
+          "option": "它允許SVM在高維空間中操作而無需明確計算座標",
+          "is_answer": true
+        },
+        {
+          "option": "它消除了對訓練資料的需要"
+        }
+      ]
+    },
+    {
+      "question": "以下關於支持向量的敘述哪一項是正確的？",
+      "options": [
+        {
+          "option": "它們是最接近超平面的數據點",
+          "is_answer": true
+        },
+        {
+          "option": "它們是隨機選擇的點"
+        },
+        {
+          "option": "它們是距離超平面最遠的數據點"
+        },
+        {
+          "option": "它們是所有數據點的平均值"
+        }
+      ]
+    },
+    {
+      "question": "SVM如何處理多類別分類？",
+      "options": [
+        {
+          "option": "無法處理多類問題"
+        },
+        {
+          "option": "透過使用一對一或一對休息等策略",
+          "is_answer": true
+        },
+        {
+          "option": "透過使用神經網路層"
+        },
+        {
+          "option": "透過為每個數據點創建單獨的模型"
+        }
+      ]
+    },
+    {
+      "question": "樸素貝葉斯分類器的核心假設是什麼？",
+      "options": [
+        {
+          "option": "給定類別標籤，特徵是有條件獨立的",
+          "is_answer": true
+        },
+        {
+          "option": "數據服從均勻分佈"
+        },
+        {
+          "option": "該模型需要大量內存"
+        },
+        {
+          "option": "特徵之間高度相關"
+        }
+      ]
+    },
+    {
+      "question": "哪一個定理構成了樸素貝葉斯的數學基礎？",
+      "options": [
+        {
+          "option": "貝葉斯定理",
+          "is_answer": true
+        },
+        {
+          "option": "畢達哥拉斯定理"
+        },
+        {
+          "option": "中心極限定理"
+        },
+        {
+          "option": "大數定律"
+        }
+      ]
+    },
+    {
+      "question": "為什麼多項式樸素貝葉斯使用拉普拉斯平滑？",
+      "options": [
+        {
+          "option": "標準化輸入數據"
+        },
+        {
+          "option": "減少特徵數量"
+        },
+        {
+          "option": "提高演算法的速度"
+        },
+        {
+          "option": "防止未見特徵出現零機率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種樸素貝葉斯變體最適合連續數據？",
+      "options": [
+        {
+          "option": "高斯樸素貝葉斯",
+          "is_answer": true
+        },
+        {
+          "option": "補充樸素貝葉斯"
+        },
+        {
+          "option": "多項式樸素貝葉斯"
+        },
+        {
+          "option": "伯努利樸素貝葉斯"
+        }
+      ]
+    },
+    {
+      "question": "在高斯樸素貝葉斯中，假設特徵的分佈是什麼？",
+      "options": [
+        {
+          "option": "泊松分佈"
+        },
+        {
+          "option": "指數分佈"
+        },
+        {
+          "option": "二項分佈"
+        },
+        {
+          "option": "常態分佈",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "樸素貝葉斯的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它不需要任何訓練數據"
+        },
+        {
+          "option": "它速度快並且適用於高維度數據",
+          "is_answer": true
+        },
+        {
+          "option": "它始終是最準確的模型"
+        },
+        {
+          "option": "可以完美處理非獨立特徵"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的樸素貝葉斯通常用於帶有字數統計的文本分類？",
+      "options": [
+        {
+          "option": "多項式樸素貝葉斯",
+          "is_answer": true
+        },
+        {
+          "option": "補充樸素貝葉斯"
+        },
+        {
+          "option": "伯努利樸素貝葉斯"
+        },
+        {
+          "option": "高斯樸素貝葉斯"
+        }
+      ]
+    },
+    {
+      "question": "如果特徵高度相關，樸素貝葉斯模型會發生什麼？",
+      "options": [
+        {
+          "option": "由於違反獨立性假設，性能可能會下降",
+          "is_answer": true
+        },
+        {
+          "option": "模型變得更加準確"
+        },
+        {
+          "option": "模型崩潰了"
+        },
+        {
+          "option": "訓練時間顯著減少"
+        }
+      ]
+    },
+    {
+      "question": "貝葉斯定理中，P(A|B) 代表什麼？",
+      "options": [
+        {
+          "option": "可能性"
+        },
+        {
+          "option": "先驗機率"
+        },
+        {
+          "option": "證據"
+        },
+        {
+          "option": "後驗機率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "樸素貝葉斯的哪一種變體用於二元特徵？",
+      "options": [
+        {
+          "option": "伯努利樸素貝葉斯",
+          "is_answer": true
+        },
+        {
+          "option": "多項式樸素貝葉斯"
+        },
+        {
+          "option": "補充樸素貝葉斯"
+        },
+        {
+          "option": "高斯樸素貝葉斯"
+        }
+      ]
+    },
+    {
+      "question": "「先驗」機率在樸素貝葉斯中的作用是什麼？",
+      "options": [
+        {
+          "option": "它是給定類別的數據的機率"
+        },
+        {
+          "option": "這是證據的機率"
+        },
+        {
+          "option": "它代表了對類別分佈的最初信念",
+          "is_answer": true
+        },
+        {
+          "option": "它用於平滑數據"
+        }
+      ]
+    },
+    {
+      "question": "樸素貝葉斯中的「樸素」指的是什麼？",
+      "options": [
+        {
+          "option": "小數據集的使用"
+        },
+        {
+          "option": "假設所有特徵都是獨立的",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏訓練數據"
+        },
+        {
+          "option": "程式碼的簡單性"
+        }
+      ]
+    },
+    {
+      "question": "在高斯樸素貝葉斯中通常會調整哪個參數？",
+      "options": [
+        {
+          "option": "學習率"
+        },
+        {
+          "option": "變數平滑",
+          "is_answer": true
+        },
+        {
+          "option": "樹的深度"
+        },
+        {
+          "option": "簇數"
+        }
+      ]
+    },
+    {
+      "question": "朴素贝叶斯分类器的输出是什么？",
+      "options": [
+        {
+          "option": "所有类别的确切概率"
+        },
+        {
+          "option": "迴歸值"
+        },
+        {
+          "option": "后验概率最高的类别",
+          "is_answer": true
+        },
+        {
+          "option": "簇標籤"
+        }
+      ]
+    },
+    {
+      "question": "朴素贝叶斯如何处理缺失数据？",
+      "options": [
+        {
+          "option": "训练前需要进行插补"
+        },
+        {
+          "option": "無法運行"
+        },
+        {
+          "option": "它用均值替换它们"
+        },
+        {
+          "option": "它在概率计算过程中忽略缺失值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是朴素贝叶斯的常见应用？",
+      "options": [
+        {
+          "option": "垃圾郵件過濾",
+          "is_answer": true
+        },
+        {
+          "option": "強化學習"
+        },
+        {
+          "option": "神經網路訓練"
+        },
+        {
+          "option": "影像生成"
+        }
+      ]
+    },
+    {
+      "question": "拉普拉斯平滑對機率有什麼影響？",
+      "options": [
+        {
+          "option": "它確保沒有機率完全為零",
+          "is_answer": true
+        },
+        {
+          "option": "它消除了異常值"
+        },
+        {
+          "option": "它使所有機率相等"
+        },
+        {
+          "option": "它增加了模型的方差"
+        }
+      ]
+    },
+    {
+      "question": "樸素貝葉斯可以用於多類分類嗎？",
+      "options": [
+        {
+          "option": "僅當數據是高斯分佈時"
+        },
+        {
+          "option": "不，它僅適用於二元分類"
+        },
+        {
+          "option": "是的，它天然支援多類分類",
+          "is_answer": true
+        },
+        {
+          "option": "僅當數據標準化時"
+        }
+      ]
+    },
+    {
+      "question": "樸素貝葉斯在訓練過程中的計算複雜度是多少？",
+      "options": [
+        {
+          "option": "特徵數量呈指數成長"
+        },
+        {
+          "option": "與特徵和樣本數量呈線性關係",
+          "is_answer": true
+        },
+        {
+          "option": "常數"
+        },
+        {
+          "option": "與樣本數量成二次方"
+        }
+      ]
+    },
+    {
+      "question": "樸素貝葉斯不需要哪個假設？",
+      "options": [
+        {
+          "option": "類標籤是已知的"
+        },
+        {
+          "option": "訓練資料具有代表性"
+        },
+        {
+          "option": "特徵必須服從常態分佈",
+          "is_answer": true
+        },
+        {
+          "option": "特徵是條件獨立的"
+        }
+      ]
+    },
+    {
+      "question": "K-Means 演算法中的質心代表什麼？",
+      "options": [
+        {
+          "option": "分配給簇的所有點的算術平均值",
+          "is_answer": true
+        },
+        {
+          "option": "初始隨機數據點"
+        },
+        {
+          "option": "距離聚類中心最遠的點"
+        },
+        {
+          "option": "整個資料集的中位數"
+        }
+      ]
+    },
+    {
+      "question": "K 均值聚類中的「慣性」是什麼？",
+      "options": [
+        {
+          "option": "整個資料集的方差"
+        },
+        {
+          "option": "簇總數"
+        },
+        {
+          "option": "收斂所需的迭代次數"
+        },
+        {
+          "option": "樣本到最近聚類中心的距離平方和",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "通常如何使用 Elbow 方法確定最佳簇數 (K)？",
+      "options": [
+        {
+          "option": "透過選擇導致零慣量的 K"
+        },
+        {
+          "option": "透過選擇最大可能的慣性"
+        },
+        {
+          "option": "透過辨識慣性下降明顯減慢的點",
+          "is_answer": true
+        },
+        {
+          "option": "透過計算所有數據點的平均值"
+        }
+      ]
+    },
+    {
+      "question": "Silhouette 得分 +1 表示什麼？",
+      "options": [
+        {
+          "option": "樣本距離鄰近簇較遠",
+          "is_answer": true
+        },
+        {
+          "option": "樣本正好位於簇邊界上"
+        },
+        {
+          "option": "樣本分類錯誤"
+        },
+        {
+          "option": "樣本與質心相同"
+        }
+      ]
+    },
+    {
+      "question": "K-Medoids 與 K-Means 有何不同？",
+      "options": [
+        {
+          "option": "K-Medoids 使用實際資料點作為中心，而 K-Means 使用計算平均值",
+          "is_answer": true
+        },
+        {
+          "option": "K 均值對異常值較穩健"
+        },
+        {
+          "option": "K-Medoids 對於大型資料集更快"
+        },
+        {
+          "option": "K-Medoids 不需要距離測量"
+        }
+      ]
+    },
+    {
+      "question": "K-Means 聚類的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "它需要標記數據"
+        },
+        {
+          "option": "它對初始質心位置敏感",
+          "is_answer": true
+        },
+        {
+          "option": "它總是產生相同的結果"
+        },
+        {
+          "option": "它無法處理大型資料集"
+        }
+      ]
+    },
+    {
+      "question": "標準 K 平均值中最常用的是哪一種距離量測？",
+      "options": [
+        {
+          "option": "餘弦相似度"
+        },
+        {
+          "option": "曼哈頓距離"
+        },
+        {
+          "option": "歐氏距離",
+          "is_answer": true
+        },
+        {
+          "option": "傑卡德距離"
+        }
+      ]
+    },
+    {
+      "question": "如果 K 設定為 K-Means 中的資料點數量，會發生什麼事？",
+      "options": [
+        {
+          "option": "所有點都分配到一個簇"
+        },
+        {
+          "option": "慣性變為最大"
+        },
+        {
+          "option": "演算法無法運行"
+        },
+        {
+          "option": "每個點都成為自己的簇",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "對於異常值，K-Medoids 相對於 K-Means 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "K-Medoids 對於球形簇更準確"
+        },
+        {
+          "option": "K-Medoids 對異常值較不敏感",
+          "is_answer": true
+        },
+        {
+          "option": "K-Medoids 更快"
+        },
+        {
+          "option": "K-Medoids 不需要 K"
+        }
+      ]
+    },
+    {
+      "question": "Silhouette 分數衡量什麼？",
+      "options": [
+        {
+          "option": "總迭代次數"
+        },
+        {
+          "option": "質心之間的距離"
+        },
+        {
+          "option": "與其他簇相比，一個物件與其自身簇的相似度如何",
+          "is_answer": true
+        },
+        {
+          "option": "資料集的密度"
+        }
+      ]
+    },
+    {
+      "question": "在 K-Means 中，分配步驟的目的是什麼？",
+      "options": [
+        {
+          "option": "確定簇的數量"
+        },
+        {
+          "option": "更新質心位置"
+        },
+        {
+          "option": "將每個數據點分配給最近的質心",
+          "is_answer": true
+        },
+        {
+          "option": "計算慣性"
+        }
+      ]
+    },
+    {
+      "question": "K-Means 中的更新步驟是什麼？",
+      "options": [
+        {
+          "option": "計算輪廓分數"
+        },
+        {
+          "option": "將點移動到新集群"
+        },
+        {
+          "option": "選擇新的 K 值"
+        },
+        {
+          "option": "重新計算質心作為簇中點的平均值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種演算法也稱為 PAM（圍繞 Medoids 分區）？",
+      "options": [
+        {
+          "option": "K-均值"
+        },
+        {
+          "option": "層次聚類"
+        },
+        {
+          "option": "資料庫掃描"
+        },
+        {
+          "option": "K-中心點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "隨著簇數 (K) 的增加，慣性會發生什麼變化？",
+      "options": [
+        {
+          "option": "一般都會增加"
+        },
+        {
+          "option": "一般都會減少",
+          "is_answer": true
+        },
+        {
+          "option": "它保持不變"
+        },
+        {
+          "option": "它隨機波動"
+        }
+      ]
+    },
+    {
+      "question": "为什么 K-Means 被认为是无监督学习算法？",
+      "options": [
+        {
+          "option": "它用於分類任務"
+        },
+        {
+          "option": "它使用神經網絡"
+        },
+        {
+          "option": "它需要一個目標變數"
+        },
+        {
+          "option": "它適用於未標記的數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "与 K-Means 相比，K-Medoids 的主要计算缺点是什么？",
+      "options": [
+        {
+          "option": "更高的計算複雜度",
+          "is_answer": true
+        },
+        {
+          "option": "精度較低"
+        },
+        {
+          "option": "需要更多內存"
+        },
+        {
+          "option": "無法處理數值數據"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是 K 均值的有效初始化方法？",
+      "options": [
+        {
+          "option": "对所有质心使用整个数据集的平均值"
+        },
+        {
+          "option": "將所有質心設為零"
+        },
+        {
+          "option": "隨機選擇所有點"
+        },
+        {
+          "option": "K-均值++",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Silhouette 分數的範圍是多少？",
+      "options": [
+        {
+          "option": "-1至+1",
+          "is_answer": true
+        },
+        {
+          "option": "0 到 1"
+        },
+        {
+          "option": "-無窮大到+無窮大"
+        },
+        {
+          "option": "0 到無窮大"
+        }
+      ]
+    },
+    {
+      "question": "在 K 均值中，如果質心在迭代之間沒有變化會發生什麼？",
+      "options": [
+        {
+          "option": "演算法卡住了"
+        },
+        {
+          "option": "該演算法表現不佳"
+        },
+        {
+          "option": "該演算法需要更多數據"
+        },
+        {
+          "option": "演算法已經收斂",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "K-Medoids 演算法中的「Medoid」是什麼？",
+      "options": [
+        {
+          "option": "簇中位於最中心的對象",
+          "is_answer": true
+        },
+        {
+          "option": "隨機產生的點"
+        },
+        {
+          "option": "距離最大的點"
+        },
+        {
+          "option": "所有點的平均值"
+        }
+      ]
+    },
+    {
+      "question": "在凝聚層次聚類中，形成聚類的主要方法是什麼？",
+      "options": [
+        {
+          "option": "基於密度的分裂"
+        },
+        {
+          "option": "自下而上的方法",
+          "is_answer": true
+        },
+        {
+          "option": "隨機初始化"
+        },
+        {
+          "option": "自上而下的方法"
+        }
+      ]
+    },
+    {
+      "question": "哪一種聯動方法計算兩個簇的兩個最近點之間的距離？",
+      "options": [
+        {
+          "option": "聯動完整"
+        },
+        {
+          "option": "平均聯動"
+        },
+        {
+          "option": "單聯動",
+          "is_answer": true
+        },
+        {
+          "option": "沃德聯動"
+        }
+      ]
+    },
+    {
+      "question": "樹狀圖在層次聚類中代表什麼？",
+      "options": [
+        {
+          "option": "資料集中的雜訊等級"
+        },
+        {
+          "option": "數據點的密度"
+        },
+        {
+          "option": "集群的層次結構",
+          "is_answer": true
+        },
+        {
+          "option": "K-means 中的迭代次數"
+        }
+      ]
+    },
+    {
+      "question": "在DBSCAN中，什麼是「核心點」？",
+      "options": [
+        {
+          "option": "不屬於任何簇的點"
+        },
+        {
+          "option": "簇邊緣上的點"
+        },
+        {
+          "option": "資料集中密度最高的點"
+        },
+        {
+          "option": "eps 半徑內至少有 min_samples 的點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN 中「eps」參數的作用是什麼？",
+      "options": [
+        {
+          "option": "定義距離測量"
+        },
+        {
+          "option": "定義簇的數量"
+        },
+        {
+          "option": "定義最小點數"
+        },
+        {
+          "option": "定義鄰域的半徑",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分裂層次聚類與凝聚有何不同？",
+      "options": [
+        {
+          "option": "它是基於密度的"
+        },
+        {
+          "option": "它從一個集群開始並將其拆分",
+          "is_answer": true
+        },
+        {
+          "option": "它從各個點開始並將它們合併"
+        },
+        {
+          "option": "它需要預先定義的群集數量"
+        }
+      ]
+    },
+    {
+      "question": "在 DBSCAN 中，什麼被視為「雜訊」？",
+      "options": [
+        {
+          "option": "非核心點或邊界點的點",
+          "is_answer": true
+        },
+        {
+          "option": "點恰好位於 eps 邊界上"
+        },
+        {
+          "option": "形成簇中心的點"
+        },
+        {
+          "option": "密度非常高的點"
+        }
+      ]
+    },
+    {
+      "question": "哪一種聯動方法對異常值敏感？",
+      "options": [
+        {
+          "option": "沃德聯動"
+        },
+        {
+          "option": "質心連結"
+        },
+        {
+          "option": "單聯動",
+          "is_answer": true
+        },
+        {
+          "option": "平均聯動"
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN 中的「邊界點」是什麼？",
+      "options": [
+        {
+          "option": "定義簇質心的點"
+        },
+        {
+          "option": "遠離所有其他點的點"
+        },
+        {
+          "option": "具有超過 min_samples 個鄰居的點"
+        },
+        {
+          "option": "不是核心點但位於核心點附近的點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN 相對於 K-means 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它不需要任何參數"
+        },
+        {
+          "option": "它可以發現任意形狀的簇",
+          "is_answer": true
+        },
+        {
+          "option": "它總是產生相同的結果"
+        },
+        {
+          "option": "對於非常大的資料集來說速度更快"
+        }
+      ]
+    },
+    {
+      "question": "在樹狀圖中，縱軸代表什麼？",
+      "options": [
+        {
+          "option": "簇之間的距離或相異性",
+          "is_answer": true
+        },
+        {
+          "option": "簇的密度"
+        },
+        {
+          "option": "簇的索引"
+        },
+        {
+          "option": "數據點的數量"
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN 中的哪個參數有助於處理雜訊？",
+      "options": [
+        {
+          "option": "距離測量"
+        },
+        {
+          "option": "最小樣本數",
+          "is_answer": true
+        },
+        {
+          "option": "每股盈餘"
+        },
+        {
+          "option": "簇標籤"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「完全聯動」？",
+      "options": [
+        {
+          "option": "平均聯動"
+        },
+        {
+          "option": "最大聯動",
+          "is_answer": true
+        },
+        {
+          "option": "最小聯動"
+        },
+        {
+          "option": "質心連結"
+        }
+      ]
+    },
+    {
+      "question": "如果 DBSCAN 中的「eps」設定得太小會發生什麼事？",
+      "options": [
+        {
+          "option": "它將創建太多集群"
+        },
+        {
+          "option": "演算法會運行得更快"
+        },
+        {
+          "option": "所有點將形成一個大簇"
+        },
+        {
+          "option": "大多數點將被標記為噪聲",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種聚類技術是確定性的？",
+      "options": [
+        {
+          "option": "凝聚層次聚類",
+          "is_answer": true
+        },
+        {
+          "option": "K-均值聚類"
+        },
+        {
+          "option": "模糊C均值"
+        },
+        {
+          "option": "具有隨機初始化的 DBSCAN"
+        }
+      ]
+    },
+    {
+      "question": "大型資料集上的層次聚類的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "計算複雜度高",
+          "is_answer": true
+        },
+        {
+          "option": "對初始種子的敏感性"
+        },
+        {
+          "option": "無法處理噪音"
+        },
+        {
+          "option": "固定簇數的要求"
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN中，核心點之間的關係是什麼？",
+      "options": [
+        {
+          "option": "它們可以是彼此密度可達的",
+          "is_answer": true
+        },
+        {
+          "option": "它們不能在同一個集群中"
+        },
+        {
+          "option": "他們總是噪音"
+        },
+        {
+          "option": "它們必須相同"
+        }
+      ]
+    },
+    {
+      "question": "DBSCAN 中的「min_samples」代表什麼？",
+      "options": [
+        {
+          "option": "點之間的最大距離"
+        },
+        {
+          "option": "簇總數"
+        },
+        {
+          "option": "迭代次數"
+        },
+        {
+          "option": "形成密集區域所需的最少點數",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是沃德連動的特徵？",
+      "options": [
+        {
+          "option": "最小化簇內的方差",
+          "is_answer": true
+        },
+        {
+          "option": "計算質心之間的距離"
+        },
+        {
+          "option": "使用點之間的最小距離"
+        },
+        {
+          "option": "使用點之間的最大距離"
+        }
+      ]
+    },
+    {
+      "question": "在特定高度切割樹狀圖的結果是什麼？",
+      "options": [
+        {
+          "option": "噪音點列表"
+        },
+        {
+          "option": "單一集群"
+        },
+        {
+          "option": "固定數量的簇",
+          "is_answer": true
+        },
+        {
+          "option": "原始資料集"
+        }
+      ]
+    },
+    {
+      "question": "在 PCA 的背景下，特徵向量代表什麼？",
+      "options": [
+        {
+          "option": "方差的大小"
+        },
+        {
+          "option": "數據中的噪音水平"
+        },
+        {
+          "option": "主成分的方向",
+          "is_answer": true
+        },
+        {
+          "option": "特徵數量"
+        }
+      ]
+    },
+    {
+      "question": "PCA 中的特徵值代表什麼？",
+      "options": [
+        {
+          "option": "輸入空間的維數"
+        },
+        {
+          "option": "由其對應特徵向量解釋的方差量",
+          "is_answer": true
+        },
+        {
+          "option": "數據點總數"
+        },
+        {
+          "option": "特徵之間的相關性"
+        }
+      ]
+    },
+    {
+      "question": "關於 PCA 主成分的哪個屬性是正確的？",
+      "options": [
+        {
+          "option": "它們總是相關的"
+        },
+        {
+          "option": "它們代表非線性關係"
+        },
+        {
+          "option": "它們彼此正交",
+          "is_answer": true
+        },
+        {
+          "option": "它們的數量必須與原始特徵的數量相等"
+        }
+      ]
+    },
+    {
+      "question": "t-SNE 的主要目標是什麼？",
+      "options": [
+        {
+          "option": "最大化全域方差"
+        },
+        {
+          "option": "保留低維度空間中的局部結構",
+          "is_answer": true
+        },
+        {
+          "option": "降低訓練的計算複雜度"
+        },
+        {
+          "option": "執行線性迴歸"
+        }
+      ]
+    },
+    {
+      "question": "UMAP 與 t-SNE 有何不同？",
+      "options": [
+        {
+          "option": "它是嚴格線性的"
+        },
+        {
+          "option": "它不使用基於圖的技術"
+        },
+        {
+          "option": "它無法處理大型資料集"
+        },
+        {
+          "option": "它通常更快並且保留更多的全局結構",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PCA 中的「解釋變異數比」是什麼？",
+      "options": [
+        {
+          "option": "演算法的速度"
+        },
+        {
+          "option": "沿著主成分軸的資料集總變異數的比例",
+          "is_answer": true
+        },
+        {
+          "option": "雜訊與訊號之比"
+        },
+        {
+          "option": "數據中的簇數"
+        }
+      ]
+    },
+    {
+      "question": "為什麼資料縮放（標準化）比 PCA 更重要？",
+      "options": [
+        {
+          "option": "因為它增加了維數"
+        },
+        {
+          "option": "因為PCA對特徵的規模很敏感",
+          "is_answer": true
+        },
+        {
+          "option": "因為它消除了所有異常值"
+        },
+        {
+          "option": "因為它使數據非線性"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是非線性降維技術？",
+      "options": [
+        {
+          "option": "線性判別分析"
+        },
+        {
+          "option": "因素分析"
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "t-SNE",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "t-SNE 中的「困惑」參數控制什麼？",
+      "options": [
+        {
+          "option": "迭代次數"
+        },
+        {
+          "option": "學習率"
+        },
+        {
+          "option": "資料的本地和全局方面之間的平衡",
+          "is_answer": true
+        },
+        {
+          "option": "輸出的維數"
+        }
+      ]
+    },
+    {
+      "question": "在 PCA 中，如果保留所有主成分會發生什麼？",
+      "options": [
+        {
+          "option": "您保留 100% 的原始方差",
+          "is_answer": true
+        },
+        {
+          "option": "維數增加"
+        },
+        {
+          "option": "數據變得非線性"
+        },
+        {
+          "option": "您將丟失所有信息"
+        }
+      ]
+    },
+    {
+      "question": "哪種演算法基於黎曼幾何和代數拓樸？",
+      "options": [
+        {
+          "option": "K-均值"
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "烏瑪普",
+          "is_answer": true
+        },
+        {
+          "option": "t-SNE"
+        }
+      ]
+    },
+    {
+      "question": "PCA的主要限制是什麼？",
+      "options": [
+        {
+          "option": "它僅捕獲線性關係",
+          "is_answer": true
+        },
+        {
+          "option": "它不能用於可視化"
+        },
+        {
+          "option": "太慢了"
+        },
+        {
+          "option": "它需要標記數據"
+        }
+      ]
+    },
+    {
+      "question": "PCA 中「n_components」參數的用途是什麼？",
+      "options": [
+        {
+          "option": "定義簇的數量"
+        },
+        {
+          "option": "標準化數據"
+        },
+        {
+          "option": "設定學習率"
+        },
+        {
+          "option": "指定要保留的主成分的數量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種技術通常較適合可視化高維簇？",
+      "options": [
+        {
+          "option": "線性迴歸"
+        },
+        {
+          "option": "標準化"
+        },
+        {
+          "option": "t-SNE",
+          "is_answer": true
+        },
+        {
+          "option": "主成分分析"
+        }
+      ]
+    },
+    {
+      "question": "PCA 中的碎石圖有何用途？",
+      "options": [
+        {
+          "option": "計算資料集的平均值"
+        },
+        {
+          "option": "顯示特徵之間的相關性"
+        },
+        {
+          "option": "可視化每個主成分解釋的方差",
+          "is_answer": true
+        },
+        {
+          "option": "繪製原始資料點"
+        }
+      ]
+    },
+    {
+      "question": "在 PCA 中，協方差矩陣用於求：",
+      "options": [
+        {
+          "option": "簇數"
+        },
+        {
+          "option": "點之間的距離"
+        },
+        {
+          "option": "數據的平均值"
+        },
+        {
+          "option": "特徵值和特徵向量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是確定性演算法？",
+      "options": [
+        {
+          "option": "主成分分析",
+          "is_answer": true
+        },
+        {
+          "option": "烏瑪普"
+        },
+        {
+          "option": "t-SNE"
+        },
+        {
+          "option": "K-Means（隨機初始化）"
+        }
+      ]
+    },
+    {
+      "question": "UMAP 代表什么？",
+      "options": [
+        {
+          "option": "均勻流形逼近和投影",
+          "is_answer": true
+        },
+        {
+          "option": "通用流形分析程序"
+        },
+        {
+          "option": "统一映射和投影"
+        },
+        {
+          "option": "獨特的流形逼近過程"
+        }
+      ]
+    },
+    {
+      "question": "PCA 相對於 t-SNE 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它更好地保留了局部結構"
+        },
+        {
+          "option": "更适合聚类"
+        },
+        {
+          "option": "它是非线性的"
+        },
+        {
+          "option": "計算速度快得多",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "應用 PCA 時資料會發生什麼？",
+      "options": [
+        {
+          "option": "它被轉換為分類數據"
+        },
+        {
+          "option": "已刪除"
+        },
+        {
+          "option": "它被投影到一組新的正交軸上",
+          "is_answer": true
+        },
+        {
+          "option": "它是按值排序的"
+        }
+      ]
+    },
+    {
+      "question": "梯度下降中學習率（alpha）的主要目的是什麼？",
+      "options": [
+        {
+          "option": "計算損失函數值"
+        },
+        {
+          "option": "控制步長接近最小值",
+          "is_answer": true
+        },
+        {
+          "option": "初始化模型權重"
+        },
+        {
+          "option": "確定迭代次數"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是批量梯度下降的特徵？",
+      "options": [
+        {
+          "option": "它使用整個數據集來計算每個步驟的梯度",
+          "is_answer": true
+        },
+        {
+          "option": "它會在每個訓練範例後更新權重"
+        },
+        {
+          "option": "對於非常大的資料集，計算速度更快"
+        },
+        {
+          "option": "更新中很容易出現很大的差異"
+        }
+      ]
+    },
+    {
+      "question": "隨機梯度下降（SGD）相對於批量梯度下降的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它總是收斂於全域最小值"
+        },
+        {
+          "option": "儲存梯度需要更少的內存"
+        },
+        {
+          "option": "對於大型資料集來說速度更快，因為它會在每個樣本後更新",
+          "is_answer": true
+        },
+        {
+          "option": "訓練過程中更加穩定"
+        }
+      ]
+    },
+    {
+      "question": "使用小批量梯度下降的主要好處是什麼？",
+      "options": [
+        {
+          "option": "它保證最快收斂到全域最小值"
+        },
+        {
+          "option": "它消除了對學習率的需要"
+        },
+        {
+          "option": "它不需要超參數調整"
+        },
+        {
+          "option": "它平衡了Batch GD的效率和SGD的速度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "動量優化器如何改進梯度下降？",
+      "options": [
+        {
+          "option": "它會自動調整每個參數的學習率"
+        },
+        {
+          "option": "它減少了批量大小以加快計算速度"
+        },
+        {
+          "option": "它將先前更新的一小部分添加到當前更新中以加速收斂",
+          "is_answer": true
+        },
+        {
+          "option": "它可以防止模型過度擬合"
+        }
+      ]
+    },
+    {
+      "question": "與標準梯度下降相比，Adam 優化器有何獨特之處？",
+      "options": [
+        {
+          "option": "它僅適用於小數據集"
+        },
+        {
+          "option": "它使用一階矩和二階矩計算每個參數的自適應學習率",
+          "is_answer": true
+        },
+        {
+          "option": "它不需要任何梯度計算"
+        },
+        {
+          "option": "它對所有參數使用固定的學習率"
+        }
+      ]
+    },
+    {
+      "question": "如果學習率設定得太高會發生什麼事？",
+      "options": [
+        {
+          "option": "模型可能會超出最小值而無法收斂",
+          "is_answer": true
+        },
+        {
+          "option": "模型將變得更加準確"
+        },
+        {
+          "option": "模型收斂速度會更快"
+        },
+        {
+          "option": "梯度立即變為零"
+        }
+      ]
+    },
+    {
+      "question": "在亞當的背景下，第一時刻和第二時刻代表什麼？",
+      "options": [
+        {
+          "option": "學習率和批量大小"
+        },
+        {
+          "option": "梯度的平均值和非中心方差",
+          "is_answer": true
+        },
+        {
+          "option": "權重初始化和偏差"
+        },
+        {
+          "option": "損失函數和激活函數"
+        }
+      ]
+    },
+    {
+      "question": "動量有助於解決梯度下降的哪些問題？",
+      "options": [
+        {
+          "option": "深度網路中的梯度消失"
+        },
+        {
+          "option": "峽谷或狹窄山谷中的振盪",
+          "is_answer": true
+        },
+        {
+          "option": "訓練期間記憶體使用率高"
+        },
+        {
+          "option": "權重初始化緩慢"
+        }
+      ]
+    },
+    {
+      "question": "非常小的學習率有什麼影響？",
+      "options": [
+        {
+          "option": "收斂過程變得極為緩慢",
+          "is_answer": true
+        },
+        {
+          "option": "模型將出現分歧"
+        },
+        {
+          "option": "模型將立即達到全域最小值"
+        },
+        {
+          "option": "模型將完全停止學習"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是小批量梯度下降的常見批量大小？",
+      "options": [
+        {
+          "option": "始終為 0"
+        },
+        {
+          "option": "1 或總資料集大小"
+        },
+        {
+          "option": "32、64 或 128",
+          "is_answer": true
+        },
+        {
+          "option": "10000 或更多"
+        }
+      ]
+    },
+    {
+      "question": "Momentum 中「beta」參數的作用是什麼？",
+      "options": [
+        {
+          "option": "它決定保留多少先前的梯度",
+          "is_answer": true
+        },
+        {
+          "option": "它定義了紀元的數量"
+        },
+        {
+          "option": "它控制批量大小"
+        },
+        {
+          "option": "它設定學習率"
+        }
+      ]
+    },
+    {
+      "question": "為什麼實踐中首選小批量梯度下降？",
+      "options": [
+        {
+          "option": "它不需要學習率衰減"
+        },
+        {
+          "option": "它在收斂速度和穩定性之間提供了良好的權衡",
+          "is_answer": true
+        },
+        {
+          "option": "它總是找到全域最小值"
+        },
+        {
+          "option": "這是唯一適用於 GPU 的方法"
+        }
+      ]
+    },
+    {
+      "question": "隨機梯度下降中的「隨機」是什麼意思？",
+      "options": [
+        {
+          "option": "為每次更新隨機選擇一個樣本",
+          "is_answer": true
+        },
+        {
+          "option": "每次更新都使用整個資料集"
+        },
+        {
+          "option": "每個時期僅更新權重一次"
+        },
+        {
+          "option": "使用一組固定的樣本"
+        }
+      ]
+    },
+    {
+      "question": "哪個優化器以其自適應學習率功能而聞名？",
+      "options": [
+        {
+          "option": "標準動量"
+        },
+        {
+          "option": "隨機梯度下降"
+        },
+        {
+          "option": "批量梯度下降"
+        },
+        {
+          "option": "亞當",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "對於非常大的資料集，批量梯度下降的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "它永遠不會達到最小值"
+        },
+        {
+          "option": "它需要太多的超參數"
+        },
+        {
+          "option": "它需要將整個資料集載入到記憶體中",
+          "is_answer": true
+        },
+        {
+          "option": "收斂速度太慢"
+        }
+      ]
+    },
+    {
+      "question": "在 Adam 中，偏差校正的目的是什麼？",
+      "options": [
+        {
+          "option": "提高學習率"
+        },
+        {
+          "option": "防止模型崩潰"
+        },
+        {
+          "option": "減少參數數量"
+        },
+        {
+          "option": "考慮零力矩的初始化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "給SGD增加動量有什麼效果？",
+      "options": [
+        {
+          "option": "它增加了過度擬合的風險"
+        },
+        {
+          "option": "它使訓練過程變慢"
+        },
+        {
+          "option": "它消除了對損失函數的需要"
+        },
+        {
+          "option": "它有助於抑制振盪並加速收斂",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下關於學習率的敘述哪一項是正確的？",
+      "options": [
+        {
+          "option": "由損失函數自動計算"
+        },
+        {
+          "option": "它始終設定為 1.0"
+        },
+        {
+          "option": "這是一個必須在訓練前設定的超參數",
+          "is_answer": true
+        },
+        {
+          "option": "它是模型學習到的參數"
+        }
+      ]
+    },
+    {
+      "question": "“Adam”優化器名稱代表什麼？",
+      "options": [
+        {
+          "option": "先進的數據管理"
+        },
+        {
+          "option": "自適應模型調整"
+        },
+        {
+          "option": "自動下降演算法"
+        },
+        {
+          "option": "自適應矩估計",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "市場籃分析的主要目的是什麼？",
+      "options": [
+        {
+          "option": "計算商店的總收入"
+        },
+        {
+          "option": "優化資料庫中的 CPU 調度"
+        },
+        {
+          "option": "辨識一起購買的商品之間的關係",
+          "is_answer": true
+        },
+        {
+          "option": "預測未來股市走勢"
+        }
+      ]
+    },
+    {
+      "question": "在 Apriori 演算法中，「支持」衡量什麼？",
+      "options": [
+        {
+          "option": "收斂所需的迭代次數"
+        },
+        {
+          "option": "資料集中項目集的頻率",
+          "is_answer": true
+        },
+        {
+          "option": "置信度與預期信賴度之比"
+        },
+        {
+          "option": "兩個項目之間的暗示強度"
+        }
+      ]
+    },
+    {
+      "question": "如何計算關聯規則 X -> Y 的「置信度」？",
+      "options": [
+        {
+          "option": "支撐(X U Y) / 支撐(Y)"
+        },
+        {
+          "option": "支援(X U Y) * 支援(X)"
+        },
+        {
+          "option": "支援(X U Y) / 支援(X)",
+          "is_answer": true
+        },
+        {
+          "option": "支撐(X) / 支撐(Y)"
+        }
+      ]
+    },
+    {
+      "question": "Lift值為1在關聯規則挖掘中表示什麼？",
+      "options": [
+        {
+          "option": "項目高度相關"
+        },
+        {
+          "option": "這些物品從來不會一起購買"
+        },
+        {
+          "option": "這些項目是相互獨立的",
+          "is_answer": true
+        },
+        {
+          "option": "規則無效"
+        }
+      ]
+    },
+    {
+      "question": "Apriori 演算法使用哪個屬性來修剪搜尋空間？",
+      "options": [
+        {
+          "option": "向上擴張屬性"
+        },
+        {
+          "option": "隨機抽樣特性"
+        },
+        {
+          "option": "貪婪搜尋屬性"
+        },
+        {
+          "option": "向下閉合特性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是「頻繁項集」？",
+      "options": [
+        {
+          "option": "僅包含一項的項集"
+        },
+        {
+          "option": "出現在每筆交易中的項集"
+        },
+        {
+          "option": "支持度大於最小支持度門檻的項集",
+          "is_answer": true
+        },
+        {
+          "option": "提升值為零的項集"
+        }
+      ]
+    },
+    {
+      "question": "如果 Lift > 1，那麼關聯規則又意味著什麼？",
+      "options": [
+        {
+          "option": "項目是獨立的"
+        },
+        {
+          "option": "各項目呈負相關"
+        },
+        {
+          "option": "規則是多餘的"
+        },
+        {
+          "option": "各項目呈正相關",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Apriori 演算法的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "它僅適用於數字數據"
+        },
+        {
+          "option": "它無法處理大型資料集"
+        },
+        {
+          "option": "對於小資料集來說太慢"
+        },
+        {
+          "option": "需要多次資料庫掃描",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 Apriori 中的候選生成步驟？",
+      "options": [
+        {
+          "option": "計算所有物品的升力"
+        },
+        {
+          "option": "按交易 ID 對資料庫排序"
+        },
+        {
+          "option": "刪除所有具有高支援的項目"
+        },
+        {
+          "option": "連接頻繁的 k-項集以形成 (k+1)-項集",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "置信度指標的範圍是多少？",
+      "options": [
+        {
+          "option": "0 到 1",
+          "is_answer": true
+        },
+        {
+          "option": "0 到無窮大"
+        },
+        {
+          "option": "-1到1"
+        },
+        {
+          "option": "1 到 100"
+        }
+      ]
+    },
+    {
+      "question": "關聯規則挖掘中，「前件」指的是什麼？",
+      "options": [
+        {
+          "option": "支援門檻"
+        },
+        {
+          "option": "交易總數"
+        },
+        {
+          "option": "規則的“然後”部分"
+        },
+        {
+          "option": "規則的“if”部分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "關聯規則中的「結果」是什麼？",
+      "options": [
+        {
+          "option": "置信度值"
+        },
+        {
+          "option": "規則的“if”部分"
+        },
+        {
+          "option": "正在分析的項目集"
+        },
+        {
+          "option": "規則的“然後”部分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種演算法透過使用樹結構對 Apriori 進行了改進？",
+      "options": [
+        {
+          "option": "K-均值"
+        },
+        {
+          "option": "FP-成長",
+          "is_answer": true
+        },
+        {
+          "option": "決策樹"
+        },
+        {
+          "option": "支援向量機"
+        }
+      ]
+    },
+    {
+      "question": "Lift 值小於 1 表示什麼？",
+      "options": [
+        {
+          "option": "這條規則意義重大"
+        },
+        {
+          "option": "項目是獨立的"
+        },
+        {
+          "option": "各項目呈正相關"
+        },
+        {
+          "option": "各項目呈負相關",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“最低支持”閾值的目的是什麼？",
+      "options": [
+        {
+          "option": "提高演算法的速度"
+        },
+        {
+          "option": "過濾掉不頻繁的項集",
+          "is_answer": true
+        },
+        {
+          "option": "計算規則的提升度"
+        },
+        {
+          "option": "定義簇的數量"
+        }
+      ]
+    },
+    {
+      "question": "以下關於 Apriori 財產的說法哪一項是正確的？",
+      "options": [
+        {
+          "option": "頻繁項集的任何子集也必須是頻繁的",
+          "is_answer": true
+        },
+        {
+          "option": "頻繁項集的任何超集都必須是頻繁的"
+        },
+        {
+          "option": "項集的支持度始終為 1"
+        },
+        {
+          "option": "信心永遠高於支持"
+        }
+      ]
+    },
+    {
+      "question": "關聯規則挖掘在零售業的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "提高伺服器硬體效能"
+        },
+        {
+          "option": "降低原料成本"
+        },
+        {
+          "option": "加密客戶交易數據"
+        },
+        {
+          "option": "優化產品佈局和交叉銷售",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果一個項集的支持度為 0.05，這代表什麼？",
+      "options": [
+        {
+          "option": "這是一個非常頻繁的項集"
+        },
+        {
+          "option": "出現在 0.05 筆交易中"
+        },
+        {
+          "option": "它出現在所有交易的 5% 中",
+          "is_answer": true
+        },
+        {
+          "option": "它出現在所有交易的 50% 中"
+        }
+      ]
+    },
+    {
+      "question": "哪一個指標衡量關聯規則的可靠性？",
+      "options": [
+        {
+          "option": "信心",
+          "is_answer": true
+        },
+        {
+          "option": "支援"
+        },
+        {
+          "option": "交易數量"
+        },
+        {
+          "option": "電梯"
+        }
+      ]
+    },
+    {
+      "question": "Apriori 演算法中自連接的結果是什麼？",
+      "options": [
+        {
+          "option": "產生大小為 k+1 的候選項集",
+          "is_answer": true
+        },
+        {
+          "option": "產生大小為 k 的頻繁項集"
+        },
+        {
+          "option": "計算所有項目的支持度"
+        },
+        {
+          "option": "過濾掉不常見的項目"
+        }
+      ]
+    },
+    {
+      "question": "感知器中偏置項的主要目的是什麼？",
+      "options": [
+        {
+          "option": "將激活函數向左或向右移動",
+          "is_answer": true
+        },
+        {
+          "option": "增加輸入特徵的數量"
+        },
+        {
+          "option": "標準化輸入數據"
+        },
+        {
+          "option": "降低學習率"
+        }
+      ]
+    },
+    {
+      "question": "哪一個激活函數輸出 0 到 1 之間的值？",
+      "options": [
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "洩漏ReLU"
+        },
+        {
+          "option": "譚"
+        },
+        {
+          "option": "乙狀結腸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "與 Sigmoid 相比，使用 ReLU 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它有助於緩解梯度消失問題",
+          "is_answer": true
+        },
+        {
+          "option": "它產生有界輸出"
+        },
+        {
+          "option": "它總是在零處可微"
+        },
+        {
+          "option": "計算起來更便宜"
+        }
+      ]
+    },
+    {
+      "question": "多類別分類的輸出層常用哪一種激活函數？",
+      "options": [
+        {
+          "option": "軟最大",
+          "is_answer": true
+        },
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "譚"
+        },
+        {
+          "option": "乙狀結腸"
+        }
+      ]
+    },
+    {
+      "question": "當輸入為負數時，Tanh 函數的輸出會發生什麼？",
+      "options": [
+        {
+          "option": "它輸出一個介於 -1 和 0 之間的值",
+          "is_answer": true
+        },
+        {
+          "option": "它輸出一個介於 0 和 1 之間的值"
+        },
+        {
+          "option": "輸出0"
+        },
+        {
+          "option": "它輸出一個正值"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「垂死的 ReLU」問題？",
+      "options": [
+        {
+          "option": "偏置項變為負值"
+        },
+        {
+          "option": "權重變得太大"
+        },
+        {
+          "option": "梯度變得太大"
+        },
+        {
+          "option": "神經元變得不活動且所有輸入的輸出為零",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Leaky ReLU 與標準 ReLU 有何不同？",
+      "options": [
+        {
+          "option": "當輸入為負時，它允許小的非零梯度",
+          "is_answer": true
+        },
+        {
+          "option": "它總是積極的"
+        },
+        {
+          "option": "它的界限在 0 和 1 之間"
+        },
+        {
+          "option": "它是一個線性函數"
+        }
+      ]
+    },
+    {
+      "question": "在感知器中，權重代表什麼？",
+      "options": [
+        {
+          "option": "學習率"
+        },
+        {
+          "option": "神經元的偏差"
+        },
+        {
+          "option": "輸入連接的強度或重要性",
+          "is_answer": true
+        },
+        {
+          "option": "激活閾值"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是非線性激活函數？",
+      "options": [
+        {
+          "option": "身分"
+        },
+        {
+          "option": "線性"
+        },
+        {
+          "option": "以上都不是"
+        },
+        {
+          "option": "ReLU",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Sigmoid激活函數的範圍是多少？",
+      "options": [
+        {
+          "option": "（0，無窮大）"
+        },
+        {
+          "option": "（-無窮大，無窮大）"
+        },
+        {
+          "option": "(-1, 1)"
+        },
+        {
+          "option": "(0, 1)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "激活函數在神經網路中的主要作用是什麼？",
+      "options": [
+        {
+          "option": "標準化權重"
+        },
+        {
+          "option": "計算損失函數"
+        },
+        {
+          "option": "將非線性引入網絡",
+          "is_answer": true
+        },
+        {
+          "option": "加快訓練過程"
+        }
+      ]
+    },
+    {
+      "question": "如果輸入向量為 [1, 2, 3]，Softmax 函數的輸出為何？",
+      "options": [
+        {
+          "option": "向量中的最大值"
+        },
+        {
+          "option": "機率分佈總和為 1",
+          "is_answer": true
+        },
+        {
+          "option": "二進制值向量"
+        },
+        {
+          "option": "向量元素之和"
+        }
+      ]
+    },
+    {
+      "question": "哪一個激活函數定義為 f(x) = max(0, x)？",
+      "options": [
+        {
+          "option": "ReLU",
+          "is_answer": true
+        },
+        {
+          "option": "譚"
+        },
+        {
+          "option": "乙狀結腸"
+        },
+        {
+          "option": "軟最大"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 Tanh 函數通常優於 Sigmoid 函數？",
+      "options": [
+        {
+          "option": "它總是線性的"
+        },
+        {
+          "option": "完全避免了梯度消失問題"
+        },
+        {
+          "option": "計算速度更快"
+        },
+        {
+          "option": "其輸出以零為中心",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果神經網路中的所有權重都初始化為零，會發生什麼事？",
+      "options": [
+        {
+          "option": "網路不會學到任何東西"
+        },
+        {
+          "option": "權重將永遠維持為零"
+        },
+        {
+          "option": "所有神經元都會學習相同的特徵",
+          "is_answer": true
+        },
+        {
+          "option": "網路收斂速度會更快"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 Softmax 函數的特徵？",
+      "options": [
+        {
+          "option": "它將輸出標準化以表示機率",
+          "is_answer": true
+        },
+        {
+          "option": "它輸出 -1 和 1 之間的值"
+        },
+        {
+          "option": "它是一個線性激活函數"
+        },
+        {
+          "option": "它用於回歸任務"
+        }
+      ]
+    },
+    {
+      "question": "神經網路中「學習率」的目的是什麼？",
+      "options": [
+        {
+          "option": "初始化偏置項"
+        },
+        {
+          "option": "選擇啟動功能"
+        },
+        {
+          "option": "控制權重更新期間的步長",
+          "is_answer": true
+        },
+        {
+          "option": "確定層數"
+        }
+      ]
+    },
+    {
+      "question": "哪一種激活函數最適合深度網路中的隱藏層？",
+      "options": [
+        {
+          "option": "軟最大"
+        },
+        {
+          "option": "乙狀結腸"
+        },
+        {
+          "option": "ReLU",
+          "is_answer": true
+        },
+        {
+          "option": "譚"
+        }
+      ]
+    },
+    {
+      "question": "如果使用階躍函數加權和為 0 且偏差為 0.5，則感知器的輸出為何？",
+      "options": [
+        {
+          "option": "0.5"
+        },
+        {
+          "option": "1",
+          "is_answer": true
+        },
+        {
+          "option": "-1"
+        },
+        {
+          "option": "0"
+        }
+      ]
+    },
+    {
+      "question": "「反向傳播」一詞指的是什麼？",
+      "options": [
+        {
+          "option": "初始化權重的過程"
+        },
+        {
+          "option": "為神經元添加偏差的技術"
+        },
+        {
+          "option": "用於計算權重更新梯度的演算法",
+          "is_answer": true
+        },
+        {
+          "option": "選擇激活函數的方法"
+        }
+      ]
+    },
+    {
+      "question": "神經網路中前饋過程的主要目的是什麼？",
+      "options": [
+        {
+          "option": "根據輸入資料計算輸出預測",
+          "is_answer": true
+        },
+        {
+          "option": "使用梯度下降更新權重"
+        },
+        {
+          "option": "透過各層向後傳播梯度"
+        },
+        {
+          "option": "計算預測與目標之間的誤差"
+        }
+      ]
+    },
+    {
+      "question": "哪個數學規則是反向傳播演算法的基礎？",
+      "options": [
+        {
+          "option": "商規則"
+        },
+        {
+          "option": "鍊式法則",
+          "is_answer": true
+        },
+        {
+          "option": "權力法則"
+        },
+        {
+          "option": "產品規則"
+        }
+      ]
+    },
+    {
+      "question": "梯度消失問題的主要原因是什麼？",
+      "options": [
+        {
+          "option": "大權重初始化"
+        },
+        {
+          "option": "訓練資料過度擬合"
+        },
+        {
+          "option": "在反向傳播期間重複乘以小導數",
+          "is_answer": true
+        },
+        {
+          "option": "高學習率"
+        }
+      ]
+    },
+    {
+      "question": "哪一種損失函數通常用於二元分類任務？",
+      "options": [
+        {
+          "option": "均方誤差"
+        },
+        {
+          "option": "鉸鏈損失"
+        },
+        {
+          "option": "分類交叉熵"
+        },
+        {
+          "option": "二元交叉熵",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "反向傳播階段會發生什麼事？",
+      "options": [
+        {
+          "option": "輸入資料透過網路傳遞"
+        },
+        {
+          "option": "損失函數初始化"
+        },
+        {
+          "option": "模型做出預測"
+        },
+        {
+          "option": "損失函數的梯度是根據權重計算的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如何緩解梯度爆炸問題？",
+      "options": [
+        {
+          "option": "漸層裁切",
+          "is_answer": true
+        },
+        {
+          "option": "使用更深的網絡"
+        },
+        {
+          "option": "提高學習率"
+        },
+        {
+          "option": "刪除激活函數"
+        }
+      ]
+    },
+    {
+      "question": "激活函數在神經網路中的作用是什麼？",
+      "options": [
+        {
+          "option": "初始化權重"
+        },
+        {
+          "option": "標準化輸入數據"
+        },
+        {
+          "option": "將非線性引入網絡",
+          "is_answer": true
+        },
+        {
+          "option": "計算損失"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是迴歸問題的常見損失函數？",
+      "options": [
+        {
+          "option": "均方誤差",
+          "is_answer": true
+        },
+        {
+          "option": "交叉熵"
+        },
+        {
+          "option": "乙狀結腸"
+        },
+        {
+          "option": "軟最大"
+        }
+      ]
+    },
+    {
+      "question": "鍊式法則允許我們在神經網路中做什麼？",
+      "options": [
+        {
+          "option": "隨機初始化權重"
+        },
+        {
+          "option": "加快前饋過程"
+        },
+        {
+          "option": "減少層數"
+        },
+        {
+          "option": "計算複合函數的梯度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "優化器在訓練期間的主要目標是什麼？",
+      "options": [
+        {
+          "option": "改變架構"
+        },
+        {
+          "option": "最小化損失函數",
+          "is_answer": true
+        },
+        {
+          "option": "增加神經元數量"
+        },
+        {
+          "option": "最大化輸入數據"
+        }
+      ]
+    },
+    {
+      "question": "哪個激活函數最容易出現梯度消失問題？",
+      "options": [
+        {
+          "option": "埃盧"
+        },
+        {
+          "option": "洩漏ReLU"
+        },
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "乙狀結腸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "學習率的目的是什麼？",
+      "options": [
+        {
+          "option": "確定權重更新期間的步長",
+          "is_answer": true
+        },
+        {
+          "option": "設定初始權重"
+        },
+        {
+          "option": "定義隱藏層的數量"
+        },
+        {
+          "option": "計算最終精度"
+        }
+      ]
+    },
+    {
+      "question": "在神經網路的背景下，什麼是紀元？",
+      "options": [
+        {
+          "option": "訓練模型所需的時間"
+        },
+        {
+          "option": "整個訓練資料集透過網路的一次完整傳遞",
+          "is_answer": true
+        },
+        {
+          "option": "一次重量更新"
+        },
+        {
+          "option": "網路的層數"
+        }
+      ]
+    },
+    {
+      "question": "神經網路訓練中的「梯度」代表什麼？",
+      "options": [
+        {
+          "option": "訓練迭代次數"
+        },
+        {
+          "option": "輸入資料向量"
+        },
+        {
+          "option": "激活函數的輸出"
+        },
+        {
+          "option": "損失函數關於權重的偏導數",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是防止過度擬合的常用技術？",
+      "options": [
+        {
+          "option": "刪除損失函數"
+        },
+        {
+          "option": "使用較大的學習率"
+        },
+        {
+          "option": "增加層數"
+        },
+        {
+          "option": "輟學",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Softmax函數的輸出有什麼用？",
+      "options": [
+        {
+          "option": "計算輸入的平均值"
+        },
+        {
+          "option": "確定梯度方向"
+        },
+        {
+          "option": "將原始分數轉換為多類別分類的機率",
+          "is_answer": true
+        },
+        {
+          "option": "權重標準化"
+        }
+      ]
+    },
+    {
+      "question": "如果學習率太高會發生什麼事？",
+      "options": [
+        {
+          "option": "該模型將訓練得更快，不會有任何問題"
+        },
+        {
+          "option": "模型可能會超出最小值而無法收斂",
+          "is_answer": true
+        },
+        {
+          "option": "梯度將會消失"
+        },
+        {
+          "option": "損失將單調減少"
+        }
+      ]
+    },
+    {
+      "question": "哪一種演算法通常用於更新神經網路中的權重？",
+      "options": [
+        {
+          "option": "K 均值聚類"
+        },
+        {
+          "option": "線性迴歸"
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "隨機梯度下降 (SGD)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "神經元中偏置項的目的是什麼？",
+      "options": [
+        {
+          "option": "標準化輸出"
+        },
+        {
+          "option": "儲存梯度值"
+        },
+        {
+          "option": "改变激活函数以更好地拟合数据",
+          "is_answer": true
+        },
+        {
+          "option": "增加輸入數量"
+        }
+      ]
+    },
+    {
+      "question": "為什麼在深度神經網路中 ReLU 優於 Sigmoid？",
+      "options": [
+        {
+          "option": "它總是線性的"
+        },
+        {
+          "option": "它有助於緩解梯度消失問題",
+          "is_answer": true
+        },
+        {
+          "option": "計算成本更高"
+        },
+        {
+          "option": "它產生負輸出"
+        }
+      ]
+    },
+    {
+      "question": "CNN 中卷积运算的主要目的是什么？",
+      "options": [
+        {
+          "option": "展平 3D 張量"
+        },
+        {
+          "option": "標準化像素值"
+        },
+        {
+          "option": "提高影像解析度"
+        },
+        {
+          "option": "从输入图像中提取特征",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "卷积层中的“stride”参数代表什么？",
+      "options": [
+        {
+          "option": "添加的零填充量"
+        },
+        {
+          "option": "輸出通道數"
+        },
+        {
+          "option": "内核在输入上移动的像素数",
+          "is_answer": true
+        },
+        {
+          "option": "過濾器內核尺寸"
+        }
+      ]
+    },
+    {
+      "question": "CNN 層中的「填充」有何作用？",
+      "options": [
+        {
+          "option": "保留輸入的空間維度",
+          "is_answer": true
+        },
+        {
+          "option": "防止過度擬合"
+        },
+        {
+          "option": "增加內核大小"
+        },
+        {
+          "option": "減少參數數量"
+        }
+      ]
+    },
+    {
+      "question": "哪个池化操作从特征图区域中选择最大值？",
+      "options": [
+        {
+          "option": "全球匯集"
+        },
+        {
+          "option": "總和池"
+        },
+        {
+          "option": "平均池化"
+        },
+        {
+          "option": "最大池化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "当使用步长为 1 且无填充的 3x3 过滤器时，图像的空间维度会发生什么变化？",
+      "options": [
+        {
+          "option": "尺寸不變"
+        },
+        {
+          "option": "尺寸增加"
+        },
+        {
+          "option": "尺寸減小",
+          "is_answer": true
+        },
+        {
+          "option": "尺寸變為零"
+        }
+      ]
+    },
+    {
+      "question": "CNN 中内核（过滤器）的主要作用是什么？",
+      "options": [
+        {
+          "option": "隨機初始化權重"
+        },
+        {
+          "option": "降低學習率"
+        },
+        {
+          "option": "增加層數"
+        },
+        {
+          "option": "偵測特定圖案，例如邊緣或紋理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "通常會使用哪一層來降低 CNN 的計算複雜度？",
+      "options": [
+        {
+          "option": "池化層",
+          "is_answer": true
+        },
+        {
+          "option": "卷積層"
+        },
+        {
+          "option": "全連接層"
+        },
+        {
+          "option": "輸入層"
+        }
+      ]
+    },
+    {
+      "question": "卷積運算的輸出叫什麼？",
+      "options": [
+        {
+          "option": "池化地圖"
+        },
+        {
+          "option": "權重矩陣"
+        },
+        {
+          "option": "特徵圖",
+          "is_answer": true
+        },
+        {
+          "option": "內核圖"
+        }
+      ]
+    },
+    {
+      "question": "為什麼在某些 CNN 架構中使用平均池化？",
+      "options": [
+        {
+          "option": "增加參數數量"
+        },
+        {
+          "option": "加入非線性"
+        },
+        {
+          "option": "銳化邊緣"
+        },
+        {
+          "option": "平滑特徵圖",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CNN 中的「全連結」層有什麼作用？",
+      "options": [
+        {
+          "option": "根據提取的特徵對影像進行分類",
+          "is_answer": true
+        },
+        {
+          "option": "提取低級特徵"
+        },
+        {
+          "option": "減少空間維度"
+        },
+        {
+          "option": "執行卷積"
+        }
+      ]
+    },
+    {
+      "question": "增加步幅有什麼效果？",
+      "options": [
+        {
+          "option": "增加特徵數量"
+        },
+        {
+          "option": "顯著提高準確性"
+        },
+        {
+          "option": "增加輸出尺寸"
+        },
+        {
+          "option": "減小輸出尺寸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 CNN 中常用的激活函數？",
+      "options": [
+        {
+          "option": "ReLU",
+          "is_answer": true
+        },
+        {
+          "option": "軟最大"
+        },
+        {
+          "option": "譚"
+        },
+        {
+          "option": "乙狀結腸"
+        }
+      ]
+    },
+    {
+      "question": "「零填充」的目的是什麼？",
+      "options": [
+        {
+          "option": "防止梯度爆炸"
+        },
+        {
+          "option": "減少計算時間"
+        },
+        {
+          "option": "增加通道數量"
+        },
+        {
+          "option": "保持輸入的空間大小",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "1x1 卷積層有什麼作用？",
+      "options": [
+        {
+          "option": "增加內核大小"
+        },
+        {
+          "option": "改變空間維度"
+        },
+        {
+          "option": "更改頻道數",
+          "is_answer": true
+        },
+        {
+          "option": "偵測大物體"
+        }
+      ]
+    },
+    {
+      "question": "在 CNN 中，輸出量的「深度」是多少？",
+      "options": [
+        {
+          "option": "像素數"
+        },
+        {
+          "option": "影像的寬度"
+        },
+        {
+          "option": "使用的過濾器數量",
+          "is_answer": true
+        },
+        {
+          "option": "影像的高度"
+        }
+      ]
+    },
+    {
+      "question": "使用最大池化的主要優點是什麼？",
+      "options": [
+        {
+          "option": "減少計算並防止過度擬合",
+          "is_answer": true
+        },
+        {
+          "option": "使模型變慢"
+        },
+        {
+          "option": "提高影像解析度"
+        },
+        {
+          "option": "增加特徵數量"
+        }
+      ]
+    },
+    {
+      "question": "CNN 的輸入通常是什麼？",
+      "options": [
+        {
+          "option": "整數列表"
+        },
+        {
+          "option": "文字字串"
+        },
+        {
+          "option": "多維數組（張量）",
+          "is_answer": true
+        },
+        {
+          "option": "單一標量值"
+        }
+      ]
+    },
+    {
+      "question": "如果核心大小大於輸入大小會發生什麼事？",
+      "options": [
+        {
+          "option": "模型變得更加準確"
+        },
+        {
+          "option": "操作無法執行",
+          "is_answer": true
+        },
+        {
+          "option": "影像自動調整大小"
+        },
+        {
+          "option": "輸出大小維持不變"
+        }
+      ]
+    },
+    {
+      "question": "CNN 的哪個組件會導致非線性？",
+      "options": [
+        {
+          "option": "輸入層"
+        },
+        {
+          "option": "激活函數",
+          "is_answer": true
+        },
+        {
+          "option": "卷積層"
+        },
+        {
+          "option": "池化層"
+        }
+      ]
+    },
+    {
+      "question": "使用 CNN 進行影像辨識的主要目標是什麼？",
+      "options": [
+        {
+          "option": "更改圖像的顏色"
+        },
+        {
+          "option": "增加圖像的檔案大小"
+        },
+        {
+          "option": "刪除影像"
+        },
+        {
+          "option": "辨識影像中的物件或圖案",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NLP 中標記化的主要目的是什麼？",
+      "options": [
+        {
+          "option": "將文字分解為較小的單元，例如單字或子字",
+          "is_answer": true
+        },
+        {
+          "option": "從語料庫中刪除停用詞"
+        },
+        {
+          "option": "將單字轉換為數值向量"
+        },
+        {
+          "option": "將單字還原為字根形式"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是停用詞的常見範例？",
+      "options": [
+        {
+          "option": "的",
+          "is_answer": true
+        },
+        {
+          "option": "蘋果"
+        },
+        {
+          "option": "電腦"
+        },
+        {
+          "option": "跑步"
+        }
+      ]
+    },
+    {
+      "question": "詞幹提取和詞形還原之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "詞形還原速度較快，但準確度較低"
+        },
+        {
+          "option": "詞形還原使用詞彙和形態分析，而詞幹擷取則使用啟發式規則",
+          "is_answer": true
+        },
+        {
+          "option": "詞幹提取總是會產生有效的字典單字"
+        },
+        {
+          "option": "詞幹擷取總是比詞形還原更準確"
+        }
+      ]
+    },
+    {
+      "question": "詞袋（BoW）模型代表什麼？",
+      "options": [
+        {
+          "option": "忽略順序的文檔中單字的頻率計數",
+          "is_answer": true
+        },
+        {
+          "option": "句子的文法結構"
+        },
+        {
+          "option": "詞與詞之間的語意關係"
+        },
+        {
+          "option": "文檔中的單字順序"
+        }
+      ]
+    },
+    {
+      "question": "TF-IDF 代表什麼？",
+      "options": [
+        {
+          "option": "文字頻率-內部文件格式"
+        },
+        {
+          "option": "詞頻-逆文檔頻率",
+          "is_answer": true
+        },
+        {
+          "option": "術語格式-索引文件頻率"
+        },
+        {
+          "option": "總頻逆資料流"
+        }
+      ]
+    },
+    {
+      "question": "為什麼詞嵌入優於 one-hot 編碼？",
+      "options": [
+        {
+          "option": "它們更容易計算"
+        },
+        {
+          "option": "它們捕獲語義並降低維度",
+          "is_answer": true
+        },
+        {
+          "option": "它們將單字表示為二進制向量"
+        },
+        {
+          "option": "他們不需要培訓"
+        }
+      ]
+    },
+    {
+      "question": "哪一種演算法通常用於生成詞嵌入？",
+      "options": [
+        {
+          "option": "詞向量",
+          "is_answer": true
+        },
+        {
+          "option": "決策樹"
+        },
+        {
+          "option": "線性迴歸"
+        },
+        {
+          "option": "K-均值"
+        }
+      ]
+    },
+    {
+      "question": "刪除停用詞的目的是什麼？",
+      "options": [
+        {
+          "option": "提高文本的語法準確性"
+        },
+        {
+          "option": "增加資料集的大小"
+        },
+        {
+          "option": "更改文字的語言"
+        },
+        {
+          "option": "減少噪音並專注於有意義的詞語",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 TF-IDF 中，IDF 分數高表示什麼？",
+      "options": [
+        {
+          "option": "這個詞在文件中很常見"
+        },
+        {
+          "option": "該詞是停用詞"
+        },
+        {
+          "option": "這個字在語料庫中很少見",
+          "is_answer": true
+        },
+        {
+          "option": "這個詞沒有任何意義"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個是詞形還原工具？",
+      "options": [
+        {
+          "option": "雪球除梗器"
+        },
+        {
+          "option": "字網",
+          "is_answer": true
+        },
+        {
+          "option": "NLTK 波特斯泰默"
+        },
+        {
+          "option": "正規表示式"
+        }
+      ]
+    },
+    {
+      "question": "詞袋模型的主要限制是什麼？",
+      "options": [
+        {
+          "option": "它需要太多的內存"
+        },
+        {
+          "option": "它忽略了上下文和單字順序",
+          "is_answer": true
+        },
+        {
+          "option": "它無法處理大型資料集"
+        },
+        {
+          "option": "即時處理速度太慢"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術使用字典將單字還原為其基本形式？",
+      "options": [
+        {
+          "option": "詞形還原",
+          "is_answer": true
+        },
+        {
+          "option": "詞幹擷取"
+        },
+        {
+          "option": "向量化"
+        },
+        {
+          "option": "代幣化"
+        }
+      ]
+    },
+    {
+      "question": "NLP 中的詞向量代表什麼？",
+      "options": [
+        {
+          "option": "單字的語法標籤"
+        },
+        {
+          "option": "單字在字典中的位置"
+        },
+        {
+          "option": "單字意義的數字表示",
+          "is_answer": true
+        },
+        {
+          "option": "一個字在句子中出現的頻率"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是詞幹演算法？",
+      "options": [
+        {
+          "option": "手套"
+        },
+        {
+          "option": "快速文字"
+        },
+        {
+          "option": "詞向量"
+        },
+        {
+          "option": "波特·斯特默",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NLP 中的語料庫是什麼？",
+      "options": [
+        {
+          "option": "一種機器學習模型"
+        },
+        {
+          "option": "停用詞列表"
+        },
+        {
+          "option": "大量文本文档集合",
+          "is_answer": true
+        },
+        {
+          "option": "一句話"
+        }
+      ]
+    },
+    {
+      "question": "分词器的输出是什么？",
+      "options": [
+        {
+          "option": "文字摘要"
+        },
+        {
+          "option": "代幣列表",
+          "is_answer": true
+        },
+        {
+          "option": "單一向量"
+        },
+        {
+          "option": "文法樹"
+        }
+      ]
+    },
+    {
+      "question": "使用 TF-IDF 的好处是什么？",
+      "options": [
+        {
+          "option": "它惩罚那些携带很少信息的常用词",
+          "is_answer": true
+        },
+        {
+          "option": "它創建密集向量"
+        },
+        {
+          "option": "計算成本低廉"
+        },
+        {
+          "option": "它完美地捕捉了词序"
+        }
+      ]
+    },
+    {
+      "question": "词嵌入的主要目标是什么？",
+      "options": [
+        {
+          "option": "将单词映射到实数向量",
+          "is_answer": true
+        },
+        {
+          "option": "刪除標點符號"
+        },
+        {
+          "option": "計算單字數"
+        },
+        {
+          "option": "將文字翻譯成另一種語言"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是標準化技術的範例？",
+      "options": [
+        {
+          "option": "TF-IDF"
+        },
+        {
+          "option": "代幣化"
+        },
+        {
+          "option": "字袋"
+        },
+        {
+          "option": "詞幹擷取",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "詞嵌入中的「維度」指的是什麼？",
+      "options": [
+        {
+          "option": "停用詞數量"
+        },
+        {
+          "option": "文字長度"
+        },
+        {
+          "option": "文件數量"
+        },
+        {
+          "option": "向量空間的大小",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在強化學習中，做出決策並與環境互動的實體是什麼？",
+      "options": [
+        {
+          "option": "代理商",
+          "is_answer": true
+        },
+        {
+          "option": "狀態"
+        },
+        {
+          "option": "獎勵"
+        },
+        {
+          "option": "政策"
+        }
+      ]
+    },
+    {
+      "question": "RL 中的哪個元件定義了代理程式用來決定下一步操作的策略？",
+      "options": [
+        {
+          "option": "獎勵功能"
+        },
+        {
+          "option": "政策",
+          "is_answer": true
+        },
+        {
+          "option": "狀態空間"
+        },
+        {
+          "option": "環境"
+        }
+      ]
+    },
+    {
+      "question": "強化學習智能體的主要目標是什麼？",
+      "options": [
+        {
+          "option": "最大化累積獎勵",
+          "is_answer": true
+        },
+        {
+          "option": "避免環境交互作用"
+        },
+        {
+          "option": "隨機化行動"
+        },
+        {
+          "option": "最小化狀態空間"
+        }
+      ]
+    },
+    {
+      "question": "在Q-Learning中，Q值代表什麼？",
+      "options": [
+        {
+          "option": "當前狀態機率"
+        },
+        {
+          "option": "動作總數"
+        },
+        {
+          "option": "某個狀態中某個動作的預期未來獎勵",
+          "is_answer": true
+        },
+        {
+          "option": "代理速度"
+        }
+      ]
+    },
+    {
+      "question": "強化學習模型中人工智慧偏差的常見原因是什麼？",
+      "options": [
+        {
+          "option": "偏差的訓練資料或獎勵函數",
+          "is_answer": true
+        },
+        {
+          "option": "高CPU速度"
+        },
+        {
+          "option": "線程太多"
+        },
+        {
+          "option": "內存容量大"
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了代理人可能處於的所有可能情況的集合？",
+      "options": [
+        {
+          "option": "行動空間"
+        },
+        {
+          "option": "政策空間"
+        },
+        {
+          "option": "狀態空間",
+          "is_answer": true
+        },
+        {
+          "option": "獎勵空間"
+        }
+      ]
+    },
+    {
+      "question": "強化學習中的「探索與利用」困境是什麼？",
+      "options": [
+        {
+          "option": "在嘗試新操作或使用已知的最佳操作之間進行選擇",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 與 GPU 之間的選擇"
+        },
+        {
+          "option": "在資料和記憶體之間進行選擇"
+        },
+        {
+          "option": "在道德和績效之間做出選擇"
+        }
+      ]
+    },
+    {
+      "question": "如何提高強化學習中模型的公平性？",
+      "options": [
+        {
+          "option": "透過忽略狀態空間"
+        },
+        {
+          "option": "透過減少訓練時間"
+        },
+        {
+          "option": "透過增加CPU核心數量"
+        },
+        {
+          "option": "透過審核獎勵函數是否存在歧視性結果",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "強化學習的「獎勵」是什麼？",
+      "options": [
+        {
+          "option": "演算法的執行速度"
+        },
+        {
+          "option": "輸入資料格式"
+        },
+        {
+          "option": "指示操作成功的回饋訊號",
+          "is_answer": true
+        },
+        {
+          "option": "代理的內存存儲"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是無模型強化學習演算法？",
+      "options": [
+        {
+          "option": "動態規劃"
+        },
+        {
+          "option": "基於模型的規劃"
+        },
+        {
+          "option": "Q-學習",
+          "is_answer": true
+        },
+        {
+          "option": "完美的環境模擬"
+        }
+      ]
+    },
+    {
+      "question": "「環境」在強化學習中的作用是什麼？",
+      "options": [
+        {
+          "option": "它定義了道德政策"
+        },
+        {
+          "option": "它計算CPU使用率"
+        },
+        {
+          "option": "它根據代理的操作提供狀態和獎勵",
+          "is_answer": true
+        },
+        {
+          "option": "它存儲代理的代碼"
+        }
+      ]
+    },
+    {
+      "question": "為什麼透明度在人工智慧系統中很重要？",
+      "options": [
+        {
+          "option": "增加 RAM 使用量"
+        },
+        {
+          "option": "減少狀態數量"
+        },
+        {
+          "option": "確保問責制和道德決策",
+          "is_answer": true
+        },
+        {
+          "option": "為了讓演算法運行得更快"
+        }
+      ]
+    },
+    {
+      "question": "RL 中的「策略」是什麼？",
+      "options": [
+        {
+          "option": "記憶儲存的一種"
+        },
+        {
+          "option": "從狀態到動作的映射",
+          "is_answer": true
+        },
+        {
+          "option": "一個資料清理工具"
+        },
+        {
+          "option": "硬體組件"
+        }
+      ]
+    },
+    {
+      "question": "當 RL 智能體從有偏見的歷史資料中學習時，會出現哪種道德問題？",
+      "options": [
+        {
+          "option": "CPU 延遲增加"
+        },
+        {
+          "option": "記憶體溢出"
+        },
+        {
+          "option": "社會不平等的持續存在",
+          "is_answer": true
+        },
+        {
+          "option": "演算法語法錯誤"
+        }
+      ]
+    },
+    {
+      "question": "RL 中的「折扣因子」(gamma) 決定什麼？",
+      "options": [
+        {
+          "option": "代理商數量"
+        },
+        {
+          "option": "未來獎勵與即時獎勵的重要性",
+          "is_answer": true
+        },
+        {
+          "option": "訓練資料的大小"
+        },
+        {
+          "option": "CPU的速度"
+        }
+      ]
+    },
+    {
+      "question": "什麼是強化學習中的「情節」？",
+      "options": [
+        {
+          "option": "一個記憶單位"
+        },
+        {
+          "option": "單一CPU週期"
+        },
+        {
+          "option": "從開始狀態到終止狀態的一系列狀態和動作",
+          "is_answer": true
+        },
+        {
+          "option": "一種偏見"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術有助於減少 RL 模型中的偏差？",
+      "options": [
+        {
+          "option": "提高CPU時脈速度"
+        },
+        {
+          "option": "公平意識獎勵塑造",
+          "is_answer": true
+        },
+        {
+          "option": "忽視環境"
+        },
+        {
+          "option": "增加更多隨機噪聲"
+        }
+      ]
+    },
+    {
+      "question": "RL 中的「狀態」是什麼？",
+      "options": [
+        {
+          "option": "代理目前狀況的表述",
+          "is_answer": true
+        },
+        {
+          "option": "使用的 RAM 量"
+        },
+        {
+          "option": "演算法的速度"
+        },
+        {
+          "option": "所有可能獎勵的列表"
+        }
+      ]
+    },
+    {
+      "question": "為什麼「獎勵黑客」被視為道德和技術問題？",
+      "options": [
+        {
+          "option": "它使用了太多的 CPU 內存"
+        },
+        {
+          "option": "這使得程式碼過於複雜"
+        },
+        {
+          "option": "代理發現漏洞獲取獎勵卻沒有達到目標",
+          "is_answer": true
+        },
+        {
+          "option": "它阻止代理學習"
+        }
+      ]
+    },
+    {
+      "question": "強化學習演算法的主要功能是什麼？",
+      "options": [
+        {
+          "option": "刪除環境"
+        },
+        {
+          "option": "透過反覆試驗學習最優策略",
+          "is_answer": true
+        },
+        {
+          "option": "將資料儲存在 ROM 中"
+        },
+        {
+          "option": "提高CPU溫度"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "DBMS 代表什麼？",
+      "options": [
+        {
+          "option": "資料庫管理系統",
+          "is_answer": true
+        },
+        {
+          "option": "資料庫作業系統"
+        },
+        {
+          "option": "分散式基礎管理服務"
+        },
+        {
+          "option": "資料備份管理軟體"
+        }
+      ]
+    },
+    {
+      "question": "關於數據的數據叫什麼？",
+      "options": [
+        {
+          "option": "元數據",
+          "is_answer": true
+        },
+        {
+          "option": "微觀數據"
+        },
+        {
+          "option": "大數據"
+        },
+        {
+          "option": "超數據"
+        }
+      ]
+    },
+    {
+      "question": "哪個層級的 ANSI-SPARC 架構描述了資料在儲存媒體上的實際儲存方式？",
+      "options": [
+        {
+          "option": "外部層級"
+        },
+        {
+          "option": "概念層面"
+        },
+        {
+          "option": "內部層面/物理層面",
+          "is_answer": true
+        },
+        {
+          "option": "視圖層級"
+        }
+      ]
+    },
+    {
+      "question": "在不改變概念模式的情況下修改物理模式的能力是什麼？",
+      "options": [
+        {
+          "option": "邏輯資料獨立性"
+        },
+        {
+          "option": "物理資料獨立性",
+          "is_answer": true
+        },
+        {
+          "option": "資料抽象"
+        },
+        {
+          "option": "實體封裝"
+        }
+      ]
+    },
+    {
+      "question": "在不改變外部模式或應用程式的情況下修改概念模式的能力是什麼？",
+      "options": [
+        {
+          "option": "物理資料獨立性"
+        },
+        {
+          "option": "邏輯資料獨立性",
+          "is_answer": true
+        },
+        {
+          "option": "看透明度"
+        },
+        {
+          "option": "模式獨立性"
+        }
+      ]
+    },
+    {
+      "question": "資料庫的整體設計或結構叫什麼？",
+      "options": [
+        {
+          "option": "資料庫執行個體"
+        },
+        {
+          "option": "資料庫結構定義",
+          "is_answer": true
+        },
+        {
+          "option": "資料庫狀態"
+        },
+        {
+          "option": "資料庫快照"
+        }
+      ]
+    },
+    {
+      "question": "在特定時刻儲存在資料庫中的資訊集合稱為什麼？",
+      "options": [
+        {
+          "option": "資料庫執行個體",
+          "is_answer": true
+        },
+        {
+          "option": "資料庫結構定義"
+        },
+        {
+          "option": "資料庫目錄"
+        },
+        {
+          "option": "資料庫結構定義"
+        }
+      ]
+    },
+    {
+      "question": "誰負責資料庫管理系統的整體控制和維護？",
+      "options": [
+        {
+          "option": "資料庫管理員（DBA）",
+          "is_answer": true
+        },
+        {
+          "option": "應用程式設計師"
+        },
+        {
+          "option": "最終用戶"
+        },
+        {
+          "option": "系統分析師"
+        }
+      ]
+    },
+    {
+      "question": "DBMS 的哪個元件儲存有關模式和物件的元資料？",
+      "options": [
+        {
+          "option": "索引文件"
+        },
+        {
+          "option": "數據緩衝器"
+        },
+        {
+          "option": "重做日誌"
+        },
+        {
+          "option": "資料字典/系統目錄",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種資料模型會將資料組織成樹狀的父子結構？",
+      "options": [
+        {
+          "option": "層次模型",
+          "is_answer": true
+        },
+        {
+          "option": "網路模型"
+        },
+        {
+          "option": "關係模型"
+        },
+        {
+          "option": "物件導向模型"
+        }
+      ]
+    },
+    {
+      "question": "哪一種資料模型使用允許記錄類型具有多個父記錄的圖形結構？",
+      "options": [
+        {
+          "option": "網路模型",
+          "is_answer": true
+        },
+        {
+          "option": "層次模型"
+        },
+        {
+          "option": "平面文件模型"
+        },
+        {
+          "option": "文件模型"
+        }
+      ]
+    },
+    {
+      "question": "誰在 1970 年引入了資料關係模型？",
+      "options": [
+        {
+          "option": "E·F·科德",
+          "is_answer": true
+        },
+        {
+          "option": "查爾斯·巴赫曼"
+        },
+        {
+          "option": "陳彼得"
+        },
+        {
+          "option": "詹姆斯·格雷"
+        }
+      ]
+    },
+    {
+      "question": "誰在 1976 年提出了實體關係（ER）模型？",
+      "options": [
+        {
+          "option": "E·F·科德"
+        },
+        {
+          "option": "陳彼得",
+          "is_answer": true
+        },
+        {
+          "option": "C.J.達特"
+        },
+        {
+          "option": "艾倫圖靈"
+        }
+      ]
+    },
+    {
+      "question": "在 ER 圖中，哪一個幾何形狀代表實體集？",
+      "options": [
+        {
+          "option": "橢圓"
+        },
+        {
+          "option": "長方形",
+          "is_answer": true
+        },
+        {
+          "option": "鑽石"
+        },
+        {
+          "option": "雙橢圓"
+        }
+      ]
+    },
+    {
+      "question": "在 ER 圖中，哪一個幾何形狀代表關係集？",
+      "options": [
+        {
+          "option": "鑽石",
+          "is_answer": true
+        },
+        {
+          "option": "長方形"
+        },
+        {
+          "option": "圓"
+        },
+        {
+          "option": "三角形"
+        }
+      ]
+    },
+    {
+      "question": "在 ER 圖中，哪一種形狀代表屬性？",
+      "options": [
+        {
+          "option": "長方形"
+        },
+        {
+          "option": "橢圓形/橢圓形",
+          "is_answer": true
+        },
+        {
+          "option": "鑽石"
+        },
+        {
+          "option": "六邊形"
+        }
+      ]
+    },
+    {
+      "question": "在 ER 圖中，如何表示多值屬性？",
+      "options": [
+        {
+          "option": "虛線矩形"
+        },
+        {
+          "option": "虛線橢圓"
+        },
+        {
+          "option": "雙矩形"
+        },
+        {
+          "option": "雙橢圓",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 ER 圖中，如何表示派生屬性？",
+      "options": [
+        {
+          "option": "雙橢圓"
+        },
+        {
+          "option": "虛線橢圓",
+          "is_answer": true
+        },
+        {
+          "option": "下劃線的橢圓"
+        },
+        {
+          "option": "實心橢圓"
+        }
+      ]
+    },
+    {
+      "question": "在ER圖中，弱實體集合是如何表示的？",
+      "options": [
+        {
+          "option": "單矩形"
+        },
+        {
+          "option": "雙鑽"
+        },
+        {
+          "option": "虛線矩形"
+        },
+        {
+          "option": "雙矩形",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 ER 圖中，如何顯示代表弱實體的辨識關係？",
+      "options": [
+        {
+          "option": "虛線鑽石"
+        },
+        {
+          "option": "雙矩形"
+        },
+        {
+          "option": "雙鑽",
+          "is_answer": true
+        },
+        {
+          "option": "單鑽"
+        }
+      ]
+    },
+    {
+      "question": "可以分為更小的子部分（例如將“名稱”分為“名字”和“姓氏”）的屬性是什麼？",
+      "options": [
+        {
+          "option": "複合屬性",
+          "is_answer": true
+        },
+        {
+          "option": "原子屬性"
+        },
+        {
+          "option": "派生屬性"
+        },
+        {
+          "option": "多值屬性"
+        }
+      ]
+    },
+    {
+      "question": "不能再進一步劃分子部分的屬性是什麼？",
+      "options": [
+        {
+          "option": "複合屬性"
+        },
+        {
+          "option": "簡單/原子屬性",
+          "is_answer": true
+        },
+        {
+          "option": "複雜屬性"
+        },
+        {
+          "option": "嵌套屬性"
+        }
+      ]
+    },
+    {
+      "question": "一個屬性的值是根據另一個屬性（例如根據出生日期計算的年齡）計算得出的，該屬性稱為什麼？",
+      "options": [
+        {
+          "option": "外國屬性"
+        },
+        {
+          "option": "儲存屬性"
+        },
+        {
+          "option": "主要屬性"
+        },
+        {
+          "option": "派生屬性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "可以為單一實體（例如電話號碼）保存多個值的屬性是什麼？",
+      "options": [
+        {
+          "option": "派生屬性"
+        },
+        {
+          "option": "單值屬性"
+        },
+        {
+          "option": "多值屬性",
+          "is_answer": true
+        },
+        {
+          "option": "複合屬性"
+        }
+      ]
+    },
+    {
+      "question": "沒有主鍵的實體叫什麼？",
+      "options": [
+        {
+          "option": "主導實體"
+        },
+        {
+          "option": "實體強"
+        },
+        {
+          "option": "弱實體",
+          "is_answer": true
+        },
+        {
+          "option": "抽象實體"
+        }
+      ]
+    },
+    {
+      "question": "用於唯一區分同一所有者的弱實體的密鑰叫什麼？",
+      "options": [
+        {
+          "option": "外鍵"
+        },
+        {
+          "option": "部分密鑰/鑑別器",
+          "is_answer": true
+        },
+        {
+          "option": "超級鑰匙"
+        },
+        {
+          "option": "候選鍵"
+        }
+      ]
+    },
+    {
+      "question": "ER 圖中的部分鍵如何加底線？",
+      "options": [
+        {
+          "option": "實線底線"
+        },
+        {
+          "option": "虛線底線",
+          "is_answer": true
+        },
+        {
+          "option": "雙下劃線"
+        },
+        {
+          "option": "波浪底線"
+        }
+      ]
+    },
+    {
+      "question": "參與關係的實體類型的數量是多少？",
+      "options": [
+        {
+          "option": "參與約束"
+        },
+        {
+          "option": "基數比"
+        },
+        {
+          "option": "關係程度",
+          "is_answer": true
+        },
+        {
+          "option": "尺寸"
+        }
+      ]
+    },
+    {
+      "question": "涉及三種實體類型的關係稱為什麼？",
+      "options": [
+        {
+          "option": "三元關係",
+          "is_answer": true
+        },
+        {
+          "option": "二元關係"
+        },
+        {
+          "option": "一元關係"
+        },
+        {
+          "option": "四元關係"
+        }
+      ]
+    },
+    {
+      "question": "一個實體與同一實體類型的另一個實體相關的關係稱為什麼？",
+      "options": [
+        {
+          "option": "遞迴/一元關係",
+          "is_answer": true
+        },
+        {
+          "option": "二元關係"
+        },
+        {
+          "option": "循環關係"
+        },
+        {
+          "option": "自反功能"
+        }
+      ]
+    },
+    {
+      "question": "什麼表示可以參與關係的實體實例的最大數量？",
+      "options": [
+        {
+          "option": "學位"
+        },
+        {
+          "option": "參與約束"
+        },
+        {
+          "option": "域約束"
+        },
+        {
+          "option": "基數比",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當實體集中的每個實體都必須涉及至少一個關係實例時，稱為什麼？",
+      "options": [
+        {
+          "option": "全面參與",
+          "is_answer": true
+        },
+        {
+          "option": "部分參與"
+        },
+        {
+          "option": "可選參與"
+        },
+        {
+          "option": "有限參與"
+        }
+      ]
+    },
+    {
+      "question": "ER 圖如何表示總參與度？",
+      "options": [
+        {
+          "option": "粗線"
+        },
+        {
+          "option": "虛線"
+        },
+        {
+          "option": "雙線",
+          "is_answer": true
+        },
+        {
+          "option": "虛線"
+        }
+      ]
+    },
+    {
+      "question": "將高層實體劃分為低層實體的自上而下的設計過程叫什麼？",
+      "options": [
+        {
+          "option": "聚合"
+        },
+        {
+          "option": "概括"
+        },
+        {
+          "option": "專業化",
+          "is_answer": true
+        },
+        {
+          "option": "非規範化"
+        }
+      ]
+    },
+    {
+      "question": "將多個較低層級實體組合成一個較高層級實體的自下而上的設計過程稱為什麼？",
+      "options": [
+        {
+          "option": "聚合"
+        },
+        {
+          "option": "專業化"
+        },
+        {
+          "option": "概括",
+          "is_answer": true
+        },
+        {
+          "option": "成分"
+        }
+      ]
+    },
+    {
+      "question": "EER 建模中的哪些功能允許將關係視為抽象實體以將其與另一個實體相關聯？",
+      "options": [
+        {
+          "option": "聚合",
+          "is_answer": true
+        },
+        {
+          "option": "專業化"
+        },
+        {
+          "option": "概括"
+        },
+        {
+          "option": "封裝"
+        }
+      ]
+    },
+    {
+      "question": "關係資料庫術語中的哪個術語對應於表？",
+      "options": [
+        {
+          "option": "網域"
+        },
+        {
+          "option": "元組"
+        },
+        {
+          "option": "屬性"
+        },
+        {
+          "option": "關係",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "關係資料庫術語中的哪個術語對應於行或記錄？",
+      "options": [
+        {
+          "option": "元組",
+          "is_answer": true
+        },
+        {
+          "option": "關係"
+        },
+        {
+          "option": "網域"
+        },
+        {
+          "option": "模式"
+        }
+      ]
+    },
+    {
+      "question": "關係資料庫術語中的哪個術語對應於列或欄位？",
+      "options": [
+        {
+          "option": "實例"
+        },
+        {
+          "option": "元組"
+        },
+        {
+          "option": "記錄"
+        },
+        {
+          "option": "屬性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "一個關係中元組（行）的總數是多少？",
+      "options": [
+        {
+          "option": "基數",
+          "is_answer": true
+        },
+        {
+          "option": "學位"
+        },
+        {
+          "option": "網域"
+        },
+        {
+          "option": "訂單"
+        }
+      ]
+    },
+    {
+      "question": "一個關係中屬性（列）的總數是多少？",
+      "options": [
+        {
+          "option": "尺寸"
+        },
+        {
+          "option": "基數"
+        },
+        {
+          "option": "學位",
+          "is_answer": true
+        },
+        {
+          "option": "尺寸"
+        }
+      ]
+    },
+    {
+      "question": "如果一個表有 5 列和 100 行，它的度和基數分別是多少？",
+      "options": [
+        {
+          "option": "度數 = 500，基數 = 5"
+        },
+        {
+          "option": "度數 = 100，基數 = 5"
+        },
+        {
+          "option": "度數 = 5，基數 = 100",
+          "is_answer": true
+        },
+        {
+          "option": "度數 = 20，基數 = 100"
+        }
+      ]
+    },
+    {
+      "question": "名為的屬性的允許原子值集合是什麼？",
+      "options": [
+        {
+          "option": "元組"
+        },
+        {
+          "option": "網域",
+          "is_answer": true
+        },
+        {
+          "option": "基數"
+        },
+        {
+          "option": "模式"
+        }
+      ]
+    },
+    {
+      "question": "根據關係理論，重複元組可以存在於數學關係中嗎？",
+      "options": [
+        {
+          "option": "不，所有元組必須是不同的",
+          "is_answer": true
+        },
+        {
+          "option": "是的，允許無限重複"
+        },
+        {
+          "option": "僅當主鍵允許時"
+        },
+        {
+          "option": "僅在外鍵列中"
+        }
+      ]
+    },
+    {
+      "question": "根據關係理論，關係表中行或列的順序很重要嗎？",
+      "options": [
+        {
+          "option": "不，行和列的順序並不重要",
+          "is_answer": true
+        },
+        {
+          "option": "是的，必須保留行順序"
+        },
+        {
+          "option": "是的，列順序必須遵循字母表"
+        },
+        {
+          "option": "只有行順序很重要"
+        }
+      ]
+    },
+    {
+      "question": "什麼屬性保證關係表中的屬性值是原子的（不可分割的）？",
+      "options": [
+        {
+          "option": "第二範式 (2NF)"
+        },
+        {
+          "option": "第一範式 (1NF)",
+          "is_answer": true
+        },
+        {
+          "option": "交易的原子性"
+        },
+        {
+          "option": "域獨立性"
+        }
+      ]
+    },
+    {
+      "question": "關係資料庫中的NULL值代表什麼？",
+      "options": [
+        {
+          "option": "空字串 ('')"
+        },
+        {
+          "option": "零 (0)"
+        },
+        {
+          "option": "值缺失、未知或不適用",
+          "is_answer": true
+        },
+        {
+          "option": "負無窮大"
+        }
+      ]
+    },
+    {
+      "question": "涉及 NULL 值（例如 5 + NULL）的任何算術運算的結果是什麼？",
+      "options": [
+        {
+          "option": "空值",
+          "is_answer": true
+        },
+        {
+          "option": "0"
+        },
+        {
+          "option": "5"
+        },
+        {
+          "option": "錯誤"
+        }
+      ]
+    },
+    {
+      "question": "SQL 使用什麼邏輯系統來處理涉及 NULL 的比較？",
+      "options": [
+        {
+          "option": "二值布林邏輯"
+        },
+        {
+          "option": "三值邏輯（真、假、未知）",
+          "is_answer": true
+        },
+        {
+          "option": "模糊邏輯"
+        },
+        {
+          "option": "四值邏輯"
+        }
+      ]
+    },
+    {
+      "question": "最小超級密鑰叫什麼？",
+      "options": [
+        {
+          "option": "候選鍵",
+          "is_answer": true
+        },
+        {
+          "option": "外鍵"
+        },
+        {
+          "option": "備用鍵"
+        },
+        {
+          "option": "複合鍵"
+        }
+      ]
+    },
+    {
+      "question": "共同唯一地識別關係中的元組的一組一個或多個屬性是什麼？",
+      "options": [
+        {
+          "option": "非素數屬性"
+        },
+        {
+          "option": "外鍵"
+        },
+        {
+          "option": "次要鑰匙"
+        },
+        {
+          "option": "超級鑰匙",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "数据库设计者选择的候选键是什么来唯一标识关系中的元组？",
+      "options": [
+        {
+          "option": "超級鑰匙"
+        },
+        {
+          "option": "外鍵"
+        },
+        {
+          "option": "主鍵",
+          "is_answer": true
+        },
+        {
+          "option": "代理鍵"
+        }
+      ]
+    },
+    {
+      "question": "沒有被選為主鍵的候選鍵叫什麼？",
+      "options": [
+        {
+          "option": "複合鍵"
+        },
+        {
+          "option": "外鍵"
+        },
+        {
+          "option": "代理鍵"
+        },
+        {
+          "option": "備用鍵",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "由两个或多个属性组成的主键称为什么？",
+      "options": [
+        {
+          "option": "外鍵"
+        },
+        {
+          "option": "代理鍵"
+        },
+        {
+          "option": "複合鍵",
+          "is_answer": true
+        },
+        {
+          "option": "自然鍵"
+        }
+      ]
+    },
+    {
+      "question": "人工生成的没有商业意义的唯一标识符叫什么？",
+      "options": [
+        {
+          "option": "自然鍵"
+        },
+        {
+          "option": "代理鍵",
+          "is_answer": true
+        },
+        {
+          "option": "候選鍵"
+        },
+        {
+          "option": "外鍵"
+        }
+      ]
+    },
+    {
+      "question": "關係中的哪個屬性或屬性集引用另一個關係的主鍵？",
+      "options": [
+        {
+          "option": "備用鍵"
+        },
+        {
+          "option": "超級鑰匙"
+        },
+        {
+          "option": "外鍵",
+          "is_answer": true
+        },
+        {
+          "option": "複合鍵"
+        }
+      ]
+    },
+    {
+      "question": "實體完整性約束有何規定？",
+      "options": [
+        {
+          "option": "屬性值必須在域內"
+        },
+        {
+          "option": "外鍵必須與有效的主鍵匹配"
+        },
+        {
+          "option": "主鍵不能包含NULL值",
+          "is_answer": true
+        },
+        {
+          "option": "不允許重複行"
+        }
+      ]
+    },
+    {
+      "question": "引用完整性約束說明了什麼？",
+      "options": [
+        {
+          "option": "主鍵不能修改"
+        },
+        {
+          "option": "外鍵值必須與現有主鍵相符或為 NULL",
+          "is_answer": true
+        },
+        {
+          "option": "所有欄位必須具有唯一值"
+        },
+        {
+          "option": "外鍵中不允許有 NULL 值"
+        }
+      ]
+    },
+    {
+      "question": "外鍵可以包含 NULL 值嗎？",
+      "options": [
+        {
+          "option": "只有當它是主鍵時"
+        },
+        {
+          "option": "不，從來沒有"
+        },
+        {
+          "option": "是的，除非受 NOT NULL 約束",
+          "is_answer": true
+        },
+        {
+          "option": "僅在數字列中"
+        }
+      ]
+    },
+    {
+      "question": "一個表可以有多個外鍵嗎？",
+      "options": [
+        {
+          "option": "是的，一個表可以有多個外鍵",
+          "is_answer": true
+        },
+        {
+          "option": "不可以，只允許有一個外鍵"
+        },
+        {
+          "option": "最多只能有兩個"
+        },
+        {
+          "option": "僅當複合時"
+        }
+      ]
+    },
+    {
+      "question": "一個表可以有多個主鍵嗎？",
+      "options": [
+        {
+          "option": "是的，最多 16 個主鍵"
+        },
+        {
+          "option": "不可以，一張表只能有一個主鍵",
+          "is_answer": true
+        },
+        {
+          "option": "是的，與列一樣多"
+        },
+        {
+          "option": "僅當表未建立索引時"
+        }
+      ]
+    },
+    {
+      "question": "一個表可以有多個候選鍵嗎？",
+      "options": [
+        {
+          "option": "否，僅允許一個候選鍵"
+        },
+        {
+          "option": "是的，一個表可以有多個候選鍵",
+          "is_answer": true
+        },
+        {
+          "option": "只允許有兩個候選鍵"
+        },
+        {
+          "option": "絕不在關係表中"
+        }
+      ]
+    },
+    {
+      "question": "作為候選鍵一部分的屬性是什麼？",
+      "options": [
+        {
+          "option": "非素數屬性"
+        },
+        {
+          "option": "主要屬性",
+          "is_answer": true
+        },
+        {
+          "option": "外國屬性"
+        },
+        {
+          "option": "複合屬性"
+        }
+      ]
+    },
+    {
+      "question": "不屬於任何候選鍵的屬性稱為什麼？",
+      "options": [
+        {
+          "option": "原子屬性"
+        },
+        {
+          "option": "主要屬性"
+        },
+        {
+          "option": "關鍵屬性"
+        },
+        {
+          "option": "非素數屬性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當刪除引用的父行時，哪個操作會自動刪除符合的子行？",
+      "options": [
+        {
+          "option": "刪除時不執行任何操作"
+        },
+        {
+          "option": "刪除時設定為空白"
+        },
+        {
+          "option": "關於刪除限制"
+        },
+        {
+          "option": "刪除級聯時",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當引用的父行被刪除時，哪個引用操作會將子行中的外鍵列設為 NULL？",
+      "options": [
+        {
+          "option": "關於刪除限制"
+        },
+        {
+          "option": "刪除級聯時"
+        },
+        {
+          "option": "刪除時設定為空白",
+          "is_answer": true
+        },
+        {
+          "option": "刪除時設定預設值"
+        }
+      ]
+    },
+    {
+      "question": "如果存在相關子行，哪個引用操作會阻止刪除父行？",
+      "options": [
+        {
+          "option": "刪除級聯時"
+        },
+        {
+          "option": "關於刪除限制/無操作",
+          "is_answer": true
+        },
+        {
+          "option": "刪除時設定為空白"
+        },
+        {
+          "option": "刪除時截斷"
+        }
+      ]
+    },
+    {
+      "question": "哪一個約束強制列中的所有值彼此不同？",
+      "options": [
+        {
+          "option": "檢查"
+        },
+        {
+          "option": "非空"
+        },
+        {
+          "option": "獨一無二",
+          "is_answer": true
+        },
+        {
+          "option": "預設值"
+        }
+      ]
+    },
+    {
+      "question": "PRIMARY KEY 和 UNIQUE 限制之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "PRIMARY KEY 不允許 NULL，而 UNIQUE 則允許 NULL",
+          "is_answer": true
+        },
+        {
+          "option": "PRIMARY KEY 允許 NULL，UNIQUE 不允許"
+        },
+        {
+          "option": "一個表可以有多個主鍵"
+        },
+        {
+          "option": "沒有什麼區別"
+        }
+      ]
+    },
+    {
+      "question": "哪一個約束可確保列值符合特定的布林條件？",
+      "options": [
+        {
+          "option": "外鍵"
+        },
+        {
+          "option": "檢查",
+          "is_answer": true
+        },
+        {
+          "option": "獨一無二"
+        },
+        {
+          "option": "非空"
+        }
+      ]
+    },
+    {
+      "question": "當 INSERT 期間未提供任何值時，哪個限制提供後備值？",
+      "options": [
+        {
+          "option": "預設值",
+          "is_answer": true
+        },
+        {
+          "option": "檢查"
+        },
+        {
+          "option": "非空"
+        },
+        {
+          "option": "自動增量"
+        }
+      ]
+    },
+    {
+      "question": "哪個約束確保列不能儲存 NULL 值？",
+      "options": [
+        {
+          "option": "檢查"
+        },
+        {
+          "option": "獨一無二"
+        },
+        {
+          "option": "非空",
+          "is_answer": true
+        },
+        {
+          "option": "僅主鍵"
+        }
+      ]
+    },
+    {
+      "question": "在關聯式資料庫中，自引用外鍵稱為什麼？",
+      "options": [
+        {
+          "option": "代理鍵"
+        },
+        {
+          "option": "圓形鑰匙"
+        },
+        {
+          "option": "重複金鑰"
+        },
+        {
+          "option": "遞迴外鍵",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "引用一個又引用第一個表格的表的外鍵是什麼術語？",
+      "options": [
+        {
+          "option": "自反鍵"
+        },
+        {
+          "option": "自加入"
+        },
+        {
+          "option": "相互/循環依賴",
+          "is_answer": true
+        },
+        {
+          "option": "級聯參考"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種 DBMS 語言來定義資料庫結構、模式和表格？",
+      "options": [
+        {
+          "option": "DDL（資料定義語言）",
+          "is_answer": true
+        },
+        {
+          "option": "DML（資料操作語言）"
+        },
+        {
+          "option": "DCL（資料控制語言）"
+        },
+        {
+          "option": "TCL（事務控制語言）"
+        }
+      ]
+    },
+    {
+      "question": "哪一種 DBMS 語言用於檢索、插入、修改和刪除表中的資料？",
+      "options": [
+        {
+          "option": "DDL（資料定義語言）"
+        },
+        {
+          "option": "DML（資料操作語言）",
+          "is_answer": true
+        },
+        {
+          "option": "DCL（資料控制語言）"
+        },
+        {
+          "option": "VDL（視圖定義語言）"
+        }
+      ]
+    },
+    {
+      "question": "哪些 DBMS 語言指令包括 GRANT 和 REVOKE？",
+      "options": [
+        {
+          "option": "DML（資料操作語言）"
+        },
+        {
+          "option": "DDL（資料定義語言）"
+        },
+        {
+          "option": "DCL（資料控制語言）",
+          "is_answer": true
+        },
+        {
+          "option": "TCL（事務控制語言）"
+        }
+      ]
+    },
+    {
+      "question": "哪些 DBMS 語言指令包括 COMMIT、ROLLBACK 和 SAVEPOINT？",
+      "options": [
+        {
+          "option": "DDL（資料定義語言）"
+        },
+        {
+          "option": "TCL（事務控制語言）",
+          "is_answer": true
+        },
+        {
+          "option": "DML（資料操作語言）"
+        },
+        {
+          "option": "DCL（資料控制語言）"
+        }
+      ]
+    },
+    {
+      "question": "在基於文件的系統中，當相同的資料在多個文件中重複時會出現什麼問題？",
+      "options": [
+        {
+          "option": "數據一致性"
+        },
+        {
+          "option": "資料隔離"
+        },
+        {
+          "option": "資料原子性"
+        },
+        {
+          "option": "資料冗餘",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當重複資料在一個位置更新但在其他位置不更新時，會出現什麼問題？",
+      "options": [
+        {
+          "option": "資料序列化"
+        },
+        {
+          "option": "資料冗餘"
+        },
+        {
+          "option": "數據並行"
+        },
+        {
+          "option": "數據不一致",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "確保資料庫中的資料值按照規則準確且有效的術語是什麼？",
+      "options": [
+        {
+          "option": "資料冗餘"
+        },
+        {
+          "option": "數據獨立性"
+        },
+        {
+          "option": "資料安全"
+        },
+        {
+          "option": "資料完整性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "對使用者隱藏儲存和實作細節的過程是什麼？",
+      "options": [
+        {
+          "option": "數據重複"
+        },
+        {
+          "option": "資料抽象",
+          "is_answer": true
+        },
+        {
+          "option": "資料複製"
+        },
+        {
+          "option": "資料碎片化"
+        }
+      ]
+    },
+    {
+      "question": "資料庫系統中資料抽象的三個層次是什麼？",
+      "options": [
+        {
+          "option": "輸入、處理、輸出"
+        },
+        {
+          "option": "硬體、軟體、應用"
+        },
+        {
+          "option": "物理、概念、視圖",
+          "is_answer": true
+        },
+        {
+          "option": "本地、區域、全球"
+        }
+      ]
+    },
+    {
+      "question": "最終使用者在哪個資料抽象層級與資料庫互動？",
+      "options": [
+        {
+          "option": "概念層面"
+        },
+        {
+          "option": "視圖/外部級別",
+          "is_answer": true
+        },
+        {
+          "option": "實體層面"
+        },
+        {
+          "option": "內部水平"
+        }
+      ]
+    },
+    {
+      "question": "哪個資料抽象層級定義了儲存哪些資料以及資料之間的關係？",
+      "options": [
+        {
+          "option": "實體層面"
+        },
+        {
+          "option": "概念層面",
+          "is_answer": true
+        },
+        {
+          "option": "視圖層級"
+        },
+        {
+          "option": "內部水平"
+        }
+      ]
+    },
+    {
+      "question": "哪種文件結構儲存資料庫記錄而沒有任何特定的順序？",
+      "options": [
+        {
+          "option": "索引文件"
+        },
+        {
+          "option": "排序文件"
+        },
+        {
+          "option": "堆疊文件",
+          "is_answer": true
+        },
+        {
+          "option": "散列文件"
+        }
+      ]
+    },
+    {
+      "question": "在具有 B 區塊的無序堆檔案中搜尋記錄的成本是多少？",
+      "options": [
+        {
+          "option": "O(B^2)"
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(log B)"
+        },
+        {
+          "option": "奧（乙）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用二分搜索在具有 B 块的已排序文件中搜索记录的成本是多少？",
+      "options": [
+        {
+          "option": "O(B log B)"
+        },
+        {
+          "option": "奧（乙）"
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(log2B)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ER图中实体与其属性之间的关系是什么？",
+      "options": [
+        {
+          "option": "属性包含多个实体"
+        },
+        {
+          "option": "属性是实体的实例"
+        },
+        {
+          "option": "属性描述实体的特征",
+          "is_answer": true
+        },
+        {
+          "option": "沒有關係"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是复合属性的示例？",
+      "options": [
+        {
+          "option": "卷數"
+        },
+        {
+          "option": "全名（名字、中间名、姓氏）",
+          "is_answer": true
+        },
+        {
+          "option": "年齡"
+        },
+        {
+          "option": "薪資"
+        }
+      ]
+    },
+    {
+      "question": "以下哪项是派生属性的示例？",
+      "options": [
+        {
+          "option": "血型"
+        },
+        {
+          "option": "根據出生日期計算的年齡",
+          "is_answer": true
+        },
+        {
+          "option": "員工編號"
+        },
+        {
+          "option": "部門名稱"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是多值屬性的範例？",
+      "options": [
+        {
+          "option": "性別"
+        },
+        {
+          "option": "社會安全號碼"
+        },
+        {
+          "option": "出生日期"
+        },
+        {
+          "option": "一個人的電話號碼",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "將具有M:N關係的ER圖轉換為關係表時，關係集是如何被映射的？",
+      "options": [
+        {
+          "option": "作為包含兩個實體集主鍵的單獨表",
+          "is_answer": true
+        },
+        {
+          "option": "合併到第一個實體表中"
+        },
+        {
+          "option": "合併到第二個實體表中"
+        },
+        {
+          "option": "完全被忽略"
+        }
+      ]
+    },
+    {
+      "question": "弱實體集如何轉換為關係表？",
+      "options": [
+        {
+          "option": "包含其自身屬性以及標識強實體的主鍵的表",
+          "is_answer": true
+        },
+        {
+          "option": "僅具有自己的屬性的獨立表"
+        },
+        {
+          "option": "無法轉換為表格"
+        },
+        {
+          "option": "僅作為視圖"
+        }
+      ]
+    },
+    {
+      "question": "在關係代數中，投影運算使用什麼符號？",
+      "options": [
+        {
+          "option": "π (Pi)",
+          "is_answer": true
+        },
+        {
+          "option": "西格瑪（西格瑪）"
+        },
+        {
+          "option": "ρ（羅）"
+        },
+        {
+          "option": "⋈（領結）"
+        }
+      ]
+    },
+    {
+      "question": "在關係代數中，選擇運算使用什麼符號？",
+      "options": [
+        {
+          "option": "π (Pi)"
+        },
+        {
+          "option": "西格瑪（西格瑪）",
+          "is_answer": true
+        },
+        {
+          "option": "γ（伽瑪）"
+        },
+        {
+          "option": "⨯（十字架）"
+        }
+      ]
+    },
+    {
+      "question": "在關係代數中，選擇運算子 (σ) 有何作用？",
+      "options": [
+        {
+          "option": "從關係中選擇指定列"
+        },
+        {
+          "option": "選擇滿足給定謂詞的行（元組）",
+          "is_answer": true
+        },
+        {
+          "option": "將兩個表連接在一起"
+        },
+        {
+          "option": "刪除重複行"
+        }
+      ]
+    },
+    {
+      "question": "在關係代數中，投影算子 (π) 的作用是什麼？",
+      "options": [
+        {
+          "option": "對元組進行排序"
+        },
+        {
+          "option": "根據條件過濾行"
+        },
+        {
+          "option": "計算兩個關係的笛卡兒積"
+        },
+        {
+          "option": "選擇指定的列（屬性）並刪除重複項",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在關係代數中，重新命名運算使用什麼符號？",
+      "options": [
+        {
+          "option": "ρ（羅）",
+          "is_answer": true
+        },
+        {
+          "option": "西格瑪（西格瑪）"
+        },
+        {
+          "option": "π (Pi)"
+        },
+        {
+          "option": "δ（德爾塔）"
+        }
+      ]
+    },
+    {
+      "question": "在關係代數中，兩個關係必須滿足什麼條件才能相容？",
+      "options": [
+        {
+          "option": "兩者都必須有索引"
+        },
+        {
+          "option": "相同的基數和相同的表名"
+        },
+        {
+          "option": "必須共享完全相同的主鍵"
+        },
+        {
+          "option": "相同的度數和對應的屬性必須具有相容的域",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果關係 R 有 n 個元組，關係 S 有 m 個元組，那麼它們的笛卡爾積 (R × S) 中有多少個元組？",
+      "options": [
+        {
+          "option": "n^m"
+        },
+        {
+          "option": "n + 米"
+        },
+        {
+          "option": "最大值（n，米）"
+        },
+        {
+          "option": "n * 米",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果關係 R 的度數為 d1，關係 S 的度數為 d2，那麼它們的笛卡爾積 (R × S) 的度數是多少？",
+      "options": [
+        {
+          "option": "d1 - d2"
+        },
+        {
+          "option": "d1 * d2"
+        },
+        {
+          "option": "最大值（d1，d2）"
+        },
+        {
+          "option": "d1 + d2",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個關係代數連接運算子會符合所有公共屬性中具有相同值的元組？",
+      "options": [
+        {
+          "option": "左外連接"
+        },
+        {
+          "option": "θ 連接 (θ)"
+        },
+        {
+          "option": "自然連接 (⋈)",
+          "is_answer": true
+        },
+        {
+          "option": "半連接"
+        }
+      ]
+    },
+    {
+      "question": "關係代數中哪一種類型的連結使用任意比較條件（=、<、>、<=、>=、!=）？",
+      "options": [
+        {
+          "option": "西塔加入",
+          "is_answer": true
+        },
+        {
+          "option": "自然連接"
+        },
+        {
+          "option": "師"
+        },
+        {
+          "option": "交叉口"
+        }
+      ]
+    },
+    {
+      "question": "哪一個關係代數運算找到與另一個關係的所有元組相關的元組？",
+      "options": [
+        {
+          "option": "除法（÷）",
+          "is_answer": true
+        },
+        {
+          "option": "自然連接"
+        },
+        {
+          "option": "笛卡兒積"
+        },
+        {
+          "option": "交叉口"
+        }
+      ]
+    },
+    {
+      "question": "哪個外連接保留左關係中的所有元組，用 NULL 填入不匹配的右屬性？",
+      "options": [
+        {
+          "option": "完全外連接 (⟗)"
+        },
+        {
+          "option": "右外連接 (⟖)"
+        },
+        {
+          "option": "左外連接 (⟕)",
+          "is_answer": true
+        },
+        {
+          "option": "內連接"
+        }
+      ]
+    },
+    {
+      "question": "無論配對如何，哪個外連結保留左右關係中的所有元組？",
+      "options": [
+        {
+          "option": "右外連接"
+        },
+        {
+          "option": "左外連接"
+        },
+        {
+          "option": "完全外連接 (⟗)",
+          "is_answer": true
+        },
+        {
+          "option": "等值連接"
+        }
+      ]
+    },
+    {
+      "question": "什麼是基於謂詞演算的非過程查詢語言，它描述要檢索什麼而不是如何檢索？",
+      "options": [
+        {
+          "option": "關係演算",
+          "is_answer": true
+        },
+        {
+          "option": "關係代數"
+        },
+        {
+          "option": "組合語言"
+        },
+        {
+          "option": "實體計劃"
+        }
+      ]
+    },
+    {
+      "question": "關係演算的兩種主要形式是什麼？",
+      "options": [
+        {
+          "option": "阿爾法和貝塔微積分"
+        },
+        {
+          "option": "一階和二階微積分"
+        },
+        {
+          "option": "元組關係演算 (TRC) 與領域關係演算 (DRC)",
+          "is_answer": true
+        },
+        {
+          "option": "靜態和動態微積分"
+        }
+      ]
+    },
+    {
+      "question": "如果關係查詢語言至少具有與什麼一樣的表達能力，則可以說它是關係完整的？",
+      "options": [
+        {
+          "option": "超文本標記語言"
+        },
+        {
+          "option": "機器碼"
+        },
+        {
+          "option": "C++"
+        },
+        {
+          "option": "關係代數/TRC",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SQL 代表什麼？",
+      "options": [
+        {
+          "option": "標準問題語言"
+        },
+        {
+          "option": "結構化查詢語言",
+          "is_answer": true
+        },
+        {
+          "option": "順序查詢邏輯"
+        },
+        {
+          "option": "系統查詢連結"
+        }
+      ]
+    },
+    {
+      "question": "哪個組織發布了第一個 SQL 標準 (SQL-86)？",
+      "options": [
+        {
+          "option": "ACM"
+        },
+        {
+          "option": "萬維網聯盟"
+        },
+        {
+          "option": "IEEE"
+        },
+        {
+          "option": "美國標準/國際標準化組織",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 語句用來建立新的資料庫表？",
+      "options": [
+        {
+          "option": "建立表",
+          "is_answer": true
+        },
+        {
+          "option": "製作表格"
+        },
+        {
+          "option": "建表"
+        },
+        {
+          "option": "新表"
+        }
+      ]
+    },
+    {
+      "question": "哪一個 SQL 指令用來修改現有資料表的結構？",
+      "options": [
+        {
+          "option": "修改結構"
+        },
+        {
+          "option": "更新表"
+        },
+        {
+          "option": "修改表",
+          "is_answer": true
+        },
+        {
+          "option": "更改表"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 命令用於從資料庫中完全刪除表及其定義？",
+      "options": [
+        {
+          "option": "刪除表"
+        },
+        {
+          "option": "掉落表",
+          "is_answer": true
+        },
+        {
+          "option": "刪除表"
+        },
+        {
+          "option": "擦除表"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 命令可以快速刪除表中的所有行而不記錄單一行刪除？",
+      "options": [
+        {
+          "option": "截斷表",
+          "is_answer": true
+        },
+        {
+          "option": "刪除自"
+        },
+        {
+          "option": "全部刪除"
+        },
+        {
+          "option": "刪除行"
+        }
+      ]
+    },
+    {
+      "question": "關於 TRUNCATE 與 DELETE 哪一種說法是正確的？",
+      "options": [
+        {
+          "option": "TRUNCATE 觸發行級觸發器"
+        },
+        {
+          "option": "DELETE 不能使用 WHERE 子句"
+        },
+        {
+          "option": "TRUNCATE 是 DDL 指令，而 DELETE 是 DML 指令",
+          "is_answer": true
+        },
+        {
+          "option": "TRUNCATE 比 DELETE 慢"
+        }
+      ]
+    },
+    {
+      "question": "TRUNCATE 操作可以在 PostgreSQL 和 SQL Server 的標準交易中回溯嗎？",
+      "options": [
+        {
+          "option": "不，在任何情況下都不會"
+        },
+        {
+          "option": "是的，在活動交易區塊內",
+          "is_answer": true
+        },
+        {
+          "option": "僅當表沒有外鍵時"
+        },
+        {
+          "option": "僅當自動提交開啟時"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 指令會為現有表新增列？",
+      "options": [
+        {
+          "option": "UPDATE TABLE 表名 ADD 欄位名；"
+        },
+        {
+          "option": "ALTER TABLE 表名 ADD 列名資料類型；",
+          "is_answer": true
+        },
+        {
+          "option": "INSERT INTO 表名 COLUMN 列名；"
+        },
+        {
+          "option": "修改表表名新列；"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 指令從現有表中刪除列？",
+      "options": [
+        {
+          "option": "刪除列column_name；"
+        },
+        {
+          "option": "從表名中刪除列列名；"
+        },
+        {
+          "option": "ALTER TABLE 表名 DROP COLUMN 列名；",
+          "is_answer": true
+        },
+        {
+          "option": "更新表表名刪除列名；"
+        }
+      ]
+    },
+    {
+      "question": "哪一個 SQL 指令會重新命名標準 SQL 中的現有資料表？",
+      "options": [
+        {
+          "option": "修改舊名稱為新名稱；"
+        },
+        {
+          "option": "更改表格舊名稱重新命名為新名稱；",
+          "is_answer": true
+        },
+        {
+          "option": "重命名舊名稱設定新名稱；"
+        },
+        {
+          "option": "將表舊名稱更新為新名稱；"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 命令用於在表中新增一行？",
+      "options": [
+        {
+          "option": "插入",
+          "is_answer": true
+        },
+        {
+          "option": "新增行"
+        },
+        {
+          "option": "追加"
+        },
+        {
+          "option": "更新"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 指令用於修改表格行中的現有資料？",
+      "options": [
+        {
+          "option": "修改"
+        },
+        {
+          "option": "改變"
+        },
+        {
+          "option": "更新",
+          "is_answer": true
+        },
+        {
+          "option": "改變"
+        }
+      ]
+    },
+    {
+      "question": "如果執行 UPDATE 語句而不使用 WHERE 子句會發生什麼情況？",
+      "options": [
+        {
+          "option": "僅更新第一行"
+        },
+        {
+          "option": "沒有行被更新"
+        },
+        {
+          "option": "出現語法錯誤"
+        },
+        {
+          "option": "表中的所有行均已更新",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一個 SQL 指令用於從表中刪除符合條件的現有行？",
+      "options": [
+        {
+          "option": "刪除自",
+          "is_answer": true
+        },
+        {
+          "option": "刪除行"
+        },
+        {
+          "option": "刪除自"
+        },
+        {
+          "option": "截斷位置"
+        }
+      ]
+    },
+    {
+      "question": "如果執行 DELETE 語句而不使用 WHERE 子句會發生什麼情況？",
+      "options": [
+        {
+          "option": "表中的所有行均被刪除",
+          "is_answer": true
+        },
+        {
+          "option": "僅刪除最後一行"
+        },
+        {
+          "option": "引發語法錯誤"
+        },
+        {
+          "option": "表架構已刪除"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 語句向使用者或角色授予資料庫權限？",
+      "options": [
+        {
+          "option": "允許"
+        },
+        {
+          "option": "授權"
+        },
+        {
+          "option": "格蘭特",
+          "is_answer": true
+        },
+        {
+          "option": "授權"
+        }
+      ]
+    },
+    {
+      "question": "哪一個 SQL 語句剝奪了使用者先前授予的權限？",
+      "options": [
+        {
+          "option": "拒絕許可"
+        },
+        {
+          "option": "刪除權限"
+        },
+        {
+          "option": "撤銷",
+          "is_answer": true
+        },
+        {
+          "option": "取消訪問"
+        }
+      ]
+    },
+    {
+      "question": "GRANT 中的哪個 SQL 子句允許被授予者將權限傳遞給其他使用者？",
+      "options": [
+        {
+          "option": "具有管理員權限"
+        },
+        {
+          "option": "有補助金選項",
+          "is_answer": true
+        },
+        {
+          "option": "帶級聯"
+        },
+        {
+          "option": "與代表"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 指令永久保存在目前交易期間所做的所有變更？",
+      "options": [
+        {
+          "option": "提交",
+          "is_answer": true
+        },
+        {
+          "option": "復原"
+        },
+        {
+          "option": "保存點"
+        },
+        {
+          "option": "檢查站"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 指令會撤銷自交易或保存點開始以來所做的所有修改？",
+      "options": [
+        {
+          "option": "提交"
+        },
+        {
+          "option": "復原",
+          "is_answer": true
+        },
+        {
+          "option": "恢復"
+        },
+        {
+          "option": "撤銷"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 指令標記交易中可以發生回溯的中間點？",
+      "options": [
+        {
+          "option": "保存點",
+          "is_answer": true
+        },
+        {
+          "option": "檢查站"
+        },
+        {
+          "option": "書籤"
+        },
+        {
+          "option": "馬克點"
+        }
+      ]
+    },
+    {
+      "question": "CREATE TABLE 語句中的哪個子句用來定義引用另一個表的外鍵？",
+      "options": [
+        {
+          "option": "外鍵（...）參考...",
+          "is_answer": true
+        },
+        {
+          "option": "連結到..."
+        },
+        {
+          "option": "連接..."
+        },
+        {
+          "option": "指向..."
+        }
+      ]
+    },
+    {
+      "question": "SQL 中的哪個關鍵字用來防止在列中出現重複值？",
+      "options": [
+        {
+          "option": "不同的"
+        },
+        {
+          "option": "獨特"
+        },
+        {
+          "option": "NO_DUPLICATE"
+        },
+        {
+          "option": "獨一無二",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SQL 中使用哪種資料類型來儲存最大長度的可變長度字串？",
+      "options": [
+        {
+          "option": "VARCHAR / VARCHAR2",
+          "is_answer": true
+        },
+        {
+          "option": "字元"
+        },
+        {
+          "option": "BLOB"
+        },
+        {
+          "option": "文字靜態"
+        }
+      ]
+    },
+    {
+      "question": "CHAR(10) 和 VARCHAR(10) 之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "CHAR 是變長的； VARCHAR 是固定長度的"
+        },
+        {
+          "option": "CHAR 以空格填充到固定長度 10；VARCHAR 僅儲存實際長度",
+          "is_answer": true
+        },
+        {
+          "option": "VARCHAR不能儲存空格"
+        },
+        {
+          "option": "CHAR最多可以儲存65535個字符"
+        }
+      ]
+    },
+    {
+      "question": "哪種 SQL 資料類型旨在儲存大型非結構化二進位資料（例如映像或音訊）？",
+      "options": [
+        {
+          "option": "CLOB（字元大對象）"
+        },
+        {
+          "option": "BLOB（二進位大物件）",
+          "is_answer": true
+        },
+        {
+          "option": "VARCHAR"
+        },
+        {
+          "option": "VARBINARY(8)"
+        }
+      ]
+    },
+    {
+      "question": "哪種 SQL 資料類型用於儲存大字元文字文件？",
+      "options": [
+        {
+          "option": "位元組茶"
+        },
+        {
+          "option": "BLOB"
+        },
+        {
+          "option": "原始數據"
+        },
+        {
+          "option": "CLOB/文本",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種資料類型最適合儲存精確的貨幣金額而沒有捨入誤差？",
+      "options": [
+        {
+          "option": "浮動"
+        },
+        {
+          "option": "小數/數字",
+          "is_answer": true
+        },
+        {
+          "option": "雙"
+        },
+        {
+          "option": "真實"
+        }
+      ]
+    },
+    {
+      "question": "在 DECIMAL(10, 2) 中，數字 2 代表什麼？",
+      "options": [
+        {
+          "option": "整數個數"
+        },
+        {
+          "option": "總位數"
+        },
+        {
+          "option": "刻度（小數點後的位數）",
+          "is_answer": true
+        },
+        {
+          "option": "舍入指數"
+        }
+      ]
+    },
+    {
+      "question": "在 DECIMAL(10, 2) 中，數字 10 代表什麼？",
+      "options": [
+        {
+          "option": "位元組大小"
+        },
+        {
+          "option": "規模"
+        },
+        {
+          "option": "小數點後面的數字"
+        },
+        {
+          "option": "精度（總最大位數）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 指令從資料庫中刪除現有索引？",
+      "options": [
+        {
+          "option": "刪除索引索引名；"
+        },
+        {
+          "option": "刪除索引索引名；",
+          "is_answer": true
+        },
+        {
+          "option": "刪除索引索引名；"
+        },
+        {
+          "option": "更改表刪除索引；"
+        }
+      ]
+    },
+    {
+      "question": "哪個命令在表上建立索引以加快查詢檢索速度？",
+      "options": [
+        {
+          "option": "在表名上建立索引；"
+        },
+        {
+          "option": "CREATE INDEX 索引名 ON 表名 (列名);",
+          "is_answer": true
+        },
+        {
+          "option": "將索引新增至表名；"
+        },
+        {
+          "option": "BUILD INDEX 表名（列）；"
+        }
+      ]
+    },
+    {
+      "question": "什麼類型的索引強制索引值的唯一性並在定義 PRIMARY KEY 時自動產生？",
+      "options": [
+        {
+          "option": "全文索引"
+        },
+        {
+          "option": "聚集非唯一索引"
+        },
+        {
+          "option": "唯一索引",
+          "is_answer": true
+        },
+        {
+          "option": "空間索引"
+        }
+      ]
+    },
+    {
+      "question": "僅當物件尚不存在時，使用哪個關鍵字有條件地執行 DDL？",
+      "options": [
+        {
+          "option": "未找到"
+        },
+        {
+          "option": "除非存在"
+        },
+        {
+          "option": "檢查是否存在"
+        },
+        {
+          "option": "如果不存在",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一個 SQL 指令會根據 SELECT 語句的結果集建立虛擬表？",
+      "options": [
+        {
+          "option": "建立快照"
+        },
+        {
+          "option": "建立虛擬表"
+        },
+        {
+          "option": "建立視圖",
+          "is_answer": true
+        },
+        {
+          "option": "創建模式"
+        }
+      ]
+    },
+    {
+      "question": "標準 SQL 視圖是否將實體表資料儲存在磁碟上？",
+      "options": [
+        {
+          "option": "僅當索引時"
+        },
+        {
+          "option": "是的，它複製所有基礎表數據"
+        },
+        {
+          "option": "是的，但是壓縮了"
+        },
+        {
+          "option": "不，它只儲存查詢定義",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼類型的視圖將查詢結果物理儲存在磁碟上並且可以定期刷新？",
+      "options": [
+        {
+          "option": "沒有資料的索引視圖"
+        },
+        {
+          "option": "內聯視圖"
+        },
+        {
+          "option": "動態視圖"
+        },
+        {
+          "option": "物化視圖",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CREATE VIEW 語句中的哪個子句可防止違反檢視 WHERE 條件的插入/更新？",
+      "options": [
+        {
+          "option": "帶檢查選項",
+          "is_answer": true
+        },
+        {
+          "option": "有限制"
+        },
+        {
+          "option": "經過驗證"
+        },
+        {
+          "option": "強制執行"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 指令從資料庫中刪除視圖定義？",
+      "options": [
+        {
+          "option": "刪除視圖視圖名稱；"
+        },
+        {
+          "option": "刪除視圖視圖名稱；",
+          "is_answer": true
+        },
+        {
+          "option": "刪除視圖視圖名稱；"
+        },
+        {
+          "option": "改變視圖下降；"
+        }
+      ]
+    },
+    {
+      "question": "哪一個 SQL 子句用於在分組之前過濾行？",
+      "options": [
+        {
+          "option": "擁有"
+        },
+        {
+          "option": "哪裡",
+          "is_answer": true
+        },
+        {
+          "option": "訂購依據"
+        },
+        {
+          "option": "分組依據"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 子句用於在聚合後過濾群組？",
+      "options": [
+        {
+          "option": "擁有",
+          "is_answer": true
+        },
+        {
+          "option": "哪裡"
+        },
+        {
+          "option": "分組依據"
+        },
+        {
+          "option": "資格"
+        }
+      ]
+    },
+    {
+      "question": "可以在標準 WHERE 子句中直接使用 COUNT() 或 AVG() 等聚合函數嗎？",
+      "options": [
+        {
+          "option": "僅當表已索引時"
+        },
+        {
+          "option": "是的，無限制"
+        },
+        {
+          "option": "不可以，聚合函數不能出現在 WHERE 中",
+          "is_answer": true
+        },
+        {
+          "option": "僅在 JOIN 子句內"
+        }
+      ]
+    },
+    {
+      "question": "SQL 查詢子句的正確邏輯計算順序是什麼？",
+      "options": [
+        {
+          "option": "從 -> 哪裡 -> 分組依據 -> 有 -> 選擇 -> 排序依據",
+          "is_answer": true
+        },
+        {
+          "option": "選擇 -> 來自 -> 何處 -> 分組依據 -> 擁有 -> 排序依據"
+        },
+        {
+          "option": "哪裡 -> 來自 -> 選擇 -> 分組依據 -> 擁有 -> 排序依據"
+        },
+        {
+          "option": "從 -> 選擇 -> 在哪裡 -> 有 -> 排序依據"
+        }
+      ]
+    },
+    {
+      "question": "哪一個 SQL 子句指定要從中檢索記錄的表？",
+      "options": [
+        {
+          "option": "選擇"
+        },
+        {
+          "option": "從",
+          "is_answer": true
+        },
+        {
+          "option": "消息來源"
+        },
+        {
+          "option": "表格"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 關鍵字用來消除查詢輸出中的重複行？",
+      "options": [
+        {
+          "option": "獨一無二"
+        },
+        {
+          "option": "獨特",
+          "is_answer": true
+        },
+        {
+          "option": "不同"
+        },
+        {
+          "option": "隔離"
+        }
+      ]
+    },
+    {
+      "question": "SQL 語句中「SELECT *」傳回什麼？",
+      "options": [
+        {
+          "option": "所有符合行的所有列",
+          "is_answer": true
+        },
+        {
+          "option": "僅主鍵列"
+        },
+        {
+          "option": "行數"
+        },
+        {
+          "option": "表架構元數據"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 子句用於按升序或降序對結果集進行排序？",
+      "options": [
+        {
+          "option": "訂購依據",
+          "is_answer": true
+        },
+        {
+          "option": "排序依據"
+        },
+        {
+          "option": "分組依據"
+        },
+        {
+          "option": "排列依據"
+        }
+      ]
+    },
+    {
+      "question": "當未指定時，ORDER BY 子句中的預設排序方向是什麼？",
+      "options": [
+        {
+          "option": "升序 (ASC)",
+          "is_answer": true
+        },
+        {
+          "option": "降序 (DESC)"
+        },
+        {
+          "option": "隨機"
+        },
+        {
+          "option": "建立順序"
+        }
+      ]
+    },
+    {
+      "question": "ORDER BY 後面附加哪個關鍵字可將數值從最高到最低排序？",
+      "options": [
+        {
+          "option": "ASC"
+        },
+        {
+          "option": "DESC",
+          "is_answer": true
+        },
+        {
+          "option": "向下"
+        },
+        {
+          "option": "頂部"
+        }
+      ]
+    },
+    {
+      "question": "哪個運算子用來測試一個值是否在包含範圍內？",
+      "options": [
+        {
+          "option": "在...和...之間",
+          "is_answer": true
+        },
+        {
+          "option": "在（...）"
+        },
+        {
+          "option": "喜歡"
+        },
+        {
+          "option": "內"
+        }
+      ]
+    },
+    {
+      "question": "表達式「salary BETWEEN 30000 AND 50000」的計算結果是什麼？",
+      "options": [
+        {
+          "option": "工資 >= 30000 且工資 <= 50000",
+          "is_answer": true
+        },
+        {
+          "option": "薪資 > 30000 且薪資 < 50000"
+        },
+        {
+          "option": "工資 = 30000 或 工資 = 50000"
+        },
+        {
+          "option": "工資 < 30000 或 工資 > 50000"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 運算子檢查表達式是否與指定清單中的任何值相符？",
+      "options": [
+        {
+          "option": "存在"
+        },
+        {
+          "option": "之間"
+        },
+        {
+          "option": "在",
+          "is_answer": true
+        },
+        {
+          "option": "包含"
+        }
+      ]
+    },
+    {
+      "question": "SQL LIKE 運算子中的哪個通配符會符合零個或多個字元？",
+      "options": [
+        {
+          "option": "%（百分比）",
+          "is_answer": true
+        },
+        {
+          "option": "_（底線）"
+        },
+        {
+          "option": "*（星號）"
+        },
+        {
+          "option": "？ （問號）"
+        }
+      ]
+    },
+    {
+      "question": "SQL LIKE 運算子中的哪一個通配符恰好會符合一個字元？",
+      "options": [
+        {
+          "option": "%（百分比）"
+        },
+        {
+          "option": "_（底線）",
+          "is_answer": true
+        },
+        {
+          "option": "？ （問號）"
+        },
+        {
+          "option": "#（哈希）"
+        }
+      ]
+    },
+    {
+      "question": "哪種模式與以字母“A”開頭的任何字串相符？",
+      "options": [
+        {
+          "option": "'_A%'"
+        },
+        {
+          "option": "'%A'"
+        },
+        {
+          "option": "'A%'",
+          "is_answer": true
+        },
+        {
+          "option": "“%A%”"
+        }
+      ]
+    },
+    {
+      "question": "哪種模式與以字母“z”結尾的任何字串匹配？",
+      "options": [
+        {
+          "option": "'_z'"
+        },
+        {
+          "option": "'z%'"
+        },
+        {
+          "option": "“%z%”"
+        },
+        {
+          "option": "“%z”",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種模式與任何恰好包含 4 個字元的字串相符？",
+      "options": [
+        {
+          "option": "'%4'"
+        },
+        {
+          "option": "'____'（四個底線）",
+          "is_answer": true
+        },
+        {
+          "option": "'____%'"
+        },
+        {
+          "option": "'*4*'"
+        }
+      ]
+    },
+    {
+      "question": "哪種模式與任何包含子字串“data”的字串相符？",
+      "options": [
+        {
+          "option": "'數據%'"
+        },
+        {
+          "option": "'%數據%'",
+          "is_answer": true
+        },
+        {
+          "option": "'%數據'"
+        },
+        {
+          "option": "“_數據_”"
+        }
+      ]
+    },
+    {
+      "question": "如何測試 SQL WHERE 子句中的欄位是否具有 NULL 值？",
+      "options": [
+        {
+          "option": "輸入（空）"
+        },
+        {
+          "option": "= 空"
+        },
+        {
+          "option": "等於空"
+        },
+        {
+          "option": "為空",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SQL 比較「col = NULL」的結果是什麼？",
+      "options": [
+        {
+          "option": "正確"
+        },
+        {
+          "option": "UNKNOWN（既不評估 TRUE 也不評估 FALSE）",
+          "is_answer": true
+        },
+        {
+          "option": "假"
+        },
+        {
+          "option": "語法錯誤"
+        }
+      ]
+    },
+    {
+      "question": "哪個函數會傳回其參數列表中的第一個非空表達式？",
+      "options": [
+        {
+          "option": "NULLIF()"
+        },
+        {
+          "option": "NVL2()"
+        },
+        {
+          "option": "ISNULL()"
+        },
+        {
+          "option": "合併（val1，val2，...）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果 expr1 等於 expr2，NULLIF(expr1, expr2) 回傳什麼？",
+      "options": [
+        {
+          "option": "正確"
+        },
+        {
+          "option": "0"
+        },
+        {
+          "option": "表達式1"
+        },
+        {
+          "option": "空值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 MySQL 和 PostgreSQL 中，哪個子句限制查詢傳回的行數？",
+      "options": [
+        {
+          "option": "頂部"
+        },
+        {
+          "option": "限制",
+          "is_answer": true
+        },
+        {
+          "option": "行數"
+        },
+        {
+          "option": "僅獲取"
+        }
+      ]
+    },
+    {
+      "question": "哪个子句指定开始从查询返回行之前要跳过的行数？",
+      "options": [
+        {
+          "option": "偏移量",
+          "is_answer": true
+        },
+        {
+          "option": "跳過"
+        },
+        {
+          "option": "跳躍"
+        },
+        {
+          "option": "開始於"
+        }
+      ]
+    },
+    {
+      "question": "在 Microsoft SQL Server 中，SELECT 子句中使用哪个关键字来限制返回的行？",
+      "options": [
+        {
+          "option": "頂部",
+          "is_answer": true
+        },
+        {
+          "option": "限制"
+        },
+        {
+          "option": "第一"
+        },
+        {
+          "option": "最大行數"
+        }
+      ]
+    },
+    {
+      "question": "在 Oracle SQL（12c 之前的版本）中，传统上使用哪个伪列来限制行数？",
+      "options": [
+        {
+          "option": "索引號"
+        },
+        {
+          "option": "ROW_NUMBER"
+        },
+        {
+          "option": "限制"
+        },
+        {
+          "option": "行號",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 SQL 子句用于为表或列提供替代临时名称？",
+      "options": [
+        {
+          "option": "重新命名"
+        },
+        {
+          "option": "喜歡"
+        },
+        {
+          "option": "AS（別名）",
+          "is_answer": true
+        },
+        {
+          "option": "別名是"
+        }
+      ]
+    },
+    {
+      "question": "COUNT(*) 聚合函數計算什麼？",
+      "options": [
+        {
+          "option": "僅索引行"
+        },
+        {
+          "option": "僅所有欄位都不為 NULL 的行"
+        },
+        {
+          "option": "僅唯一行"
+        },
+        {
+          "option": "所有行，包括具有 NULL 值的行",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "COUNT(column_name) 回傳什麼？",
+      "options": [
+        {
+          "option": "列值的總和"
+        },
+        {
+          "option": "表中的總行數"
+        },
+        {
+          "option": "僅計算不同值"
+        },
+        {
+          "option": "指定列中非空值的計數",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SUM() 聚合函數如何處理 NULL 值？",
+      "options": [
+        {
+          "option": "它會引發算術錯誤"
+        },
+        {
+          "option": "如果任何值為 NULL，則傳回 NULL"
+        },
+        {
+          "option": "它將 NULL 視為零"
+        },
+        {
+          "option": "它在求和期間忽略 NULL 值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果某部門的薪資為：100、200 和 NULL，AVG(salary) 的結果是什麼？",
+      "options": [
+        {
+          "option": "150 (300 / 2)",
+          "is_answer": true
+        },
+        {
+          "option": "100 (300 / 3)"
+        },
+        {
+          "option": "空值"
+        },
+        {
+          "option": "0"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 聚合函數找到列中的最小值？",
+      "options": [
+        {
+          "option": "最小值()",
+          "is_answer": true
+        },
+        {
+          "option": "最小()"
+        },
+        {
+          "option": "最小()"
+        },
+        {
+          "option": "底部()"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 聚合函數找出列中的最大值？",
+      "options": [
+        {
+          "option": "最大()",
+          "is_answer": true
+        },
+        {
+          "option": "最偉大的()"
+        },
+        {
+          "option": "最大()"
+        },
+        {
+          "option": "峰值()"
+        }
+      ]
+    },
+    {
+      "question": "查詢「SELECT COUNT(DISTINCT dept_id) FROM employee;」是什麼意思做？",
+      "options": [
+        {
+          "option": "拋出文法錯誤"
+        },
+        {
+          "option": "統計所有具有唯一 ID 的員工"
+        },
+        {
+          "option": "計算所有部門，不論員工人數為何"
+        },
+        {
+          "option": "計算員工記錄中存在的唯一部門的數量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個子句將共享共同值的行分組到總計行？",
+      "options": [
+        {
+          "option": "整理依據"
+        },
+        {
+          "option": "訂購依據"
+        },
+        {
+          "option": "分組依據",
+          "is_answer": true
+        },
+        {
+          "option": "僅按分區"
+        }
+      ]
+    },
+    {
+      "question": "如果列與聚合函數一起出現在 SELECT 清單中，那麼它還必須出現在哪裡？",
+      "options": [
+        {
+          "option": "在 GROUP BY 子句中",
+          "is_answer": true
+        },
+        {
+          "option": "在 ORDER BY 子句中"
+        },
+        {
+          "option": "在 HAVING 子句中"
+        },
+        {
+          "option": "在 WHERE 子句中"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 字串函數傳回字串的字元長度？",
+      "options": [
+        {
+          "option": "計數()"
+        },
+        {
+          "option": "LENGTH() / CHAR_LENGTH()",
+          "is_answer": true
+        },
+        {
+          "option": "尺寸()"
+        },
+        {
+          "option": "LEN_STR()"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 函數會將文字轉換為大寫字母？",
+      "options": [
+        {
+          "option": "大寫()"
+        },
+        {
+          "option": "UPPER() / UCASE()",
+          "is_answer": true
+        },
+        {
+          "option": "TO_UPPER()"
+        },
+        {
+          "option": "大()"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 函數會將文字轉換為小寫字母？",
+      "options": [
+        {
+          "option": "向下()"
+        },
+        {
+          "option": "低（）/ LCASE（）",
+          "is_answer": true
+        },
+        {
+          "option": "TO_LOWER()"
+        },
+        {
+          "option": "小()"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 函數刪除字串中的前導空格和尾隨空格？",
+      "options": [
+        {
+          "option": "REMOVE_SPACES()"
+        },
+        {
+          "option": "剝離()"
+        },
+        {
+          "option": "清潔()"
+        },
+        {
+          "option": "修剪()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 函數將兩個或多個字串連接在一起？",
+      "options": [
+        {
+          "option": "合併()"
+        },
+        {
+          "option": "連接()",
+          "is_answer": true
+        },
+        {
+          "option": "JOIN_STR()"
+        },
+        {
+          "option": "MERGE_TEXT()"
+        }
+      ]
+    },
+    {
+      "question": "在標準 SQL 中，哪個運算子連接字串？",
+      "options": [
+        {
+          "option": "..（雙點）"
+        },
+        {
+          "option": "+（加號）"
+        },
+        {
+          "option": "&（與號）"
+        },
+        {
+          "option": "|| (雙管)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 函數從給定位置開始的字串中提取子字串？",
+      "options": [
+        {
+          "option": "提取_STR()"
+        },
+        {
+          "option": "SUBSTRING() / SUBSTR()",
+          "is_answer": true
+        },
+        {
+          "option": "部分()"
+        },
+        {
+          "option": "切片()"
+        }
+      ]
+    },
+    {
+      "question": "標準 SQL 中字串位置的起始索引是什麼（例如 SUBSTRING）？",
+      "options": [
+        {
+          "option": "-1"
+        },
+        {
+          "option": "0（從 0 開始的索引）"
+        },
+        {
+          "option": "1（基於 1 的索引）",
+          "is_answer": true
+        },
+        {
+          "option": "取決於作業系統"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 函數傳回目前日期和時間？",
+      "options": [
+        {
+          "option": "取得時間()"
+        },
+        {
+          "option": "今天()"
+        },
+        {
+          "option": "SYSDATE_ONLY()"
+        },
+        {
+          "option": "NOW() / CURRENT_TIMESTAMP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 函數從日期中提取年、月或日等子部分？",
+      "options": [
+        {
+          "option": "拉()"
+        },
+        {
+          "option": "提取()",
+          "is_answer": true
+        },
+        {
+          "option": "分割日期()"
+        },
+        {
+          "option": "子日期()"
+        }
+      ]
+    },
+    {
+      "question": "SQL 中的哪個條件式在查詢中提供 IF-THEN-ELSE 邏輯？",
+      "options": [
+        {
+          "option": "案例...何時...那麼...否則...結束",
+          "is_answer": true
+        },
+        {
+          "option": "如果...那麼...否則"
+        },
+        {
+          "option": "開關...案例"
+        },
+        {
+          "option": "選擇()"
+        }
+      ]
+    },
+    {
+      "question": "哪一個 SQL 數學函數會將數值四捨五入到指定的小數位數？",
+      "options": [
+        {
+          "option": "CEIL()"
+        },
+        {
+          "option": "截斷()"
+        },
+        {
+          "option": "樓層()"
+        },
+        {
+          "option": "圓()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一個 SQL 數學函數會傳回小於或等於給定數字的最大整數？",
+      "options": [
+        {
+          "option": "樓層()",
+          "is_answer": true
+        },
+        {
+          "option": "CEIL()"
+        },
+        {
+          "option": "圓()"
+        },
+        {
+          "option": "ABS()"
+        }
+      ]
+    },
+    {
+      "question": "哪個聯接僅傳回兩個表中具有匹配值的行？",
+      "options": [
+        {
+          "option": "內連接",
+          "is_answer": true
+        },
+        {
+          "option": "左連接"
+        },
+        {
+          "option": "右邊連接"
+        },
+        {
+          "option": "全外連接"
+        }
+      ]
+    },
+    {
+      "question": "如果只指定關鍵字“JOIN”，SQL 中 JOIN 的預設類型是什麼？",
+      "options": [
+        {
+          "option": "內連接",
+          "is_answer": true
+        },
+        {
+          "option": "外連接"
+        },
+        {
+          "option": "交叉連接"
+        },
+        {
+          "option": "自然連接"
+        }
+      ]
+    },
+    {
+      "question": "哪個連線傳回左表中的所有行和右表中的符合行，而對於不符合的右表則傳回 NULL？",
+      "options": [
+        {
+          "option": "左外連接",
+          "is_answer": true
+        },
+        {
+          "option": "右外連接"
+        },
+        {
+          "option": "內連接"
+        },
+        {
+          "option": "交叉連接"
+        }
+      ]
+    },
+    {
+      "question": "哪個連線會傳回右表中的所有行以及左表中的符合行，而對於不符合的左表則傳回 NULL？",
+      "options": [
+        {
+          "option": "左外連接"
+        },
+        {
+          "option": "右外連接",
+          "is_answer": true
+        },
+        {
+          "option": "內連接"
+        },
+        {
+          "option": "自然連接"
+        }
+      ]
+    },
+    {
+      "question": "當左表或右表中有匹配項時，哪個連接會傳回所有行，並用 NULL 填入不匹配的邊？",
+      "options": [
+        {
+          "option": "內連接"
+        },
+        {
+          "option": "全外連接",
+          "is_answer": true
+        },
+        {
+          "option": "交叉連接"
+        },
+        {
+          "option": "自加入"
+        }
+      ]
+    },
+    {
+      "question": "哪一個連接產生兩個表的笛卡爾積（將表 1 的每一行與表 2 的每一行組合）？",
+      "options": [
+        {
+          "option": "左連接"
+        },
+        {
+          "option": "內連接"
+        },
+        {
+          "option": "自然連接"
+        },
+        {
+          "option": "交叉連接",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "表與其自身的聯結稱為什麼？",
+      "options": [
+        {
+          "option": "遞迴合併"
+        },
+        {
+          "option": "交叉連接"
+        },
+        {
+          "option": "內連接"
+        },
+        {
+          "option": "自加入",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "執行 SELF JOIN 來區分同一個表的兩個實例時必須執行什麼操作？",
+      "options": [
+        {
+          "option": "臨時表"
+        },
+        {
+          "option": "複合鍵"
+        },
+        {
+          "option": "索引"
+        },
+        {
+          "option": "表格別名",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "通常使用 SELF JOIN 查詢哪個常見業務層級結構？",
+      "options": [
+        {
+          "option": "學生和課程"
+        },
+        {
+          "option": "員工表中的員工及其經理",
+          "is_answer": true
+        },
+        {
+          "option": "訂單和訂單項目"
+        },
+        {
+          "option": "客戶和產品"
+        }
+      ]
+    },
+    {
+      "question": "SQL 連線中 ON 子句和 USING 子句的主要差異是什麼？",
+      "options": [
+        {
+          "option": "沒有什麼區別"
+        },
+        {
+          "option": "ON 需要相同的列名"
+        },
+        {
+          "option": "USING可以連接兩個以上的表"
+        },
+        {
+          "option": "USING 要求兩個表中的列名相同，並將它們括在括號中； ON 允許任意條件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果表 A 有 5 行，表 B 有 4 行，則「SELECT * FROM A CROSS JOIN B;」傳回多少行？",
+      "options": [
+        {
+          "option": "20",
+          "is_answer": true
+        },
+        {
+          "option": "9"
+        },
+        {
+          "option": "5"
+        },
+        {
+          "option": "1"
+        }
+      ]
+    },
+    {
+      "question": "如何在 MySQL 中模擬 FULL OUTER JOIN（MySQL 不直接支援 FULL OUTER JOIN 語法）？",
+      "options": [
+        {
+          "option": "與 WHERE 交叉連接"
+        },
+        {
+          "option": "左連接和右連接的並集",
+          "is_answer": true
+        },
+        {
+          "option": "內連接與聯合"
+        },
+        {
+          "option": "自然加入 ON"
+        }
+      ]
+    },
+    {
+      "question": "如何使用外連接查找表 A 中與表 B 中沒有符合行的行？",
+      "options": [
+        {
+          "option": "右邊連接“WHERE A.id IS NOT NULL”"
+        },
+        {
+          "option": "INNER JOIN 與 'WHERE B.id IS NOT NULL'"
+        },
+        {
+          "option": "使用“WHERE A.id！= B.id”進行交叉連接"
+        },
+        {
+          "option": "LEFT JOIN 與 'WHERE B.id IS NULL'",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個連接運算子會自動連接兩個表中具有符合名稱的所有列？",
+      "options": [
+        {
+          "option": "自然連接",
+          "is_answer": true
+        },
+        {
+          "option": "交叉連接"
+        },
+        {
+          "option": "等值加入"
+        },
+        {
+          "option": "外連接"
+        }
+      ]
+    },
+    {
+      "question": "為什麼在生產代碼中通常不鼓勵使用 NATURAL JOIN？",
+      "options": [
+        {
+          "option": "它不允許 WHERE 子句"
+        },
+        {
+          "option": "它以二次方時間運行"
+        },
+        {
+          "option": "無法索引"
+        },
+        {
+          "option": "架構變更（新增列）可以默默改變連線條件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼類型的連接在其連接謂詞中使用相等運算子 (=)？",
+      "options": [
+        {
+          "option": "自然非等值連接"
+        },
+        {
+          "option": "Theta 連接不等式"
+        },
+        {
+          "option": "等值連接",
+          "is_answer": true
+        },
+        {
+          "option": "笛卡兒連接"
+        }
+      ]
+    },
+    {
+      "question": "什麼類型的連接在其連接條件中使用“=”以外的運算符（例如 <、>、BETWEEN）？",
+      "options": [
+        {
+          "option": "交叉連接"
+        },
+        {
+          "option": "等值連接"
+        },
+        {
+          "option": "自然連接"
+        },
+        {
+          "option": "非等值連接",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在具有多個 JOIN 語句的查詢中，表格的順序對於 INNER JOIN 中的查詢結果重要嗎？",
+      "options": [
+        {
+          "option": "是的，列資料類型發生變化"
+        },
+        {
+          "option": "是的，行數會改變"
+        },
+        {
+          "option": "不，結果集在邏輯上是可交換的且相同的",
+          "is_answer": true
+        },
+        {
+          "option": "僅當使用別名時"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 集合運算子組合兩個查詢的結果並消除重複行？",
+      "options": [
+        {
+          "option": "除了"
+        },
+        {
+          "option": "聯合所有"
+        },
+        {
+          "option": "相交"
+        },
+        {
+          "option": "聯盟",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 集合運算子組合兩個查詢的結果，同時保留所有重複行？",
+      "options": [
+        {
+          "option": "減號"
+        },
+        {
+          "option": "聯盟"
+        },
+        {
+          "option": "相交"
+        },
+        {
+          "option": "聯合所有",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼 UNION ALL 通常比 UNION 更快？",
+      "options": [
+        {
+          "option": "因為UNION ALL壓縮了數據"
+        },
+        {
+          "option": "因為 UNION ALL 不會執行昂貴的排序來消除重複項",
+          "is_answer": true
+        },
+        {
+          "option": "因為 UNION ALL 使用更少的線程"
+        },
+        {
+          "option": "因為 UNION ALL 跳過了完整性約束"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 集合運算子只傳回出現在兩個查詢結果中的行？",
+      "options": [
+        {
+          "option": "聯盟"
+        },
+        {
+          "option": "相交",
+          "is_answer": true
+        },
+        {
+          "option": "除了"
+        },
+        {
+          "option": "交叉申請"
+        }
+      ]
+    },
+    {
+      "question": "SQL Server/PostgreSQL 中的哪個 SQL 集合運算子會傳回第一個查詢中不在第二個查詢中的資料列？",
+      "options": [
+        {
+          "option": "相交"
+        },
+        {
+          "option": "減號"
+        },
+        {
+          "option": "除了",
+          "is_answer": true
+        },
+        {
+          "option": "差異"
+        }
+      ]
+    },
+    {
+      "question": "在Oracle SQL中，使用哪個關鍵字來取代EXCEPT來找出兩個查詢之間的差異？",
+      "options": [
+        {
+          "option": "除了"
+        },
+        {
+          "option": "減號",
+          "is_answer": true
+        },
+        {
+          "option": "減法"
+        },
+        {
+          "option": "差異"
+        }
+      ]
+    },
+    {
+      "question": "對於使用 UNION 組合的兩個查詢，它們的 SELECT 清單必須滿足什麼要求？",
+      "options": [
+        {
+          "option": "對應位置的列數相同且資料類型相容",
+          "is_answer": true
+        },
+        {
+          "option": "完全相同的列名"
+        },
+        {
+          "option": "必須來自同一張表"
+        },
+        {
+          "option": "行數必須相等"
+        }
+      ]
+    },
+    {
+      "question": "在使用 UNION 的查詢中，ORDER BY 子句必須放在哪裡？",
+      "options": [
+        {
+          "option": "在最終查詢的最後",
+          "is_answer": true
+        },
+        {
+          "option": "在每個單獨的 SELECT 中"
+        },
+        {
+          "option": "在第一個 SELECT 的開頭"
+        },
+        {
+          "option": "介於兩者之間的任何地方"
+        }
+      ]
+    },
+    {
+      "question": "UNION 查詢的輸出被分配了哪些列名？",
+      "options": [
+        {
+          "option": "產生的編號名稱（col1、col2）"
+        },
+        {
+          "option": "最後一個 SELECT 語句中的列名"
+        },
+        {
+          "option": "第一個 SELECT 語句中的列名",
+          "is_answer": true
+        },
+        {
+          "option": "組合串聯名稱"
+        }
+      ]
+    },
+    {
+      "question": "嵌套在另一個 SQL 查詢中的查詢稱為什麼？",
+      "options": [
+        {
+          "option": "子查詢/內部查詢",
+          "is_answer": true
+        },
+        {
+          "option": "超查詢"
+        },
+        {
+          "option": "影子查詢"
+        },
+        {
+          "option": "平行查詢"
+        }
+      ]
+    },
+    {
+      "question": "包含子查詢的外部查詢叫什麼？",
+      "options": [
+        {
+          "option": "主查詢/外部查詢",
+          "is_answer": true
+        },
+        {
+          "option": "主查詢"
+        },
+        {
+          "option": "超查詢"
+        },
+        {
+          "option": "根查詢"
+        }
+      ]
+    },
+    {
+      "question": "什麼類型的子查詢恰好傳回一行一列（單一值）？",
+      "options": [
+        {
+          "option": "多行子查詢"
+        },
+        {
+          "option": "表子查詢"
+        },
+        {
+          "option": "相關子查詢"
+        },
+        {
+          "option": "標量子查詢",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪些運算子可以與 WHERE 子句中的單行（標量）子查詢一起使用？",
+      "options": [
+        {
+          "option": "僅在和不在"
+        },
+        {
+          "option": "單值比較運算子（=、<、>、<=、>=、!=）",
+          "is_answer": true
+        },
+        {
+          "option": "僅存在"
+        },
+        {
+          "option": "唯一聯盟"
+        }
+      ]
+    },
+    {
+      "question": "如果預期傳回單一值的子查詢向「=」運算子傳回多行，會發生什麼錯誤？",
+      "options": [
+        {
+          "option": "子查詢傳回超過 1 行（基數違規）",
+          "is_answer": true
+        },
+        {
+          "option": "類型不匹配錯誤"
+        },
+        {
+          "option": "索引越界"
+        },
+        {
+          "option": "空指針異常"
+        }
+      ]
+    },
+    {
+      "question": "哪個運算子檢查某個值是否至少與子查詢傳回的一個值相符？",
+      "options": [
+        {
+          "option": "IN 或 '= ANY'",
+          "is_answer": true
+        },
+        {
+          "option": "全部"
+        },
+        {
+          "option": "僅存在"
+        },
+        {
+          "option": "相交"
+        }
+      ]
+    },
+    {
+      "question": "「薪水 > ALL（從員工中選擇薪水，其中 dept_id = 5）」是什麼意思？",
+      "options": [
+        {
+          "option": "薪資高於部門5的最低薪資"
+        },
+        {
+          "option": "薪資高於部門5的最高薪資",
+          "is_answer": true
+        },
+        {
+          "option": "薪資高於平均薪資"
+        },
+        {
+          "option": "薪水等於部門5的所有薪資"
+        }
+      ]
+    },
+    {
+      "question": "「薪水 > ANY（從員工中選擇薪水，其中 dept_id = 5）」是什麼意思？",
+      "options": [
+        {
+          "option": "薪資至少高於部門5的最低工資",
+          "is_answer": true
+        },
+        {
+          "option": "薪資高於部門5的最高薪資"
+        },
+        {
+          "option": "工資等於部門 5 的任何工資"
+        },
+        {
+          "option": "薪資低於平均薪資"
+        }
+      ]
+    },
+    {
+      "question": "哪個關鍵字與 SQL 子查詢中的 ANY 同義？",
+      "options": [
+        {
+          "option": "一些",
+          "is_answer": true
+        },
+        {
+          "option": "全部"
+        },
+        {
+          "option": "存在"
+        },
+        {
+          "option": "獨一無二"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 運算子測試子查詢中是否存在行，如果至少傳回一行則傳回 TRUE？",
+      "options": [
+        {
+          "option": "在"
+        },
+        {
+          "option": "存在",
+          "is_answer": true
+        },
+        {
+          "option": "包含"
+        },
+        {
+          "option": "HAS_ROWS"
+        }
+      ]
+    },
+    {
+      "question": "為什麼在跨大型子查詢資料集測試存在性時 EXISTS 通常比 IN 更快？",
+      "options": [
+        {
+          "option": "EXISTS 繞過資料庫索引"
+        },
+        {
+          "option": "EXISTS 使用全錶掃描"
+        },
+        {
+          "option": "EXISTS 將結果永久緩存在記憶體中"
+        },
+        {
+          "option": "EXISTS 在找到第一個匹配行後立即停止掃描",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "引用外部查詢中的列並為每個外部行執行一次的子查詢是什麼？",
+      "options": [
+        {
+          "option": "相關子查詢",
+          "is_answer": true
+        },
+        {
+          "option": "獨立子查詢"
+        },
+        {
+          "option": "標量子查詢"
+        },
+        {
+          "option": "靜態子查詢"
+        }
+      ]
+    },
+    {
+      "question": "相關子查詢可以獨立於外部查詢執行嗎？",
+      "options": [
+        {
+          "option": "是的，任何時候"
+        },
+        {
+          "option": "否，因為它取決於外部查詢提供的值",
+          "is_answer": true
+        },
+        {
+          "option": "僅當它返回數字時"
+        },
+        {
+          "option": "僅在 MySQL 中"
+        }
+      ]
+    },
+    {
+      "question": "FROM 子句中使用的子查詢通常稱為什麼？",
+      "options": [
+        {
+          "option": "Derived Table / Inline View",
+          "is_answer": true
+        },
+        {
+          "option": "相關視圖"
+        },
+        {
+          "option": "物化表"
+        },
+        {
+          "option": "臨時表"
+        }
+      ]
+    },
+    {
+      "question": "在大多數 SQL 資料庫中，必須在 FROM 子句中為派生表提供什麼？",
+      "options": [
+        {
+          "option": "別名",
+          "is_answer": true
+        },
+        {
+          "option": "主鍵"
+        },
+        {
+          "option": "外鍵"
+        },
+        {
+          "option": "一個索引"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 子句引入了公共表表達式 (CTE)？",
+      "options": [
+        {
+          "option": "萊特"
+        },
+        {
+          "option": "使用"
+        },
+        {
+          "option": "熱膨脹係數"
+        },
+        {
+          "option": "與",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "與深度嵌套子查詢相比，公共表表達式 (CTE) 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "繞過安全檢查"
+        },
+        {
+          "option": "結果自動索引"
+        },
+        {
+          "option": "提高了可讀性、模組化和支援遞歸查詢的能力",
+          "is_answer": true
+        },
+        {
+          "option": "更高的網路吞吐量"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的 CTE 允許查詢層次結構或圖形資料（例如組織結構圖）？",
+      "options": [
+        {
+          "option": "在線熱膨脹係數"
+        },
+        {
+          "option": "標量熱膨脹係數"
+        },
+        {
+          "option": "遞歸 CTE（帶遞歸）",
+          "is_answer": true
+        },
+        {
+          "option": "索引 CTE"
+        }
+      ]
+    },
+    {
+      "question": "在遞歸 CTE 中，由 UNION ALL 分隔的兩個查詢部分稱為什麼？",
+      "options": [
+        {
+          "option": "初步查詢和最終查詢"
+        },
+        {
+          "option": "錨定成員和遞迴成員",
+          "is_answer": true
+        },
+        {
+          "option": "父查詢和子查詢"
+        },
+        {
+          "option": "基塊和循環塊"
+        }
+      ]
+    },
+    {
+      "question": "哪一個 SQL 視窗函數為分割區內的每一行分配一個從 1 開始的唯一連續整數？",
+      "options": [
+        {
+          "option": "DENSE_RANK()"
+        },
+        {
+          "option": "排名()"
+        },
+        {
+          "option": "ROW_NUMBER()",
+          "is_answer": true
+        },
+        {
+          "option": "NTILE()"
+        }
+      ]
+    },
+    {
+      "question": "當存在重複（綁定）值時，RANK() 與 DENSE_RANK() 有何不同？",
+      "options": [
+        {
+          "option": "DENSE_RANK 留下間隙；排名不"
+        },
+        {
+          "option": "排名並列後留下編號空白； DENSE_RANK 不留間隙",
+          "is_answer": true
+        },
+        {
+          "option": "RANK 無法降序排序"
+        },
+        {
+          "option": "沒有什麼區別"
+        }
+      ]
+    },
+    {
+      "question": "若值為 100、100、80，RANK() 和 DENSE_RANK() 會為數值 80 指派什麼等級？",
+      "options": [
+        {
+          "option": "兩者分配2"
+        },
+        {
+          "option": "排名：2，密集排名：3"
+        },
+        {
+          "option": "排名：3，密集排名：2",
+          "is_answer": true
+        },
+        {
+          "option": "兩者分配 3"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 視窗函數在不使用自連接的情況下存取後續行的資料？",
+      "options": [
+        {
+          "option": "NTH_VALUE()"
+        },
+        {
+          "option": "滯後()"
+        },
+        {
+          "option": "FIRST_VALUE()"
+        },
+        {
+          "option": "鉛()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 視窗函數在不使用自連接的情況下存取前一行的資料？",
+      "options": [
+        {
+          "option": "帶領（）"
+        },
+        {
+          "option": "滯後()",
+          "is_answer": true
+        },
+        {
+          "option": "最後_值()"
+        },
+        {
+          "option": "先驗()"
+        }
+      ]
+    },
+    {
+      "question": "SQL 視窗函數中的哪個子句將行分成應用函數的群組？",
+      "options": [
+        {
+          "option": "訂購依據"
+        },
+        {
+          "option": "分組依據"
+        },
+        {
+          "option": "分區依據",
+          "is_answer": true
+        },
+        {
+          "option": "分割依據"
+        }
+      ]
+    },
+    {
+      "question": "哪個子句跟隨視窗函數呼叫來定義其分區和排序？",
+      "options": [
+        {
+          "option": "申請 ()"
+        },
+        {
+          "option": "下 ()"
+        },
+        {
+          "option": "在 () 內"
+        },
+        {
+          "option": "結束 ()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個視窗函數將有序分區劃分為指定數量的近似相等的桶？",
+      "options": [
+        {
+          "option": "段(n)"
+        },
+        {
+          "option": "鏟鬥(n)"
+        },
+        {
+          "option": "NTILE(n)",
+          "is_answer": true
+        },
+        {
+          "option": "除(n)"
+        }
+      ]
+    },
+    {
+      "question": "插入資料需要添加不相關的虛擬資料的不良資料庫設計異常的術語是什麼？",
+      "options": [
+        {
+          "option": "插入異常",
+          "is_answer": true
+        },
+        {
+          "option": "刪除異常"
+        },
+        {
+          "option": "更新異常"
+        },
+        {
+          "option": "儲存異常"
+        }
+      ]
+    },
+    {
+      "question": "無意中刪除了一條數據，同時也刪除了非預期的其他訊息，這是什麼異常現象？",
+      "options": [
+        {
+          "option": "刪除異常",
+          "is_answer": true
+        },
+        {
+          "option": "插入異常"
+        },
+        {
+          "option": "更新異常"
+        },
+        {
+          "option": "參考例外"
+        }
+      ]
+    },
+    {
+      "question": "在一個地方更新資料會使其他相同條目過時，這是什麼異常情況？",
+      "options": [
+        {
+          "option": "零異常"
+        },
+        {
+          "option": "插入異常"
+        },
+        {
+          "option": "刪除異常"
+        },
+        {
+          "option": "更新/修改異常",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分解關係以最小化冗餘並避免異常的正式過程是什麼？",
+      "options": [
+        {
+          "option": "標準化",
+          "is_answer": true
+        },
+        {
+          "option": "非規範化"
+        },
+        {
+          "option": "索引"
+        },
+        {
+          "option": "碎片化"
+        }
+      ]
+    },
+    {
+      "question": "如果屬性Y是由屬性X唯一決定的，那麼這個函數依賴怎麼寫呢？",
+      "options": [
+        {
+          "option": "X -> Y",
+          "is_answer": true
+        },
+        {
+          "option": "y -> X"
+        },
+        {
+          "option": "X==Y"
+        },
+        {
+          "option": "X<>Y"
+        }
+      ]
+    },
+    {
+      "question": "在函數依賴 X -> Y 中，X 叫什麼？",
+      "options": [
+        {
+          "option": "依賴者"
+        },
+        {
+          "option": "行列式",
+          "is_answer": true
+        },
+        {
+          "option": "候選人"
+        },
+        {
+          "option": "關閉"
+        }
+      ]
+    },
+    {
+      "question": "在函數依賴 X -> Y 中，Y 叫什麼？",
+      "options": [
+        {
+          "option": "總理"
+        },
+        {
+          "option": "行列式"
+        },
+        {
+          "option": "依賴者",
+          "is_answer": true
+        },
+        {
+          "option": "關閉"
+        }
+      ]
+    },
+    {
+      "question": "什麼時候函數會依賴 X -> Y 被稱為微不足道的？",
+      "options": [
+        {
+          "option": "當X為空時"
+        },
+        {
+          "option": "當 Y 是 X 的子集時",
+          "is_answer": true
+        },
+        {
+          "option": "當Y是超級鍵時"
+        },
+        {
+          "option": "當 X 和 Y 不相交時"
+        }
+      ]
+    },
+    {
+      "question": "阿姆斯壯的哪條公理指出：如果 Y ⊆ X，則 X -> Y？",
+      "options": [
+        {
+          "option": "傳遞規則"
+        },
+        {
+          "option": "增強規則"
+        },
+        {
+          "option": "自反性規則",
+          "is_answer": true
+        },
+        {
+          "option": "分解規則"
+        }
+      ]
+    },
+    {
+      "question": "阿姆斯壯的哪條公理指出：如果 X -> Y，則 XZ -> YZ？",
+      "options": [
+        {
+          "option": "增強規則",
+          "is_answer": true
+        },
+        {
+          "option": "自反性規則"
+        },
+        {
+          "option": "傳遞規則"
+        },
+        {
+          "option": "聯盟規則"
+        }
+      ]
+    },
+    {
+      "question": "阿姆斯壯的哪條公理指出：如果 X -> Y 且 Y -> Z，則 X -> Z？",
+      "options": [
+        {
+          "option": "自反性規則"
+        },
+        {
+          "option": "傳遞規則",
+          "is_answer": true
+        },
+        {
+          "option": "增強規則"
+        },
+        {
+          "option": "偽傳遞規則"
+        }
+      ]
+    },
+    {
+      "question": "哪一個輔助推理規則指出：如果 X -> Y 且 X -> Z，則 X -> YZ？",
+      "options": [
+        {
+          "option": "偽傳遞規則"
+        },
+        {
+          "option": "分解規則"
+        },
+        {
+          "option": "聯盟規則",
+          "is_answer": true
+        },
+        {
+          "option": "自反性規則"
+        }
+      ]
+    },
+    {
+      "question": "哪一個輔助推理規則規定：如果 X -> YZ，則 X -> Y 且 X -> Z？",
+      "options": [
+        {
+          "option": "增強規則"
+        },
+        {
+          "option": "聯盟規則"
+        },
+        {
+          "option": "分解/投影規則",
+          "is_answer": true
+        },
+        {
+          "option": "自反性規則"
+        }
+      ]
+    },
+    {
+      "question": "由 表示的集合 F 在邏輯上隱含的所有函數依賴關係的集合是什麼？",
+      "options": [
+        {
+          "option": "F*（F 之星）"
+        },
+        {
+          "option": "F+（F 關閉）",
+          "is_answer": true
+        },
+        {
+          "option": "F-（最小覆蓋）"
+        },
+        {
+          "option": "F#（基礎）"
+        }
+      ]
+    },
+    {
+      "question": "由屬性集 X 在功能上決定的所有屬性的集合稱為什麼？",
+      "options": [
+        {
+          "option": "最小覆蓋範圍"
+        },
+        {
+          "option": "候選集"
+        },
+        {
+          "option": "主要依據"
+        },
+        {
+          "option": "X (X+) 的屬性閉包",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果X+包含關係R的所有屬性，那麼X保證是什麼？",
+      "options": [
+        {
+          "option": "非素數屬性"
+        },
+        {
+          "option": "外鍵"
+        },
+        {
+          "option": "關係 R 的超級鍵",
+          "is_answer": true
+        },
+        {
+          "option": "一個視圖"
+        }
+      ]
+    },
+    {
+      "question": "第一範式 (1NF) 需要什麼？",
+      "options": [
+        {
+          "option": "每個屬性必須僅包含原子（不可分割）值且不能包含重複群組",
+          "is_answer": true
+        },
+        {
+          "option": "沒有部分依賴"
+        },
+        {
+          "option": "沒有傳遞依賴"
+        },
+        {
+          "option": "所有行列式都是候選鍵"
+        }
+      ]
+    },
+    {
+      "question": "除了 1NF 之外，第二範式 (2NF) 還需要什麼？",
+      "options": [
+        {
+          "option": "沒有傳遞依賴"
+        },
+        {
+          "option": "沒有多值依賴"
+        },
+        {
+          "option": "非素數屬性對任何候選鍵都沒有部分功能依賴性",
+          "is_answer": true
+        },
+        {
+          "option": "僅無損連接"
+        }
+      ]
+    },
+    {
+      "question": "什麼是部分依賴？",
+      "options": [
+        {
+          "option": "非素數屬性取決於複合候選鍵的真子集",
+          "is_answer": true
+        },
+        {
+          "option": "一個主要屬性依賴另一個主要屬性"
+        },
+        {
+          "option": "一個非主屬性依賴另一個非主屬性"
+        },
+        {
+          "option": "兩個不同表之間的依賴關係"
+        }
+      ]
+    },
+    {
+      "question": "如果與單一屬性主鍵的關係已經在 1NF 中，它是否會自動在 2NF 中？",
+      "options": [
+        {
+          "option": "不，從來沒有"
+        },
+        {
+          "option": "是的，因為部分依賴需要存在組合鍵",
+          "is_answer": true
+        },
+        {
+          "option": "只有當它沒有外鍵時"
+        },
+        {
+          "option": "僅當所有屬性均為整數時"
+        }
+      ]
+    },
+    {
+      "question": "除了 2NF 之外，第三範式 (3NF) 還需要什麼？",
+      "options": [
+        {
+          "option": "沒有外鍵"
+        },
+        {
+          "option": "沒有多值依賴"
+        },
+        {
+          "option": "非主屬性對主鍵沒有傳遞函數依賴",
+          "is_answer": true
+        },
+        {
+          "option": "表最多必須有 5 列"
+        }
+      ]
+    },
+    {
+      "question": "什麼是傳遞依賴？",
+      "options": [
+        {
+          "option": "透過 X -> Y 和 Y -> Z 的函數依賴 X -> Z，其中 Y 不是候選鍵",
+          "is_answer": true
+        },
+        {
+          "option": "直接依賴 X -> Y"
+        },
+        {
+          "option": "一個鍵對另一個鍵的依賴"
+        },
+        {
+          "option": "兩個表之間的循環依賴"
+        }
+      ]
+    },
+    {
+      "question": "3NF 中函數依賴 X -> A 的條件是什麼？",
+      "options": [
+        {
+          "option": "X 是超級鍵或 A 是質數屬性",
+          "is_answer": true
+        },
+        {
+          "option": "X 必須始終是主鍵"
+        },
+        {
+          "option": "A 必須是數字"
+        },
+        {
+          "option": "X 和 A 必須是外鍵"
+        }
+      ]
+    },
+    {
+      "question": "對於每個非平凡的函數依賴 X -> A，Boyce-Codd 範式 (BCNF) 嚴格要求什麼？",
+      "options": [
+        {
+          "option": "A 必須是主要屬性"
+        },
+        {
+          "option": "X 必須是超級鍵",
+          "is_answer": true
+        },
+        {
+          "option": "X 必須是候選鍵，A 必須是質數"
+        },
+        {
+          "option": "X 必須是原子的"
+        }
+      ]
+    },
+    {
+      "question": "BCNF 嚴格來說比 3NF 強嗎？",
+      "options": [
+        {
+          "option": "它們在所有情況下都是相同的"
+        },
+        {
+          "option": "不，3NF 比 BCNF 更強"
+        },
+        {
+          "option": "是的，BCNF 中的每個關係也在 3NF 中，但反之則不然",
+          "is_answer": true
+        },
+        {
+          "option": "兩者都不暗示另一個"
+        }
+      ]
+    },
+    {
+      "question": "分解為 BCNF 能否始終保留所有函數依賴關係？",
+      "options": [
+        {
+          "option": "僅在與 2 個屬性的關係中"
+        },
+        {
+          "option": "是的，BCNF 始終保留依賴關係"
+        },
+        {
+          "option": "不，BCNF 分解可能並不總是保留依賴關係",
+          "is_answer": true
+        },
+        {
+          "option": "僅當沒有複合鍵時"
+        }
+      ]
+    },
+    {
+      "question": "分解為 3NF 能否始終實現無損連接和依賴關係保留？",
+      "options": [
+        {
+          "option": "不，兩者都不能保證"
+        },
+        {
+          "option": "是的，3NF綜合演算法保證了兩者",
+          "is_answer": true
+        },
+        {
+          "option": "僅保證無損連接，不保證依賴關係"
+        },
+        {
+          "option": "僅保留依賴關係，而不是無損連接"
+        }
+      ]
+    },
+    {
+      "question": "哪種範式涉及刪除多值依賴項 (MVD)？",
+      "options": [
+        {
+          "option": "第五範式 (5NF)"
+        },
+        {
+          "option": "第三範式 (3NF)"
+        },
+        {
+          "option": "第四範式 (4NF)",
+          "is_answer": true
+        },
+        {
+          "option": "BCNF"
+        }
+      ]
+    },
+    {
+      "question": "多值依賴如何用數學表示？",
+      "options": [
+        {
+          "option": "X -> Y"
+        },
+        {
+          "option": "X->> Y",
+          "is_answer": true
+        },
+        {
+          "option": "X <=> Y"
+        },
+        {
+          "option": "X ~~> Y"
+        }
+      ]
+    },
+    {
+      "question": "哪種範式處理連結依賴關係和項目連結範式 (PJNF)？",
+      "options": [
+        {
+          "option": "第三範式 (3NF)"
+        },
+        {
+          "option": "第四範式 (4NF)"
+        },
+        {
+          "option": "第五範式 (5NF)",
+          "is_answer": true
+        },
+        {
+          "option": "第二範式 (2NF)"
+        }
+      ]
+    },
+    {
+      "question": "如果連接分解的表重新建立沒有虛假元組的原始表，那麼分解稱為什麼？",
+      "options": [
+        {
+          "option": "原子分解"
+        },
+        {
+          "option": "有損分解"
+        },
+        {
+          "option": "保持分解"
+        },
+        {
+          "option": "無損連接分解",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為了將 R 無損分解為 R1 和 R2，公共屬性 (R1 ∩ R2) 必須滿足什麼條件？",
+      "options": [
+        {
+          "option": "R1 ∩ R2 必須是非質數"
+        },
+        {
+          "option": "R1 ∩ R2 必須為空"
+        },
+        {
+          "option": "R1 ∩ R2 必須是 R1 的超級金鑰或 R2 的超級金鑰",
+          "is_answer": true
+        },
+        {
+          "option": "R1 ∩ R2 必須等於 R"
+        }
+      ]
+    },
+    {
+      "question": "故意在規範化模式中引入冗餘以提高讀取效能的做法叫什麼？",
+      "options": [
+        {
+          "option": "非規範化",
+          "is_answer": true
+        },
+        {
+          "option": "過度正常化"
+        },
+        {
+          "option": "降解"
+        },
+        {
+          "option": "碎片化"
+        }
+      ]
+    },
+    {
+      "question": "非規範化會帶來什麼權衡？",
+      "options": [
+        {
+          "option": "更快的讀取查詢是以更慢的寫入速度和資料不一致風險為代價的",
+          "is_answer": true
+        },
+        {
+          "option": "寫入速度較快，但讀取速度較慢"
+        },
+        {
+          "option": "儲存空間較小但 CPU 使用率較高"
+        },
+        {
+          "option": "喪失索引能力"
+        }
+      ]
+    },
+    {
+      "question": "包含一個或多個 SQL 操作的資料庫工作的單一邏輯單元稱為什麼？",
+      "options": [
+        {
+          "option": "批次查詢"
+        },
+        {
+          "option": "執行緒"
+        },
+        {
+          "option": "流程"
+        },
+        {
+          "option": "交易",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "首字母縮寫 ACID 在資料庫事務管理中代表什麼？",
+      "options": [
+        {
+          "option": "身份驗證、一致性、隔離、依賴"
+        },
+        {
+          "option": "準確性、並發性、完整性、耐用性"
+        },
+        {
+          "option": "原子性、一致性、隔離性、持久性",
+          "is_answer": true
+        },
+        {
+          "option": "可用性、一致性、身分、分佈"
+        }
+      ]
+    },
+    {
+      "question": "哪一個 ACID 屬性保證事務的所有操作都成功，或不應用任何操作（全有或全無）？",
+      "options": [
+        {
+          "option": "原子性",
+          "is_answer": true
+        },
+        {
+          "option": "一致性"
+        },
+        {
+          "option": "隔離"
+        },
+        {
+          "option": "耐用性"
+        }
+      ]
+    },
+    {
+      "question": "哪個 DBMS 元件主要負責確保原子性屬性？",
+      "options": [
+        {
+          "option": "恢復管理器（日誌/撤消）",
+          "is_answer": true
+        },
+        {
+          "option": "並發控制管理器"
+        },
+        {
+          "option": "誠信經理"
+        },
+        {
+          "option": "緩衝區管理器"
+        }
+      ]
+    },
+    {
+      "question": "哪個 ACID 屬性可確保事務將資料庫從一種有效狀態轉換為另一種有效狀態？",
+      "options": [
+        {
+          "option": "隔離"
+        },
+        {
+          "option": "原子性"
+        },
+        {
+          "option": "一致性",
+          "is_answer": true
+        },
+        {
+          "option": "耐用性"
+        }
+      ]
+    },
+    {
+      "question": "哪個 ACID 屬性可確保事務的並發執行使資料庫處於與序列執行相同的狀態？",
+      "options": [
+        {
+          "option": "原子性"
+        },
+        {
+          "option": "隔離",
+          "is_answer": true
+        },
+        {
+          "option": "一致性"
+        },
+        {
+          "option": "耐用性"
+        }
+      ]
+    },
+    {
+      "question": "哪個 DBMS 元件主要負責確保隔離性？",
+      "options": [
+        {
+          "option": "儲存管理器"
+        },
+        {
+          "option": "復原管理器"
+        },
+        {
+          "option": "並發控制管理器（鎖/時間戳記）",
+          "is_answer": true
+        },
+        {
+          "option": "查詢解析器"
+        }
+      ]
+    },
+    {
+      "question": "哪種 ACID 屬性可以保證事務提交後，其變更不會受到系統崩潰和電源故障的影響？",
+      "options": [
+        {
+          "option": "一致性"
+        },
+        {
+          "option": "耐用性",
+          "is_answer": true
+        },
+        {
+          "option": "原子性"
+        },
+        {
+          "option": "隔離"
+        }
+      ]
+    },
+    {
+      "question": "資料庫通常使用哪一種機制來保證持久性？",
+      "options": [
+        {
+          "option": "動態索引"
+        },
+        {
+          "option": "記憶體快取"
+        },
+        {
+          "option": "虛擬記憶體分頁"
+        },
+        {
+          "option": "預寫日誌記錄 (WAL) 和非揮發性存儲",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "資料庫事務在其生命週期中可能出現哪些狀態？",
+      "options": [
+        {
+          "option": "待定、執行、終止"
+        },
+        {
+          "option": "開啟、讀取、寫入、關閉"
+        },
+        {
+          "option": "啟動、運轉、停止"
+        },
+        {
+          "option": "活躍、部分承諾、承諾、失敗、中止",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "事務什麼時候進入Partially Commited狀態？",
+      "options": [
+        {
+          "option": "在執行其最終語句之後，但在提交變更將刷新到磁碟之前",
+          "is_answer": true
+        },
+        {
+          "option": "當它開始時立即"
+        },
+        {
+          "option": "發生回滾後"
+        },
+        {
+          "option": "當偵測到死鎖時"
+        }
+      ]
+    },
+    {
+      "question": "事務什麼時候會進入 Aborted 狀態？",
+      "options": [
+        {
+          "option": "交易失敗且所有修改資料已回滾後",
+          "is_answer": true
+        },
+        {
+          "option": "當 COMMIT 成功時"
+        },
+        {
+          "option": "等待鎖時"
+        },
+        {
+          "option": "在第一個語句運行之前"
+        }
+      ]
+    },
+    {
+      "question": "當一個事務讀取另一個事務未提交的更改且稍後回滾時，會發生什麼並發問題？",
+      "options": [
+        {
+          "option": "髒讀（未提交的依賴）",
+          "is_answer": true
+        },
+        {
+          "option": "不可重複讀取"
+        },
+        {
+          "option": "幻讀"
+        },
+        {
+          "option": "遺失更新"
+        }
+      ]
+    },
+    {
+      "question": "當一個事務重新讀取一行並發現值已被另一個已提交的事務修改時，會發生什麼並發問題？",
+      "options": [
+        {
+          "option": "髒讀"
+        },
+        {
+          "option": "不可重複讀取",
+          "is_answer": true
+        },
+        {
+          "option": "幻讀"
+        },
+        {
+          "option": "遺失更新"
+        }
+      ]
+    },
+    {
+      "question": "當查詢重新讀取滿足條件的一組行並找到由另一個已提交事務插入的新匹配行時，會發生什麼並發問題？",
+      "options": [
+        {
+          "option": "幻讀",
+          "is_answer": true
+        },
+        {
+          "option": "髒讀"
+        },
+        {
+          "option": "不可重複讀取"
+        },
+        {
+          "option": "分析不一致"
+        }
+      ]
+    },
+    {
+      "question": "當兩個事務讀取相同的資料並同時更新它，覆蓋彼此的變更時，會發生什麼並發問題？",
+      "options": [
+        {
+          "option": "幻讀"
+        },
+        {
+          "option": "髒讀"
+        },
+        {
+          "option": "遺失更新",
+          "is_answer": true
+        },
+        {
+          "option": "未提交的讀"
+        }
+      ]
+    },
+    {
+      "question": "最低的 ANSI SQL 交易隔離等級是多少？",
+      "options": [
+        {
+          "option": "讀已提交"
+        },
+        {
+          "option": "讀未提交",
+          "is_answer": true
+        },
+        {
+          "option": "可重複讀取"
+        },
+        {
+          "option": "可串列化"
+        }
+      ]
+    },
+    {
+      "question": "Read Uncommissed 隔離等級下允許哪些現象？",
+      "options": [
+        {
+          "option": "無"
+        },
+        {
+          "option": "限髒讀"
+        },
+        {
+          "option": "僅限幻讀"
+        },
+        {
+          "option": "髒讀、不可重複讀、幻讀",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "已提交讀取隔離等級可以防止哪一種並發現象？",
+      "options": [
+        {
+          "option": "不可重複讀取"
+        },
+        {
+          "option": "髒讀",
+          "is_answer": true
+        },
+        {
+          "option": "幻讀"
+        },
+        {
+          "option": "未提交的讀取遺失更新"
+        }
+      ]
+    },
+    {
+      "question": "PostgreSQL、Oracle 和 Microsoft SQL Server 中的預設隔離等級是什麼？",
+      "options": [
+        {
+          "option": "讀已提交",
+          "is_answer": true
+        },
+        {
+          "option": "讀未提交"
+        },
+        {
+          "option": "可重複讀取"
+        },
+        {
+          "option": "可串列化"
+        }
+      ]
+    },
+    {
+      "question": "MySQL InnoDB 引擎中預設的交易隔離等級是多少？",
+      "options": [
+        {
+          "option": "讀未提交"
+        },
+        {
+          "option": "讀已提交"
+        },
+        {
+          "option": "可重複讀取",
+          "is_answer": true
+        },
+        {
+          "option": "可串列化"
+        }
+      ]
+    },
+    {
+      "question": "哪種隔離等級可以防止髒讀和不可重複讀取，但根據 SQL 標準仍允許幻讀？",
+      "options": [
+        {
+          "option": "讀未提交"
+        },
+        {
+          "option": "讀已提交"
+        },
+        {
+          "option": "可重複讀取",
+          "is_answer": true
+        },
+        {
+          "option": "快照"
+        }
+      ]
+    },
+    {
+      "question": "防止髒讀、不可重複讀取和幻讀的最高 ANSI SQL 交易隔離等級是多少？",
+      "options": [
+        {
+          "option": "可串列化",
+          "is_answer": true
+        },
+        {
+          "option": "可重複讀取"
+        },
+        {
+          "option": "讀已提交"
+        },
+        {
+          "option": "快照隔離"
+        }
+      ]
+    },
+    {
+      "question": "一個或多個並發事務的操作順序是什麼？",
+      "options": [
+        {
+          "option": "例行公事"
+        },
+        {
+          "option": "計劃"
+        },
+        {
+          "option": "時間表",
+          "is_answer": true
+        },
+        {
+          "option": "管道"
+        }
+      ]
+    },
+    {
+      "question": "事務在沒有交錯操作的情況下逐一執行的調度表是什麼？",
+      "options": [
+        {
+          "option": "並發時間表"
+        },
+        {
+          "option": "連續劇時間表",
+          "is_answer": true
+        },
+        {
+          "option": "衝突時間表"
+        },
+        {
+          "option": "並行時間表"
+        }
+      ]
+    },
+    {
+      "question": "什麼時候調度中的兩個操作被認為是衝突的？",
+      "options": [
+        {
+          "option": "他們存取不同的數據項"
+        },
+        {
+          "option": "它們屬於不同的事務，存取相同的資料項，並且至少有一個是寫",
+          "is_answer": true
+        },
+        {
+          "option": "兩者都是對同一個資料項的讀取操作"
+        },
+        {
+          "option": "它們屬於同一筆交易"
+        }
+      ]
+    },
+    {
+      "question": "如果一個調度與某個串列調度發生衝突，那麼該調度稱為什麼？",
+      "options": [
+        {
+          "option": "衝突可串列化時間表",
+          "is_answer": true
+        },
+        {
+          "option": "查看同等時間表"
+        },
+        {
+          "option": "嚴格的時間表"
+        },
+        {
+          "option": "無級聯時間表"
+        }
+      ]
+    },
+    {
+      "question": "建立哪個圖來測試調度是否可衝突序列化？",
+      "options": [
+        {
+          "option": "二分圖"
+        },
+        {
+          "option": "等待圖"
+        },
+        {
+          "option": "優先圖/序列化圖",
+          "is_answer": true
+        },
+        {
+          "option": "依賴樹"
+        }
+      ]
+    },
+    {
+      "question": "當且僅當其優先權圖具有何種屬性時，調度才是可衝突序列化的？",
+      "options": [
+        {
+          "option": "沒有邊緣"
+        },
+        {
+          "option": "包含一個循環"
+        },
+        {
+          "option": "已完全連接"
+        },
+        {
+          "option": "不包含循環（非循環）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "每個衝突可序列化計劃也可查看可序列化嗎？",
+      "options": [
+        {
+          "option": "不，從來沒有"
+        },
+        {
+          "option": "是的，衝突可串列化是視圖可串列化的嚴格子集",
+          "is_answer": true
+        },
+        {
+          "option": "只有當它有盲寫時"
+        },
+        {
+          "option": "僅當非循環時"
+        }
+      ]
+    },
+    {
+      "question": "當事務寫入資料項而不先讀取它時，會發生什麼類型的寫入？",
+      "options": [
+        {
+          "option": "髒寫"
+        },
+        {
+          "option": "盲寫",
+          "is_answer": true
+        },
+        {
+          "option": "幻寫"
+        },
+        {
+          "option": "影子寫入"
+        }
+      ]
+    },
+    {
+      "question": "查看調度的可串列性測試屬於哪一類計算問題？",
+      "options": [
+        {
+          "option": "P（多項式時間）"
+        },
+        {
+          "option": "NP完全",
+          "is_answer": true
+        },
+        {
+          "option": "線性時間"
+        },
+        {
+          "option": "恆定時間"
+        }
+      ]
+    },
+    {
+      "question": "如果事務 Tj 讀取 Ti 寫入的數據，並且 Ti 在 Tj 提交之前提交，那麼調度是什麼？",
+      "options": [
+        {
+          "option": "無級聯時間表"
+        },
+        {
+          "option": "可恢復的時間表",
+          "is_answer": true
+        },
+        {
+          "option": "嚴格的時間表"
+        },
+        {
+          "option": "不可恢復的時間表"
+        }
+      ]
+    },
+    {
+      "question": "當一筆交易失敗導致回滾其他交易的連鎖反應時會發生什麼？",
+      "options": [
+        {
+          "option": "飢餓"
+        },
+        {
+          "option": "死鎖"
+        },
+        {
+          "option": "活鎖"
+        },
+        {
+          "option": "級聯中止/級聯回滾",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼條件可以避免計畫中的級聯中止？",
+      "options": [
+        {
+          "option": "事務僅讀取已提交事務寫入的數據",
+          "is_answer": true
+        },
+        {
+          "option": "事務從不寫入數據"
+        },
+        {
+          "option": "所有交易串行執行"
+        },
+        {
+          "option": "不使用鎖"
+        }
+      ]
+    },
+    {
+      "question": "嚴格時間表的特徵是什麼？",
+      "options": [
+        {
+          "option": "只允許讀取操作"
+        },
+        {
+          "option": "任何事務都不能讀取或覆蓋另一個事務寫入的未提交數據",
+          "is_answer": true
+        },
+        {
+          "option": "優先圖沒有路徑"
+        },
+        {
+          "option": "交易永遠不會中止"
+        }
+      ]
+    },
+    {
+      "question": "哪種鎖定模式允許多個交易同時讀取一個資料項但阻止修改？",
+      "options": [
+        {
+          "option": "更新鎖 (U)"
+        },
+        {
+          "option": "排他鎖(X)"
+        },
+        {
+          "option": "共享鎖（S）",
+          "is_answer": true
+        },
+        {
+          "option": "意向鎖（一）"
+        }
+      ]
+    },
+    {
+      "question": "哪種鎖定模式授予獨佔讀取和寫入存取權限，防止任何其他事務鎖定該項目？",
+      "options": [
+        {
+          "option": "意向共享鎖"
+        },
+        {
+          "option": "共享鎖（S）"
+        },
+        {
+          "option": "讀鎖"
+        },
+        {
+          "option": "排他鎖(X)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "事務能否取得目前持有另一個交易的共用 (S) 鎖的資料項目的排它 (X) 鎖？",
+      "options": [
+        {
+          "option": "是的，X 鎖始終優先於 S 鎖"
+        },
+        {
+          "option": "否，X 鎖與現有 S 鎖不相容",
+          "is_answer": true
+        },
+        {
+          "option": "只要讀書的話"
+        },
+        {
+          "option": "僅在 MySQL 中"
+        }
+      ]
+    },
+    {
+      "question": "兩階段鎖定 (2PL) 協議的兩個階段是什麼？",
+      "options": [
+        {
+          "option": "驗證階段和提交階段"
+        },
+        {
+          "option": "讀階段和寫入階段"
+        },
+        {
+          "option": "成長（鎖定）階段和收縮（解鎖）階段",
+          "is_answer": true
+        },
+        {
+          "option": "開始階段和結束階段"
+        }
+      ]
+    },
+    {
+      "question": "基礎2PL收縮階段的規則是什麼？",
+      "options": [
+        {
+          "option": "可以隨時取得新鎖"
+        },
+        {
+          "option": "鎖可以被釋放，但不能取得新的鎖",
+          "is_answer": true
+        },
+        {
+          "option": "所有的寫入操作都發生在這裡"
+        },
+        {
+          "option": "回滾是不可能的"
+        }
+      ]
+    },
+    {
+      "question": "兩相鎖定（2PL）協議保證什麼？",
+      "options": [
+        {
+          "option": "可串行化衝突",
+          "is_answer": true
+        },
+        {
+          "option": "擺脫僵局"
+        },
+        {
+          "option": "嚴格的可恢復性"
+        },
+        {
+          "option": "僅查看等效項"
+        }
+      ]
+    },
+    {
+      "question": "基本兩相鎖定 (2PL) 是否可以防止死鎖？",
+      "options": [
+        {
+          "option": "僅適用於具有主鍵的表"
+        },
+        {
+          "option": "是的，2PL 完全可以防止死鎖"
+        },
+        {
+          "option": "僅當使用共享鎖定時"
+        },
+        {
+          "option": "否，2PL 容易出現死鎖",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "嚴格 2PL 施加了哪些額外限制？",
+      "options": [
+        {
+          "option": "必須持有所有排它 (X) 鎖，直到交易提交或中止",
+          "is_answer": true
+        },
+        {
+          "option": "所有共享鎖必須永久持有"
+        },
+        {
+          "option": "讀取後無法取得鎖"
+        },
+        {
+          "option": "交易無法中止"
+        }
+      ]
+    },
+    {
+      "question": "嚴格的 2PL 需要什麼？",
+      "options": [
+        {
+          "option": "一次僅執行一筆交易"
+        },
+        {
+          "option": "僅持有讀鎖直到提交"
+        },
+        {
+          "option": "数据库关闭前不能释放锁"
+        },
+        {
+          "option": "必須持有所有鎖（共享鎖和獨佔鎖）直到事務提交或中止",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "兩個或多個事務循環等待彼此持有的鎖的情況是什麼？",
+      "options": [
+        {
+          "option": "活鎖"
+        },
+        {
+          "option": "死鎖",
+          "is_answer": true
+        },
+        {
+          "option": "飢餓"
+        },
+        {
+          "option": "競賽條件"
+        }
+      ]
+    },
+    {
+      "question": "資料庫引擎使用哪個有向圖來偵測死鎖？",
+      "options": [
+        {
+          "option": "優先級圖"
+        },
+        {
+          "option": "等待圖 (WFG)",
+          "is_answer": true
+        },
+        {
+          "option": "ER圖"
+        },
+        {
+          "option": "查詢執行樹"
+        }
+      ]
+    },
+    {
+      "question": "在等待圖中，循環的存在顯示什麼？",
+      "options": [
+        {
+          "option": "交易吞吐量最優"
+        },
+        {
+          "option": "时间表是可序列化的"
+        },
+        {
+          "option": "需要級聯回滾"
+        },
+        {
+          "option": "發生死鎖",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在死鎖預防中，當 Ti 請求 Tj 持有的鎖時，非搶佔式「Wait-Die」方案如何表現？",
+      "options": [
+        {
+          "option": "年輕的交易總是等待"
+        },
+        {
+          "option": "如果 Ti 年齡較大，Ti 會殺死 Tj"
+        },
+        {
+          "option": "如果 Ti 早於 Tj，則 Ti 等待；否則 Ti 死亡（中止）",
+          "is_answer": true
+        },
+        {
+          "option": "較舊的事務總是會終止"
+        }
+      ]
+    },
+    {
+      "question": "在死鎖預防中，當 Ti 請求 Tj 持有的鎖時，搶佔式「Wound-Wait」方案如何表現？",
+      "options": [
+        {
+          "option": "Tj總是傷害Ti"
+        },
+        {
+          "option": "蒂總是等待"
+        },
+        {
+          "option": "如果 Ti 早於 Tj，Ti 會破壞（搶佔/中止）Tj；否則Ti等待",
+          "is_answer": true
+        },
+        {
+          "option": "兩筆交易均中止"
+        }
+      ]
+    },
+    {
+      "question": "當事務在 Wait-Die 或 Wound-Wait 下中止並重新啟動時，其時間戳會發生什麼情況？",
+      "options": [
+        {
+          "option": "它收到一個全新的時間戳"
+        },
+        {
+          "option": "它保留其原始時間戳以防止飢餓",
+          "is_answer": true
+        },
+        {
+          "option": "其時間戳記設定為零"
+        },
+        {
+          "option": "它的時間戳乘以2"
+        }
+      ]
+    },
+    {
+      "question": "事務持續被拒絕所需的鎖並反覆回滾是什麼情況？",
+      "options": [
+        {
+          "option": "死鎖"
+        },
+        {
+          "option": "飢餓",
+          "is_answer": true
+        },
+        {
+          "option": "級聯回滾"
+        },
+        {
+          "option": "嚴格序列化"
+        }
+      ]
+    },
+    {
+      "question": "在基於時間戳記的並發控制中，為每個資料項Q維護哪兩個時間戳記？",
+      "options": [
+        {
+          "option": "讀取時間戳記 (R-TS(Q)) 和寫入時間戳記 (W-TS(Q))",
+          "is_answer": true
+        },
+        {
+          "option": "建立 TS 和刪除 TS"
+        },
+        {
+          "option": "開始 TS 和結束 TS"
+        },
+        {
+          "option": "鎖定 TS 和解鎖 TS"
+        }
+      ]
+    },
+    {
+      "question": "托馬斯的寫入規則在時間戳排序中允許什麼？",
+      "options": [
+        {
+          "option": "寫入可以在沒有時間戳的情況下進行"
+        },
+        {
+          "option": "可以安全地忽略過時的寫入請求，而不是中止事務",
+          "is_answer": true
+        },
+        {
+          "option": "交易可以靜默覆蓋已提交的數據"
+        },
+        {
+          "option": "讀者可以無鎖地寫入"
+        }
+      ]
+    },
+    {
+      "question": "乐观并发控制 (OCC) 的三个阶段是什么？",
+      "options": [
+        {
+          "option": "輸入階段、分析階段、輸出階段"
+        },
+        {
+          "option": "鎖定階段、執行階段、解鎖階段"
+        },
+        {
+          "option": "開始階段、處理階段、提交階段"
+        },
+        {
+          "option": "讀取階段、驗證階段、寫入階段",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是多版本並發控制 (MVCC)？",
+      "options": [
+        {
+          "option": "管理多個軟體版本的工具"
+        },
+        {
+          "option": "创建数据库服务器的多个副本的方法"
+        },
+        {
+          "option": "一种并发控制方法，读取查询会看到一致的数据快照，而不会阻塞写入",
+          "is_answer": true
+        },
+        {
+          "option": "備份協議"
+        }
+      ]
+    },
+    {
+      "question": "在像 PostgreSQL 这样的基于 MVCC 的数据库中，描述读写交互的关键词是什么？",
+      "options": [
+        {
+          "option": "作家總是拋棄讀者"
+        },
+        {
+          "option": "讀者總是鎖定作者"
+        },
+        {
+          "option": "读者不会阻止写者，写者也不会阻止读者",
+          "is_answer": true
+        },
+        {
+          "option": "讀者必須等待所有事務提交"
+        }
+      ]
+    },
+    {
+      "question": "在 PostgreSQL 中，哪個維護過程會刪除 MVCC 建立的死行版本（垃圾收集）？",
+      "options": [
+        {
+          "option": "真空",
+          "is_answer": true
+        },
+        {
+          "option": "淨化"
+        },
+        {
+          "option": "清理"
+        },
+        {
+          "option": "緊湊型"
+        }
+      ]
+    },
+    {
+      "question": "什麼類型的鎖被放置在鎖層次結構中的較高層級以指示下面存在細粒度鎖？",
+      "options": [
+        {
+          "option": "共享鎖"
+        },
+        {
+          "option": "專屬鎖"
+        },
+        {
+          "option": "意向鎖（IS / IX）",
+          "is_answer": true
+        },
+        {
+          "option": "更新鎖"
+        }
+      ]
+    },
+    {
+      "question": "將多個細粒度鎖組合成單一粗粒度鎖的過程叫什麼？",
+      "options": [
+        {
+          "option": "鎖定促銷"
+        },
+        {
+          "option": "鎖定轉換"
+        },
+        {
+          "option": "鎖升級",
+          "is_answer": true
+        },
+        {
+          "option": "鎖定降級"
+        }
+      ]
+    },
+    {
+      "question": "定義表中行的物理儲存順序的索引結構是什麼？",
+      "options": [
+        {
+          "option": "哈希索引"
+        },
+        {
+          "option": "非聚集索引"
+        },
+        {
+          "option": "點陣圖索引"
+        },
+        {
+          "option": "聚集索引",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "每個表可以存在多少個聚集索引？",
+      "options": [
+        {
+          "option": "無限"
+        },
+        {
+          "option": "最多 16 個"
+        },
+        {
+          "option": "正好 1",
+          "is_answer": true
+        },
+        {
+          "option": "2"
+        }
+      ]
+    },
+    {
+      "question": "一個表上可以存在多少個非聚集索引？",
+      "options": [
+        {
+          "option": "多個（數十或數百，取決於 RDBMS）",
+          "is_answer": true
+        },
+        {
+          "option": "只有 1 個"
+        },
+        {
+          "option": "正好 2"
+        },
+        {
+          "option": "零"
+        }
+      ]
+    },
+    {
+      "question": "在 B+ Tree 索引中，所有實際資料記錄指標都儲存在哪裡？",
+      "options": [
+        {
+          "option": "僅在葉節點中",
+          "is_answer": true
+        },
+        {
+          "option": "僅在內部非葉節點中"
+        },
+        {
+          "option": "僅在根節點中"
+        },
+        {
+          "option": "均勻分佈在各個級別"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 B+ 樹中的葉節點以雙向鍊錶形式連結在一起？",
+      "options": [
+        {
+          "option": "防止頁面分裂"
+        },
+        {
+          "option": "減少記憶體消耗"
+        },
+        {
+          "option": "支援快速範圍查詢和順序掃描",
+          "is_answer": true
+        },
+        {
+          "option": "強制執行唯一約束"
+        }
+      ]
+    },
+    {
+      "question": "在具有 N 個條目的 B+ 樹中搜尋鍵的平均時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(N)"
+        },
+        {
+          "option": "O(logN)",
+          "is_answer": true
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(N log N)"
+        }
+      ]
+    },
+    {
+      "question": "對於基於磁碟的資料庫系統，B+ 樹相對於標準 B 樹的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "B+樹不需要重新平衡"
+        },
+        {
+          "option": "B+樹的葉子節點較小"
+        },
+        {
+          "option": "由於內部節點僅儲存路由金鑰，因此具有更高的扇出和更快的範圍遍歷",
+          "is_answer": true
+        },
+        {
+          "option": "B+樹只能儲存整數"
+        }
+      ]
+    },
+    {
+      "question": "什麼是資料庫索引中的密集索引？",
+      "options": [
+        {
+          "option": "一個索引，其中包含資料檔案中每個搜尋鍵值的索引條目",
+          "is_answer": true
+        },
+        {
+          "option": "壓縮資料的索引"
+        },
+        {
+          "option": "僅包含主鍵的索引"
+        },
+        {
+          "option": "條目覆蓋多個頁面的索引"
+        }
+      ]
+    },
+    {
+      "question": "什麼是稀疏索引？",
+      "options": [
+        {
+          "option": "僅包含部分搜尋鍵值的索引記錄的索引（通常每個區塊一個）",
+          "is_answer": true
+        },
+        {
+          "option": "沒有條目的索引"
+        },
+        {
+          "option": "NULL 值的索引"
+        },
+        {
+          "option": "文字列上的索引"
+        }
+      ]
+    },
+    {
+      "question": "稀疏索引可以用於未按搜尋鍵排序的資料檔案嗎？",
+      "options": [
+        {
+          "option": "僅當檔案小於 1MB 時"
+        },
+        {
+          "option": "是的，在任何無序堆文件上"
+        },
+        {
+          "option": "僅當條目是唯一的時"
+        },
+        {
+          "option": "否，稀疏索引需要對資料檔案進行排序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼類型的索引對於低基數列（例如性別、婚姻狀況）非常有效？",
+      "options": [
+        {
+          "option": "哈希索引"
+        },
+        {
+          "option": "B 樹索引"
+        },
+        {
+          "option": "點陣圖索引",
+          "is_answer": true
+        },
+        {
+          "option": "空間索引"
+        }
+      ]
+    },
+    {
+      "question": "什麼類型的索引使用雜湊函數將搜尋鍵直接對應到儲存桶位址以進行 O(1) 相等搜尋？",
+      "options": [
+        {
+          "option": "聚集索引"
+        },
+        {
+          "option": "B+樹索引"
+        },
+        {
+          "option": "哈希索引",
+          "is_answer": true
+        },
+        {
+          "option": "全文索引"
+        }
+      ]
+    },
+    {
+      "question": "標準哈希索引能否有效支援範圍查詢（例如“WHERE Age BETWEEN 20 AND 30”）？",
+      "options": [
+        {
+          "option": "僅在 MySQL 中"
+        },
+        {
+          "option": "是的，比 B+ 樹快"
+        },
+        {
+          "option": "僅適用於整數範圍"
+        },
+        {
+          "option": "不，哈希函數不保留順序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當儲存桶溢出時，哪種動態哈希技術會使目錄大小加倍？",
+      "options": [
+        {
+          "option": "可擴展散列",
+          "is_answer": true
+        },
+        {
+          "option": "線性哈希"
+        },
+        {
+          "option": "靜態哈希"
+        },
+        {
+          "option": "開放式尋址"
+        }
+      ]
+    },
+    {
+      "question": "什麼是資料庫查詢執行中的覆蓋索引？",
+      "options": [
+        {
+          "option": "加密索引"
+        },
+        {
+          "option": "覆蓋整個硬碟的索引"
+        },
+        {
+          "option": "覆蓋 NULL 值的索引"
+        },
+        {
+          "option": "索引包含滿足查詢所需的所有列，而無需存取表數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "表上索引過多有什麼負面影響？",
+      "options": [
+        {
+          "option": "查詢無效"
+        },
+        {
+          "option": "由於索引維護開銷，INSERT、UPDATE 和 DELETE 操作速度較慢",
+          "is_answer": true
+        },
+        {
+          "option": "外鍵停止工作"
+        },
+        {
+          "option": "資料庫讀取時崩潰"
+        }
+      ]
+    },
+    {
+      "question": "資料庫查詢處理的三個核心階段是什麼？",
+      "options": [
+        {
+          "option": "輸入、排序、輸出"
+        },
+        {
+          "option": "編譯、彙編、連結"
+        },
+        {
+          "option": "解析與翻譯、最佳化、執行",
+          "is_answer": true
+        },
+        {
+          "option": "掃描、鎖定、提交"
+        }
+      ]
+    },
+    {
+      "question": "DBMS 的哪個元件會為 SQL 查詢選擇最有效的執行計劃？",
+      "options": [
+        {
+          "option": "查詢最佳化器",
+          "is_answer": true
+        },
+        {
+          "option": "查詢解析器"
+        },
+        {
+          "option": "交易經理"
+        },
+        {
+          "option": "緩衝區管理器"
+        }
+      ]
+    },
+    {
+      "question": "SQL中的什麼指令用來查看查詢最佳化器所選擇的執行計劃？",
+      "options": [
+        {
+          "option": "分析查詢"
+        },
+        {
+          "option": "演出計劃"
+        },
+        {
+          "option": "偵錯查詢"
+        },
+        {
+          "option": "解釋/解釋計劃",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼基本資料庫復原規則規定，在寫入對應的資料庫修改之前，必須將日誌記錄寫入穩定儲存？",
+      "options": [
+        {
+          "option": "預寫日誌記錄 (WAL)",
+          "is_answer": true
+        },
+        {
+          "option": "強制寫入規則"
+        },
+        {
+          "option": "不強制偷竊規則"
+        },
+        {
+          "option": "酸性不變量"
+        }
+      ]
+    },
+    {
+      "question": "什麼機制會定期將髒緩衝區頁面刷新到磁碟並在日誌中記錄錨點以限制恢復時間？",
+      "options": [
+        {
+          "option": "影子分頁"
+        },
+        {
+          "option": "檢查點",
+          "is_answer": true
+        },
+        {
+          "option": "復原點"
+        },
+        {
+          "option": "保存點"
+        }
+      ]
+    },
+    {
+      "question": "在使用WAL進行崩潰復原期間，對事務執行哪兩個動作？",
+      "options": [
+        {
+          "option": "忽略所有日誌記錄"
+        },
+        {
+          "option": "刪除所有交易"
+        },
+        {
+          "option": "REDO 已提交事務和 UNDO 未提交事務",
+          "is_answer": true
+        },
+        {
+          "option": "僅重試中止的事務"
+        }
+      ]
+    },
+    {
+      "question": "什麼替代崩潰復原技術可以維護兩個頁表（目前頁表和影子頁表）而不需要重做日誌？",
+      "options": [
+        {
+          "option": "兩階段提交"
+        },
+        {
+          "option": "預寫式記錄"
+        },
+        {
+          "option": "日誌鏡像"
+        },
+        {
+          "option": "影子分頁",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在緩衝區管理中，什麼策略允許緩衝區管理器將髒幀寫入磁碟，即使修改事務尚未提交？",
+      "options": [
+        {
+          "option": "偷竊政策",
+          "is_answer": true
+        },
+        {
+          "option": "禁止竊盜政策"
+        },
+        {
+          "option": "強制政策"
+        },
+        {
+          "option": "無武力政策"
+        }
+      ]
+    },
+    {
+      "question": "在緩衝區管理中，什麼策略要求在交易提交之前必須將所有修改的頁面寫入磁碟？",
+      "options": [
+        {
+          "option": "偷竊政策"
+        },
+        {
+          "option": "無武力政策"
+        },
+        {
+          "option": "強制政策",
+          "is_answer": true
+        },
+        {
+          "option": "禁止竊盜政策"
+        }
+      ]
+    },
+    {
+      "question": "什麼流行的資料庫復原演算法代表恢復和隔離利用語意的演算法？",
+      "options": [
+        {
+          "option": "泰坦"
+        },
+        {
+          "option": "阿波羅"
+        },
+        {
+          "option": "牡羊座",
+          "is_answer": true
+        },
+        {
+          "option": "宙斯"
+        }
+      ]
+    },
+    {
+      "question": "ARIES 恢復演算法的三次是什麼？",
+      "options": [
+        {
+          "option": "分析階段、重做階段、撤銷階段",
+          "is_answer": true
+        },
+        {
+          "option": "掃描通行證、排序通行證、提交通行證"
+        },
+        {
+          "option": "開始通行證、運行通行證、結束通行證"
+        },
+        {
+          "option": "檢查站通行證、日誌通行證、沖洗通行證"
+        }
+      ]
+    },
+    {
+      "question": "為 ARIES 中的每個日誌記錄分配什麼唯一的序號以對資料庫事件進行排序？",
+      "options": [
+        {
+          "option": "RID（記錄ID）"
+        },
+        {
+          "option": "TXID（交易ID）"
+        },
+        {
+          "option": "LSN（日誌序號）",
+          "is_answer": true
+        },
+        {
+          "option": "頁號"
+        }
+      ]
+    },
+    {
+      "question": "什麼是資料庫觸發器？",
+      "options": [
+        {
+          "option": "資料庫索引的一種"
+        },
+        {
+          "option": "預定的備份腳本"
+        },
+        {
+          "option": "自動執行以回應指定資料庫事件（INSERT、UPDATE、DELETE）的過程代碼段",
+          "is_answer": true
+        },
+        {
+          "option": "安全防火牆規則"
+        }
+      ]
+    },
+    {
+      "question": "SQL 中可用的兩個觸發器執行時序是什麼？",
+      "options": [
+        {
+          "option": "期間和最後"
+        },
+        {
+          "option": "僅前和後"
+        },
+        {
+          "option": "早和晚"
+        },
+        {
+          "option": "之前和之後（對於視圖也可以代替）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在行級觸發器中，哪些偽記錄引用正在修改的行的舊值和新值？",
+      "options": [
+        {
+          "option": "之前和之後"
+        },
+        {
+          "option": "之前和之後"
+        },
+        {
+          "option": "新舊",
+          "is_answer": true
+        },
+        {
+          "option": "過去與未來"
+        }
+      ]
+    },
+    {
+      "question": "每個受影響的行觸發一次哪個觸發器級別，而不是每個 SQL 語句觸發一次？",
+      "options": [
+        {
+          "option": "每筆交易"
+        },
+        {
+          "option": "FOR EACH STATEMENT（語句級觸發器）"
+        },
+        {
+          "option": "每張桌子"
+        },
+        {
+          "option": "FOR EACH ROW（行級觸發）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SQL 資料庫中的預存程序是什麼？",
+      "options": [
+        {
+          "option": "RAM 中的暫存表"
+        },
+        {
+          "option": "資料庫備份文件"
+        },
+        {
+          "option": "直接儲存在資料庫中的預編譯的 SQL 語句和控制邏輯集合",
+          "is_answer": true
+        },
+        {
+          "option": "客戶端 JavaScript 腳本"
+        }
+      ]
+    },
+    {
+      "question": "預存程序和使用者定義函數 (UDF) 之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "過程必須始終傳回一個整數"
+        },
+        {
+          "option": "函數必須傳回值並且不能修改資料庫狀態（無 DML），而過程可以執行 DML 和事務",
+          "is_answer": true
+        },
+        {
+          "option": "函數可以使用 COMMIT 管理事務"
+        },
+        {
+          "option": "沒有什麼區別"
+        }
+      ]
+    },
+    {
+      "question": "SQL預存程序支援哪三種參數模式？",
+      "options": [
+        {
+          "option": "讀、寫和執行"
+        },
+        {
+          "option": "輸入、輸出和輸入輸出",
+          "is_answer": true
+        },
+        {
+          "option": "輸入、輸出和靜態"
+        },
+        {
+          "option": "取得、設定和放置"
+        }
+      ]
+    },
+    {
+      "question": "資料庫遊標在過程 SQL 中有何用途？",
+      "options": [
+        {
+          "option": "監控硬碟健康狀況"
+        },
+        {
+          "option": "直觀地編輯表架構"
+        },
+        {
+          "option": "增加記憶體緩衝區大小"
+        },
+        {
+          "option": "一次遍歷並處理查詢結果集的行",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用顯式資料庫遊標的四個生命週期步驟是什麼？",
+      "options": [
+        {
+          "option": "新的、綁定的、運行的、免費的"
+        },
+        {
+          "option": "啟動、讀取、寫入、停止"
+        },
+        {
+          "option": "建立、載入、讀取、刪除"
+        },
+        {
+          "option": "聲明、開啟、取得、關閉",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當不受信任的使用者輸入直接連接到動態 SQL 查詢時，會出現什麼安全漏洞？",
+      "options": [
+        {
+          "option": "跨站腳本 (XSS)"
+        },
+        {
+          "option": "SQL注入（SQLi）",
+          "is_answer": true
+        },
+        {
+          "option": "緩衝區溢位"
+        },
+        {
+          "option": "拒絕服務"
+        }
+      ]
+    },
+    {
+      "question": "針對 SQL 注入漏洞最有效的防禦方法是什麼？",
+      "options": [
+        {
+          "option": "隱藏錯誤訊息"
+        },
+        {
+          "option": "僅輸入長度驗證"
+        },
+        {
+          "option": "參數化查詢/準備語句",
+          "is_answer": true
+        },
+        {
+          "option": "用戶端表單驗證"
+        }
+      ]
+    },
+    {
+      "question": "什麼安全機制根據使用者角色和最小權限原則限制使用者資料庫存取？",
+      "options": [
+        {
+          "option": "動態資料脫敏"
+        },
+        {
+          "option": "透明資料加密"
+        },
+        {
+          "option": "資料庫鏡像"
+        },
+        {
+          "option": "基於角色的存取控制 (RBAC)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "透明資料加密 (TDE) 保護什麼？",
+      "options": [
+        {
+          "option": "靜態資料儲存在資料庫磁碟檔案和備份上",
+          "is_answer": true
+        },
+        {
+          "option": "傳輸中的網路數據"
+        },
+        {
+          "option": "應用程式RAM記憶體"
+        },
+        {
+          "option": "瀏覽器快取"
+        }
+      ]
+    },
+    {
+      "question": "NoSQL 縮寫代表什麼？",
+      "options": [
+        {
+          "option": "非線上 SQL"
+        },
+        {
+          "option": "根本沒有 SQL"
+        },
+        {
+          "option": "不僅僅是 SQL",
+          "is_answer": true
+        },
+        {
+          "option": "新物件SQL"
+        }
+      ]
+    },
+    {
+      "question": "NoSQL資料庫有哪四大類？",
+      "options": [
+        {
+          "option": "SQL、DDL、DML、DCL"
+        },
+        {
+          "option": "關係型、分層型、網絡型、扁平化"
+        },
+        {
+          "option": "鍵值、文檔、列族、圖表",
+          "is_answer": true
+        },
+        {
+          "option": "靜態、動態、快取、虛擬"
+        }
+      ]
+    },
+    {
+      "question": "哪個 NoSQL 類別將資料儲存為具有動態模式的 JSON 或 BSON 結構？",
+      "options": [
+        {
+          "option": "圖資料庫"
+        },
+        {
+          "option": "文件儲存（例如 MongoDB、CouchDB）",
+          "is_answer": true
+        },
+        {
+          "option": "寬列存儲"
+        },
+        {
+          "option": "關聯式資料庫"
+        }
+      ]
+    },
+    {
+      "question": "哪個資料庫是快速記憶體鍵值儲存的典型範例？",
+      "options": [
+        {
+          "option": "PostgreSQL"
+        },
+        {
+          "option": "新4j"
+        },
+        {
+          "option": "阿帕契卡桑德拉"
+        },
+        {
+          "option": "雷迪斯",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種 NoSQL 資料庫類別使用節點、邊和屬性來表示互連資料？",
+      "options": [
+        {
+          "option": "文件儲存"
+        },
+        {
+          "option": "鍵值存儲"
+        },
+        {
+          "option": "圖表資料庫（例如 Neo4j）",
+          "is_answer": true
+        },
+        {
+          "option": "寬列存儲"
+        }
+      ]
+    },
+    {
+      "question": "哪個分散式寬列資料庫最初是 Facebook 為收件匣搜尋而開發的？",
+      "options": [
+        {
+          "option": "SQLite"
+        },
+        {
+          "option": "MongoDB"
+        },
+        {
+          "option": "雷迪斯"
+        },
+        {
+          "option": "阿帕契卡桑德拉",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Eric Brewer 的分散式系統 CAP 定理的三個特性是什麼？",
+      "options": [
+        {
+          "option": "完整性、原子性、性能"
+        },
+        {
+          "option": "並發性、準確性、持久性"
+        },
+        {
+          "option": "控制、認證、保護"
+        },
+        {
+          "option": "一致性、可用性、分區容錯性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Brewer 的 CAP 定理對分散式資料庫有何說明？",
+      "options": [
+        {
+          "option": "資料庫無法分散式"
+        },
+        {
+          "option": "三個屬性同時得到保證"
+        },
+        {
+          "option": "網路分割區永遠不會發生"
+        },
+        {
+          "option": "分散式資料庫在存在網路分割的情況下最多可以同時保證這三個屬性中的兩個",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼縮寫詞代表分散式 NoSQL 系統中常用的 ACID 軟狀態替代方案？",
+      "options": [
+        {
+          "option": "安全"
+        },
+        {
+          "option": "BASE（基本上可用、軟狀態、最終一致性）",
+          "is_answer": true
+        },
+        {
+          "option": "快速"
+        },
+        {
+          "option": "休息"
+        }
+      ]
+    },
+    {
+      "question": "如果沒有進行新的更新，什麼一致性模型可以保證所有副本最終收斂到相同的值？",
+      "options": [
+        {
+          "option": "順序一致性"
+        },
+        {
+          "option": "嚴格一致性"
+        },
+        {
+          "option": "線性度"
+        },
+        {
+          "option": "最終一致性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在多個伺服器上水平分區大型資料庫表的過程是什麼？",
+      "options": [
+        {
+          "option": "複製"
+        },
+        {
+          "option": "分片",
+          "is_answer": true
+        },
+        {
+          "option": "標準化"
+        },
+        {
+          "option": "非規範化"
+        }
+      ]
+    },
+    {
+      "question": "什麼是資料庫複製？",
+      "options": [
+        {
+          "option": "跨多個伺服器複製和維護資料庫數據，以確保高可用性和容錯能力",
+          "is_answer": true
+        },
+        {
+          "option": "壓縮表以節省磁碟空間"
+        },
+        {
+          "option": "加密資料庫備份"
+        },
+        {
+          "option": "刪除重複記錄"
+        }
+      ]
+    },
+    {
+      "question": "在Master-Slave（Primary-Replica）資料庫架構中，哪個節點處理寫入作業？",
+      "options": [
+        {
+          "option": "所有從節點同時"
+        },
+        {
+          "option": "任意副本節點"
+        },
+        {
+          "option": "僅主節點/主節點",
+          "is_answer": true
+        },
+        {
+          "option": "負載平衡器"
+        }
+      ]
+    },
+    {
+      "question": "在向客戶端提交寫入之前，什麼類型的複製會等待副本確認？",
+      "options": [
+        {
+          "option": "快照複製"
+        },
+        {
+          "option": "非同步複製"
+        },
+        {
+          "option": "同步複製",
+          "is_answer": true
+        },
+        {
+          "option": "延遲複製"
+        }
+      ]
+    },
+    {
+      "question": "同步複製的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "如果副本發生故障，寫入延遲會更高，並且可能會造成可用性損失",
+          "is_answer": true
+        },
+        {
+          "option": "主要崩潰時資料遺失"
+        },
+        {
+          "option": "缺乏讀取可擴展性"
+        },
+        {
+          "option": "無法支援SQL"
+        }
+      ]
+    },
+    {
+      "question": "異步複製的主要風險是什麼？",
+      "options": [
+        {
+          "option": "寫入吞吐量極慢"
+        },
+        {
+          "option": "如果主伺服器在最近的變更到達副本之前崩潰（複製延遲），則資料遺失",
+          "is_answer": true
+        },
+        {
+          "option": "高網路頻寬鎖定"
+        },
+        {
+          "option": "讀取時出現單點故障"
+        }
+      ]
+    },
+    {
+      "question": "什麼分散式協定保證跨多個分散式資料庫節點的原子提交？",
+      "options": [
+        {
+          "option": "帕克索斯"
+        },
+        {
+          "option": "兩相鎖定 (2PL)"
+        },
+        {
+          "option": "兩階段提交 (2PC)",
+          "is_answer": true
+        },
+        {
+          "option": "一致性哈希"
+        }
+      ]
+    },
+    {
+      "question": "兩階段提交 (2PC) 協議的兩個階段是什麼？",
+      "options": [
+        {
+          "option": "生長階段和收縮階段"
+        },
+        {
+          "option": "準備（投票）階段和提交（執行）階段",
+          "is_answer": true
+        },
+        {
+          "option": "讀階段和寫入階段"
+        },
+        {
+          "option": "選舉階段和同步階段"
+        }
+      ]
+    },
+    {
+      "question": "如果在準備階段只有一個參與節點投「NO」票，那麼在 2PC 會發生什麼事？",
+      "options": [
+        {
+          "option": "協調器忽略該節點"
+        },
+        {
+          "option": "協調者向所有參與者發出 ABORT / ROLLBACK 指令",
+          "is_answer": true
+        },
+        {
+          "option": "協調器永遠重試"
+        },
+        {
+          "option": "僅該單一節點中止"
+        }
+      ]
+    },
+    {
+      "question": "兩階段提交（2PC）協定的主要漏洞是什麼？",
+      "options": [
+        {
+          "option": "它不保證一致性"
+        },
+        {
+          "option": "如果協調器在提交階段崩潰，則這是一個阻塞協議",
+          "is_answer": true
+        },
+        {
+          "option": "它允許髒讀"
+        },
+        {
+          "option": "無法在Linux上運行"
+        }
+      ]
+    },
+    {
+      "question": "哪些共識演算法被設計為分散式系統中的非阻塞容錯替代方案？",
+      "options": [
+        {
+          "option": "Raft 和 Paxos",
+          "is_answer": true
+        },
+        {
+          "option": "2PC 和 3PC"
+        },
+        {
+          "option": "2PL 和 OCC"
+        },
+        {
+          "option": "LRU 和 LFU"
+        }
+      ]
+    },
+    {
+      "question": "OLTP在資料庫系統中代表什麼？",
+      "options": [
+        {
+          "option": "線上交易處理",
+          "is_answer": true
+        },
+        {
+          "option": "線上錶鍊結協議"
+        },
+        {
+          "option": "離線交易處理"
+        },
+        {
+          "option": "物件級傳輸協定"
+        }
+      ]
+    },
+    {
+      "question": "OLAP在資料庫系統中代表什麼？",
+      "options": [
+        {
+          "option": "線上存取層協議"
+        },
+        {
+          "option": "線上分析處理",
+          "is_answer": true
+        },
+        {
+          "option": "對象層級分析處理"
+        },
+        {
+          "option": "離線日誌分析平台"
+        }
+      ]
+    },
+    {
+      "question": "OLTP 資料庫工作負載的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "不允許交易"
+        },
+        {
+          "option": "掃描數百萬歷史行的複雜分析查詢"
+        },
+        {
+          "option": "每年批量處理一次"
+        },
+        {
+          "option": "大量短時間原子插入/更新/刪除事務，延遲低",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "OLAP 資料庫工作負載的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "對大型歷史資料集執行多表聚合的複雜讀取密集型查詢",
+          "is_answer": true
+        },
+        {
+          "option": "頻繁的單行插入和更新"
+        },
+        {
+          "option": "亞毫秒寫入事務"
+        },
+        {
+          "option": "無索引的平面文字存儲"
+        }
+      ]
+    },
+    {
+      "question": "什麼是專為查詢和分析而設計的來自一個或多個不同來源的整合資料的集中儲存庫？",
+      "options": [
+        {
+          "option": "快取伺服器"
+        },
+        {
+          "option": "操作資料庫"
+        },
+        {
+          "option": "訊息佇列"
+        },
+        {
+          "option": "資料倉儲",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ETL過程在資料倉儲中代表什麼？",
+      "options": [
+        {
+          "option": "加密、終止、啟動"
+        },
+        {
+          "option": "執行、傳輸、記錄"
+        },
+        {
+          "option": "導出、翻譯、鏈接"
+        },
+        {
+          "option": "提取、轉換、載入",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "現代雲端資料倉儲（如 Snowflake 和 BigQuery）中常見的 ETL 替代模式是什麼？",
+      "options": [
+        {
+          "option": "電話"
+        },
+        {
+          "option": "ELT（提取、載入、轉換）",
+          "is_answer": true
+        },
+        {
+          "option": "LTE"
+        },
+        {
+          "option": "TCL"
+        }
+      ]
+    },
+    {
+      "question": "在維度建模中，哪一個表格包含可量化的數位業務指標（例如銷售收入、銷售數量）？",
+      "options": [
+        {
+          "option": "臨時表"
+        },
+        {
+          "option": "尺寸表"
+        },
+        {
+          "option": "查找表"
+        },
+        {
+          "option": "事實表",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在維度建模中，哪個表包含用於上下文過濾的描述性屬性（例如客戶名稱、商店位置、日期）？",
+      "options": [
+        {
+          "option": "總計表"
+        },
+        {
+          "option": "事實表"
+        },
+        {
+          "option": "橋台"
+        },
+        {
+          "option": "尺寸表",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼維度模式由直接連接到多個非規範化維度表的單一中央事實表組成？",
+      "options": [
+        {
+          "option": "星座圖"
+        },
+        {
+          "option": "雪花模式"
+        },
+        {
+          "option": "銀河圖式"
+        },
+        {
+          "option": "星型模式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雪花模式與星型模式有何不同？",
+      "options": [
+        {
+          "option": "事實表已刪除"
+        },
+        {
+          "option": "雪花模式中的維度表被規範化為多個相關表",
+          "is_answer": true
+        },
+        {
+          "option": "它不使用外鍵"
+        },
+        {
+          "option": "它不能儲存日期"
+        }
+      ]
+    },
+    {
+      "question": "專注於特定業務線或部門（例如行銷、財務）的資料倉儲子集叫什麼？",
+      "options": [
+        {
+          "option": "資料湖"
+        },
+        {
+          "option": "數據集市",
+          "is_answer": true
+        },
+        {
+          "option": "數據孤島"
+        },
+        {
+          "option": "數據沼澤"
+        }
+      ]
+    },
+    {
+      "question": "什麼儲存庫以其本機格式大規模儲存原始、未處理的結構化和非結構化資料？",
+      "options": [
+        {
+          "option": "資料湖",
+          "is_answer": true
+        },
+        {
+          "option": "資料倉儲"
+        },
+        {
+          "option": "關聯式資料庫"
+        },
+        {
+          "option": "數據集市"
+        }
+      ]
+    },
+    {
+      "question": "什麼架構將資料倉儲的治理和 ACID 功能與資料湖的靈活性和規模結合？",
+      "options": [
+        {
+          "option": "資料湖屋",
+          "is_answer": true
+        },
+        {
+          "option": "資料網格"
+        },
+        {
+          "option": "數據島"
+        },
+        {
+          "option": "資料網格"
+        }
+      ]
+    },
+    {
+      "question": "在OLAP操作中，「Drill-Down」是什麼意思？",
+      "options": [
+        {
+          "option": "選擇單一維度切片"
+        },
+        {
+          "option": "從詳細數據轉向匯總數據"
+        },
+        {
+          "option": "旋轉數據立方體"
+        },
+        {
+          "option": "從概要的高級數據導航到更詳細的低級數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 OLAP 操作中，「Roll-Up」是什麼意思？",
+      "options": [
+        {
+          "option": "導航到更深入的細節"
+        },
+        {
+          "option": "將詳細資料聚合到更高的匯總級別",
+          "is_answer": true
+        },
+        {
+          "option": "過濾單一值"
+        },
+        {
+          "option": "旋轉軸"
+        }
+      ]
+    },
+    {
+      "question": "在OLAP操作中，「切片」是什麼意思？",
+      "options": [
+        {
+          "option": "旋轉報告軸"
+        },
+        {
+          "option": "選擇單一維度值來建立較低維度的子立方體",
+          "is_answer": true
+        },
+        {
+          "option": "匯總所有表"
+        },
+        {
+          "option": "將表拆分為列"
+        }
+      ]
+    },
+    {
+      "question": "在 OLAP 操作中，「Dice」是什麼意思？",
+      "options": [
+        {
+          "option": "匯出為 CSV"
+        },
+        {
+          "option": "旋轉立方體"
+        },
+        {
+          "option": "深入記錄"
+        },
+        {
+          "option": "透過在兩個或多個維度上選擇特定值來定義子立方體",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 OLAP 操作中，「旋轉」（或旋轉）有什麼作用？",
+      "options": [
+        {
+          "option": "旋轉視圖中的資料軸以提供替代視角",
+          "is_answer": true
+        },
+        {
+          "option": "計算平均值"
+        },
+        {
+          "option": "刪除多餘尺寸"
+        },
+        {
+          "option": "加密列值"
+        }
+      ]
+    },
+    {
+      "question": "什麼維度建模技術可以處理屬性值隨時間緩慢變化的維度？",
+      "options": [
+        {
+          "option": "動態星型模式"
+        },
+        {
+          "option": "緩慢變化的維度 (SCD)",
+          "is_answer": true
+        },
+        {
+          "option": "瞬態表"
+        },
+        {
+          "option": "時間視圖"
+        }
+      ]
+    },
+    {
+      "question": "在SCD Type 1中，如何處理更改的屬性值？",
+      "options": [
+        {
+          "option": "現有值直接覆蓋，不保留歷史記錄",
+          "is_answer": true
+        },
+        {
+          "option": "將插入一個包含開始日期和結束日期的新行"
+        },
+        {
+          "option": "新增了新列"
+        },
+        {
+          "option": "更改被拒絕"
+        }
+      ]
+    },
+    {
+      "question": "在SCD Type 2中，如何處理更改的屬性值？",
+      "options": [
+        {
+          "option": "視圖已建立"
+        },
+        {
+          "option": "該列被覆蓋"
+        },
+        {
+          "option": "表被刪除了"
+        },
+        {
+          "option": "新增一個行，其中包含代理鍵和有效日期範圍，以保留完整的歷史記錄",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 SCD Type 3 中，如何處理更改的屬性？",
+      "options": [
+        {
+          "option": "新增無限歷史行"
+        },
+        {
+          "option": "將“前一個值”列新增至表中以僅保留前一個值",
+          "is_answer": true
+        },
+        {
+          "option": "所有先前的值都被刪除"
+        },
+        {
+          "option": "表架構已鎖定"
+        }
+      ]
+    },
+    {
+      "question": "為什麼列式資料庫（如 ClickHouse、Snowflake、Google BigQuery）的分析查詢速度更快？",
+      "options": [
+        {
+          "option": "它們儲存沒有數據類型的數據"
+        },
+        {
+          "option": "他們不使用內存"
+        },
+        {
+          "option": "它們無需 CPU 即可並行執行查詢"
+        },
+        {
+          "option": "它們只讀取查詢請求的特定列並實現高資料壓縮",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼類型的現代資料庫儲存用於人工智慧語義搜尋的高維向量嵌入？",
+      "options": [
+        {
+          "option": "圖資料庫"
+        },
+        {
+          "option": "關聯式資料庫"
+        },
+        {
+          "option": "向量資料庫（例如 Pinecone、Milvus、Chroma、pgvector）",
+          "is_answer": true
+        },
+        {
+          "option": "分層資料庫"
+        }
+      ]
+    },
+    {
+      "question": "哪種近似最近鄰 (ANN) 圖演算法廣泛用於向量資料庫中以進行快速相似性搜尋？",
+      "options": [
+        {
+          "option": "佛洛伊德‧沃歇爾"
+        },
+        {
+          "option": "B樹"
+        },
+        {
+          "option": "貝爾曼-福特"
+        },
+        {
+          "option": "HNSW（分層可導航小世界）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種資料庫類別可以在全球區域層級擴展，同時保持完整的 ACID 事務保證（例如 Google Spanner、CockroachDB）？",
+      "options": [
+        {
+          "option": "舊版平面文件"
+        },
+        {
+          "option": "NoSQL 文件存儲"
+        },
+        {
+          "option": "鍵值存儲"
+        },
+        {
+          "option": "NewSQL/分散式SQL",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Google Spanner 使用什麼技術來同步全域硬體時鐘以進行可序列化交易？",
+      "options": [
+        {
+          "option": "當地石英晶體"
+        },
+        {
+          "option": "僅 NTP"
+        },
+        {
+          "option": "HTTP ping"
+        },
+        {
+          "option": "TrueTime API（原子鐘和 GPS 接收器）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Neo4j圖資料庫使用什麼查詢語言？",
+      "options": [
+        {
+          "option": "SQL"
+        },
+        {
+          "option": "密碼",
+          "is_answer": true
+        },
+        {
+          "option": "SPARQL"
+        },
+        {
+          "option": "GraphQL"
+        }
+      ]
+    },
+    {
+      "question": "什麼類型的資料庫針對時間戳記和資料點隨時間的序列進行了最佳化（例如 InfluxDB、TimescaleDB）？",
+      "options": [
+        {
+          "option": "物件資料庫"
+        },
+        {
+          "option": "空間資料庫"
+        },
+        {
+          "option": "文件儲存"
+        },
+        {
+          "option": "時間序列資料庫",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼類型的資料庫備份會在特定時間點複製整個資料庫中的所有資料和架構？",
+      "options": [
+        {
+          "option": "日誌備份"
+        },
+        {
+          "option": "差異備份"
+        },
+        {
+          "option": "增量備份"
+        },
+        {
+          "option": "完整備份",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什么类型的备份仅捕获自上次完整备份以来已更改的数据？",
+      "options": [
+        {
+          "option": "增量備份"
+        },
+        {
+          "option": "完整備份"
+        },
+        {
+          "option": "差異備份",
+          "is_answer": true
+        },
+        {
+          "option": "冷備份"
+        }
+      ]
+    },
+    {
+      "question": "什么类型的备份仅捕获自最近一次任何类型的备份以来修改的数据？",
+      "options": [
+        {
+          "option": "差異備份"
+        },
+        {
+          "option": "增量備份",
+          "is_answer": true
+        },
+        {
+          "option": "完整備份"
+        },
+        {
+          "option": "鏡像備份"
+        }
+      ]
+    },
+    {
+      "question": "什么备份技术可以使用事务日志将数据库恢复到特定的秒数？",
+      "options": [
+        {
+          "option": "差別擦拭"
+        },
+        {
+          "option": "冷快照恢復"
+        },
+        {
+          "option": "時間點恢復 (PITR)",
+          "is_answer": true
+        },
+        {
+          "option": "完全覆蓋"
+        }
+      ]
+    },
+    {
+      "question": "什麼是冷（離線）備份？",
+      "options": [
+        {
+          "option": "壓縮備份"
+        },
+        {
+          "option": "冬季備份"
+        },
+        {
+          "option": "儲存在磁帶上的備份"
+        },
+        {
+          "option": "資料庫伺服器完全關閉時進行的備份",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是熱（線上）備份？",
+      "options": [
+        {
+          "option": "記憶體中熱資料的備份"
+        },
+        {
+          "option": "在資料庫執行並主動服務使用者查詢時進行的備份",
+          "is_answer": true
+        },
+        {
+          "option": "高 CPU 負載期間進行的備份"
+        },
+        {
+          "option": "沒有寫鎖的備份"
+        }
+      ]
+    },
+    {
+      "question": "資料庫管理中的什麼工具可以維護資料庫連線的緩存，以避免為每個客戶端請求建立新連線的高開銷？",
+      "options": [
+        {
+          "option": "僅負載平衡器"
+        },
+        {
+          "option": "查詢快取"
+        },
+        {
+          "option": "連接池（例如 PgBouncer、HikariCP）",
+          "is_answer": true
+        },
+        {
+          "option": "資料庫防火牆"
+        }
+      ]
+    },
+    {
+      "question": "非池化資料庫通常可以在不出現執行緒匱乏的情況下有效處理的最大連線數是多少？",
+      "options": [
+        {
+          "option": "正好 10"
+        },
+        {
+          "option": "數百萬"
+        },
+        {
+          "option": "無限"
+        },
+        {
+          "option": "幾百到幾千（受 RAM 和上下文切換的限制）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 MySQL 中，哪個功能會記錄執行時間超過指定持續時間 (long_query_time) 的查詢？",
+      "options": [
+        {
+          "option": "慢查詢日誌",
+          "is_answer": true
+        },
+        {
+          "option": "通用查詢日誌"
+        },
+        {
+          "option": "二進位日誌"
+        },
+        {
+          "option": "錯誤日誌"
+        }
+      ]
+    },
+    {
+      "question": "在MySQL中，二進位日誌（binlog）主要用於什麼？",
+      "options": [
+        {
+          "option": "記錄客戶端連線IP位址"
+        },
+        {
+          "option": "僅追蹤錯誤訊息"
+        },
+        {
+          "option": "複製和時間點恢復",
+          "is_answer": true
+        },
+        {
+          "option": "儲存用戶密碼"
+        }
+      ]
+    },
+    {
+      "question": "PostgreSQL 中的哪些操作會更新規劃器統計信息，以便優化器可以做出準確的成本估算？",
+      "options": [
+        {
+          "option": "真空"
+        },
+        {
+          "option": "分析",
+          "is_answer": true
+        },
+        {
+          "option": "重新索引"
+        },
+        {
+          "option": "解釋一下"
+        }
+      ]
+    },
+    {
+      "question": "什麼操作可以重建 PostgreSQL 和 SQL Server 中損壞或膨脹的索引？",
+      "options": [
+        {
+          "option": "掉落表"
+        },
+        {
+          "option": "真空"
+        },
+        {
+          "option": "重新索引/更改索引重建",
+          "is_answer": true
+        },
+        {
+          "option": "僅優化表"
+        }
+      ]
+    },
+    {
+      "question": "什麼表分區方法根據特定範圍的列值（例如按年份的訂單日期）拆分行？",
+      "options": [
+        {
+          "option": "哈希分區"
+        },
+        {
+          "option": "清單分區"
+        },
+        {
+          "option": "範圍分區",
+          "is_answer": true
+        },
+        {
+          "option": "複合分區"
+        }
+      ]
+    },
+    {
+      "question": "什麼表分區方法根據明確離散值清單（例如國家/地區代碼）分配行？",
+      "options": [
+        {
+          "option": "哈希分區"
+        },
+        {
+          "option": "範圍分區"
+        },
+        {
+          "option": "清單分區",
+          "is_answer": true
+        },
+        {
+          "option": "鍵分區"
+        }
+      ]
+    },
+    {
+      "question": "什麼表分區方法使用鍵上的數學哈希函數在分區之間均勻分佈行？",
+      "options": [
+        {
+          "option": "哈希分區",
+          "is_answer": true
+        },
+        {
+          "option": "範圍分區"
+        },
+        {
+          "option": "清單分區"
+        },
+        {
+          "option": "垂直分割區"
+        }
+      ]
+    },
+    {
+      "question": "什麼優化允許資料庫查詢引擎完全跳過掃描不能包含匹配行的分區？",
+      "options": [
+        {
+          "option": "索引查找"
+        },
+        {
+          "option": "分區修剪",
+          "is_answer": true
+        },
+        {
+          "option": "表格掃描"
+        },
+        {
+          "option": "分割區合併"
+        }
+      ]
+    },
+    {
+      "question": "將表格的列劃分為單獨的物理表稱為什麼？",
+      "options": [
+        {
+          "option": "水平分區"
+        },
+        {
+          "option": "垂直分割區",
+          "is_answer": true
+        },
+        {
+          "option": "範圍分區"
+        },
+        {
+          "option": "清單分區"
+        }
+      ]
+    },
+    {
+      "question": "什麼是由 B-Tree 組織的索引，將所有表格列儲存在索引葉頁中，而不是 Oracle 中稱為單獨的堆儲存？",
+      "options": [
+        {
+          "option": "堆疊表"
+        },
+        {
+          "option": "索引組織表 (IOT) / 聚集表",
+          "is_answer": true
+        },
+        {
+          "option": "哈希簇"
+        },
+        {
+          "option": "外部表"
+        }
+      ]
+    },
+    {
+      "question": "在 SQL 優化中，與「索引掃描」相比，「索引查找」是什麼？",
+      "options": [
+        {
+          "option": "它們是相同的操作"
+        },
+        {
+          "option": "Index Seek 讀取整個堆疊表"
+        },
+        {
+          "option": "索引掃描總是比查找快"
+        },
+        {
+          "option": "索引查找將樹直接導航到符合條件的行；索引掃描讀取索引的所有葉子",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當查詢過濾器使用不可控制的表達式（例如 'WHERE UPPER(last_name) = 'SMITH'' 而不使用功能索引時，會發生什麼情況？",
+      "options": [
+        {
+          "option": "查詢優化器崩潰"
+        },
+        {
+          "option": "資料庫無法對last_name使用標準索引並執行全表掃描",
+          "is_answer": true
+        },
+        {
+          "option": "索引是自動建立的"
+        },
+        {
+          "option": "查詢回傳NULL"
+        }
+      ]
+    },
+    {
+      "question": "什麼類型的索引專門解決對計算清單達式（如“UPPER(name)”）的查詢？",
+      "options": [
+        {
+          "option": "聚集索引"
+        },
+        {
+          "option": "基於函數的索引/表達式索引",
+          "is_answer": true
+        },
+        {
+          "option": "點陣圖索引"
+        },
+        {
+          "option": "國外指數"
+        }
+      ]
+    },
+    {
+      "question": "什麼是部分索引（過濾索引）？",
+      "options": [
+        {
+          "option": "在滿足指定 WHERE 謂詞的行子集上建立的索引",
+          "is_answer": true
+        },
+        {
+          "option": "僅索引一半列的索引"
+        },
+        {
+          "option": "指針損壞的索引"
+        },
+        {
+          "option": "未提交的索引"
+        }
+      ]
+    },
+    {
+      "question": "部分索引的主要好處是什麼？",
+      "options": [
+        {
+          "option": "消除對主鍵的需要"
+        },
+        {
+          "option": "為資料庫中的所有表建立索引"
+        },
+        {
+          "option": "防止所有死鎖"
+        },
+        {
+          "option": "索引更小，創建/維護更快，普通查詢的快取命中率更高",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼資料庫功能可以自動管理過時時態資料的歸檔和清除？",
+      "options": [
+        {
+          "option": "動態哈希"
+        },
+        {
+          "option": "連接池"
+        },
+        {
+          "option": "標準化"
+        },
+        {
+          "option": "資料生命週期管理 (DLM)/生存時間 (TTL)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "資料庫分片關鍵選擇標準是什麼？",
+      "options": [
+        {
+          "option": "無論查詢如何，請始終使用自增 ID"
+        },
+        {
+          "option": "任何具有低基數（例如性別）的列"
+        },
+        {
+          "option": "基數高、資料分佈均勻的金鑰，防止熱點",
+          "is_answer": true
+        },
+        {
+          "option": "NULL 計數最高的列"
+        }
+      ]
+    },
+    {
+      "question": "什麼是分散式資料庫系統中的「熱點」？",
+      "options": [
+        {
+          "option": "流行的查詢緩存"
+        },
+        {
+          "option": "高溫運轉的CPU"
+        },
+        {
+          "option": "損壞的資料塊"
+        },
+        {
+          "option": "單一節點或分片接收不成比例的高讀/寫流量，導致瓶頸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼技術可以在資料庫節點的動態環上均勻分佈哈希鍵，並在節點變更期間最小化鍵移動？",
+      "options": [
+        {
+          "option": "線性探測"
+        },
+        {
+          "option": "模哈希"
+        },
+        {
+          "option": "靜態數組哈希"
+        },
+        {
+          "option": "一致性哈希",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種分散式資料庫架構的節點全部執行相同的角色，而無需專用的主節點？",
+      "options": [
+        {
+          "option": "點對點（無領導/多主）架構",
+          "is_answer": true
+        },
+        {
+          "option": "主從架構"
+        },
+        {
+          "option": "客戶端-伺服器架構"
+        },
+        {
+          "option": "明星架構"
+        }
+      ]
+    },
+    {
+      "question": "在 Apache Cassandra 和 DynamoDB 中，什麼機制使用物理時間戳解決衝突的寫入？",
+      "options": [
+        {
+          "option": "兩相鎖定"
+        },
+        {
+          "option": "最後寫入獲勝 (LWW)",
+          "is_answer": true
+        },
+        {
+          "option": "優先級圖"
+        },
+        {
+          "option": "串行鎖分配"
+        }
+      ]
+    },
+    {
+      "question": "NoSQL 寫入密集型引擎（如 RocksDB、Cassandra）使用什麼資料結構來實現快速僅追加寫入？",
+      "options": [
+        {
+          "option": "特里樹"
+        },
+        {
+          "option": "B+樹"
+        },
+        {
+          "option": "二元堆"
+        },
+        {
+          "option": "LSM 樹（日誌結構合併樹）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 LSM-Tree 中，資料刷新到磁碟 SSTable 之前呼叫的記憶體寫入緩衝區是什麼？",
+      "options": [
+        {
+          "option": "索引區塊"
+        },
+        {
+          "option": "提交日誌"
+        },
+        {
+          "option": "蒲隆地"
+        },
+        {
+          "option": "記憶體表",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 LSM-Tree 中，什麼磁碟檔案格式儲存不可變的排序鍵值對？",
+      "options": [
+        {
+          "option": "SSTable（排序字串表）",
+          "is_answer": true
+        },
+        {
+          "option": "堆疊文件"
+        },
+        {
+          "option": "B 樹節點"
+        },
+        {
+          "option": "沃爾瑪段"
+        }
+      ]
+    },
+    {
+      "question": "使用什麼節省空間的機率資料結構來快速測試某個元素是否絕對不存在於 SSTable 中？",
+      "options": [
+        {
+          "option": "紅黑樹"
+        },
+        {
+          "option": "哈希表"
+        },
+        {
+          "option": "跳過列表"
+        },
+        {
+          "option": "蒲隆地",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "布隆過濾器會產生誤報或漏報嗎？",
+      "options": [
+        {
+          "option": "它同等地產生兩者"
+        },
+        {
+          "option": "它可以產生假陰性，但絕不會產生假陽性"
+        },
+        {
+          "option": "它永遠不會產生錯誤"
+        },
+        {
+          "option": "它可能會產生誤報，但絕不會產生誤報",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LSM-Tree 中的哪個程序會定期合併和清理重疊的 SSTable 檔案？",
+      "options": [
+        {
+          "option": "壓實",
+          "is_answer": true
+        },
+        {
+          "option": "吸塵"
+        },
+        {
+          "option": "碎片整理"
+        },
+        {
+          "option": "重新索引"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 子句允許在單一查詢中評估跨多個分組的聚合？",
+      "options": [
+        {
+          "option": "按箱訂購"
+        },
+        {
+          "option": "僅按分區"
+        },
+        {
+          "option": "按分組集/滾動/立方體進行分組",
+          "is_answer": true
+        },
+        {
+          "option": "有聚合"
+        }
+      ]
+    },
+    {
+      "question": "在 SQL 中，ROLLUP 運算子會產生什麼？",
+      "options": [
+        {
+          "option": "僅總計"
+        },
+        {
+          "option": "所有可能的 2^N 組合"
+        },
+        {
+          "option": "從右到左的層級小計，加上總計",
+          "is_answer": true
+        },
+        {
+          "option": "隨機樣本"
+        }
+      ]
+    },
+    {
+      "question": "在 SQL 中，CUBE 運算子產生什麼？",
+      "options": [
+        {
+          "option": "行數"
+        },
+        {
+          "option": "僅分層小計"
+        },
+        {
+          "option": "3D 圖形圖"
+        },
+        {
+          "option": "指定分組列的所有可能組合的小計（2^N 組合）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 SQL 函數用來區分資料中真正的 NULL 值和 ROLLUP 或 CUBE 聚合產生的 NULL？",
+      "options": [
+        {
+          "option": "NULLIF()"
+        },
+        {
+          "option": "ISNULL()"
+        },
+        {
+          "option": "合併()"
+        },
+        {
+          "option": "分組()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "資料庫非規範化嚴格用於什麼目的？",
+      "options": [
+        {
+          "option": "確保數據遵循 3NF"
+        },
+        {
+          "option": "透過減少昂貴的連接來優化讀取密集型查詢的效能",
+          "is_answer": true
+        },
+        {
+          "option": "消除更新異常"
+        },
+        {
+          "option": "強制引用完整性"
+        }
+      ]
+    },
+    {
+      "question": "資料庫代理的作用是什麼？",
+      "options": [
+        {
+          "option": "客戶端作業系統內核"
+        },
+        {
+          "option": "實體硬碟控制器"
+        },
+        {
+          "option": "將伺服器連接到網際網路的電纜"
+        },
+        {
+          "option": "中間層管理連接路由、負載平衡、讀/寫分離和緩存",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "讀/寫分離在資料庫架構中有何作用？",
+      "options": [
+        {
+          "option": "將每個表格分成兩半"
+        },
+        {
+          "option": "將唯讀 SELECT 查詢路由到副本節點並將 DML 查詢寫入主節點",
+          "is_answer": true
+        },
+        {
+          "option": "週一執行讀取，週二執行寫入"
+        },
+        {
+          "option": "將資料寫入兩個硬碟"
+        }
+      ]
+    },
+    {
+      "question": "什麼是唯讀副本設定中的複製延遲？",
+      "options": [
+        {
+          "option": "伺服器啟動時間"
+        },
+        {
+          "option": "網路線延遲"
+        },
+        {
+          "option": "主資料庫上的寫入提交與副本上的寫入變得可見之間的延遲",
+          "is_answer": true
+        },
+        {
+          "option": "磁碟旋轉速度"
+        }
+      ]
+    },
+    {
+      "question": "當用戶更新其個人資料並立即重新加載頁面並從滯後副本讀取時，會發生什麼一致性問題？",
+      "options": [
+        {
+          "option": "丟失模式"
+        },
+        {
+          "option": "髒寫"
+        },
+        {
+          "option": "幻影插入"
+        },
+        {
+          "option": "自己讀自己寫的不一致",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如何在複製資料庫中保證「讀自己寫」的一致性？",
+      "options": [
+        {
+          "option": "僅使用本機 SQLite"
+        },
+        {
+          "option": "停用所有副本"
+        },
+        {
+          "option": "在所有節點上按順序運行所有查詢"
+        },
+        {
+          "option": "在用戶執行寫入後的一小段時間內將讀取定向到主伺服器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是資料庫聯合？",
+      "options": [
+        {
+          "option": "虛擬資料庫將多個自治異質資料庫系統整合到單一介面中的架構",
+          "is_answer": true
+        },
+        {
+          "option": "一台伺服器有多個硬碟"
+        },
+        {
+          "option": "備份儲存設施"
+        },
+        {
+          "option": "政府資料庫標準"
+        }
+      ]
+    },
+    {
+      "question": "在關聯式資料庫設計中，正交設計原則說明了什麼？",
+      "options": [
+        {
+          "option": "所有鍵必須是複合鍵"
+        },
+        {
+          "option": "所有表格必須有 10 列"
+        },
+        {
+          "option": "每列都必須建立索引"
+        },
+        {
+          "option": "任何兩個關係都不應具有重疊的含義或重複的獨立事實",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "資料庫查詢參數綁定的目的是什麼？",
+      "options": [
+        {
+          "option": "壓縮資料包"
+        },
+        {
+          "option": "將 SQL 編譯為 C++"
+        },
+        {
+          "option": "將 SQL 程式碼結構與資料值分離，最佳化查詢重複使用並防止注入",
+          "is_answer": true
+        },
+        {
+          "option": "加密列名"
+        }
+      ]
+    },
+    {
+      "question": "PostgreSQL 中通常實作的合成/代理主鍵是什麼？",
+      "options": [
+        {
+          "option": "SEQUENCE_VAL"
+        },
+        {
+          "option": "自動增量"
+        },
+        {
+          "option": "恆等式(1,1)"
+        },
+        {
+          "option": "序號/大序號/始終作為標識生成",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "MySQL 中通常實作的合成/代理主鍵是什麼？",
+      "options": [
+        {
+          "option": "恆等式(1,1)"
+        },
+        {
+          "option": "自動增量",
+          "is_answer": true
+        },
+        {
+          "option": "僅串行關鍵字"
+        },
+        {
+          "option": "下一個序列"
+        }
+      ]
+    },
+    {
+      "question": "Microsoft SQL Server 中通常實作的合成/代理主鍵是什麼？",
+      "options": [
+        {
+          "option": "自動鍵"
+        },
+        {
+          "option": "自動增量"
+        },
+        {
+          "option": "串口"
+        },
+        {
+          "option": "IDENTITY（種子，增量）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分散式系統中常用作主鍵的標準 128 位元全域唯一識別碼格式是什麼？",
+      "options": [
+        {
+          "option": "BIGINT"
+        },
+        {
+          "option": "UUID/GUID",
+          "is_answer": true
+        },
+        {
+          "option": "哈希64"
+        },
+        {
+          "option": "MD5"
+        }
+      ]
+    },
+    {
+      "question": "在 B+ Tree 資料庫中使用隨機 UUIDv4 作為聚集主鍵的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "隨機插入順序導致嚴重的索引碎片和頁面分裂",
+          "is_answer": true
+        },
+        {
+          "option": "UUID 無法編入索引"
+        },
+        {
+          "option": "無法搜尋 UUID"
+        },
+        {
+          "option": "UUID 導致語法錯誤"
+        }
+      ]
+    },
+    {
+      "question": "哪個時間排序的 UUID 版本透過加入時間戳前綴來解決 B+ Tree 索引碎片？",
+      "options": [
+        {
+          "option": "UUIDv5"
+        },
+        {
+          "option": "UUIDv1"
+        },
+        {
+          "option": "UUIDv4"
+        },
+        {
+          "option": "UUIDv7（或 ULID）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是關係資料庫建模中的複合主鍵？",
+      "options": [
+        {
+          "option": "主鍵由兩列或多列組成，共同保證行的唯一性",
+          "is_answer": true
+        },
+        {
+          "option": "引用另一個表的主鍵"
+        },
+        {
+          "option": "具有自動增量的主鍵"
+        },
+        {
+          "option": "未索引的主鍵"
+        }
+      ]
+    },
+    {
+      "question": "關係資料庫設計中的自然鍵是什麼？",
+      "options": [
+        {
+          "option": "由具有固有業務意義的現實世界屬性（例如 SSN、VIN）組成的候選密鑰",
+          "is_answer": true
+        },
+        {
+          "option": "自動產生的整數"
+        },
+        {
+          "option": "隨機 UUID"
+        },
+        {
+          "option": "時間戳"
+        }
+      ]
+    },
+    {
+      "question": "代理鍵相對於自然鍵有什麼優勢？",
+      "options": [
+        {
+          "option": "不佔用儲存空間"
+        },
+        {
+          "option": "包含商業訊息"
+        },
+        {
+          "option": "永遠不需要索引"
+        },
+        {
+          "option": "不受業務邏輯變化的影響，固定緊湊的資料類型，保證穩定性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SQL:2011標準中引入的哪些SQL功能支援無縫查詢資料的歷史版本？",
+      "options": [
+        {
+          "option": "物化視圖"
+        },
+        {
+          "option": "時態表（系統版本表）",
+          "is_answer": true
+        },
+        {
+          "option": "觸發器"
+        },
+        {
+          "option": "外鍵"
+        }
+      ]
+    },
+    {
+      "question": "時態表中使用什麼 SQL 子句來查詢過去特定時間點的資料狀態？",
+      "options": [
+        {
+          "option": "歷史觀"
+        },
+        {
+          "option": "日期等於的地方"
+        },
+        {
+          "option": "過去的時間"
+        },
+        {
+          "option": "FOR SYSTEM_TIME AS OF 時間戳",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "設計關係型資料庫索引時最重要的規則是什麼？",
+      "options": [
+        {
+          "option": "為每個表中的每一列建立索引"
+        },
+        {
+          "option": "對 WHERE 過濾器、JOIN 條件和 ORDER BY 子句中經常使用的欄位進行索引，同時避免過度索引",
+          "is_answer": true
+        },
+        {
+          "option": "切勿建立任何二級索引"
+        },
+        {
+          "option": "僅索引 VARCHAR 資料列"
+        }
+      ]
+    }
+  ]
+}

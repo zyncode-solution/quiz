@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "單鍊錶中節點的主要組成部分是什麼？",
+      "options": [
+        {
+          "option": "數據和索引值"
+        },
+        {
+          "option": "資料和指向前一個節點的指針"
+        },
+        {
+          "option": "資料和大小變數"
+        },
+        {
+          "option": "資料和指向下一個節點的指針",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在單鍊錶的開頭插入一個節點的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "哪一個指標用來指示單鍊錶的末端？",
+      "options": [
+        {
+          "option": "無效"
+        },
+        {
+          "option": "結束"
+        },
+        {
+          "option": "零"
+        },
+        {
+          "option": "空值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "刪除單鍊錶中給定值的節點的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "迭代反轉單鍊錶的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Floyd 的環路查找演算法使用了多少個指標？",
+      "options": [
+        {
+          "option": "一"
+        },
+        {
+          "option": "四"
+        },
+        {
+          "option": "三"
+        },
+        {
+          "option": "兩個",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在Floyd的循環檢測中，快指針相對於慢指針以什麼速度移動？",
+      "options": [
+        {
+          "option": "速度減半"
+        },
+        {
+          "option": "速度相同"
+        },
+        {
+          "option": "速度快兩倍",
+          "is_answer": true
+        },
+        {
+          "option": "三倍快"
+        }
+      ]
+    },
+    {
+      "question": "在佛洛伊德演算法中，如果快速指標達到 NULL 會發生什麼事？",
+      "options": [
+        {
+          "option": "偵測到循環"
+        },
+        {
+          "option": "內存洩漏"
+        },
+        {
+          "option": "不存在循環",
+          "is_answer": true
+        },
+        {
+          "option": "無限循環"
+        }
+      ]
+    },
+    {
+      "question": "單鍊錶的遍歷需要什麼操作？",
+      "options": [
+        {
+          "option": "順序訪問每個節點",
+          "is_answer": true
+        },
+        {
+          "option": "隨機訪問"
+        },
+        {
+          "option": "透過索引存取節點"
+        },
+        {
+          "option": "對清單進行排序"
+        }
+      ]
+    },
+    {
+      "question": "哪一種資料結構是單鍊錶？",
+      "options": [
+        {
+          "option": "分層的"
+        },
+        {
+          "option": "圖"
+        },
+        {
+          "option": "線性",
+          "is_answer": true
+        },
+        {
+          "option": "非線性"
+        }
+      ]
+    },
+    {
+      "question": "鍊錶相對於數組的主要優點是什麼？",
+      "options": [
+        {
+          "option": "內存較少"
+        },
+        {
+          "option": "訪問速度更快"
+        },
+        {
+          "option": "快取局部性"
+        },
+        {
+          "option": "動態尺寸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "要刪除單鍊錶的第一個節點，頭指標應該更新為什麼？",
+      "options": [
+        {
+          "option": "頭"
+        },
+        {
+          "option": "空值"
+        },
+        {
+          "option": "頭->上一頁"
+        },
+        {
+          "option": "頭->下一個",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "找到單鍊錶的中間元素的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "以下關於單鍊錶的敘述哪一項是正確的？",
+      "options": [
+        {
+          "option": "尺寸是固定的"
+        },
+        {
+          "option": "支援隨機訪問"
+        },
+        {
+          "option": "節點儲存在連續的記憶體中"
+        },
+        {
+          "option": "節點儲存在不連續的記憶體中",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "用一個節點反轉列表的結果是什麼？",
+      "options": [
+        {
+          "option": "相同的列表",
+          "is_answer": true
+        },
+        {
+          "option": "空列表"
+        },
+        {
+          "option": "錯誤"
+        },
+        {
+          "option": "空值"
+        }
+      ]
+    },
+    {
+      "question": "在單鍊錶中，指向第一個節點的指標叫什麼？",
+      "options": [
+        {
+          "option": "根"
+        },
+        {
+          "option": "頭",
+          "is_answer": true
+        },
+        {
+          "option": "開始"
+        },
+        {
+          "option": "尾巴"
+        }
+      ]
+    },
+    {
+      "question": "在單鍊錶中找出元素的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在特定節點之後插入節點時需要更新哪個指標？",
+      "options": [
+        {
+          "option": "當前->下一個=新節點；新節點->下一個=當前；"
+        },
+        {
+          "option": "當前->下一個= NULL；"
+        },
+        {
+          "option": "新節點->下一個=當前->下一個；當前->下一個=新節點；",
+          "is_answer": true
+        },
+        {
+          "option": "新節點->下一個=頭；頭=新節點；"
+        }
+      ]
+    },
+    {
+      "question": "具有 n 個節點的單鍊錶的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "節點中「下一個」指標的主要用途是什麼？",
+      "options": [
+        {
+          "option": "儲存下一個節點的位址",
+          "is_answer": true
+        },
+        {
+          "option": "儲存資料值"
+        },
+        {
+          "option": "儲存索引"
+        },
+        {
+          "option": "儲存頭地址"
+        }
+      ]
+    },
+    {
+      "question": "哪一種漸近符號提供了函數的漸近上限？",
+      "options": [
+        {
+          "option": "大O",
+          "is_answer": true
+        },
+        {
+          "option": "大西塔"
+        },
+        {
+          "option": "小奧"
+        },
+        {
+          "option": "大歐米茄"
+        }
+      ]
+    },
+    {
+      "question": "透過索引存取數組中的元素的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "哪一種符號同時表示函數的上限和下限？",
+      "options": [
+        {
+          "option": "大O"
+        },
+        {
+          "option": "小歐米伽"
+        },
+        {
+          "option": "大歐米茄"
+        },
+        {
+          "option": "大西塔",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "二分查找最壞情況的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(logn)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項描述了冒泡排序的最佳情況？",
+      "options": [
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "複雜度(1)"
+        }
+      ]
+    },
+    {
+      "question": "呼叫自身 n 次的遞歸函數的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "哪一種表示法提供了函數的漸近下界？",
+      "options": [
+        {
+          "option": "小奧"
+        },
+        {
+          "option": "大西塔"
+        },
+        {
+          "option": "大O"
+        },
+        {
+          "option": "大歐米茄",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "合并两个大小为 n 和 m 的已排序数组的时间复杂度是多少？",
+      "options": [
+        {
+          "option": "O(n*m)"
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n+m)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log(n+m))"
+        }
+      ]
+    },
+    {
+      "question": "其中哪个增长速度最快？",
+      "options": [
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(2^n)"
+        },
+        {
+          "option": "O(n!)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "QuickSort 的平均時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n log n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "對於 Big-O 表示法，下列哪一項是正確的？",
+      "options": [
+        {
+          "option": "它描述了確切的界限"
+        },
+        {
+          "option": "它描述了最壞情況的上限",
+          "is_answer": true
+        },
+        {
+          "option": "它描述了下界"
+        },
+        {
+          "option": "它描述了最好的情況"
+        }
+      ]
+    },
+    {
+      "question": "在鍊錶開頭插入元素的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "哪個複雜度類別被視為「線性」？",
+      "options": [
+        {
+          "option": "在）",
+          "is_answer": true
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "不使用額外記憶體的演算法的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個是最有效的時間複雜度？",
+      "options": [
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "插入排序最壞情況的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n^2)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪一種符號來描述最好的情況？",
+      "options": [
+        {
+          "option": "大O"
+        },
+        {
+          "option": "大歐米茄",
+          "is_answer": true
+        },
+        {
+          "option": "大西塔"
+        },
+        {
+          "option": "小奧"
+        }
+      ]
+    },
+    {
+      "question": "每次運行 n 次的巢狀循環的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n^2)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "複雜度(1)"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是對數時間複雜度？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(logn)",
+          "is_answer": true
+        },
+        {
+          "option": "O(2^n)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "存取哈希表中的值的時間複雜度是多少（平均情況）？",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雙鍊錶相對於單鍊錶的主要優點是什麼？",
+      "options": [
+        {
+          "option": "不需要指針"
+        },
+        {
+          "option": "降低記憶體使用量"
+        },
+        {
+          "option": "雙向遍歷",
+          "is_answer": true
+        },
+        {
+          "option": "頭部插入速度更快"
+        }
+      ]
+    },
+    {
+      "question": "在循環鍊錶中，最後一個節點的「next」指標指向什麼？",
+      "options": [
+        {
+          "option": "上一個節點"
+        },
+        {
+          "option": "空值"
+        },
+        {
+          "option": "第一個節點",
+          "is_answer": true
+        },
+        {
+          "option": "隨機記憶體地址"
+        }
+      ]
+    },
+    {
+      "question": "與單鍊錶相比，雙鍊錶中哪種操作更有效？",
+      "options": [
+        {
+          "option": "反轉列表"
+        },
+        {
+          "option": "訪問第 n 個元素"
+        },
+        {
+          "option": "查找列表長度"
+        },
+        {
+          "option": "刪除給定指標的節點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "與單鍊錶相比，雙鍊錶的記憶體開銷是多少？",
+      "options": [
+        {
+          "option": "一半的記憶"
+        },
+        {
+          "option": "每個節點一個額外的指針",
+          "is_answer": true
+        },
+        {
+          "option": "每個節點兩個額外的指針"
+        },
+        {
+          "option": "沒有額外的內存"
+        }
+      ]
+    },
+    {
+      "question": "哪種資料結構最適合實現瀏覽器的「後退」和「前進」歷史記錄？",
+      "options": [
+        {
+          "option": "單鍊錶"
+        },
+        {
+          "option": "雙向鍊錶",
+          "is_answer": true
+        },
+        {
+          "option": "陣列"
+        },
+        {
+          "option": "循環鍊錶"
+        }
+      ]
+    },
+    {
+      "question": "如果有指向循環鍊錶中的節點的指針，那麼刪除該節點的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "在循環鍊錶中，如何偵測鍊錶是否為空？",
+      "options": [
+        {
+          "option": "列表大小為 1"
+        },
+        {
+          "option": "頭指向自己"
+        },
+        {
+          "option": "tail指向NULL"
+        },
+        {
+          "option": "頭部指針為NULL",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是循環鍊錶的常見應用？",
+      "options": [
+        {
+          "option": "堆疊實作"
+        },
+        {
+          "option": "二元搜尋樹"
+        },
+        {
+          "option": "CPU 調度（循環）",
+          "is_answer": true
+        },
+        {
+          "option": "哈希表"
+        }
+      ]
+    },
+    {
+      "question": "如果嘗試在沒有終止條件的情況下遍歷循環鍊錶會發生什麼？",
+      "options": [
+        {
+          "option": "它自動停止"
+        },
+        {
+          "option": "無限循環",
+          "is_answer": true
+        },
+        {
+          "option": "分段錯誤"
+        },
+        {
+          "option": "程式立即崩潰"
+        }
+      ]
+    },
+    {
+      "question": "雙向鍊錶中每個節點需要多少個指標？",
+      "options": [
+        {
+          "option": "一"
+        },
+        {
+          "option": "三"
+        },
+        {
+          "option": "零"
+        },
+        {
+          "option": "兩個",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雙向鍊錶的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "實施起來複雜"
+        },
+        {
+          "option": "遍歷速度較慢"
+        },
+        {
+          "option": "無法向後遍歷"
+        },
+        {
+          "option": "記憶體消耗較高",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "循環鍊錶可以用雙向鍊錶實現嗎？",
+      "options": [
+        {
+          "option": "否"
+        },
+        {
+          "option": "僅在 C++ 中"
+        },
+        {
+          "option": "僅當尺寸固定時"
+        },
+        {
+          "option": "是的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雙向鍊錶節點中哪個指標指向前一個節點？",
+      "options": [
+        {
+          "option": "上一個指針",
+          "is_answer": true
+        },
+        {
+          "option": "尾指針"
+        },
+        {
+          "option": "頭指針"
+        },
+        {
+          "option": "下一個指針"
+        }
+      ]
+    },
+    {
+      "question": "在帶有尾指標的循環鍊錶的開頭插入一個節點的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "使用循環鍊錶相對於單鍊錶有哪些好處？",
+      "options": [
+        {
+          "option": "調試起來更容易"
+        },
+        {
+          "option": "任何節點都可以作為起點",
+          "is_answer": true
+        },
+        {
+          "option": "搜尋速度更快"
+        },
+        {
+          "option": "它使用更少的內存"
+        }
+      ]
+    },
+    {
+      "question": "在雙向鍊錶中，頭節點的「prev」指標是什麼？",
+      "options": [
+        {
+          "option": "空值",
+          "is_answer": true
+        },
+        {
+          "option": "頭部本身"
+        },
+        {
+          "option": "最後一個節點"
+        },
+        {
+          "option": "第二個節點"
+        }
+      ]
+    },
+    {
+      "question": "哪種操作是單鍊錶不支援的，但雙向鍊錶支援的？",
+      "options": [
+        {
+          "option": "反向遍歷",
+          "is_answer": true
+        },
+        {
+          "option": "正向遍歷"
+        },
+        {
+          "option": "在末尾插入"
+        },
+        {
+          "option": "頭部刪除"
+        }
+      ]
+    },
+    {
+      "question": "在循環鍊錶中使用尾指標的主要原因是什麼？",
+      "options": [
+        {
+          "option": "為了節省內存"
+        },
+        {
+          "option": "避免無限循環"
+        },
+        {
+          "option": "為了簡化刪除"
+        },
+        {
+          "option": "恆定時間存取頭部和尾部",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種資料結構最適合重複的音樂播放清單？",
+      "options": [
+        {
+          "option": "雙向鍊錶"
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "單鍊錶"
+        },
+        {
+          "option": "循環鍊錶",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "具有 n 個節點的雙向鍊錶的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "複雜度(1)"
+        }
+      ]
+    },
+    {
+      "question": "透過索引存取一維數組中的元素的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "依照行優先順序，二維數組如何儲存在記憶體中？",
+      "options": [
+        {
+          "option": "隨機"
+        },
+        {
+          "option": "對角線對角線"
+        },
+        {
+          "option": "一行一行",
+          "is_answer": true
+        },
+        {
+          "option": "逐列"
+        }
+      ]
+    },
+    {
+      "question": "當動態數組（如 ArrayList）達到其容量時會發生什麼？",
+      "options": [
+        {
+          "option": "它拋出一個錯誤"
+        },
+        {
+          "option": "它會自動轉換為鍊錶"
+        },
+        {
+          "option": "它會調整大小，通常將其容量加倍",
+          "is_answer": true
+        },
+        {
+          "option": "它停止接受新元素"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是將陣列旋轉 k 個位置的最有效方法？",
+      "options": [
+        {
+          "option": "反轉演算法",
+          "is_answer": true
+        },
+        {
+          "option": "使用臨時數組"
+        },
+        {
+          "option": "使用哈希圖"
+        },
+        {
+          "option": "逐一移動元素"
+        }
+      ]
+    },
+    {
+      "question": "Kadane 求最大子數組和的演算法的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "在記憶體中，二維數組通常表示為：",
+      "options": [
+        {
+          "option": "樹狀結構"
+        },
+        {
+          "option": "鍊錶的集合"
+        },
+        {
+          "option": "連續的記憶體區塊",
+          "is_answer": true
+        },
+        {
+          "option": "一組指向隨機位置的指針"
+        }
+      ]
+    },
+    {
+      "question": "動態數組相對於靜態數組的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更快的訪問時間"
+        },
+        {
+          "option": "更少的記憶體使用"
+        },
+        {
+          "option": "動態調整大小",
+          "is_answer": true
+        },
+        {
+          "option": "更好的緩存局部性"
+        }
+      ]
+    },
+    {
+      "question": "在最壞的情況下，動態數組中的哪個操作需要 O(n) 時間？",
+      "options": [
+        {
+          "option": "取得尺寸"
+        },
+        {
+          "option": "訪問元素"
+        },
+        {
+          "option": "更新元素"
+        },
+        {
+          "option": "在開頭插入",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "要找出大小為 n 的數組的所有子數組，存在多少個子數組？",
+      "options": [
+        {
+          "option": "n(n+1)/2",
+          "is_answer": true
+        },
+        {
+          "option": "2^n"
+        },
+        {
+          "option": "n"
+        },
+        {
+          "option": "n^2"
+        }
+      ]
+    },
+    {
+      "question": "大小為 M x N 的二維數組的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(M+N)"
+        },
+        {
+          "option": "O(M*N)",
+          "is_answer": true
+        },
+        {
+          "option": "奧(米)"
+        },
+        {
+          "option": "O(N)"
+        }
+      ]
+    },
+    {
+      "question": "內部使用哪一種資料結構來實現動態數組？",
+      "options": [
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "鍊錶"
+        },
+        {
+          "option": "佇列"
+        },
+        {
+          "option": "靜態數組",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "C++ 中二維數組的記憶體佈局是怎麼樣的？",
+      "options": [
+        {
+          "option": "欄位專業"
+        },
+        {
+          "option": "始終充滿活力"
+        },
+        {
+          "option": "行優先",
+          "is_answer": true
+        },
+        {
+          "option": "取決於編譯器"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是使用滑動視窗技術解決的常見問題？",
+      "options": [
+        {
+          "option": "尋找中位數"
+        },
+        {
+          "option": "矩陣乘法"
+        },
+        {
+          "option": "大小為 k 的最大和子數組",
+          "is_answer": true
+        },
+        {
+          "option": "對數組進行排序"
+        }
+      ]
+    },
+    {
+      "question": "將元素加入動態陣列的攤餘時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "如果旋轉數組，哪個屬性不變？",
+      "options": [
+        {
+          "option": "第一個元素的記憶體位址"
+        },
+        {
+          "option": "元素的相對順序",
+          "is_answer": true
+        },
+        {
+          "option": "元素之和"
+        },
+        {
+          "option": "最小元素的索引"
+        }
+      ]
+    },
+    {
+      "question": "使用靜態數組的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "記憶體開銷高"
+        },
+        {
+          "option": "實施的複雜性"
+        },
+        {
+          "option": "訪問速度慢"
+        },
+        {
+          "option": "固定尺寸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪種演算法來找出總和最大的子數組？",
+      "options": [
+        {
+          "option": "迪傑斯特拉演算法"
+        },
+        {
+          "option": "快速排序"
+        },
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "卡丹演算法",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在二維數組中，訪問 A[i][j] 需要多少次乘法？",
+      "options": [
+        {
+          "option": "兩個"
+        },
+        {
+          "option": "零"
+        },
+        {
+          "option": "三"
+        },
+        {
+          "option": "一",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在未排序的陣列中搜尋元素的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是數組的特徵？",
+      "options": [
+        {
+          "option": "尺寸始終是動態的"
+        },
+        {
+          "option": "元素儲存在連續的記憶體位置",
+          "is_answer": true
+        },
+        {
+          "option": "插入總是 O(1)"
+        },
+        {
+          "option": "元素必須屬於不同類型"
+        }
+      ]
+    },
+    {
+      "question": "棧資料結構遵循什麼原則？",
+      "options": [
+        {
+          "option": "LILO（後進後出）"
+        },
+        {
+          "option": "LIFO（後進先出）",
+          "is_answer": true
+        },
+        {
+          "option": "隨機存取"
+        },
+        {
+          "option": "FIFO（先進先出）"
+        }
+      ]
+    },
+    {
+      "question": "哪個操作用於將元素添加到堆疊頂部？",
+      "options": [
+        {
+          "option": "推",
+          "is_answer": true
+        },
+        {
+          "option": "偷看"
+        },
+        {
+          "option": "流行音樂"
+        },
+        {
+          "option": "插入"
+        }
+      ]
+    },
+    {
+      "question": "當您嘗試從空堆疊中彈出元素時會發生什麼？",
+      "options": [
+        {
+          "option": "堆疊下溢",
+          "is_answer": true
+        },
+        {
+          "option": "分段錯誤"
+        },
+        {
+          "option": "堆疊溢位"
+        },
+        {
+          "option": "內存洩漏"
+        }
+      ]
+    },
+    {
+      "question": "哪種操作允許查看頂部元素而不刪除它？",
+      "options": [
+        {
+          "option": "推"
+        },
+        {
+          "option": "頂部"
+        },
+        {
+          "option": "偷看",
+          "is_answer": true
+        },
+        {
+          "option": "流行音樂"
+        }
+      ]
+    },
+    {
+      "question": "當堆疊已滿並且我們嘗試壓入元素時，呼叫的條件是什麼？",
+      "options": [
+        {
+          "option": "資料溢出"
+        },
+        {
+          "option": "內存已滿"
+        },
+        {
+          "option": "堆疊溢位",
+          "is_answer": true
+        },
+        {
+          "option": "堆疊下溢"
+        }
+      ]
+    },
+    {
+      "question": "在堆疊的鍊錶實作中，新節點插入到哪裡？",
+      "options": [
+        {
+          "option": "在尾部"
+        },
+        {
+          "option": "在隨機位置"
+        },
+        {
+          "option": "在頭部",
+          "is_answer": true
+        },
+        {
+          "option": "在中間"
+        }
+      ]
+    },
+    {
+      "question": "哪一種資料結構最適合實現函數呼叫遞歸？",
+      "options": [
+        {
+          "option": "佇列"
+        },
+        {
+          "option": "堆疊",
+          "is_answer": true
+        },
+        {
+          "option": "鍊錶"
+        },
+        {
+          "option": "陣列"
+        }
+      ]
+    },
+    {
+      "question": "基於數組的堆疊中 Push 操作的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是堆疊的真實範例？",
+      "options": [
+        {
+          "option": "歌曲播放清單"
+        },
+        {
+          "option": "印表機作業佇列"
+        },
+        {
+          "option": "一疊盤子",
+          "is_answer": true
+        },
+        {
+          "option": "售票櫃檯前排起了長隊"
+        }
+      ]
+    },
+    {
+      "question": "在堆疊的數組實作中，什麼變數會追蹤頂部元素？",
+      "options": [
+        {
+          "option": "索引"
+        },
+        {
+          "option": "頂部",
+          "is_answer": true
+        },
+        {
+          "option": "櫃檯"
+        },
+        {
+          "option": "指針"
+        }
+      ]
+    },
+    {
+      "question": "與陣列相比，使用鍊錶作為堆疊的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更簡單的程式碼"
+        },
+        {
+          "option": "動態尺寸",
+          "is_answer": true
+        },
+        {
+          "option": "更少的記憶體使用"
+        },
+        {
+          "option": "訪問速度更快"
+        }
+      ]
+    },
+    {
+      "question": "哪個操作從堆疊中刪除頂部元素？",
+      "options": [
+        {
+          "option": "刪除"
+        },
+        {
+          "option": "偷看"
+        },
+        {
+          "option": "推"
+        },
+        {
+          "option": "流行音樂",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "基於鍊錶的堆疊中的 Pop 操作的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是堆疊的常見應用？",
+      "options": [
+        {
+          "option": "表達評估",
+          "is_answer": true
+        },
+        {
+          "option": "數據緩衝"
+        },
+        {
+          "option": "網路路由"
+        },
+        {
+          "option": "CPU調度"
+        }
+      ]
+    },
+    {
+      "question": "當元素被推入時，「Top」指標會發生什麼？",
+      "options": [
+        {
+          "option": "它遞增",
+          "is_answer": true
+        },
+        {
+          "option": "它重置為零"
+        },
+        {
+          "option": "它保持不變"
+        },
+        {
+          "option": "它減少"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個用於使用堆疊反轉字串？",
+      "options": [
+        {
+          "option": "看全部，然後推送全部"
+        },
+        {
+          "option": "全部推入，然後全部彈出",
+          "is_answer": true
+        },
+        {
+          "option": "全部彈出，然後全部推播"
+        },
+        {
+          "option": "推一、彈出一"
+        }
+      ]
+    },
+    {
+      "question": "基於空數組的堆疊中「Top」指標的初始值是多少？",
+      "options": [
+        {
+          "option": "1"
+        },
+        {
+          "option": "空"
+        },
+        {
+          "option": "0"
+        },
+        {
+          "option": "-1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種資料結構用於實現文字編輯器中的「撤消」功能？",
+      "options": [
+        {
+          "option": "佇列"
+        },
+        {
+          "option": "圖"
+        },
+        {
+          "option": "樹"
+        },
+        {
+          "option": "堆疊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "具有「n」個元素的堆疊的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "以下關於堆疊的說法哪一項是正確的？",
+      "options": [
+        {
+          "option": "它允許隨機訪問"
+        },
+        {
+          "option": "它是一種非線性資料結構"
+        },
+        {
+          "option": "它總是使用數組來實現"
+        },
+        {
+          "option": "它是一個線性資料結構",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "隊列資料結構遵循什麼原則？",
+      "options": [
+        {
+          "option": "隨機存取"
+        },
+        {
+          "option": "LIFO（後進先出）"
+        },
+        {
+          "option": "FIFO（先進先出）",
+          "is_answer": true
+        },
+        {
+          "option": "FILO（先進後出）"
+        }
+      ]
+    },
+    {
+      "question": "將元素新增到佇列尾部的操作稱為什麼？",
+      "options": [
+        {
+          "option": "出隊"
+        },
+        {
+          "option": "入隊",
+          "is_answer": true
+        },
+        {
+          "option": "流行音樂"
+        },
+        {
+          "option": "推"
+        }
+      ]
+    },
+    {
+      "question": "從佇列前面刪除元素的操作叫什麼？",
+      "options": [
+        {
+          "option": "入隊"
+        },
+        {
+          "option": "出隊",
+          "is_answer": true
+        },
+        {
+          "option": "推"
+        },
+        {
+          "option": "流行音樂"
+        }
+      ]
+    },
+    {
+      "question": "在使用大小為N的陣列實現的循環佇列中，佇列滿的條件是什麼？",
+      "options": [
+        {
+          "option": "前==後"
+        },
+        {
+          "option": "(後 + 1) % N == 前",
+          "is_answer": true
+        },
+        {
+          "option": "後 == 前 + 1"
+        },
+        {
+          "option": "後 == N - 1"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種佇列是兩端都可以進行插入和刪除操作的？",
+      "options": [
+        {
+          "option": "循環隊列"
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "優先隊列"
+        },
+        {
+          "option": "雙端佇列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "標準佇列中Enqueue操作的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "在循環佇列中，如果尾部到達數組末尾，那麼它接下來會移動到哪裡？",
+      "options": [
+        {
+          "option": "它擴展了數組"
+        },
+        {
+          "option": "它停止了"
+        },
+        {
+          "option": "到開頭（索引 0）",
+          "is_answer": true
+        },
+        {
+          "option": "它拋出一個錯誤"
+        }
+      ]
+    },
+    {
+      "question": "哪種資料結構最適合實現印表機後台處理程序？",
+      "options": [
+        {
+          "option": "樹"
+        },
+        {
+          "option": "佇列",
+          "is_answer": true
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "圖"
+        }
+      ]
+    },
+    {
+      "question": "與線性隊列相比，循環隊列的主要優點是什麼？",
+      "options": [
+        {
+          "option": "支援後進先出"
+        },
+        {
+          "option": "更快的訪問時間"
+        },
+        {
+          "option": "更容易實施"
+        },
+        {
+          "option": "高效率的記憶體利用",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在雙端佇列中，通常不支援哪種操作？",
+      "options": [
+        {
+          "option": "插入前面"
+        },
+        {
+          "option": "從前面刪除"
+        },
+        {
+          "option": "訪問中間元素",
+          "is_answer": true
+        },
+        {
+          "option": "插入後部"
+        }
+      ]
+    },
+    {
+      "question": "當front和rear指針相等時隊列的狀態為何？",
+      "options": [
+        {
+          "option": "下溢"
+        },
+        {
+          "option": "滿"
+        },
+        {
+          "option": "空（或單一元素）",
+          "is_answer": true
+        },
+        {
+          "option": "溢出"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是隊列的實際應用？",
+      "options": [
+        {
+          "option": "CPU任務調度",
+          "is_answer": true
+        },
+        {
+          "option": "表達評估"
+        },
+        {
+          "option": "撤銷操作"
+        },
+        {
+          "option": "函數呼叫堆疊"
+        }
+      ]
+    },
+    {
+      "question": "當您嘗試從空隊列中出隊時會發生什麼？",
+      "options": [
+        {
+          "option": "溢出"
+        },
+        {
+          "option": "下溢",
+          "is_answer": true
+        },
+        {
+          "option": "內存洩漏"
+        },
+        {
+          "option": "分段錯誤"
+        }
+      ]
+    },
+    {
+      "question": "在雙端佇列中，如果我們將插入限制為僅在一端，則它會變成：",
+      "options": [
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "循環隊列"
+        },
+        {
+          "option": "優先隊列"
+        },
+        {
+          "option": "佇列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "大小為 N 的循環佇列中最多可以儲存多少個元素？",
+      "options": [
+        {
+          "option": "N+1"
+        },
+        {
+          "option": "2N"
+        },
+        {
+          "option": "N-1"
+        },
+        {
+          "option": "氮",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個指標用於從佇列中刪除元素？",
+      "options": [
+        {
+          "option": "後部"
+        },
+        {
+          "option": "頂部"
+        },
+        {
+          "option": "正面",
+          "is_answer": true
+        },
+        {
+          "option": "基地"
+        }
+      ]
+    },
+    {
+      "question": "哪個指標用於向隊列添加元素？",
+      "options": [
+        {
+          "option": "基地"
+        },
+        {
+          "option": "後部",
+          "is_answer": true
+        },
+        {
+          "option": "正面"
+        },
+        {
+          "option": "頂部"
+        }
+      ]
+    },
+    {
+      "question": "標準隊列中 Dequeue 操作的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是 Deque 的類型？",
+      "options": [
+        {
+          "option": "基於堆疊的雙端佇列"
+        },
+        {
+          "option": "優先權雙端佇列"
+        },
+        {
+          "option": "循環雙端佇列"
+        },
+        {
+          "option": "輸入限制雙端佇列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "廣度優先搜尋 (BFS) 演算法中佇列的主要用途是什麼？",
+      "options": [
+        {
+          "option": "儲存最短路徑"
+        },
+        {
+          "option": "儲存圖表"
+        },
+        {
+          "option": "儲存要存取的節點",
+          "is_answer": true
+        },
+        {
+          "option": "儲存存取過的節點"
+        }
+      ]
+    },
+    {
+      "question": "向二元堆插入一個元素的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(logn)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "複雜度(1)"
+        }
+      ]
+    },
+    {
+      "question": "二元堆必須滿足哪個屬性？",
+      "options": [
+        {
+          "option": "完全二元樹性質",
+          "is_answer": true
+        },
+        {
+          "option": "平衡AVL樹屬性"
+        },
+        {
+          "option": "完全二元樹性質"
+        },
+        {
+          "option": "二元搜尋樹的性質"
+        }
+      ]
+    },
+    {
+      "question": "從 n 個元素的陣列中建立堆的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "在最大堆中，最大的元素位於哪裡？",
+      "options": [
+        {
+          "option": "在葉節點處"
+        },
+        {
+          "option": "在中間水平"
+        },
+        {
+          "option": "在根源上",
+          "is_answer": true
+        },
+        {
+          "option": "在最後一個位置"
+        }
+      ]
+    },
+    {
+      "question": "哪種資料結構最適合實現優先權佇列？",
+      "options": [
+        {
+          "option": "佇列"
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "堆疊",
+          "is_answer": true
+        },
+        {
+          "option": "鍊錶"
+        }
+      ]
+    },
+    {
+      "question": "從最大堆中提取最大元素的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(logn)",
+          "is_answer": true
+        },
+        {
+          "option": "複雜度(1)"
+        }
+      ]
+    },
+    {
+      "question": "儲存在陣列中的二元堆的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "複雜度(1)"
+        }
+      ]
+    },
+    {
+      "question": "如果一個節點位於索引 i 處，那麼它的左子節點在 0 索引數組中的索引是多少？",
+      "options": [
+        {
+          "option": "我+1"
+        },
+        {
+          "option": "2i - 1"
+        },
+        {
+          "option": "2i+1",
+          "is_answer": true
+        },
+        {
+          "option": "2i"
+        }
+      ]
+    },
+    {
+      "question": "堆排序最壞情況的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n log n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "刪除後使用哪個操作來維護堆屬性？",
+      "options": [
+        {
+          "option": "排序"
+        },
+        {
+          "option": "搜尋"
+        },
+        {
+          "option": "合併"
+        },
+        {
+          "option": "堆化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "二叉堆可以用鍊錶實現嗎？",
+      "options": [
+        {
+          "option": "可以，但是效率低下",
+          "is_answer": true
+        },
+        {
+          "option": "不，這是不可能的"
+        },
+        {
+          "option": "僅適用於最小堆"
+        },
+        {
+          "option": "僅適用於最大堆"
+        }
+      ]
+    },
+    {
+      "question": "有 n 個節點的二元堆的高度是多少？",
+      "options": [
+        {
+          "option": "對數 n"
+        },
+        {
+          "option": "n"
+        },
+        {
+          "option": "n/2"
+        },
+        {
+          "option": "日誌n",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下關於堆排序的說法哪一項是正確的？",
+      "options": [
+        {
+          "option": "這是一種就地排序演算法",
+          "is_answer": true
+        },
+        {
+          "option": "比冒泡排序慢"
+        },
+        {
+          "option": "需要 O(n) 額外空間"
+        },
+        {
+          "option": "這是一個穩定的排序演算法"
+        }
+      ]
+    },
+    {
+      "question": "0 索引數組中索引 i 處的節點的父索引是什麼？",
+      "options": [
+        {
+          "option": "2i"
+        },
+        {
+          "option": "我/2"
+        },
+        {
+          "option": "我-1"
+        },
+        {
+          "option": "(i - 1) / 2",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪種類型的堆來實現最小優先權隊列？",
+      "options": [
+        {
+          "option": "最小堆",
+          "is_answer": true
+        },
+        {
+          "option": "最大堆疊"
+        },
+        {
+          "option": "循環隊列"
+        },
+        {
+          "option": "二元搜尋樹"
+        }
+      ]
+    },
+    {
+      "question": "在最小堆中找出最小元素的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "當我們在葉節點上執行“heapify”時會發生什麼？",
+      "options": [
+        {
+          "option": "節點被刪除"
+        },
+        {
+          "option": "沒有任何變化",
+          "is_answer": true
+        },
+        {
+          "option": "節點移動到根"
+        },
+        {
+          "option": "樹變得不平衡"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是優先權佇列的有效應用？",
+      "options": [
+        {
+          "option": "函數呼叫堆疊"
+        },
+        {
+          "option": "撤銷功能"
+        },
+        {
+          "option": "CPU任務調度",
+          "is_answer": true
+        },
+        {
+          "option": "瀏覽器記錄"
+        }
+      ]
+    },
+    {
+      "question": "從堆中刪除根的結果是什麼？",
+      "options": [
+        {
+          "option": "樹被毀了"
+        },
+        {
+          "option": "堆變空"
+        },
+        {
+          "option": "第二個元素成為根"
+        },
+        {
+          "option": "最後一個元素被移動到根並堆化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "二叉堆中一個節點可以有多少個子節點？",
+      "options": [
+        {
+          "option": "無限"
+        },
+        {
+          "option": "最多兩個",
+          "is_answer": true
+        },
+        {
+          "option": "正好兩個"
+        },
+        {
+          "option": "最多一個"
+        }
+      ]
+    },
+    {
+      "question": "遞歸函數中基本情況的主要目的是什麼？",
+      "options": [
+        {
+          "option": "終止遞迴",
+          "is_answer": true
+        },
+        {
+          "option": "增加堆疊深度"
+        },
+        {
+          "option": "處理大輸入"
+        },
+        {
+          "option": "優化記憶體使用"
+        }
+      ]
+    },
+    {
+      "question": "系統使用哪種資料結構來管理遞歸函數呼叫？",
+      "options": [
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "佇列"
+        },
+        {
+          "option": "鍊錶"
+        },
+        {
+          "option": "堆疊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果遞歸函數缺少基本情況會發生什麼？",
+      "options": [
+        {
+          "option": "堆疊溢位錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "無限循環"
+        },
+        {
+          "option": "編譯錯誤"
+        },
+        {
+          "option": "內存洩漏"
+        }
+      ]
+    },
+    {
+      "question": "尾遞歸的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它允許編譯器優化重複使用堆疊幀",
+          "is_answer": true
+        },
+        {
+          "option": "它可以防止無限循環"
+        },
+        {
+          "option": "它使代碼更快"
+        },
+        {
+          "option": "它減少了函數呼叫的次數"
+        }
+      ]
+    },
+    {
+      "question": "二分查找的遞迴關係是什麼？",
+      "options": [
+        {
+          "option": "T(n) = T(n-1) + O(1)"
+        },
+        {
+          "option": "T(n) = T(n/2) + O(n)"
+        },
+        {
+          "option": "T(n) = T(n/2) + O(1)",
+          "is_answer": true
+        },
+        {
+          "option": "T(n) = 2T(n/2) + O(n)"
+        }
+      ]
+    },
+    {
+      "question": "二分查找遵循哪種演算法設計範式？",
+      "options": [
+        {
+          "option": "動態規劃"
+        },
+        {
+          "option": "分而治之",
+          "is_answer": true
+        },
+        {
+          "option": "貪婪"
+        },
+        {
+          "option": "回溯"
+        }
+      ]
+    },
+    {
+      "question": "在主定理 T(n) = aT(n/b) + f(n) 中，「a」代表什麼？",
+      "options": [
+        {
+          "option": "樹的深度"
+        },
+        {
+          "option": "子問題數量",
+          "is_answer": true
+        },
+        {
+          "option": "子問題的大小"
+        },
+        {
+          "option": "在遞歸之外完成的工作"
+        }
+      ]
+    },
+    {
+      "question": "二分查找的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(logn)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是遞歸的經典範例？",
+      "options": [
+        {
+          "option": "階乘計算",
+          "is_answer": true
+        },
+        {
+          "option": "線性搜尋"
+        },
+        {
+          "option": "冒泡排序"
+        },
+        {
+          "option": "矩陣加法"
+        }
+      ]
+    },
+    {
+      "question": "當遞歸函數呼叫自身太多次時，堆疊深度會發生什麼變化？",
+      "options": [
+        {
+          "option": "它會增加直到記憶體耗盡",
+          "is_answer": true
+        },
+        {
+          "option": "它保持不變"
+        },
+        {
+          "option": "它減少了"
+        },
+        {
+          "option": "它重置為零"
+        }
+      ]
+    },
+    {
+      "question": "主定理中，「b」代表什麼？",
+      "options": [
+        {
+          "option": "輸入大小除以的因子",
+          "is_answer": true
+        },
+        {
+          "option": "總遞歸深度"
+        },
+        {
+          "option": "各層級完成的工作"
+        },
+        {
+          "option": "子問題數量"
+        }
+      ]
+    },
+    {
+      "question": "遞歸函數正確需要什麼條件？",
+      "options": [
+        {
+          "option": "它必須使用全域變數"
+        },
+        {
+          "option": "它必須達到基本情況",
+          "is_answer": true
+        },
+        {
+          "option": "必須是尾遞迴"
+        },
+        {
+          "option": "它必須使用循環"
+        }
+      ]
+    },
+    {
+      "question": "呼叫自身「n」次的遞歸函數的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是遞歸的缺點？",
+      "options": [
+        {
+          "option": "執行速度始終較慢"
+        },
+        {
+          "option": "程式碼更難寫"
+        },
+        {
+          "option": "無法解決複雜問題"
+        },
+        {
+          "option": "由於堆疊幀導致記憶體開銷較高",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在達到基本情況之前遞歸函數呼叫的結果是什麼？",
+      "options": [
+        {
+          "option": "編譯錯誤"
+        },
+        {
+          "option": "堆疊溢位"
+        },
+        {
+          "option": "另一個遞歸調用",
+          "is_answer": true
+        },
+        {
+          "option": "一個回傳值"
+        }
+      ]
+    },
+    {
+      "question": "哪一個問題通常用分而治之的方法來解決？",
+      "options": [
+        {
+          "option": "線性搜尋"
+        },
+        {
+          "option": "插入排序"
+        },
+        {
+          "option": "廣度優先搜尋"
+        },
+        {
+          "option": "歸併排序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "分而治之中「分而治之」步驟的目的為何？",
+      "options": [
+        {
+          "option": "合併結果"
+        },
+        {
+          "option": "將問題分解為更小的子問題",
+          "is_answer": true
+        },
+        {
+          "option": "解決基本狀況"
+        },
+        {
+          "option": "優化記憶體"
+        }
+      ]
+    },
+    {
+      "question": "每個遞歸函數都可以轉換為迭代函數嗎？",
+      "options": [
+        {
+          "option": "僅當尾遞歸時"
+        },
+        {
+          "option": "是的",
+          "is_answer": true
+        },
+        {
+          "option": "否"
+        },
+        {
+          "option": "僅當它使用全域變數時"
+        }
+      ]
+    },
+    {
+      "question": "遞歸和迭代之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "遞歸使用棧，迭代使用循環",
+          "is_answer": true
+        },
+        {
+          "option": "迭代無法解決複雜問題"
+        },
+        {
+          "option": "遞迴總是更快"
+        },
+        {
+          "option": "遞歸比迭代使用更多內存"
+        }
+      ]
+    },
+    {
+      "question": "主定理提供了什麼？",
+      "options": [
+        {
+          "option": "基本狀況條件"
+        },
+        {
+          "option": "遞歸呼叫次數"
+        },
+        {
+          "option": "遞推關係的漸近界",
+          "is_answer": true
+        },
+        {
+          "option": "確切的記憶體使用情況"
+        }
+      ]
+    },
+    {
+      "question": "冒泡排序最壞情況的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(n^2)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種排序演算法被認為是穩定的？",
+      "options": [
+        {
+          "option": "插入排序",
+          "is_answer": true
+        },
+        {
+          "option": "快速排序"
+        },
+        {
+          "option": "堆排序"
+        },
+        {
+          "option": "選擇排序"
+        }
+      ]
+    },
+    {
+      "question": "選擇排序的主要機制是什麼？",
+      "options": [
+        {
+          "option": "交換相鄰元素"
+        },
+        {
+          "option": "將數組分成兩半"
+        },
+        {
+          "option": "將元素插入已排序的子列表"
+        },
+        {
+          "option": "重複尋找最小元素並將其放在開頭",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種排序演算法是就地演算法？",
+      "options": [
+        {
+          "option": "選擇排序"
+        },
+        {
+          "option": "插入排序"
+        },
+        {
+          "option": "冒泡排序"
+        },
+        {
+          "option": "以上所有",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "插入排序的最佳情況時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "對於大小為 n 的數組，在選擇排序中執行了多少次交換？",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "複雜度(1)"
+        }
+      ]
+    },
+    {
+      "question": "對於近似排序的數組，哪一種演算法最有效？",
+      "options": [
+        {
+          "option": "冒泡排序"
+        },
+        {
+          "option": "選擇排序"
+        },
+        {
+          "option": "插入排序",
+          "is_answer": true
+        },
+        {
+          "option": "歸併排序"
+        }
+      ]
+    },
+    {
+      "question": "排序中的「就地」是什麼意思？",
+      "options": [
+        {
+          "option": "需要 O(log n) 額外空間"
+        },
+        {
+          "option": "需要持續的額外空間",
+          "is_answer": true
+        },
+        {
+          "option": "需要 O(n) 額外空間"
+        },
+        {
+          "option": "不需要記憶體"
+        }
+      ]
+    },
+    {
+      "question": "哪一種排序演算法比較相鄰元素？",
+      "options": [
+        {
+          "option": "冒泡排序",
+          "is_answer": true
+        },
+        {
+          "option": "選擇排序"
+        },
+        {
+          "option": "快速排序"
+        },
+        {
+          "option": "插入排序"
+        }
+      ]
+    },
+    {
+      "question": "選擇排序的平均時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n^2)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個不是穩定的排序演算法？",
+      "options": [
+        {
+          "option": "歸併排序"
+        },
+        {
+          "option": "插入排序"
+        },
+        {
+          "option": "冒泡排序"
+        },
+        {
+          "option": "選擇排序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在冒泡排序中，每遍會發生什麼事？",
+      "options": [
+        {
+          "option": "最大的元素冒泡到正確的位置",
+          "is_answer": true
+        },
+        {
+          "option": "數組被分成兩半"
+        },
+        {
+          "option": "選擇了一個樞軸"
+        },
+        {
+          "option": "最小的元素移到最後"
+        }
+      ]
+    },
+    {
+      "question": "冒泡排序的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "哪種排序演算法透過一次一個元素建立一個排序子列表來運作？",
+      "options": [
+        {
+          "option": "快速排序"
+        },
+        {
+          "option": "選擇排序"
+        },
+        {
+          "option": "插入排序",
+          "is_answer": true
+        },
+        {
+          "option": "冒泡排序"
+        }
+      ]
+    },
+    {
+      "question": "在最佳情況下選擇排序的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n^2)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "對於大型資料集，哪種排序演算法通常被認為是最慢的？",
+      "options": [
+        {
+          "option": "堆排序"
+        },
+        {
+          "option": "快速排序"
+        },
+        {
+          "option": "冒泡排序",
+          "is_answer": true
+        },
+        {
+          "option": "歸併排序"
+        }
+      ]
+    },
+    {
+      "question": "插入排序的主要優點是什麼？",
+      "options": [
+        {
+          "option": "實作簡單且對於小數據有效",
+          "is_answer": true
+        },
+        {
+          "option": "不使用額外的內存"
+        },
+        {
+          "option": "所有數據集最快"
+        },
+        {
+          "option": "總是 O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "哪種排序演算法不穩定？",
+      "options": [
+        {
+          "option": "插入排序"
+        },
+        {
+          "option": "冒泡排序"
+        },
+        {
+          "option": "選擇排序",
+          "is_answer": true
+        },
+        {
+          "option": "歸併排序"
+        }
+      ]
+    },
+    {
+      "question": "在最好的情況下，冒泡排序的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "哪一種排序演算法經常用作其他演算法中的子例程？",
+      "options": [
+        {
+          "option": "選擇排序"
+        },
+        {
+          "option": "插入排序",
+          "is_answer": true
+        },
+        {
+          "option": "冒泡排序"
+        },
+        {
+          "option": "以上都不是"
+        }
+      ]
+    },
+    {
+      "question": "歸併排序最壞情況的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n log n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "在快速排序的實踐中，哪種分區方案通常被認為更快？",
+      "options": [
+        {
+          "option": "洛穆托隔間"
+        },
+        {
+          "option": "霍爾隔間",
+          "is_answer": true
+        },
+        {
+          "option": "中隔斷"
+        },
+        {
+          "option": "隨機分區"
+        }
+      ]
+    },
+    {
+      "question": "歸併排序的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "在快速排序中，當主元始終是最小或最大元素時，最壞情況的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n^2)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "歸併排序基於哪種演算法範式？",
+      "options": [
+        {
+          "option": "分而治之",
+          "is_answer": true
+        },
+        {
+          "option": "貪心演算法"
+        },
+        {
+          "option": "動態規劃"
+        },
+        {
+          "option": "回溯"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是穩定的排序演算法？",
+      "options": [
+        {
+          "option": "堆排序"
+        },
+        {
+          "option": "歸併排序",
+          "is_answer": true
+        },
+        {
+          "option": "選擇排序"
+        },
+        {
+          "option": "快速排序"
+        }
+      ]
+    },
+    {
+      "question": "快速排序的平均時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n log n)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種分區方案使用從數組兩端開始的兩個指標？",
+      "options": [
+        {
+          "option": "隨機分區"
+        },
+        {
+          "option": "洛穆托隔間"
+        },
+        {
+          "option": "中隔斷"
+        },
+        {
+          "option": "霍爾隔間",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "快速排序是就地排序演算法嗎？",
+      "options": [
+        {
+          "option": "僅適用於小陣列"
+        },
+        {
+          "option": "是的",
+          "is_answer": true
+        },
+        {
+          "option": "僅適用於排序數組"
+        },
+        {
+          "option": "否"
+        }
+      ]
+    },
+    {
+      "question": "歸併排序的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "實施起來複雜"
+        },
+        {
+          "option": "不穩定"
+        },
+        {
+          "option": "在最壞的情況下很慢"
+        },
+        {
+          "option": "需要額外空間",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在Lomuto分割區中，樞軸通常放置在哪裡？",
+      "options": [
+        {
+          "option": "在隨機位置"
+        },
+        {
+          "option": "一開始"
+        },
+        {
+          "option": "在數組的末尾",
+          "is_answer": true
+        },
+        {
+          "option": "在中間"
+        }
+      ]
+    },
+    {
+      "question": "鍊錶首選哪種排序演算法？",
+      "options": [
+        {
+          "option": "歸併排序",
+          "is_answer": true
+        },
+        {
+          "option": "冒泡排序"
+        },
+        {
+          "option": "快速排序"
+        },
+        {
+          "option": "堆排序"
+        }
+      ]
+    },
+    {
+      "question": "快速排序的最佳情況時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n log n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是分治演算法？",
+      "options": [
+        {
+          "option": "冒泡排序"
+        },
+        {
+          "option": "選擇排序"
+        },
+        {
+          "option": "插入排序"
+        },
+        {
+          "option": "歸併排序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "快速排序的輔助空間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(logn)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "歸併排序的每一步進行了多少次遞歸呼叫？",
+      "options": [
+        {
+          "option": "一"
+        },
+        {
+          "option": "四"
+        },
+        {
+          "option": "三"
+        },
+        {
+          "option": "兩個",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種主元選擇策略可以避免快速排序中已排序數組的最壞情況？",
+      "options": [
+        {
+          "option": "第一個元素"
+        },
+        {
+          "option": "最後一個元素"
+        },
+        {
+          "option": "固定索引"
+        },
+        {
+          "option": "隨機樞軸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "歸併排序是一種穩定的演算法。 「穩定」是什麼意思？",
+      "options": [
+        {
+          "option": "使用恆定空間"
+        },
+        {
+          "option": "按降序排列"
+        },
+        {
+          "option": "始終以 O(n log n) 運行"
+        },
+        {
+          "option": "保持相等元素的相對順序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "歸併排序中合併步驟的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "對於小數組，哪種演算法通常更快？",
+      "options": [
+        {
+          "option": "歸併排序"
+        },
+        {
+          "option": "堆排序"
+        },
+        {
+          "option": "快速排序"
+        },
+        {
+          "option": "插入排序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種資料結構主要用於實作程式中的呼叫堆疊？",
+      "options": [
+        {
+          "option": "堆疊",
+          "is_answer": true
+        },
+        {
+          "option": "佇列"
+        },
+        {
+          "option": "鍊錶"
+        },
+        {
+          "option": "樹"
+        }
+      ]
+    },
+    {
+      "question": "中綴表達式「A+B*C」的後綴表達式是什麼？",
+      "options": [
+        {
+          "option": "AB+C*"
+        },
+        {
+          "option": "ABC+*"
+        },
+        {
+          "option": "ABC*+",
+          "is_answer": true
+        },
+        {
+          "option": "A+BC*"
+        }
+      ]
+    },
+    {
+      "question": "使用哪一種演算法將中綴表達式轉換為後綴表達式？",
+      "options": [
+        {
+          "option": "Prim 演算法"
+        },
+        {
+          "option": "調車場演算法",
+          "is_answer": true
+        },
+        {
+          "option": "克魯斯卡爾演算法"
+        },
+        {
+          "option": "迪傑斯特拉演算法"
+        }
+      ]
+    },
+    {
+      "question": "在計算後綴表達式時，遇到運算元時我們該怎麼辦？",
+      "options": [
+        {
+          "option": "列印它"
+        },
+        {
+          "option": "忽略它"
+        },
+        {
+          "option": "從堆疊中彈出兩個元素"
+        },
+        {
+          "option": "將其壓入堆疊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是堆疊的有效應用？",
+      "options": [
+        {
+          "option": "CPU調度"
+        },
+        {
+          "option": "平衡括號匹配",
+          "is_answer": true
+        },
+        {
+          "option": "數據緩衝"
+        },
+        {
+          "option": "網路封包路由"
+        }
+      ]
+    },
+    {
+      "question": "在呼叫堆疊中，每個堆疊幀通常包含什麼？",
+      "options": [
+        {
+          "option": "全域變數"
+        },
+        {
+          "option": "僅CPU暫存器"
+        },
+        {
+          "option": "堆疊記憶體"
+        },
+        {
+          "option": "局部變數和回傳地址",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果程式使用的堆疊記憶體多於分配的堆疊內存，會發生什麼情況？",
+      "options": [
+        {
+          "option": "緩衝區下溢"
+        },
+        {
+          "option": "內存洩漏"
+        },
+        {
+          "option": "分段錯誤"
+        },
+        {
+          "option": "堆疊溢位",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「(A+B)*C」的後綴形式是什麼？",
+      "options": [
+        {
+          "option": "ABC+*"
+        },
+        {
+          "option": "AB+*C"
+        },
+        {
+          "option": "A+BC*"
+        },
+        {
+          "option": "AB+C*",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個堆疊操作用於檢查堆疊是否為空？",
+      "options": [
+        {
+          "option": "為空()",
+          "is_answer": true
+        },
+        {
+          "option": "已滿（）"
+        },
+        {
+          "option": "彈出（）"
+        },
+        {
+          "option": "窺視（）"
+        }
+      ]
+    },
+    {
+      "question": "當評估後綴'5 3 +'時，結果是什麼？",
+      "options": [
+        {
+          "option": "53"
+        },
+        {
+          "option": "15"
+        },
+        {
+          "option": "8",
+          "is_answer": true
+        },
+        {
+          "option": "2"
+        }
+      ]
+    },
+    {
+      "question": "哪一種資料結構最適合檢查表達式中的平衡括號？",
+      "options": [
+        {
+          "option": "哈希表"
+        },
+        {
+          "option": "陣列"
+        },
+        {
+          "option": "佇列"
+        },
+        {
+          "option": "堆疊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "堆疊中「檢視」操作的主要目的是什麼？",
+      "options": [
+        {
+          "option": "清除堆疊"
+        },
+        {
+          "option": "將元素添加到頂部"
+        },
+        {
+          "option": "刪除頂部元素"
+        },
+        {
+          "option": "查看頂部元素而不刪除它",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在中綴到後綴的轉換中，哪個運算子具有最高優先權？",
+      "options": [
+        {
+          "option": "乘法（*）"
+        },
+        {
+          "option": "求冪 (^)",
+          "is_answer": true
+        },
+        {
+          "option": "加法（+）"
+        },
+        {
+          "option": "減法（-）"
+        }
+      ]
+    },
+    {
+      "question": "後綴表達式 '6 2 /' 的計算結果是什麼？",
+      "options": [
+        {
+          "option": "4"
+        },
+        {
+          "option": "12"
+        },
+        {
+          "option": "3",
+          "is_answer": true
+        },
+        {
+          "option": "8"
+        }
+      ]
+    },
+    {
+      "question": "堆疊遵循什麼原則？",
+      "options": [
+        {
+          "option": "LIFO（後進先出）",
+          "is_answer": true
+        },
+        {
+          "option": "LILO（後進後出）"
+        },
+        {
+          "option": "FIFO（先進先出）"
+        },
+        {
+          "option": "隨機存取"
+        }
+      ]
+    },
+    {
+      "question": "當您嘗試從空堆疊中彈出時會發生什麼？",
+      "options": [
+        {
+          "option": "空指針異常"
+        },
+        {
+          "option": "堆疊下溢",
+          "is_answer": true
+        },
+        {
+          "option": "堆疊溢位"
+        },
+        {
+          "option": "分段錯誤"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是後綴表達式？",
+      "options": [
+        {
+          "option": "A+B*C"
+        },
+        {
+          "option": "+AB"
+        },
+        {
+          "option": "A+B"
+        },
+        {
+          "option": "AB+",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "棧在函數呼叫中的作用是什麼？",
+      "options": [
+        {
+          "option": "儲存回傳地址和局部變數",
+          "is_answer": true
+        },
+        {
+          "option": "管理堆疊記憶體"
+        },
+        {
+          "option": "執行CPU指令"
+        },
+        {
+          "option": "儲存全域變數"
+        }
+      ]
+    },
+    {
+      "question": "在後綴求值中，遇到運算子時我們該怎麼辦？",
+      "options": [
+        {
+          "option": "清空堆疊"
+        },
+        {
+          "option": "將運算子壓入堆疊"
+        },
+        {
+          "option": "彈出兩個操作數並應用運算符",
+          "is_answer": true
+        },
+        {
+          "option": "忽略操作員"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項不是堆疊應用程式？",
+      "options": [
+        {
+          "option": "表達評估"
+        },
+        {
+          "option": "編輯器中的撤銷機制"
+        },
+        {
+          "option": "行程調度",
+          "is_answer": true
+        },
+        {
+          "option": "函數呼叫管理"
+        }
+      ]
+    },
+    {
+      "question": "最壞情況下線性搜尋的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "哪一種搜尋演算法需要對輸入數組進行排序？",
+      "options": [
+        {
+          "option": "二分查找",
+          "is_answer": true
+        },
+        {
+          "option": "順序搜尋"
+        },
+        {
+          "option": "線性搜尋"
+        },
+        {
+          "option": "無序搜尋"
+        }
+      ]
+    },
+    {
+      "question": "哪一種演算法將數組分為三個部分？",
+      "options": [
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "指數搜尋"
+        },
+        {
+          "option": "線性搜尋"
+        },
+        {
+          "option": "三元搜尋",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "指數搜尋又稱為什麼？",
+      "options": [
+        {
+          "option": "線性搜尋"
+        },
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "跳轉搜尋"
+        },
+        {
+          "option": "奔騰搜尋",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種搜尋演算法最適合均勻分佈的資料？",
+      "options": [
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "插值搜尋",
+          "is_answer": true
+        },
+        {
+          "option": "線性搜尋"
+        },
+        {
+          "option": "三元搜尋"
+        }
+      ]
+    },
+    {
+      "question": "均勻分佈資料上插值搜尋的平均時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(log log n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "複雜度(1)"
+        }
+      ]
+    },
+    {
+      "question": "在二分查找中，停止查找的條件是什麼？",
+      "options": [
+        {
+          "option": "低==高"
+        },
+        {
+          "option": "中==鍵"
+        },
+        {
+          "option": "低 > 高",
+          "is_answer": true
+        },
+        {
+          "option": "數組為空"
+        }
+      ]
+    },
+    {
+      "question": "哪一種搜尋演算法對於在無界或無限數組中搜尋是有效的？",
+      "options": [
+        {
+          "option": "插值搜尋"
+        },
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "指數搜尋",
+          "is_answer": true
+        },
+        {
+          "option": "線性搜尋"
+        }
+      ]
+    },
+    {
+      "question": "線性搜尋的最佳情況時間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "插值搜尋最壞情況的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(log log n)"
+        },
+        {
+          "option": "複雜度(1)"
+        }
+      ]
+    },
+    {
+      "question": "哪一種搜尋演算法使用公式「pos = low + [(key - arr[low]) * (high - low) / (arr[high] - arr[low])]」？",
+      "options": [
+        {
+          "option": "插值搜尋",
+          "is_answer": true
+        },
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "三元搜尋"
+        },
+        {
+          "option": "線性搜尋"
+        }
+      ]
+    },
+    {
+      "question": "三元搜尋中每一步進行了多少次比較？",
+      "options": [
+        {
+          "option": "2",
+          "is_answer": true
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "4"
+        },
+        {
+          "option": "3"
+        }
+      ]
+    },
+    {
+      "question": "哪一種搜尋演算法適合未排序的陣列？",
+      "options": [
+        {
+          "option": "線性搜尋",
+          "is_answer": true
+        },
+        {
+          "option": "插值搜尋"
+        },
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "三元搜尋"
+        }
+      ]
+    },
+    {
+      "question": "二分查找（迭代）的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "指數搜尋涉及哪兩個步驟？",
+      "options": [
+        {
+          "option": "線性搜尋和排序"
+        },
+        {
+          "option": "二元和三元"
+        },
+        {
+          "option": "查找範圍和二分查找",
+          "is_answer": true
+        },
+        {
+          "option": "插值和線性"
+        }
+      ]
+    },
+    {
+      "question": "對於大型排序數組，哪種演算法通常比二分搜尋更快？",
+      "options": [
+        {
+          "option": "三元搜尋"
+        },
+        {
+          "option": "指數搜尋"
+        },
+        {
+          "option": "插值搜尋",
+          "is_answer": true
+        },
+        {
+          "option": "線性搜尋"
+        }
+      ]
+    },
+    {
+      "question": "三元搜尋的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(log3n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(log2n)"
+        },
+        {
+          "option": "O(log n^2)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "哪一種搜尋演算法也稱為順序搜尋？",
+      "options": [
+        {
+          "option": "三元搜尋"
+        },
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "插值搜尋"
+        },
+        {
+          "option": "線性搜尋",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "具有單一節點的二元樹的高度是多少？",
+      "options": [
+        {
+          "option": "2"
+        },
+        {
+          "option": "0",
+          "is_answer": true
+        },
+        {
+          "option": "-1"
+        },
+        {
+          "option": "1"
+        }
+      ]
+    },
+    {
+      "question": "在高度為 h 的完美二元樹中，節點總數是多少？",
+      "options": [
+        {
+          "option": "2^h - 1"
+        },
+        {
+          "option": "2^小時"
+        },
+        {
+          "option": "2^(h+1) - 1",
+          "is_answer": true
+        },
+        {
+          "option": "2^(h+1)"
+        }
+      ]
+    },
+    {
+      "question": "二元樹中 L 層的節點的最大數量是多少？",
+      "options": [
+        {
+          "option": "2^(L-1)"
+        },
+        {
+          "option": "L^2"
+        },
+        {
+          "option": "2^L",
+          "is_answer": true
+        },
+        {
+          "option": "2^(L+1)"
+        }
+      ]
+    },
+    {
+      "question": "每個節點都有 0 或 2 個子節點的二元樹稱為：",
+      "options": [
+        {
+          "option": "完全二元樹"
+        },
+        {
+          "option": "滿叉樹",
+          "is_answer": true
+        },
+        {
+          "option": "退化樹"
+        },
+        {
+          "option": "完美二元樹"
+        }
+      ]
+    },
+    {
+      "question": "在完全二元樹中，節點被填滿：",
+      "options": [
+        {
+          "option": "隨機"
+        },
+        {
+          "option": "僅在右側"
+        },
+        {
+          "option": "從左到右逐級",
+          "is_answer": true
+        },
+        {
+          "option": "僅在左側"
+        }
+      ]
+    },
+    {
+      "question": "滿二叉樹中葉節點（L）和度數為2的節點（I）有什麼關係？",
+      "options": [
+        {
+          "option": "L = I + 1",
+          "is_answer": true
+        },
+        {
+          "option": "我=L+1"
+        },
+        {
+          "option": "L = 我"
+        },
+        {
+          "option": "L = 2I"
+        }
+      ]
+    },
+    {
+      "question": "二元樹中根節點的深度通常定義為：",
+      "options": [
+        {
+          "option": "-1"
+        },
+        {
+          "option": "0",
+          "is_answer": true
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "2"
+        }
+      ]
+    },
+    {
+      "question": "高度為 h 的完美二元樹有幾個葉節點？",
+      "options": [
+        {
+          "option": "小時^2"
+        },
+        {
+          "option": "2^(h+1)"
+        },
+        {
+          "option": "2^(h-1)"
+        },
+        {
+          "option": "2^小時",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "高度為 h 的二元樹中最少有多少個節點？",
+      "options": [
+        {
+          "option": "2^小時"
+        },
+        {
+          "option": "小時"
+        },
+        {
+          "option": "2^h - 1"
+        },
+        {
+          "option": "小時+1",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種樹狀結構總是完全二元樹？",
+      "options": [
+        {
+          "option": "傾斜的樹"
+        },
+        {
+          "option": "滿叉樹"
+        },
+        {
+          "option": "完美二元樹",
+          "is_answer": true
+        },
+        {
+          "option": "二元搜尋樹"
+        }
+      ]
+    },
+    {
+      "question": "如果二元樹有 N 個節點，那麼最小可能的高度是多少？",
+      "options": [
+        {
+          "option": "氮"
+        },
+        {
+          "option": "N-1"
+        },
+        {
+          "option": "log2(N+1) - 1",
+          "is_answer": true
+        },
+        {
+          "option": "log2(N)"
+        }
+      ]
+    },
+    {
+      "question": "每個關卡都完全填滿的二元樹稱為：",
+      "options": [
+        {
+          "option": "滿叉樹"
+        },
+        {
+          "option": "完全二元樹"
+        },
+        {
+          "option": "平衡樹"
+        },
+        {
+          "option": "完美二元樹",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "高度為 h 的二元樹的最大節點數是多少？",
+      "options": [
+        {
+          "option": "2^小時"
+        },
+        {
+          "option": "2^(h+1) - 1",
+          "is_answer": true
+        },
+        {
+          "option": "2^(h-1)"
+        },
+        {
+          "option": "小時^2"
+        }
+      ]
+    },
+    {
+      "question": "在二元樹中，邊的數量總是：",
+      "options": [
+        {
+          "option": "N-1",
+          "is_answer": true
+        },
+        {
+          "option": "N+1"
+        },
+        {
+          "option": "氮"
+        },
+        {
+          "option": "2N"
+        }
+      ]
+    },
+    {
+      "question": "從根到葉只有一條路徑的樹稱為：",
+      "options": [
+        {
+          "option": "傾斜的樹",
+          "is_answer": true
+        },
+        {
+          "option": "完美的樹"
+        },
+        {
+          "option": "完整的樹"
+        },
+        {
+          "option": "滿樹"
+        }
+      ]
+    },
+    {
+      "question": "最壞情況下，有 N 個節點的二元樹的高度是多少？",
+      "options": [
+        {
+          "option": "log2(N)"
+        },
+        {
+          "option": "N-1",
+          "is_answer": true
+        },
+        {
+          "option": "N/2"
+        },
+        {
+          "option": "氮"
+        }
+      ]
+    },
+    {
+      "question": "沒有子節點的節點稱為：",
+      "options": [
+        {
+          "option": "根節點"
+        },
+        {
+          "option": "內部節點"
+        },
+        {
+          "option": "父節點"
+        },
+        {
+          "option": "葉節點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果二元樹有 10 個節點，那麼邊的數量是多少？",
+      "options": [
+        {
+          "option": "10"
+        },
+        {
+          "option": "9",
+          "is_answer": true
+        },
+        {
+          "option": "5"
+        },
+        {
+          "option": "11"
+        }
+      ]
+    },
+    {
+      "question": "對於滿叉樹，下列哪一項是正確的？",
+      "options": [
+        {
+          "option": "一定要平衡"
+        },
+        {
+          "option": "每個節點有 1 個子節點"
+        },
+        {
+          "option": "每個節點有 0 或 2 個子節點",
+          "is_answer": true
+        },
+        {
+          "option": "每個節點有 2 個子節點"
+        }
+      ]
+    },
+    {
+      "question": "高度為 h 的二元樹（其中根位於高度 0）中的節點總數為：",
+      "options": [
+        {
+          "option": "2^小時"
+        },
+        {
+          "option": "小時"
+        },
+        {
+          "option": "小時+1"
+        },
+        {
+          "option": "0到h各層節點之和",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種遍歷方法先訪問根節點，然後再訪問左右子樹？",
+      "options": [
+        {
+          "option": "預購",
+          "is_answer": true
+        },
+        {
+          "option": "郵購"
+        },
+        {
+          "option": "有序"
+        },
+        {
+          "option": "等級順序"
+        }
+      ]
+    },
+    {
+      "question": "在二元搜尋樹 (BST) 中，哪一個遍歷會產生有序的值序列？",
+      "options": [
+        {
+          "option": "預購"
+        },
+        {
+          "option": "等級順序"
+        },
+        {
+          "option": "有序",
+          "is_answer": true
+        },
+        {
+          "option": "郵購"
+        }
+      ]
+    },
+    {
+      "question": "哪一種遍歷是從上到下、從左到右逐級訪問節點？",
+      "options": [
+        {
+          "option": "等級順序",
+          "is_answer": true
+        },
+        {
+          "option": "預購"
+        },
+        {
+          "option": "郵購"
+        },
+        {
+          "option": "有序"
+        }
+      ]
+    },
+    {
+      "question": "通常使用哪一種資料結構來實現層序遍歷？",
+      "options": [
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "鍊錶"
+        },
+        {
+          "option": "佇列",
+          "is_answer": true
+        },
+        {
+          "option": "堆疊"
+        }
+      ]
+    },
+    {
+      "question": "在後序遍歷中，訪問根節點：",
+      "options": [
+        {
+          "option": "第一"
+        },
+        {
+          "option": "最後",
+          "is_answer": true
+        },
+        {
+          "option": "左右子樹之間"
+        },
+        {
+          "option": "第二"
+        }
+      ]
+    },
+    {
+      "question": "要重建唯一的二元樹，哪一對遍歷就夠了？",
+      "options": [
+        {
+          "option": "預購和後購"
+        },
+        {
+          "option": "等級順序和預購"
+        },
+        {
+          "option": "中序和預序",
+          "is_answer": true
+        },
+        {
+          "option": "中序和層序"
+        }
+      ]
+    },
+    {
+      "question": "哪一種遍歷也稱為樹中的廣度優先搜尋 (BFS)？",
+      "options": [
+        {
+          "option": "有序"
+        },
+        {
+          "option": "等級順序",
+          "is_answer": true
+        },
+        {
+          "option": "郵購"
+        },
+        {
+          "option": "預購"
+        }
+      ]
+    },
+    {
+      "question": "在前序遍歷中，訪問根節點：",
+      "options": [
+        {
+          "option": "最後"
+        },
+        {
+          "option": "第二"
+        },
+        {
+          "option": "左子樹之後"
+        },
+        {
+          "option": "第一",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種遍歷方法隱式或明確使用堆疊？",
+      "options": [
+        {
+          "option": "深度優先搜尋 (DFS)",
+          "is_answer": true
+        },
+        {
+          "option": "等級順序"
+        },
+        {
+          "option": "以上都不是"
+        },
+        {
+          "option": "廣度優先搜尋"
+        }
+      ]
+    },
+    {
+      "question": "如果一棵樹只有一個節點，則前序、中序和後序遍歷將為：",
+      "options": [
+        {
+          "option": "空"
+        },
+        {
+          "option": "不同"
+        },
+        {
+          "option": "一樣的",
+          "is_answer": true
+        },
+        {
+          "option": "未定義"
+        }
+      ]
+    },
+    {
+      "question": "使用哪一種遍歷來評估表達式樹？",
+      "options": [
+        {
+          "option": "郵購",
+          "is_answer": true
+        },
+        {
+          "option": "預購"
+        },
+        {
+          "option": "等級順序"
+        },
+        {
+          "option": "有序"
+        }
+      ]
+    },
+    {
+      "question": "遍歷N個節點的二元樹的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(N)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logN)"
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(N^2)"
+        }
+      ]
+    },
+    {
+      "question": "在中序遍歷中，訪問根節點：",
+      "options": [
+        {
+          "option": "第一"
+        },
+        {
+          "option": "最後"
+        },
+        {
+          "option": "左右子樹之間",
+          "is_answer": true
+        },
+        {
+          "option": "左子樹之前"
+        }
+      ]
+    },
+    {
+      "question": "哪一種遍歷最適合刪除樹？",
+      "options": [
+        {
+          "option": "郵購",
+          "is_answer": true
+        },
+        {
+          "option": "預購"
+        },
+        {
+          "option": "有序"
+        },
+        {
+          "option": "等級順序"
+        }
+      ]
+    },
+    {
+      "question": "哪一種遍歷最適合創建樹的副本？",
+      "options": [
+        {
+          "option": "有序"
+        },
+        {
+          "option": "等級順序"
+        },
+        {
+          "option": "預購",
+          "is_answer": true
+        },
+        {
+          "option": "郵購"
+        }
+      ]
+    },
+    {
+      "question": "平衡樹中遞歸中序遍歷的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(N^2)"
+        },
+        {
+          "option": "氧(小時)",
+          "is_answer": true
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(N)"
+        }
+      ]
+    },
+    {
+      "question": "在滿二元樹中，葉子節點的數量為：",
+      "options": [
+        {
+          "option": "n/2"
+        },
+        {
+          "option": "(n+1)/2",
+          "is_answer": true
+        },
+        {
+          "option": "2n"
+        },
+        {
+          "option": "n-1"
+        }
+      ]
+    },
+    {
+      "question": "使用哪一種遍歷以分層格式列印樹的結構？",
+      "options": [
+        {
+          "option": "等級順序",
+          "is_answer": true
+        },
+        {
+          "option": "有序"
+        },
+        {
+          "option": "郵購"
+        },
+        {
+          "option": "預購"
+        }
+      ]
+    },
+    {
+      "question": "只給中序遍歷就能重建二元樹嗎？",
+      "options": [
+        {
+          "option": "只有當它是一棵完整的樹時"
+        },
+        {
+          "option": "是的"
+        },
+        {
+          "option": "否",
+          "is_answer": true
+        },
+        {
+          "option": "只有當它是 BST 時"
+        }
+      ]
+    },
+    {
+      "question": "哪個遍歷訪問左子樹，然後訪問右子樹，最後訪問根？",
+      "options": [
+        {
+          "option": "有序"
+        },
+        {
+          "option": "預購"
+        },
+        {
+          "option": "郵購",
+          "is_answer": true
+        },
+        {
+          "option": "等級順序"
+        }
+      ]
+    },
+    {
+      "question": "當輸入值 k 的範圍為 O(n) 時，計數排序的時間複雜度為何？",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(k log n)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "哪種排序演算法預設是穩定的？",
+      "options": [
+        {
+          "option": "快速排序"
+        },
+        {
+          "option": "計數排序",
+          "is_answer": true
+        },
+        {
+          "option": "選擇排序"
+        },
+        {
+          "option": "堆排序"
+        }
+      ]
+    },
+    {
+      "question": "当键为以下情况时，基数排序效果最佳：",
+      "options": [
+        {
+          "option": "具有固定位數的整數",
+          "is_answer": true
+        },
+        {
+          "option": "任意長度的字串"
+        },
+        {
+          "option": "具有複雜比較邏輯的對象"
+        },
+        {
+          "option": "高精度浮點數"
+        }
+      ]
+    },
+    {
+      "question": "使用計數排序的主要要求是什麼？",
+      "options": [
+        {
+          "option": "輸入值必須在特定範圍內",
+          "is_answer": true
+        },
+        {
+          "option": "輸入必須是浮點數"
+        },
+        {
+          "option": "輸入必須已經排序"
+        },
+        {
+          "option": "輸入必須是鍊錶"
+        }
+      ]
+    },
+    {
+      "question": "桶排序在以下情況最有效：",
+      "options": [
+        {
+          "option": "輸入尺寸非常小"
+        },
+        {
+          "option": "輸入僅包含負數"
+        },
+        {
+          "option": "輸入高度傾斜"
+        },
+        {
+          "option": "輸入在一定範圍內均勻分佈",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "計數排序的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n+k)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(k)"
+        }
+      ]
+    },
+    {
+      "question": "基數排序以什麼順序處理數字？",
+      "options": [
+        {
+          "option": "隨機順序"
+        },
+        {
+          "option": "中間數字在前"
+        },
+        {
+          "option": "最高有效位到最低有效位"
+        },
+        {
+          "option": "最低有效位到最高有效位",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是非比較排序演算法？",
+      "options": [
+        {
+          "option": "插入排序"
+        },
+        {
+          "option": "基數排序",
+          "is_answer": true
+        },
+        {
+          "option": "歸併排序"
+        },
+        {
+          "option": "希爾排序"
+        }
+      ]
+    },
+    {
+      "question": "桶排序的平均時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n+k)",
+          "is_answer": true
+        },
+        {
+          "option": "O(k log k)"
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "為什麼計數排序不適合大範圍的輸入值？",
+      "options": [
+        {
+          "option": "計數數組需要過多的內存",
+          "is_answer": true
+        },
+        {
+          "option": "它變得比 O(n log n) 慢"
+        },
+        {
+          "option": "它無法處理負數"
+        },
+        {
+          "option": "這不是一個穩定的排序"
+        }
+      ]
+    },
+    {
+      "question": "在基數排序中，通常會使用哪一種排序演算法作為子程式？",
+      "options": [
+        {
+          "option": "選擇排序"
+        },
+        {
+          "option": "冒泡排序"
+        },
+        {
+          "option": "快速排序"
+        },
+        {
+          "option": "計數排序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果分佈高度不均勻，桶排序會發生什麼情況？",
+      "options": [
+        {
+          "option": "複雜度降低至 O(n^2)",
+          "is_answer": true
+        },
+        {
+          "option": "排序失敗"
+        },
+        {
+          "option": "它使用更少的內存"
+        },
+        {
+          "option": "它變得更快"
+        }
+      ]
+    },
+    {
+      "question": "基數排序需要滿足下列哪些條件？",
+      "options": [
+        {
+          "option": "鍵必須是唯一的"
+        },
+        {
+          "option": "鍵必須是浮點型"
+        },
+        {
+          "option": "鍵必須具有一致的表示形式",
+          "is_answer": true
+        },
+        {
+          "option": "鍵只能是字串"
+        }
+      ]
+    },
+    {
+      "question": "計數排序是一個範例：",
+      "options": [
+        {
+          "option": "就地排序"
+        },
+        {
+          "option": "整數排序",
+          "is_answer": true
+        },
+        {
+          "option": "分而治之"
+        },
+        {
+          "option": "基於比較的排序"
+        }
+      ]
+    },
+    {
+      "question": "基數排序最壞情況的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(d * (n + k))",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "在桶排序中，桶的用途是什麼？",
+      "options": [
+        {
+          "option": "儲存原始數組"
+        },
+        {
+          "option": "計算元素的頻率"
+        },
+        {
+          "option": "將輸入劃分為較小的範圍",
+          "is_answer": true
+        },
+        {
+          "option": "對元素進行反向排序"
+        }
+      ]
+    },
+    {
+      "question": "哪種排序演算法不穩定？",
+      "options": [
+        {
+          "option": "歸併排序"
+        },
+        {
+          "option": "插入排序"
+        },
+        {
+          "option": "計數排序"
+        },
+        {
+          "option": "堆排序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "計數排序中「k」的值是多少？",
+      "options": [
+        {
+          "option": "輸入值的範圍",
+          "is_answer": true
+        },
+        {
+          "option": "桶數"
+        },
+        {
+          "option": "位數"
+        },
+        {
+          "option": "元素數量"
+        }
+      ]
+    },
+    {
+      "question": "基數排序可以用在浮點數嗎？",
+      "options": [
+        {
+          "option": "是的，經過適當的轉換",
+          "is_answer": true
+        },
+        {
+          "option": "僅當它們很小時"
+        },
+        {
+          "option": "不，它只適用於整數"
+        },
+        {
+          "option": "僅當它們為負數時"
+        }
+      ]
+    },
+    {
+      "question": "哪一種非比較排序最適合對固定長度的字串進行排序？",
+      "options": [
+        {
+          "option": "桶排序"
+        },
+        {
+          "option": "計數排序"
+        },
+        {
+          "option": "基數排序",
+          "is_answer": true
+        },
+        {
+          "option": "快速排序"
+        }
+      ]
+    },
+    {
+      "question": "哈希函數的主要目標是什麼？",
+      "options": [
+        {
+          "option": "為了安全而加密數據"
+        },
+        {
+          "option": "將大數據集對應到較小的表索引",
+          "is_answer": true
+        },
+        {
+          "option": "無損壓縮數據"
+        },
+        {
+          "option": "按升序對資料進行排序"
+        }
+      ]
+    },
+    {
+      "question": "哪種衝突解決技術在每個索引處使用鍊錶？",
+      "options": [
+        {
+          "option": "二次探測"
+        },
+        {
+          "option": "雙重散列"
+        },
+        {
+          "option": "單獨連結",
+          "is_answer": true
+        },
+        {
+          "option": "線性探測"
+        }
+      ]
+    },
+    {
+      "question": "線性探測的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "初級聚類",
+          "is_answer": true
+        },
+        {
+          "option": "記憶體溢出"
+        },
+        {
+          "option": "二次聚類"
+        },
+        {
+          "option": "計算成本高"
+        }
+      ]
+    },
+    {
+      "question": "在二次探測中，探測之間的間隔由下式決定：",
+      "options": [
+        {
+          "option": "隨機數產生器"
+        },
+        {
+          "option": "恆定值"
+        },
+        {
+          "option": "線性函數"
+        },
+        {
+          "option": "二次多項式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雙重哈希的公式是什麼？",
+      "options": [
+        {
+          "option": "(hash1(key) + i) % 大小"
+        },
+        {
+          "option": "(hash1(key) + i^2) % 大小"
+        },
+        {
+          "option": "(hash1(key) + i * hash2(key)) % 大小",
+          "is_answer": true
+        },
+        {
+          "option": "(hash1(key) * i) % 大小"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是開放尋址技術？",
+      "options": [
+        {
+          "option": "線性探測",
+          "is_answer": true
+        },
+        {
+          "option": "桶哈希"
+        },
+        {
+          "option": "單獨連結"
+        },
+        {
+          "option": "鍊錶哈希"
+        }
+      ]
+    },
+    {
+      "question": "哈希表的負載因子是多少？",
+      "options": [
+        {
+          "option": "元素數量/表大小",
+          "is_answer": true
+        },
+        {
+          "option": "碰撞次數/表大小"
+        },
+        {
+          "option": "表大小/元素數量"
+        },
+        {
+          "option": "表格大小/衝突次數"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術消除了主聚類？",
+      "options": [
+        {
+          "option": "單獨連結"
+        },
+        {
+          "option": "雙重散列",
+          "is_answer": true
+        },
+        {
+          "option": "二次探測"
+        },
+        {
+          "option": "線性探測"
+        }
+      ]
+    },
+    {
+      "question": "當負載因子超過哈希表中的閾值時會發生什麼？",
+      "options": [
+        {
+          "option": "溢出"
+        },
+        {
+          "option": "碰撞"
+        },
+        {
+          "option": "重新散列",
+          "is_answer": true
+        },
+        {
+          "option": "刪除"
+        }
+      ]
+    },
+    {
+      "question": "哪個函數通常用於將鍵映射到表索引？",
+      "options": [
+        {
+          "option": "按位或"
+        },
+        {
+          "option": "減法"
+        },
+        {
+          "option": "加法"
+        },
+        {
+          "option": "模運算符",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在哈希表中搜尋的平均時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "複雜度(1)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "在哈希表中搜尋的最壞情況時間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是衝突解決策略？",
+      "options": [
+        {
+          "option": "快速排序"
+        },
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "開放尋址",
+          "is_answer": true
+        },
+        {
+          "option": "歸併排序"
+        }
+      ]
+    },
+    {
+      "question": "在單獨的連結中，通常使用什麼結構來儲存衝突元素？",
+      "options": [
+        {
+          "option": "佇列"
+        },
+        {
+          "option": "陣列"
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "鍊錶",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用好的雜湊函數的主要好處是什麼？",
+      "options": [
+        {
+          "option": "更快的排序"
+        },
+        {
+          "option": "提高安全性"
+        },
+        {
+          "option": "減少記憶體使用"
+        },
+        {
+          "option": "密鑰均勻分佈",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種探測方法容易受到二次聚類的影響？",
+      "options": [
+        {
+          "option": "線性探測"
+        },
+        {
+          "option": "二次探測",
+          "is_answer": true
+        },
+        {
+          "option": "雙重散列"
+        },
+        {
+          "option": "單獨連結"
+        }
+      ]
+    },
+    {
+      "question": "雙重雜湊中第二個雜湊函數的目的是什麼？",
+      "options": [
+        {
+          "option": "對鍵進行排序"
+        },
+        {
+          "option": "壓縮金鑰"
+        },
+        {
+          "option": "計算初始指數"
+        },
+        {
+          "option": "確定步長",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當使用單獨的連結時，如果負載係數非常高會發生什麼？",
+      "options": [
+        {
+          "option": "搜尋時間增加",
+          "is_answer": true
+        },
+        {
+          "option": "記憶體被釋放"
+        },
+        {
+          "option": "桌子尺寸縮小"
+        },
+        {
+          "option": "碰撞減少"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是開放尋址的缺點？",
+      "options": [
+        {
+          "option": "密鑰大小有限"
+        },
+        {
+          "option": "搜索緩慢"
+        },
+        {
+          "option": "需要額外的內存"
+        },
+        {
+          "option": "刪除很難",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "重新哈希的結果是什麼？",
+      "options": [
+        {
+          "option": "帶有重新映射鍵的更大表",
+          "is_answer": true
+        },
+        {
+          "option": "較小的桌子"
+        },
+        {
+          "option": "已刪除的鍵"
+        },
+        {
+          "option": "已排序的鍵"
+        }
+      ]
+    },
+    {
+      "question": "二元搜尋樹 (BST) 的主要屬性是什麼？",
+      "options": [
+        {
+          "option": "父級 < 左子級 < 右子級"
+        },
+        {
+          "option": "所有節點最多有兩個子節點"
+        },
+        {
+          "option": "右孩子 < 父母 < 左孩子"
+        },
+        {
+          "option": "左孩子 < 父母 < 右孩子",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在平衡 BST 中搜尋節點的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(logn)",
+          "is_answer": true
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "當刪除 BST 中具有兩個子節點的節點時，通常會用什麼來取代它？",
+      "options": [
+        {
+          "option": "右子樹中最小的節點"
+        },
+        {
+          "option": "順序後繼者或前任",
+          "is_answer": true
+        },
+        {
+          "option": "左子樹中最大的節點"
+        },
+        {
+          "option": "根節點"
+        }
+      ]
+    },
+    {
+      "question": "BST 的中序遍歷總是什麼？",
+      "options": [
+        {
+          "option": "按降序排列"
+        },
+        {
+          "option": "隨機順序"
+        },
+        {
+          "option": "按升序排列",
+          "is_answer": true
+        },
+        {
+          "option": "等級順序"
+        }
+      ]
+    },
+    {
+      "question": "在 BST 中，具有右子樹的節點的中序後繼位於哪裡？",
+      "options": [
+        {
+          "option": "節點的父節點"
+        },
+        {
+          "option": "右子樹的根"
+        },
+        {
+          "option": "右子樹的最左節點",
+          "is_answer": true
+        },
+        {
+          "option": "左子樹的最右節點"
+        }
+      ]
+    },
+    {
+      "question": "當您插入標準 BST 中已存在的值時會發生什麼？",
+      "options": [
+        {
+          "option": "它作為右孩子插入"
+        },
+        {
+          "option": "它作為左孩子插入"
+        },
+        {
+          "option": "樹已重新平衡"
+        },
+        {
+          "option": "通常被計數器忽略或處理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在傾斜 BST 中搜尋的最壞情況時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(logn)"
+        },
+        {
+          "option": "O(n)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "要刪除 BST 中的葉節點，必須做什麼？",
+      "options": [
+        {
+          "option": "將其替換為中序後繼者"
+        },
+        {
+          "option": "將父節點指向該節點的指標設定為 null",
+          "is_answer": true
+        },
+        {
+          "option": "刪除根"
+        },
+        {
+          "option": "旋轉樹"
+        }
+      ]
+    },
+    {
+      "question": "哪一種遍歷方法會以左、根、右的順序存取節點？",
+      "options": [
+        {
+          "option": "有序",
+          "is_answer": true
+        },
+        {
+          "option": "等級順序"
+        },
+        {
+          "option": "郵購"
+        },
+        {
+          "option": "預購"
+        }
+      ]
+    },
+    {
+      "question": "二元搜尋樹中一個節點最多可以有多少個子節點？",
+      "options": [
+        {
+          "option": "無限"
+        },
+        {
+          "option": "3"
+        },
+        {
+          "option": "2",
+          "is_answer": true
+        },
+        {
+          "option": "1"
+        }
+      ]
+    },
+    {
+      "question": "如果一個節點只有一個子節點，如何將其從 BST 中刪除？",
+      "options": [
+        {
+          "option": "無法刪除"
+        },
+        {
+          "option": "將節點設定為空"
+        },
+        {
+          "option": "將其替換為父級"
+        },
+        {
+          "option": "用其子節點替換該節點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是節點的中序前驅？",
+      "options": [
+        {
+          "option": "節點的父節點"
+        },
+        {
+          "option": "小於節點值的最大值",
+          "is_answer": true
+        },
+        {
+          "option": "樹的根"
+        },
+        {
+          "option": "大於節點值的最小值"
+        }
+      ]
+    },
+    {
+      "question": "下列關於 BST 的哪一項描述是正確的？",
+      "options": [
+        {
+          "option": "它允許高效的搜索",
+          "is_answer": true
+        },
+        {
+          "option": "它的高度必須為 log n"
+        },
+        {
+          "option": "它不能包含重複值"
+        },
+        {
+          "option": "它總是一個完全二元樹"
+        }
+      ]
+    },
+    {
+      "question": "具有單一節點的 BST 的高度是多少？",
+      "options": [
+        {
+          "option": "2"
+        },
+        {
+          "option": "0",
+          "is_answer": true
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "未定義"
+        }
+      ]
+    },
+    {
+      "question": "在 BST 中，小於根的值儲存在哪裡？",
+      "options": [
+        {
+          "option": "與根處於同一級別"
+        },
+        {
+          "option": "在左子樹中",
+          "is_answer": true
+        },
+        {
+          "option": "在右子樹中"
+        },
+        {
+          "option": "它們無法被存儲"
+        }
+      ]
+    },
+    {
+      "question": "與鍊錶相比，使用 BST 進行搜尋的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更好的緩存局部性"
+        },
+        {
+          "option": "更容易實施"
+        },
+        {
+          "option": "更少的記憶體使用"
+        },
+        {
+          "option": "更快的搜尋時間",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果刪除 BST 的根，必須做什麼才能保持 BST 屬性？",
+      "options": [
+        {
+          "option": "替換為有序後繼者或前者",
+          "is_answer": true
+        },
+        {
+          "option": "刪除整棵樹"
+        },
+        {
+          "option": "樹無法修復"
+        },
+        {
+          "option": "選擇任意節點作為新的根"
+        }
+      ]
+    },
+    {
+      "question": "BST 中的哪一個運算需要找出最小值？",
+      "options": [
+        {
+          "option": "尋找有序後繼者",
+          "is_answer": true
+        },
+        {
+          "option": "搜尋特定值"
+        },
+        {
+          "option": "插入新節點"
+        },
+        {
+          "option": "刪除根"
+        }
+      ]
+    },
+    {
+      "question": "依序將元素 1、2、3 插入到空 BST 的結果是什麼？",
+      "options": [
+        {
+          "option": "一棵右偏樹",
+          "is_answer": true
+        },
+        {
+          "option": "平衡樹"
+        },
+        {
+          "option": "完全二元樹"
+        },
+        {
+          "option": "一棵左斜樹"
+        }
+      ]
+    },
+    {
+      "question": "將節點插入平衡 BST 的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(logn)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 m 階 B 樹中，一個節點最多可以有多少個子節點？",
+      "options": [
+        {
+          "option": "米",
+          "is_answer": true
+        },
+        {
+          "option": "米-1"
+        },
+        {
+          "option": "2米"
+        },
+        {
+          "option": "米/2"
+        }
+      ]
+    },
+    {
+      "question": "在資料儲存方面，B+ 樹與 B-樹的差異是什麼？",
+      "options": [
+        {
+          "option": "B+樹沒有內部節點"
+        },
+        {
+          "option": "B+樹是二元樹"
+        },
+        {
+          "option": "所有資料都儲存在葉子節點中",
+          "is_answer": true
+        },
+        {
+          "option": "B樹不支援範圍查詢"
+        }
+      ]
+    },
+    {
+      "question": "使用 Trie 進行字串查找的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它比哈希表使用更少的內存"
+        },
+        {
+          "option": "自動支援重複鍵"
+        },
+        {
+          "option": "時間複雜度與字串長度成正比",
+          "is_answer": true
+        },
+        {
+          "option": "它始終是平衡的"
+        }
+      ]
+    },
+    {
+      "question": "在 B+ 樹中，葉節點通常如何連結？",
+      "options": [
+        {
+          "option": "它們沒有關聯"
+        },
+        {
+          "option": "使用連結列表",
+          "is_answer": true
+        },
+        {
+          "option": "使用指向父節點的指針"
+        },
+        {
+          "option": "使用循環隊列"
+        }
+      ]
+    },
+    {
+      "question": "當 B 樹中的節點超過其最大容量時會發生什麼？",
+      "options": [
+        {
+          "option": "樹被重建了"
+        },
+        {
+          "option": "樹變成了鍊錶"
+        },
+        {
+          "option": "節點分裂",
+          "is_answer": true
+        },
+        {
+          "option": "節點被刪除"
+        }
+      ]
+    },
+    {
+      "question": "哪一種資料結構最適合實現自動完成功能？",
+      "options": [
+        {
+          "option": "二元搜尋樹"
+        },
+        {
+          "option": "特里樹",
+          "is_answer": true
+        },
+        {
+          "option": "佇列"
+        },
+        {
+          "option": "堆疊"
+        }
+      ]
+    },
+    {
+      "question": "在 B 樹中，密鑰儲存在哪裡？",
+      "options": [
+        {
+          "option": "僅在葉節點中"
+        },
+        {
+          "option": "僅在父節點中"
+        },
+        {
+          "option": "只在根節點"
+        },
+        {
+          "option": "在內部節點和葉節點中",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "具有 n 個鍵和最小度 t 的 B 樹的高度是多少？",
+      "options": [
+        {
+          "option": "O(t^n)"
+        },
+        {
+          "option": "O(log_t n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "為什麼在資料庫索引中 B+ 樹優於 B-樹？",
+      "options": [
+        {
+          "option": "他們使用更少的磁碟空間"
+        },
+        {
+          "option": "由於連結的葉節點，範圍查詢速度更快",
+          "is_answer": true
+        },
+        {
+          "option": "它們支援更快的單鍵查找"
+        },
+        {
+          "option": "它們更容易實施"
+        }
+      ]
+    },
+    {
+      "question": "在 Trie 中，每條邊代表什麼？",
+      "options": [
+        {
+          "option": "數值"
+        },
+        {
+          "option": "指向記憶體位址的指針"
+        },
+        {
+          "option": "一個完整的詞"
+        },
+        {
+          "option": "一個角色",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "m 階 B 樹中非根節點的最小子節點數是多少？",
+      "options": [
+        {
+          "option": "1"
+        },
+        {
+          "option": "米/2"
+        },
+        {
+          "option": "天花板(m/2)",
+          "is_answer": true
+        },
+        {
+          "option": "米-1"
+        }
+      ]
+    },
+    {
+      "question": "哪種操作在標準 Trie 中效率不高？",
+      "options": [
+        {
+          "option": "尋找具有特定後綴的所有按鍵",
+          "is_answer": true
+        },
+        {
+          "option": "刪除"
+        },
+        {
+          "option": "插入"
+        },
+        {
+          "option": "前綴搜尋"
+        }
+      ]
+    },
+    {
+      "question": "資料庫系統中 B 樹的主要用途是什麼？",
+      "options": [
+        {
+          "option": "加密數據"
+        },
+        {
+          "option": "對 RAM 中的資料進行排序"
+        },
+        {
+          "option": "盡量減少磁碟 I/O 操作",
+          "is_answer": true
+        },
+        {
+          "option": "壓縮數據"
+        }
+      ]
+    },
+    {
+      "question": "在 Trie 中，我們如何標記單字的結尾？",
+      "options": [
+        {
+          "option": "使用布爾標誌",
+          "is_answer": true
+        },
+        {
+          "option": "透過刪除節點"
+        },
+        {
+          "option": "透過添加特殊字符"
+        },
+        {
+          "option": "透過指向 null"
+        }
+      ]
+    },
+    {
+      "question": "在 B 樹中搜尋鍵的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(logn)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下關於 B 樹的敘述哪一項是正確的？",
+      "options": [
+        {
+          "option": "他們不能儲存重複的金鑰"
+        },
+        {
+          "option": "它們僅用於內存存儲"
+        },
+        {
+          "option": "所有葉子節點都處於同一級別",
+          "is_answer": true
+        },
+        {
+          "option": "它們總是二進制的"
+        }
+      ]
+    },
+    {
+      "question": "Trie 的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(字母大小 * 鍵長度 * 鍵數量)",
+          "is_answer": true
+        },
+        {
+          "option": "O(logn)"
+        }
+      ]
+    },
+    {
+      "question": "在 B+ 樹中，內部節點包含：",
+      "options": [
+        {
+          "option": "僅指向其他內部節點的指針"
+        },
+        {
+          "option": "什麼都沒有"
+        },
+        {
+          "option": "實際數據記錄"
+        },
+        {
+          "option": "僅用於路由的鍵",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種結構最適合基於前綴的搜尋？",
+      "options": [
+        {
+          "option": "特里樹",
+          "is_answer": true
+        },
+        {
+          "option": "哈希表"
+        },
+        {
+          "option": "B樹"
+        },
+        {
+          "option": "鍊錶"
+        }
+      ]
+    },
+    {
+      "question": "增加 B 樹中的「m」階數有何影響？",
+      "options": [
+        {
+          "option": "降低樹的高度",
+          "is_answer": true
+        },
+        {
+          "option": "增加樹的高度"
+        },
+        {
+          "option": "使搜尋速度變慢"
+        },
+        {
+          "option": "使用更少的內存"
+        }
+      ]
+    },
+    {
+      "question": "在無向圖中，頂點 u 和頂點 v 之間的邊如何表示？",
+      "options": [
+        {
+          "option": "作為有序對 (u, v)"
+        },
+        {
+          "option": "作為加權矩陣 [u, v]"
+        },
+        {
+          "option": "為有向向量 [u, v]"
+        },
+        {
+          "option": "作為無序對 {u, v}",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "具有 V 個頂點的圖的鄰接矩陣的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(V+E)"
+        },
+        {
+          "option": "氧(V)"
+        },
+        {
+          "option": "O(V^2)",
+          "is_answer": true
+        },
+        {
+          "option": "O(E^2)"
+        }
+      ]
+    },
+    {
+      "question": "在有向圖中，所有頂點的入度總和等於：",
+      "options": [
+        {
+          "option": "零"
+        },
+        {
+          "option": "邊總數",
+          "is_answer": true
+        },
+        {
+          "option": "邊的平方"
+        },
+        {
+          "option": "頂點數"
+        }
+      ]
+    },
+    {
+      "question": "對於稀疏圖，哪種表示形式較有效？",
+      "options": [
+        {
+          "option": "鄰接表",
+          "is_answer": true
+        },
+        {
+          "option": "鄰接矩陣"
+        },
+        {
+          "option": "關聯矩陣"
+        },
+        {
+          "option": "邊列表"
+        }
+      ]
+    },
+    {
+      "question": "無向圖中頂點的度數是多少？",
+      "options": [
+        {
+          "option": "連接到它的頂點數"
+        },
+        {
+          "option": "從它開始的路徑數"
+        },
+        {
+          "option": "與其相關的邊數",
+          "is_answer": true
+        },
+        {
+          "option": "通過它的週期數"
+        }
+      ]
+    },
+    {
+      "question": "在鄰接矩陣中，A[i][j] 處的值為 1 代表什麼？",
+      "options": [
+        {
+          "option": "邊的權重為1"
+        },
+        {
+          "option": "不存在邊緣"
+        },
+        {
+          "option": "頂點 i 與其自身相連"
+        },
+        {
+          "option": "從 i 到 j 存在一邊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是圖中的自循環？",
+      "options": [
+        {
+          "option": "連接兩個不同頂點的邊"
+        },
+        {
+          "option": "一條回到起點的路"
+        },
+        {
+          "option": "連接頂點與其自身的邊",
+          "is_answer": true
+        },
+        {
+          "option": "沒有邊的頂點"
+        }
+      ]
+    },
+    {
+      "question": "在加權圖中，鄰接矩陣通常儲存什麼？",
+      "options": [
+        {
+          "option": "下一個頂點的索引"
+        },
+        {
+          "option": "邊緣重量",
+          "is_answer": true
+        },
+        {
+          "option": "頂點的度數"
+        },
+        {
+          "option": "布林值（0 或 1）"
+        }
+      ]
+    },
+    {
+      "question": "對於具有 n 個頂點的完整圖，下列哪一項是正確的？",
+      "options": [
+        {
+          "option": "每對不同的頂點都由一邊連接",
+          "is_answer": true
+        },
+        {
+          "option": "它正好有n條邊"
+        },
+        {
+          "option": "沒有兩個頂點相連"
+        },
+        {
+          "option": "它總是一個有向圖"
+        }
+      ]
+    },
+    {
+      "question": "具有 n 個頂點的無向圖中最大邊數是多少？",
+      "options": [
+        {
+          "option": "n(n-1)"
+        },
+        {
+          "option": "n(n-1)/2",
+          "is_answer": true
+        },
+        {
+          "option": "n^2"
+        },
+        {
+          "option": "n-1"
+        }
+      ]
+    },
+    {
+      "question": "在鄰接表中，鍊錶中的每個節點代表什麼？",
+      "options": [
+        {
+          "option": "圖的權重"
+        },
+        {
+          "option": "相鄰頂點",
+          "is_answer": true
+        },
+        {
+          "option": "頂點總數"
+        },
+        {
+          "option": "頂點的度數"
+        }
+      ]
+    },
+    {
+      "question": "無向圖中所有頂點的度數總和是多少？",
+      "options": [
+        {
+          "option": "邊數的兩倍",
+          "is_answer": true
+        },
+        {
+          "option": "等於邊數"
+        },
+        {
+          "option": "邊數的一半"
+        },
+        {
+          "option": "邊數的平方"
+        }
+      ]
+    },
+    {
+      "question": "哪一種圖形表示允許 O(1) 時間複雜度來檢查兩個頂點之間是否存在邊？",
+      "options": [
+        {
+          "option": "鍊錶"
+        },
+        {
+          "option": "鄰接表"
+        },
+        {
+          "option": "鄰接矩陣",
+          "is_answer": true
+        },
+        {
+          "option": "邊列表"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「簡單圖表」？",
+      "options": [
+        {
+          "option": "沒有自環且沒有重邊的圖",
+          "is_answer": true
+        },
+        {
+          "option": "全連接圖"
+        },
+        {
+          "option": "沒有權重的圖表"
+        },
+        {
+          "option": "只有一個頂點的圖"
+        }
+      ]
+    },
+    {
+      "question": "在有向圖中，頂點的出度是多少？",
+      "options": [
+        {
+          "option": "連接到頂點的邊總數"
+        },
+        {
+          "option": "源自頂點的邊數",
+          "is_answer": true
+        },
+        {
+          "option": "輸出邊的權重"
+        },
+        {
+          "option": "指向頂點的邊數"
+        }
+      ]
+    },
+    {
+      "question": "圖中的路徑是什麼？",
+      "options": [
+        {
+          "option": "由邊連接的頂點序列",
+          "is_answer": true
+        },
+        {
+          "option": "一組沒有邊的頂點"
+        },
+        {
+          "option": "邊的矩陣表示"
+        },
+        {
+          "option": "帶有循環的單一頂點"
+        }
+      ]
+    },
+    {
+      "question": "關於有向圖的鄰接表，下列哪一項是正確的？",
+      "options": [
+        {
+          "option": "它不能表示加權圖"
+        },
+        {
+          "option": "它始終是方陣"
+        },
+        {
+          "option": "它存儲傳入和傳出邊緣"
+        },
+        {
+          "option": "它只儲存每個頂點的出邊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是連通圖？",
+      "options": [
+        {
+          "option": "每個頂點的度數均為 1 的圖"
+        },
+        {
+          "option": "單線圖"
+        },
+        {
+          "option": "每對頂點之間都有一條路徑的圖",
+          "is_answer": true
+        },
+        {
+          "option": "沒有邊的圖"
+        }
+      ]
+    },
+    {
+      "question": "若圖有 V 個頂點和 E 個邊，則鄰接表的空間複雜度為何？",
+      "options": [
+        {
+          "option": "O(V^2)"
+        },
+        {
+          "option": "氧(V)"
+        },
+        {
+          "option": "氧(E)"
+        },
+        {
+          "option": "O(V+E)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "有向圖中頂點的度數是多少？",
+      "options": [
+        {
+          "option": "僅出度"
+        },
+        {
+          "option": "僅入度"
+        },
+        {
+          "option": "自循環次數"
+        },
+        {
+          "option": "入度和出度之和",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種資料結構主要用於實現廣度優先搜尋（BFS）？",
+      "options": [
+        {
+          "option": "圖"
+        },
+        {
+          "option": "樹"
+        },
+        {
+          "option": "佇列",
+          "is_answer": true
+        },
+        {
+          "option": "堆疊"
+        }
+      ]
+    },
+    {
+      "question": "哪一種資料結構通常用於迭代實現深度優先搜尋 (DFS)？",
+      "options": [
+        {
+          "option": "佇列"
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "鍊錶"
+        },
+        {
+          "option": "堆疊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在具有 V 頂點和 E 邊的圖中，BFS 的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(V^2)"
+        },
+        {
+          "option": "O(E^2)"
+        },
+        {
+          "option": "O(V+E)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V * E)"
+        }
+      ]
+    },
+    {
+      "question": "在DFS中，通常會使用哪一種方法來遞歸地探索節點？",
+      "options": [
+        {
+          "option": "哈希映射"
+        },
+        {
+          "option": "函數呼叫堆疊",
+          "is_answer": true
+        },
+        {
+          "option": "優先隊列"
+        },
+        {
+          "option": "佇列"
+        }
+      ]
+    },
+    {
+      "question": "哪一種遍歷演算法最適合在未加權圖中尋找最短路徑？",
+      "options": [
+        {
+          "option": "深度FS"
+        },
+        {
+          "option": "普里姆的"
+        },
+        {
+          "option": "廣度FS",
+          "is_answer": true
+        },
+        {
+          "option": "迪克斯特拉"
+        }
+      ]
+    },
+    {
+      "question": "最壞情況下BFS的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "氧(E)"
+        },
+        {
+          "option": "O(對數V)"
+        },
+        {
+          "option": "氧(V)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V * E)"
+        }
+      ]
+    },
+    {
+      "question": "哪一種遍歷方法逐級存取節點？",
+      "options": [
+        {
+          "option": "深度FS"
+        },
+        {
+          "option": "有序"
+        },
+        {
+          "option": "訂單後"
+        },
+        {
+          "option": "廣度FS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "要在無向圖中尋找連通分量，可以使用哪一種演算法？",
+      "options": [
+        {
+          "option": "快速排序"
+        },
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "DFS 或 BFS",
+          "is_answer": true
+        },
+        {
+          "option": "歸併排序"
+        }
+      ]
+    },
+    {
+      "question": "BFS 和 DFS 在記憶體使用上的主要差異是什麼？",
+      "options": [
+        {
+          "option": "BFS 總是更快"
+        },
+        {
+          "option": "DFS 為寬圖使用更多內存"
+        },
+        {
+          "option": "DFS 總是更快"
+        },
+        {
+          "option": "BFS 對寬圖使用更多內存",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在DFS遍歷中，當一個節點沒有未訪問的鄰居時會發生什麼？",
+      "options": [
+        {
+          "option": "重新啟動"
+        },
+        {
+          "option": "終止"
+        },
+        {
+          "option": "跳過"
+        },
+        {
+          "option": "回溯",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列關於 BFS 的敘述哪一項是正確的？",
+      "options": [
+        {
+          "option": "它盡可能深入"
+        },
+        {
+          "option": "它不適合圖表"
+        },
+        {
+          "option": "它使用遞歸"
+        },
+        {
+          "option": "它會在移動到下一個深度之前探索當前深度的所有鄰居",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DFS的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(V+E)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V^2)"
+        },
+        {
+          "option": "O(V * E)"
+        },
+        {
+          "option": "O(對數V)"
+        }
+      ]
+    },
+    {
+      "question": "哪種演算法更適合檢測圖中的循環？",
+      "options": [
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "線性搜尋"
+        },
+        {
+          "option": "廣度FS"
+        },
+        {
+          "option": "深度FS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "圖遍歷中「訪問」數組的用途是什麼？",
+      "options": [
+        {
+          "option": "計算邊數"
+        },
+        {
+          "option": "儲存節點值"
+        },
+        {
+          "option": "對圖表進行排序"
+        },
+        {
+          "option": "防止無限循環",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "BFS可以用在有向圖上嗎？",
+      "options": [
+        {
+          "option": "否"
+        },
+        {
+          "option": "是的",
+          "is_answer": true
+        },
+        {
+          "option": "只要它是一棵樹"
+        },
+        {
+          "option": "只有當它是非循環時"
+        }
+      ]
+    },
+    {
+      "question": "對於非常深的圖，哪一種遍歷的記憶體效率較高？",
+      "options": [
+        {
+          "option": "兩者都沒有"
+        },
+        {
+          "option": "兩者是平等的"
+        },
+        {
+          "option": "深度FS"
+        },
+        {
+          "option": "廣度FS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "對一棵樹進行DFS遍歷的結果是什麼？",
+      "options": [
+        {
+          "option": "等級順序"
+        },
+        {
+          "option": "預購、中購或後購",
+          "is_answer": true
+        },
+        {
+          "option": "隨機順序"
+        },
+        {
+          "option": "排序順序"
+        }
+      ]
+    },
+    {
+      "question": "BFS 中使用哪種資料結構來追蹤要存取的節點？",
+      "options": [
+        {
+          "option": "佇列",
+          "is_answer": true
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "優先隊列"
+        },
+        {
+          "option": "陣列"
+        }
+      ]
+    },
+    {
+      "question": "如果在斷開連線的圖上執行 BFS 會發生什麼事？",
+      "options": [
+        {
+          "option": "它訪問所有節點"
+        },
+        {
+          "option": "它崩潰了"
+        },
+        {
+          "option": "就進入了無限循環"
+        },
+        {
+          "option": "它只訪問起始組件中的節點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "拓樸排序中常使用哪一種遍歷？",
+      "options": [
+        {
+          "option": "堆排序"
+        },
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "深度FS",
+          "is_answer": true
+        },
+        {
+          "option": "廣度FS"
+        }
+      ]
+    },
+    {
+      "question": "使用二元堆的 Dijkstra 演算法的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O((V+E) log V)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V^2)"
+        },
+        {
+          "option": "O(V log V)"
+        },
+        {
+          "option": "O(E log E)"
+        }
+      ]
+    },
+    {
+      "question": "哪種演算法能夠偵測圖中的負權重循環？",
+      "options": [
+        {
+          "option": "貝爾曼-福特",
+          "is_answer": true
+        },
+        {
+          "option": "迪克斯特拉"
+        },
+        {
+          "option": "佛洛伊德‧沃歇爾"
+        },
+        {
+          "option": "普里姆的"
+        }
+      ]
+    },
+    {
+      "question": "Floyd-Warshall 演算法的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(V^3)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V^2)"
+        },
+        {
+          "option": "O(V*E)"
+        },
+        {
+          "option": "O(V^2 log V)"
+        }
+      ]
+    },
+    {
+      "question": "當圖表包含以下內容時，Dijkstra 演算法會失敗：",
+      "options": [
+        {
+          "option": "週期"
+        },
+        {
+          "option": "多條邊"
+        },
+        {
+          "option": "斷開的組件"
+        },
+        {
+          "option": "負邊權重",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Bellman-Ford 演算法將所有邊鬆弛多少次？",
+      "options": [
+        {
+          "option": "V-1",
+          "is_answer": true
+        },
+        {
+          "option": "乙"
+        },
+        {
+          "option": "維+E"
+        },
+        {
+          "option": "V"
+        }
+      ]
+    },
+    {
+      "question": "哪種演算法最適合所有對最短路徑問題？",
+      "options": [
+        {
+          "option": "佛洛伊德‧沃歇爾",
+          "is_answer": true
+        },
+        {
+          "option": "貝爾曼-福特"
+        },
+        {
+          "option": "廣度FS"
+        },
+        {
+          "option": "迪克斯特拉"
+        }
+      ]
+    },
+    {
+      "question": "Floyd-Warshall 演算法的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(V^2)",
+          "is_answer": true
+        },
+        {
+          "option": "氧(E)"
+        },
+        {
+          "option": "氧(V)"
+        },
+        {
+          "option": "O(V^3)"
+        }
+      ]
+    },
+    {
+      "question": "在Dijkstra演算法中，通常使用什麼資料結構來提取最小距離節點？",
+      "options": [
+        {
+          "option": "鍊錶"
+        },
+        {
+          "option": "佇列"
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "優先隊列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Bellman-Ford 演算法的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(V*E)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V^2)"
+        },
+        {
+          "option": "O(V^3)"
+        },
+        {
+          "option": "O(E log V)"
+        }
+      ]
+    },
+    {
+      "question": "Floyd-Warshall 演算法使用哪種技術？",
+      "options": [
+        {
+          "option": "回溯"
+        },
+        {
+          "option": "貪婪"
+        },
+        {
+          "option": "動態規劃",
+          "is_answer": true
+        },
+        {
+          "option": "分而治之"
+        }
+      ]
+    },
+    {
+      "question": "Dijkstra 演算法是基於哪種範式？",
+      "options": [
+        {
+          "option": "動態規劃"
+        },
+        {
+          "option": "分而治之"
+        },
+        {
+          "option": "暴力破解"
+        },
+        {
+          "option": "貪婪",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果圖沒有負權重循環，則貝爾曼-福特正確地找到以下位置的最短路徑：",
+      "options": [
+        {
+          "option": "O(E log V)"
+        },
+        {
+          "option": "O(V^3)"
+        },
+        {
+          "option": "O(V^2)"
+        },
+        {
+          "option": "O(V*E)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Dijkstra 相對於 Bellman-Ford 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "處理負循環"
+        },
+        {
+          "option": "更少的記憶體使用"
+        },
+        {
+          "option": "更快的執行時間",
+          "is_answer": true
+        },
+        {
+          "option": "更簡單的實施"
+        }
+      ]
+    },
+    {
+      "question": "在 Floyd-Warshall 中，距離矩陣初始化為：",
+      "options": [
+        {
+          "option": "全部歸零"
+        },
+        {
+          "option": "非邊無窮大",
+          "is_answer": true
+        },
+        {
+          "option": "為所有人合一"
+        },
+        {
+          "option": "負無窮大"
+        }
+      ]
+    },
+    {
+      "question": "哪種演算法對於稀疏圖最有效？",
+      "options": [
+        {
+          "option": "迪克斯特拉",
+          "is_answer": true
+        },
+        {
+          "option": "貝爾曼-福特"
+        },
+        {
+          "option": "佛洛伊德‧沃歇爾"
+        },
+        {
+          "option": "矩陣乘法"
+        }
+      ]
+    },
+    {
+      "question": "如果在有負邊的圖上運行 Dijkstra 會發生什麼事？",
+      "options": [
+        {
+          "option": "它將檢測循環"
+        },
+        {
+          "option": "它會跑得更快"
+        },
+        {
+          "option": "總是會崩潰"
+        },
+        {
+          "option": "它可能會產生不正確的結果",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Floyd-Warshall 演算法可用於查找：",
+      "options": [
+        {
+          "option": "最小生成樹"
+        },
+        {
+          "option": "拓撲排序"
+        },
+        {
+          "option": "傳遞閉包",
+          "is_answer": true
+        },
+        {
+          "option": "最大流量"
+        }
+      ]
+    },
+    {
+      "question": "在 Bellman-Ford 中，如果在 V-1 次迭代後到節點的距離減小，則表示：",
+      "options": [
+        {
+          "option": "負體重循環",
+          "is_answer": true
+        },
+        {
+          "option": "演算法錯誤"
+        },
+        {
+          "option": "找到最佳路徑"
+        },
+        {
+          "option": "斷開連接的圖"
+        }
+      ]
+    },
+    {
+      "question": "哪種演算法適合尋找 DAG 中的最短路徑？",
+      "options": [
+        {
+          "option": "佛洛伊德‧沃歇爾"
+        },
+        {
+          "option": "貝爾曼-福特"
+        },
+        {
+          "option": "基於拓樸排序的方法",
+          "is_answer": true
+        },
+        {
+          "option": "迪克斯特拉"
+        }
+      ]
+    },
+    {
+      "question": "Dijkstra 演算法正確運作的主要約束是什麼？",
+      "options": [
+        {
+          "option": "有向圖"
+        },
+        {
+          "option": "無循環"
+        },
+        {
+          "option": "非負邊權重",
+          "is_answer": true
+        },
+        {
+          "option": "連通圖"
+        }
+      ]
+    },
+    {
+      "question": "有 n 個節點的 AVL 樹的最大高度是多少？",
+      "options": [
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "O(logn)",
+          "is_answer": true
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(n)"
+        }
+      ]
+    },
+    {
+      "question": "在AVL樹中，任意節點的平衡因子的範圍是多少？",
+      "options": [
+        {
+          "option": "0, 1"
+        },
+        {
+          "option": "-2, -1, 0, 1, 2"
+        },
+        {
+          "option": "-1, 0, 1",
+          "is_answer": true
+        },
+        {
+          "option": "-1, 0"
+        }
+      ]
+    },
+    {
+      "question": "當一個節點插入左孩子的左子樹時，需要進行哪一次旋轉？",
+      "options": [
+        {
+          "option": "右旋",
+          "is_answer": true
+        },
+        {
+          "option": "左旋轉"
+        },
+        {
+          "option": "左右旋轉"
+        },
+        {
+          "option": "左右旋轉"
+        }
+      ]
+    },
+    {
+      "question": "紅黑樹中根節點的顏色是什麼？",
+      "options": [
+        {
+          "option": "以上都不是"
+        },
+        {
+          "option": "黑色",
+          "is_answer": true
+        },
+        {
+          "option": "紅色"
+        },
+        {
+          "option": "紅色或黑色"
+        }
+      ]
+    },
+    {
+      "question": "哪一種旋轉用於 AVL 樹中的 LR（左右）不平衡？",
+      "options": [
+        {
+          "option": "單右旋"
+        },
+        {
+          "option": "單向左旋轉"
+        },
+        {
+          "option": "子項向左旋轉，父項向右旋轉",
+          "is_answer": true
+        },
+        {
+          "option": "子項向右旋轉，然後父項向左旋轉"
+        }
+      ]
+    },
+    {
+      "question": "在紅黑樹中，紅色節點有什麼屬性？",
+      "options": [
+        {
+          "option": "紅色節點必須有黑色子節點"
+        },
+        {
+          "option": "紅色節點必須是葉子節點"
+        },
+        {
+          "option": "紅色節點不能有黑色子節點"
+        },
+        {
+          "option": "紅色節點不能有紅色子節點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AVL 樹搜尋的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(logn)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個屬性確保紅黑樹中從根到空節點的每條路徑都具有相同數量的黑色節點？",
+      "options": [
+        {
+          "option": "黑高屬性",
+          "is_answer": true
+        },
+        {
+          "option": "根節點屬性"
+        },
+        {
+          "option": "紅節點屬性"
+        },
+        {
+          "option": "葉節點屬性"
+        }
+      ]
+    },
+    {
+      "question": "AVL樹中刪除成功後，節點的平衡因子會發生什麼變化？",
+      "options": [
+        {
+          "option": "就變得無效了"
+        },
+        {
+          "option": "它保持不變"
+        },
+        {
+          "option": "它可能會改變，需要重新平衡",
+          "is_answer": true
+        },
+        {
+          "option": "它總是變為零"
+        }
+      ]
+    },
+    {
+      "question": "在紅黑樹中，葉節點被認為是什麼？",
+      "options": [
+        {
+          "option": "黑色 NIL 節點",
+          "is_answer": true
+        },
+        {
+          "option": "紅色節點"
+        },
+        {
+          "option": "根節點"
+        },
+        {
+          "option": "空節點"
+        }
+      ]
+    },
+    {
+      "question": "當AVL樹中出現RL（右-左）不平衡時，會執行哪一種旋轉？",
+      "options": [
+        {
+          "option": "子項向左旋轉，父項向右旋轉"
+        },
+        {
+          "option": "單向左旋轉"
+        },
+        {
+          "option": "單右旋"
+        },
+        {
+          "option": "子項向右旋轉，然後父項向左旋轉",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "與 AVL 樹相比，使用紅黑樹的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更少的記憶體使用"
+        },
+        {
+          "option": "插入和刪除過程中旋轉次數更少",
+          "is_answer": true
+        },
+        {
+          "option": "更簡單的實施"
+        },
+        {
+          "option": "更快的搜尋時間"
+        }
+      ]
+    },
+    {
+      "question": "節點的平衡因子定義為什麼？",
+      "options": [
+        {
+          "option": "左側節點總數 - 右側節點總數"
+        },
+        {
+          "option": "高度(左子樹) + 高度(右子樹)"
+        },
+        {
+          "option": "高度（右子樹）- 高度（左子樹）"
+        },
+        {
+          "option": "高度（左子樹）- 高度（右子樹）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在紅黑樹中，如果一個節點是紅色的，那麼它的父節點必須是什麼？",
+      "options": [
+        {
+          "option": "黑色",
+          "is_answer": true
+        },
+        {
+          "option": "紅色或黑色"
+        },
+        {
+          "option": "紅色"
+        },
+        {
+          "option": "空"
+        }
+      ]
+    },
+    {
+      "question": "在 AVL 樹中插入的最壞情況時間複雜度是多少？",
+      "options": [
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(logn)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是自平衡二元搜尋樹？",
+      "options": [
+        {
+          "option": "特里樹"
+        },
+        {
+          "option": "B樹"
+        },
+        {
+          "option": "二元堆"
+        },
+        {
+          "option": "AVL樹",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AVL 樹中一個節點最多可以有多少個子節點？",
+      "options": [
+        {
+          "option": "4"
+        },
+        {
+          "option": "3"
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "2",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在紅黑樹中，NIL 節點的顏色是什麼？",
+      "options": [
+        {
+          "option": "紅色"
+        },
+        {
+          "option": "白色"
+        },
+        {
+          "option": "黑色",
+          "is_answer": true
+        },
+        {
+          "option": "透明"
+        }
+      ]
+    },
+    {
+      "question": "AVL 樹什麼時候會進行右旋？",
+      "options": [
+        {
+          "option": "當右子樹太重時"
+        },
+        {
+          "option": "當左子樹太重時",
+          "is_answer": true
+        },
+        {
+          "option": "當樹達到平衡時"
+        },
+        {
+          "option": "當根為空時"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種資料結構來有效率地實現優先權佇列？",
+      "options": [
+        {
+          "option": "陣列"
+        },
+        {
+          "option": "鍊錶"
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "堆疊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用具有路徑壓縮和按等級並集的 DSU 的 Kruskal 演算法的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(V+E)"
+        },
+        {
+          "option": "O(E log V)"
+        },
+        {
+          "option": "O(E log E)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V^2)"
+        }
+      ]
+    },
+    {
+      "question": "Prim演算法中主要使用哪種資料結構來有效地選擇最小權重邊？",
+      "options": [
+        {
+          "option": "鍊錶"
+        },
+        {
+          "option": "優先隊列",
+          "is_answer": true
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "佇列"
+        }
+      ]
+    },
+    {
+      "question": "在 Kruskal 演算法中，不相交集並 (DSU) 資料結構的用途是什麼？",
+      "options": [
+        {
+          "option": "計算路徑長度"
+        },
+        {
+          "option": "儲存頂點"
+        },
+        {
+          "option": "對邊進行排序"
+        },
+        {
+          "option": "檢測週期",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用二元堆的 Prim 演算法的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(E + V log V)"
+        },
+        {
+          "option": "O(V log V)"
+        },
+        {
+          "option": "O(E log V)",
+          "is_answer": true
+        },
+        {
+          "option": "O(V^2)"
+        }
+      ]
+    },
+    {
+      "question": "對於稀疏圖尋找 MST，通常首選哪一種演算法？",
+      "options": [
+        {
+          "option": "克魯斯卡爾演算法",
+          "is_answer": true
+        },
+        {
+          "option": "佛洛伊德‧沃歇爾"
+        },
+        {
+          "option": "貝爾曼-福特"
+        },
+        {
+          "option": "普里姆演算法"
+        }
+      ]
+    },
+    {
+      "question": "如果我們在克魯斯卡爾演算法中新增一條連接同一集合中已有兩個頂點的邊，會發生什麼事？",
+      "options": [
+        {
+          "option": "它合併了兩個組件"
+        },
+        {
+          "option": "加入MST中"
+        },
+        {
+          "option": "它更新MST權重"
+        },
+        {
+          "option": "它創建了一個循環並被忽略",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Prim 的演算法是基於哪種演算法範式？",
+      "options": [
+        {
+          "option": "分而治之"
+        },
+        {
+          "option": "動態規劃"
+        },
+        {
+          "option": "貪心法",
+          "is_answer": true
+        },
+        {
+          "option": "回溯"
+        }
+      ]
+    },
+    {
+      "question": "在 DSU 中，「路徑壓縮」優化有什麼作用？",
+      "options": [
+        {
+          "option": "增加樹高"
+        },
+        {
+          "option": "減少邊數"
+        },
+        {
+          "option": "對邊緣進行排序"
+        },
+        {
+          "option": "扁平化樹狀結構",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "對於具有 V 頂點的圖，MST 的結果是什麼？",
+      "options": [
+        {
+          "option": "具有 V-1 邊的樹",
+          "is_answer": true
+        },
+        {
+          "option": "有 V 邊的樹"
+        },
+        {
+          "option": "具有 V+1 條邊的圖"
+        },
+        {
+          "option": "斷開連接的圖"
+        }
+      ]
+    },
+    {
+      "question": "以下關於 Kruskal 演算法的描述哪一項是正確的？",
+      "options": [
+        {
+          "option": "對於密集圖，它比 Prim 慢"
+        },
+        {
+          "option": "它適用於頂點"
+        },
+        {
+          "option": "它適用於邊緣",
+          "is_answer": true
+        },
+        {
+          "option": "它僅適用於有向圖"
+        }
+      ]
+    },
+    {
+      "question": "在 DSU 中使用「依等級聯合」的主要優點是什麼？",
+      "options": [
+        {
+          "option": "減少記憶體使用"
+        },
+        {
+          "option": "加快邊緣排序"
+        },
+        {
+          "option": "對節點進行排序"
+        },
+        {
+          "option": "保持樹高較小",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果一個圖有多條最小權重相同的邊，那麼它可以有多少個 MST？",
+      "options": [
+        {
+          "option": "可能不只一個",
+          "is_answer": true
+        },
+        {
+          "option": "正好一個"
+        },
+        {
+          "option": "零"
+        },
+        {
+          "option": "只有兩個"
+        }
+      ]
+    },
+    {
+      "question": "Prim 的演算法起始於：",
+      "options": [
+        {
+          "option": "度數最大的頂點"
+        },
+        {
+          "option": "圖的根"
+        },
+        {
+          "option": "權重最小的邊"
+        },
+        {
+          "option": "任一頂點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Kruskal 演算法的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(V+E)",
+          "is_answer": true
+        },
+        {
+          "option": "O(對數V)"
+        },
+        {
+          "option": "複雜度(1)"
+        },
+        {
+          "option": "O(V^2)"
+        }
+      ]
+    },
+    {
+      "question": "哪個操作不是 DSU 中的標準操作？",
+      "options": [
+        {
+          "option": "製作群組"
+        },
+        {
+          "option": "聯盟"
+        },
+        {
+          "option": "尋找"
+        },
+        {
+          "option": "刪除",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Prim的演算法中，優先權佇列中儲存的是什麼呢？",
+      "options": [
+        {
+          "option": "整個鄰接矩陣"
+        },
+        {
+          "option": "僅頂點"
+        },
+        {
+          "option": "（權重、頂點）對",
+          "is_answer": true
+        },
+        {
+          "option": "僅邊緣權重"
+        }
+      ]
+    },
+    {
+      "question": "克魯斯卡爾演算法非常高效，因為它按以下方式對邊進行排序：",
+      "options": [
+        {
+          "option": "到達時間"
+        },
+        {
+          "option": "學位"
+        },
+        {
+          "option": "重量",
+          "is_answer": true
+        },
+        {
+          "option": "頂點索引"
+        }
+      ]
+    },
+    {
+      "question": "Prim 的演算法可以在具有負邊權重的圖上工作嗎？",
+      "options": [
+        {
+          "option": "是的",
+          "is_answer": true
+        },
+        {
+          "option": "僅當圖形已連接時"
+        },
+        {
+          "option": "僅當圖是非循環時"
+        },
+        {
+          "option": "否"
+        }
+      ]
+    },
+    {
+      "question": "DSU 中「查找」操作的目的是什麼？",
+      "options": [
+        {
+          "option": "尋找 MST 權重"
+        },
+        {
+          "option": "找出邊數"
+        },
+        {
+          "option": "尋找集合的代表",
+          "is_answer": true
+        },
+        {
+          "option": "尋找最短路徑"
+        }
+      ]
+    },
+    {
+      "question": "MST 存在需要滿足下列哪一項要求？",
+      "options": [
+        {
+          "option": "該圖必須是二分圖"
+        },
+        {
+          "option": "圖形必須連接",
+          "is_answer": true
+        },
+        {
+          "option": "該圖必須沒有循環"
+        },
+        {
+          "option": "該圖必須是有向的"
+        }
+      ]
+    },
+    {
+      "question": "活動選擇問題的主要目標是什麼？",
+      "options": [
+        {
+          "option": "盡量減少花在活動上的總時間"
+        },
+        {
+          "option": "選擇不重疊活動的最大數量",
+          "is_answer": true
+        },
+        {
+          "option": "選擇利潤最高的活動"
+        },
+        {
+          "option": "選擇持續時間最長的活動"
+        }
+      ]
+    },
+    {
+      "question": "哪一種資料結構通常用於有效實現霍夫曼編碼？",
+      "options": [
+        {
+          "option": "佇列"
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "鍊錶"
+        },
+        {
+          "option": "優先隊列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在分數背包問題中，貪心選擇的標準是什麼？",
+      "options": [
+        {
+          "option": "最高的價值重量比",
+          "is_answer": true
+        },
+        {
+          "option": "最高值"
+        },
+        {
+          "option": "最低重量"
+        },
+        {
+          "option": "最低的價值重量比"
+        }
+      ]
+    },
+    {
+      "question": "使用貪心演算法解決問題必須具備什麼性質？",
+      "options": [
+        {
+          "option": "貪心選擇性質與最優子結構",
+          "is_answer": true
+        },
+        {
+          "option": "動態規劃性質"
+        },
+        {
+          "option": "回溯屬性"
+        },
+        {
+          "option": "分割和征服財產"
+        }
+      ]
+    },
+    {
+      "question": "霍夫曼編碼是哪種演算法的範例？",
+      "options": [
+        {
+          "option": "分而治之"
+        },
+        {
+          "option": "貪心演算法",
+          "is_answer": true
+        },
+        {
+          "option": "暴力破解"
+        },
+        {
+          "option": "動態規劃"
+        }
+      ]
+    },
+    {
+      "question": "排序後使用貪心方法解決活動選擇問題的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(n)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n^2)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "複雜度(1)"
+        }
+      ]
+    },
+    {
+      "question": "關於分數背包問題，下列哪一項是正確的？",
+      "options": [
+        {
+          "option": "需要動態規劃才能找到最優解"
+        },
+        {
+          "option": "可以使用貪心法來最優求解",
+          "is_answer": true
+        },
+        {
+          "option": "如果權重是分數則無法解"
+        },
+        {
+          "option": "這是一個NP難題"
+        }
+      ]
+    },
+    {
+      "question": "在哈夫曼編碼中，葉子節點代表什麼？",
+      "options": [
+        {
+          "option": "頻率"
+        },
+        {
+          "option": "人物",
+          "is_answer": true
+        },
+        {
+          "option": "二進位代碼"
+        },
+        {
+          "option": "內部節點"
+        }
+      ]
+    },
+    {
+      "question": "「貪婪選擇屬性」指：",
+      "options": [
+        {
+          "option": "透過選擇局部最優值可以達到全域最優值",
+          "is_answer": true
+        },
+        {
+          "option": "問題必須逆向解決"
+        },
+        {
+          "option": "我們必須檢查所有可能的解決方案"
+        },
+        {
+          "option": "我們只考慮最後一步"
+        }
+      ]
+    },
+    {
+      "question": "0/1 背包和分數背包之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "分數背包需遞迴"
+        },
+        {
+          "option": "0/1背包比較容易解決"
+        },
+        {
+          "option": "沒有什麼區別"
+        },
+        {
+          "option": "分數允許獲取項目的一部分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪種演算法來建立最佳前綴碼？",
+      "options": [
+        {
+          "option": "迪傑斯特拉演算法"
+        },
+        {
+          "option": "普里姆演算法"
+        },
+        {
+          "option": "霍夫曼編碼",
+          "is_answer": true
+        },
+        {
+          "option": "克魯斯卡爾演算法"
+        }
+      ]
+    },
+    {
+      "question": "活動選擇問題的貪心策略是什麼？",
+      "options": [
+        {
+          "option": "選擇持續時間最短的活動"
+        },
+        {
+          "option": "選擇最早完成的活動",
+          "is_answer": true
+        },
+        {
+          "option": "選擇最早開始的活動"
+        },
+        {
+          "option": "選擇持續時間最長的活動"
+        }
+      ]
+    },
+    {
+      "question": "在霍夫曼編碼中，字元的代碼長度由下式決定：",
+      "options": [
+        {
+          "option": "其頻率"
+        },
+        {
+          "option": "它在霍夫曼樹中的深度",
+          "is_answer": true
+        },
+        {
+          "option": "總字元數"
+        },
+        {
+          "option": "按字母順序排列"
+        }
+      ]
+    },
+    {
+      "question": "貪心演算法一般有：",
+      "options": [
+        {
+          "option": "比動態規劃更快",
+          "is_answer": true
+        },
+        {
+          "option": "比動態規劃慢"
+        },
+        {
+          "option": "比回溯需要更多內存"
+        },
+        {
+          "option": "始終為所有問題提供最佳解決方案"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是貪心演算法的經典範例？",
+      "options": [
+        {
+          "option": "斐波那契數列"
+        },
+        {
+          "option": "河內塔"
+        },
+        {
+          "option": "迪傑斯特拉的最短路徑",
+          "is_answer": true
+        },
+        {
+          "option": "歸併排序"
+        }
+      ]
+    },
+    {
+      "question": "使用贪心算法的主要优点是什么？",
+      "options": [
+        {
+          "option": "能够解决所有 NP 完全问题"
+        },
+        {
+          "option": "記憶體使用率低"
+        },
+        {
+          "option": "保證全局最優"
+        },
+        {
+          "option": "高效、簡單",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在霍夫曼編碼的背景下，什麼是「最佳子結構」？",
+      "options": [
+        {
+          "option": "所有叶节点必须处于同一级别"
+        },
+        {
+          "option": "根必须具有最小的频率"
+        },
+        {
+          "option": "最优树是由最优子树构建的",
+          "is_answer": true
+        },
+        {
+          "option": "樹必須是平衡的"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是解決變革問題的貪婪方法？",
+      "options": [
+        {
+          "option": "隨機挑選硬幣"
+        },
+        {
+          "option": "始终选择最大面额的硬币",
+          "is_answer": true
+        },
+        {
+          "option": "选择面值最小的硬币"
+        },
+        {
+          "option": "使用動態規劃"
+        }
+      ]
+    },
+    {
+      "question": "如果貪婪演算法不具有貪婪選擇屬性會發生什麼？",
+      "options": [
+        {
+          "option": "它可能不会产生最佳解决方案",
+          "is_answer": true
+        },
+        {
+          "option": "它會跑得更快"
+        },
+        {
+          "option": "總是會失敗"
+        },
+        {
+          "option": "這將成為一個動態規劃問題"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是用于查找最小生成树的贪心算法？",
+      "options": [
+        {
+          "option": "克魯斯卡爾演算法",
+          "is_answer": true
+        },
+        {
+          "option": "貝爾曼-福特演算法"
+        },
+        {
+          "option": "迪傑斯特拉演算法"
+        },
+        {
+          "option": "佛洛伊德-沃歇爾演算法"
+        }
+      ]
+    },
+    {
+      "question": "要讓動態規劃適用，問題必須具備哪兩個核心屬性？",
+      "options": [
+        {
+          "option": "回溯和記憶"
+        },
+        {
+          "option": "貪心選擇性質與最優子結構"
+        },
+        {
+          "option": "分而治之和遞歸"
+        },
+        {
+          "option": "最優子結構和重疊子問題",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在动态编程的背景下，制表和记忆之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "製表使用遞歸，而記憶化使用循環"
+        },
+        {
+          "option": "它們之間沒有區別"
+        },
+        {
+          "option": "制表是自上而下的，而记忆化是自下而上的"
+        },
+        {
+          "option": "製表是自下而上的，而記憶化是自上而下的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用具有 N 項和容量 W 的動態規劃的標準 0/1 背包問題的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(N * W)",
+          "is_answer": true
+        },
+        {
+          "option": "O(2^N)"
+        },
+        {
+          "option": "O(N+W)"
+        },
+        {
+          "option": "O(N^2)"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個問題是最長公共子序列 (LCS) 應用的典型範例？",
+      "options": [
+        {
+          "option": "將整數數組進行排序"
+        },
+        {
+          "option": "比較兩個 DNA 序列",
+          "is_answer": true
+        },
+        {
+          "option": "產生字串的所有排列"
+        },
+        {
+          "option": "尋找圖中的最短路徑"
+        }
+      ]
+    },
+    {
+      "question": "使用 2D 表的標準 0/1 背包問題的空間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(N * W)",
+          "is_answer": true
+        },
+        {
+          "option": "O(N)"
+        },
+        {
+          "option": "氧(W)"
+        },
+        {
+          "option": "O(N+W)"
+        }
+      ]
+    },
+    {
+      "question": "在動態規劃中，「最優子結構」是什麼意思？",
+      "options": [
+        {
+          "option": "該問題可以透過將其分解為獨立的子問題來解決"
+        },
+        {
+          "option": "該問題具有貪心選擇性質"
+        },
+        {
+          "option": "問題的最優解包含其子問題的最優解",
+          "is_answer": true
+        },
+        {
+          "option": "僅使用遞歸即可解決該問題"
+        }
+      ]
+    },
+    {
+      "question": "動態規劃中的製表通常使用哪一種資料結構？",
+      "options": [
+        {
+          "option": "數組或表",
+          "is_answer": true
+        },
+        {
+          "option": "堆疊"
+        },
+        {
+          "option": "鍊錶"
+        },
+        {
+          "option": "佇列"
+        }
+      ]
+    },
+    {
+      "question": "求兩個長度為 M 和 N 的字串的 LCS 的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(M+N)"
+        },
+        {
+          "option": "O(log(M * N))"
+        },
+        {
+          "option": "O(M * N)",
+          "is_answer": true
+        },
+        {
+          "option": "O(M^2 * N^2)"
+        }
+      ]
+    },
+    {
+      "question": "為什麼對於具有重疊子問題的問題，動態規劃比簡單遞歸更有效？",
+      "options": [
+        {
+          "option": "它避免了重新計算相同的子問題",
+          "is_answer": true
+        },
+        {
+          "option": "它使用更少的內存"
+        },
+        {
+          "option": "更容易實施"
+        },
+        {
+          "option": "它根本不使用遞歸"
+        }
+      ]
+    },
+    {
+      "question": "在0/1背包問題中，dp[i][w]處的數值代表什麼？",
+      "options": [
+        {
+          "option": "第 i 個物品的重量"
+        },
+        {
+          "option": "背包填充方式數"
+        },
+        {
+          "option": "i 件物品的最小重量"
+        },
+        {
+          "option": "i 項和容量 w 的最大值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是記憶化方法的特徵？",
+      "options": [
+        {
+          "option": "迭代方法"
+        },
+        {
+          "option": "非遞迴方法"
+        },
+        {
+          "option": "自上而下的方法",
+          "is_answer": true
+        },
+        {
+          "option": "自下而上的方法"
+        }
+      ]
+    },
+    {
+      "question": "動態規劃的主要目標是什麼？",
+      "options": [
+        {
+          "option": "尋找所有可能的解決方案"
+        },
+        {
+          "option": "減少變數數量"
+        },
+        {
+          "option": "透過儲存子問題的結果來優化解決方案",
+          "is_answer": true
+        },
+        {
+          "option": "提高CPU的速度"
+        }
+      ]
+    },
+    {
+      "question": "如果一個問題沒有重疊的子問題，哪種技術比較適合？",
+      "options": [
+        {
+          "option": "製表"
+        },
+        {
+          "option": "記憶化"
+        },
+        {
+          "option": "分而治之",
+          "is_answer": true
+        },
+        {
+          "option": "動態規劃"
+        }
+      ]
+    },
+    {
+      "question": "在LCS中，如果字符匹配，递归关系是什么？",
+      "options": [
+        {
+          "option": "瀕海戰鬥艦(i-1,j)"
+        },
+        {
+          "option": "瀕海戰鬥艦(i-1, j-1)"
+        },
+        {
+          "option": "1 + 瀕海戰鬥艦(i-1, j-1)",
+          "is_answer": true
+        },
+        {
+          "option": "瀕海戰鬥艦（i，j-1）"
+        }
+      ]
+    },
+    {
+      "question": "关于 0/1 背包问题，以下哪一项是正确的？",
+      "options": [
+        {
+          "option": "物品可以分解成更小的碎片"
+        },
+        {
+          "option": "每件物品都可以帶走或留下",
+          "is_answer": true
+        },
+        {
+          "option": "可以使用簡單的貪心演算法來解決"
+        },
+        {
+          "option": "專案的順序很重要"
+        }
+      ]
+    },
+    {
+      "question": "記憶化的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "它比製表慢"
+        },
+        {
+          "option": "它比製表使用更多的內存"
+        },
+        {
+          "option": "遞歸深度限制（堆疊溢位）",
+          "is_answer": true
+        },
+        {
+          "option": "無法解決複雜的問題"
+        }
+      ]
+    },
+    {
+      "question": "当您想避免递归开销时，通常首选哪种方法？",
+      "options": [
+        {
+          "option": "回溯"
+        },
+        {
+          "option": "製表",
+          "is_answer": true
+        },
+        {
+          "option": "分而治之"
+        },
+        {
+          "option": "記憶化"
+        }
+      ]
+    },
+    {
+      "question": "在 LCS 中，dp[i][j] 的值代表什麼？",
+      "options": [
+        {
+          "option": "最後一場比賽的索引"
+        },
+        {
+          "option": "人物本身"
+        },
+        {
+          "option": "字串 A 的前 i 個字元和字串 B 的前 j 個字元的 LCS 長度",
+          "is_answer": true
+        },
+        {
+          "option": "常用字元總數"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是經典的動態規劃問題？",
+      "options": [
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "斐波那契數列",
+          "is_answer": true
+        },
+        {
+          "option": "廣度優先搜尋"
+        },
+        {
+          "option": "快速排序"
+        }
+      ]
+    },
+    {
+      "question": "在平衡二元搜尋樹 (BST) 中搜尋元素的時間複雜度是多少？",
+      "options": [
+        {
+          "option": "O(logn)",
+          "is_answer": true
+        },
+        {
+          "option": "O(n)"
+        },
+        {
+          "option": "O(n log n)"
+        },
+        {
+          "option": "複雜度(1)"
+        }
+      ]
+    },
+    {
+      "question": "通常使用哪種演算法來尋找具有非負邊權重的圖中的最短路徑？",
+      "options": [
+        {
+          "option": "貝爾曼-福特演算法"
+        },
+        {
+          "option": "Floyd-Warshall 演算法"
+        },
+        {
+          "option": "迪傑斯特拉演算法",
+          "is_answer": true
+        },
+        {
+          "option": "Prim 演算法"
+        }
+      ]
+    },
+    {
+      "question": "在紅黑樹中，有 n 個節點的樹的最大高度是多少？",
+      "options": [
+        {
+          "option": "n 對數(n)"
+        },
+        {
+          "option": "2 對數(n+1)",
+          "is_answer": true
+        },
+        {
+          "option": "日誌（n）"
+        },
+        {
+          "option": "n"
+        }
+      ]
+    }
+  ]
+}

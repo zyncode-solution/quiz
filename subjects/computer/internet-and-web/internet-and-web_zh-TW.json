@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "哪種 DNS 記錄類型用於將主機名稱對應到 IPv4 位址？",
+      "options": [
+        {
+          "option": "別名記錄"
+        },
+        {
+          "option": "AAAA"
+        },
+        {
+          "option": "MX"
+        },
+        {
+          "option": "一個",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種 DNS 記錄類型用於將主機名稱對應到 IPv6 位址？",
+      "options": [
+        {
+          "option": "TXT"
+        },
+        {
+          "option": "NS"
+        },
+        {
+          "option": "AAAA",
+          "is_answer": true
+        },
+        {
+          "option": "一個"
+        }
+      ]
+    },
+    {
+      "question": "CNAME記錄的主要功能是什麼？",
+      "options": [
+        {
+          "option": "定義郵件伺服器"
+        },
+        {
+          "option": "儲存任意文字數據"
+        },
+        {
+          "option": "指定權威伺服器"
+        },
+        {
+          "option": "為網域建立別名",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種記錄類型用於指定負責接收網域電子郵件的郵件伺服器？",
+      "options": [
+        {
+          "option": "一個"
+        },
+        {
+          "option": "別名記錄"
+        },
+        {
+          "option": "MX",
+          "is_answer": true
+        },
+        {
+          "option": "NS"
+        }
+      ]
+    },
+    {
+      "question": "DNS 記錄中的 TTL（生存時間）值表示什麼？",
+      "options": [
+        {
+          "option": "更新伺服器所需的時間"
+        },
+        {
+          "option": "允許的最大請求數"
+        },
+        {
+          "option": "網域註冊的到期日期"
+        },
+        {
+          "option": "解析器快取記錄的持續時間",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個伺服器位於 DNS 層次結構的頂端？",
+      "options": [
+        {
+          "option": "頂級網域伺服器"
+        },
+        {
+          "option": "遞歸解析器"
+        },
+        {
+          "option": "權威伺服器"
+        },
+        {
+          "option": "根伺服器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NS 記錄的目的是什麼？",
+      "options": [
+        {
+          "option": "提供安全資訊"
+        },
+        {
+          "option": "將 IP 位址對應到網域"
+        },
+        {
+          "option": "將 DNS 區域委託給權威名稱伺服器",
+          "is_answer": true
+        },
+        {
+          "option": "儲存聯絡資訊"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是頂級域名 (TLD)？",
+      "options": [
+        {
+          "option": "Google網站"
+        },
+        {
+          "option": "dns.org"
+        },
+        {
+          "option": ".com",
+          "is_answer": true
+        },
+        {
+          "option": "www"
+        }
+      ]
+    },
+    {
+      "question": "權威 DNS 伺服器的作用是什麼？",
+      "options": [
+        {
+          "option": "它保存網域的實際 DNS 記錄",
+          "is_answer": true
+        },
+        {
+          "option": "它管理根區域"
+        },
+        {
+          "option": "它為客戶端緩存 DNS 查詢"
+        },
+        {
+          "option": "它將 IP 位址轉換為主機名"
+        }
+      ]
+    },
+    {
+      "question": "哪種記錄類型用於任意文字數據，通常用於 SPF 或 DKIM？",
+      "options": [
+        {
+          "option": "一個"
+        },
+        {
+          "option": "MX"
+        },
+        {
+          "option": "TXT",
+          "is_answer": true
+        },
+        {
+          "option": "別名記錄"
+        }
+      ]
+    },
+    {
+      "question": "當 DNS 解析器在其快取中找不到答案時會發生什麼？",
+      "options": [
+        {
+          "option": "它刪除所有現有記錄"
+        },
+        {
+          "option": "它立即傳回一個錯誤"
+        },
+        {
+          "option": "它重新啟動網路介面"
+        },
+        {
+          "option": "它查詢根伺服器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個組織管理 DNS 的根區域？",
+      "options": [
+        {
+          "option": "國際標準化組織"
+        },
+        {
+          "option": "IEEE"
+        },
+        {
+          "option": "萬維網聯盟"
+        },
+        {
+          "option": "網路號碼分配機構/網路名稱與數位位址分配機構",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DNS 系統的主要目的是什麼？",
+      "options": [
+        {
+          "option": "託管網站文件"
+        },
+        {
+          "option": "加密網路流量"
+        },
+        {
+          "option": "將網域名稱解析為 IP 位址",
+          "is_answer": true
+        },
+        {
+          "option": "管理電子郵件路由"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個是有效的 TLD？",
+      "options": [
+        {
+          "option": ".dns"
+        },
+        {
+          "option": ".root"
+        },
+        {
+          "option": ".www"
+        },
+        {
+          "option": ".org",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DNS 標籤的最大長度是多少？",
+      "options": [
+        {
+          "option": "63 個字符",
+          "is_answer": true
+        },
+        {
+          "option": "255 個字符"
+        },
+        {
+          "option": "32個字符"
+        },
+        {
+          "option": "128 個字符"
+        }
+      ]
+    },
+    {
+      "question": "DNS 主要使用哪種協定進行查詢？",
+      "options": [
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "UDP協定",
+          "is_answer": true
+        },
+        {
+          "option": "ICMP"
+        },
+        {
+          "option": "傳輸控制協定"
+        }
+      ]
+    },
+    {
+      "question": "什麼是 DNS 區域？",
+      "options": [
+        {
+          "option": "伺服器的實體位置"
+        },
+        {
+          "option": "IP 位址的集合"
+        },
+        {
+          "option": "防火牆的一種"
+        },
+        {
+          "option": "由特定組織管理的 DNS 命名空間的一部分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "遞歸 DNS 解析器有什麼作用？",
+      "options": [
+        {
+          "option": "它僅從本地快取中應答"
+        },
+        {
+          "option": "它阻止惡意域"
+        },
+        {
+          "option": "它代表客戶端執行完整的查找過程",
+          "is_answer": true
+        },
+        {
+          "option": "它充當根伺服器"
+        }
+      ]
+    },
+    {
+      "question": "使用哪种记录类型为别名提供规范名称？",
+      "options": [
+        {
+          "option": "NS"
+        },
+        {
+          "option": "MX"
+        },
+        {
+          "option": "一個"
+        },
+        {
+          "option": "別名記錄",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DNS 中「A」記錄的用途是什麼？",
+      "options": [
+        {
+          "option": "將網域名稱對應到 IPv4 位址",
+          "is_answer": true
+        },
+        {
+          "option": "將網域名稱對應到 IPv6 位址"
+        },
+        {
+          "option": "定義郵件伺服器"
+        },
+        {
+          "option": "提供文字描述"
+        }
+      ]
+    },
+    {
+      "question": "互联网和万维网之间的主要区别是什么？",
+      "options": [
+        {
+          "option": "互联网是基础设施，而万维网是其之上的服务。",
+          "is_answer": true
+        },
+        {
+          "option": "WWW是硬件，而Internet是軟體。"
+        },
+        {
+          "option": "互联网仅用于电子邮件，而万维网用于浏览。"
+        },
+        {
+          "option": "它們是同一件事。"
+        }
+      ]
+    },
+    {
+      "question": "在客户端-服务器模型中，客户端的主要角色是什么？",
+      "options": [
+        {
+          "option": "向伺服器請求資源或服務。",
+          "is_answer": true
+        },
+        {
+          "option": "充當封包的路由器。"
+        },
+        {
+          "option": "管理伺服器的硬體。"
+        },
+        {
+          "option": "儲存網路的所有資料。"
+        }
+      ]
+    },
+    {
+      "question": "URL 的哪個部分指定了所使用的通訊協定？",
+      "options": [
+        {
+          "option": "網域"
+        },
+        {
+          "option": "查詢字串"
+        },
+        {
+          "option": "路徑"
+        },
+        {
+          "option": "方案",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "URL 的「子網域」部分通常代表什麼？",
+      "options": [
+        {
+          "option": "伺服器上的檔案路徑。"
+        },
+        {
+          "option": "資料庫的搜尋參數。"
+        },
+        {
+          "option": "主域的特定部分或服務。",
+          "is_answer": true
+        },
+        {
+          "option": "正在使用的協定。"
+        }
+      ]
+    },
+    {
+      "question": "在 URL 中，「查詢」元件的用途是什麼？",
+      "options": [
+        {
+          "option": "指定伺服器的IP位址。"
+        },
+        {
+          "option": "將資料傳遞到伺服器進行處理。",
+          "is_answer": true
+        },
+        {
+          "option": "識別協議。"
+        },
+        {
+          "option": "定義檔案副檔名。"
+        }
+      ]
+    },
+    {
+      "question": "URI 的完整形式是什麼？",
+      "options": [
+        {
+          "option": "通用資源互聯網"
+        },
+        {
+          "option": "一般檢索索引"
+        },
+        {
+          "option": "統一資源標識符",
+          "is_answer": true
+        },
+        {
+          "option": "統一資源整合"
+        }
+      ]
+    },
+    {
+      "question": "URL「https://www.example.com/index.html」的哪一部分是網域？",
+      "options": [
+        {
+          "option": "/index.html"
+        },
+        {
+          "option": "www"
+        },
+        {
+          "option": "https"
+        },
+        {
+          "option": "example.com",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Web伺服器的主要功能是什麼？",
+      "options": [
+        {
+          "option": "提供使用者網路連線。"
+        },
+        {
+          "option": "管理客戶端的本機記憶體。"
+        },
+        {
+          "option": "儲存、處理並向客戶交付網頁。",
+          "is_answer": true
+        },
+        {
+          "option": "充當網路的防火牆。"
+        }
+      ]
+    },
+    {
+      "question": "哪個符號通常用於啟動 URL 中的查詢字串？",
+      "options": [
+        {
+          "option": ":"
+        },
+        {
+          "option": "#"
+        },
+        {
+          "option": "?",
+          "is_answer": true
+        },
+        {
+          "option": "/"
+        }
+      ]
+    },
+    {
+      "question": "URL 中「路徑」的作用是什麼？",
+      "options": [
+        {
+          "option": "指定伺服器上資源的位置。",
+          "is_answer": true
+        },
+        {
+          "option": "定義協議。"
+        },
+        {
+          "option": "識別使用者的瀏覽器。"
+        },
+        {
+          "option": "用於儲存使用者的會話資料。"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 URL 中的有效協定？",
+      "options": [
+        {
+          "option": "com"
+        },
+        {
+          "option": "https",
+          "is_answer": true
+        },
+        {
+          "option": "html"
+        },
+        {
+          "option": "www"
+        }
+      ]
+    },
+    {
+      "question": "URL 和 URI 之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "URL 是指定資源位置的 URI。",
+          "is_answer": true
+        },
+        {
+          "option": "URL 僅適用於文件，而 URI 適用於網站。"
+        },
+        {
+          "option": "它們完全無關。"
+        },
+        {
+          "option": "URI 是 URL 的一種類型。"
+        }
+      ]
+    },
+    {
+      "question": "在客戶端-伺服器架構中，什麼是「請求-回應」週期？",
+      "options": [
+        {
+          "option": "客戶端請求數據，伺服器提供數據的過程。",
+          "is_answer": true
+        },
+        {
+          "option": "更新伺服器作業系統的過程。"
+        },
+        {
+          "option": "將兩個伺服器連接在一起的方法。"
+        },
+        {
+          "option": "加密資料包的過程。"
+        }
+      ]
+    },
+    {
+      "question": "URL 的哪一部分是「www」？",
+      "options": [
+        {
+          "option": "協定"
+        },
+        {
+          "option": "路徑"
+        },
+        {
+          "option": "子域",
+          "is_answer": true
+        },
+        {
+          "option": "網域"
+        }
+      ]
+    },
+    {
+      "question": "網域的目的是什麼？",
+      "options": [
+        {
+          "option": "對資料傳輸進行加密。"
+        },
+        {
+          "option": "加快網路連線速度。"
+        },
+        {
+          "option": "為 IP 位址提供人類可讀的位址。",
+          "is_answer": true
+        },
+        {
+          "option": "用於儲存網站的原始碼。"
+        }
+      ]
+    },
+    {
+      "question": "常見的網頁伺服器軟體有哪些？",
+      "options": [
+        {
+          "option": "鍍鉻"
+        },
+        {
+          "option": "火狐瀏覽器"
+        },
+        {
+          "option": "狩獵之旅"
+        },
+        {
+          "option": "阿帕契",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「https」中的「s」代表什麼？",
+      "options": [
+        {
+          "option": "簡單"
+        },
+        {
+          "option": "安全",
+          "is_answer": true
+        },
+        {
+          "option": "標準型"
+        },
+        {
+          "option": "系統"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是客戶端應用程式？",
+      "options": [
+        {
+          "option": "網頁瀏覽器",
+          "is_answer": true
+        },
+        {
+          "option": "檔案伺服器"
+        },
+        {
+          "option": "資料庫伺服器"
+        },
+        {
+          "option": "郵件伺服器"
+        }
+      ]
+    },
+    {
+      "question": "DNS伺服器的作用是什麼？",
+      "options": [
+        {
+          "option": "託管網站文件。"
+        },
+        {
+          "option": "將網域名稱翻譯成IP位址。",
+          "is_answer": true
+        },
+        {
+          "option": "確保網路免受駭客攻擊。"
+        },
+        {
+          "option": "提供網路存取。"
+        }
+      ]
+    },
+    {
+      "question": "在 URL 中，是什麼將協定與位址的其餘部分分開？",
+      "options": [
+        {
+          "option": "#"
+        },
+        {
+          "option": "/"
+        },
+        {
+          "option": "."
+        },
+        {
+          "option": "://",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種 HTTP 方法主要用於從伺服器檢索資料？",
+      "options": [
+        {
+          "option": "刪除"
+        },
+        {
+          "option": "後處理"
+        },
+        {
+          "option": "獲取",
+          "is_answer": true
+        },
+        {
+          "option": "放置"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/1.1 中持久連線的主要優點是什麼？",
+      "options": [
+        {
+          "option": "數據包尺寸更小"
+        },
+        {
+          "option": "提高安全性"
+        },
+        {
+          "option": "透過重複使用 TCP 連線減少延遲",
+          "is_answer": true
+        },
+        {
+          "option": "自動資料壓縮"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種HTTP方法將要處理的資料提交給指定的資源？",
+      "options": [
+        {
+          "option": "選項"
+        },
+        {
+          "option": "獲取"
+        },
+        {
+          "option": "頭"
+        },
+        {
+          "option": "後處理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪種 HTTP 方法將目標資源的目前表示替換為請求負載？",
+      "options": [
+        {
+          "option": "獲取"
+        },
+        {
+          "option": "放置",
+          "is_answer": true
+        },
+        {
+          "option": "補丁"
+        },
+        {
+          "option": "後處理"
+        }
+      ]
+    },
+    {
+      "question": "如果使用 GET 方法，使用哪種 HTTP 方法來請求將傳回的標頭？",
+      "options": [
+        {
+          "option": "獲取"
+        },
+        {
+          "option": "頭",
+          "is_answer": true
+        },
+        {
+          "option": "追蹤"
+        },
+        {
+          "option": "選項"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種 HTTP 方法來描述目標資源的通訊選項？",
+      "options": [
+        {
+          "option": "獲取"
+        },
+        {
+          "option": "選項",
+          "is_answer": true
+        },
+        {
+          "option": "後處理"
+        },
+        {
+          "option": "頭"
+        }
+      ]
+    },
+    {
+      "question": "PUT 和 PATCH 之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "沒有什麼區別"
+        },
+        {
+          "option": "PUT用於創建，PATCH用於刪除"
+        },
+        {
+          "option": "PUT 是冪等的，PATCH 不是"
+        },
+        {
+          "option": "PUT 取代整個資源，PATCH 應用程式部分修改",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪種HTTP方法來刪除指定的資源？",
+      "options": [
+        {
+          "option": "放置"
+        },
+        {
+          "option": "後處理"
+        },
+        {
+          "option": "刪除",
+          "is_answer": true
+        },
+        {
+          "option": "獲取"
+        }
+      ]
+    },
+    {
+      "question": "在 HTTP/1.0 中，每個請求/回應週期後連線發生了什麼？",
+      "options": [
+        {
+          "option": "連線已升級"
+        },
+        {
+          "option": "連線已關閉",
+          "is_answer": true
+        },
+        {
+          "option": "連線保持開啟狀態"
+        },
+        {
+          "option": "連線已暫停"
+        }
+      ]
+    },
+    {
+      "question": "哪個 HTTP 狀態碼顯示資源已成功建立？",
+      "options": [
+        {
+          "option": "200 好"
+        },
+        {
+          "option": "204 沒有內容"
+        },
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "201 已建立",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 HTTP 方法的上下文中，「冪等」屬性意味著什麼？",
+      "options": [
+        {
+          "option": "請求總是成功"
+        },
+        {
+          "option": "請求必須加密"
+        },
+        {
+          "option": "請求必須經過身份驗證"
+        },
+        {
+          "option": "多個相同的請求與單一請求具有相同的效果",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種 HTTP 方法不被視為冪等？",
+      "options": [
+        {
+          "option": "獲取"
+        },
+        {
+          "option": "刪除"
+        },
+        {
+          "option": "放置"
+        },
+        {
+          "option": "後處理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTP 通訊的預設連接埠是什麼？",
+      "options": [
+        {
+          "option": "80",
+          "is_answer": true
+        },
+        {
+          "option": "21"
+        },
+        {
+          "option": "8080"
+        },
+        {
+          "option": "443"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/1.1 中使用哪個標頭來啟用持久連線？",
+      "options": [
+        {
+          "option": "連線：保持活動狀態",
+          "is_answer": true
+        },
+        {
+          "option": "保持活動狀態：正確"
+        },
+        {
+          "option": "持續：是的"
+        },
+        {
+          "option": "連線：持久"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種 HTTP 方法對資源套用部分修改？",
+      "options": [
+        {
+          "option": "獲取"
+        },
+        {
+          "option": "補丁",
+          "is_answer": true
+        },
+        {
+          "option": "後處理"
+        },
+        {
+          "option": "放置"
+        }
+      ]
+    },
+    {
+      "question": "「OPTIONS」方法的目的是什麼？",
+      "options": [
+        {
+          "option": "查詢伺服器支援的方法",
+          "is_answer": true
+        },
+        {
+          "option": "檢索資源"
+        },
+        {
+          "option": "刪除資源"
+        },
+        {
+          "option": "更新資源"
+        }
+      ]
+    },
+    {
+      "question": "哪個 HTTP 狀態碼顯示請求成功？",
+      "options": [
+        {
+          "option": "200 好",
+          "is_answer": true
+        },
+        {
+          "option": "400 錯誤請求"
+        },
+        {
+          "option": "500 內部伺服器錯誤"
+        },
+        {
+          "option": "第301章 永久搬家"
+        }
+      ]
+    },
+    {
+      "question": "HTTP 請求中的「Host」標頭指定了什麼？",
+      "options": [
+        {
+          "option": "客戶端的IP位址"
+        },
+        {
+          "option": "瀏覽器版本"
+        },
+        {
+          "option": "作業系統"
+        },
+        {
+          "option": "伺服器的域名",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種 HTTP 方法被認為是「安全性」的，因為它不會改變伺服器的狀態？",
+      "options": [
+        {
+          "option": "放置"
+        },
+        {
+          "option": "刪除"
+        },
+        {
+          "option": "後處理"
+        },
+        {
+          "option": "獲取",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“User-Agent”標頭的主要功能是什麼？",
+      "options": [
+        {
+          "option": "定義內容類型"
+        },
+        {
+          "option": "辨識客戶端軟體",
+          "is_answer": true
+        },
+        {
+          "option": "設定快取策略"
+        },
+        {
+          "option": "指定語言"
+        }
+      ]
+    },
+    {
+      "question": "哪一級 ISP 提供全球連線而無需支付傳輸費用？",
+      "options": [
+        {
+          "option": "2 級"
+        },
+        {
+          "option": "3 級"
+        },
+        {
+          "option": "4 級"
+        },
+        {
+          "option": "1 級",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "網際網路交換點 (IXP) 的主要用途是什麼？",
+      "options": [
+        {
+          "option": "充當一級 ISP"
+        },
+        {
+          "option": "製造海底光纜"
+        },
+        {
+          "option": "允許網路直接對等和交換流量",
+          "is_answer": true
+        },
+        {
+          "option": "為最終用戶提供互聯網訪問"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術主要用於長途國際資料傳輸？",
+      "options": [
+        {
+          "option": "衛星連結"
+        },
+        {
+          "option": "微波繼電器"
+        },
+        {
+          "option": "海底光纜",
+          "is_answer": true
+        },
+        {
+          "option": "銅同軸電纜"
+        }
+      ]
+    },
+    {
+      "question": "三級 ISP 有什麼特色？",
+      "options": [
+        {
+          "option": "他們從二級 ISP 購買傳輸服務來服務最終用戶",
+          "is_answer": true
+        },
+        {
+          "option": "他們擁有全球骨幹"
+        },
+        {
+          "option": "他們只提供衛星互聯網"
+        },
+        {
+          "option": "他們不支付交通費"
+        }
+      ]
+    },
+    {
+      "question": "BGP（邊界網關協定）在網際網路架構中的作用是什麼？",
+      "options": [
+        {
+          "option": "管理局域網路流量"
+        },
+        {
+          "option": "在自治系統之間路由數據",
+          "is_answer": true
+        },
+        {
+          "option": "加密資料包"
+        },
+        {
+          "option": "為設備分配 IP 位址"
+        }
+      ]
+    },
+    {
+      "question": "哪個元件連接不同的 ISP 以促進流量交換？",
+      "options": [
+        {
+          "option": "數據機"
+        },
+        {
+          "option": "路由器"
+        },
+        {
+          "option": "IXP（網際網路交換點）",
+          "is_answer": true
+        },
+        {
+          "option": "開關"
+        }
+      ]
+    },
+    {
+      "question": "海底電纜資料傳輸的主要介質是什麼？",
+      "options": [
+        {
+          "option": "銅電訊號"
+        },
+        {
+          "option": "無線電波"
+        },
+        {
+          "option": "玻璃纖維中的光脈衝",
+          "is_answer": true
+        },
+        {
+          "option": "紅外線訊號"
+        }
+      ]
+    },
+    {
+      "question": "網路背景下的自治系統 (AS) 是什麼？",
+      "options": [
+        {
+          "option": "電子郵件的軟體協議"
+        },
+        {
+          "option": "一台獨立電腦"
+        },
+        {
+          "option": "海底電纜的一種"
+        },
+        {
+          "option": "單一管理控制下的 IP 網路集合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個組織管理全球 IP 位址分配？",
+      "options": [
+        {
+          "option": "網路號碼分配機構/網路名稱與數位位址分配機構",
+          "is_answer": true
+        },
+        {
+          "option": "萬維網聯盟"
+        },
+        {
+          "option": "IEEE"
+        },
+        {
+          "option": "國際標準化組織"
+        }
+      ]
+    },
+    {
+      "question": "二級 ISP 的作用是什麼？",
+      "options": [
+        {
+          "option": "他們擁有整個互聯網"
+        },
+        {
+          "option": "他們與其他 2 級企業同行並從 1 級企業購買交通",
+          "is_answer": true
+        },
+        {
+          "option": "他們只提供本地 Wi-Fi"
+        },
+        {
+          "option": "他們不連接到任何其他網絡"
+        }
+      ]
+    },
+    {
+      "question": "為什麼海底電纜比衛星更適合作為網路骨幹網路？",
+      "options": [
+        {
+          "option": "在太空中更容易修復"
+        },
+        {
+          "option": "啟動成本更低"
+        },
+        {
+          "option": "無訊號幹擾"
+        },
+        {
+          "option": "更低的延遲和更高的頻寬",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是網路基礎架構中的「對等互連」？",
+      "options": [
+        {
+          "option": "一種安全防火牆"
+        },
+        {
+          "option": "網頁瀏覽協議"
+        },
+        {
+          "option": "兩個網路之間直接互連以交換流量",
+          "is_answer": true
+        },
+        {
+          "option": "一種資料壓縮方法"
+        }
+      ]
+    },
+    {
+      "question": "BGP 運行在 OSI 模型的哪一層？",
+      "options": [
+        {
+          "option": "資料鏈路層"
+        },
+        {
+          "option": "傳輸層"
+        },
+        {
+          "option": "應用層",
+          "is_answer": true
+        },
+        {
+          "option": "物理層"
+        }
+      ]
+    },
+    {
+      "question": "海纜登陸站的主要功能是什麼？",
+      "options": [
+        {
+          "option": "為網路發電"
+        },
+        {
+          "option": "將海底電纜連接到地面網絡",
+          "is_answer": true
+        },
+        {
+          "option": "充當衛星地面站"
+        },
+        {
+          "option": "為用戶儲存數據"
+        }
+      ]
+    },
+    {
+      "question": "網路架構中的術語「延遲」指什麼？",
+      "options": [
+        {
+          "option": "CPU的速度"
+        },
+        {
+          "option": "資料從來源傳輸到目的地所需的時間",
+          "is_answer": true
+        },
+        {
+          "option": "傳輸的資料總量"
+        },
+        {
+          "option": "連接設備數量"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 IXP 的共同特徵？",
+      "options": [
+        {
+          "option": "對一個 ISP 的獨佔訪問"
+        },
+        {
+          "option": "五金製造"
+        },
+        {
+          "option": "用戶訂閱費高"
+        },
+        {
+          "option": "中立性、非營利運作",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「過境」協議的作用是什麼？",
+      "options": [
+        {
+          "option": "免費交換數據"
+        },
+        {
+          "option": "硬體安裝標準"
+        },
+        {
+          "option": "資料安全協定"
+        },
+        {
+          "option": "一種付費服務，其中一個網路為另一個網路傳輸流量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個設備負責引導不同網路之間的流量？",
+      "options": [
+        {
+          "option": "樞紐"
+        },
+        {
+          "option": "中繼器"
+        },
+        {
+          "option": "橋"
+        },
+        {
+          "option": "路由器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是網路的「骨幹」？",
+      "options": [
+        {
+          "option": "連接主要網路的主要高速資料路由",
+          "is_answer": true
+        },
+        {
+          "option": "使用者的計算機"
+        },
+        {
+          "option": "本地 Wi-Fi 路由器"
+        },
+        {
+          "option": "網路瀏覽器"
+        }
+      ]
+    },
+    {
+      "question": "一級 ISP 如何保持連線？",
+      "options": [
+        {
+          "option": "僅使用衛星鏈結"
+        },
+        {
+          "option": "透過與所有其他 1 級 ISP 對等互連",
+          "is_answer": true
+        },
+        {
+          "option": "依賴第 3 級 ISP"
+        },
+        {
+          "option": "為每個人支付交通費"
+        }
+      ]
+    },
+    {
+      "question": "哪個連接埠是 HTTPS 流量的標準連接埠？",
+      "options": [
+        {
+          "option": "22"
+        },
+        {
+          "option": "443",
+          "is_answer": true
+        },
+        {
+          "option": "25"
+        },
+        {
+          "option": "80"
+        }
+      ]
+    },
+    {
+      "question": "SSL/TLS 握手的主要目的是什麼？",
+      "options": [
+        {
+          "option": "建立安全通信參數",
+          "is_answer": true
+        },
+        {
+          "option": "壓縮資料包"
+        },
+        {
+          "option": "終止 TCP 連線"
+        },
+        {
+          "option": "更新瀏覽器快取"
+        }
+      ]
+    },
+    {
+      "question": "對稱會話金鑰在 HTTPS 中的作用是什麼？",
+      "options": [
+        {
+          "option": "對正在傳輸的實際資料進行加密",
+          "is_answer": true
+        },
+        {
+          "option": "用於儲存用戶密碼"
+        },
+        {
+          "option": "驗證伺服器身份"
+        },
+        {
+          "option": "執行初始握手"
+        }
+      ]
+    },
+    {
+      "question": "HSTS（HTTP 嚴格傳輸安全）的主要目的是什麼？",
+      "options": [
+        {
+          "option": "加密瀏覽器歷史記錄"
+        },
+        {
+          "option": "防止未經授權存取伺服器"
+        },
+        {
+          "option": "強制瀏覽器使用 HTTPS 而不是 HTTP",
+          "is_answer": true
+        },
+        {
+          "option": "加快 SSL 握手速度"
+        }
+      ]
+    },
+    {
+      "question": "TLS 中的伺服器驗證使用哪種加密方法？",
+      "options": [
+        {
+          "option": "隱寫術"
+        },
+        {
+          "option": "僅散列"
+        },
+        {
+          "option": "非對稱加密",
+          "is_answer": true
+        },
+        {
+          "option": "對稱加密"
+        }
+      ]
+    },
+    {
+      "question": "數位憑證在 TLS 握手期間驗證什麼？",
+      "options": [
+        {
+          "option": "網路速度"
+        },
+        {
+          "option": "瀏覽器版本"
+        },
+        {
+          "option": "伺服器的身份",
+          "is_answer": true
+        },
+        {
+          "option": "用戶的IP位址"
+        }
+      ]
+    },
+    {
+      "question": "HTTPS資料傳輸為什麼採用對稱加密？",
+      "options": [
+        {
+          "option": "比非對稱加密更安全"
+        },
+        {
+          "option": "它比非對稱加密更快",
+          "is_answer": true
+        },
+        {
+          "option": "它不需要鑰匙"
+        },
+        {
+          "option": "這是TCP協議所要求的"
+        }
+      ]
+    },
+    {
+      "question": "憑證授權單位 (CA) 的職能是什麼？",
+      "options": [
+        {
+          "option": "管理伺服器硬體"
+        },
+        {
+          "option": "封鎖惡意 IP 位址"
+        },
+        {
+          "option": "加密用戶的硬碟"
+        },
+        {
+          "option": "頒發和驗證數位證書",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果瀏覽器偵測到無效的 SSL 憑證會發生什麼事？",
+      "options": [
+        {
+          "option": "它會關閉計算機"
+        },
+        {
+          "option": "它忽略錯誤並繼續"
+        },
+        {
+          "option": "它向用戶顯示安全警告",
+          "is_answer": true
+        },
+        {
+          "option": "它會自動修復證書"
+        }
+      ]
+    },
+    {
+      "question": "TLS 取代了哪個協定？",
+      "options": [
+        {
+          "option": "文件傳輸協定"
+        },
+        {
+          "option": "SSL協議",
+          "is_answer": true
+        },
+        {
+          "option": "郵件傳輸協定"
+        },
+        {
+          "option": "HTTP協定"
+        }
+      ]
+    },
+    {
+      "question": "在 TLS 握手中，「Client Hello」訊息的用途是什麼？",
+      "options": [
+        {
+          "option": "請求文件下載"
+        },
+        {
+          "option": "啟動連線並建議密碼套件",
+          "is_answer": true
+        },
+        {
+          "option": "終止會話"
+        },
+        {
+          "option": "發送用戶密碼"
+        }
+      ]
+    },
+    {
+      "question": "SSL/TLS 上下文中的「密碼套件」是什麼？",
+      "options": [
+        {
+          "option": "硬體安全模組"
+        },
+        {
+          "option": "一種瀏覽器擴充"
+        },
+        {
+          "option": "被封鎖的網站列表"
+        },
+        {
+          "option": "一組安全通訊演算法",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTPS 相對於 HTTP 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "與舊硬體的兼容性"
+        },
+        {
+          "option": "更快的頁面載入速度"
+        },
+        {
+          "option": "資料加密和完整性",
+          "is_answer": true
+        },
+        {
+          "option": "更好的搜尋引擎排名"
+        }
+      ]
+    },
+    {
+      "question": "「完美前向保密」(PFS) 提供什麼？",
+      "options": [
+        {
+          "option": "如果私鑰洩露，則保護過去的會話",
+          "is_answer": true
+        },
+        {
+          "option": "伺服器硬碟加密"
+        },
+        {
+          "option": "自動恢復密碼"
+        },
+        {
+          "option": "更快的握手速度"
+        }
+      ]
+    },
+    {
+      "question": "TLS 中常用的對稱加密演算法有哪些？",
+      "options": [
+        {
+          "option": "AES",
+          "is_answer": true
+        },
+        {
+          "option": "電子CDSA"
+        },
+        {
+          "option": "迪菲-赫爾曼"
+        },
+        {
+          "option": "RSA"
+        }
+      ]
+    },
+    {
+      "question": "TLS 握手中「伺服器問候」訊息的用途是什麼？",
+      "options": [
+        {
+          "option": "關閉連接"
+        },
+        {
+          "option": "確認所選的密碼套件並發送證書",
+          "is_answer": true
+        },
+        {
+          "option": "請求用戶的信用卡"
+        },
+        {
+          "option": "ping 客戶端的 CPU"
+        }
+      ]
+    },
+    {
+      "question": "HSTS 可以防止什麼？",
+      "options": [
+        {
+          "option": "DDoS 攻擊"
+        },
+        {
+          "option": "SQL注入"
+        },
+        {
+          "option": "網路釣魚攻擊"
+        },
+        {
+          "option": "SSL 剝離攻擊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在基於 RSA 的標準 TLS 握手中，使用哪個金鑰來加密預主金鑰？",
+      "options": [
+        {
+          "option": "伺服器的私鑰"
+        },
+        {
+          "option": "會話金鑰"
+        },
+        {
+          "option": "客戶端的私鑰"
+        },
+        {
+          "option": "伺服器的公鑰",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SSL 和 TLS 之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "沒有什麼區別"
+        },
+        {
+          "option": "SSL 比 TLS 更快"
+        },
+        {
+          "option": "TLS 是 SSL 的現代、更安全的繼承者",
+          "is_answer": true
+        },
+        {
+          "option": "SSL 用於電子郵件，TLS 用於網絡"
+        }
+      ]
+    },
+    {
+      "question": "HTTPS 中「會話金鑰」的用途是什麼？",
+      "options": [
+        {
+          "option": "用於驗證使用者的登入"
+        },
+        {
+          "option": "永久儲存用戶數據"
+        },
+        {
+          "option": "識別瀏覽器類型"
+        },
+        {
+          "option": "在會話期間加密數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 的哪個功能允許透過單一 TCP 連線同時傳送多個請求和回應？",
+      "options": [
+        {
+          "option": "流量控制"
+        },
+        {
+          "option": "伺服器推播"
+        },
+        {
+          "option": "多路復用",
+          "is_answer": true
+        },
+        {
+          "option": "HPACK壓縮"
+        }
+      ]
+    },
+    {
+      "question": "HPACK 在 HTTP/2 的主要用途是什麼？",
+      "options": [
+        {
+          "option": "資料加密"
+        },
+        {
+          "option": "標頭壓縮",
+          "is_answer": true
+        },
+        {
+          "option": "伺服器推播優化"
+        },
+        {
+          "option": "連接復用"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/3 使用哪種傳輸層協定取代 TCP？",
+      "options": [
+        {
+          "option": "UDP協定"
+        },
+        {
+          "option": "奎克",
+          "is_answer": true
+        },
+        {
+          "option": "傳輸層安全協定"
+        },
+        {
+          "option": "SCTP"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 中伺服器推送的主要好處是什麼？",
+      "options": [
+        {
+          "option": "自動壓縮影像"
+        },
+        {
+          "option": "透過在客戶端請求資源之前發送資源來減少延遲",
+          "is_answer": true
+        },
+        {
+          "option": "減少伺服器CPU使用率"
+        },
+        {
+          "option": "加密資料包"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/3 解決了 TCP 隊頭阻塞的哪些問題？",
+      "options": [
+        {
+          "option": "增加頻寬"
+        },
+        {
+          "option": "加密標頭"
+        },
+        {
+          "option": "減少資料包大小"
+        },
+        {
+          "option": "透過在 QUIC 中使用獨立流來消除阻塞",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "QUIC 的底層傳輸協定是什麼？",
+      "options": [
+        {
+          "option": "ICMP"
+        },
+        {
+          "option": "UDP協定",
+          "is_answer": true
+        },
+        {
+          "option": "傳輸控制協定"
+        },
+        {
+          "option": "智慧財產"
+        }
+      ]
+    },
+    {
+      "question": "在 HTTP/2 中，標頭是如何被壓縮的？",
+      "options": [
+        {
+          "option": "使用Base64編碼"
+        },
+        {
+          "option": "使用GZIP壓縮"
+        },
+        {
+          "option": "使用HPACK演算法",
+          "is_answer": true
+        },
+        {
+          "option": "僅使用霍夫曼編碼"
+        }
+      ]
+    },
+    {
+      "question": "QUIC 協定的關鍵特性是什麼？",
+      "options": [
+        {
+          "option": "僅使用 HTTP/1.1"
+        },
+        {
+          "option": "0-RTT連線建立",
+          "is_answer": true
+        },
+        {
+          "option": "需要 TCP 握手"
+        },
+        {
+          "option": "不支援加密"
+        }
+      ]
+    },
+    {
+      "question": "以下關於 HTTP/2 多路復用的說法哪一項是正確的？",
+      "options": [
+        {
+          "option": "禁用標頭壓縮"
+        },
+        {
+          "option": "需要多個 TCP 連線"
+        },
+        {
+          "option": "僅適用於文字文件"
+        },
+        {
+          "option": "多個流共享同一個 TCP 連接",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTP/3 的主要目標是什麼？",
+      "options": [
+        {
+          "option": "替換 HTML"
+        },
+        {
+          "option": "禁用安全協議"
+        },
+        {
+          "option": "提高網路效能並減少延遲",
+          "is_answer": true
+        },
+        {
+          "option": "增加伺服器存儲"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 如何處理二進位訊框？",
+      "options": [
+        {
+          "option": "需要手動配置"
+        },
+        {
+          "option": "將所有資料轉換為 ASCII"
+        },
+        {
+          "option": "將訊息分成小的二進位幀",
+          "is_answer": true
+        },
+        {
+          "option": "使用基於文字的框架"
+        }
+      ]
+    },
+    {
+      "question": "如果 HTTP/2 中封包遺失，連線會發生什麼情況？",
+      "options": [
+        {
+          "option": "整個TCP連接被阻塞",
+          "is_answer": true
+        },
+        {
+          "option": "數據透過UDP重傳"
+        },
+        {
+          "option": "連線自動重置"
+        },
+        {
+          "option": "僅阻止受影響的流"
+        }
+      ]
+    },
+    {
+      "question": "HTTP/3 強制使用哪種協定？",
+      "options": [
+        {
+          "option": "SSL 2.0"
+        },
+        {
+          "option": "傳輸層安全協定1.3",
+          "is_answer": true
+        },
+        {
+          "option": "傳輸層安全協定1.0"
+        },
+        {
+          "option": "無加密"
+        }
+      ]
+    },
+    {
+      "question": "「流」概念在 HTTP/2 中的作用是什麼？",
+      "options": [
+        {
+          "option": "單一 TCP 封包"
+        },
+        {
+          "option": "伺服器端緩存"
+        },
+        {
+          "option": "一種頭部加密方法"
+        },
+        {
+          "option": "幀的獨立雙向流",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼在高損耗網路中 HTTP/3 被認為比 HTTP/2 更快？",
+      "options": [
+        {
+          "option": "因為它使用更大的資料包大小"
+        },
+        {
+          "option": "因為它刪除了所有標頭"
+        },
+        {
+          "option": "因為它使用更多的TCP連接"
+        },
+        {
+          "option": "因為 QUIC 獨立處理每個流的資料包遺失",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 中「流量控制」機制的目的是什麼？",
+      "options": [
+        {
+          "option": "提高CPU的速度"
+        },
+        {
+          "option": "壓縮影像"
+        },
+        {
+          "option": "防止發送者壓垮接收者",
+          "is_answer": true
+        },
+        {
+          "option": "管理伺服器端記憶體"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 QUIC 的功能？",
+      "options": [
+        {
+          "option": "停用多路復用"
+        },
+        {
+          "option": "連線遷移",
+          "is_answer": true
+        },
+        {
+          "option": "需要靜態IP"
+        },
+        {
+          "option": "僅支援 IPv4"
+        }
+      ]
+    },
+    {
+      "question": "在 HTTP/2 中，伺服器推送期間會發生什麼？",
+      "options": [
+        {
+          "option": "客戶端向伺服器推送數據"
+        },
+        {
+          "option": "伺服器壓縮整個資料庫"
+        },
+        {
+          "option": "伺服器在客戶端請求資源之前發送資源",
+          "is_answer": true
+        },
+        {
+          "option": "伺服器強制重置連接"
+        }
+      ]
+    },
+    {
+      "question": "使用 UDP 進行 QUIC 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "自動資料壓縮"
+        },
+        {
+          "option": "所有任務的 CPU 使用率較低"
+        },
+        {
+          "option": "比 TCP 更高的安全性"
+        },
+        {
+          "option": "靈活地實施自訂擁塞控制",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HTTP/2 使用哪種標頭壓縮技術？",
+      "options": [
+        {
+          "option": "LZ77"
+        },
+        {
+          "option": "放氣"
+        },
+        {
+          "option": "高壓包",
+          "is_answer": true
+        },
+        {
+          "option": "廣州郵遞區號"
+        }
+      ]
+    },
+    {
+      "question": "哪個元件負責解析 HTML 和 CSS 以在螢幕上顯示內容？",
+      "options": [
+        {
+          "option": "使用者介面後端"
+        },
+        {
+          "option": "渲染引擎",
+          "is_answer": true
+        },
+        {
+          "option": "網路層"
+        },
+        {
+          "option": "JavaScript引擎"
+        }
+      ]
+    },
+    {
+      "question": "Chrome 和 Edge 等基於 Chromium 的瀏覽器使用哪種 JavaScript 引擎？",
+      "options": [
+        {
+          "option": "V8",
+          "is_answer": true
+        },
+        {
+          "option": "脈輪"
+        },
+        {
+          "option": "JavaScript核心"
+        },
+        {
+          "option": "蜘蛛猴"
+        }
+      ]
+    },
+    {
+      "question": "瀏覽器引擎的主要功能是什麼？",
+      "options": [
+        {
+          "option": "執行 JavaScript 程式碼"
+        },
+        {
+          "option": "編排 UI 和渲染引擎之間的操作",
+          "is_answer": true
+        },
+        {
+          "option": "處理網路請求"
+        },
+        {
+          "option": "渲染圖形"
+        }
+      ]
+    },
+    {
+      "question": "Firefox 瀏覽器使用哪種渲染引擎？",
+      "options": [
+        {
+          "option": "眨眼"
+        },
+        {
+          "option": "三叉戟"
+        },
+        {
+          "option": "壁虎",
+          "is_answer": true
+        },
+        {
+          "option": "網路工具包"
+        }
+      ]
+    },
+    {
+      "question": "UI 後端元件在瀏覽器中處理什麼？",
+      "options": [
+        {
+          "option": "執行腳本"
+        },
+        {
+          "option": "解析 HTML 標籤"
+        },
+        {
+          "option": "繪製基本的小部件，例如組合框和視窗",
+          "is_answer": true
+        },
+        {
+          "option": "管理網路協定"
+        }
+      ]
+    },
+    {
+      "question": "Safari 瀏覽器採用哪一種渲染引擎？",
+      "options": [
+        {
+          "option": "壁虎"
+        },
+        {
+          "option": "急板"
+        },
+        {
+          "option": "網路工具包",
+          "is_answer": true
+        },
+        {
+          "option": "眨眼"
+        }
+      ]
+    },
+    {
+      "question": "網路元件在瀏覽器中的作用是什麼？",
+      "options": [
+        {
+          "option": "渲染字體"
+        },
+        {
+          "option": "處理 HTTP 請求和安全性協議",
+          "is_answer": true
+        },
+        {
+          "option": "解析 CSS 樣式"
+        },
+        {
+          "option": "執行 DOM 操作"
+        }
+      ]
+    },
+    {
+      "question": "現代 Chrome 和 Edge 瀏覽器使用哪種渲染引擎？",
+      "options": [
+        {
+          "option": "邊緣HTML"
+        },
+        {
+          "option": "網路工具包"
+        },
+        {
+          "option": "眨眼",
+          "is_answer": true
+        },
+        {
+          "option": "壁虎"
+        }
+      ]
+    },
+    {
+      "question": "DOM樹在渲染過程中的作用是什麼？",
+      "options": [
+        {
+          "option": "表示 HTML 文件的結構",
+          "is_answer": true
+        },
+        {
+          "option": "管理網路快取"
+        },
+        {
+          "option": "儲存 JavaScript 變數"
+        },
+        {
+          "option": "繪製 UI 按鈕"
+        }
+      ]
+    },
+    {
+      "question": "哪個元件負責在瀏覽器中執行 JavaScript 程式碼？",
+      "options": [
+        {
+          "option": "資料持久化"
+        },
+        {
+          "option": "使用者介面後端"
+        },
+        {
+          "option": "渲染引擎"
+        },
+        {
+          "option": "JavaScript引擎",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「Blink」引擎的起源是什麼？",
+      "options": [
+        {
+          "option": "網路工具包",
+          "is_answer": true
+        },
+        {
+          "option": "壁虎"
+        },
+        {
+          "option": "三叉戟"
+        },
+        {
+          "option": "急板"
+        }
+      ]
+    },
+    {
+      "question": "哪個過程涉及將 HTML 和 CSS 轉換為螢幕上的像素？",
+      "options": [
+        {
+          "option": "編譯"
+        },
+        {
+          "option": "解析"
+        },
+        {
+          "option": "網路"
+        },
+        {
+          "option": "渲染",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSSOM樹的主要任務是什麼？",
+      "options": [
+        {
+          "option": "代表CSS樣式規則",
+          "is_answer": true
+        },
+        {
+          "option": "執行 JavaScript"
+        },
+        {
+          "option": "處理網路請求"
+        },
+        {
+          "option": "儲存 HTML 標籤"
+        }
+      ]
+    },
+    {
+      "question": "哪個元件管理瀏覽器的歷史記錄和書籤？",
+      "options": [
+        {
+          "option": "JavaScript引擎"
+        },
+        {
+          "option": "渲染引擎"
+        },
+        {
+          "option": "使用者介面後端"
+        },
+        {
+          "option": "瀏覽器引擎",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "JS 引擎中「解釋器」的主要作用是什麼？",
+      "options": [
+        {
+          "option": "逐行執行程式碼",
+          "is_answer": true
+        },
+        {
+          "option": "將程式碼編譯為機器語言"
+        },
+        {
+          "option": "解析 HTML"
+        },
+        {
+          "option": "優化記憶體使用"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是現代瀏覽器架構的共同特徵？",
+      "options": [
+        {
+          "option": "單線程執行"
+        },
+        {
+          "option": "多進程架構",
+          "is_answer": true
+        },
+        {
+          "option": "靜態記憶體分配"
+        },
+        {
+          "option": "沒有網路支援"
+        }
+      ]
+    },
+    {
+      "question": "渲染中「佈局」階段的作用是什麼？",
+      "options": [
+        {
+          "option": "下載圖片"
+        },
+        {
+          "option": "計算元素的位置和大小",
+          "is_answer": true
+        },
+        {
+          "option": "執行 JavaScript"
+        },
+        {
+          "option": "解析 HTML"
+        }
+      ]
+    },
+    {
+      "question": "哪個元件負責儲存 cookie 和本機儲存等資料？",
+      "options": [
+        {
+          "option": "網路"
+        },
+        {
+          "option": "渲染引擎"
+        },
+        {
+          "option": "資料持久化",
+          "is_answer": true
+        },
+        {
+          "option": "使用者介面後端"
+        }
+      ]
+    },
+    {
+      "question": "渲染中「繪畫」階段的主要目的是什麼？",
+      "options": [
+        {
+          "option": "解析 HTML 結構"
+        },
+        {
+          "option": "運行 JavaScript"
+        },
+        {
+          "option": "取得外部資源"
+        },
+        {
+          "option": "將佈局轉換為螢幕上的像素",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個瀏覽器引擎以其“Quantum”專案而聞名？",
+      "options": [
+        {
+          "option": "三叉戟"
+        },
+        {
+          "option": "壁虎",
+          "is_answer": true
+        },
+        {
+          "option": "眨眼"
+        },
+        {
+          "option": "網路工具包"
+        }
+      ]
+    },
+    {
+      "question": "哪個 HTTP 狀態碼表示請求已成功並且已建立新資源？",
+      "options": [
+        {
+          "option": "201 已建立",
+          "is_answer": true
+        },
+        {
+          "option": "200 好"
+        },
+        {
+          "option": "202 已接受"
+        },
+        {
+          "option": "204 沒有內容"
+        }
+      ]
+    },
+    {
+      "question": "404 Not Found 狀態碼代表什麼？",
+      "options": [
+        {
+          "option": "請求格式錯誤"
+        },
+        {
+          "option": "伺服器因維護而停機"
+        },
+        {
+          "option": "客戶端未授權"
+        },
+        {
+          "option": "伺服器找不到所要求的資源",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當伺服器因過載或維護而暫時無法處理請求時，會傳回哪個狀態碼？",
+      "options": [
+        {
+          "option": "503 服務不可用",
+          "is_answer": true
+        },
+        {
+          "option": "500 內部伺服器錯誤"
+        },
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "502 網關錯誤"
+        }
+      ]
+    },
+    {
+      "question": "301 永久移動狀態代碼的意義是什麼？",
+      "options": [
+        {
+          "option": "此資源已被指派一個新的永久 URI",
+          "is_answer": true
+        },
+        {
+          "option": "資源已刪除"
+        },
+        {
+          "option": "資源暫時移動"
+        },
+        {
+          "option": "請求被重定向到緩存"
+        }
+      ]
+    },
+    {
+      "question": "哪個狀態碼表示請求成功，但沒有回傳內容？",
+      "options": [
+        {
+          "option": "201 已建立"
+        },
+        {
+          "option": "202 已接受"
+        },
+        {
+          "option": "204 沒有內容",
+          "is_answer": true
+        },
+        {
+          "option": "200 好"
+        }
+      ]
+    },
+    {
+      "question": "401 未授權狀態碼是什麼意思？",
+      "options": [
+        {
+          "option": "伺服器拒絕授權請求"
+        },
+        {
+          "option": "該請求需要用戶身份驗證",
+          "is_answer": true
+        },
+        {
+          "option": "該資源已被禁止"
+        },
+        {
+          "option": "找不到伺服器"
+        }
+      ]
+    },
+    {
+      "question": "哪個狀態碼表示一般伺服器端錯誤？",
+      "options": [
+        {
+          "option": "503 服務不可用"
+        },
+        {
+          "option": "500 內部伺服器錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "400 錯誤請求"
+        },
+        {
+          "option": "502 網關錯誤"
+        }
+      ]
+    },
+    {
+      "question": "403 Forbidden 狀態碼表示什麼？",
+      "options": [
+        {
+          "option": "伺服器超載"
+        },
+        {
+          "option": "伺服器理解該請求但拒絕授權",
+          "is_answer": true
+        },
+        {
+          "option": "用戶未經身份驗證"
+        },
+        {
+          "option": "該頁面不存在"
+        }
+      ]
+    },
+    {
+      "question": "哪個狀態碼用於暫時重定向？",
+      "options": [
+        {
+          "option": "302 找到",
+          "is_answer": true
+        },
+        {
+          "option": "第301章 永久搬家"
+        },
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "200 好"
+        }
+      ]
+    },
+    {
+      "question": "400 錯誤請求狀態代碼是什麼意思？",
+      "options": [
+        {
+          "option": "由於客戶端錯誤，伺服器無法處理請求",
+          "is_answer": true
+        },
+        {
+          "option": "資源已移動"
+        },
+        {
+          "option": "伺服器宕機了"
+        },
+        {
+          "option": "該請求未經授權"
+        }
+      ]
+    },
+    {
+      "question": "哪個狀態代碼表明伺服器在充當網關或代理時從上游伺服器收到了無效回應？",
+      "options": [
+        {
+          "option": "502 網關錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "503 服務不可用"
+        },
+        {
+          "option": "500 內部伺服器錯誤"
+        }
+      ]
+    },
+    {
+      "question": "哪一類 HTTP 狀態碼代表資訊回應？",
+      "options": [
+        {
+          "option": "4xx"
+        },
+        {
+          "option": "1xx",
+          "is_answer": true
+        },
+        {
+          "option": "3xx"
+        },
+        {
+          "option": "2xx"
+        }
+      ]
+    },
+    {
+      "question": "成功的 HTTP 請求的標準狀態代碼是什麼？",
+      "options": [
+        {
+          "option": "200 好",
+          "is_answer": true
+        },
+        {
+          "option": "201 已建立"
+        },
+        {
+          "option": "第301章 永久搬家"
+        },
+        {
+          "option": "204 沒有內容"
+        }
+      ]
+    },
+    {
+      "question": "哪個狀態代碼範圍用於客戶端錯誤？",
+      "options": [
+        {
+          "option": "2xx"
+        },
+        {
+          "option": "1xx"
+        },
+        {
+          "option": "5xx"
+        },
+        {
+          "option": "4xx",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個狀態代碼範圍用於伺服器端錯誤？",
+      "options": [
+        {
+          "option": "4xx"
+        },
+        {
+          "option": "2xx"
+        },
+        {
+          "option": "5xx",
+          "is_answer": true
+        },
+        {
+          "option": "1xx"
+        }
+      ]
+    },
+    {
+      "question": "3xx範圍的狀態碼一般表示什麼？",
+      "options": [
+        {
+          "option": "成功"
+        },
+        {
+          "option": "客戶端錯誤"
+        },
+        {
+          "option": "伺服器錯誤"
+        },
+        {
+          "option": "重定向",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果伺服器回傳 200 OK，這代表什麼？",
+      "options": [
+        {
+          "option": "請求被重定向"
+        },
+        {
+          "option": "請求成功",
+          "is_answer": true
+        },
+        {
+          "option": "請求失敗"
+        },
+        {
+          "option": "伺服器正忙"
+        }
+      ]
+    },
+    {
+      "question": "當客戶端無權存取資源時傳回哪個狀態代碼？",
+      "options": [
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "401 未經授權",
+          "is_answer": true
+        },
+        {
+          "option": "403 禁忌"
+        },
+        {
+          "option": "500 內部伺服器錯誤"
+        }
+      ]
+    },
+    {
+      "question": "1xx 狀態碼範圍的主要用途是什麼？",
+      "options": [
+        {
+          "option": "資訊性回應",
+          "is_answer": true
+        },
+        {
+          "option": "重定向訊息"
+        },
+        {
+          "option": "成功回應"
+        },
+        {
+          "option": "錯誤訊息"
+        }
+      ]
+    },
+    {
+      "question": "哪個狀態代碼表示伺服器遇到了意外情況，導致其無法滿足請求？",
+      "options": [
+        {
+          "option": "503 服務不可用"
+        },
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "500 內部伺服器錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "400 錯誤請求"
+        }
+      ]
+    },
+    {
+      "question": "哪個屬性阻止客戶端腳本存取 cookie？",
+      "options": [
+        {
+          "option": "同一站點"
+        },
+        {
+          "option": "路徑"
+        },
+        {
+          "option": "安全"
+        },
+        {
+          "option": "僅HTTP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種儲存機制沒有過期時間並且在瀏覽器關閉後仍然存在？",
+      "options": [
+        {
+          "option": "本地儲存",
+          "is_answer": true
+        },
+        {
+          "option": "緩存API"
+        },
+        {
+          "option": "餅乾"
+        },
+        {
+          "option": "會話存儲"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SameSite cookie 屬性值將 cookie 限制為僅適用於第一方上下文？",
+      "options": [
+        {
+          "option": "鬆懈"
+        },
+        {
+          "option": "預設"
+        },
+        {
+          "option": "無"
+        },
+        {
+          "option": "嚴格",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "快取 API 的主要目的是什麼？",
+      "options": [
+        {
+          "option": "儲存大型二進位檔案"
+        },
+        {
+          "option": "儲存小型鍵值對"
+        },
+        {
+          "option": "儲存用戶會話數據"
+        },
+        {
+          "option": "儲存網路請求和回應對",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種儲存類型最適合大量結構化資料？",
+      "options": [
+        {
+          "option": "索引資料庫",
+          "is_answer": true
+        },
+        {
+          "option": "本地儲存"
+        },
+        {
+          "option": "會話存儲"
+        },
+        {
+          "option": "餅乾"
+        }
+      ]
+    },
+    {
+      "question": "當瀏覽器選項卡關閉時，SessionStorage 資料會發生什麼？",
+      "options": [
+        {
+          "option": "已刪除",
+          "is_answer": true
+        },
+        {
+          "option": "它持續存在"
+        },
+        {
+          "option": "已移至本機儲存"
+        },
+        {
+          "option": "它是加密的"
+        }
+      ]
+    },
+    {
+      "question": "哪個標誌確保 cookie 僅透過加密的 HTTPS 連線傳送？",
+      "options": [
+        {
+          "option": "同一站點"
+        },
+        {
+          "option": "僅HTTP"
+        },
+        {
+          "option": "安全",
+          "is_answer": true
+        },
+        {
+          "option": "網域"
+        }
+      ]
+    },
+    {
+      "question": "大多數瀏覽器中 LocalStorage 的典型儲存限制是多少？",
+      "options": [
+        {
+          "option": "100KB"
+        },
+        {
+          "option": "5MB - 10MB",
+          "is_answer": true
+        },
+        {
+          "option": "1KB"
+        },
+        {
+          "option": "1GB"
+        }
+      ]
+    },
+    {
+      "question": "IndexedDB是基於哪種資料模型？",
+      "options": [
+        {
+          "option": "物件導向",
+          "is_answer": true
+        },
+        {
+          "option": "關係型"
+        },
+        {
+          "option": "網路"
+        },
+        {
+          "option": "分層的"
+        }
+      ]
+    },
+    {
+      "question": "哪個 API 允許 Web 應用程式快取資源以供離線使用？",
+      "options": [
+        {
+          "option": "緩存API",
+          "is_answer": true
+        },
+        {
+          "option": "索引資料庫"
+        },
+        {
+          "option": "餅乾"
+        },
+        {
+          "option": "本地儲存"
+        }
+      ]
+    },
+    {
+      "question": "單一 cookie 的最大尺寸是多少？",
+      "options": [
+        {
+          "option": "100KB"
+        },
+        {
+          "option": "1MB"
+        },
+        {
+          "option": "10MB"
+        },
+        {
+          "option": "4KB",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種儲存機製本質上是同步的？",
+      "options": [
+        {
+          "option": "本地儲存",
+          "is_answer": true
+        },
+        {
+          "option": "緩存API"
+        },
+        {
+          "option": "WebSQL"
+        },
+        {
+          "option": "索引資料庫"
+        }
+      ]
+    },
+    {
+      "question": "如果請求是頂級導航，哪個 SameSite 屬性值允許透過跨站點請求發送 cookie？",
+      "options": [
+        {
+          "option": "嚴格"
+        },
+        {
+          "option": "鬆懈",
+          "is_answer": true
+        },
+        {
+          "option": "預設"
+        },
+        {
+          "option": "無"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項不是現代瀏覽器中的有效儲存機制？",
+      "options": [
+        {
+          "option": "索引資料庫"
+        },
+        {
+          "option": "會話存儲"
+        },
+        {
+          "option": "全域存儲",
+          "is_answer": true
+        },
+        {
+          "option": "本地儲存"
+        }
+      ]
+    },
+    {
+      "question": "LocalStorage 和 SessionStorage 之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "儲存容量"
+        },
+        {
+          "option": "到期時間",
+          "is_answer": true
+        },
+        {
+          "option": "資料格式"
+        },
+        {
+          "option": "安全等級"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種方法從 LocalStorage 中刪除項目？",
+      "options": [
+        {
+          "option": "清除項目()"
+        },
+        {
+          "option": "刪除項目()"
+        },
+        {
+          "option": "刪除項目()",
+          "is_answer": true
+        },
+        {
+          "option": "刪除項目()"
+        }
+      ]
+    },
+    {
+      "question": "IndexedDB 操作主要是：",
+      "options": [
+        {
+          "option": "非同步",
+          "is_answer": true
+        },
+        {
+          "option": "阻塞"
+        },
+        {
+          "option": "同步"
+        },
+        {
+          "option": "螺紋鎖固"
+        }
+      ]
+    },
+    {
+      "question": "哪個標頭用於從伺服器設定 cookie？",
+      "options": [
+        {
+          "option": "Cookie 集"
+        },
+        {
+          "option": "新增Cookie"
+        },
+        {
+          "option": "設定Cookie",
+          "is_answer": true
+        },
+        {
+          "option": "儲存Cookie"
+        }
+      ]
+    },
+    {
+      "question": "SessionStorage 的範圍是什麼？",
+      "options": [
+        {
+          "option": "每個瀏覽器實例"
+        },
+        {
+          "option": "每個選項卡/視窗",
+          "is_answer": true
+        },
+        {
+          "option": "每個域"
+        },
+        {
+          "option": "每個使用者帳戶"
+        }
+      ]
+    },
+    {
+      "question": "哪種儲存機制最適合儲存大型二進位物件（例如影像或 blob）？",
+      "options": [
+        {
+          "option": "餅乾"
+        },
+        {
+          "option": "索引資料庫",
+          "is_answer": true
+        },
+        {
+          "option": "本地儲存"
+        },
+        {
+          "option": "會話存儲"
+        }
+      ]
+    },
+    {
+      "question": "哪個 HTML5 元素用來定義文件的主要內容？",
+      "options": [
+        {
+          "option": "主要",
+          "is_answer": true
+        },
+        {
+          "option": "標頭"
+        },
+        {
+          "option": "部分"
+        },
+        {
+          "option": "文章"
+        }
+      ]
+    },
+    {
+      "question": "<video> 標籤中使用哪個屬性來顯示瀏覽器提供的播放控制項？",
+      "options": [
+        {
+          "option": "自動播放"
+        },
+        {
+          "option": "控制",
+          "is_answer": true
+        },
+        {
+          "option": "循環"
+        },
+        {
+          "option": "靜音"
+        }
+      ]
+    },
+    {
+      "question": "哪一個 HTML5 元素是專門為獨立、自包含的內容而設計的？",
+      "options": [
+        {
+          "option": "分割區"
+        },
+        {
+          "option": "部分"
+        },
+        {
+          "option": "文章",
+          "is_answer": true
+        },
+        {
+          "option": "放在一邊"
+        }
+      ]
+    },
+    {
+      "question": "HTML5 中 <canvas> 元素的主要用途是什麼？",
+      "options": [
+        {
+          "option": "嵌入外部文檔"
+        },
+        {
+          "option": "透過腳本繪製圖形",
+          "is_answer": true
+        },
+        {
+          "option": "播放音訊檔案"
+        },
+        {
+          "option": "建立表單輸入"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種輸入類型來收集 HTML5 表單中的電子郵件地址？",
+      "options": [
+        {
+          "option": "電子郵件",
+          "is_answer": true
+        },
+        {
+          "option": "網址"
+        },
+        {
+          "option": "文字"
+        },
+        {
+          "option": "搜尋"
+        }
+      ]
+    },
+    {
+      "question": "哪種語意標籤最適合導航連結？",
+      "options": [
+        {
+          "option": "頁尾"
+        },
+        {
+          "option": "導航",
+          "is_answer": true
+        },
+        {
+          "option": "部分"
+        },
+        {
+          "option": "標頭"
+        }
+      ]
+    },
+    {
+      "question": "<audio> 標籤中的哪個屬性可確保音訊自動開始播放？",
+      "options": [
+        {
+          "option": "預載"
+        },
+        {
+          "option": "循環"
+        },
+        {
+          "option": "控制"
+        },
+        {
+          "option": "自動播放",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種 HTML5 輸入類型提供滑桿控制項？",
+      "options": [
+        {
+          "option": "複選框"
+        },
+        {
+          "option": "數量"
+        },
+        {
+          "option": "文字"
+        },
+        {
+          "option": "範圍",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "<aside> 標籤的用途是什麼？",
+      "options": [
+        {
+          "option": "定義頁面的頁腳"
+        },
+        {
+          "option": "定義主要內容以外的內容",
+          "is_answer": true
+        },
+        {
+          "option": "突出顯示重要文本"
+        },
+        {
+          "option": "建立側邊欄導航"
+        }
+      ]
+    },
+    {
+      "question": "哪個屬性用於使表單中的輸入欄位成為必填欄位？",
+      "options": [
+        {
+          "option": "自動對焦"
+        },
+        {
+          "option": "殘障人士"
+        },
+        {
+          "option": "只讀"
+        },
+        {
+          "option": "必填",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個元素用於將文件中的相關內容分組？",
+      "options": [
+        {
+          "option": "放在一邊"
+        },
+        {
+          "option": "標頭"
+        },
+        {
+          "option": "部分",
+          "is_answer": true
+        },
+        {
+          "option": "導航"
+        }
+      ]
+    },
+    {
+      "question": "哪一種輸入類型最適合選擇日期？",
+      "options": [
+        {
+          "option": "日期",
+          "is_answer": true
+        },
+        {
+          "option": "日曆"
+        },
+        {
+          "option": "文字"
+        },
+        {
+          "option": "日期時間"
+        }
+      ]
+    },
+    {
+      "question": "<video> 'poster' 屬性有什麼作用？",
+      "options": [
+        {
+          "option": "在影片播放前顯示影像",
+          "is_answer": true
+        },
+        {
+          "option": "將影片靜音"
+        },
+        {
+          "option": "設定影片縮圖"
+        },
+        {
+          "option": "循環播放視頻"
+        }
+      ]
+    },
+    {
+      "question": "哪個標籤用來定義文件或部分的頁尾？",
+      "options": [
+        {
+          "option": "結束"
+        },
+        {
+          "option": "部分"
+        },
+        {
+          "option": "底部"
+        },
+        {
+          "option": "頁尾",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "密碼欄位使用哪種輸入類型來屏蔽字元？",
+      "options": [
+        {
+          "option": "隱藏的"
+        },
+        {
+          "option": "秘密"
+        },
+        {
+          "option": "文字"
+        },
+        {
+          "option": "密碼",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 HTML5 元素用來定義文件或部分的標題？",
+      "options": [
+        {
+          "option": "頭"
+        },
+        {
+          "option": "導航"
+        },
+        {
+          "option": "頂部"
+        },
+        {
+          "option": "標頭",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個屬性允許在輸入 type='file' 中選擇多個檔案？",
+      "options": [
+        {
+          "option": "文件"
+        },
+        {
+          "option": "許多"
+        },
+        {
+          "option": "陣列"
+        },
+        {
+          "option": "多個",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "<datalist> 元素的用途是什麼？",
+      "options": [
+        {
+          "option": "建立下拉式選單"
+        },
+        {
+          "option": "顯示項目列表"
+        },
+        {
+          "option": "將資料儲存在本地"
+        },
+        {
+          "option": "提供輸入的自動完成列表",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個屬性用來指定輸入驗證的正規表示式？",
+      "options": [
+        {
+          "option": "正規表示式"
+        },
+        {
+          "option": "檢查"
+        },
+        {
+          "option": "圖案",
+          "is_answer": true
+        },
+        {
+          "option": "驗證"
+        }
+      ]
+    },
+    {
+      "question": "哪個元素用來定義內容中的主題中斷？",
+      "options": [
+        {
+          "option": "br"
+        },
+        {
+          "option": "打破"
+        },
+        {
+          "option": "線"
+        },
+        {
+          "option": "小時",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 CSS 選擇器具有最高的特異性？",
+      "options": [
+        {
+          "option": "內聯樣式",
+          "is_answer": true
+        },
+        {
+          "option": "ID選擇器"
+        },
+        {
+          "option": "類別選擇器"
+        },
+        {
+          "option": "元素選擇器"
+        }
+      ]
+    },
+    {
+      "question": "哪個屬性用於變更 Flex 容器中 Flex 項目之間的間距？",
+      "options": [
+        {
+          "option": "保證金"
+        },
+        {
+          "option": "間距"
+        },
+        {
+          "option": "差距",
+          "is_answer": true
+        },
+        {
+          "option": "填充"
+        }
+      ]
+    },
+    {
+      "question": "在 CSS 盒子模型中，哪個屬性位於邊框內部但內容外部？",
+      "options": [
+        {
+          "option": "概要"
+        },
+        {
+          "option": "填充",
+          "is_answer": true
+        },
+        {
+          "option": "邊框間距"
+        },
+        {
+          "option": "保證金"
+        }
+      ]
+    },
+    {
+      "question": "哪個 CSS 網格屬性定義了列的大小？",
+      "options": [
+        {
+          "option": "網格佈局"
+        },
+        {
+          "option": "列大小"
+        },
+        {
+          "option": "網格列"
+        },
+        {
+          "option": "網格模板列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSS 中「position」屬性的預設值是多少？",
+      "options": [
+        {
+          "option": "親戚"
+        },
+        {
+          "option": "靜態的",
+          "is_answer": true
+        },
+        {
+          "option": "絕對的"
+        },
+        {
+          "option": "固定的"
+        }
+      ]
+    },
+    {
+      "question": "哪個媒體查詢功能檢查視窗的寬度？",
+      "options": [
+        {
+          "option": "最大高度"
+        },
+        {
+          "option": "螢幕尺寸"
+        },
+        {
+          "option": "裝置寬度"
+        },
+        {
+          "option": "最小寬度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 CSS 屬性用於在 Flexbox 中沿橫軸對齊項目？",
+      "options": [
+        {
+          "option": "彈性對齊"
+        },
+        {
+          "option": "證明內容合理"
+        },
+        {
+          "option": "對齊內容"
+        },
+        {
+          "option": "對齊項目",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個選擇器針對具有特定 ID 的元素？",
+      "options": [
+        {
+          "option": ".className"
+        },
+        {
+          "option": "*"
+        },
+        {
+          "option": "元素名稱"
+        },
+        {
+          "option": "#id名稱",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSS 網格中的「fr」單位代表什麼？",
+      "options": [
+        {
+          "option": "小數單位",
+          "is_answer": true
+        },
+        {
+          "option": "可用空間"
+        },
+        {
+          "option": "靈活排"
+        },
+        {
+          "option": "固定比例"
+        }
+      ]
+    },
+    {
+      "question": "哪個屬性使元素不可見但在佈局中保留其空間？",
+      "options": [
+        {
+          "option": "z 索引：-1"
+        },
+        {
+          "option": "顯示：無"
+        },
+        {
+          "option": "可見性：隱藏",
+          "is_answer": true
+        },
+        {
+          "option": "不透明度：0"
+        }
+      ]
+    },
+    {
+      "question": "哪個 CSS 屬性控制定位元素的堆疊順序？",
+      "options": [
+        {
+          "option": "層序"
+        },
+        {
+          "option": "位置索引"
+        },
+        {
+          "option": "堆疊順序"
+        },
+        {
+          "option": "z 索引",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“display”屬性的哪個值會建立一個彈性容器？",
+      "options": [
+        {
+          "option": "內聯"
+        },
+        {
+          "option": "區塊"
+        },
+        {
+          "option": "網格"
+        },
+        {
+          "option": "彎曲",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當滑鼠懸停在某個元素上時，哪個 CSS 偽類以該元素為目標？",
+      "options": [
+        {
+          "option": "：活躍"
+        },
+        {
+          "option": "：懸停",
+          "is_answer": true
+        },
+        {
+          "option": "：焦點"
+        },
+        {
+          "option": "：訪問過"
+        }
+      ]
+    },
+    {
+      "question": "「box-sizing: border-box」屬性的用途是什麼？",
+      "options": [
+        {
+          "option": "為寬度新增邊距"
+        },
+        {
+          "option": "刪除邊框"
+        },
+        {
+          "option": "包括寬度內邊距和邊框",
+          "is_answer": true
+        },
+        {
+          "option": "設定框陰影"
+        }
+      ]
+    },
+    {
+      "question": "哪個屬性用於更改文字顏色？",
+      "options": [
+        {
+          "option": "顏色",
+          "is_answer": true
+        },
+        {
+          "option": "字體顏色"
+        },
+        {
+          "option": "文字顏色"
+        },
+        {
+          "option": "前景"
+        }
+      ]
+    },
+    {
+      "question": "哪一個 CSS 單位是相對於根元素的字體大小的？",
+      "options": [
+        {
+          "option": "維赫"
+        },
+        {
+          "option": "雷姆",
+          "is_answer": true
+        },
+        {
+          "option": "嗯"
+        },
+        {
+          "option": "像素"
+        }
+      ]
+    },
+    {
+      "question": "哪個屬性定義元素邊框之外的空間？",
+      "options": [
+        {
+          "option": "概要"
+        },
+        {
+          "option": "邊框間距"
+        },
+        {
+          "option": "填充"
+        },
+        {
+          "option": "保證金",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 CSS 選擇器選擇頁面上的所有元素？",
+      "options": [
+        {
+          "option": "*",
+          "is_answer": true
+        },
+        {
+          "option": "身體"
+        },
+        {
+          "option": "html"
+        },
+        {
+          "option": "全部"
+        }
+      ]
+    },
+    {
+      "question": "哪個屬性用來使文字變為粗體？",
+      "options": [
+        {
+          "option": "粗體"
+        },
+        {
+          "option": "字體樣式"
+        },
+        {
+          "option": "字體粗細",
+          "is_answer": true
+        },
+        {
+          "option": "文字權重"
+        }
+      ]
+    },
+    {
+      "question": "哪個 CSS 屬性用來建立圓角？",
+      "options": [
+        {
+          "option": "圓角"
+        },
+        {
+          "option": "角半徑"
+        },
+        {
+          "option": "邊界半徑",
+          "is_answer": true
+        },
+        {
+          "option": "邊框圓形"
+        }
+      ]
+    },
+    {
+      "question": "當初始 HTML 文件完全載入和解析後會觸發哪個事件？",
+      "options": [
+        {
+          "option": "DOM內容已載入",
+          "is_answer": true
+        },
+        {
+          "option": "解除安裝前"
+        },
+        {
+          "option": "就緒狀態改變"
+        },
+        {
+          "option": "負載"
+        }
+      ]
+    },
+    {
+      "question": "透過 addEventListener 新增的事件偵聽器的預設階段是什麼？",
+      "options": [
+        {
+          "option": "冒泡",
+          "is_answer": true
+        },
+        {
+          "option": "無"
+        },
+        {
+          "option": "捕捉"
+        },
+        {
+          "option": "目標"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種方法來阻止事件在 DOM 樹上進一步傳播？",
+      "options": [
+        {
+          "option": "防止預設()"
+        },
+        {
+          "option": "取消氣泡()"
+        },
+        {
+          "option": "停止立即傳播()"
+        },
+        {
+          "option": "停止傳播()",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "事件委託的主要好處是什麼？",
+      "options": [
+        {
+          "option": "防止預設瀏覽器行為"
+        },
+        {
+          "option": "更快的 DOM 渲染"
+        },
+        {
+          "option": "啟用事件捕獲"
+        },
+        {
+          "option": "透過附加較少的偵聽器來提高記憶體效率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "事件物件的哪個屬性引用觸發事件的元素？",
+      "options": [
+        {
+          "option": "目前目標"
+        },
+        {
+          "option": "目標",
+          "is_answer": true
+        },
+        {
+          "option": "來源元素"
+        },
+        {
+          "option": "原始目標"
+        }
+      ]
+    },
+    {
+      "question": "哪個物件代表 DOM 層次結構中的瀏覽器視窗？",
+      "options": [
+        {
+          "option": "窗戶",
+          "is_answer": true
+        },
+        {
+          "option": "文件"
+        },
+        {
+          "option": "螢幕"
+        },
+        {
+          "option": "導航員"
+        }
+      ]
+    },
+    {
+      "question": "PreventDefault() 的作用是什麼？",
+      "options": [
+        {
+          "option": "停止事件冒泡"
+        },
+        {
+          "option": "刪除事件監聽器"
+        },
+        {
+          "option": "取消事件的預設操作",
+          "is_answer": true
+        },
+        {
+          "option": "阻止腳本執行"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種方法在 DOM 中建立新元素？",
+      "options": [
+        {
+          "option": "文件.newNode()"
+        },
+        {
+          "option": "document.appendChild()"
+        },
+        {
+          "option": "文檔.createElement()",
+          "is_answer": true
+        },
+        {
+          "option": "文件.createNode()"
+        }
+      ]
+    },
+    {
+      "question": "在事件傳播模型中，階段的順序是什麼？",
+      "options": [
+        {
+          "option": "捕獲、目標、冒泡",
+          "is_answer": true
+        },
+        {
+          "option": "目標、捕獲、冒泡"
+        },
+        {
+          "option": "捕獲、冒泡、目標"
+        },
+        {
+          "option": "冒泡、目標、捕獲"
+        }
+      ]
+    },
+    {
+      "question": "哪個屬性會傳回元素及其所有後代的文字內容？",
+      "options": [
+        {
+          "option": "文字內容",
+          "is_answer": true
+        },
+        {
+          "option": "內部文字"
+        },
+        {
+          "option": "內部HTML"
+        },
+        {
+          "option": "節點值"
+        }
+      ]
+    },
+    {
+      "question": "如何刪除事件監聽器？",
+      "options": [
+        {
+          "option": "移除事件監聽器()",
+          "is_answer": true
+        },
+        {
+          "option": "刪除事件監聽器()"
+        },
+        {
+          "option": "關閉（）"
+        },
+        {
+          "option": "清除事件監聽器()"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種方法來選擇與 CSS 選擇器相符的第一個元素？",
+      "options": [
+        {
+          "option": "查詢選擇器()",
+          "is_answer": true
+        },
+        {
+          "option": "查詢選擇器全部()"
+        },
+        {
+          "option": "getElementsByClassName()"
+        },
+        {
+          "option": "getElementById()"
+        }
+      ]
+    },
+    {
+      "question": "innerHTML 和 textContent 有什麼差別？",
+      "options": [
+        {
+          "option": "innerHTML 解析 HTML 標籤，textContent 不解析",
+          "is_answer": true
+        },
+        {
+          "option": "innerHTML 比 textContent 更快"
+        },
+        {
+          "option": "textContent 解析 HTML 標籤，innerHTML 不解析"
+        },
+        {
+          "option": "它們是相同的"
+        }
+      ]
+    },
+    {
+      "question": "使用視窗物件的哪個屬性來存取文件？",
+      "options": [
+        {
+          "option": "根"
+        },
+        {
+          "option": "身體"
+        },
+        {
+          "option": "文件",
+          "is_answer": true
+        },
+        {
+          "option": "DOM"
+        }
+      ]
+    },
+    {
+      "question": "Event 物件中的「bubbles」屬性表示什麼？",
+      "options": [
+        {
+          "option": "活動是否取消"
+        },
+        {
+          "option": "活動階段"
+        },
+        {
+          "option": "事件是否在 DOM 中冒泡",
+          "is_answer": true
+        },
+        {
+          "option": "事件是否可信"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種方法將節點插入父節點的最後一個子節點？",
+      "options": [
+        {
+          "option": "替換子物件()"
+        },
+        {
+          "option": "刪除子物件()"
+        },
+        {
+          "option": "追加子物件()",
+          "is_answer": true
+        },
+        {
+          "option": "在()之前插入"
+        }
+      ]
+    },
+    {
+      "question": "addEventListener 中「捕獲」選項的用途是什麼？",
+      "options": [
+        {
+          "option": "在捕獲階段觸發事件",
+          "is_answer": true
+        },
+        {
+          "option": "在冒泡階段觸發事件"
+        },
+        {
+          "option": "停止事件傳播"
+        },
+        {
+          "option": "防止事件冒泡"
+        }
+      ]
+    },
+    {
+      "question": "哪個屬性回傳指定節點的父節點？",
+      "options": [
+        {
+          "option": "孩子們"
+        },
+        {
+          "option": "父元素"
+        },
+        {
+          "option": "子節點"
+        },
+        {
+          "option": "父節點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "透過getElementById存取不存在的元素會產生什麼結果？",
+      "options": [
+        {
+          "option": "假的"
+        },
+        {
+          "option": "空",
+          "is_answer": true
+        },
+        {
+          "option": "錯誤"
+        },
+        {
+          "option": "未定義"
+        }
+      ]
+    },
+    {
+      "question": "當元素失去焦點時會觸發哪個事件？",
+      "options": [
+        {
+          "option": "聚焦"
+        },
+        {
+          "option": "輸入"
+        },
+        {
+          "option": "模糊",
+          "is_answer": true
+        },
+        {
+          "option": "改變"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 JavaScript 事件循環中的微任務？",
+      "options": [
+        {
+          "option": "設定超時回調"
+        },
+        {
+          "option": "輸入/輸出操作"
+        },
+        {
+          "option": "Promise 解析回調",
+          "is_answer": true
+        },
+        {
+          "option": "設定間隔回調"
+        }
+      ]
+    },
+    {
+      "question": "XMLHttpRequest 和 Fetch API 之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "默认情况下Fetch是同步的"
+        },
+        {
+          "option": "Fetch 使用 Promises，而 XHR 使用回调",
+          "is_answer": true
+        },
+        {
+          "option": "Fetch 無法處理 JSON"
+        },
+        {
+          "option": "XHR 原生支持流式传输"
+        }
+      ]
+    },
+    {
+      "question": "JavaScript 中使用哪種方法解析 JSON 字串？",
+      "options": [
+        {
+          "option": "JSON.stringify()"
+        },
+        {
+          "option": "JSON.decode()"
+        },
+        {
+          "option": "JSON.parse()",
+          "is_answer": true
+        },
+        {
+          "option": "JSON.read()"
+        }
+      ]
+    },
+    {
+      "question": "如果非同步函數中發生錯誤且未被 try-catch 區塊捕獲，會發生什麼情況？",
+      "options": [
+        {
+          "option": "函数返回的 Promise 被拒绝",
+          "is_answer": true
+        },
+        {
+          "option": "事件循環停止"
+        },
+        {
+          "option": "瀏覽器崩潰"
+        },
+        {
+          "option": "劇本默默地繼續"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一个是事件循环中的宏任务？",
+      "options": [
+        {
+          "option": "隊列微任務"
+        },
+        {
+          "option": "設定超時時間",
+          "is_answer": true
+        },
+        {
+          "option": "承諾然後"
+        },
+        {
+          "option": "變異觀察者"
+        }
+      ]
+    },
+    {
+      "question": "當發生 HTTP 錯誤狀態（如 404）時，Fetch API 的預設行為是什麼？",
+      "options": [
+        {
+          "option": "它忽略該請求"
+        },
+        {
+          "option": "它拋出例外"
+        },
+        {
+          "option": "它拒絕了承諾"
+        },
+        {
+          "option": "它正常解決承諾",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個關鍵字用於暫停非同步函數的執行，直到承諾解決？",
+      "options": [
+        {
+          "option": "暫停"
+        },
+        {
+          "option": "產量"
+        },
+        {
+          "option": "等待"
+        },
+        {
+          "option": "等待",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "已成功完成的 Promise 狀態如何？",
+      "options": [
+        {
+          "option": "已解決"
+        },
+        {
+          "option": "已完成"
+        },
+        {
+          "option": "實現了",
+          "is_answer": true
+        },
+        {
+          "option": "完成"
+        }
+      ]
+    },
+    {
+      "question": "哪個物件用於在舊瀏覽器中傳送非同步 HTTP 請求？",
+      "options": [
+        {
+          "option": "請求"
+        },
+        {
+          "option": "HTTP客戶端"
+        },
+        {
+          "option": "XMLHttp請求",
+          "is_answer": true
+        },
+        {
+          "option": "獲取"
+        }
+      ]
+    },
+    {
+      "question": "Promise.all() 的目的是什麼？",
+      "options": [
+        {
+          "option": "依序運行 Promise"
+        },
+        {
+          "option": "取消所有承諾"
+        },
+        {
+          "option": "捕獲所有承諾中的錯誤"
+        },
+        {
+          "option": "等待所有的承諾兌現",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是處理 Promise 鏈中錯誤的有效方法？",
+      "options": [
+        {
+          "option": ".error()"
+        },
+        {
+          "option": ".catch()",
+          "is_answer": true
+        },
+        {
+          "option": ".失敗()"
+        },
+        {
+          "option": ".reject()"
+        }
+      ]
+    },
+    {
+      "question": "'async' 關鍵字放在函數之前有什麼作用？",
+      "options": [
+        {
+          "option": "它確保函數返回一個承諾",
+          "is_answer": true
+        },
+        {
+          "option": "它使函數同步"
+        },
+        {
+          "option": "它使函數在單獨的線程中運行"
+        },
+        {
+          "option": "它禁用事件循環"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種方法將 JavaScript 物件轉換為 JSON 字串？",
+      "options": [
+        {
+          "option": "JSON.stringify()",
+          "is_answer": true
+        },
+        {
+          "option": "JSON.parse()"
+        },
+        {
+          "option": "JSON.serialize()"
+        },
+        {
+          "option": "JSON.toObject()"
+        }
+      ]
+    },
+    {
+      "question": "在事件循環中，微任務什麼時候執行？",
+      "options": [
+        {
+          "option": "整個腳本執行結束時"
+        },
+        {
+          "option": "緊接在當前任務之後和下一個巨集任務之前",
+          "is_answer": true
+        },
+        {
+          "option": "僅當CPU空閒時"
+        },
+        {
+          "option": "在當前任務開始之前"
+        }
+      ]
+    },
+    {
+      "question": "不帶任何參數呼叫 fetch() 的結果是什麼？",
+      "options": [
+        {
+          "option": "它傳回一個空對象"
+        },
+        {
+          "option": "它會取得當前頁面"
+        },
+        {
+          "option": "它傳回空值"
+        },
+        {
+          "option": "它拋出一個類型錯誤",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是有效的 Promise 狀態？",
+      "options": [
+        {
+          "option": "跑步"
+        },
+        {
+          "option": "待定",
+          "is_answer": true
+        },
+        {
+          "option": "活躍的"
+        },
+        {
+          "option": "等待"
+        }
+      ]
+    },
+    {
+      "question": "與原始 Promise 相比，使用 async/await 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更好的安全性"
+        },
+        {
+          "option": "自動記憶體管理"
+        },
+        {
+          "option": "更乾淨、更易讀的程式碼",
+          "is_answer": true
+        },
+        {
+          "option": "更快的執行速度"
+        }
+      ]
+    },
+    {
+      "question": "哪個標頭通常用於在 Fetch 請求中傳送 JSON 資料？",
+      "options": [
+        {
+          "option": "接受：應用程式/json"
+        },
+        {
+          "option": "資料型態：json"
+        },
+        {
+          "option": "編碼：json"
+        },
+        {
+          "option": "內容類型：application/json",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Promise 鏈中的「finally」區塊有什麼作用？",
+      "options": [
+        {
+          "option": "無論成功或失敗都會執行",
+          "is_answer": true
+        },
+        {
+          "option": "僅在失敗時執行"
+        },
+        {
+          "option": "僅在成功時執行"
+        },
+        {
+          "option": "停止承諾鏈"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項不是 Fetch 中使用的有效 HTTP 方法？",
+      "options": [
+        {
+          "option": "獲取"
+        },
+        {
+          "option": "放置"
+        },
+        {
+          "option": "傳送",
+          "is_answer": true
+        },
+        {
+          "option": "後處理"
+        }
+      ]
+    },
+    {
+      "question": "行動優先設計的主要目標是什麼？",
+      "options": [
+        {
+          "option": "首先針對最小螢幕尺寸進行設計",
+          "is_answer": true
+        },
+        {
+          "option": "首先為桌面設計"
+        },
+        {
+          "option": "忽略桌面用戶"
+        },
+        {
+          "option": "僅使用特定於行動裝置的框架"
+        }
+      ]
+    },
+    {
+      "question": "哪個元標記對於響應式設計中控制視口至關重要？",
+      "options": [
+        {
+          "option": "<元名稱='視口'內容='寬度=1024'>"
+        },
+        {
+          "option": "<meta name='responsive' content='true'>"
+        },
+        {
+          "option": "<元名稱='視口'內容='寬度=裝置寬度，初始比例=1.0'>",
+          "is_answer": true
+        },
+        {
+          "option": "<元名稱='視口'內容='固定'>"
+        }
+      ]
+    },
+    {
+      "question": "使用流體網格的主要好處是什麼？",
+      "options": [
+        {
+          "option": "元素具有固定的像素寬度"
+        },
+        {
+          "option": "元素根據螢幕寬度按比例調整大小",
+          "is_answer": true
+        },
+        {
+          "option": "元素僅使用絕對定位"
+        },
+        {
+          "option": "元素隱藏在小螢幕上"
+        }
+      ]
+    },
+    {
+      "question": "CSS 媒體查詢中的斷點是什麼？",
+      "options": [
+        {
+          "option": "瀏覽器崩潰的點"
+        },
+        {
+          "option": "圖片停止載入的點"
+        },
+        {
+          "option": "佈局發生變化以適應螢幕尺寸的點",
+          "is_answer": true
+        },
+        {
+          "option": "CSS 程式碼被忽略的一點"
+        }
+      ]
+    },
+    {
+      "question": "<img> 標籤中「srcset」屬性的用途是什麼？",
+      "options": [
+        {
+          "option": "為影像新增邊框"
+        },
+        {
+          "option": "為不同的螢幕解析度提供多種影像來源",
+          "is_answer": true
+        },
+        {
+          "option": "使影像動起來"
+        },
+        {
+          "option": "將影像寬度設定為 100%"
+        }
+      ]
+    },
+    {
+      "question": "哪個 CSS 單元最適合用來建立流暢的佈局？",
+      "options": [
+        {
+          "option": "像素 (px)"
+        },
+        {
+          "option": "點數 (pt)"
+        },
+        {
+          "option": "英吋（英吋）"
+        },
+        {
+          "option": "百分比(%)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "'initial-scale=1.0' 在視口元標記中扮演什麼角色？",
+      "options": [
+        {
+          "option": "頁面載入時將縮放等級設定為 100%",
+          "is_answer": true
+        },
+        {
+          "option": "完全禁用縮放"
+        },
+        {
+          "option": "將頁面寬度設定為 1.0 像素"
+        },
+        {
+          "option": "強制頁面橫向"
+        }
+      ]
+    },
+    {
+      "question": "哪個 CSS 屬性通常用於使圖像具有響應能力？",
+      "options": [
+        {
+          "option": "高度：自動"
+        },
+        {
+          "option": "寬度：1000 像素"
+        },
+        {
+          "option": "最大寬度：100%",
+          "is_answer": true
+        },
+        {
+          "option": "顯示：區塊"
+        }
+      ]
+    },
+    {
+      "question": "與“srcset”結合使用的“sizes”屬性是什麼？",
+      "options": [
+        {
+          "option": "告訴瀏覽器圖像的預期顯示尺寸",
+          "is_answer": true
+        },
+        {
+          "option": "設定檔案大小限制"
+        },
+        {
+          "option": "設定圖像替代文字"
+        },
+        {
+          "option": "定義影像縱橫比"
+        }
+      ]
+    },
+    {
+      "question": "為什麼行動優先設計被認為性能更好？",
+      "options": [
+        {
+          "option": "它迫使開發人員優先考慮重要內容",
+          "is_answer": true
+        },
+        {
+          "option": "它使用更多的 JavaScript"
+        },
+        {
+          "option": "它忽略 CSS 媒體查詢"
+        },
+        {
+          "option": "它需要更大的圖像"
+        }
+      ]
+    },
+    {
+      "question": "如果未指定寬度，則區塊級元素的預設行為是什麼？",
+      "options": [
+        {
+          "option": "它縮小以適應內容"
+        },
+        {
+          "option": "它消失了"
+        },
+        {
+          "option": "它會擴展以填充其容器的寬度",
+          "is_answer": true
+        },
+        {
+          "option": "它向左浮動"
+        }
+      ]
+    },
+    {
+      "question": "哪一種媒體功能常用於偵測螢幕寬度？",
+      "options": [
+        {
+          "option": "最小寬度",
+          "is_answer": true
+        },
+        {
+          "option": "最小高度"
+        },
+        {
+          "option": "方向"
+        },
+        {
+          "option": "解析度"
+        }
+      ]
+    },
+    {
+      "question": "使用“em”或“rem”等相對單位的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它們總是大於像素"
+        },
+        {
+          "option": "它們僅在移動設備上受支援"
+        },
+        {
+          "option": "它們根據用戶設定或父元素進行縮放",
+          "is_answer": true
+        },
+        {
+          "option": "它們渲染速度更快"
+        }
+      ]
+    },
+    {
+      "question": "如果視口元標記遺失會發生什麼？",
+      "options": [
+        {
+          "option": "圖片會被破壞"
+        },
+        {
+          "option": "行動瀏覽器可能會像在桌面上一樣呈現頁面",
+          "is_answer": true
+        },
+        {
+          "option": "CSS 將不會被應用"
+        },
+        {
+          "option": "頁面將無法加載"
+        }
+      ]
+    },
+    {
+      "question": "哪種 CSS 佈局模型對於響應式網格最有效？",
+      "options": [
+        {
+          "option": "基於表格的佈局"
+        },
+        {
+          "option": "Flexbox 和 CSS 網格",
+          "is_answer": true
+        },
+        {
+          "option": "基於浮動的佈局"
+        },
+        {
+          "option": "絕對定位"
+        }
+      ]
+    },
+    {
+      "question": "CSS 中「媒體查詢」的用途是什麼？",
+      "options": [
+        {
+          "option": "根據裝置特性套用樣式",
+          "is_answer": true
+        },
+        {
+          "option": "定義字體系列"
+        },
+        {
+          "option": "設定背景顏色"
+        },
+        {
+          "option": "載入外部腳本"
+        }
+      ]
+    },
+    {
+      "question": "「最大寬度」在響應式影像中扮演什麼角色？",
+      "options": [
+        {
+          "option": "停用影像"
+        },
+        {
+          "option": "將影像設定為最大可能尺寸"
+        },
+        {
+          "option": "防止影像超出其容器的寬度",
+          "is_answer": true
+        },
+        {
+          "option": "強制影像為正方形"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是平板電腦的常見斷點？",
+      "options": [
+        {
+          "option": "1920像素"
+        },
+        {
+          "option": "320像素"
+        },
+        {
+          "option": "768像素",
+          "is_answer": true
+        },
+        {
+          "option": "100像素"
+        }
+      ]
+    },
+    {
+      "question": "對於響應式影像，使用「picture」元素相對於「img」有什麼好處？",
+      "options": [
+        {
+          "option": "它透過為不同的佈局提供不同的圖像來進行藝術指導",
+          "is_answer": true
+        },
+        {
+          "option": "它會自動壓縮影像"
+        },
+        {
+          "option": "載入速度更快"
+        },
+        {
+          "option": "打字更容易"
+        }
+      ]
+    },
+    {
+      "question": "響應式網頁設計的主要目標是什麼？",
+      "options": [
+        {
+          "option": "使網站在所有裝置上看起來都相同"
+        },
+        {
+          "option": "在所有裝置上提供最佳的觀賞體驗",
+          "is_answer": true
+        },
+        {
+          "option": "減少頁數"
+        },
+        {
+          "option": "增加影像數量"
+        }
+      ]
+    },
+    {
+      "question": "哪個 REST 約束要求從客戶端到伺服器的每個請求都必須包含理解該請求所需的所有資訊？",
+      "options": [
+        {
+          "option": "無國籍",
+          "is_answer": true
+        },
+        {
+          "option": "分層系統"
+        },
+        {
+          "option": "統一介面"
+        },
+        {
+          "option": "可緩存"
+        }
+      ]
+    },
+    {
+      "question": "哪一種 HTTP 方法通常用於在 RESTful API 中建立新資源？",
+      "options": [
+        {
+          "option": "後處理",
+          "is_answer": true
+        },
+        {
+          "option": "放置"
+        },
+        {
+          "option": "獲取"
+        },
+        {
+          "option": "刪除"
+        }
+      ]
+    },
+    {
+      "question": "在資料擷取方面，GraphQL 相對於 REST API 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "需要更多的網路請求"
+        },
+        {
+          "option": "嚴格遵循 HTTP 狀態碼"
+        },
+        {
+          "option": "使用 XML 而不是 JSON"
+        },
+        {
+          "option": "防止過度獲取和不足獲取",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種 HTTP 方法是冪等的並用於完全更新現有資源？",
+      "options": [
+        {
+          "option": "放置",
+          "is_answer": true
+        },
+        {
+          "option": "獲取"
+        },
+        {
+          "option": "後處理"
+        },
+        {
+          "option": "補丁"
+        }
+      ]
+    },
+    {
+      "question": "在 REST 架構中，「統一介面」約束意味著什麼？",
+      "options": [
+        {
+          "option": "伺服器必須儲存客戶端會話狀態"
+        },
+        {
+          "option": "僅允許 GET 請求"
+        },
+        {
+          "option": "所有客戶端必須使用相同的程式語言"
+        },
+        {
+          "option": "與資源互動的標準化方式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "現代 REST API 中的請求和回應正文最常使用哪種資料格式？",
+      "options": [
+        {
+          "option": "超文本標記語言"
+        },
+        {
+          "option": "JSON",
+          "is_answer": true
+        },
+        {
+          "option": "XML"
+        },
+        {
+          "option": "YAML"
+        }
+      ]
+    },
+    {
+      "question": "RESTful 服務中「DELETE」方法的用途是什麼？",
+      "options": [
+        {
+          "option": "刪除特定資源",
+          "is_answer": true
+        },
+        {
+          "option": "建立新資源"
+        },
+        {
+          "option": "部分更新資源"
+        },
+        {
+          "option": "獲取資源"
+        }
+      ]
+    },
+    {
+      "question": "哪個 GraphQL 概念允許客戶端定義傳回資料的結構？",
+      "options": [
+        {
+          "option": "查詢",
+          "is_answer": true
+        },
+        {
+          "option": "模式"
+        },
+        {
+          "option": "旋轉變壓器"
+        },
+        {
+          "option": "突變"
+        }
+      ]
+    },
+    {
+      "question": "哪個 HTTP 狀態碼顯示資源已成功建立？",
+      "options": [
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "200 好"
+        },
+        {
+          "option": "500 內部伺服器錯誤"
+        },
+        {
+          "option": "201 已建立",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "REST 中的「可緩存」約束是什麼意思？",
+      "options": [
+        {
+          "option": "回應必須將自己定義為可緩存或不可緩存",
+          "is_answer": true
+        },
+        {
+          "option": "伺服器必須快取所有請求"
+        },
+        {
+          "option": "REST 中禁止緩存"
+        },
+        {
+          "option": "所有資料必須由客戶端緩存"
+        }
+      ]
+    },
+    {
+      "question": "哪一種 HTTP 方法用於部分更新資源？",
+      "options": [
+        {
+          "option": "放置"
+        },
+        {
+          "option": "後處理"
+        },
+        {
+          "option": "補丁",
+          "is_answer": true
+        },
+        {
+          "option": "獲取"
+        }
+      ]
+    },
+    {
+      "question": "在 GraphQL 中，「Mutation」有什麼用？",
+      "options": [
+        {
+          "option": "處理身份驗證"
+        },
+        {
+          "option": "修改伺服器端數據",
+          "is_answer": true
+        },
+        {
+          "option": "定義資料型"
+        },
+        {
+          "option": "取得數據"
+        }
+      ]
+    },
+    {
+      "question": "REST 中「GET」方法的主要用途是什麼？",
+      "options": [
+        {
+          "option": "刪除資源"
+        },
+        {
+          "option": "檢索資源的表示",
+          "is_answer": true
+        },
+        {
+          "option": "更新現有資源"
+        },
+        {
+          "option": "建立新資源"
+        }
+      ]
+    },
+    {
+      "question": "哪個 HTTP 狀態碼表示由於客戶端錯誤而無法處理客戶端的請求？",
+      "options": [
+        {
+          "option": "2xx（例如，200 OK）"
+        },
+        {
+          "option": "5xx（例如，500 內部伺服器錯誤）"
+        },
+        {
+          "option": "4xx（例如，400 錯誤請求）",
+          "is_answer": true
+        },
+        {
+          "option": "3xx（例如，301 永久移動）"
+        }
+      ]
+    },
+    {
+      "question": "REST 架構中「分層系統」的主要好處是什麼？",
+      "options": [
+        {
+          "option": "強制客戶端了解伺服器結構"
+        },
+        {
+          "option": "減少 HTTP 方法的數量"
+        },
+        {
+          "option": "增加網路延遲"
+        },
+        {
+          "option": "提高可擴展性和安全性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 RESTful 服務的核心原則？",
+      "options": [
+        {
+          "option": "無狀態通信",
+          "is_answer": true
+        },
+        {
+          "option": "客戶端和伺服器之間的緊密耦合"
+        },
+        {
+          "option": "使用專有協議"
+        },
+        {
+          "option": "有狀態會話"
+        }
+      ]
+    },
+    {
+      "question": "GraphQL 中的「模式」定義了什麼？",
+      "options": [
+        {
+          "option": "API 中可用的類型、查詢和變更",
+          "is_answer": true
+        },
+        {
+          "option": "客戶端的IP位址"
+        },
+        {
+          "option": "伺服器的實體位置"
+        },
+        {
+          "option": "資料庫密碼"
+        }
+      ]
+    },
+    {
+      "question": "當伺服器遇到意外狀況時回傳哪個 HTTP 狀態碼？",
+      "options": [
+        {
+          "option": "404 未找到"
+        },
+        {
+          "option": "200 好"
+        },
+        {
+          "option": "500 內部伺服器錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "403 禁忌"
+        }
+      ]
+    },
+    {
+      "question": "GraphQL 中「解析器」的主要作用是什麼？",
+      "options": [
+        {
+          "option": "對回應進行加密"
+        },
+        {
+          "option": "取得特定欄位的數據",
+          "is_answer": true
+        },
+        {
+          "option": "儲存資料庫結構定義"
+        },
+        {
+          "option": "驗證使用者輸入"
+        }
+      ]
+    },
+    {
+      "question": "哪个约束确保客户端不需要知道服务器的内部实现？",
+      "options": [
+        {
+          "option": "可緩存"
+        },
+        {
+          "option": "客户端与服务器分离"
+        },
+        {
+          "option": "統一介面",
+          "is_answer": true
+        },
+        {
+          "option": "無國籍"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的 XSS 涉及將惡意腳本永久儲存在目標伺服器上？",
+      "options": [
+        {
+          "option": "儲存型 XSS",
+          "is_answer": true
+        },
+        {
+          "option": "基於 DOM 的 XSS"
+        },
+        {
+          "option": "反射式 XSS"
+        },
+        {
+          "option": "盲目跨站腳本攻擊"
+        }
+      ]
+    },
+    {
+      "question": "CSRF 令牌的主要目的是什么？",
+      "options": [
+        {
+          "option": "防止SQL注入攻擊"
+        },
+        {
+          "option": "加快資料庫查詢速度"
+        },
+        {
+          "option": "將用戶的密碼加密"
+        },
+        {
+          "option": "验证请求是否是用户有意发起的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 HTTP 标头用于实施内容安全策略 (CSP)？",
+      "options": [
+        {
+          "option": "嚴格的運輸安全"
+        },
+        {
+          "option": "X-內容類型選項"
+        },
+        {
+          "option": "內容安全策略",
+          "is_answer": true
+        },
+        {
+          "option": "X 框架選項"
+        }
+      ]
+    },
+    {
+      "question": "在Reflected XSS中，惡意腳本通常嵌入在哪裡？",
+      "options": [
+        {
+          "option": "在 URL 參數中",
+          "is_answer": true
+        },
+        {
+          "option": "在伺服器日誌中"
+        },
+        {
+          "option": "在資料庫中"
+        },
+        {
+          "option": "在瀏覽器快取中"
+        }
+      ]
+    },
+    {
+      "question": "CSP 主要防範什麼？",
+      "options": [
+        {
+          "option": "跨站腳本 (XSS) 和資料注入攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "DDoS 攻擊"
+        },
+        {
+          "option": "暴力攻擊"
+        },
+        {
+          "option": "中間人攻擊"
+        }
+      ]
+    },
+    {
+      "question": "可以為 cookie 新增哪些屬性來降低 CSRF 風險？",
+      "options": [
+        {
+          "option": "網域"
+        },
+        {
+          "option": "同一站點",
+          "is_answer": true
+        },
+        {
+          "option": "安全"
+        },
+        {
+          "option": "僅HTTP"
+        }
+      ]
+    },
+    {
+      "question": "儲存型 XSS 和反射型 XSS 之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "瀏覽器類型"
+        },
+        {
+          "option": "使用的程式語言"
+        },
+        {
+          "option": "腳本的持久性",
+          "is_answer": true
+        },
+        {
+          "option": "伺服器作業系統"
+        }
+      ]
+    },
+    {
+      "question": "CSP 中的哪個指令限制了可以載入腳本的來源？",
+      "options": [
+        {
+          "option": "img 原始檔"
+        },
+        {
+          "option": "連接來源"
+        },
+        {
+          "option": "樣式-src"
+        },
+        {
+          "option": "腳本-src",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 Web 應用程式中防止 XSS 的常用方法是什麼？",
+      "options": [
+        {
+          "option": "禁用 JavaScript"
+        },
+        {
+          "option": "輸入驗證和輸出編碼",
+          "is_answer": true
+        },
+        {
+          "option": "使用複雜的密碼"
+        },
+        {
+          "option": "僅使用 HTTPS"
+        }
+      ]
+    },
+    {
+      "question": "如果 CSRF 令牌遺失或無效會發生什麼？",
+      "options": [
+        {
+          "option": "請求正常處理"
+        },
+        {
+          "option": "瀏覽器崩潰"
+        },
+        {
+          "option": "伺服器拒絕請求",
+          "is_answer": true
+        },
+        {
+          "option": "用戶自動退出"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是僅允許來自相同來源的腳本的有效 CSP 策略？",
+      "options": [
+        {
+          "option": "script-src '不安全內聯'"
+        },
+        {
+          "option": "腳本-src *"
+        },
+        {
+          "option": "腳本-src'自我'",
+          "is_answer": true
+        },
+        {
+          "option": "腳本-src'無'"
+        }
+      ]
+    },
+    {
+      "question": "CSRF 攻擊的主要目標是什麼？",
+      "options": [
+        {
+          "option": "使伺服器崩潰"
+        },
+        {
+          "option": "竊取使用者密碼"
+        },
+        {
+          "option": "破壞網站"
+        },
+        {
+          "option": "代表經過身份驗證的使用者執行未經授權的操作",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 CSP 指令阻止內聯腳本的執行？",
+      "options": [
+        {
+          "option": "script-src '不安全內聯'"
+        },
+        {
+          "option": "腳本-src'無'"
+        },
+        {
+          "option": "script-src '不安全評估'"
+        },
+        {
+          "option": "腳本-src'自我'",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Cookie 中的「SameSite」屬性旨在防止什麼？",
+      "options": [
+        {
+          "option": "XSS攻擊"
+        },
+        {
+          "option": "CSRF 攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "SQL注入"
+        },
+        {
+          "option": "暴力破解"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是基於 DOM 的 XSS 的常見來源？",
+      "options": [
+        {
+          "option": "會話存儲"
+        },
+        {
+          "option": "本地儲存"
+        },
+        {
+          "option": "文檔.cookie"
+        },
+        {
+          "option": "位置.hash",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSP 中的「unsafe-eval」指令允許什麼？",
+      "options": [
+        {
+          "option": "eval() 和類似函數的使用",
+          "is_answer": true
+        },
+        {
+          "option": "內嵌腳本的使用"
+        },
+        {
+          "option": "CSS樣式的使用"
+        },
+        {
+          "option": "外部腳本的載入"
+        }
+      ]
+    },
+    {
+      "question": "為什麼使用反 CSRF 令牌很重要？",
+      "options": [
+        {
+          "option": "防止對資料庫的未經授權的訪問"
+        },
+        {
+          "option": "提高網站效能"
+        },
+        {
+          "option": "加密資料傳輸"
+        },
+        {
+          "option": "確保請求源自合法的應用程式 UI",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是針對 XSS 的防禦？",
+      "options": [
+        {
+          "option": "上下文感知輸出編碼",
+          "is_answer": true
+        },
+        {
+          "option": "使用純文字"
+        },
+        {
+          "option": "使用HTTP"
+        },
+        {
+          "option": "禁用cookie"
+        }
+      ]
+    },
+    {
+      "question": "SameSite cookie 屬性中的「Strict」值有何作用？",
+      "options": [
+        {
+          "option": "所有跨站請求都會發送 cookie"
+        },
+        {
+          "option": "cookie 僅透過 HTTPS 傳送"
+        },
+        {
+          "option": "cookie 永遠不會被發送"
+        },
+        {
+          "option": "cookie 僅在第一方上下文中傳送",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CSP 中「report-uri」指示的用途是什麼？",
+      "options": [
+        {
+          "option": "將違規報告傳送到指定 URL",
+          "is_answer": true
+        },
+        {
+          "option": "記錄用戶活動"
+        },
+        {
+          "option": "允許所有腳本"
+        },
+        {
+          "option": "阻止所有腳本"
+        }
+      ]
+    },
+    {
+      "question": "哪種協定透過單一 TCP 連線提供全雙工通訊通道？",
+      "options": [
+        {
+          "option": "網路RTC"
+        },
+        {
+          "option": "WebSocket",
+          "is_answer": true
+        },
+        {
+          "option": "上證所"
+        },
+        {
+          "option": "HTTP/1.1"
+        }
+      ]
+    },
+    {
+      "question": "伺服器發送事件 (SSE) 的主要目的是什麼？",
+      "options": [
+        {
+          "option": "雙向點對點通信"
+        },
+        {
+          "option": "建立安全 VPN 隧道"
+        },
+        {
+          "option": "從伺服器到客戶端的單向資料流",
+          "is_answer": true
+        },
+        {
+          "option": "客戶端資料緩存"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術最適合低延遲、點對點音訊和視訊串流？",
+      "options": [
+        {
+          "option": "上證所"
+        },
+        {
+          "option": "WebSocket"
+        },
+        {
+          "option": "網路RTC",
+          "is_answer": true
+        },
+        {
+          "option": "休息API"
+        }
+      ]
+    },
+    {
+      "question": "WebSocket 安全性 (wss) 連線的預設連接埠是什麼？",
+      "options": [
+        {
+          "option": "8080"
+        },
+        {
+          "option": "80"
+        },
+        {
+          "option": "22"
+        },
+        {
+          "option": "443",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 HTTP 標頭用於發起 WebSocket 握手？",
+      "options": [
+        {
+          "option": "內容類型"
+        },
+        {
+          "option": "傳輸編碼"
+        },
+        {
+          "option": "連接類型"
+        },
+        {
+          "option": "升級",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在WebRTC中，STUN伺服器的作用是什麼？",
+      "options": [
+        {
+          "option": "管理信令流程"
+        },
+        {
+          "option": "發現客戶端的公共IP位址",
+          "is_answer": true
+        },
+        {
+          "option": "在對等點之間中繼媒體流量"
+        },
+        {
+          "option": "加密資料流"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是伺服器發送事件 (SSE) 的限制？",
+      "options": [
+        {
+          "option": "僅支援單向通信",
+          "is_answer": true
+        },
+        {
+          "option": "現代瀏覽器不支援它"
+        },
+        {
+          "option": "它需要自訂協議"
+        },
+        {
+          "option": "它不支援二進位數據"
+        }
+      ]
+    },
+    {
+      "question": "WebRTC 中「訊號」階段的目的為何？",
+      "options": [
+        {
+          "option": "對使用者進行身份驗證"
+        },
+        {
+          "option": "壓縮視訊數據"
+        },
+        {
+          "option": "在對等點之間交換連線元數據",
+          "is_answer": true
+        },
+        {
+          "option": "建立實際的媒體串流"
+        }
+      ]
+    },
+    {
+      "question": "哪個協定建構在 HTTP 之上並使用「文字/事件流」內容類型？",
+      "options": [
+        {
+          "option": "文件傳輸協定"
+        },
+        {
+          "option": "WebSocket"
+        },
+        {
+          "option": "網路RTC"
+        },
+        {
+          "option": "上證所",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果 WebSocket 連線中斷會發生什麼事？",
+      "options": [
+        {
+          "option": "TCP 連線保持開啟狀態"
+        },
+        {
+          "option": "客戶端必須實作重連邏輯",
+          "is_answer": true
+        },
+        {
+          "option": "瀏覽器崩潰"
+        },
+        {
+          "option": "伺服器自動重新連接"
+        }
+      ]
+    },
+    {
+      "question": "當無法建立直接點對點連線時，請使用哪個 WebRTC 元件？",
+      "options": [
+        {
+          "option": "TURN伺服器",
+          "is_answer": true
+        },
+        {
+          "option": "信令伺服器"
+        },
+        {
+          "option": "WebSocket伺服器"
+        },
+        {
+          "option": "STUN伺服器"
+        }
+      ]
+    },
+    {
+      "question": "WebSocket協定是基於哪個傳輸層協定？",
+      "options": [
+        {
+          "option": "ICMP"
+        },
+        {
+          "option": "傳輸控制協定",
+          "is_answer": true
+        },
+        {
+          "option": "UDP協定"
+        },
+        {
+          "option": "智慧財產"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 WebSocket 相對於 HTTP 輪詢的主要優勢？",
+      "options": [
+        {
+          "option": "與代理更好的兼容性"
+        },
+        {
+          "option": "減少延遲和開銷",
+          "is_answer": true
+        },
+        {
+          "option": "安全性更高"
+        },
+        {
+          "option": "更容易實施"
+        }
+      ]
+    },
+    {
+      "question": "WebSocket 中「onmessage」事件的主要功能是什麼？",
+      "options": [
+        {
+          "option": "初始化握手"
+        },
+        {
+          "option": "發送資料到伺服器"
+        },
+        {
+          "option": "關閉連接"
+        },
+        {
+          "option": "處理從伺服器接收的數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項不是 WebRTC 的功能？",
+      "options": [
+        {
+          "option": "內建資料庫存儲",
+          "is_answer": true
+        },
+        {
+          "option": "即時音訊通訊"
+        },
+        {
+          "option": "任意資料的資料通道"
+        },
+        {
+          "option": "即時視訊通訊"
+        }
+      ]
+    },
+    {
+      "question": "舊版瀏覽器中 SSE 允許的最大並發連線數是多少？",
+      "options": [
+        {
+          "option": "6",
+          "is_answer": true
+        },
+        {
+          "option": "無限"
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "10"
+        }
+      ]
+    },
+    {
+      "question": "哪個協定使用「ws://」URI 方案？",
+      "options": [
+        {
+          "option": "WebSocket",
+          "is_answer": true
+        },
+        {
+          "option": "網路RTC"
+        },
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "上證所"
+        }
+      ]
+    },
+    {
+      "question": "在WebRTC中，ICE代表什麼？",
+      "options": [
+        {
+          "option": "網際網路通訊交換"
+        },
+        {
+          "option": "內部連接引擎"
+        },
+        {
+          "option": "整合通道編碼"
+        },
+        {
+          "option": "互動連結建立",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是全雙工通訊的特徵？",
+      "options": [
+        {
+          "option": "資料可以同時發送和接收",
+          "is_answer": true
+        },
+        {
+          "option": "資料只能向一個方向發送"
+        },
+        {
+          "option": "溝通僅限文字"
+        },
+        {
+          "option": "資料以區塊的形式發送"
+        }
+      ]
+    },
+    {
+      "question": "在現代網頁瀏覽器中使用哪個 API 來實作 WebRTC？",
+      "options": [
+        {
+          "option": "套接字IO"
+        },
+        {
+          "option": "WebSocketAPI"
+        },
+        {
+          "option": "RTCP對等連接",
+          "is_answer": true
+        },
+        {
+          "option": "SSE介面"
+        }
+      ]
+    },
+    {
+      "question": "CDN 中邊緣伺服器的主要用途是什麼？",
+      "options": [
+        {
+          "option": "儲存網站的主副本"
+        },
+        {
+          "option": "充當來源伺服器的防火牆"
+        },
+        {
+          "option": "快取更接近最終用戶的內容",
+          "is_answer": true
+        },
+        {
+          "option": "執行繁重的資料庫處理"
+        }
+      ]
+    },
+    {
+      "question": "哪種路由機制允許多個伺服器共享相同的 IP 位址以將流量引導到最近的節點？",
+      "options": [
+        {
+          "option": "群播"
+        },
+        {
+          "option": "選播",
+          "is_answer": true
+        },
+        {
+          "option": "單播"
+        },
+        {
+          "option": "廣播"
+        }
+      ]
+    },
+    {
+      "question": "哪個 Cache-Control 標頭指令告訴瀏覽器快取回應，但在使用前與伺服器重新驗證它？",
+      "options": [
+        {
+          "option": "無商店"
+        },
+        {
+          "option": "私人的"
+        },
+        {
+          "option": "無緩存",
+          "is_answer": true
+        },
+        {
+          "option": "最大年齡=0"
+        }
+      ]
+    },
+    {
+      "question": "在 CDN 中使用 Origin Shielding 的主要好處是什麼？",
+      "options": [
+        {
+          "option": "增加請求的延遲"
+        },
+        {
+          "option": "減少源站負載",
+          "is_answer": true
+        },
+        {
+          "option": "加密所有用戶流量"
+        },
+        {
+          "option": "繞過CDN緩存"
+        }
+      ]
+    },
+    {
+      "question": "哪種快取策略涉及在使用者請求之前用內容預先填充快取？",
+      "options": [
+        {
+          "option": "延遲載入"
+        },
+        {
+          "option": "生存時間到期"
+        },
+        {
+          "option": "緩存失效"
+        },
+        {
+          "option": "快取預熱",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Cache-Control 標頭中的「max-age」指令指定了什麼？",
+      "options": [
+        {
+          "option": "最大並發連線數"
+        },
+        {
+          "option": "資源被視為新鮮的最長時間（以秒為單位）",
+          "is_answer": true
+        },
+        {
+          "option": "快取中允許的最大檔案大小"
+        },
+        {
+          "option": "每秒最大請求數"
+        }
+      ]
+    },
+    {
+      "question": "當邊緣伺服器發生快取未命中時會發生什麼？",
+      "options": [
+        {
+          "option": "伺服器回傳404錯誤"
+        },
+        {
+          "option": "伺服器從來源或另一個快取中獲取內容",
+          "is_answer": true
+        },
+        {
+          "option": "伺服器刪除所有現有緩存"
+        },
+        {
+          "option": "伺服器阻止請求"
+        }
+      ]
+    },
+    {
+      "question": "哪個 HTTP 標頭用於驗證快取的內容是否仍然是最新的？",
+      "options": [
+        {
+          "option": "設定Cookie"
+        },
+        {
+          "option": "伺服器"
+        },
+        {
+          "option": "內容類型"
+        },
+        {
+          "option": "電子標籤",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CDN 的主要目標是什麼？",
+      "options": [
+        {
+          "option": "增加託管成本"
+        },
+        {
+          "option": "提供無限的儲存空間"
+        },
+        {
+          "option": "提高網站效能並減少延遲",
+          "is_answer": true
+        },
+        {
+          "option": "取代對網路伺服器的需求"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是快取失效的常用方法？",
+      "options": [
+        {
+          "option": "淨化",
+          "is_answer": true
+        },
+        {
+          "option": "歸檔"
+        },
+        {
+          "option": "正在刪除"
+        },
+        {
+          "option": "清爽"
+        }
+      ]
+    },
+    {
+      "question": "Cache-Control 標頭中的「no-store」表示什麼？",
+      "options": [
+        {
+          "option": "回覆立即過期"
+        },
+        {
+          "option": "可以儲存回應，但必須重新驗證"
+        },
+        {
+          "option": "響應不應儲存在任何快取中",
+          "is_answer": true
+        },
+        {
+          "option": "回覆僅供私人使用"
+        }
+      ]
+    },
+    {
+      "question": "Anycast 如何提升 CDN 效能？",
+      "options": [
+        {
+          "option": "透過將使用者路由到地理位置最近的伺服器",
+          "is_answer": true
+        },
+        {
+          "option": "透過自動壓縮影像"
+        },
+        {
+          "option": "透過增加源站頻寬"
+        },
+        {
+          "option": "透過在邊緣加密數據"
+        }
+      ]
+    },
+    {
+      "question": "「Vary」標頭在快取中的作用是什麼？",
+      "options": [
+        {
+          "option": "設定快取的過期時間"
+        },
+        {
+          "option": "它標識伺服器類型"
+        },
+        {
+          "option": "它強制瀏覽器清除快取"
+        },
+        {
+          "option": "它告訴快取回應取決於特定的請求標頭",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了 CDN 伺服器從來源伺服器取得內容的過程？",
+      "options": [
+        {
+          "option": "快取清除"
+        },
+        {
+          "option": "快取繞過"
+        },
+        {
+          "option": "快取填充",
+          "is_answer": true
+        },
+        {
+          "option": "緩存命中"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「快取命中」？",
+      "options": [
+        {
+          "option": "當伺服器宕機時"
+        },
+        {
+          "option": "當沒有找到請求的內容時"
+        },
+        {
+          "option": "當在快取中找到請求的內容時",
+          "is_answer": true
+        },
+        {
+          "option": "當快取已滿時"
+        }
+      ]
+    },
+    {
+      "question": "哪個標頭表明該回應適用於單一使用者並且不應由共享快取進行快取？",
+      "options": [
+        {
+          "option": "無緩存"
+        },
+        {
+          "option": "必須重新驗證"
+        },
+        {
+          "option": "公開的"
+        },
+        {
+          "option": "私人的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「必須重新驗證」指令的目的是什麼？",
+      "options": [
+        {
+          "option": "它強制快取在提供陳舊內容之前重新驗證它",
+          "is_answer": true
+        },
+        {
+          "option": "它阻止緩存存儲任何數據"
+        },
+        {
+          "option": "它會立即刪除緩存"
+        },
+        {
+          "option": "它增加了快取大小"
+        }
+      ]
+    },
+    {
+      "question": "對圖片和 CSS 等靜態資源使用 CDN 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "由於靠近用戶，交付速度更快",
+          "is_answer": true
+        },
+        {
+          "option": "提高伺服器端處理能力"
+        },
+        {
+          "option": "更好的資料庫安全性"
+        },
+        {
+          "option": "自動程式碼優化"
+        }
+      ]
+    },
+    {
+      "question": "使用 CDN 時，下列哪些是常見的挑戰？",
+      "options": [
+        {
+          "option": "伺服器成本增加"
+        },
+        {
+          "option": "無法處理高流量"
+        },
+        {
+          "option": "缺乏對 HTTPS 的支持"
+        },
+        {
+          "option": "不同邊緣位置的快取一致性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "起源護盾有什麼作用？",
+      "options": [
+        {
+          "option": "加密來源伺服器的硬碟"
+        },
+        {
+          "option": "阻止所有傳入來源的流量"
+        },
+        {
+          "option": "充當 CDN 邊緣和來源之間的集中式快取層",
+          "is_answer": true
+        },
+        {
+          "option": "完全替換來源伺服器"
+        }
+      ]
+    },
+    {
+      "question": "哪個過程會從原始程式碼中刪除不必要的字元（例如空格和註釋）以減小檔案大小？",
+      "options": [
+        {
+          "option": "捆綁"
+        },
+        {
+          "option": "縮小化",
+          "is_answer": true
+        },
+        {
+          "option": "轉譯"
+        },
+        {
+          "option": "壓縮"
+        }
+      ]
+    },
+    {
+      "question": "對於 Web 資產，哪種壓縮演算法通常可以提供比 Gzip 更好的壓縮率？",
+      "options": [
+        {
+          "option": "布羅特利",
+          "is_answer": true
+        },
+        {
+          "option": "放氣"
+        },
+        {
+          "option": "LZ77"
+        },
+        {
+          "option": "霍夫曼編碼"
+        }
+      ]
+    },
+    {
+      "question": "與 JPEG 相比，使用 WebP 處理網路影像的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更高解析度的支持"
+        },
+        {
+          "option": "CPU 渲染速度更快"
+        },
+        {
+          "option": "文件更小，品質相似",
+          "is_answer": true
+        },
+        {
+          "option": "對向量圖形的本機支持"
+        }
+      ]
+    },
+    {
+      "question": "延遲載入圖片的主要目的是什麼？",
+      "options": [
+        {
+          "option": "提高影像解析度"
+        },
+        {
+          "option": "減少伺服器CPU使用率"
+        },
+        {
+          "option": "在 RAM 中快取圖像"
+        },
+        {
+          "option": "推遲螢幕外圖像載入直到需要時",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個元素被視為關鍵渲染路徑中的「渲染阻塞」資源？",
+      "options": [
+        {
+          "option": "非同步 JavaScript"
+        },
+        {
+          "option": "延遲影像"
+        },
+        {
+          "option": "同步 CSS 文件",
+          "is_answer": true
+        },
+        {
+          "option": "媒體查詢"
+        }
+      ]
+    },
+    {
+      "question": "哪個 HTTP 標頭用於通知瀏覽器回應已使用 Brotli 進行壓縮？",
+      "options": [
+        {
+          "option": "接受編碼：br"
+        },
+        {
+          "option": "內容編碼：br",
+          "is_answer": true
+        },
+        {
+          "option": "傳輸編碼：gzip"
+        },
+        {
+          "option": "內容類型：br"
+        }
+      ]
+    },
+    {
+      "question": "「關鍵渲染路徑」指的是什麼？",
+      "options": [
+        {
+          "option": "將 HTML/CSS/JS 轉換為像素的步驟序列",
+          "is_answer": true
+        },
+        {
+          "option": "JavaScript 縮小的過程"
+        },
+        {
+          "option": "下載主要 HTML 檔案所需的時間"
+        },
+        {
+          "option": "伺服器端資料庫查詢的順序"
+        }
+      ]
+    },
+    {
+      "question": "現代瀏覽器中使用哪個屬性來實現圖像的本機延遲載入？",
+      "options": [
+        {
+          "option": "懶惰='真'"
+        },
+        {
+          "option": "加載='懶惰'",
+          "is_answer": true
+        },
+        {
+          "option": "數據惰性='true'"
+        },
+        {
+          "option": "src-lazy='true'"
+        }
+      ]
+    },
+    {
+      "question": "縮小 JavaScript 檔案的主要好處是什麼？",
+      "options": [
+        {
+          "option": "CPU 上的執行速度更快"
+        },
+        {
+          "option": "減少有效負載大小以實現更快的網路傳輸",
+          "is_answer": true
+        },
+        {
+          "option": "提高了開發人員的程式碼可讀性"
+        },
+        {
+          "option": "自動錯誤偵測"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是針對網路優化的有損影像格式？",
+      "options": [
+        {
+          "option": "網路P",
+          "is_answer": true
+        },
+        {
+          "option": "巴布亞紐幾內亞"
+        },
+        {
+          "option": "骨形態發生蛋白"
+        },
+        {
+          "option": "TIFF"
+        }
+      ]
+    },
+    {
+      "question": "如果一個大的 CSS 檔案沒有被縮小會發生什麼？",
+      "options": [
+        {
+          "option": "伺服器將拒絕該請求"
+        },
+        {
+          "option": "瀏覽器會崩潰"
+        },
+        {
+          "option": "由於檔案較大，下載時間增加",
+          "is_answer": true
+        },
+        {
+          "option": "CSS不會被解析"
+        }
+      ]
+    },
+    {
+      "question": "哪種資源類型最常使用 Gzip 或 Brotli 進行壓縮？",
+      "options": [
+        {
+          "option": "基於文字的文件（HTML、CSS、JS）",
+          "is_answer": true
+        },
+        {
+          "option": "視訊檔案"
+        },
+        {
+          "option": "編譯後的可執行檔"
+        },
+        {
+          "option": "二進位影像文件"
+        }
+      ]
+    },
+    {
+      "question": "優化關鍵渲染路徑的主要目標是什麼？",
+      "options": [
+        {
+          "option": "減少瀏覽器的總 RAM 使用量"
+        },
+        {
+          "option": "減少首次內容繪製的時間",
+          "is_answer": true
+        },
+        {
+          "option": "增加伺服器回應時間"
+        },
+        {
+          "option": "增加 HTTP 請求數量"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以透過僅載入必要的資源來幫助減少初始頁面載入時間？",
+      "options": [
+        {
+          "option": "延遲載入",
+          "is_answer": true
+        },
+        {
+          "option": "快取"
+        },
+        {
+          "option": "壓縮"
+        },
+        {
+          "option": "縮小化"
+        }
+      ]
+    },
+    {
+      "question": "為什麼要避免在 HTML 文件的頭部使用太多同步腳本？",
+      "options": [
+        {
+          "option": "它們阻止圖像壓縮"
+        },
+        {
+          "option": "它們會增加伺服器延遲"
+        },
+        {
+          "option": "他們消耗太多內存"
+        },
+        {
+          "option": "他們阻止 DOM 構建",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 Web 伺服器上啟用 Gzip 有何效果？",
+      "options": [
+        {
+          "option": "減少用戶數量"
+        },
+        {
+          "option": "提高影像品質"
+        },
+        {
+          "option": "減少傳輸資料的大小",
+          "is_answer": true
+        },
+        {
+          "option": "增加伺服器CPU負載"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是影像優化的最佳實踐？",
+      "options": [
+        {
+          "option": "使用盡可能最大的分辨率"
+        },
+        {
+          "option": "禁用延遲載入"
+        },
+        {
+          "option": "將所有影像轉換為 BMP"
+        },
+        {
+          "option": "為設備提供適當大小的影像",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 Web 效能方面，「DOM」代表什麼？",
+      "options": [
+        {
+          "option": "數位輸出模組"
+        },
+        {
+          "option": "資料對像管理"
+        },
+        {
+          "option": "動態最佳化方法"
+        },
+        {
+          "option": "文件物件模型",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "有什麼工具可以分析網頁的關鍵渲染路徑？",
+      "options": [
+        {
+          "option": "Ping 指令"
+        },
+        {
+          "option": "文字編輯器"
+        },
+        {
+          "option": "Chrome DevTools 效能選項卡",
+          "is_answer": true
+        },
+        {
+          "option": "Windows 工作管理員"
+        }
+      ]
+    },
+    {
+      "question": "「預載」關鍵資產的目的是什麼？",
+      "options": [
+        {
+          "option": "將資產儲存在用戶的 RAM 中"
+        },
+        {
+          "option": "阻止渲染過程"
+        },
+        {
+          "option": "在客戶端壓縮文件"
+        },
+        {
+          "option": "自然比瀏覽器更早取得重要資源",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "要在使用者裝置上安裝 PWA 需要哪個檔案？",
+      "options": [
+        {
+          "option": "緩存API"
+        },
+        {
+          "option": "索引資料庫"
+        },
+        {
+          "option": "Web 應用程式清單",
+          "is_answer": true
+        },
+        {
+          "option": "服務人員"
+        }
+      ]
+    },
+    {
+      "question": "PWA 中 Service Worker 的主要用途是什麼？",
+      "options": [
+        {
+          "option": "執行繁重的 CPU 密集型計算"
+        },
+        {
+          "option": "攔截網路請求並緩存資產",
+          "is_answer": true
+        },
+        {
+          "option": "管理使用者身份驗證會話"
+        },
+        {
+          "option": "渲染複雜的 3D 圖形"
+        }
+      ]
+    },
+    {
+      "question": "PWA 運作必須使用哪一種協定？",
+      "options": [
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "郵件傳輸協定"
+        },
+        {
+          "option": "HTTPS",
+          "is_answer": true
+        },
+        {
+          "option": "文件傳輸協定"
+        }
+      ]
+    },
+    {
+      "question": "首次安裝 Service Worker 時會觸發哪個事件？",
+      "options": [
+        {
+          "option": "啟用設定"
+        },
+        {
+          "option": "推"
+        },
+        {
+          "option": "安裝",
+          "is_answer": true
+        },
+        {
+          "option": "獲取"
+        }
+      ]
+    },
+    {
+      "question": "Web 應用程式清單中的「start_url」屬性定義了什麼？",
+      "options": [
+        {
+          "option": "圖示的 URL"
+        },
+        {
+          "option": "啟動畫面的背景顏色"
+        },
+        {
+          "option": "PWA 的範圍"
+        },
+        {
+          "option": "應用程式啟動時載入的 URL",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 API 用於處理 PWA 中的推播通知？",
+      "options": [
+        {
+          "option": "地理定位API"
+        },
+        {
+          "option": "通知API"
+        },
+        {
+          "option": "推送API",
+          "is_answer": true
+        },
+        {
+          "option": "後台同步API"
+        }
+      ]
+    },
+    {
+      "question": "清單檔案中的「範圍」屬性有何用途？",
+      "options": [
+        {
+          "option": "定義主題顏色"
+        },
+        {
+          "option": "設定應用程式名稱"
+        },
+        {
+          "option": "設定顯示模式"
+        },
+        {
+          "option": "定義 PWA 的導航範圍",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種顯示模式透過隱藏瀏覽器 UI 使 PWA 看起來像本機應用程式？",
+      "options": [
+        {
+          "option": "最小使用者介面"
+        },
+        {
+          "option": "瀏覽器"
+        },
+        {
+          "option": "全螢幕"
+        },
+        {
+          "option": "獨立的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「快取儲存」API 的用途是什麼？",
+      "options": [
+        {
+          "option": "儲存用戶偏好設定"
+        },
+        {
+          "option": "儲存大型二進位檔案"
+        },
+        {
+          "option": "儲存會話cookie"
+        },
+        {
+          "option": "儲存網路回應以供離線存取",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個生命週期事件用於更新 Service Worker？",
+      "options": [
+        {
+          "option": "安裝",
+          "is_answer": true
+        },
+        {
+          "option": "留言"
+        },
+        {
+          "option": "獲取"
+        },
+        {
+          "option": "同步"
+        }
+      ]
+    },
+    {
+      "question": "與傳統網站相比，使用 PWA 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "需要持續的互聯網"
+        },
+        {
+          "option": "較大的檔案大小"
+        },
+        {
+          "option": "更高的記憶體使用率"
+        },
+        {
+          "option": "離線功能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Web 應用程式清單使用哪種文件格式？",
+      "options": [
+        {
+          "option": "超文本標記語言"
+        },
+        {
+          "option": "XML"
+        },
+        {
+          "option": "YAML"
+        },
+        {
+          "option": "JSON",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果 Service Worker 未正確註冊會發生什麼事？",
+      "options": [
+        {
+          "option": "瀏覽器會崩潰"
+        },
+        {
+          "option": "PWA 無法離線工作",
+          "is_answer": true
+        },
+        {
+          "option": "清單將會被刪除"
+        },
+        {
+          "option": "伺服器將阻止該請求"
+        }
+      ]
+    },
+    {
+      "question": "哪個 API 允許 PWA 即使在應用程式關閉時也能執行任務？",
+      "options": [
+        {
+          "option": "畫布API"
+        },
+        {
+          "option": "DOM API"
+        },
+        {
+          "option": "網路儲存API"
+        },
+        {
+          "option": "後台同步API",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "清單檔案中的「icons」陣列有何用途？",
+      "options": [
+        {
+          "option": "儲存用戶個人資料圖像"
+        },
+        {
+          "option": "為不同的螢幕尺寸定義應用程式圖標",
+          "is_answer": true
+        },
+        {
+          "option": "定義應用程式徽標顏色"
+        },
+        {
+          "option": "快取圖像以供離線使用"
+        }
+      ]
+    },
+    {
+      "question": "Service Worker 中使用哪個事件來攔截網路請求？",
+      "options": [
+        {
+          "option": "獲取",
+          "is_answer": true
+        },
+        {
+          "option": "安裝"
+        },
+        {
+          "option": "啟用設定"
+        },
+        {
+          "option": "推"
+        }
+      ]
+    },
+    {
+      "question": "「快取優先」策略的主要好處是什麼？",
+      "options": [
+        {
+          "option": "減少伺服器負載"
+        },
+        {
+          "option": "始終獲取最新數據"
+        },
+        {
+          "option": "避免瀏覽器快取"
+        },
+        {
+          "option": "返回用戶的載入時間更快",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個瀏覽器功能對於 PWA 推播通知至關重要？",
+      "options": [
+        {
+          "option": "網路音訊API"
+        },
+        {
+          "option": "網路USB API"
+        },
+        {
+          "option": "推播API和通知API",
+          "is_answer": true
+        },
+        {
+          "option": "網路藍牙 API"
+        }
+      ]
+    },
+    {
+      "question": "清單中「theme_color」的用途是什麼？",
+      "options": [
+        {
+          "option": "設定瀏覽器工具列的顏色",
+          "is_answer": true
+        },
+        {
+          "option": "設定應用程式的背景顏色"
+        },
+        {
+          "option": "設定圖示邊框顏色"
+        },
+        {
+          "option": "設定字體顏色"
+        }
+      ]
+    },
+    {
+      "question": "PWA 可以透過應用程式商店分發嗎？",
+      "options": [
+        {
+          "option": "是的，可以打包提交",
+          "is_answer": true
+        },
+        {
+          "option": "不，它僅適用於瀏覽器"
+        },
+        {
+          "option": "僅適用於 Android"
+        },
+        {
+          "option": "僅適用於 iOS"
+        }
+      ]
+    },
+    {
+      "question": "哪個元標記主要用於為搜尋引擎結果提供網頁內容的簡短摘要？",
+      "options": [
+        {
+          "option": "元描述",
+          "is_answer": true
+        },
+        {
+          "option": "元關鍵字"
+        },
+        {
+          "option": "元作者"
+        },
+        {
+          "option": "元視口"
+        }
+      ]
+    },
+    {
+      "question": "哪一種協議允許網頁成為 Facebook 經常使用的社交圖中的豐富對象？",
+      "options": [
+        {
+          "option": "Schema.org"
+        },
+        {
+          "option": "JSON-LD"
+        },
+        {
+          "option": "都柏林核心"
+        },
+        {
+          "option": "打開圖",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "sitemap.xml 檔案的主要用途是什麼？",
+      "options": [
+        {
+          "option": "幫助搜尋引擎抓取並索引網站頁面",
+          "is_answer": true
+        },
+        {
+          "option": "在頁面上顯示圖像"
+        },
+        {
+          "option": "設定網站版面的樣式"
+        },
+        {
+          "option": "用於儲存用戶密碼"
+        }
+      ]
+    },
+    {
+      "question": "哪個文件指示搜尋引擎爬蟲不應處理網站的哪些部分？",
+      "options": [
+        {
+          "option": "機器人.txt",
+          "is_answer": true
+        },
+        {
+          "option": "訪問"
+        },
+        {
+          "option": "索引.html"
+        },
+        {
+          "option": "網站地圖.xml"
+        }
+      ]
+    },
+    {
+      "question": "規範 URL 的作用是什麼？",
+      "options": [
+        {
+          "option": "指定頁面的首選版本以避免重複內容問題",
+          "is_answer": true
+        },
+        {
+          "option": "對搜尋引擎隱藏頁面"
+        },
+        {
+          "option": "將使用者重新導向到新網域"
+        },
+        {
+          "option": "追蹤用戶點擊"
+        }
+      ]
+    },
+    {
+      "question": "結構化資料常用哪些詞彙來幫助搜尋引擎理解內容？",
+      "options": [
+        {
+          "option": "JavaScript"
+        },
+        {
+          "option": "CSS3"
+        },
+        {
+          "option": "HTML5"
+        },
+        {
+          "option": "Schema.org",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個元標記屬性用於防止搜尋引擎對特定頁面建立索引？",
+      "options": [
+        {
+          "option": "無索引",
+          "is_answer": true
+        },
+        {
+          "option": "不關注"
+        },
+        {
+          "option": "諾斯尼佩特"
+        },
+        {
+          "option": "無存檔"
+        }
+      ]
+    },
+    {
+      "question": "結構化資料實施推薦採用什麼格式？",
+      "options": [
+        {
+          "option": "閃光燈"
+        },
+        {
+          "option": "純文字"
+        },
+        {
+          "option": "JSON-LD",
+          "is_answer": true
+        },
+        {
+          "option": "PDF"
+        }
+      ]
+    },
+    {
+      "question": "robots 元標記中的「nofollow」值表示什麼？",
+      "options": [
+        {
+          "option": "不要索引該頁面"
+        },
+        {
+          "option": "不緩存該頁面"
+        },
+        {
+          "option": "不顯示片段"
+        },
+        {
+          "option": "不要點擊此頁面上的鏈接",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個標籤用來定義搜尋結果中網頁的標題？",
+      "options": [
+        {
+          "option": "<h1>"
+        },
+        {
+          "option": "<標題>"
+        },
+        {
+          "option": "<元名稱='標題'>"
+        },
+        {
+          "option": "<標題>",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為了確保元描述在搜尋結果中不會被截斷，建議的最大長度是多少？",
+      "options": [
+        {
+          "option": "50-60 個字符"
+        },
+        {
+          "option": "1000 個字符"
+        },
+        {
+          "option": "150-160 個字符",
+          "is_answer": true
+        },
+        {
+          "option": "300-400 個字符"
+        }
+      ]
+    },
+    {
+      "question": "Open Graph 中的哪個屬性用來定義內容的標題？",
+      "options": [
+        {
+          "option": "OG：描述"
+        },
+        {
+          "option": "og:標題",
+          "is_answer": true
+        },
+        {
+          "option": "奧格：網址"
+        },
+        {
+          "option": "og：圖像"
+        }
+      ]
+    },
+    {
+      "question": "robots.txt 檔案應位於網站上的哪個位置？",
+      "options": [
+        {
+          "option": "在根目錄下",
+          "is_answer": true
+        },
+        {
+          "option": "在 CSS 資料夾中"
+        },
+        {
+          "option": "在圖像資料夾中"
+        },
+        {
+          "option": "在頁腳中"
+        }
+      ]
+    },
+    {
+      "question": "robots.txt 中「使用者代理」指令的用途是什麼？",
+      "options": [
+        {
+          "option": "定義網站所有者"
+        },
+        {
+          "option": "設定網站語言"
+        },
+        {
+          "option": "封鎖所有用戶"
+        },
+        {
+          "option": "指定規則適用於哪個爬網程序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪種結構化資料類型來標記評論和評級？",
+      "options": [
+        {
+          "option": "文章"
+        },
+        {
+          "option": "組織機構"
+        },
+        {
+          "option": "評論",
+          "is_answer": true
+        },
+        {
+          "option": "產品展示"
+        }
+      ]
+    },
+    {
+      "question": "「301 重定向」向搜尋引擎發出什麼訊號？",
+      "options": [
+        {
+          "option": "該頁面已永久移動",
+          "is_answer": true
+        },
+        {
+          "option": "該頁面是重複的"
+        },
+        {
+          "option": "該頁面不存在"
+        },
+        {
+          "option": "該頁面暫時無法存取"
+        }
+      ]
+    },
+    {
+      "question": "哪個元標記用於控制行動裝置上的網頁佈局？",
+      "options": [
+        {
+          "option": "描述"
+        },
+        {
+          "option": "關鍵字"
+        },
+        {
+          "option": "視窗",
+          "is_answer": true
+        },
+        {
+          "option": "字元集"
+        }
+      ]
+    },
+    {
+      "question": "使用架構標記的主要好處是什麼？",
+      "options": [
+        {
+          "option": "增加記憶體使用量"
+        },
+        {
+          "option": "更快的頁面加載"
+        },
+        {
+          "option": "搜尋結果中的豐富摘要",
+          "is_answer": true
+        },
+        {
+          "option": "更好的伺服器安全性"
+        }
+      ]
+    },
+    {
+      "question": "哪個標籤用於阻止搜尋引擎追蹤頁面上的連結？",
+      "options": [
+        {
+          "option": "<link rel='規範'>"
+        },
+        {
+          "option": "<meta name='robots' content='nofollow'>",
+          "is_answer": true
+        },
+        {
+          "option": "<元名稱='視口'>"
+        },
+        {
+          "option": "<meta name='robots' content='noindex'>"
+        }
+      ]
+    },
+    {
+      "question": "sitemap.xml 檔案中「lastmod」標記的用途是什麼？",
+      "options": [
+        {
+          "option": "設定頁面的優先級"
+        },
+        {
+          "option": "列出頁面作者"
+        },
+        {
+          "option": "指示頁面的最後修改時間",
+          "is_answer": true
+        },
+        {
+          "option": "定義頁面語言"
+        }
+      ]
+    },
+    {
+      "question": "SPA 和 MPA 在頁面載入方面的主要差異是什麼？",
+      "options": [
+        {
+          "option": "SPA 動態載入內容，無需刷新整個頁面，而 MPA 會重新載入整個頁面。",
+          "is_answer": true
+        },
+        {
+          "option": "SPA 每次點擊都需要伺服器端資料庫，而 MPA 則不需要。"
+        },
+        {
+          "option": "無論應用程式大小如何，SPA 始終比 MPA 更快。"
+        },
+        {
+          "option": "MPA 僅使用客戶端路由，而 SPA 使用伺服器端路由。"
+        }
+      ]
+    },
+    {
+      "question": "React 等框架中虛擬 DOM 的主要用途是什麼？",
+      "options": [
+        {
+          "option": "比瀏覽器引擎更快地執行 JavaScript 程式碼。"
+        },
+        {
+          "option": "盡量減少對真實 DOM 的直接操作，以獲得更好的效能。",
+          "is_answer": true
+        },
+        {
+          "option": "完全取代瀏覽器的渲染引擎。"
+        },
+        {
+          "option": "將所有應用程式資料儲存在瀏覽器的 RAM 中。"
+        }
+      ]
+    },
+    {
+      "question": "在現代 Web 開發中，哪種工具通常用作模組捆綁器？",
+      "options": [
+        {
+          "option": "CSS"
+        },
+        {
+          "option": "JSON"
+        },
+        {
+          "option": "網頁包",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP協定"
+        }
+      ]
+    },
+    {
+      "question": "客戶端路由在 SPA 中如何運作？",
+      "options": [
+        {
+          "option": "每次 URL 更改時，它都會向伺服器發送請求。"
+        },
+        {
+          "option": "每當用戶導航時，它都會重新載入整個應用程式。"
+        },
+        {
+          "option": "它使用伺服器端重定向來處理所有導航。"
+        },
+        {
+          "option": "它更新 URL 並呈現元件，而無需從伺服器請求新頁面。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "與 Webpack 等舊版組合器相比，使用 Vite 的主要好處是什麼？",
+      "options": [
+        {
+          "option": "它是唯一支援 React 的捆綁器。"
+        },
+        {
+          "option": "它消除了專案中對任何 JavaScript 的需求。"
+        },
+        {
+          "option": "它會自動將所有 CSS 轉換為 JavaScript。"
+        },
+        {
+          "option": "使用本機 ES 模組加快開發伺服器啟動速度。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 SPA 中，什麼是「水合作用」？",
+      "options": [
+        {
+          "option": "將事件偵聽器附加到伺服器呈現的 HTML 的過程。",
+          "is_answer": true
+        },
+        {
+          "option": "清除瀏覽器快取的過程。"
+        },
+        {
+          "option": "從伺服器下載圖像的過程。"
+        },
+        {
+          "option": "將 TypeScript 編譯為 JavaScript 的過程。"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 SPA 的缺點？",
+      "options": [
+        {
+          "option": "它們比 MPA 更容易優化 SEO。"
+        },
+        {
+          "option": "它們總是比海洋保護區更快。"
+        },
+        {
+          "option": "由於 JavaScript 套件較大，初始載入時間可能會變慢。",
+          "is_answer": true
+        },
+        {
+          "option": "它們在客戶端需要更少的記憶體。"
+        }
+      ]
+    },
+    {
+      "question": "'diffing' 演算法在 Virtual DOM 中扮演什麼角色？",
+      "options": [
+        {
+          "option": "它將新的虛擬 DOM 與先前的虛擬 DOM 進行比較以識別變更。",
+          "is_answer": true
+        },
+        {
+          "option": "它刪除整個 DOM 樹並重建它。"
+        },
+        {
+          "option": "它壓縮圖像以加快載入速度。"
+        },
+        {
+          "option": "它優化了伺服器的CPU 使用率。"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 SEO 通常被認為對 SPA 具有挑戰性？",
+      "options": [
+        {
+          "option": "SPA 不使用 HTML 標籤。"
+        },
+        {
+          "option": "搜尋引擎封鎖所有 SPA 網站。"
+        },
+        {
+          "option": "SPA 太小，搜尋引擎找不到。"
+        },
+        {
+          "option": "內容是透過 JavaScript 動態呈現的，有些爬蟲很難對其進行索引。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "捆綁商在現代 SPA 專案中的作用是什麼？",
+      "options": [
+        {
+          "option": "管理資料庫連線。"
+        },
+        {
+          "option": "將多個文件和資源合併到瀏覽器的最佳化包中。",
+          "is_answer": true
+        },
+        {
+          "option": "為開發人員編寫CSS程式碼。"
+        },
+        {
+          "option": "在伺服器上託管網站。"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是流行的 SPA 框架？",
+      "options": [
+        {
+          "option": "nginx"
+        },
+        {
+          "option": "阿帕契"
+        },
+        {
+          "option": "MySQL"
+        },
+        {
+          "option": "角",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當用戶點擊 SPA 中的連結時會發生什麼？",
+      "options": [
+        {
+          "option": "客戶端路由器攔截點擊並更新視圖，而無需完全重新載入。",
+          "is_answer": true
+        },
+        {
+          "option": "整個應用程式狀態重設為預設狀態。"
+        },
+        {
+          "option": "瀏覽器向伺服器發送請求以獲取新的 HTML 頁面。"
+        },
+        {
+          "option": "瀏覽器關閉目前標籤並開啟一個新分頁。"
+        }
+      ]
+    },
+    {
+      "question": "與 SPA 相比，MPA 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "需要更少的伺服器端處理。"
+        },
+        {
+          "option": "更好的開箱即用 SEO，因為每個頁面都是單獨的 HTML 檔案。",
+          "is_answer": true
+        },
+        {
+          "option": "初始載入後互動速度更快。"
+        },
+        {
+          "option": "更容易管理整個應用程式的狀態。"
+        }
+      ]
+    },
+    {
+      "question": "Vite 等工具中的「熱模組替換」（HMR）的目的是什麼？",
+      "options": [
+        {
+          "option": "為了安全起見，對原始程式碼進行加密。"
+        },
+        {
+          "option": "自動刪除未使用的代碼。"
+        },
+        {
+          "option": "提高伺服器的CPU速度。"
+        },
+        {
+          "option": "在開發過程中更新瀏覽器中的模組而無需重新載入整個頁面。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種語言主要用於建構 SPA？",
+      "options": [
+        {
+          "option": "SQL"
+        },
+        {
+          "option": "C++"
+        },
+        {
+          "option": "蟒蛇"
+        },
+        {
+          "option": "JavaScript",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "React 或 Vue 上下文中的「元件」是什麼？",
+      "options": [
+        {
+          "option": "一個資料庫表。"
+        },
+        {
+          "option": "一種網路協定。"
+        },
+        {
+          "option": "一個可重複使用的、獨立的 UI 部分。",
+          "is_answer": true
+        },
+        {
+          "option": "伺服器端腳本。"
+        }
+      ]
+    },
+    {
+      "question": "SPA 如何處理狀態管理？",
+      "options": [
+        {
+          "option": "透過將所有內容儲存在伺服器的 RAM 中。"
+        },
+        {
+          "option": "使用客戶端狀態管理庫或內建掛鉤。",
+          "is_answer": true
+        },
+        {
+          "option": "透過重新載入頁面來重置狀態。"
+        },
+        {
+          "option": "透過對每個變數使用 cookie。"
+        }
+      ]
+    },
+    {
+      "question": "SPA 中瀏覽器歷史記錄 API 的主要功能是什麼？",
+      "options": [
+        {
+          "option": "用於儲存用戶密碼。"
+        },
+        {
+          "option": "追蹤用戶的物理位置。"
+        },
+        {
+          "option": "增加瀏覽器的記憶體容量。"
+        },
+        {
+          "option": "允許導航而無需重新加載頁面。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 Webpack/Vite 等現代打包程式的共同特徵？",
+      "options": [
+        {
+          "option": "自動編寫單元測試。"
+        },
+        {
+          "option": "在雲端伺服器上託管應用程式。"
+        },
+        {
+          "option": "程式碼分割以僅載入應用程式的必要部分。",
+          "is_answer": true
+        },
+        {
+          "option": "直接編輯資料庫。"
+        }
+      ]
+    },
+    {
+      "question": "SPA 開發中函式庫和框架的主要區別是什麼？",
+      "options": [
+        {
+          "option": "庫需要伺服器才能運作。"
+        },
+        {
+          "option": "框架提供了固执己见的结构，而库则更加灵活。",
+          "is_answer": true
+        },
+        {
+          "option": "庫總是比框架大。"
+        },
+        {
+          "option": "框架不能與 JavaScript 一起使用。"
+        }
+      ]
+    },
+    {
+      "question": "同源政策 (SOP) 的主要目的是什麼？",
+      "options": [
+        {
+          "option": "管理使用者身份驗證會話"
+        },
+        {
+          "option": "將客戶端和伺服器之間傳輸的資料進行加密"
+        },
+        {
+          "option": "加快網頁載入速度"
+        },
+        {
+          "option": "防止一個頁面上的惡意腳本存取另一頁上的敏感數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CORS 預檢請求使用哪一種 HTTP 方法？",
+      "options": [
+        {
+          "option": "後處理"
+        },
+        {
+          "option": "頭"
+        },
+        {
+          "option": "選項",
+          "is_answer": true
+        },
+        {
+          "option": "獲取"
+        }
+      ]
+    },
+    {
+      "question": "服务器使用哪个标头来指定允许哪些源访问资源？",
+      "options": [
+        {
+          "option": "存取控制允許來源",
+          "is_answer": true
+        },
+        {
+          "option": "原產地政策"
+        },
+        {
+          "option": "存取控制允許標頭"
+        },
+        {
+          "option": "存取控制允許方法"
+        }
+      ]
+    },
+    {
+      "question": "瀏覽器何時自動觸發 CORS 預檢請求？",
+      "options": [
+        {
+          "option": "當伺服器宕機時"
+        },
+        {
+          "option": "當使用者清除瀏覽器快取時"
+        },
+        {
+          "option": "發出簡單的 GET 請求時"
+        },
+        {
+          "option": "使用非簡單 HTTP 方法（例如 PUT 或 DELETE）時",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪项定义了 SOP 上下文中的“起源”？",
+      "options": [
+        {
+          "option": "瀏覽器版本和作業系統"
+        },
+        {
+          "option": "IP 位址和子網路遮罩"
+        },
+        {
+          "option": "協定、網域和連接埠",
+          "is_answer": true
+        },
+        {
+          "option": "使用者代理和 Cookie"
+        }
+      ]
+    },
+    {
+      "question": "如果跨來源回應中缺少 Access-Control-Allow-Origin 標頭，會發生什麼事？",
+      "options": [
+        {
+          "option": "該請求將無限期地重試"
+        },
+        {
+          "option": "伺服器崩潰"
+        },
+        {
+          "option": "瀏覽器自動允許請求"
+        },
+        {
+          "option": "瀏覽器阻止客戶端程式碼讀取回應",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個被視為不需要預檢的「簡單請求」？",
+      "options": [
+        {
+          "option": "帶有標準標頭的 GET 請求",
+          "is_answer": true
+        },
+        {
+          "option": "內容類型為 application/json 的 POST 請求"
+        },
+        {
+          "option": "PUT 請求"
+        },
+        {
+          "option": "刪除請求"
+        }
+      ]
+    },
+    {
+      "question": "「Access-Control-Allow-Credentials」標頭的用途是什麼？",
+      "options": [
+        {
+          "option": "啟用 SSL 加密"
+        },
+        {
+          "option": "指定伺服器的IP位址"
+        },
+        {
+          "option": "允許 cookie 或授權標頭與請求一起發送",
+          "is_answer": true
+        },
+        {
+          "option": "定義請求的逾時時間"
+        }
+      ]
+    },
+    {
+      "question": "「http://example.com」上的腳本可以在 SOP 下存取「https://example.com」中的資料嗎？",
+      "options": [
+        {
+          "option": "是的，因為它們在同一台伺服器上"
+        },
+        {
+          "option": "不可以，因為連接埠不同"
+        },
+        {
+          "option": "是的，因為域是相同的"
+        },
+        {
+          "option": "否，因為協定不同",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個標頭告知伺服器請求的來源？",
+      "options": [
+        {
+          "option": "產地",
+          "is_answer": true
+        },
+        {
+          "option": "推薦人"
+        },
+        {
+          "option": "主持人"
+        },
+        {
+          "option": "X-請求-帶有"
+        }
+      ]
+    },
+    {
+      "question": "Access-Control-Allow-Origin 中的通配符「*」表示什麼？",
+      "options": [
+        {
+          "option": "不允許任何來源"
+        },
+        {
+          "option": "僅允許安全來源"
+        },
+        {
+          "option": "僅允許當前原點"
+        },
+        {
+          "option": "允許任何來源存取該資源",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 HTTP 標頭用於列出預檢回應中允許的 HTTP 方法？",
+      "options": [
+        {
+          "option": "存取控制允許方法",
+          "is_answer": true
+        },
+        {
+          "option": "允許"
+        },
+        {
+          "option": "允許的方法"
+        },
+        {
+          "option": "存取控制請求方法"
+        }
+      ]
+    },
+    {
+      "question": "SOP 旨在緩解的主要安全風險是什麼？",
+      "options": [
+        {
+          "option": "暴力破解密碼"
+        },
+        {
+          "option": "拒絕服務 (DoS) 攻擊"
+        },
+        {
+          "option": "伺服器端SQL注入"
+        },
+        {
+          "option": "跨站請求偽造 (CSRF) 和資料竊取",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果伺服器想要允許多個來源，它必須做什麼？",
+      "options": [
+        {
+          "option": "不可能允許多個來源"
+        },
+        {
+          "option": "使用多個“*”通配符"
+        },
+        {
+          "option": "根據 Origin 標頭動態設定 Access-Control-Allow-Origin 標頭",
+          "is_answer": true
+        },
+        {
+          "option": "在單一逗號分隔字串中列出所有來源"
+        }
+      ]
+    },
+    {
+      "question": "客戶端發送哪個標頭來指示它打算在實際請求中使用哪些方法？",
+      "options": [
+        {
+          "option": "方法請求"
+        },
+        {
+          "option": "X-HTTP-方法覆蓋"
+        },
+        {
+          "option": "存取控制請求方法",
+          "is_answer": true
+        },
+        {
+          "option": "存取控制允許方法"
+        }
+      ]
+    },
+    {
+      "question": "如果預檢請求失敗會發生什麼事？",
+      "options": [
+        {
+          "option": "實際的請求從未發送",
+          "is_answer": true
+        },
+        {
+          "option": "瀏覽器會忽略該錯誤"
+        },
+        {
+          "option": "伺服器自動修復CORS策略"
+        },
+        {
+          "option": "實際的請求無論如何都會發送"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是有效的 CORS 標頭？",
+      "options": [
+        {
+          "option": "存取控制策略"
+        },
+        {
+          "option": "存取控制限制"
+        },
+        {
+          "option": "門禁控制最大年齡",
+          "is_answer": true
+        },
+        {
+          "option": "存取控制逾時"
+        }
+      ]
+    },
+    {
+      "question": "「Access-Control-Max-Age」標頭的用途是什麼？",
+      "options": [
+        {
+          "option": "限制請求正文的大小"
+        },
+        {
+          "option": "快取預檢請求的結果",
+          "is_answer": true
+        },
+        {
+          "option": "定義最大並發請求數"
+        },
+        {
+          "option": "設定會話過期時間"
+        }
+      ]
+    },
+    {
+      "question": "SOP 是否適用於透過 <script> 標籤載入的資源？",
+      "options": [
+        {
+          "option": "僅當腳本不是 HTTPS 時"
+        },
+        {
+          "option": "不，SOP 不限制從其他來源載入腳本",
+          "is_answer": true
+        },
+        {
+          "option": "僅當腳本來自不同網域時"
+        },
+        {
+          "option": "是的，SOP 會阻止所有跨來源腳本載入"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是開發過程中繞過 CORS 問題的常見方法？",
+      "options": [
+        {
+          "option": "更改伺服器的IP位址"
+        },
+        {
+          "option": "完全禁用瀏覽器的安全性"
+        },
+        {
+          "option": "使用不同的瀏覽器"
+        },
+        {
+          "option": "使用本地代理伺服器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "根據 WCAG 2.1 AA 等級，普通文字所需的最小對比是多少？",
+      "options": [
+        {
+          "option": "4.5:1",
+          "is_answer": true
+        },
+        {
+          "option": "3:1"
+        },
+        {
+          "option": "7:1"
+        },
+        {
+          "option": "2:1"
+        }
+      ]
+    },
+    {
+      "question": "哪個 ARIA 屬性用來定義切換按鈕的目前狀態？",
+      "options": [
+        {
+          "option": "詠嘆調壓",
+          "is_answer": true
+        },
+        {
+          "option": "詠嘆調檢查"
+        },
+        {
+          "option": "詠嘆調擴展"
+        },
+        {
+          "option": "詠嘆調選擇"
+        }
+      ]
+    },
+    {
+      "question": "應使用哪個 HTML 元素來確保螢幕閱讀器讀出主要內容區域？",
+      "options": [
+        {
+          "option": "<部分>"
+        },
+        {
+          "option": "<主要>",
+          "is_answer": true
+        },
+        {
+          "option": "<文章>"
+        },
+        {
+          "option": "<div>"
+        }
+      ]
+    },
+    {
+      "question": "<img> 標籤中「alt」屬性的主要用途是什麼？",
+      "options": [
+        {
+          "option": "為螢幕閱讀器提供替代文本",
+          "is_answer": true
+        },
+        {
+          "option": "定義影像尺寸"
+        },
+        {
+          "option": "提高SEO排名"
+        },
+        {
+          "option": "設定圖像邊框"
+        }
+      ]
+    },
+    {
+      "question": "哪個鍵盤鍵通常用於瀏覽網頁上的互動元素？",
+      "options": [
+        {
+          "option": "輸入"
+        },
+        {
+          "option": "選項卡",
+          "is_answer": true
+        },
+        {
+          "option": "ESC"
+        },
+        {
+          "option": "空間"
+        }
+      ]
+    },
+    {
+      "question": "WCAG 代表什麼？",
+      "options": [
+        {
+          "option": "Web 元件存取群組"
+        },
+        {
+          "option": "網頁內容可訪問性指南",
+          "is_answer": true
+        },
+        {
+          "option": "Web 控制存取指南"
+        },
+        {
+          "option": "世界內容無障礙指南"
+        }
+      ]
+    },
+    {
+      "question": "哪個 ARIA 屬性用於為沒有可見文字的元素提供標籤？",
+      "options": [
+        {
+          "option": "詠嘆調標籤",
+          "is_answer": true
+        },
+        {
+          "option": "詠嘆調標題"
+        },
+        {
+          "option": "詠嘆調標記者"
+        },
+        {
+          "option": "詠嘆調描述"
+        }
+      ]
+    },
+    {
+      "question": "「跳過導航」連結的目的是什麼？",
+      "options": [
+        {
+          "option": "導航至頁腳"
+        },
+        {
+          "option": "跳過廣告"
+        },
+        {
+          "option": "重新整理頁面"
+        },
+        {
+          "option": "讓用戶直接跳到主要內容",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 HTML 標籤用來定義導覽地標？",
+      "options": [
+        {
+          "option": "<選單>"
+        },
+        {
+          "option": "<標題>"
+        },
+        {
+          "option": "<導航>",
+          "is_answer": true
+        },
+        {
+          "option": "<導航>"
+        }
+      ]
+    },
+    {
+      "question": "為了確保可訪問性，建議的觸摸目標最小目標尺寸是多少？",
+      "options": [
+        {
+          "option": "10x10 像素"
+        },
+        {
+          "option": "44x44 像素",
+          "is_answer": true
+        },
+        {
+          "option": "20x20 像素"
+        },
+        {
+          "option": "30x30 像素"
+        }
+      ]
+    },
+    {
+      "question": "模式對話框應該使用哪種 ARIA 角色？",
+      "options": [
+        {
+          "option": "角色='模態'"
+        },
+        {
+          "option": "角色='對話'",
+          "is_answer": true
+        },
+        {
+          "option": "角色='彈出視窗'"
+        },
+        {
+          "option": "角色='視窗'"
+        }
+      ]
+    },
+    {
+      "question": "'aria-live' 屬性控制什麼？",
+      "options": [
+        {
+          "option": "動態內容更新公告",
+          "is_answer": true
+        },
+        {
+          "option": "元素的可見性"
+        },
+        {
+          "option": "文字的顏色"
+        },
+        {
+          "option": "元素的焦點順序"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 WCAG 原則？",
+      "options": [
+        {
+          "option": "動態"
+        },
+        {
+          "option": "反應靈敏"
+        },
+        {
+          "option": "可感知的",
+          "is_answer": true
+        },
+        {
+          "option": "互動"
+        }
+      ]
+    },
+    {
+      "question": "“tabindex”屬性的用途是什麼？",
+      "options": [
+        {
+          "option": "對螢幕閱讀器隱藏元素"
+        },
+        {
+          "option": "變更背景顏色"
+        },
+        {
+          "option": "設定字體大小"
+        },
+        {
+          "option": "指定鍵盤導航的順序",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 HTML 元素最適合執行動作的按鈕？",
+      "options": [
+        {
+          "option": "<跨度>"
+        },
+        {
+          "option": "<div>"
+        },
+        {
+          "option": "<按鈕>",
+          "is_answer": true
+        },
+        {
+          "option": "<一>"
+        }
+      ]
+    },
+    {
+      "question": "在視覺上隱藏內容但使其可供螢幕閱讀器使用的正確方法是什麼？",
+      "options": [
+        {
+          "option": "設定可見性：隱藏"
+        },
+        {
+          "option": "使用帶有剪輯路徑或離屏定位的 CSS 類",
+          "is_answer": true
+        },
+        {
+          "option": "設定顯示：無"
+        },
+        {
+          "option": "設定不透明度：0"
+        }
+      ]
+    },
+    {
+      "question": "哪一個 ARIA 屬性指示元素展開或摺疊？",
+      "options": [
+        {
+          "option": "詠嘆調擴展",
+          "is_answer": true
+        },
+        {
+          "option": "詠嘆調切換"
+        },
+        {
+          "option": "詠嘆調隱藏"
+        },
+        {
+          "option": "詠嘆調可見"
+        }
+      ]
+    },
+    {
+      "question": "'aria-hidden=\"true\"' 屬性有什麼作用？",
+      "options": [
+        {
+          "option": "隱藏輔助科技中的元素",
+          "is_answer": true
+        },
+        {
+          "option": "使元素不可見"
+        },
+        {
+          "option": "對所有使用者隱藏該元素"
+        },
+        {
+          "option": "禁用該元素"
+        }
+      ]
+    },
+    {
+      "question": "哪一條 WCAG 原則規定資訊和使用者介面元件必須以使用者可以感知的方式呈現給使用者？",
+      "options": [
+        {
+          "option": "堅固耐用"
+        },
+        {
+          "option": "可操作"
+        },
+        {
+          "option": "可以理解"
+        },
+        {
+          "option": "可感知的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "<html> 標記上的「lang」屬性的用途是什麼？",
+      "options": [
+        {
+          "option": "定義字元編碼"
+        },
+        {
+          "option": "指定文檔標題"
+        },
+        {
+          "option": "設定字體系列"
+        },
+        {
+          "option": "定義螢幕閱讀器文件的主要語言",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種託管類型涉及多個網站共享相同的伺服器資源（例如 CPU 和 RAM）？",
+      "options": [
+        {
+          "option": "共享主機",
+          "is_answer": true
+        },
+        {
+          "option": "專用託管"
+        },
+        {
+          "option": "VPS主機"
+        },
+        {
+          "option": "雲端託管"
+        }
+      ]
+    },
+    {
+      "question": "與共享主機相比，虛擬專用伺服器 (VPS) 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "設定更簡單"
+        },
+        {
+          "option": "專用資源和 root 存取權限",
+          "is_answer": true
+        },
+        {
+          "option": "無限頻寬"
+        },
+        {
+          "option": "成本更低"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術允許雲端託管根據流量動態擴展資源？",
+      "options": [
+        {
+          "option": "自動縮放",
+          "is_answer": true
+        },
+        {
+          "option": "靜態分配"
+        },
+        {
+          "option": "硬編碼限制"
+        },
+        {
+          "option": "手動分區"
+        }
+      ]
+    },
+    {
+      "question": "無伺服器功能（FaaS）的主要特點是什麼？",
+      "options": [
+        {
+          "option": "需要持續維護伺服器"
+        },
+        {
+          "option": "始終在單一專用機器上運行"
+        },
+        {
+          "option": "程式碼運行以回應事件，無需管理伺服器",
+          "is_answer": true
+        },
+        {
+          "option": "需要手動更新作業系統"
+        }
+      ]
+    },
+    {
+      "question": "哪種 DNS 記錄類型用於將網域名稱對應到 IPv4 位址？",
+      "options": [
+        {
+          "option": "一個記錄",
+          "is_answer": true
+        },
+        {
+          "option": "CNAME記錄"
+        },
+        {
+          "option": "TXT記錄"
+        },
+        {
+          "option": "MX記錄"
+        }
+      ]
+    },
+    {
+      "question": "Let's Encrypt 為網站提供什麼？",
+      "options": [
+        {
+          "option": "域名註冊"
+        },
+        {
+          "option": "雲端儲存"
+        },
+        {
+          "option": "免費 SSL/TLS 憑證",
+          "is_answer": true
+        },
+        {
+          "option": "伺服器硬體"
+        }
+      ]
+    },
+    {
+      "question": "哪個 DNS 記錄用於為另一個網域建立別名？",
+      "options": [
+        {
+          "option": "CNAME記錄",
+          "is_answer": true
+        },
+        {
+          "option": "一個記錄"
+        },
+        {
+          "option": "國民服役記錄"
+        },
+        {
+          "option": "SOA記錄"
+        }
+      ]
+    },
+    {
+      "question": "SSL 憑證的主要用途是什麼？",
+      "options": [
+        {
+          "option": "管理 DNS 記錄"
+        },
+        {
+          "option": "降低伺服器成本"
+        },
+        {
+          "option": "提高伺服器速度"
+        },
+        {
+          "option": "加密客戶端和伺服器之間的數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在雲端託管中，「按需付費」是什麼意思？",
+      "options": [
+        {
+          "option": "預先支付整個伺服器的費用"
+        },
+        {
+          "option": "為未使用的資源付費"
+        },
+        {
+          "option": "只需為消耗的資源付費",
+          "is_answer": true
+        },
+        {
+          "option": "支付固定月費"
+        }
+      ]
+    },
+    {
+      "question": "使用內容交付網路 (CDN) 和雲端託管有哪些好處？",
+      "options": [
+        {
+          "option": "伺服器硬體成本增加"
+        },
+        {
+          "option": "消除對 DNS 的需求"
+        },
+        {
+          "option": "透過快取更靠近用戶的內容來減少延遲",
+          "is_answer": true
+        },
+        {
+          "option": "自動刪除 SSL"
+        }
+      ]
+    },
+    {
+      "question": "DNS中的MX記錄有什麼作用？",
+      "options": [
+        {
+          "option": "提供安全金鑰"
+        },
+        {
+          "option": "定義域所有權"
+        },
+        {
+          "option": "將電子郵件導向到郵件伺服器",
+          "is_answer": true
+        },
+        {
+          "option": "映射IP位址"
+        }
+      ]
+    },
+    {
+      "question": "哪種託管環境提供最高等級的隔離？",
+      "options": [
+        {
+          "option": "共享主機"
+        },
+        {
+          "option": "雲端實例"
+        },
+        {
+          "option": "專用伺服器",
+          "is_answer": true
+        },
+        {
+          "option": "虛擬專用伺服器"
+        }
+      ]
+    },
+    {
+      "question": "SSL 憑證過期後會發生什麼事？",
+      "options": [
+        {
+          "option": "該網站已被刪除"
+        },
+        {
+          "option": "瀏覽器向使用者顯示安全警告",
+          "is_answer": true
+        },
+        {
+          "option": "DNS 停止工作"
+        },
+        {
+          "option": "伺服器關閉"
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了將應用程式遷移到雲端的過程？",
+      "options": [
+        {
+          "option": "伺服器克隆"
+        },
+        {
+          "option": "DNS 傳播"
+        },
+        {
+          "option": "雲端遷移",
+          "is_answer": true
+        },
+        {
+          "option": "SSL 終止"
+        }
+      ]
+    },
+    {
+      "question": "負載平衡器在雲端託管中的作用是什麼？",
+      "options": [
+        {
+          "option": "加密用戶密碼"
+        },
+        {
+          "option": "跨多個伺服器分配流量",
+          "is_answer": true
+        },
+        {
+          "option": "管理域名"
+        },
+        {
+          "option": "儲存網站文件"
+        }
+      ]
+    },
+    {
+      "question": "哪個 DNS 記錄用於驗證 Google Workspace 等服務的網域所有權？",
+      "options": [
+        {
+          "option": "CNAME記錄"
+        },
+        {
+          "option": "一個記錄"
+        },
+        {
+          "option": "TXT記錄",
+          "is_answer": true
+        },
+        {
+          "option": "PTR記錄"
+        }
+      ]
+    },
+    {
+      "question": "無伺服器架構對開發人員的主要好處是什麼？",
+      "options": [
+        {
+          "option": "降低硬體成本"
+        },
+        {
+          "option": "專注於程式碼而不是基礎設施",
+          "is_answer": true
+        },
+        {
+          "option": "消除對資料庫的需求"
+        },
+        {
+          "option": "提高伺服器速度"
+        }
+      ]
+    },
+    {
+      "question": "「DNS 傳播」指的是什麼？",
+      "options": [
+        {
+          "option": "DNS 更改全域更新所需的時間",
+          "is_answer": true
+        },
+        {
+          "option": "伺服器的速度"
+        },
+        {
+          "option": "備份資料的過程"
+        },
+        {
+          "option": "流量加密"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種協定來保護網路上的通訊？",
+      "options": [
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "文件傳輸協定"
+        },
+        {
+          "option": "HTTPS",
+          "is_answer": true
+        },
+        {
+          "option": "郵件傳輸協定"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「雲端實例」？",
+      "options": [
+        {
+          "option": "一款SSL加密軟體"
+        },
+        {
+          "option": "運行在雲端環境的虛擬伺服器",
+          "is_answer": true
+        },
+        {
+          "option": "資料中心中的實體伺服器"
+        },
+        {
+          "option": "DNS 記錄的一種類型"
+        }
+      ]
+    }
+  ]
+}

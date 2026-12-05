@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "CAN總線中，採用什麼機制來解決匯流排存取衝突？",
+      "options": [
+        {
+          "option": "透過識別符進行仲裁",
+          "is_answer": true
+        },
+        {
+          "option": "時分多址"
+        },
+        {
+          "option": "主從輪詢"
+        },
+        {
+          "option": "令牌傳遞"
+        }
+      ]
+    },
+    {
+      "question": "CAN總線訊號傳輸的主要物理特性是什麼？",
+      "options": [
+        {
+          "option": "光纖脈衝"
+        },
+        {
+          "option": "差分電壓（CAN_H 和 CAN_L）",
+          "is_answer": true
+        },
+        {
+          "option": "電流環調製"
+        },
+        {
+          "option": "單端電壓"
+        }
+      ]
+    },
+    {
+      "question": "哪種協定專門設計為低成本、主從感測器子匯流排？",
+      "options": [
+        {
+          "option": "林",
+          "is_answer": true
+        },
+        {
+          "option": "CANFD"
+        },
+        {
+          "option": "弗萊克斯雷"
+        },
+        {
+          "option": "科技部"
+        }
+      ]
+    },
+    {
+      "question": "哪種總線協定以容錯、高速線控應用而聞名？",
+      "options": [
+        {
+          "option": "CAN"
+        },
+        {
+          "option": "傳送"
+        },
+        {
+          "option": "林"
+        },
+        {
+          "option": "弗萊克斯雷",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在CAN總線中，如果兩個節點同時傳輸會發生什麼事？",
+      "options": [
+        {
+          "option": "ID较小的节点赢得仲裁",
+          "is_answer": true
+        },
+        {
+          "option": "ID較高的節點獲勝"
+        },
+        {
+          "option": "总线进入复位状态"
+        },
+        {
+          "option": "兩則訊息均已損壞"
+        }
+      ]
+    },
+    {
+      "question": "在 CAN 總線中使用差分訊號的主要優點是什麼？",
+      "options": [
+        {
+          "option": "高抗噪性",
+          "is_answer": true
+        },
+        {
+          "option": "更高的數據速率"
+        },
+        {
+          "option": "更低的功耗"
+        },
+        {
+          "option": "接線更簡單"
+        }
+      ]
+    },
+    {
+      "question": "LIN 總線網路中通常有多少個主節點？",
+      "options": [
+        {
+          "option": "無"
+        },
+        {
+          "option": "多個"
+        },
+        {
+          "option": "兩個"
+        },
+        {
+          "option": "一",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "FlexRay使用哪一種方法來確保確定性通訊？",
+      "options": [
+        {
+          "option": "輪詢"
+        },
+        {
+          "option": "令牌環"
+        },
+        {
+          "option": "時分多址 (TDMA)",
+          "is_answer": true
+        },
+        {
+          "option": "載波偵聽多路存取 (CSMA)"
+        }
+      ]
+    },
+    {
+      "question": "LIN 協議的主要目的是什麼？",
+      "options": [
+        {
+          "option": "高速動力總成控制"
+        },
+        {
+          "option": "多媒體資料流"
+        },
+        {
+          "option": "安全關鍵煞車系統"
+        },
+        {
+          "option": "簡單感測器/執行器的低成本通信",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 FlexRay 的關鍵特性？",
+      "options": [
+        {
+          "option": "不確定性時序"
+        },
+        {
+          "option": "雙通道冗餘",
+          "is_answer": true
+        },
+        {
+          "option": "低頻寬"
+        },
+        {
+          "option": "單線操作"
+        }
+      ]
+    },
+    {
+      "question": "CAN總線中，顯性狀態代表什麼？",
+      "options": [
+        {
+          "option": "邏輯0",
+          "is_answer": true
+        },
+        {
+          "option": "浮動狀態"
+        },
+        {
+          "option": "高阻抗"
+        },
+        {
+          "option": "邏輯1"
+        }
+      ]
+    },
+    {
+      "question": "標準 LIN 總線的最大資料速率是多少？",
+      "options": [
+        {
+          "option": "20kbps",
+          "is_answer": true
+        },
+        {
+          "option": "1Mbps"
+        },
+        {
+          "option": "500kbps"
+        },
+        {
+          "option": "10Mbps"
+        }
+      ]
+    },
+    {
+      "question": "哪種協定通常用於線控系統（例如線控轉向）？",
+      "options": [
+        {
+          "option": "串口"
+        },
+        {
+          "option": "CAN"
+        },
+        {
+          "option": "弗萊克斯雷",
+          "is_answer": true
+        },
+        {
+          "option": "林"
+        }
+      ]
+    },
+    {
+      "question": "CAN總線中的「CAN」代表什麼？",
+      "options": [
+        {
+          "option": "控制器區域網路",
+          "is_answer": true
+        },
+        {
+          "option": "中央汽車網"
+        },
+        {
+          "option": "汽車區域網"
+        },
+        {
+          "option": "通訊接取網"
+        }
+      ]
+    },
+    {
+      "question": "LIN 通常使用哪個物理層？",
+      "options": [
+        {
+          "option": "差分對"
+        },
+        {
+          "option": "光學"
+        },
+        {
+          "option": "單線",
+          "is_answer": true
+        },
+        {
+          "option": "無線"
+        }
+      ]
+    },
+    {
+      "question": "CAN 幀中「仲裁字段」的用途是什麼？",
+      "options": [
+        {
+          "option": "識別寄件人"
+        },
+        {
+          "option": "確定訊息優先級",
+          "is_answer": true
+        },
+        {
+          "option": "檢查錯誤"
+        },
+        {
+          "option": "定義資料長度"
+        }
+      ]
+    },
+    {
+      "question": "FlexRay 支援哪些網路拓樸？",
+      "options": [
+        {
+          "option": "巴士、星型和混合動力",
+          "is_answer": true
+        },
+        {
+          "option": "僅點對點"
+        },
+        {
+          "option": "唯一的戒指"
+        },
+        {
+          "option": "僅網狀"
+        }
+      ]
+    },
+    {
+      "question": "CAN總線中，什麼是隱性狀態？",
+      "options": [
+        {
+          "option": "短路"
+        },
+        {
+          "option": "地面"
+        },
+        {
+          "option": "邏輯1",
+          "is_answer": true
+        },
+        {
+          "option": "邏輯0"
+        }
+      ]
+    },
+    {
+      "question": "哪種協定最適合高速、安全關鍵的汽車控制？",
+      "options": [
+        {
+          "option": "弗萊克斯雷",
+          "is_answer": true
+        },
+        {
+          "option": "林"
+        },
+        {
+          "option": "SPI"
+        },
+        {
+          "option": "I2C"
+        }
+      ]
+    },
+    {
+      "question": "主節點在 LIN 網路中的主要作用是什麼？",
+      "options": [
+        {
+          "option": "資料處理"
+        },
+        {
+          "option": "電源"
+        },
+        {
+          "option": "糾錯"
+        },
+        {
+          "option": "調度和時序控制",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "BroadR-Reach (100BASE-T1) 科技在汽車網路中的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "功耗較高"
+        },
+        {
+          "option": "減少佈線重量和成本",
+          "is_answer": true
+        },
+        {
+          "option": "與標準 Cat5e 電纜的兼容性"
+        },
+        {
+          "option": "電磁幹擾增加"
+        }
+      ]
+    },
+    {
+      "question": "哪個 IEEE 標準定義了汽車乙太網路的時間敏感網路 (TSN)？",
+      "options": [
+        {
+          "option": "IEEE 802.3"
+        },
+        {
+          "option": "IEEE 802.1",
+          "is_answer": true
+        },
+        {
+          "option": "IEEE 802.11"
+        },
+        {
+          "option": "IEEE 802.15"
+        }
+      ]
+    },
+    {
+      "question": "1000BASE-T1汽車乙太網路的傳輸速度是多少？",
+      "options": [
+        {
+          "option": "1 Gbps",
+          "is_answer": true
+        },
+        {
+          "option": "10Gbps"
+        },
+        {
+          "option": "100Mbps"
+        },
+        {
+          "option": "10Mbps"
+        }
+      ]
+    },
+    {
+      "question": "100BASE-T1 乙太網路使用哪種實體介質？",
+      "options": [
+        {
+          "option": "四對屏蔽電纜"
+        },
+        {
+          "option": "單股非屏蔽雙絞線",
+          "is_answer": true
+        },
+        {
+          "option": "同軸電纜"
+        },
+        {
+          "option": "光纖電纜"
+        }
+      ]
+    },
+    {
+      "question": "TSN在車輛網路中的主要用途是什麼？",
+      "options": [
+        {
+          "option": "減少ECU數量"
+        },
+        {
+          "option": "增加物理電纜長度"
+        },
+        {
+          "option": "減少資料加密"
+        },
+        {
+          "option": "確定性資料傳輸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "車輛中高速攝影機資料分發通常使用哪種協定？",
+      "options": [
+        {
+          "option": "林總線"
+        },
+        {
+          "option": "弗萊克斯雷"
+        },
+        {
+          "option": "汽車乙太網路",
+          "is_answer": true
+        },
+        {
+          "option": "CAN總線"
+        }
+      ]
+    },
+    {
+      "question": "100BASE-T1 中的「T1」字尾代表什麼？",
+      "options": [
+        {
+          "option": "單對雙絞線",
+          "is_answer": true
+        },
+        {
+          "option": "1千兆位元速度"
+        },
+        {
+          "option": "第一代"
+        },
+        {
+          "option": "單向通訊"
+        }
+      ]
+    },
+    {
+      "question": "TSN 中哪一種機制可以確保節點之間的時間同步？",
+      "options": [
+        {
+          "option": "IEEE 802.3bw"
+        },
+        {
+          "option": "IEEE 802.3bp"
+        },
+        {
+          "option": "IEEE 802.1AS",
+          "is_answer": true
+        },
+        {
+          "option": "IEEE 802.1Q"
+        }
+      ]
+    },
+    {
+      "question": "對於 ADAS 系統來說，為什麼汽車乙太網路比 CAN 更受青睞？",
+      "options": [
+        {
+          "option": "更好的抗噪能力"
+        },
+        {
+          "option": "更簡單的物理層"
+        },
+        {
+          "option": "更高的頻寬容量",
+          "is_answer": true
+        },
+        {
+          "option": "每個節點的成本更低"
+        }
+      ]
+    },
+    {
+      "question": "汽車乙太網路中網關的主要功能是什麼？",
+      "options": [
+        {
+          "option": "為感測器供電"
+        },
+        {
+          "option": "壓縮視訊數據"
+        },
+        {
+          "option": "儲存診斷日誌"
+        },
+        {
+          "option": "在不同網路之間路由數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "TSN 的哪些功能允許流量整形來決定關鍵資料的優先順序？",
+      "options": [
+        {
+          "option": "IEEE 802.1CB"
+        },
+        {
+          "option": "IEEE 802.1Qbv",
+          "is_answer": true
+        },
+        {
+          "option": "IEEE 802.1AS"
+        },
+        {
+          "option": "IEEE 802.3bw"
+        }
+      ]
+    },
+    {
+      "question": "100BASE-T1 通常支援的最大電纜長度是多少？",
+      "options": [
+        {
+          "option": "5米"
+        },
+        {
+          "option": "15米",
+          "is_answer": true
+        },
+        {
+          "option": "100米"
+        },
+        {
+          "option": "50米"
+        }
+      ]
+    },
+    {
+      "question": "在自動駕駛汽車中使用多千兆位元乙太網路的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "減少乘客數量"
+        },
+        {
+          "option": "消除對軟體的需求"
+        },
+        {
+          "option": "減輕車輛重量"
+        },
+        {
+          "option": "處理高解析度感測器數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "汽車乙太網路中的「全雙工」通訊意味著什麼？",
+      "options": [
+        {
+          "option": "僅兩個節點之間的通信"
+        },
+        {
+          "option": "無線資料傳輸"
+        },
+        {
+          "option": "同時發送和接收數據",
+          "is_answer": true
+        },
+        {
+          "option": "資料僅在一個方向傳輸"
+        }
+      ]
+    },
+    {
+      "question": "哪一個標準與 1000BASE-T1 有關？",
+      "options": [
+        {
+          "option": "IEEE 802.3通道"
+        },
+        {
+          "option": "IEEE 802.3bz"
+        },
+        {
+          "option": "IEEE 802.3bw"
+        },
+        {
+          "option": "IEEE 802.3bp",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "車輛中高速資料分發的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "電磁相容性（EMC）",
+          "is_answer": true
+        },
+        {
+          "option": "處理能力低"
+        },
+        {
+          "option": "物理空間太多"
+        },
+        {
+          "option": "缺電"
+        }
+      ]
+    },
+    {
+      "question": "乙太網路主要在 OSI 模型的哪一層運行？",
+      "options": [
+        {
+          "option": "傳輸層"
+        },
+        {
+          "option": "應用層"
+        },
+        {
+          "option": "物理層"
+        },
+        {
+          "option": "資料鏈路層",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "交換器在汽車乙太網路中的作用是什麼？",
+      "options": [
+        {
+          "option": "為網路發電"
+        },
+        {
+          "option": "將類比訊號轉換為數位訊號"
+        },
+        {
+          "option": "加密所有網路流量"
+        },
+        {
+          "option": "將資料包定向到特定目的地",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是汽車乙太網路的常見應用？",
+      "options": [
+        {
+          "option": "胎壓監測"
+        },
+        {
+          "option": "引擎冷卻控制"
+        },
+        {
+          "option": "資訊娛樂系統",
+          "is_answer": true
+        },
+        {
+          "option": "車窗升降控制"
+        }
+      ]
+    },
+    {
+      "question": "在汽車乙太網路中使用屏蔽電纜有什麼好處？",
+      "options": [
+        {
+          "option": "減少電磁幹擾",
+          "is_answer": true
+        },
+        {
+          "option": "提高數據速度"
+        },
+        {
+          "option": "降低電纜重量"
+        },
+        {
+          "option": "簡化安裝"
+        }
+      ]
+    },
+    {
+      "question": "哪個感測器利用霍爾效應來偵測曲軸的位置？",
+      "options": [
+        {
+          "option": "電位器感測器"
+        },
+        {
+          "option": "熱敏電阻感測器"
+        },
+        {
+          "option": "霍爾效應感測器",
+          "is_answer": true
+        },
+        {
+          "option": "壓電感測器"
+        }
+      ]
+    },
+    {
+      "question": "壓電爆震感知器的主要功能是什麼？",
+      "options": [
+        {
+          "option": "計算燃油壓力"
+        },
+        {
+          "option": "監測廢氣含氧量"
+        },
+        {
+          "option": "測量進氣溫度"
+        },
+        {
+          "option": "檢測引擎振動/爆震",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "質量空氣流量 (MAF) 感知器如何測量進氣量？",
+      "options": [
+        {
+          "option": "透過測量加熱線上的冷卻效果",
+          "is_answer": true
+        },
+        {
+          "option": "透過測量絕對壓力"
+        },
+        {
+          "option": "透過測量節氣門角度"
+        },
+        {
+          "option": "透過測量排氣背壓"
+        }
+      ]
+    },
+    {
+      "question": "歧管絕對壓力 (MAP) 感知器測量什麼？",
+      "options": [
+        {
+          "option": "曲軸轉速"
+        },
+        {
+          "option": "進氣歧管真空/壓力",
+          "is_answer": true
+        },
+        {
+          "option": "廢氣溫度"
+        },
+        {
+          "option": "噴油器脈衝寬度"
+        }
+      ]
+    },
+    {
+      "question": "為什麼氧化鋯氧感測器要「加熱」？",
+      "options": [
+        {
+          "option": "增加燃油流量"
+        },
+        {
+          "option": "防止感測器熔化"
+        },
+        {
+          "option": "更快達到工作溫度",
+          "is_answer": true
+        },
+        {
+          "option": "冷卻廢氣"
+        }
+      ]
+    },
+    {
+      "question": "氧化鋯氧感測器檢測什麼物理特性？",
+      "options": [
+        {
+          "option": "排氣流速"
+        },
+        {
+          "option": "氧氣濃度差",
+          "is_answer": true
+        },
+        {
+          "option": "氮氧化物水平"
+        },
+        {
+          "option": "一氧化碳密度"
+        }
+      ]
+    },
+    {
+      "question": "哪個組件通常與霍爾效應感測器一起使用來觸發訊號？",
+      "options": [
+        {
+          "option": "帶齒的旋轉磁阻輪",
+          "is_answer": true
+        },
+        {
+          "option": "永久磁線圈"
+        },
+        {
+          "option": "可變電阻器"
+        },
+        {
+          "option": "壓電晶體"
+        }
+      ]
+    },
+    {
+      "question": "標準霍爾效應感測器的輸出訊號類型是什麼？",
+      "options": [
+        {
+          "option": "恆定直流電壓"
+        },
+        {
+          "option": "可變電阻"
+        },
+        {
+          "option": "類比正弦波"
+        },
+        {
+          "option": "數位方波",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "爆震感知器通常安裝在引擎的什麼位置？",
+      "options": [
+        {
+          "option": "燃油軌"
+        },
+        {
+          "option": "排氣歧管"
+        },
+        {
+          "option": "引擎缸體",
+          "is_answer": true
+        },
+        {
+          "option": "進氣管"
+        }
+      ]
+    },
+    {
+      "question": "如果 MAF 感知器故障會怎樣？",
+      "options": [
+        {
+          "option": "燃油經濟性差且怠速不穩定",
+          "is_answer": true
+        },
+        {
+          "option": "冷卻風扇將停止運作"
+        },
+        {
+          "option": "頭燈會閃爍"
+        },
+        {
+          "option": "引擎根本無法啟動"
+        }
+      ]
+    },
+    {
+      "question": "哪個感測器對於確定點火正時至關重要？",
+      "options": [
+        {
+          "option": "曲軸位置感知器",
+          "is_answer": true
+        },
+        {
+          "option": "氧氣感知器"
+        },
+        {
+          "option": "爆震感知器"
+        },
+        {
+          "option": "空氣流量感知器"
+        }
+      ]
+    },
+    {
+      "question": "氧化鋯氧感測器使用的主要材料是什麼？",
+      "options": [
+        {
+          "option": "二氧化鋯",
+          "is_answer": true
+        },
+        {
+          "option": "氧化鋁"
+        },
+        {
+          "option": "白金"
+        },
+        {
+          "option": "銅"
+        }
+      ]
+    },
+    {
+      "question": "爆震感知器偵測什麼來防止引擎損壞？",
+      "options": [
+        {
+          "option": "油溫高"
+        },
+        {
+          "option": "預點火/爆震",
+          "is_answer": true
+        },
+        {
+          "option": "冷卻液液位低"
+        },
+        {
+          "option": "電池電壓下降"
+        }
+      ]
+    },
+    {
+      "question": "哪個感測器測量進入引擎的空氣密度？",
+      "options": [
+        {
+          "option": "氧氣感知器"
+        },
+        {
+          "option": "空氣流量感知器",
+          "is_answer": true
+        },
+        {
+          "option": "曲軸感測器"
+        },
+        {
+          "option": "爆震感知器"
+        }
+      ]
+    },
+    {
+      "question": "凸輪軸位置感知器的主要用途是什麼？",
+      "options": [
+        {
+          "option": "檢測引擎過熱"
+        },
+        {
+          "option": "確定燃油噴射的汽缸位置",
+          "is_answer": true
+        },
+        {
+          "option": "測量廢氣流量"
+        },
+        {
+          "option": "控制變速箱換檔"
+        }
+      ]
+    },
+    {
+      "question": "MAP 感知器如何與 ECU 通訊？",
+      "options": [
+        {
+          "option": "透過發送無線電訊號"
+        },
+        {
+          "option": "透過改變對地電阻"
+        },
+        {
+          "option": "透過改變電壓輸出",
+          "is_answer": true
+        },
+        {
+          "option": "透過機械聯動"
+        }
+      ]
+    },
+    {
+      "question": "氧感知器故障對排放有何影響？",
+      "options": [
+        {
+          "option": "引擎功率降低"
+        },
+        {
+          "option": "提高燃油效率"
+        },
+        {
+          "option": "對排放沒有影響"
+        },
+        {
+          "option": "有害排放增加",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪個感測器來監測空燃比？",
+      "options": [
+        {
+          "option": "氧氣感知器",
+          "is_answer": true
+        },
+        {
+          "option": "地圖感測器"
+        },
+        {
+          "option": "曲軸感測器"
+        },
+        {
+          "option": "爆震感知器"
+        }
+      ]
+    },
+    {
+      "question": "壓電感測器將機械應力轉換為什麼？",
+      "options": [
+        {
+          "option": "電訊號",
+          "is_answer": true
+        },
+        {
+          "option": "油壓"
+        },
+        {
+          "option": "熱能"
+        },
+        {
+          "option": "磁場"
+        }
+      ]
+    },
+    {
+      "question": "MAP 感知器通常位於哪裡？",
+      "options": [
+        {
+          "option": "汽缸蓋"
+        },
+        {
+          "option": "進氣歧管",
+          "is_answer": true
+        },
+        {
+          "option": "排氣管"
+        },
+        {
+          "option": "油箱"
+        }
+      ]
+    },
+    {
+      "question": "哪個 ECU 主要負責管理引擎性能和燃油噴射？",
+      "options": [
+        {
+          "option": "引擎控制模組 (ECM)",
+          "is_answer": true
+        },
+        {
+          "option": "車身控制模組 (BCM)"
+        },
+        {
+          "option": "網關模組"
+        },
+        {
+          "option": "變速箱控制模組（TCM）"
+        }
+      ]
+    },
+    {
+      "question": "車身控制模組 (BCM) 的主要功能是什麼？",
+      "options": [
+        {
+          "option": "管理引擎點火正時"
+        },
+        {
+          "option": "管理舒適和便利的功能，例如燈和鎖",
+          "is_answer": true
+        },
+        {
+          "option": "處理自動駕駛的感測器數據"
+        },
+        {
+          "option": "控制換檔"
+        }
+      ]
+    },
+    {
+      "question": "哪一種架構是根據 ECU 的功能域（例如動力總成或資訊娛樂系統）來組織 ECU？",
+      "options": [
+        {
+          "option": "集中式架構"
+        },
+        {
+          "option": "分散式架構"
+        },
+        {
+          "option": "基於領域的架構",
+          "is_answer": true
+        },
+        {
+          "option": "分區建築"
+        }
+      ]
+    },
+    {
+      "question": "在區域架構中，區域閘道的主要功能是什麼？",
+      "options": [
+        {
+          "option": "管理整個引擎燃燒循環"
+        },
+        {
+          "option": "控制車輛的資訊娛樂顯示屏"
+        },
+        {
+          "option": "聚合來自本地感測器和執行器的數據",
+          "is_answer": true
+        },
+        {
+          "option": "處理高壓電池管理"
+        }
+      ]
+    },
+    {
+      "question": "集中式運算架構的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更好地隔離故障"
+        },
+        {
+          "option": "降低接線複雜度和重量",
+          "is_answer": true
+        },
+        {
+          "option": "增加單一 ECU 的數量"
+        },
+        {
+          "option": "各個模組的軟體更新更簡單"
+        }
+      ]
+    },
+    {
+      "question": "哪個模組負責管理傳動比？",
+      "options": [
+        {
+          "option": "電子穩定控制系統 (ESC)"
+        },
+        {
+          "option": "車身控制模組 (BCM)"
+        },
+        {
+          "option": "引擎控制模組 (ECM)"
+        },
+        {
+          "option": "變速箱控制模組（TCM）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CAN總線在車輛架構中代表什麼？",
+      "options": [
+        {
+          "option": "電腦化汽車節點"
+        },
+        {
+          "option": "通訊接取網"
+        },
+        {
+          "option": "中央汽車網"
+        },
+        {
+          "option": "控制器區域網路",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種架構類型的特點是由單一高性能電腦控制大多數車輛功能？",
+      "options": [
+        {
+          "option": "集中式架構",
+          "is_answer": true
+        },
+        {
+          "option": "基於領域的架構"
+        },
+        {
+          "option": "分區建築"
+        },
+        {
+          "option": "分散式架構"
+        }
+      ]
+    },
+    {
+      "question": "網關在車輛網路中的用途是什麼？",
+      "options": [
+        {
+          "option": "為引擎提供動力"
+        },
+        {
+          "option": "監測輪胎壓力"
+        },
+        {
+          "option": "在不同通訊匯流排之間路由數據",
+          "is_answer": true
+        },
+        {
+          "option": "儲存資訊娛樂系統的音樂"
+        }
+      ]
+    },
+    {
+      "question": "哪個組件充當引擎管理系統的「大腦」？",
+      "options": [
+        {
+          "option": "車身控制模組 (BCM)"
+        },
+        {
+          "option": "變速箱控制模組（TCM）"
+        },
+        {
+          "option": "儀表組"
+        },
+        {
+          "option": "引擎控制模組 (ECM)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "從基於域的架構過渡到區域架構的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "軟體和網路遷移複雜度高",
+          "is_answer": true
+        },
+        {
+          "option": "與電動車不相容"
+        },
+        {
+          "option": "處理能力較低"
+        },
+        {
+          "option": "車輛重量增加"
+        }
+      ]
+    },
+    {
+      "question": "現代車輛中的高速資料傳輸通常使用哪種通訊協定？",
+      "options": [
+        {
+          "option": "CAN總線"
+        },
+        {
+          "option": "藍牙"
+        },
+        {
+          "option": "汽車乙太網路",
+          "is_answer": true
+        },
+        {
+          "option": "林總線"
+        }
+      ]
+    },
+    {
+      "question": "縮寫“ECU”代表什麼？",
+      "options": [
+        {
+          "option": "電路單元"
+        },
+        {
+          "option": "電子控制單元",
+          "is_answer": true
+        },
+        {
+          "option": "電子計算單元"
+        },
+        {
+          "option": "引擎控制單元"
+        }
+      ]
+    },
+    {
+      "question": "哪個模組通常控制車輛的內部照明和車窗馬達？",
+      "options": [
+        {
+          "option": "網關模組"
+        },
+        {
+          "option": "車身控制模組 (BCM)",
+          "is_answer": true
+        },
+        {
+          "option": "引擎控制模組 (ECM)"
+        },
+        {
+          "option": "變速箱控制模組（TCM）"
+        }
+      ]
+    },
+    {
+      "question": "與分散式架構相比，使用基於域的架構的主要好處是什麼？",
+      "options": [
+        {
+          "option": "降低軟體複雜性"
+        },
+        {
+          "option": "降低硬體成本"
+        },
+        {
+          "option": "更好地整合相關功能",
+          "is_answer": true
+        },
+        {
+          "option": "更簡單的線束"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是用於簡單感測器和開關的低速通訊協定？",
+      "options": [
+        {
+          "option": "林總線",
+          "is_answer": true
+        },
+        {
+          "option": "弗萊克斯雷"
+        },
+        {
+          "option": "汽車乙太網路"
+        },
+        {
+          "option": "CAN-FD"
+        }
+      ]
+    },
+    {
+      "question": "執行器在 ECU 控制系統中的作用是什麼？",
+      "options": [
+        {
+          "option": "根據 ECU 訊號執行物理動作",
+          "is_answer": true
+        },
+        {
+          "option": "儲存軟體更新"
+        },
+        {
+          "option": "向 ECU 發送數據"
+        },
+        {
+          "option": "為ECU提供電源"
+        }
+      ]
+    },
+    {
+      "question": "哪種架構最適合支援無線 (OTA) 軟體更新？",
+      "options": [
+        {
+          "option": "集中式或區域式架構",
+          "is_answer": true
+        },
+        {
+          "option": "傳統的僅 CAN 架構"
+        },
+        {
+          "option": "純機械架構"
+        },
+        {
+          "option": "分散式架構"
+        }
+      ]
+    },
+    {
+      "question": "感測器在車輛電子架構中的作用是什麼？",
+      "options": [
+        {
+          "option": "控制引擎轉速"
+        },
+        {
+          "option": "為車輛提供動力"
+        },
+        {
+          "option": "向駕駛員顯示訊息"
+        },
+        {
+          "option": "將物理條件轉換為電訊號",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了 ECU 及其互連線路的實體佈局？",
+      "options": [
+        {
+          "option": "資料匯流排"
+        },
+        {
+          "option": "整車架構",
+          "is_answer": true
+        },
+        {
+          "option": "軟體堆疊"
+        },
+        {
+          "option": "通訊協議"
+        }
+      ]
+    },
+    {
+      "question": "現代汽車雷達系統所使用的主要調變技術是什麼？",
+      "options": [
+        {
+          "option": "跳頻"
+        },
+        {
+          "option": "調頻連續波",
+          "is_answer": true
+        },
+        {
+          "option": "脈衝多普勒"
+        },
+        {
+          "option": "超寬頻脈衝"
+        }
+      ]
+    },
+    {
+      "question": "車輛中的遠程雷達 (LRR) 通常使用哪個頻段？",
+      "options": [
+        {
+          "option": "24GHz"
+        },
+        {
+          "option": "60GHz"
+        },
+        {
+          "option": "5GHz"
+        },
+        {
+          "option": "77-79GHz",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "汽車雷達中的多普勒效應測量什麼？",
+      "options": [
+        {
+          "option": "物體尺寸"
+        },
+        {
+          "option": "材質成分"
+        },
+        {
+          "option": "相對速度",
+          "is_answer": true
+        },
+        {
+          "option": "表面紋理"
+        }
+      ]
+    },
+    {
+      "question": "77-79 GHz 雷達相對於 24 GHz 雷達的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "更大的天線尺寸"
+        },
+        {
+          "option": "更高的距離分辨率",
+          "is_answer": true
+        },
+        {
+          "option": "製造成本更低"
+        },
+        {
+          "option": "更低的功耗"
+        }
+      ]
+    },
+    {
+      "question": "哪一項功能主要由遠端雷達 (LRR) 啟用？",
+      "options": [
+        {
+          "option": "停車輔助系統"
+        },
+        {
+          "option": "自適應巡航控制",
+          "is_answer": true
+        },
+        {
+          "option": "車道偏離警示"
+        },
+        {
+          "option": "盲點偵測"
+        }
+      ]
+    },
+    {
+      "question": "雷達截面（RCS）代表什麼？",
+      "options": [
+        {
+          "option": "頻寬"
+        },
+        {
+          "option": "天線增益"
+        },
+        {
+          "option": "物體的反射率",
+          "is_answer": true
+        },
+        {
+          "option": "雷達訊號速度"
+        }
+      ]
+    },
+    {
+      "question": "短程雷達通常用於哪些應用？",
+      "options": [
+        {
+          "option": "高速巡航控制"
+        },
+        {
+          "option": "遠距離追蹤"
+        },
+        {
+          "option": "天氣監測"
+        },
+        {
+          "option": "盲點偵測",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 FMCW 雷達中，「拍頻」與什麼成正比？",
+      "options": [
+        {
+          "option": "目標距離",
+          "is_answer": true
+        },
+        {
+          "option": "天線電壓"
+        },
+        {
+          "option": "訊號幅度"
+        },
+        {
+          "option": "發射機相位"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 24 GHz 頻段在汽車用途淘汰？",
+      "options": [
+        {
+          "option": "靈敏度低"
+        },
+        {
+          "option": "頻譜擁塞",
+          "is_answer": true
+        },
+        {
+          "option": "大尺寸"
+        },
+        {
+          "option": "成本高"
+        }
+      ]
+    },
+    {
+      "question": "汽車雷達「線性調頻」訊號的主要功能是什麼？",
+      "options": [
+        {
+          "option": "降噪"
+        },
+        {
+          "option": "調頻",
+          "is_answer": true
+        },
+        {
+          "option": "功率放大"
+        },
+        {
+          "option": "訊號加密"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一項是汽車雷達的關鍵挑戰？",
+      "options": [
+        {
+          "option": "缺乏動力"
+        },
+        {
+          "option": "雜亂和乾擾",
+          "is_answer": true
+        },
+        {
+          "option": "低速"
+        },
+        {
+          "option": "重量"
+        }
+      ]
+    },
+    {
+      "question": "FMCW 雷達中的「線性調頻斜率」決定什麼？",
+      "options": [
+        {
+          "option": "距離分辨率",
+          "is_answer": true
+        },
+        {
+          "option": "最大速度"
+        },
+        {
+          "option": "訊號功率"
+        },
+        {
+          "option": "天線增益"
+        }
+      ]
+    },
+    {
+      "question": "哪個組件負責處理車輛中的雷達資料？",
+      "options": [
+        {
+          "option": "火星塞"
+        },
+        {
+          "option": "燃油幫浦"
+        },
+        {
+          "option": "電子控制單元 (ECU)",
+          "is_answer": true
+        },
+        {
+          "option": "電池"
+        }
+      ]
+    },
+    {
+      "question": "遠程雷達 (LRR) 系統的典型範圍是多少？",
+      "options": [
+        {
+          "option": "0-5米"
+        },
+        {
+          "option": "100-250米",
+          "is_answer": true
+        },
+        {
+          "option": "500-1000米"
+        },
+        {
+          "option": "10-20米"
+        }
+      ]
+    },
+    {
+      "question": "與 77 GHz 相比，使用 79 GHz 的主要好處是什麼？",
+      "options": [
+        {
+          "option": "成本更低"
+        },
+        {
+          "option": "更大的頻寬",
+          "is_answer": true
+        },
+        {
+          "option": "範圍較小"
+        },
+        {
+          "option": "幹擾少"
+        }
+      ]
+    },
+    {
+      "question": "雷達如何偵測移動車輛的速度？",
+      "options": [
+        {
+          "option": "相位調製"
+        },
+        {
+          "option": "飛行時間"
+        },
+        {
+          "option": "訊號強度"
+        },
+        {
+          "option": "多普勒頻移",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雷達天線罩（罩）常用哪一種材料？",
+      "options": [
+        {
+          "option": "塑膠/聚合物",
+          "is_answer": true
+        },
+        {
+          "option": "銅"
+        },
+        {
+          "option": "鋼"
+        },
+        {
+          "option": "鋁"
+        }
+      ]
+    },
+    {
+      "question": "汽車雷達中「MIMO」的用途是什麼？",
+      "options": [
+        {
+          "option": "提高角分辨率",
+          "is_answer": true
+        },
+        {
+          "option": "減輕重量"
+        },
+        {
+          "option": "增加功率"
+        },
+        {
+          "option": "較低頻率"
+        }
+      ]
+    },
+    {
+      "question": "當雷達訊號碰到金屬物體時會發生什麼事？",
+      "options": [
+        {
+          "option": "頻率取消"
+        },
+        {
+          "option": "完整傳輸"
+        },
+        {
+          "option": "強烈反射",
+          "is_answer": true
+        },
+        {
+          "option": "總吸收量"
+        }
+      ]
+    },
+    {
+      "question": "哪種雷達類型最適合用來偵測附近的物體？",
+      "options": [
+        {
+          "option": "短程雷達 (SRR)",
+          "is_answer": true
+        },
+        {
+          "option": "衛星雷達"
+        },
+        {
+          "option": "中程雷達 (MRR)"
+        },
+        {
+          "option": "遠程雷達 (LRR)"
+        }
+      ]
+    },
+    {
+      "question": "通常認為哪種光達波長對人眼較安全，允許更高的雷射功率？",
+      "options": [
+        {
+          "option": "650nm"
+        },
+        {
+          "option": "450nm"
+        },
+        {
+          "option": "1550nm",
+          "is_answer": true
+        },
+        {
+          "option": "905奈米"
+        }
+      ]
+    },
+    {
+      "question": "机械激光雷达实现 360 度视场的主要机制是什么？",
+      "options": [
+        {
+          "option": "閃光燈照明"
+        },
+        {
+          "option": "MEMS微鏡"
+        },
+        {
+          "option": "旋轉雷射組件",
+          "is_answer": true
+        },
+        {
+          "option": "相控陣波束控制"
+        }
+      ]
+    },
+    {
+      "question": "哪种激光雷达技术使用振动硅镜来控制激光束？",
+      "options": [
+        {
+          "option": "閃光雷射雷達"
+        },
+        {
+          "option": "機械式光達"
+        },
+        {
+          "option": "MEMS光達",
+          "is_answer": true
+        },
+        {
+          "option": "固態 OPA 雷射雷達"
+        }
+      ]
+    },
+    {
+      "question": "在激光雷达系统中，“ToF”代表什么？",
+      "options": [
+        {
+          "option": "總光通量"
+        },
+        {
+          "option": "飛行時間",
+          "is_answer": true
+        },
+        {
+          "option": "頻率類型"
+        },
+        {
+          "option": "場傳輸"
+        }
+      ]
+    },
+    {
+      "question": "哪种 LiDAR 类型可以使用单个脉冲同时照亮整个视场？",
+      "options": [
+        {
+          "option": "閃光雷射雷達",
+          "is_answer": true
+        },
+        {
+          "option": "MEMS光達"
+        },
+        {
+          "option": "機械式光達"
+        },
+        {
+          "option": "掃描光達"
+        }
+      ]
+    },
+    {
+      "question": "1550nm雷射雷達相對於905nm雷射雷達在人眼安全方面的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "物理尺寸更小"
+        },
+        {
+          "option": "降低生產成本"
+        },
+        {
+          "option": "更高的允許功率輸出",
+          "is_answer": true
+        },
+        {
+          "option": "雨天性能更佳"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 感測器產生的輸出資料格式是什麼？",
+      "options": [
+        {
+          "option": "原始類比訊號"
+        },
+        {
+          "option": "向量地圖"
+        },
+        {
+          "option": "3D 點雲",
+          "is_answer": true
+        },
+        {
+          "option": "二維灰階影像"
+        }
+      ]
+    },
+    {
+      "question": "與機械光達相比，固態光達通常缺少哪種組件？",
+      "options": [
+        {
+          "option": "處理單元"
+        },
+        {
+          "option": "雷射二極體"
+        },
+        {
+          "option": "光電探測器"
+        },
+        {
+          "option": "移動部件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用905nm雷射雷達的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "眼睛安全限制功率",
+          "is_answer": true
+        },
+        {
+          "option": "雷射成本高"
+        },
+        {
+          "option": "大尺寸感測器"
+        },
+        {
+          "option": "資料處理速度慢"
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了透過對光脈衝的往返進行計時來測量距離的過程？",
+      "options": [
+        {
+          "option": "立體視覺"
+        },
+        {
+          "option": "雷達測距"
+        },
+        {
+          "option": "飛行時間",
+          "is_answer": true
+        },
+        {
+          "option": "三角測量"
+        }
+      ]
+    },
+    {
+      "question": "MEMS LiDAR 相對於機械 LiDAR 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "分辨率較低"
+        },
+        {
+          "option": "更大的物理足跡"
+        },
+        {
+          "option": "提高可靠性和耐用性",
+          "is_answer": true
+        },
+        {
+          "option": "功耗較高"
+        }
+      ]
+    },
+    {
+      "question": "在光達系統中，「點雲」代表什麼？",
+      "options": [
+        {
+          "option": "基於雲端的儲存系統"
+        },
+        {
+          "option": "空間中的一組 3D 資料點",
+          "is_answer": true
+        },
+        {
+          "option": "一種天氣偵測演算法"
+        },
+        {
+          "option": "雷射干涉的一種"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 Flash LiDAR 的主要優勢？",
+      "options": [
+        {
+          "option": "最高點密度"
+        },
+        {
+          "option": "最長射程能力"
+        },
+        {
+          "option": "感測器成本最低"
+        },
+        {
+          "option": "無活動部件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 系統中光電偵測器的主要功能是什麼？",
+      "options": [
+        {
+          "option": "檢測回傳光脈衝",
+          "is_answer": true
+        },
+        {
+          "option": "旋轉感應器"
+        },
+        {
+          "option": "處理 3D 地圖"
+        },
+        {
+          "option": "發射雷射光束"
+        }
+      ]
+    },
+    {
+      "question": "為什麼1550nm雷射雷達比905nm雷射雷達貴？",
+      "options": [
+        {
+          "option": "需要不同的、更昂貴的材料",
+          "is_answer": true
+        },
+        {
+          "option": "它需要更多的電力"
+        },
+        {
+          "option": "這是較舊的技術"
+        },
+        {
+          "option": "效率較低"
+        }
+      ]
+    },
+    {
+      "question": "哪種光達類型最容易受到機械磨損？",
+      "options": [
+        {
+          "option": "MEMS光達"
+        },
+        {
+          "option": "固態 OPA 雷射雷達"
+        },
+        {
+          "option": "閃光雷射雷達"
+        },
+        {
+          "option": "機械旋轉雷射雷達",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雷射二極體在雷射雷達系統中的作用是什麼？",
+      "options": [
+        {
+          "option": "儲存點雲"
+        },
+        {
+          "option": "接收光訊號"
+        },
+        {
+          "option": "發射光脈衝",
+          "is_answer": true
+        },
+        {
+          "option": "計算距離"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以使固態雷射雷達變得緊湊且可大規模生產？",
+      "options": [
+        {
+          "option": "手動鏡頭對準"
+        },
+        {
+          "option": "真空管技術"
+        },
+        {
+          "option": "半導體製造",
+          "is_answer": true
+        },
+        {
+          "option": "機械齒輪總成"
+        }
+      ]
+    },
+    {
+      "question": "閃光雷射雷達的主要限制是什麼？",
+      "options": [
+        {
+          "option": "檢測範圍有限",
+          "is_answer": true
+        },
+        {
+          "option": "機械故障率高"
+        },
+        {
+          "option": "在黑暗中無法看見"
+        },
+        {
+          "option": "數據採集速度慢"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 MEMS LiDAR 的主要特性？",
+      "options": [
+        {
+          "option": "大型旋轉電機"
+        },
+        {
+          "option": "微型移動鏡",
+          "is_answer": true
+        },
+        {
+          "option": "無光學元件"
+        },
+        {
+          "option": "全片幅照明"
+        }
+      ]
+    },
+    {
+      "question": "單目前視攝影機在 ADAS 中的主要功能是什麼？",
+      "options": [
+        {
+          "option": "機艙內空氣品質感測"
+        },
+        {
+          "option": "物體偵測和車道追蹤",
+          "is_answer": true
+        },
+        {
+          "option": "引擎熱熱成像"
+        },
+        {
+          "option": "直接胎壓監測"
+        }
+      ]
+    },
+    {
+      "question": "立體視差相機如何計算深度感知？",
+      "options": [
+        {
+          "option": "透過使用超音波"
+        },
+        {
+          "option": "透過比較兩個稍微偏移的鏡頭的影像",
+          "is_answer": true
+        },
+        {
+          "option": "透過測量車輛的GPS座標"
+        },
+        {
+          "option": "透過分析車輛的輪速"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 CMOS 影像感測器是汽車應用的首選？",
+      "options": [
+        {
+          "option": "它們專門用於夜視"
+        },
+        {
+          "option": "他們使用基於膠片的處理"
+        },
+        {
+          "option": "他們需要高壓電源"
+        },
+        {
+          "option": "高動態範圍和低功耗",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "360度環景攝影系統的主要用途是什麼？",
+      "options": [
+        {
+          "option": "監測引擎油溫"
+        },
+        {
+          "option": "控制車輛的傳動裝置"
+        },
+        {
+          "option": "協助駕駛員停車和低速操縱",
+          "is_answer": true
+        },
+        {
+          "option": "記錄高速公路賽車"
+        }
+      ]
+    },
+    {
+      "question": "汽車攝影機感測器中的「HDR」代表什麼？",
+      "options": [
+        {
+          "option": "混合資料中繼"
+        },
+        {
+          "option": "重型錄音"
+        },
+        {
+          "option": "高數位解析度"
+        },
+        {
+          "option": "高動態範圍",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪家公司以 EyeQ 系列視覺處理器聞名？",
+      "options": [
+        {
+          "option": "大陸航空"
+        },
+        {
+          "option": "移動眼",
+          "is_answer": true
+        },
+        {
+          "option": "博世"
+        },
+        {
+          "option": "英偉達"
+        }
+      ]
+    },
+    {
+      "question": "隧道中的車載攝影機面臨的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "引擎振動幹擾"
+        },
+        {
+          "option": "缺乏 GPS 訊號"
+        },
+        {
+          "option": "照明條件的快速變化",
+          "is_answer": true
+        },
+        {
+          "option": "高抗風能力"
+        }
+      ]
+    },
+    {
+      "question": "感測器的「汽車級」認證有什麼作用？",
+      "options": [
+        {
+          "option": "增加相機的重量"
+        },
+        {
+          "option": "確保極端溫度和振動下的可靠性",
+          "is_answer": true
+        },
+        {
+          "option": "降低車輛成本"
+        },
+        {
+          "option": "讓相機看起來美觀"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以讓相機在低光源下看到物體？",
+      "options": [
+        {
+          "option": "機械百葉窗"
+        },
+        {
+          "option": "光學變焦鏡頭"
+        },
+        {
+          "option": "紅外線反射器"
+        },
+        {
+          "option": "高靈敏度 CMOS 感測器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "與單眼相機相比，立體相機的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更好的深度估計",
+          "is_answer": true
+        },
+        {
+          "option": "更高的幀率"
+        },
+        {
+          "option": "物理尺寸更小"
+        },
+        {
+          "option": "更低的功耗"
+        }
+      ]
+    },
+    {
+      "question": "車載攝影系統影像校準的目的是什麼？",
+      "options": [
+        {
+          "option": "增加螢幕亮度"
+        },
+        {
+          "option": "改變汽車的顏色"
+        },
+        {
+          "option": "更新車輛的軟體"
+        },
+        {
+          "option": "校正鏡頭畸變和對準",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "後視攝影機的常見用例是什麼？",
+      "options": [
+        {
+          "option": "停車輔助",
+          "is_answer": true
+        },
+        {
+          "option": "燃油效率追蹤"
+        },
+        {
+          "option": "胎壓監測"
+        },
+        {
+          "option": "引擎診斷"
+        }
+      ]
+    },
+    {
+      "question": "在自動駕駛的背景下，「EyeQ」指的是什麼？",
+      "options": [
+        {
+          "option": "汽車漆的一種"
+        },
+        {
+          "option": "一系列系統單晶片 (SoC) 處理器",
+          "is_answer": true
+        },
+        {
+          "option": "雨刷品牌"
+        },
+        {
+          "option": "安全帶安全感應器"
+        }
+      ]
+    },
+    {
+      "question": "哪個組件處理來自車載攝影機的原始資料？",
+      "options": [
+        {
+          "option": "電子控制單元 (ECU)",
+          "is_answer": true
+        },
+        {
+          "option": "排氣系統"
+        },
+        {
+          "option": "交流發電機"
+        },
+        {
+          "option": "燃油幫浦"
+        }
+      ]
+    },
+    {
+      "question": "車載攝影機高幀率有什麼好處？",
+      "options": [
+        {
+          "option": "較低的儲存要求"
+        },
+        {
+          "option": "影像色彩更明亮"
+        },
+        {
+          "option": "更平滑地追蹤快速移動的物體",
+          "is_answer": true
+        },
+        {
+          "option": "減輕相機重量"
+        }
+      ]
+    },
+    {
+      "question": "車道偏離警示系統的主要功能是什麼？",
+      "options": [
+        {
+          "option": "調整座椅位置"
+        },
+        {
+          "option": "控制車輛的速度"
+        },
+        {
+          "option": "播放音樂"
+        },
+        {
+          "option": "如果車輛偏離車道，則提醒駕駛人",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼「汽車級」硬體能夠耐受極端溫度？",
+      "options": [
+        {
+          "option": "為了增加汽車的重量"
+        },
+        {
+          "option": "為了讓車子看起來很貴"
+        },
+        {
+          "option": "減少電池壽命"
+        },
+        {
+          "option": "確保惡劣環境下的功能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "環視系統使用什麼來創建“鳥瞰”視圖？",
+      "options": [
+        {
+          "option": "反光鏡"
+        },
+        {
+          "option": "GPS衛星影像"
+        },
+        {
+          "option": "車輛周圍安裝多個攝影機",
+          "is_answer": true
+        },
+        {
+          "option": "單架高空無人機"
+        }
+      ]
+    },
+    {
+      "question": "夜視攝影系統的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "在低光源下區分物體和背景雜訊",
+          "is_answer": true
+        },
+        {
+          "option": "物理尺寸大"
+        },
+        {
+          "option": "高功耗"
+        },
+        {
+          "option": "與 GPS 不相容"
+        }
+      ]
+    },
+    {
+      "question": "現代汽車攝影機最常用哪種感測器類型？",
+      "options": [
+        {
+          "option": "真空管"
+        },
+        {
+          "option": "CCD"
+        },
+        {
+          "option": "互補金屬氧化物半導體",
+          "is_answer": true
+        },
+        {
+          "option": "電影"
+        }
+      ]
+    },
+    {
+      "question": "ISO 21434 在汽車產業的主要目的是什麼？",
+      "options": [
+        {
+          "option": "規範車輛引擎排放"
+        },
+        {
+          "option": "規範自動駕駛速度限制"
+        },
+        {
+          "option": "提供網路安全風險管理框架",
+          "is_answer": true
+        },
+        {
+          "option": "定義客艙內部舒適度標準"
+        }
+      ]
+    },
+    {
+      "question": "UNECE 的哪一項法規強制要求車輛使用網路安全管理系統？",
+      "options": [
+        {
+          "option": "聯合國第 155 號法規",
+          "is_answer": true
+        },
+        {
+          "option": "聯合國第 100 號法規"
+        },
+        {
+          "option": "聯合國第 13 號法規"
+        },
+        {
+          "option": "聯合國第 79 號條例"
+        }
+      ]
+    },
+    {
+      "question": "車輛中的硬體安全模組 (HSM) 有何作用？",
+      "options": [
+        {
+          "option": "增加引擎的馬力"
+        },
+        {
+          "option": "管理車輛的資訊娛樂顯示"
+        },
+        {
+          "option": "為加密操作提供安全的環境",
+          "is_answer": true
+        },
+        {
+          "option": "控制胎壓監測系統"
+        }
+      ]
+    },
+    {
+      "question": "訊息驗證碼 (MAC) 在車輛匯流排通訊中會阻止什麼？",
+      "options": [
+        {
+          "option": "高速資料傳輸"
+        },
+        {
+          "option": "物理線損壞"
+        },
+        {
+          "option": "未經授權的訊息注入和欺騙",
+          "is_answer": true
+        },
+        {
+          "option": "電力消耗過多"
+        }
+      ]
+    },
+    {
+      "question": "汽車 ECU 中「安全啟動」的主要目標是什麼？",
+      "options": [
+        {
+          "option": "提高收音機的音訊品質"
+        },
+        {
+          "option": "確保僅授權軟體在裝置上運行",
+          "is_answer": true
+        },
+        {
+          "option": "降低ECU製造成本"
+        },
+        {
+          "option": "加快車輛啟動時間"
+        }
+      ]
+    },
+    {
+      "question": "哪種攻擊涉及對手向車輛的 CAN 總線發送虛假訊息？",
+      "options": [
+        {
+          "option": "拒絕服務 (DoS)"
+        },
+        {
+          "option": "網路釣魚"
+        },
+        {
+          "option": "中間人"
+        },
+        {
+          "option": "總線注入/欺騙",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ISO 21434 中的「TARA」縮寫代表什麼？",
+      "options": [
+        {
+          "option": "交通事故因應行動"
+        },
+        {
+          "option": "汽車技術風險審計"
+        },
+        {
+          "option": "威脅分析與風險評估",
+          "is_answer": true
+        },
+        {
+          "option": "總資產回收分析"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 CAN 等車輛通訊協定中的常見漏洞？",
+      "options": [
+        {
+          "option": "高電壓要求"
+        },
+        {
+          "option": "頻寬過多"
+        },
+        {
+          "option": "缺乏本機加密和身份驗證",
+          "is_answer": true
+        },
+        {
+          "option": "連接設備太多"
+        }
+      ]
+    },
+    {
+      "question": "網路安全介面協定 (CIA) 在供應鏈中的作用是什麼？",
+      "options": [
+        {
+          "option": "設定車輛零件的價格"
+        },
+        {
+          "option": "安排交貨日期"
+        },
+        {
+          "option": "管理員工薪資單"
+        },
+        {
+          "option": "定義供應商和 OEM 之間的網路安全責任",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "UNECE R155 規定的「網路安全管理系統」(CSMS) 是什麼？",
+      "options": [
+        {
+          "option": "追蹤車輛燃油效率的軟體"
+        },
+        {
+          "option": "駕駛員安全訓練手冊"
+        },
+        {
+          "option": "車門物理鎖"
+        },
+        {
+          "option": "管理網路安全的基於風險的系統方法",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "通常使用哪種加密原語來確保訊息完整性？",
+      "options": [
+        {
+          "option": "隨機數產生器"
+        },
+        {
+          "option": "訊息驗證碼 (MAC)",
+          "is_answer": true
+        },
+        {
+          "option": "電壓調節器"
+        },
+        {
+          "option": "引擎控制單元"
+        }
+      ]
+    },
+    {
+      "question": "在網路安全背景下，「無線」(OTA) 更新的目的為何？",
+      "options": [
+        {
+          "option": "為了增加汽車的重量"
+        },
+        {
+          "option": "遠端修補漏洞和更新軟體",
+          "is_answer": true
+        },
+        {
+          "option": "更改車輛的顏色"
+        },
+        {
+          "option": "更換機械零件"
+        }
+      ]
+    },
+    {
+      "question": "汽車網路安全中的「深度防禦」意味著什麼？",
+      "options": [
+        {
+          "option": "建造更厚的汽車底盤"
+        },
+        {
+          "option": "為車輛添加更多安全氣囊"
+        },
+        {
+          "option": "實施多層安全控制",
+          "is_answer": true
+        },
+        {
+          "option": "增加感測器數量"
+        }
+      ]
+    },
+    {
+      "question": "成功的車輛網路攻擊會產生哪些潛在影響？",
+      "options": [
+        {
+          "option": "失去車輛功能的控制",
+          "is_answer": true
+        },
+        {
+          "option": "提高乘客舒適度"
+        },
+        {
+          "option": "更快的引擎冷卻"
+        },
+        {
+          "option": "提高燃油經濟性"
+        }
+      ]
+    },
+    {
+      "question": "網關在車輛網路中的主要功能是什麼？",
+      "options": [
+        {
+          "option": "來控制空調"
+        },
+        {
+          "option": "路由和過濾不同車輛域之間的流量",
+          "is_answer": true
+        },
+        {
+          "option": "監測駕駛員心率"
+        },
+        {
+          "option": "在機艙內播放音樂"
+        }
+      ]
+    },
+    {
+      "question": "ISO 21434 中的「漏洞」是什麼？",
+      "options": [
+        {
+          "option": "可以被威脅利用的弱點",
+          "is_answer": true
+        },
+        {
+          "option": "標準安全測試"
+        },
+        {
+          "option": "機油的一種"
+        },
+        {
+          "option": "提高性能的功能"
+        }
+      ]
+    },
+    {
+      "question": "哪個實體負責認證車輛的網路安全合規性？",
+      "options": [
+        {
+          "option": "汽車保險公司"
+        },
+        {
+          "option": "車輛駕駛"
+        },
+        {
+          "option": "當地加油站"
+        },
+        {
+          "option": "型式核准機構",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "汽車開發中「安全審核」的目的是什麼？",
+      "options": [
+        {
+          "option": "測量汽車的最高速度"
+        },
+        {
+          "option": "檢查油漆質量"
+        },
+        {
+          "option": "測試安全帶強度"
+        },
+        {
+          "option": "驗證是否符合安全要求",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種通訊協定最常用於車輛內部通訊？",
+      "options": [
+        {
+          "option": "藍牙"
+        },
+        {
+          "option": "USB"
+        },
+        {
+          "option": "無線網路"
+        },
+        {
+          "option": "CAN（控制器區域網路）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "車輛中「入侵偵測系統」(IDS) 的主要目標是什麼？",
+      "options": [
+        {
+          "option": "提供GPS導航"
+        },
+        {
+          "option": "偵測惡意活動並發出警報",
+          "is_answer": true
+        },
+        {
+          "option": "管理車輛的氣候控制"
+        },
+        {
+          "option": "提高引擎的燃油效率"
+        }
+      ]
+    },
+    {
+      "question": "電動車牽引逆變器的主要功能是什麼？",
+      "options": [
+        {
+          "option": "將直流電池電源轉換為交流電以供馬達使用",
+          "is_answer": true
+        },
+        {
+          "option": "提高電池電壓以加快充電速度"
+        },
+        {
+          "option": "將交流電網電源轉換為直流電源以供電池使用"
+        },
+        {
+          "option": "將高壓降壓至12V"
+        }
+      ]
+    },
+    {
+      "question": "為什麼逆變器中碳化矽 (SiC) 半導體比矽 (Si) 更受青睞？",
+      "options": [
+        {
+          "option": "降低生產成本"
+        },
+        {
+          "option": "更高的導熱率和效率",
+          "is_answer": true
+        },
+        {
+          "option": "更高的重量和尺寸"
+        },
+        {
+          "option": "較低的開關頻率能力"
+        }
+      ]
+    },
+    {
+      "question": "DC-DC轉換器在電動車中的作用是什麼？",
+      "options": [
+        {
+          "option": "將高壓直流電轉換為低壓直流電",
+          "is_answer": true
+        },
+        {
+          "option": "將直流電轉換為交流電以供燈使用"
+        },
+        {
+          "option": "將交流電轉換為直流電以供馬達使用"
+        },
+        {
+          "option": "將 12V 轉換為 800V 以提供牽引力"
+        }
+      ]
+    },
+    {
+      "question": "在電力電子領域，GaN（氮化鎵）相對於 SiC 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "更高的開關速度",
+          "is_answer": true
+        },
+        {
+          "option": "製造成本較高"
+        },
+        {
+          "option": "更高的工作溫度"
+        },
+        {
+          "option": "更低的擊穿電壓"
+        }
+      ]
+    },
+    {
+      "question": "雙向車用充電器 (OBC) 有何用途？",
+      "options": [
+        {
+          "option": "僅對電池充電"
+        },
+        {
+          "option": "僅對電池進行放電"
+        },
+        {
+          "option": "將交流電轉換為交流電"
+        },
+        {
+          "option": "車到電網 (V2G) 電力傳輸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 800V 架構中，主要好處是什麼？",
+      "options": [
+        {
+          "option": "電池容量較低"
+        },
+        {
+          "option": "馬達噪音增加"
+        },
+        {
+          "option": "能耗較高"
+        },
+        {
+          "option": "充電速度更快並減輕電纜重量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個組件負責控制交流感應馬達的速度？",
+      "options": [
+        {
+          "option": "電池管理系統"
+        },
+        {
+          "option": "車用充電器"
+        },
+        {
+          "option": "DC-DC轉換器"
+        },
+        {
+          "option": "牽引逆變器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "逆變器中直流母線電容器的用途是什麼？",
+      "options": [
+        {
+          "option": "冷卻半導體"
+        },
+        {
+          "option": "為馬達儲存能量"
+        },
+        {
+          "option": "將交流電轉換為直流電"
+        },
+        {
+          "option": "平滑電壓漣波",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用寬頻隙材料的主要優點是什麼？",
+      "options": [
+        {
+          "option": "較低的耐壓能力"
+        },
+        {
+          "option": "更大的物理尺寸"
+        },
+        {
+          "option": "高溫下效率更高",
+          "is_answer": true
+        },
+        {
+          "option": "更高的傳導損耗"
+        }
+      ]
+    },
+    {
+      "question": "逆變器中閘極驅動電路的作用是什麼？",
+      "options": [
+        {
+          "option": "整流交流電流"
+        },
+        {
+          "option": "打開和關閉功率電晶體",
+          "is_answer": true
+        },
+        {
+          "option": "為 12V 電池充電"
+        },
+        {
+          "option": "監控電池溫度"
+        }
+      ]
+    },
+    {
+      "question": "牽引逆變器中常用哪一種調變技術？",
+      "options": [
+        {
+          "option": "脈寬調變 (PWM)",
+          "is_answer": true
+        },
+        {
+          "option": "調頻"
+        },
+        {
+          "option": "幅度調製"
+        },
+        {
+          "option": "相移鍵控"
+        }
+      ]
+    },
+    {
+      "question": "為什麼冷卻對於電動車中的電力電子設備至關重要？",
+      "options": [
+        {
+          "option": "為了增加汽車的重量"
+        },
+        {
+          "option": "防止熱失控和故障",
+          "is_answer": true
+        },
+        {
+          "option": "為了消耗更多的電力"
+        },
+        {
+          "option": "減少電池壽命"
+        }
+      ]
+    },
+    {
+      "question": "標準 EV DC-DC 轉換器輸出的典型電壓範圍是多少？",
+      "options": [
+        {
+          "option": "200V至300V"
+        },
+        {
+          "option": "400V至800V"
+        },
+        {
+          "option": "12V至48V",
+          "is_answer": true
+        },
+        {
+          "option": "1000V至1200V"
+        }
+      ]
+    },
+    {
+      "question": "傳統功率電晶體主要使用什麼材料？",
+      "options": [
+        {
+          "option": "鋁"
+        },
+        {
+          "option": "矽",
+          "is_answer": true
+        },
+        {
+          "option": "黃金"
+        },
+        {
+          "option": "銅"
+        }
+      ]
+    },
+    {
+      "question": "OBC 中的「雙向」是什麼意思？",
+      "options": [
+        {
+          "option": "充電器有兩種電壓工作"
+        },
+        {
+          "option": "充電器可以為兩個電池充電"
+        },
+        {
+          "option": "充電器採用兩種冷卻方式"
+        },
+        {
+          "option": "能量可以流入和流出電池",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種設備會將電池的直流電轉換為三相交流電？",
+      "options": [
+        {
+          "option": "DC-DC轉換器"
+        },
+        {
+          "option": "牽引逆變器",
+          "is_answer": true
+        },
+        {
+          "option": "變壓器"
+        },
+        {
+          "option": "整流器"
+        }
+      ]
+    },
+    {
+      "question": "電力電子裝置中較高開關頻率的主要好處是什麼？",
+      "options": [
+        {
+          "option": "產生更高的熱量"
+        },
+        {
+          "option": "電磁幹擾增加"
+        },
+        {
+          "option": "效率較低"
+        },
+        {
+          "option": "更小的被動元件（電感器/電容器）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "電池管理系統（BMS）相對於逆變器的作用是什麼？",
+      "options": [
+        {
+          "option": "升壓電壓"
+        },
+        {
+          "option": "冷卻馬達"
+        },
+        {
+          "option": "將直流電轉換為交流電"
+        },
+        {
+          "option": "安全監控和功率限制",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種半導體材料以其高電子遷移率而聞名？",
+      "options": [
+        {
+          "option": "碳"
+        },
+        {
+          "option": "矽"
+        },
+        {
+          "option": "鎗"
+        },
+        {
+          "option": "氮化鎵",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "現代車輛中 48V 系統的主要用途是什麼？",
+      "options": [
+        {
+          "option": "增加車輛重量"
+        },
+        {
+          "option": "更換主動力電池"
+        },
+        {
+          "option": "直接為電動機供電"
+        },
+        {
+          "option": "支援輕度混合功能並降低電流",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SOTA 和 FOTA 之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "SOTA針對硬件，而FOTA針對軟體。"
+        },
+        {
+          "option": "SOTA 需要電纜，而 FOTA 是無線的。"
+        },
+        {
+          "option": "SOTA 更新資訊娛樂應用程序，而 FOTA 更新安全關鍵型 ECU。",
+          "is_answer": true
+        },
+        {
+          "option": "SOTA適用於電動車，而FOTA適用於內燃機。"
+        }
+      ]
+    },
+    {
+      "question": "OTA更新中A/B雙分區機制的目的是什麼？",
+      "options": [
+        {
+          "option": "允許兩個不同的作業系統同時運作。"
+        },
+        {
+          "option": "增加車輛的收納能力。"
+        },
+        {
+          "option": "加快下載過程中的網路連線速度。"
+        },
+        {
+          "option": "在更新失敗時提供故障安全回滾。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個組件主要透過 FOTA 更新？",
+      "options": [
+        {
+          "option": "用戶個人資料設置"
+        },
+        {
+          "option": "導航地圖數據"
+        },
+        {
+          "option": "資訊娛樂顯示主題"
+        },
+        {
+          "option": "電子控制單元 (ECU)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在車輛更新中，SOTA 代表什麼？",
+      "options": [
+        {
+          "option": "無線速度"
+        },
+        {
+          "option": "系統無線傳輸"
+        },
+        {
+          "option": "無線感測器"
+        },
+        {
+          "option": "無線軟體",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼 FOTA 被認為比 SOTA 更重要？",
+      "options": [
+        {
+          "option": "因為它的實施成本較高。"
+        },
+        {
+          "option": "因為它只適用於豪華車。"
+        },
+        {
+          "option": "因為它需要更大的檔案大小。"
+        },
+        {
+          "option": "因為它影響車輛的安全和性能係統。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果新韌體損壞，在 A/B 分區更新期間會發生什麼？",
+      "options": [
+        {
+          "option": "資訊娛樂系統刪除所有使用者資料。"
+        },
+        {
+          "option": "系統將還原到另一個分割區上的先前版本。",
+          "is_answer": true
+        },
+        {
+          "option": "車輛將永久失效。"
+        },
+        {
+          "option": "更新會無限期地自動重新啟動。"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是典型的 SOTA 更新？",
+      "options": [
+        {
+          "option": "更新音樂串流應用程式介面。",
+          "is_answer": true
+        },
+        {
+          "option": "更新轉向輔助校準。"
+        },
+        {
+          "option": "更新引擎燃油噴射正時。"
+        },
+        {
+          "option": "更新煞車系統邏輯。"
+        }
+      ]
+    },
+    {
+      "question": "OTA更新對於製造商來說主要有什麼好處？",
+      "options": [
+        {
+          "option": "減少實體經銷商召回的需要。",
+          "is_answer": true
+        },
+        {
+          "option": "增加車輛的重量。"
+        },
+        {
+          "option": "不再需要實體鑰匙。"
+        },
+        {
+          "option": "降低車輛製造成本。"
+        }
+      ]
+    },
+    {
+      "question": "哪種連線技術常用於 OTA 更新？",
+      "options": [
+        {
+          "option": "衛星廣播"
+        },
+        {
+          "option": "蜂窩網路 (4G/5G) 或 Wi-Fi",
+          "is_answer": true
+        },
+        {
+          "option": "僅藍牙"
+        },
+        {
+          "option": "紅外線"
+        }
+      ]
+    },
+    {
+      "question": "網關 ECU 在 OTA 更新中的作用是什麼？",
+      "options": [
+        {
+          "option": "將更新資料包路由到正確的目標 ECU。",
+          "is_answer": true
+        },
+        {
+          "option": "用於儲存使用者的音樂檔案。"
+        },
+        {
+          "option": "用於監測輪胎氣壓。"
+        },
+        {
+          "option": "提供資訊娛樂螢幕電源。"
+        }
+      ]
+    },
+    {
+      "question": "OTA 中的「Delta」更新是什麼？",
+      "options": [
+        {
+          "option": "透過實體 USB 隨身碟發送的更新。"
+        },
+        {
+          "option": "刪除所有先前的軟體的更新。"
+        },
+        {
+          "option": "僅包含更改的代碼位的更新。",
+          "is_answer": true
+        },
+        {
+          "option": "替換整個作業系統的更新。"
+        }
+      ]
+    },
+    {
+      "question": "為什麼車輛電池電量在 FOTA 更新期間很重要？",
+      "options": [
+        {
+          "option": "以確保空調持續開啟。"
+        },
+        {
+          "option": "允許引擎在更新期間啟動。"
+        },
+        {
+          "option": "防止因斷電導致更新失敗。",
+          "is_answer": true
+        },
+        {
+          "option": "以提高下載速度。"
+        }
+      ]
+    },
+    {
+      "question": "OTA 更新的主要安全問題是什麼？",
+      "options": [
+        {
+          "option": "下載更新的時間太長。"
+        },
+        {
+          "option": "更新對於儲存而言太大。"
+        },
+        {
+          "option": "未經授權存取或駭客攻擊車輛系統。",
+          "is_answer": true
+        },
+        {
+          "option": "更新消耗太多數據。"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個是可能接收 FOTA 更新的安全關鍵 ECU？",
+      "options": [
+        {
+          "option": "煞車控制模組",
+          "is_answer": true
+        },
+        {
+          "option": "車窗升降控制器"
+        },
+        {
+          "option": "車內環境照明控制器"
+        },
+        {
+          "option": "座椅調整電機"
+        }
+      ]
+    },
+    {
+      "question": "“FOTA”代表什麼？",
+      "options": [
+        {
+          "option": "無線韌體",
+          "is_answer": true
+        },
+        {
+          "option": "無線功能"
+        },
+        {
+          "option": "快速無線傳輸"
+        },
+        {
+          "option": "空中頻率"
+        }
+      ]
+    },
+    {
+      "question": "OTA 更新中數位簽章的用途是什麼？",
+      "options": [
+        {
+          "option": "驗證更新的真實性和完整性。",
+          "is_answer": true
+        },
+        {
+          "option": "來追蹤車輛的位置。"
+        },
+        {
+          "option": "對用戶的個人資料進行加密。"
+        },
+        {
+          "option": "壓縮更新檔案大小。"
+        }
+      ]
+    },
+    {
+      "question": "A/B 分區中的「回滾」功能是什麼？",
+      "options": [
+        {
+          "option": "如果新版本失敗，則返回先前的穩定版本。",
+          "is_answer": true
+        },
+        {
+          "option": "將車輛重置為出廠設定。"
+        },
+        {
+          "option": "將韌體更新到新版本。"
+        },
+        {
+          "option": "刪除整個作業系統。"
+        }
+      ]
+    },
+    {
+      "question": "OTA 流程的哪個階段涉及驗證更新套件？",
+      "options": [
+        {
+          "option": "驗證",
+          "is_answer": true
+        },
+        {
+          "option": "安裝"
+        },
+        {
+          "option": "下載"
+        },
+        {
+          "option": "啟用設定"
+        }
+      ]
+    },
+    {
+      "question": "為什麼OTA更新經常在車輛停車時進行？",
+      "options": [
+        {
+          "option": "以防止車輛移動。"
+        },
+        {
+          "option": "確保行車過程中的安全並防止系統中斷。",
+          "is_answer": true
+        },
+        {
+          "option": "讓機械師觀看整個過程。"
+        },
+        {
+          "option": "為了節省電力。"
+        }
+      ]
+    },
+    {
+      "question": "OTA 中的遠端資訊處理控制單元 (TCU) 的主要功能是什麼？",
+      "options": [
+        {
+          "option": "處理車輛和雲端之間的無線通訊。",
+          "is_answer": true
+        },
+        {
+          "option": "管理資訊娛樂螢幕亮度。"
+        },
+        {
+          "option": "來控制引擎的轉速。"
+        },
+        {
+          "option": "用於監測機艙溫度。"
+        }
+      ]
+    },
+    {
+      "question": "線控轉向系統中人工道路回饋模擬器的主要用途是什麼？",
+      "options": [
+        {
+          "option": "增加轉向比"
+        },
+        {
+          "option": "繞過電子控制單元"
+        },
+        {
+          "option": "以機械方式鎖定轉向柱"
+        },
+        {
+          "option": "為駕駛員提供觸覺轉向阻力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在電液煞車 (EHB) 系統中，什麼取代了踏板和煞車之間的直接機械連接？",
+      "options": [
+        {
+          "option": "二級真空助力器"
+        },
+        {
+          "option": "直接氣動壓力閥"
+        },
+        {
+          "option": "電子訊號和液壓執行器",
+          "is_answer": true
+        },
+        {
+          "option": "高張力鋼纜"
+        }
+      ]
+    },
+    {
+      "question": "為什麼在線控轉向系統中使用故障操作冗餘雙馬達執行器？",
+      "options": [
+        {
+          "option": "無需電池"
+        },
+        {
+          "option": "當一台馬達發生故障時確保轉向功能",
+          "is_answer": true
+        },
+        {
+          "option": "使轉向速度加倍"
+        },
+        {
+          "option": "為了減輕車輛的重量"
+        }
+      ]
+    },
+    {
+      "question": "線控轉向中去除物理轉向柱的主要優點是什麼？",
+      "options": [
+        {
+          "option": "增加客艙空間和設計靈活性",
+          "is_answer": true
+        },
+        {
+          "option": "透過空氣動力學提高燃油效率"
+        },
+        {
+          "option": "消除對輪胎的需求"
+        },
+        {
+          "option": "車輛加速更快"
+        }
+      ]
+    },
+    {
+      "question": "線控制動系統中的哪個組件可以偵測駕駛者的煞車意圖？",
+      "options": [
+        {
+          "option": "輪胎壓力監測器"
+        },
+        {
+          "option": "引擎控制模組"
+        },
+        {
+          "option": "轉向角傳感器"
+        },
+        {
+          "option": "踏板行程和力道感測器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果電子電源遺失，線控轉向系統中的方向盤會發生什麼？",
+      "options": [
+        {
+          "option": "機械備援系統參與",
+          "is_answer": true
+        },
+        {
+          "option": "方向盤可以自由轉動"
+        },
+        {
+          "option": "車輪立即鎖止"
+        },
+        {
+          "option": "車輛自動停止"
+        }
+      ]
+    },
+    {
+      "question": "在線上煞車中，電子控制單元 (ECU) 的作用是什麼？",
+      "options": [
+        {
+          "option": "處理感測器資料並命令執行器",
+          "is_answer": true
+        },
+        {
+          "option": "物理推動煞車片"
+        },
+        {
+          "option": "用於儲存液壓油"
+        },
+        {
+          "option": "冷卻煞車碟盤"
+        }
+      ]
+    },
+    {
+      "question": "哪个术语描述了系统在组件发生故障的情况下继续运行的能力？",
+      "options": [
+        {
+          "option": "故障操作",
+          "is_answer": true
+        },
+        {
+          "option": "僅冗餘"
+        },
+        {
+          "option": "故障安全"
+        },
+        {
+          "option": "手動超控"
+        }
+      ]
+    },
+    {
+      "question": "自动驾驶汽车线控转向的主要好处是什么？",
+      "options": [
+        {
+          "option": "減少輪胎磨損"
+        },
+        {
+          "option": "增加引擎扭矩"
+        },
+        {
+          "option": "與電腦控制轉向無縫集成",
+          "is_answer": true
+        },
+        {
+          "option": "更好的燃油經濟性"
+        }
+      ]
+    },
+    {
+      "question": "线控制动系统如何模拟传统液压踏板的感觉？",
+      "options": [
+        {
+          "option": "使用真空軟管"
+        },
+        {
+          "option": "使用液壓泵"
+        },
+        {
+          "option": "使用踏板感覺模擬器",
+          "is_answer": true
+        },
+        {
+          "option": "使用重彈簧"
+        }
+      ]
+    },
+    {
+      "question": "線控轉向中冗餘執行器解決的主要安全問題是什麼？",
+      "options": [
+        {
+          "option": "完全失去轉向控制",
+          "is_answer": true
+        },
+        {
+          "option": "轉向噪音過大"
+        },
+        {
+          "option": "高功耗"
+        },
+        {
+          "option": "轉向反應慢"
+        }
+      ]
+    },
+    {
+      "question": "在 EHB 系統中，有什麼為車輪提供煞車力道？",
+      "options": [
+        {
+          "option": "電動馬達驅動液壓泵",
+          "is_answer": true
+        },
+        {
+          "option": "機械連桿"
+        },
+        {
+          "option": "來自輪胎的氣壓"
+        },
+        {
+          "option": "引擎直接動力"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術允許在線控制轉向系統中改變轉向比？",
+      "options": [
+        {
+          "option": "油壓轉向架"
+        },
+        {
+          "option": "固定傳動比"
+        },
+        {
+          "option": "手動轉向柱"
+        },
+        {
+          "option": "軟體定義的轉向演算法",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "線控制動中「故障安全」模式的主要功能是什麼？",
+      "options": [
+        {
+          "option": "關閉發動機"
+        },
+        {
+          "option": "禁用 ABS 系統"
+        },
+        {
+          "option": "為了提高車輛的速度"
+        },
+        {
+          "option": "在電子設備故障時保持基本煞車能力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼延遲是線控轉向系統設計的關鍵因素？",
+      "options": [
+        {
+          "option": "降低方向盤成本"
+        },
+        {
+          "option": "為了防止方向盤振動"
+        },
+        {
+          "option": "增加轉向系統的重量"
+        },
+        {
+          "option": "確保輸入和轉向動作之間的即時反應",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "轉向角感測器在線控轉向系統中的作用是什麼？",
+      "options": [
+        {
+          "option": "控制機艙溫度"
+        },
+        {
+          "option": "測量引擎的轉速"
+        },
+        {
+          "option": "測量駕駛員的預期轉向方向",
+          "is_answer": true
+        },
+        {
+          "option": "監測輪胎壓力"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 EHB 系統的關鍵組件？",
+      "options": [
+        {
+          "option": "電子煞車踏板模組",
+          "is_answer": true
+        },
+        {
+          "option": "機械手煞車桿"
+        },
+        {
+          "option": "直接電纜連接"
+        },
+        {
+          "option": "真空輔助助推器"
+        }
+      ]
+    },
+    {
+      "question": "線控轉向如何提高緊急操作期間的車輛安全性？",
+      "options": [
+        {
+          "option": "透過使方向盤更重"
+        },
+        {
+          "option": "透過允許更快、更精確的轉向調整",
+          "is_answer": true
+        },
+        {
+          "option": "透過禁用煞車"
+        },
+        {
+          "option": "透過鎖定轉向柱"
+        }
+      ]
+    },
+    {
+      "question": "線控轉向中「道路回饋」的目的是什麼？",
+      "options": [
+        {
+          "option": "將轉向鎖定在直線上"
+        },
+        {
+          "option": "減少電池的使用"
+        },
+        {
+          "option": "為駕駛員提供有關路況的信息",
+          "is_answer": true
+        },
+        {
+          "option": "為了提高車輛的速度"
+        }
+      ]
+    },
+    {
+      "question": "實施線控制動系統的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "讓踏板感覺更柔和"
+        },
+        {
+          "option": "降低煞車油成本"
+        },
+        {
+          "option": "確保高可靠性和冗餘",
+          "is_answer": true
+        },
+        {
+          "option": "增加煞車片尺寸"
+        }
+      ]
+    },
+    {
+      "question": "48V輕度混合動力系統的主要用途是什麼？",
+      "options": [
+        {
+          "option": "完全取代內燃機"
+        },
+        {
+          "option": "提高燃油效率並減少排放",
+          "is_answer": true
+        },
+        {
+          "option": "顯著提高車輛的最高速度"
+        },
+        {
+          "option": "提供長距離純電動驅動"
+        }
+      ]
+    },
+    {
+      "question": "皮帶驅動啟動發電機 (BSG) 通常安裝在哪裡？",
+      "options": [
+        {
+          "option": "變速箱殼體內部"
+        },
+        {
+          "option": "油箱內部"
+        },
+        {
+          "option": "在引擎附件傳動皮帶上",
+          "is_answer": true
+        },
+        {
+          "option": "直接在曲軸上"
+        }
+      ]
+    },
+    {
+      "question": "與 BSG 相比，整合啟動發電機 (ISG) 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "更高的扭力輸出和效率",
+          "is_answer": true
+        },
+        {
+          "option": "物理尺寸更小"
+        },
+        {
+          "option": "降低製造成本"
+        },
+        {
+          "option": "保養時更容易更換"
+        }
+      ]
+    },
+    {
+      "question": "48V MHEV 系統的「滑行」階段會發生什麼事？",
+      "options": [
+        {
+          "option": "引擎關閉以節省燃油",
+          "is_answer": true
+        },
+        {
+          "option": "變速箱換至空檔"
+        },
+        {
+          "option": "電動馬達單獨驅動車輪"
+        },
+        {
+          "option": "電池以最大速率充電"
+        }
+      ]
+    },
+    {
+      "question": "電動渦輪增壓器如何輔助引擎？",
+      "options": [
+        {
+          "option": "它可以冷卻引擎油"
+        },
+        {
+          "option": "它取代了廢氣渦輪增壓器"
+        },
+        {
+          "option": "它增加了燃油噴射壓力"
+        },
+        {
+          "option": "它透過電動旋轉壓縮機來消除渦輪遲滯",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "48V 輕度混合動力系統中使用的原電池化學成分是什麼？",
+      "options": [
+        {
+          "option": "鉛酸"
+        },
+        {
+          "option": "鎳氫"
+        },
+        {
+          "option": "固態"
+        },
+        {
+          "option": "鋰離子",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "48V車輛中DC/DC轉換器的作用是什麼？",
+      "options": [
+        {
+          "option": "為引擎升壓12V至48V"
+        },
+        {
+          "option": "調節冷卻風扇的速度"
+        },
+        {
+          "option": "將交流電轉換為直流電以供電池使用"
+        },
+        {
+          "option": "將標準電子設備的 48V 降壓至 12V",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "MHEV 中哪個組件在再生煞車期間捕獲能量？",
+      "options": [
+        {
+          "option": "燃油幫浦"
+        },
+        {
+          "option": "交流發電機"
+        },
+        {
+          "option": "啟動發電機 (BSG/ISG)",
+          "is_answer": true
+        },
+        {
+          "option": "煞車片"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 48V 被視為「輕度」混合動力而不是「完全」混合動力？",
+      "options": [
+        {
+          "option": "它沒有電池"
+        },
+        {
+          "option": "僅靠電力無法驅動車輛長距離行駛",
+          "is_answer": true
+        },
+        {
+          "option": "它與自動變速箱不相容"
+        },
+        {
+          "option": "它使用較小的發動機"
+        }
+      ]
+    },
+    {
+      "question": "48V馬達提供的扭力輔助有什麼好處？",
+      "options": [
+        {
+          "option": "提高最高速度"
+        },
+        {
+          "option": "消除變速箱的需求"
+        },
+        {
+          "option": "增加油箱容量"
+        },
+        {
+          "option": "提高加速性能並降低引擎負載",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在48V系統中，啟動停止功能會發生什麼情況？",
+      "options": [
+        {
+          "option": "已永久停用"
+        },
+        {
+          "option": "它需要更大的啟動電機"
+        },
+        {
+          "option": "它僅在引擎冷時起作用"
+        },
+        {
+          "option": "變得更流暢、更快",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "48V MHEV 中輔助 12V 電池的標準電壓等級是多少？",
+      "options": [
+        {
+          "option": "48 伏"
+        },
+        {
+          "option": "24伏"
+        },
+        {
+          "option": "12伏",
+          "is_answer": true
+        },
+        {
+          "option": "6伏"
+        }
+      ]
+    },
+    {
+      "question": "對於電氣元件來說，48V 相對於 12V 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "降低佈線成本"
+        },
+        {
+          "option": "增加熱量產生"
+        },
+        {
+          "option": "以更低的電流提供更高的功率",
+          "is_answer": true
+        },
+        {
+          "option": "電池尺寸更小"
+        }
+      ]
+    },
+    {
+      "question": "48V MHEV 需要插入式充電線嗎？",
+      "options": [
+        {
+          "option": "僅適用於快速充電"
+        },
+        {
+          "option": "不，它是自動充電的",
+          "is_answer": true
+        },
+        {
+          "option": "只有在寒冷的天氣裡"
+        },
+        {
+          "option": "是的，每天晚上"
+        }
+      ]
+    },
+    {
+      "question": "48V鋰離子電池的主要作用是什麼？",
+      "options": [
+        {
+          "option": "更換油箱"
+        },
+        {
+          "option": "充當引擎的冷卻系統"
+        },
+        {
+          "option": "為啟動發電機和電力負載儲存能量",
+          "is_answer": true
+        },
+        {
+          "option": "僅為車頭燈供電"
+        }
+      ]
+    },
+    {
+      "question": "MHEV 劇烈加速時引擎會發生什麼情況？",
+      "options": [
+        {
+          "option": "傳輸斷開"
+        },
+        {
+          "option": "電動馬達提供額外的扭矩來輔助發動機",
+          "is_answer": true
+        },
+        {
+          "option": "電池停止供電"
+        },
+        {
+          "option": "引擎完全關閉"
+        }
+      ]
+    },
+    {
+      "question": "48V MHEV 對駕駛員的共同好處是什麼？",
+      "options": [
+        {
+          "option": "依靠電池可行駛 50 英里"
+        },
+        {
+          "option": "不需要汽油"
+        },
+        {
+          "option": "引擎重新啟動更平穩",
+          "is_answer": true
+        },
+        {
+          "option": "降低車輛重量"
+        }
+      ]
+    },
+    {
+      "question": "48V 電池在車輛中的典型位置是什麼？",
+      "options": [
+        {
+          "option": "行李箱地板下或乘客座椅下",
+          "is_answer": true
+        },
+        {
+          "option": "附在輪子上"
+        },
+        {
+          "option": "引擎缸體內部"
+        },
+        {
+          "option": "在屋頂上"
+        }
+      ]
+    },
+    {
+      "question": "48V MHEV 系統可以為空調等高負載配件供電嗎？",
+      "options": [
+        {
+          "option": "僅當引擎處於高轉速時"
+        },
+        {
+          "option": "是的，即使引擎關閉，它們也可以運行",
+          "is_answer": true
+        },
+        {
+          "option": "不，它只為收音機供電"
+        },
+        {
+          "option": "僅當汽車停放時"
+        }
+      ]
+    },
+    {
+      "question": "電動渦輪增壓器輔助的主要用途是什麼？",
+      "options": [
+        {
+          "option": "為 12V 系統充電"
+        },
+        {
+          "option": "減輕引擎的重量"
+        },
+        {
+          "option": "在排氣渦輪啟動之前提供即時增壓",
+          "is_answer": true
+        },
+        {
+          "option": "更換電池"
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器融合技術主要用於透過預測物體的狀態並用雜訊測量值更新來追蹤物體？",
+      "options": [
+        {
+          "option": "蒙特卡羅定位"
+        },
+        {
+          "option": "A* 搜尋"
+        },
+        {
+          "option": "卡爾曼濾波器",
+          "is_answer": true
+        },
+        {
+          "option": "顆粒過濾器"
+        }
+      ]
+    },
+    {
+      "question": "自動駕駛汽車中 SLAM 的主要目的是什麼？",
+      "options": [
+        {
+          "option": "規劃最短路徑"
+        },
+        {
+          "option": "偵測交通號誌"
+        },
+        {
+          "option": "同時建立地圖並定位車輛",
+          "is_answer": true
+        },
+        {
+          "option": "與其他車輛通訊"
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器在低光源條件下提供精確的深度資訊最有效？",
+      "options": [
+        {
+          "option": "超音波感測器"
+        },
+        {
+          "option": "立體相機"
+        },
+        {
+          "option": "單眼相機"
+        },
+        {
+          "option": "光達",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在路徑規劃中，A*演算法主要優化什麼？",
+      "options": [
+        {
+          "option": "車速"
+        },
+        {
+          "option": "地圖分辨率"
+        },
+        {
+          "option": "從開始到目標的成本",
+          "is_answer": true
+        },
+        {
+          "option": "感測器噪音"
+        }
+      ]
+    },
+    {
+      "question": "在自動駕駛中使用高清地圖的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "消除感測器"
+        },
+        {
+          "option": "運算能力降低"
+        },
+        {
+          "option": "較低的儲存要求"
+        },
+        {
+          "option": "高精度定位",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種濾波器更適合感測器融合中的非線性系統？",
+      "options": [
+        {
+          "option": "擴展卡爾曼濾波器 (EKF)",
+          "is_answer": true
+        },
+        {
+          "option": "線性卡爾曼濾波器"
+        },
+        {
+          "option": "低通濾波器"
+        },
+        {
+          "option": "移動平均濾波器"
+        }
+      ]
+    },
+    {
+      "question": "粒子过滤器在本地化中的主要作用是什么？",
+      "options": [
+        {
+          "option": "表示車輛位置的機率分佈",
+          "is_answer": true
+        },
+        {
+          "option": "壓縮高清地圖數據"
+        },
+        {
+          "option": "濾除感測器噪音"
+        },
+        {
+          "option": "計算最短路徑"
+        }
+      ]
+    },
+    {
+      "question": "哪个传感器受大雨或大雾等恶劣天气条件的影响最大？",
+      "options": [
+        {
+          "option": "超音波"
+        },
+        {
+          "option": "慣性測量單元"
+        },
+        {
+          "option": "雷達"
+        },
+        {
+          "option": "光達",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「感測器融合」的目標是什麼？",
+      "options": [
+        {
+          "option": "簡化軟體程式碼"
+        },
+        {
+          "option": "提高準確性和可靠性",
+          "is_answer": true
+        },
+        {
+          "option": "增加車輛重量"
+        },
+        {
+          "option": "降低硬體成本"
+        }
+      ]
+    },
+    {
+      "question": "在 SLAM 的背景下，什麼是「循環閉合」？",
+      "options": [
+        {
+          "option": "識別以前造訪過的位置",
+          "is_answer": true
+        },
+        {
+          "option": "停止車輛"
+        },
+        {
+          "option": "結束感測器資料流"
+        },
+        {
+          "option": "關閉軟體應用程式"
+        }
+      ]
+    },
+    {
+      "question": "哪個組件負責做出諸如變換車道之類的高層決策？",
+      "options": [
+        {
+          "option": "在地化模組"
+        },
+        {
+          "option": "感知模組"
+        },
+        {
+          "option": "控制模組"
+        },
+        {
+          "option": "行為規劃師",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雷達相對於光達的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "更高的空間分辨率"
+        },
+        {
+          "option": "物理尺寸更小"
+        },
+        {
+          "option": "更低的功耗"
+        },
+        {
+          "option": "惡劣天氣下性能更佳",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "自主堆疊中的「控制模組」有什麼作用？",
+      "options": [
+        {
+          "option": "偵測物體"
+        },
+        {
+          "option": "繪製環境地圖"
+        },
+        {
+          "option": "執行轉向、油門和製動",
+          "is_answer": true
+        },
+        {
+          "option": "規劃路線"
+        }
+      ]
+    },
+    {
+      "question": "全域定位常用哪一種座標系？",
+      "options": [
+        {
+          "option": "以車輛為中心"
+        },
+        {
+          "option": "局部笛卡兒"
+        },
+        {
+          "option": "WGS84（全球定位系統）",
+          "is_answer": true
+        },
+        {
+          "option": "相機框"
+        }
+      ]
+    },
+    {
+      "question": "自動駕駛汽車中「里程計」的用途是什麼？",
+      "options": [
+        {
+          "option": "根據一段時間內的感測器資料估計位置",
+          "is_answer": true
+        },
+        {
+          "option": "預測行人運動"
+        },
+        {
+          "option": "計算燃油效率"
+        },
+        {
+          "option": "偵測交通標誌"
+        }
+      ]
+    },
+    {
+      "question": "軌跡生成常用哪種演算法？",
+      "options": [
+        {
+          "option": "K-均值"
+        },
+        {
+          "option": "迪克斯特拉"
+        },
+        {
+          "option": "多項式樣條",
+          "is_answer": true
+        },
+        {
+          "option": "隨機森林"
+        }
+      ]
+    },
+    {
+      "question": "「感知」層的主要功能是什麼？",
+      "options": [
+        {
+          "option": "全域路徑規劃"
+        },
+        {
+          "option": "辨識和分類對象",
+          "is_answer": true
+        },
+        {
+          "option": "管理電池健康狀況"
+        },
+        {
+          "option": "執行車輛操控"
+        }
+      ]
+    },
+    {
+      "question": "光達背景下的「點雲」是什麼？",
+      "options": [
+        {
+          "option": "3D 空間中的一組資料點",
+          "is_answer": true
+        },
+        {
+          "option": "軟體錯誤"
+        },
+        {
+          "option": "交通規則地圖"
+        },
+        {
+          "option": "天氣幹擾的一種"
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器可以為車輛提供最準確的速度測量？",
+      "options": [
+        {
+          "option": "相機"
+        },
+        {
+          "option": "超音波"
+        },
+        {
+          "option": "光達"
+        },
+        {
+          "option": "IMU/車輪編碼器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「感測器融合」的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "降低車速"
+        },
+        {
+          "option": "顯示地圖"
+        },
+        {
+          "option": "處理異步和嘈雜的數據",
+          "is_answer": true
+        },
+        {
+          "option": "增加攝影機數量"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SAE 等級代表“無自動化”，即由人類駕駛員執行所有駕駛任務？",
+      "options": [
+        {
+          "option": "1級"
+        },
+        {
+          "option": "2級"
+        },
+        {
+          "option": "0級",
+          "is_answer": true
+        },
+        {
+          "option": "3級"
+        }
+      ]
+    },
+    {
+      "question": "車輛在哪個 SAE 等級提供轉向或加速/減速支援？",
+      "options": [
+        {
+          "option": "2級"
+        },
+        {
+          "option": "4級"
+        },
+        {
+          "option": "0級"
+        },
+        {
+          "option": "1級",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個級別被定義為“部分自動化”，涉及轉向和加速的同步控制？",
+      "options": [
+        {
+          "option": "3級"
+        },
+        {
+          "option": "1級"
+        },
+        {
+          "option": "2級",
+          "is_answer": true
+        },
+        {
+          "option": "5級"
+        }
+      ]
+    },
+    {
+      "question": "在 SAE 3 級中，對人類駕駛員的主要要求是什麼？",
+      "options": [
+        {
+          "option": "不需要坐在駕駛座上"
+        },
+        {
+          "option": "必須持續監控系統"
+        },
+        {
+          "option": "必須始終駕駛汽車"
+        },
+        {
+          "option": "必須準備好在接到請求時接管",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 SAE 等級的特點是“高度自動化”，通常僅限於地理圍欄區域？",
+      "options": [
+        {
+          "option": "2級"
+        },
+        {
+          "option": "4級",
+          "is_answer": true
+        },
+        {
+          "option": "3級"
+        },
+        {
+          "option": "5級"
+        }
+      ]
+    },
+    {
+      "question": "哪個級別代表“完全自動化”，即車輛可以行駛到人類可以行駛的任何地方？",
+      "options": [
+        {
+          "option": "5級",
+          "is_answer": true
+        },
+        {
+          "option": "3級"
+        },
+        {
+          "option": "2級"
+        },
+        {
+          "option": "4級"
+        }
+      ]
+    },
+    {
+      "question": "在2級，誰負責監控駕駛環境？",
+      "options": [
+        {
+          "option": "車輛系統"
+        },
+        {
+          "option": "遠端操作員"
+        },
+        {
+          "option": "人類司機",
+          "is_answer": true
+        },
+        {
+          "option": "交通管制中心"
+        }
+      ]
+    },
+    {
+      "question": "4級和5級的主要差異是什麼？",
+      "options": [
+        {
+          "option": "4級不自治"
+        },
+        {
+          "option": "5級僅適用於卡車"
+        },
+        {
+          "option": "4級需要方向盤"
+        },
+        {
+          "option": "5級無地理或環境限制",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在哪個 SAE 等級中，即使坐在前座，駕駛員也被視為「乘客」？",
+      "options": [
+        {
+          "option": "3級"
+        },
+        {
+          "option": "2級"
+        },
+        {
+          "option": "5級",
+          "is_answer": true
+        },
+        {
+          "option": "1級"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 1 級自動化的典型範例？",
+      "options": [
+        {
+          "option": "全自動機器人計程車"
+        },
+        {
+          "option": "交通擁堵試點"
+        },
+        {
+          "option": "自適應巡航控制",
+          "is_answer": true
+        },
+        {
+          "option": "遠端停車"
+        }
+      ]
+    },
+    {
+      "question": "3 級自動化是否需要駕駛持續監控道路？",
+      "options": [
+        {
+          "option": "僅在晚上"
+        },
+        {
+          "option": "只有在下雨天"
+        },
+        {
+          "option": "是的，總是"
+        },
+        {
+          "option": "否，系統監控道路",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 SAE 等級通常與在特定城市運營的「機器人計程車」相關？",
+      "options": [
+        {
+          "option": "2級"
+        },
+        {
+          "option": "1級"
+        },
+        {
+          "option": "0級"
+        },
+        {
+          "option": "4級",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "人類在 0 級扮演什麼角色？",
+      "options": [
+        {
+          "option": "僅緊急制動"
+        },
+        {
+          "option": "無"
+        },
+        {
+          "option": "完全控制所有駕駛任務",
+          "is_answer": true
+        },
+        {
+          "option": "監控系統"
+        }
+      ]
+    },
+    {
+      "question": "2 級車輛可以同時轉向和加速嗎？",
+      "options": [
+        {
+          "option": "僅在低速時"
+        },
+        {
+          "option": "是的",
+          "is_answer": true
+        },
+        {
+          "option": "否"
+        },
+        {
+          "option": "僅在高速公路上"
+        }
+      ]
+    },
+    {
+      "question": "「條件自動化」定義了哪個等級？",
+      "options": [
+        {
+          "option": "4級"
+        },
+        {
+          "option": "2級"
+        },
+        {
+          "option": "3級",
+          "is_answer": true
+        },
+        {
+          "option": "5級"
+        }
+      ]
+    },
+    {
+      "question": "在第 4 級中，如果系統遇到無法處理的情況會發生什麼？",
+      "options": [
+        {
+          "option": "司機必須立即接管"
+        },
+        {
+          "option": "車輛安全停車",
+          "is_answer": true
+        },
+        {
+          "option": "汽車忽略障礙物"
+        },
+        {
+          "option": "車子瞬間熄火"
+        }
+      ]
+    },
+    {
+      "question": "哪個 SAE 等級第一個允許駕駛員將視線從路面移開？",
+      "options": [
+        {
+          "option": "0級"
+        },
+        {
+          "option": "1級"
+        },
+        {
+          "option": "3級",
+          "is_answer": true
+        },
+        {
+          "option": "2級"
+        }
+      ]
+    },
+    {
+      "question": "與 5 級相比，4 級的主要限制是什麼？",
+      "options": [
+        {
+          "option": "電池壽命"
+        },
+        {
+          "option": "載客量"
+        },
+        {
+          "option": "速度限制"
+        },
+        {
+          "option": "地理或操作設計領域限制",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個等級要求駕駛員隨時投入並準備介入？",
+      "options": [
+        {
+          "option": "3級"
+        },
+        {
+          "option": "5級"
+        },
+        {
+          "option": "2級",
+          "is_answer": true
+        },
+        {
+          "option": "4級"
+        }
+      ]
+    },
+    {
+      "question": "在自治級別的背景下，「SAE」代表什麼？",
+      "options": [
+        {
+          "option": "系統自動化工程"
+        },
+        {
+          "option": "標準汽車評估"
+        },
+        {
+          "option": "汽車工程師協會",
+          "is_answer": true
+        },
+        {
+          "option": "安全自主設備"
+        }
+      ]
+    },
+    {
+      "question": "在智慧交通系統中，縮寫詞 V2X 代表什麼？",
+      "options": [
+        {
+          "option": "車輛到氙氣"
+        },
+        {
+          "option": "車輛到一切",
+          "is_answer": true
+        },
+        {
+          "option": "車輛到 X 軸"
+        },
+        {
+          "option": "車輛到 X 射線"
+        }
+      ]
+    },
+    {
+      "question": "哪種通訊標準是基於 IEEE 802.11p 協定？",
+      "options": [
+        {
+          "option": "5G新空口"
+        },
+        {
+          "option": "藍牙5.0"
+        },
+        {
+          "option": "LTE-V2X"
+        },
+        {
+          "option": "DSRC",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PC5介面在C-V2X中的主要用途是什麼？",
+      "options": [
+        {
+          "option": "直接側鏈通信",
+          "is_answer": true
+        },
+        {
+          "option": "電池充電"
+        },
+        {
+          "option": "雲端伺服器訪問"
+        },
+        {
+          "option": "GPS衛星連結"
+        }
+      ]
+    },
+    {
+      "question": "在V2I通信中，「我」代表什麼？",
+      "options": [
+        {
+          "option": "網際網路"
+        },
+        {
+          "option": "交會處"
+        },
+        {
+          "option": "基礎設施",
+          "is_answer": true
+        },
+        {
+          "option": "情報"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術允許車輛直接與攜帶行動裝置的行人通訊？",
+      "options": [
+        {
+          "option": "虛擬點對點",
+          "is_answer": true
+        },
+        {
+          "option": "V2G"
+        },
+        {
+          "option": "電壓對電壓"
+        },
+        {
+          "option": "V2I"
+        }
+      ]
+    },
+    {
+      "question": "C-V2X 相對於 DSRC 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "不需要頻譜"
+        },
+        {
+          "option": "降低硬體成本"
+        },
+        {
+          "option": "更簡單的天線設計"
+        },
+        {
+          "option": "更遠的射程和更好的可靠性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DSRC 通常使用哪個頻段？",
+      "options": [
+        {
+          "option": "2.4GHz"
+        },
+        {
+          "option": "5.9GHz",
+          "is_answer": true
+        },
+        {
+          "option": "900兆赫"
+        },
+        {
+          "option": "10GHz"
+        }
+      ]
+    },
+    {
+      "question": "V2V 通訊能實現什麼？",
+      "options": [
+        {
+          "option": "車輛到雲更新"
+        },
+        {
+          "option": "遠端車輛控制"
+        },
+        {
+          "option": "車內娛樂串流媒體"
+        },
+        {
+          "option": "車輛之間交換安全數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "5G C-V2X標準由哪個組織定義？",
+      "options": [
+        {
+          "option": "3GPP",
+          "is_answer": true
+        },
+        {
+          "option": "國際電聯"
+        },
+        {
+          "option": "國際標準化組織"
+        },
+        {
+          "option": "IEEE"
+        }
+      ]
+    },
+    {
+      "question": "交通路口 V2I 通訊的主要優點是什麼？",
+      "options": [
+        {
+          "option": "提高車輛速度"
+        },
+        {
+          "option": "優化交通燈配時",
+          "is_answer": true
+        },
+        {
+          "option": "改善引擎冷卻"
+        },
+        {
+          "option": "減小油箱尺寸"
+        }
+      ]
+    },
+    {
+      "question": "C-V2X 中的「Sidelink」指的是什麼？",
+      "options": [
+        {
+          "option": "衛星導航"
+        },
+        {
+          "option": "與引擎的有線連接"
+        },
+        {
+          "option": "透過蜂窩塔進行通信"
+        },
+        {
+          "option": "設備之間直接通信，無需基地台",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 V2X 技術的主要目標？",
+      "options": [
+        {
+          "option": "降低輪胎壓力"
+        },
+        {
+          "option": "改善道路安全",
+          "is_answer": true
+        },
+        {
+          "option": "增加車輛重量"
+        },
+        {
+          "option": "改變燃料類型"
+        }
+      ]
+    },
+    {
+      "question": "RSU（路邊單元）在 V2X 中的作用是什麼？",
+      "options": [
+        {
+          "option": "修理車輛"
+        },
+        {
+          "option": "提供燃料"
+        },
+        {
+          "option": "促進V2I通信",
+          "is_answer": true
+        },
+        {
+          "option": "停放汽車"
+        }
+      ]
+    },
+    {
+      "question": "DSRC採用哪種通訊方式？",
+      "options": [
+        {
+          "option": "基於衛星"
+        },
+        {
+          "option": "基於紅外線"
+        },
+        {
+          "option": "基於蜂巢"
+        },
+        {
+          "option": "基於WLAN",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "V2X部署的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "不同製造商之間的互通性",
+          "is_answer": true
+        },
+        {
+          "option": "車輛顏色"
+        },
+        {
+          "option": "缺電"
+        },
+        {
+          "option": "道路太多"
+        }
+      ]
+    },
+    {
+      "question": "在V2X中，「延遲」指的是什麼？",
+      "options": [
+        {
+          "option": "車輛速度"
+        },
+        {
+          "option": "資料傳輸的時間延遲",
+          "is_answer": true
+        },
+        {
+          "option": "電池壽命"
+        },
+        {
+          "option": "車與車之間的距離"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 V2X 用例？",
+      "options": [
+        {
+          "option": "廣播電台選擇"
+        },
+        {
+          "option": "車窗著色"
+        },
+        {
+          "option": "碰撞警告",
+          "is_answer": true
+        },
+        {
+          "option": "座椅調節"
+        }
+      ]
+    },
+    {
+      "question": "C-V2X 代表什麼？",
+      "options": [
+        {
+          "option": "計算車輛到一切"
+        },
+        {
+          "option": "集中式車聯網"
+        },
+        {
+          "option": "連接車輛到一切"
+        },
+        {
+          "option": "蜂窩車輛到一切",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "V2X 如何改善交通流量？",
+      "options": [
+        {
+          "option": "透過讓汽車變得更小"
+        },
+        {
+          "option": "透過共享即時交通數據",
+          "is_answer": true
+        },
+        {
+          "option": "透過提高速度限制"
+        },
+        {
+          "option": "透過拆除交通燈"
+        }
+      ]
+    },
+    {
+      "question": "V2P 通訊的主要好處是什麼？",
+      "options": [
+        {
+          "option": "提高車輛轉售價值"
+        },
+        {
+          "option": "保護弱勢道路使用者",
+          "is_answer": true
+        },
+        {
+          "option": "降低引擎噪音"
+        },
+        {
+          "option": "改善汽車音響"
+        }
+      ]
+    },
+    {
+      "question": "AR-HUD 主要使用什麼技術將影像投影到擋風玻璃上，同時保持緊湊的外形？",
+      "options": [
+        {
+          "option": "陰極射線管"
+        },
+        {
+          "option": "機械鏡"
+        },
+        {
+          "option": "標準 LED 面板"
+        },
+        {
+          "option": "波導光學元件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在汽車軟體的背景下，虛擬機器管理程式的主要角色是什麼？",
+      "options": [
+        {
+          "option": "在單一硬體平台上運行多個作業系統",
+          "is_answer": true
+        },
+        {
+          "option": "增加引擎的馬力"
+        },
+        {
+          "option": "控制空調系統"
+        },
+        {
+          "option": "管理車輛的輪胎壓力"
+        }
+      ]
+    },
+    {
+      "question": "現代數位駕駛艙中通常使用哪種作業系統來提供熟悉的基於應用程式的介面？",
+      "options": [
+        {
+          "option": "自由BSD"
+        },
+        {
+          "option": "視窗95"
+        },
+        {
+          "option": "作業系統"
+        },
+        {
+          "option": "Android汽車作業系統",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "將導航箭頭鎖定在 AR-HUD 中的真實路面上的主要好處是什麼？",
+      "options": [
+        {
+          "option": "增加顯示器的亮度"
+        },
+        {
+          "option": "提高引擎的燃油效率"
+        },
+        {
+          "option": "減輕車輛重量"
+        },
+        {
+          "option": "透過使數位線索與物理世界保持一致來減少認知負荷",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是數位駕駛艙管理程序的關鍵要求？",
+      "options": [
+        {
+          "option": "高速網路瀏覽"
+        },
+        {
+          "option": "自動停車感應器"
+        },
+        {
+          "option": "社群媒體整合"
+        },
+        {
+          "option": "功能安全性和域之間的隔離",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "現代汽車內裝中的「超級螢幕」是什麼？",
+      "options": [
+        {
+          "option": "後排乘客的小螢幕"
+        },
+        {
+          "option": "橫跨整個儀表板的大型連續顯示屏",
+          "is_answer": true
+        },
+        {
+          "option": "只顯示速度的螢幕"
+        },
+        {
+          "option": "投射全像圖的螢幕"
+        }
+      ]
+    },
+    {
+      "question": "哪些感測器資料對於將 AR-HUD 圖形與道路對齊至關重要？",
+      "options": [
+        {
+          "option": "雨刷速度"
+        },
+        {
+          "option": "車廂溫度感測器"
+        },
+        {
+          "option": "輪胎壓力感知器"
+        },
+        {
+          "option": "GPS 和 IMU（慣性測量單元）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 AR-HUD 中使用波導的主要目的是什麼？",
+      "options": [
+        {
+          "option": "以最小的失真度將光線從投影機引導至駕駛員的眼睛",
+          "is_answer": true
+        },
+        {
+          "option": "冷卻儀表板電子設備"
+        },
+        {
+          "option": "阻擋陽光進入機艙"
+        },
+        {
+          "option": "為擋風玻璃提供結構支撐"
+        }
+      ]
+    },
+    {
+      "question": "哪種作業系統廣泛應用於汽車產業的安全關鍵駕駛艙領域？",
+      "options": [
+        {
+          "option": "Linux薄荷"
+        },
+        {
+          "option": "iOS系統"
+        },
+        {
+          "option": "視窗XP"
+        },
+        {
+          "option": "QNX",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR-HUD 系統中的「延遲」是什麼？",
+      "options": [
+        {
+          "option": "投影面積大小"
+        },
+        {
+          "option": "影像的色彩深度"
+        },
+        {
+          "option": "顯示器的亮度"
+        },
+        {
+          "option": "車輛移動與AR圖形更新之間的延遲",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼「域隔離」在數位駕駛艙中很重要？",
+      "options": [
+        {
+          "option": "以降低硬體成本"
+        },
+        {
+          "option": "增加應用程式數量"
+        },
+        {
+          "option": "確保資訊娛樂系統崩潰不會影響安全關鍵系統",
+          "is_answer": true
+        },
+        {
+          "option": "為了讓畫面看起來更好"
+        }
+      ]
+    },
+    {
+      "question": "AR-HUD 規範中的「FOV」代表什麼？",
+      "options": [
+        {
+          "option": "視野",
+          "is_answer": true
+        },
+        {
+          "option": "視覺頻率"
+        },
+        {
+          "option": "視訊畫面"
+        },
+        {
+          "option": "車輛功能"
+        }
+      ]
+    },
+    {
+      "question": "哪個元件負責在 AR-HUD 中渲染 3D 圖形？",
+      "options": [
+        {
+          "option": "GPU（圖形處理單元）",
+          "is_answer": true
+        },
+        {
+          "option": "電池"
+        },
+        {
+          "option": "硬碟"
+        },
+        {
+          "option": "散熱風扇"
+        }
+      ]
+    },
+    {
+      "question": "與傳統類比儀表相比，數位駕駛艙的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "身體重量增加"
+        },
+        {
+          "option": "油耗較高"
+        },
+        {
+          "option": "更複雜的機械維護"
+        },
+        {
+          "option": "動態且可自訂的資訊顯示",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR-HUD 技術中「Eye-Box」的用途是什麼？",
+      "options": [
+        {
+          "option": "駕駛者可以清楚地看到AR影像的空間範圍",
+          "is_answer": true
+        },
+        {
+          "option": "存放投影機的盒子"
+        },
+        {
+          "option": "存放地圖的區域"
+        },
+        {
+          "option": "電池容器"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術允許透過單一 SoC（系統單晶片）控制多個顯示器？",
+      "options": [
+        {
+          "option": "機械開關"
+        },
+        {
+          "option": "模擬接線"
+        },
+        {
+          "option": "基於管理程式的虛擬化",
+          "is_answer": true
+        },
+        {
+          "option": "手動佈線"
+        }
+      ]
+    },
+    {
+      "question": "設計適用於明亮陽光條件的 AR-HUD 的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "保持投影影像的高對比度和可見度",
+          "is_answer": true
+        },
+        {
+          "option": "防止擋風玻璃破裂"
+        },
+        {
+          "option": "增加儀表板重量"
+        },
+        {
+          "option": "減小汽車尺寸"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 Android Automotive OS 的共同特徵？",
+      "options": [
+        {
+          "option": "所有功能都需要单独的电话"
+        },
+        {
+          "option": "仅适用于手动变速箱"
+        },
+        {
+          "option": "集成 Google Assistant 和 Play 商店",
+          "is_answer": true
+        },
+        {
+          "option": "不支援藍牙"
+        }
+      ]
+    },
+    {
+      "question": "「波導」在 AR-HUD 光學元件中的作用是什麼？",
+      "options": [
+        {
+          "option": "擴大視野並將光線投射到駕駛者的眼睛中",
+          "is_answer": true
+        },
+        {
+          "option": "将汽车连接到互联网"
+        },
+        {
+          "option": "測量車輛的速度"
+        },
+        {
+          "option": "儲存音樂文件"
+        }
+      ]
+    },
+    {
+      "question": "數位駕駛艙「儀錶板」顯示器的主要功能是什麼？",
+      "options": [
+        {
+          "option": "為乘客播放電影"
+        },
+        {
+          "option": "显示车速、转速和警告灯",
+          "is_answer": true
+        },
+        {
+          "option": "控制引擎溫度"
+        },
+        {
+          "option": "調整座椅位置"
+        }
+      ]
+    },
+    {
+      "question": "直接式 TPMS 測量輪胎壓力的主要方法是什麼？",
+      "options": [
+        {
+          "option": "测量轮胎的振动频率"
+        },
+        {
+          "option": "安裝在輪胎或氣門桿內部的壓力感知器",
+          "is_answer": true
+        },
+        {
+          "option": "分析 ABS 感知器的輪速數據"
+        },
+        {
+          "option": "使用光學相機檢查輪胎側壁"
+        }
+      ]
+    },
+    {
+      "question": "間接 TPMS 如何檢測輪胎氣壓過低？",
+      "options": [
+        {
+          "option": "透過測量輪胎內空氣的溫度"
+        },
+        {
+          "option": "透過在輪轂上使用雷射感測器"
+        },
+        {
+          "option": "透過使用輪胎內的射頻發射器"
+        },
+        {
+          "option": "透過 ABS 感測器監控車輪轉速的變化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "直接 TPMS 需要哪些元件，而間接 TPMS 則不需要？",
+      "options": [
+        {
+          "option": "儀錶板警示燈"
+        },
+        {
+          "option": "電子控制單元 (ECU)"
+        },
+        {
+          "option": "ABS 輪速感知器"
+        },
+        {
+          "option": "每個車輪均配有電池供電的壓力感測器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "間接 TPMS 偵測到充氣不足的輪胎會發生哪些物理變化？",
+      "options": [
+        {
+          "option": "滾動半徑減小",
+          "is_answer": true
+        },
+        {
+          "option": "輪胎空氣溫度降低"
+        },
+        {
+          "option": "輪胎顏色的變化"
+        },
+        {
+          "option": "輪胎重量增加"
+        }
+      ]
+    },
+    {
+      "question": "直接式 TPMS 相對於間接 TPMS 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "它提供實際的輪胎壓力讀數",
+          "is_answer": true
+        },
+        {
+          "option": "製造成本更便宜"
+        },
+        {
+          "option": "輪胎換位後校準更容易"
+        },
+        {
+          "option": "它不需要電池"
+        }
+      ]
+    },
+    {
+      "question": "間接 TPMS 如何確定輪胎是否漏氣？",
+      "options": [
+        {
+          "option": "透過監控車輛的懸吊高度"
+        },
+        {
+          "option": "透過測量無線電訊號強度"
+        },
+        {
+          "option": "透過檢測與其他車輪相比更快的旋轉速度",
+          "is_answer": true
+        },
+        {
+          "option": "透過檢查輪胎內部壓力感測器"
+        }
+      ]
+    },
+    {
+      "question": "間接 TPMS 的限制是什麼？",
+      "options": [
+        {
+          "option": "車輪上需要昂貴的感應器"
+        },
+        {
+          "option": "無法測量實際壓力值",
+          "is_answer": true
+        },
+        {
+          "option": "容易受到無線電塔的干擾"
+        },
+        {
+          "option": "僅當車輛停放時才起作用"
+        }
+      ]
+    },
+    {
+      "question": "直接 TPMS 感測器通常使用哪種技術傳輸資料？",
+      "options": [
+        {
+          "option": "紅外線訊號"
+        },
+        {
+          "option": "射頻 (RF)",
+          "is_answer": true
+        },
+        {
+          "option": "超音波"
+        },
+        {
+          "option": "藍牙低功耗"
+        }
+      ]
+    },
+    {
+      "question": "當壓力降低時，輪胎的滾動半徑會發生什麼變化？",
+      "options": [
+        {
+          "option": "它減少了",
+          "is_answer": true
+        },
+        {
+          "option": "它增加了"
+        },
+        {
+          "option": "它保持不變"
+        },
+        {
+          "option": "它隨機波動"
+        }
+      ]
+    },
+    {
+      "question": "通常認為哪種系統對於監測胎壓較準確？",
+      "options": [
+        {
+          "option": "兩個系統都不準確"
+        },
+        {
+          "option": "直接式胎壓監測系統",
+          "is_answer": true
+        },
+        {
+          "option": "間接式胎壓監測系統"
+        },
+        {
+          "option": "兩者同樣準確"
+        }
+      ]
+    },
+    {
+      "question": "直接 TPMS 感測器的常見維護要求是什麼？",
+      "options": [
+        {
+          "option": "手動重新校準 ABS"
+        },
+        {
+          "option": "更換電池",
+          "is_answer": true
+        },
+        {
+          "option": "給感測器補充氣體"
+        },
+        {
+          "option": "清潔輪胎胎面"
+        }
+      ]
+    },
+    {
+      "question": "間接 TPMS 依賴哪個現有車輛系統？",
+      "options": [
+        {
+          "option": "動力轉向系統"
+        },
+        {
+          "option": "引擎控制模組 (ECM)"
+        },
+        {
+          "option": "安全氣囊控制單元"
+        },
+        {
+          "option": "防鎖死煞車系統 (ABS)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼間接 TPMS 可能會觸發誤報？",
+      "options": [
+        {
+          "option": "打開車頭燈"
+        },
+        {
+          "option": "更改廣播電台"
+        },
+        {
+          "option": "使用空調"
+        },
+        {
+          "option": "在不平坦或濕滑的表面上行駛",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "直接式 TPMS 感測器還可以測量哪些附加參數？",
+      "options": [
+        {
+          "option": "輪胎溫度",
+          "is_answer": true
+        },
+        {
+          "option": "車速"
+        },
+        {
+          "option": "油耗"
+        },
+        {
+          "option": "煞車片磨損"
+        }
+      ]
+    },
+    {
+      "question": "間接 TPMS 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更高的準確度"
+        },
+        {
+          "option": "測量溫度的能力"
+        },
+        {
+          "option": "成本更低，維護更少",
+          "is_answer": true
+        },
+        {
+          "option": "更快的回應時間"
+        }
+      ]
+    },
+    {
+      "question": "更換輪胎後，直接式 TPMS 必須做什麼？",
+      "options": [
+        {
+          "option": "必須更換 ABS"
+        },
+        {
+          "option": "必須改變轉向定位"
+        },
+        {
+          "option": "感測器可能需要重新學習或重置",
+          "is_answer": true
+        },
+        {
+          "option": "引擎必須調整"
+        }
+      ]
+    },
+    {
+      "question": "哪個系統對輪胎磨損和不同輪胎尺寸更敏感？",
+      "options": [
+        {
+          "option": "直接式胎壓監測系統"
+        },
+        {
+          "option": "間接式胎壓監測系統",
+          "is_answer": true
+        },
+        {
+          "option": "兩者都不敏感"
+        },
+        {
+          "option": "兩者同樣敏感"
+        }
+      ]
+    },
+    {
+      "question": "直接 TPMS 感測器通常安裝在哪裡？",
+      "options": [
+        {
+          "option": "連接到氣門桿或邊緣內部",
+          "is_answer": true
+        },
+        {
+          "option": "引擎室內部"
+        },
+        {
+          "option": "在車軸上"
+        },
+        {
+          "option": "在煞車碟盤上"
+        }
+      ]
+    },
+    {
+      "question": "直接式 TPMS 中的「直接」指的是什麼？",
+      "options": [
+        {
+          "option": "直接連接至發動機"
+        },
+        {
+          "option": "直接直觀地顯示在輪胎上"
+        },
+        {
+          "option": "透過感測器直接測量壓力",
+          "is_answer": true
+        },
+        {
+          "option": "輪胎直接充氣"
+        }
+      ]
+    },
+    {
+      "question": "如果車輛使用間接式TPMS，駕駛調整胎壓後該做什麼？",
+      "options": [
+        {
+          "option": "更換輪胎"
+        },
+        {
+          "option": "高速行駛一小時"
+        },
+        {
+          "option": "透過車輛選單重置 TPMS 系統",
+          "is_answer": true
+        },
+        {
+          "option": "更換 ABS 感知器"
+        }
+      ]
+    },
+    {
+      "question": "歐盟強制 eCall 系統的主要目的是什麼？",
+      "options": [
+        {
+          "option": "提供娛樂串流媒體"
+        },
+        {
+          "option": "更新車輛導航地圖"
+        },
+        {
+          "option": "自動通知緊急服務部門發生碰撞事故",
+          "is_answer": true
+        },
+        {
+          "option": "追蹤車輛油耗"
+        }
+      ]
+    },
+    {
+      "question": "在緊急情況下，eCall 系統通常會傳輸哪些資料集？",
+      "options": [
+        {
+          "option": "機油品牌訊息"
+        },
+        {
+          "option": "司機的社群媒體歷史記錄"
+        },
+        {
+          "option": "車輛保險費明細"
+        },
+        {
+          "option": "最小資料集 (MSD)，包括 GPS 座標",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "俄羅斯版的歐盟 eCall 系統是什麼？",
+      "options": [
+        {
+          "option": "RU-呼叫"
+        },
+        {
+          "option": "人造衛星SOS"
+        },
+        {
+          "option": "時代格洛納斯",
+          "is_answer": true
+        },
+        {
+          "option": "格洛納斯-緊急"
+        }
+      ]
+    },
+    {
+      "question": "eCall 系統通常如何觸發緊急呼叫？",
+      "options": [
+        {
+          "option": "當車輛達到高速時"
+        },
+        {
+          "option": "由駕駛員手動按喇叭"
+        },
+        {
+          "option": "透過偵測安全氣囊展開或嚴重碰撞感知器",
+          "is_answer": true
+        },
+        {
+          "option": "隨著引擎溫度升高"
+        }
+      ]
+    },
+    {
+      "question": "車隊遠端資訊處理為物流公司帶來的主要好處是什麼？",
+      "options": [
+        {
+          "option": "即時車輛追蹤和性能監控",
+          "is_answer": true
+        },
+        {
+          "option": "增加貨物重量"
+        },
+        {
+          "option": "減少輪胎使用數量"
+        },
+        {
+          "option": "改變車輛的顏色"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術對於 eCall 提供車輛位置至關重要？",
+      "options": [
+        {
+          "option": "免鑰匙進入"
+        },
+        {
+          "option": "藍牙"
+        },
+        {
+          "option": "GNSS（全球導航衛星系統）",
+          "is_answer": true
+        },
+        {
+          "option": "調幅/調頻收音機"
+        }
+      ]
+    },
+    {
+      "question": "遠端資訊處理中的「遠端診斷」是什麼？",
+      "options": [
+        {
+          "option": "改變汽車的內裝設計"
+        },
+        {
+          "option": "遠端駕駛汽車"
+        },
+        {
+          "option": "無線監控車輛健康狀況",
+          "is_answer": true
+        },
+        {
+          "option": "清潔汽車外部"
+        }
+      ]
+    },
+    {
+      "question": "如果觸發緊急呼叫但駕駛員失去知覺會怎麼樣？",
+      "options": [
+        {
+          "option": "系統自動將位置和車輛資料傳輸至 PSAP",
+          "is_answer": true
+        },
+        {
+          "option": "通話自動掛斷"
+        },
+        {
+          "option": "系統向駕駛員播放預先錄製的訊息"
+        },
+        {
+          "option": "車輛關閉發動機"
+        }
+      ]
+    },
+    {
+      "question": "PSAP 在 eCall 生態系中代表什麼？",
+      "options": [
+        {
+          "option": "私人安全警報協議"
+        },
+        {
+          "option": "個人系統存取點"
+        },
+        {
+          "option": "公共服務存取點"
+        },
+        {
+          "option": "公共安全應答點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "eCall 系統主要使用哪一種通訊網路？",
+      "options": [
+        {
+          "option": "衛星電視"
+        },
+        {
+          "option": "蜂窩行動網路（GSM/LTE/5G）",
+          "is_answer": true
+        },
+        {
+          "option": "本地無線網路"
+        },
+        {
+          "option": "藍牙網狀網絡"
+        }
+      ]
+    },
+    {
+      "question": "遠端資訊處理如何幫助燃料管理？",
+      "options": [
+        {
+          "option": "透過在燃料中添加添加劑"
+        },
+        {
+          "option": "透過改變燃料類型"
+        },
+        {
+          "option": "透過追蹤怠速時間和駕駛行為",
+          "is_answer": true
+        },
+        {
+          "option": "透過增加油箱尺寸"
+        }
+      ]
+    },
+    {
+      "question": "可以手動啟動 eCall 嗎？",
+      "options": [
+        {
+          "option": "不，它是嚴格自動的"
+        },
+        {
+          "option": "僅當汽車停放時"
+        },
+        {
+          "option": "只能透過警察"
+        },
+        {
+          "option": "是的，透過車內的 SOS 按鈕",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "車隊遠端資訊處理在駕駛員安全方面的主要目標是什麼？",
+      "options": [
+        {
+          "option": "減少急煞車等危險駕駛行為",
+          "is_answer": true
+        },
+        {
+          "option": "監控司機的私人電話"
+        },
+        {
+          "option": "增加司機數量"
+        },
+        {
+          "option": "將駕駛員的速度限制為零"
+        }
+      ]
+    },
+    {
+      "question": "遠端資訊處理單元中哪個組件負責接收 GPS 訊號？",
+      "options": [
+        {
+          "option": "電池監視器"
+        },
+        {
+          "option": "全球導航衛星系統接收器",
+          "is_answer": true
+        },
+        {
+          "option": "安全氣囊感知器"
+        },
+        {
+          "option": "引擎控制單元"
+        }
+      ]
+    },
+    {
+      "question": "什麼是車隊遠端資訊處理中的「地理圍欄」？",
+      "options": [
+        {
+          "option": "艦隊的保安人員"
+        },
+        {
+          "option": "汽車防盜器的一種"
+        },
+        {
+          "option": "現實世界地理區域的虛擬邊界",
+          "is_answer": true
+        },
+        {
+          "option": "停車場周圍的物理圍欄"
+        }
+      ]
+    },
+    {
+      "question": "為什麼歐盟的新車必須強制使用 eCall？",
+      "options": [
+        {
+          "option": "減少緊急服務的反應時間",
+          "is_answer": true
+        },
+        {
+          "option": "收取更高的保險費"
+        },
+        {
+          "option": "為了增加汽車銷售"
+        },
+        {
+          "option": "追蹤駕駛員的位置以進行行銷"
+        }
+      ]
+    },
+    {
+      "question": "蜂巢式調變解調器在 eCall 系統中的作用是什麼？",
+      "options": [
+        {
+          "option": "播放音樂"
+        },
+        {
+          "option": "冷卻發動機"
+        },
+        {
+          "option": "為電池充電"
+        },
+        {
+          "option": "將 MSD 傳輸至 PSAP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是先進車隊遠端資訊處理的共同特徵？",
+      "options": [
+        {
+          "option": "改變汽車的油漆顏色"
+        },
+        {
+          "option": "自動洗車"
+        },
+        {
+          "option": "手動輪胎氣壓檢查"
+        },
+        {
+          "option": "駕駛員行為分析",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 eCall 中，「MSD」代表什麼？",
+      "options": [
+        {
+          "option": "最小資料集",
+          "is_answer": true
+        },
+        {
+          "option": "行動服務設備"
+        },
+        {
+          "option": "最大系統詳細信息"
+        },
+        {
+          "option": "主要安全資料庫"
+        }
+      ]
+    },
+    {
+      "question": "遠端資訊處理如何協助車輛維護？",
+      "options": [
+        {
+          "option": "透過為汽車噴漆"
+        },
+        {
+          "option": "透過清潔發動機"
+        },
+        {
+          "option": "透過物理修理汽車"
+        },
+        {
+          "option": "透過提醒業主預定的服務需求",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PERCLOS 指數在駕駛監控系統中主要測量什麼？",
+      "options": [
+        {
+          "option": "方向盤握力壓力"
+        },
+        {
+          "option": "隨著時間的推移，眼瞼閉合的百分比",
+          "is_answer": true
+        },
+        {
+          "option": "車速波動"
+        },
+        {
+          "option": "機艙溫度水平"
+        }
+      ]
+    },
+    {
+      "question": "為什麼近紅外線 (NIR) 攝影機首選用於座艙感測？",
+      "options": [
+        {
+          "option": "它們提供高解析度彩色影像"
+        },
+        {
+          "option": "他們可以偵測外部道路危險"
+        },
+        {
+          "option": "它們比標準相機便宜"
+        },
+        {
+          "option": "它們在弱光和黑暗條件下有效發揮作用",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "方向盤上的電容式觸控感應器的主要用途是什麼？",
+      "options": [
+        {
+          "option": "調整轉向靈敏度"
+        },
+        {
+          "option": "控制資訊娛樂音量"
+        },
+        {
+          "option": "測量駕駛員的心率"
+        },
+        {
+          "option": "偵測駕駛者的手是否放在方向盤上",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "兒童存在檢測 (CPD) 雷達技術旨在防止什麼？",
+      "options": [
+        {
+          "option": "把孩子留在熱車裡意外中暑",
+          "is_answer": true
+        },
+        {
+          "option": "與行人發生碰撞"
+        },
+        {
+          "option": "未經授權的引擎啟動"
+        },
+        {
+          "option": "車輛被盜"
+        }
+      ]
+    },
+    {
+      "question": "車載攝影機通常追蹤哪些生物特徵來評估駕駛員的注意力分散情況？",
+      "options": [
+        {
+          "option": "音調"
+        },
+        {
+          "option": "鞋碼"
+        },
+        {
+          "option": "指紋圖案"
+        },
+        {
+          "option": "眼睛注視方向",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DMS 中的「頭部姿勢」估計有助於識別什麼？",
+      "options": [
+        {
+          "option": "駕駛者偏好的座椅位置"
+        },
+        {
+          "option": "如果駕駛員的視線離開道路",
+          "is_answer": true
+        },
+        {
+          "option": "駕駛員身高"
+        },
+        {
+          "option": "司機髮色"
+        }
+      ]
+    },
+    {
+      "question": "為什麼在兒童存在偵測方面雷達比攝影機更受青睞？",
+      "options": [
+        {
+          "option": "雷達更擅長臉部識別"
+        },
+        {
+          "option": "雷達的製造成本較低"
+        },
+        {
+          "option": "雷達可以辨識孩子的年齡"
+        },
+        {
+          "option": "雷達可以偵測微動，例如透過室內裝飾呼吸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "現代車輛中 DMS 的主要功能是什麼？",
+      "options": [
+        {
+          "option": "改善輪胎氣壓"
+        },
+        {
+          "option": "優化燃油消耗"
+        },
+        {
+          "option": "提高音響系統品質"
+        },
+        {
+          "option": "監控駕駛者的警覺性和注意力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種情況最有可能觸發 DMS 睡意警報？",
+      "options": [
+        {
+          "option": "機艙溫度高"
+        },
+        {
+          "option": "頻繁變換車道"
+        },
+        {
+          "option": "快速加速"
+        },
+        {
+          "option": "頻繁且長時間閉合眼瞼",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "電容式感應器如何偵測方向盤上的手？",
+      "options": [
+        {
+          "option": "透過使用超音波"
+        },
+        {
+          "option": "透過追蹤熱訊號"
+        },
+        {
+          "option": "透過使用壓敏開關"
+        },
+        {
+          "option": "透過測量電容的變化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DMS 中的機艙攝影機面臨的常見挑戰是什麼？",
+      "options": [
+        {
+          "option": "與 GPS 集成"
+        },
+        {
+          "option": "低功耗"
+        },
+        {
+          "option": "被太陽眼鏡或面罩遮擋",
+          "is_answer": true
+        },
+        {
+          "option": "處理速度高"
+        }
+      ]
+    },
+    {
+      "question": "「眨眼頻率」分析有助於確定駕駛員的什麼？",
+      "options": [
+        {
+          "option": "駕駛經驗等級"
+        },
+        {
+          "option": "疲勞或嗜睡程度",
+          "is_answer": true
+        },
+        {
+          "option": "對交通號誌的反應時間"
+        },
+        {
+          "option": "首選音樂流派"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種技術來偵測停放的汽車中是否有生物？",
+      "options": [
+        {
+          "option": "重量敏感座墊"
+        },
+        {
+          "option": "毫米波雷達",
+          "is_answer": true
+        },
+        {
+          "option": "光學雷射掃描"
+        },
+        {
+          "option": "聲學振動感測器"
+        }
+      ]
+    },
+    {
+      "question": "將 DMS 與 ADAS 整合的主要目標是什麼？",
+      "options": [
+        {
+          "option": "提高車輛的最高速度"
+        },
+        {
+          "option": "為了降低保險費用"
+        },
+        {
+          "option": "當駕駛員分心時進行幹預以提高安全性",
+          "is_answer": true
+        },
+        {
+          "option": "提高汽車的美觀"
+        }
+      ]
+    },
+    {
+      "question": "DMS 如何處理有關客艙影像的隱私問題？",
+      "options": [
+        {
+          "option": "透過在設備本地處理數據，無需雲端存儲",
+          "is_answer": true
+        },
+        {
+          "option": "透過與製造商分享圖像"
+        },
+        {
+          "option": "透過永久停用相機"
+        },
+        {
+          "option": "透過將所有影像儲存在雲端"
+        }
+      ]
+    },
+    {
+      "question": "DMS 中的「分心事件」是什麼？",
+      "options": [
+        {
+          "option": "更改廣播電台"
+        },
+        {
+          "option": "長時間遠離道路",
+          "is_answer": true
+        },
+        {
+          "option": "打開空調"
+        },
+        {
+          "option": "調整側後視鏡"
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器類型在透過衣服檢測心率方面最有效？",
+      "options": [
+        {
+          "option": "超寬頻 (UWB) 雷達",
+          "is_answer": true
+        },
+        {
+          "option": "電容式觸控感應器"
+        },
+        {
+          "option": "紅外線熱感測器"
+        },
+        {
+          "option": "光學相機"
+        }
+      ]
+    },
+    {
+      "question": "「駕駛室感應」系統在自動駕駛汽車中的作用是什麼？",
+      "options": [
+        {
+          "option": "確保乘客有交接控制權的準備",
+          "is_answer": true
+        },
+        {
+          "option": "優化輪胎胎面"
+        },
+        {
+          "option": "管理電池溫度"
+        },
+        {
+          "option": "控制方向盤"
+        }
+      ]
+    },
+    {
+      "question": "除了手的存在之外，方向盤電容感測器還檢測什麼？",
+      "options": [
+        {
+          "option": "司機的血壓"
+        },
+        {
+          "option": "手柄位置和接觸面積",
+          "is_answer": true
+        },
+        {
+          "option": "機艙濕度"
+        },
+        {
+          "option": "駕駛員的體重"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 PERCLOS 被認為是衡量睡意的可靠指標？",
+      "options": [
+        {
+          "option": "它與生理性嗜睡密切相關",
+          "is_answer": true
+        },
+        {
+          "option": "它不需要相機"
+        },
+        {
+          "option": "使用麥克風即可輕鬆測量"
+        },
+        {
+          "option": "不受光照條件的影響"
+        }
+      ]
+    },
+    {
+      "question": "現代電動車熱管理系統中「Octovalve」的主要功能是什麼？",
+      "options": [
+        {
+          "option": "控制電動機的速度"
+        },
+        {
+          "option": "在電池、駕駛室和馬達迴路之間智慧地輸送冷卻液",
+          "is_answer": true
+        },
+        {
+          "option": "自動調整輪胎壓力"
+        },
+        {
+          "option": "提高電池組的電壓"
+        }
+      ]
+    },
+    {
+      "question": "為什麼電動車中熱泵優於電阻加熱器？",
+      "options": [
+        {
+          "option": "它們的製造成本更低"
+        },
+        {
+          "option": "它們的能源效率顯著提高",
+          "is_answer": true
+        },
+        {
+          "option": "它們產生更多的熱量"
+        },
+        {
+          "option": "他們不需要冷卻劑"
+        }
+      ]
+    },
+    {
+      "question": "電動車電池熱管理系統中冷卻板的用途是什麼？",
+      "options": [
+        {
+          "option": "將交流電源轉換為直流電源"
+        },
+        {
+          "option": "儲存多餘的電能"
+        },
+        {
+          "option": "在冷媒迴路和電池冷卻劑迴路之間傳遞熱量",
+          "is_answer": true
+        },
+        {
+          "option": "更快為電池充電"
+        }
+      ]
+    },
+    {
+      "question": "哪一種組件通常用於冷卻電動車中的電力電子設備？",
+      "options": [
+        {
+          "option": "被動輻射"
+        },
+        {
+          "option": "直接注油"
+        },
+        {
+          "option": "液體冷卻迴路",
+          "is_answer": true
+        },
+        {
+          "option": "僅風冷翅片"
+        }
+      ]
+    },
+    {
+      "question": "與空氣冷卻相比，電動車電池液體冷卻的主要優點是什麼？",
+      "options": [
+        {
+          "option": "電池間的溫度分佈較均勻",
+          "is_answer": true
+        },
+        {
+          "option": "更簡單的系統架構"
+        },
+        {
+          "option": "無需泵"
+        },
+        {
+          "option": "車輛重量更輕"
+        }
+      ]
+    },
+    {
+      "question": "在電動車熱泵系統中，「換向閥」有什麼作用？",
+      "options": [
+        {
+          "option": "調節充電電流"
+        },
+        {
+          "option": "控制機艙風扇速度"
+        },
+        {
+          "option": "在加熱和冷卻模式之間切換系統",
+          "is_answer": true
+        },
+        {
+          "option": "增加電池電壓"
+        }
+      ]
+    },
+    {
+      "question": "為什麼將電動車電池保持在特定溫度範圍內很重要？",
+      "options": [
+        {
+          "option": "最大限度地延長電池壽命和性能",
+          "is_answer": true
+        },
+        {
+          "option": "增加輪胎抓地力"
+        },
+        {
+          "option": "為了減輕電池的重量"
+        },
+        {
+          "option": "為了防止汽車移動"
+        }
+      ]
+    },
+    {
+      "question": "冷卻劑幫浦在電動汽車熱系統中的作用是什麼？",
+      "options": [
+        {
+          "option": "透過電池和電力電子設備循環冷卻劑",
+          "is_answer": true
+        },
+        {
+          "option": "清潔擋風玻璃"
+        },
+        {
+          "option": "為輪胎充氣"
+        },
+        {
+          "option": "為電機發電"
+        }
+      ]
+    },
+    {
+      "question": "現代電動汽車熱泵系統常用哪一種冷媒？",
+      "options": [
+        {
+          "option": "R-1234yf",
+          "is_answer": true
+        },
+        {
+          "option": "R-22"
+        },
+        {
+          "option": "R-12"
+        },
+        {
+          "option": "氨"
+        }
+      ]
+    },
+    {
+      "question": "電動車冷卻迴路中膨脹閥的作用是什麼？",
+      "options": [
+        {
+          "option": "提高冷卻液幫浦的速度"
+        },
+        {
+          "option": "過濾冷卻液"
+        },
+        {
+          "option": "儲存多餘的冷卻液"
+        },
+        {
+          "option": "降低冷媒壓力以利於冷卻",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "電動車熱管理中的「廢熱回收」是什麼？",
+      "options": [
+        {
+          "option": "利用馬達/逆變器的熱量來加熱駕駛室",
+          "is_answer": true
+        },
+        {
+          "option": "將所有熱量排放到大氣中"
+        },
+        {
+          "option": "燃燒燃料來加熱電池"
+        },
+        {
+          "option": "使用太陽能電池板為汽車供暖"
+        }
+      ]
+    },
+    {
+      "question": "為什麼電動車中的電力電子設備需要冷卻？",
+      "options": [
+        {
+          "option": "防止過熱並保持效率",
+          "is_answer": true
+        },
+        {
+          "option": "為了讓車子看起來更好看"
+        },
+        {
+          "option": "為了增加汽車的重量"
+        },
+        {
+          "option": "減少電池壽命"
+        }
+      ]
+    },
+    {
+      "question": "電動汽車熱系統中散熱器的用途是什麼？",
+      "options": [
+        {
+          "option": "為電池充電"
+        },
+        {
+          "option": "為機艙產生熱量"
+        },
+        {
+          "option": "用於儲存冷卻液"
+        },
+        {
+          "option": "將冷卻液中的熱量散發到外部空氣中",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果電動車電池過冷會發生什麼事？",
+      "options": [
+        {
+          "option": "內阻增大，輸出功率降低",
+          "is_answer": true
+        },
+        {
+          "option": "電池爆炸"
+        },
+        {
+          "option": "冷卻系統停止運作"
+        },
+        {
+          "option": "汽車變得更快"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是電動車中常用的冷卻液？",
+      "options": [
+        {
+          "option": "引擎油"
+        },
+        {
+          "option": "純汽油"
+        },
+        {
+          "option": "煞車油"
+        },
+        {
+          "option": "水-乙二醇混合物",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "電動車中的 PTC 加熱器有什麼作用？",
+      "options": [
+        {
+          "option": "冷卻電池"
+        },
+        {
+          "option": "控制車輪"
+        },
+        {
+          "option": "為手機充電"
+        },
+        {
+          "option": "提供補充客艙供暖",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "電動車電池管理系統 (BMS) 如何與熱系統互動？",
+      "options": [
+        {
+          "option": "它監控電池溫度並命令冷卻/加熱",
+          "is_answer": true
+        },
+        {
+          "option": "它控制擋風玻璃雨刷器"
+        },
+        {
+          "option": "它管理輪胎壓力"
+        },
+        {
+          "option": "它控制收音機音量"
+        }
+      ]
+    },
+    {
+      "question": "電動車中「冷卻器」的主要用途是什麼？",
+      "options": [
+        {
+          "option": "清潔電池端子"
+        },
+        {
+          "option": "使用空調冷媒冷卻電池",
+          "is_answer": true
+        },
+        {
+          "option": "增加馬達扭矩"
+        },
+        {
+          "option": "為駕駛室供暖"
+        }
+      ]
+    },
+    {
+      "question": "為什麼熱管理在直流快速充電過程中至關重要？",
+      "options": [
+        {
+          "option": "它使充電速度更快"
+        },
+        {
+          "option": "它可以防止汽車鎖止"
+        },
+        {
+          "option": "高電流會在電池中產生大量熱量",
+          "is_answer": true
+        },
+        {
+          "option": "它提高了音訊品質"
+        }
+      ]
+    },
+    {
+      "question": "整合熱管理系統有什麼好處？",
+      "options": [
+        {
+          "option": "車輛重量增加"
+        },
+        {
+          "option": "零件越多，複雜度越高"
+        },
+        {
+          "option": "電池續航里程減少"
+        },
+        {
+          "option": "透過在組件之間共享熱量來提高效率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "電動車動態扭力向量的主要功能是什麼？",
+      "options": [
+        {
+          "option": "增加電池總容量"
+        },
+        {
+          "option": "減輕電動機的重量"
+        },
+        {
+          "option": "將交流電源轉換為直流電源"
+        },
+        {
+          "option": "獨立控制每個車輪的扭力以提高操控性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在轉彎時，外輪從扭矩向量系統接收什麼來輔助旋轉？",
+      "options": [
+        {
+          "option": "正扭力",
+          "is_answer": true
+        },
+        {
+          "option": "零扭矩"
+        },
+        {
+          "option": "負扭矩"
+        },
+        {
+          "option": "恆定煞車力"
+        }
+      ]
+    },
+    {
+      "question": "轉彎時對內側車輪施加負扭矩會產生什麼影響？",
+      "options": [
+        {
+          "option": "從而導致車輛轉向不足"
+        },
+        {
+          "option": "它有助於車輛轉入彎道",
+          "is_answer": true
+        },
+        {
+          "option": "它鎖定傳輸"
+        },
+        {
+          "option": "它增加了轉彎半徑"
+        }
+      ]
+    },
+    {
+      "question": "哪些感測器資料對於扭矩向量控制器計算橫擺力矩最關鍵？",
+      "options": [
+        {
+          "option": "艙內溫度"
+        },
+        {
+          "option": "轉向角和橫擺率",
+          "is_answer": true
+        },
+        {
+          "option": "擋風玻璃雨刷速度"
+        },
+        {
+          "option": "射頻"
+        }
+      ]
+    },
+    {
+      "question": "「電動差速器」相對於機械限滑差速器的主要優點是什麼？",
+      "options": [
+        {
+          "option": "降低製造成本"
+        },
+        {
+          "option": "物理離合器片的要求"
+        },
+        {
+          "option": "更高的機械摩擦"
+        },
+        {
+          "option": "更快的反應時間和精確的扭力分配",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "扭力向量如何提高車輛在光滑路面上的穩定性？",
+      "options": [
+        {
+          "option": "透過調整車輪扭力以獲得更好的牽引力",
+          "is_answer": true
+        },
+        {
+          "option": "透過增加車輛高度"
+        },
+        {
+          "option": "同時鎖定所有車輪"
+        },
+        {
+          "option": "透過關閉電池"
+        }
+      ]
+    },
+    {
+      "question": "車輛動力學中的「偏航」是什麼？",
+      "options": [
+        {
+          "option": "懸吊的垂直運動"
+        },
+        {
+          "option": "車輛前進速度"
+        },
+        {
+          "option": "車輛繞垂直軸旋轉",
+          "is_answer": true
+        },
+        {
+          "option": "車頭燈的角度"
+        }
+      ]
+    },
+    {
+      "question": "為什麼雙後置馬達比單馬達設定能實現更好的扭力向量分配？",
+      "options": [
+        {
+          "option": "它們消除了對輪胎的需求"
+        },
+        {
+          "option": "他們消耗更少的電力"
+        },
+        {
+          "option": "它們提供每個後輪的獨立控制",
+          "is_answer": true
+        },
+        {
+          "option": "它們總是比較輕"
+        }
+      ]
+    },
+    {
+      "question": "當扭矩矢量系統偵測到轉向不足時會發生什麼？",
+      "options": [
+        {
+          "option": "它向外側後輪施加更多扭矩",
+          "is_answer": true
+        },
+        {
+          "option": "它將總功率輸出降低到零"
+        },
+        {
+          "option": "它增加了方向盤的重量"
+        },
+        {
+          "option": "它向內側前輪施加更多扭矩"
+        }
+      ]
+    },
+    {
+      "question": "哪個組件負責管理電動車中的扭力分配？",
+      "options": [
+        {
+          "option": "車輛控制單元（VCU）",
+          "is_answer": true
+        },
+        {
+          "option": "充電口"
+        },
+        {
+          "option": "煞車踏板"
+        },
+        {
+          "option": "擋風玻璃"
+        }
+      ]
+    },
+    {
+      "question": "扭力矢量分配對於高性能駕駛的主要好處是什麼？",
+      "options": [
+        {
+          "option": "輪胎磨損增加"
+        },
+        {
+          "option": "電池續航里程減少"
+        },
+        {
+          "option": "提高轉彎速度並改善操控性",
+          "is_answer": true
+        },
+        {
+          "option": "較低的最高速度"
+        }
+      ]
+    },
+    {
+      "question": "扭力向量可以用來模擬機械限滑差速器嗎？",
+      "options": [
+        {
+          "option": "僅在倒檔時"
+        },
+        {
+          "option": "不，這在物理上是不可能的"
+        },
+        {
+          "option": "是的，透過基於軟體的扭矩控制",
+          "is_answer": true
+        },
+        {
+          "option": "仅当电池充满电时"
+        }
+      ]
+    },
+    {
+      "question": "負扭矩在扭矩矢量分配中的作用是什麼？",
+      "options": [
+        {
+          "option": "驾驶时给电池充电"
+        },
+        {
+          "option": "鎖定轉向柱"
+        },
+        {
+          "option": "為了提高車輛的速度"
+        },
+        {
+          "option": "透過減慢內側車輪的速度來產生偏航力矩",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "扭矩矢量如何影响驾驶员的体验？",
+      "options": [
+        {
+          "option": "它使汽车感觉更加灵敏和敏捷",
+          "is_answer": true
+        },
+        {
+          "option": "它使转向感觉沉重且反应迟钝"
+        },
+        {
+          "option": "它可以防止汽車轉彎"
+        },
+        {
+          "option": "导致车子不断震动"
+        }
+      ]
+    },
+    {
+      "question": "主動和被動扭矩向量之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "被動比主動快"
+        },
+        {
+          "option": "沒有什麼區別"
+        },
+        {
+          "option": "Active 使用馬達/煞車來控制扭力；被動使用機械差速器",
+          "is_answer": true
+        },
+        {
+          "option": "Active 仅适用于电动汽车"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的車輛最有可能受益於雙後馬達扭力向量？",
+      "options": [
+        {
+          "option": "緩慢移動的農用拖拉機"
+        },
+        {
+          "option": "高性能電動跑車",
+          "is_answer": true
+        },
+        {
+          "option": "自行車"
+        },
+        {
+          "option": "重型貨運列車"
+        }
+      ]
+    },
+    {
+      "question": "橫擺力矩控制的主要目的是什麼？",
+      "options": [
+        {
+          "option": "提高音響系統品質"
+        },
+        {
+          "option": "在轉彎時保持所需的車輛路徑",
+          "is_answer": true
+        },
+        {
+          "option": "減少齒輪數量"
+        },
+        {
+          "option": "提高車輛的最高速度"
+        }
+      ]
+    },
+    {
+      "question": "扭矩矢量如何有助於安全？",
+      "options": [
+        {
+          "option": "透過改變汽車的顏色"
+        },
+        {
+          "option": "透過給安全氣囊充氣"
+        },
+        {
+          "option": "透過防止在激進的操作過程中失去控制",
+          "is_answer": true
+        },
+        {
+          "option": "自動呼叫緊急服務"
+        }
+      ]
+    },
+    {
+      "question": "扭力向量和再生煞車之間有什麼關係？",
+      "options": [
+        {
+          "option": "扭力向量僅在煞車時可用"
+        },
+        {
+          "option": "兩者可以整合以優化能源和處理",
+          "is_answer": true
+        },
+        {
+          "option": "它們是完全不相關的技術"
+        },
+        {
+          "option": "再生煞車禁用扭力向量"
+        }
+      ]
+    },
+    {
+      "question": "在預測動力總成控制中使用 GPS 地形的主要目的是什麼？",
+      "options": [
+        {
+          "option": "提升資訊娛樂系統的準確性"
+        },
+        {
+          "option": "減輕車輛底盤重量"
+        },
+        {
+          "option": "透過預測地形變化來優化能源消耗",
+          "is_answer": true
+        },
+        {
+          "option": "提高車輛的最高速度"
+        }
+      ]
+    },
+    {
+      "question": "預測性電池再生對下坡路段的車輛有何幫助？",
+      "options": [
+        {
+          "option": "它完全關閉電池以防止過熱"
+        },
+        {
+          "option": "它增加引擎的燃油消耗以保持速度"
+        },
+        {
+          "option": "它透過根據斜率調整再生強度來最大化能量回收",
+          "is_answer": true
+        },
+        {
+          "option": "它迫使車輛僅使用機械式煞車"
+        }
+      ]
+    },
+    {
+      "question": "在重型卡車中，預測換檔的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "無需煞車系統"
+        },
+        {
+          "option": "增加變速器的齒輪數量"
+        },
+        {
+          "option": "根據即將到來的道路坡度選擇最佳檔位，從而降低油耗",
+          "is_answer": true
+        },
+        {
+          "option": "讓司機在卡車行駛時睡覺"
+        }
+      ]
+    },
+    {
+      "question": "哪些數據對於預測動力總成系統有效運作至關重要？",
+      "options": [
+        {
+          "option": "輪胎品牌"
+        },
+        {
+          "option": "數位地圖高程數據和車輛質量",
+          "is_answer": true
+        },
+        {
+          "option": "車內乘客人數"
+        },
+        {
+          "option": "車輛顏色"
+        }
+      ]
+    },
+    {
+      "question": "為什麼「前瞻」技術對能源優化很重要？",
+      "options": [
+        {
+          "option": "它允許車輛在到達之前為即將到來的路況做好準備",
+          "is_answer": true
+        },
+        {
+          "option": "它會自動更改行程目的地"
+        },
+        {
+          "option": "它增加了車輛的重量以獲得更好的牽引力"
+        },
+        {
+          "option": "它可以幫助車輛飛過障礙物"
+        }
+      ]
+    },
+    {
+      "question": "當預測系統偵測到陡峭的下坡時會發生什麼？",
+      "options": [
+        {
+          "option": "它切換到更高的檔位或空檔以利用重力並增加再生",
+          "is_answer": true
+        },
+        {
+          "option": "它增加燃油噴射以加速"
+        },
+        {
+          "option": "它會立即停止發動機"
+        },
+        {
+          "option": "它鎖定輪子以防止移動"
+        }
+      ]
+    },
+    {
+      "question": "哪個感測器主要用於確定車輛的當前位置以進行預測規劃？",
+      "options": [
+        {
+          "option": "車廂溫度感測器"
+        },
+        {
+          "option": "擋風玻璃刮水器感測器"
+        },
+        {
+          "option": "無線電天線"
+        },
+        {
+          "option": "GPS接收器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "預測動力總成控制如何影響長途卡車運輸的駕駛疲勞？",
+      "options": [
+        {
+          "option": "它增加了所需停車的頻率"
+        },
+        {
+          "option": "它使方向盤更難轉動"
+        },
+        {
+          "option": "它減少了持續手動換檔的需要",
+          "is_answer": true
+        },
+        {
+          "option": "它透過播放大聲的音樂迫使駕駛員保持清醒"
+        }
+      ]
+    },
+    {
+      "question": "「3D 地形高程」在預測能源管理中的作用是什麼？",
+      "options": [
+        {
+          "option": "創建 3D 地圖供乘客娛樂"
+        },
+        {
+          "option": "調整駕駛座椅高度"
+        },
+        {
+          "option": "提供精確的高度數據來計算位能變化",
+          "is_answer": true
+        },
+        {
+          "option": "控制儀表板燈的亮度"
+        }
+      ]
+    },
+    {
+      "question": "預測換檔在哪種類型的駕駛環境中最有效？",
+      "options": [
+        {
+          "option": "具有不同坡度的丘陵或山區地形",
+          "is_answer": true
+        },
+        {
+          "option": "走走停停的城市交通"
+        },
+        {
+          "option": "停車場"
+        },
+        {
+          "option": "平坦、筆直的高速公路行駛"
+        }
+      ]
+    },
+    {
+      "question": "「預測再生」對電動車電池健康有什麼好處？",
+      "options": [
+        {
+          "option": "它改變了電池的化學成分"
+        },
+        {
+          "option": "它可以防止突然的大電流充電尖峰",
+          "is_answer": true
+        },
+        {
+          "option": "它增加了電池的物理尺寸"
+        },
+        {
+          "option": "它消除了對充電站的需求"
+        }
+      ]
+    },
+    {
+      "question": "哪個系統組件通常執行預測動力總成控制器所做的決策？",
+      "options": [
+        {
+          "option": "變速箱控制單元 (TCU)",
+          "is_answer": true
+        },
+        {
+          "option": "空調壓縮機"
+        },
+        {
+          "option": "收音機揚聲器"
+        },
+        {
+          "option": "擋風玻璃刮水器電機"
+        }
+      ]
+    },
+    {
+      "question": "預測動力總成技術如何促進永續發展？",
+      "options": [
+        {
+          "option": "透過讓車輛更快"
+        },
+        {
+          "option": "透過使用更昂貴的材料"
+        },
+        {
+          "option": "透過增加道路上的車輛數量"
+        },
+        {
+          "option": "透過減少燃料消耗和溫室氣體排放",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "預測巡航控制中的「前瞻視野」是什麼？",
+      "options": [
+        {
+          "option": "電池充電所需的時間"
+        },
+        {
+          "option": "駕駛員可視距離"
+        },
+        {
+          "option": "車輛總長"
+        },
+        {
+          "option": "系統分析地形變化的前方距離",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼車輛質量是預測動力系統演算法的重要輸入？",
+      "options": [
+        {
+          "option": "因為較重的車輛需要更多的能量才能在斜坡上加速並保持速度",
+          "is_answer": true
+        },
+        {
+          "option": "因為它決定了車輛的顏色"
+        },
+        {
+          "option": "因為它改變了輪胎壓力"
+        },
+        {
+          "option": "因為它會影響無線電訊號強度"
+        }
+      ]
+    },
+    {
+      "question": "重型卡车预测换档的主要目标是什么？",
+      "options": [
+        {
+          "option": "讓引擎保持在最高效的工作範圍",
+          "is_answer": true
+        },
+        {
+          "option": "使卡車聲音更大"
+        },
+        {
+          "option": "減少卡車上的車輪數量"
+        },
+        {
+          "option": "提高卡車的最高速度"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一项是预测动力总成系统的潜在挑战？",
+      "options": [
+        {
+          "option": "可用廣播電台的數量"
+        },
+        {
+          "option": "座椅內裝類型"
+        },
+        {
+          "option": "地圖資料不準確或過時",
+          "is_answer": true
+        },
+        {
+          "option": "道路的顏色"
+        }
+      ]
+    },
+    {
+      "question": "预测能源优化如何处理即将到来的停车标志？",
+      "options": [
+        {
+          "option": "它會關閉 GPS 系統"
+        },
+        {
+          "option": "它加速以更快地到達停車標誌"
+        },
+        {
+          "option": "它增加了空調功率"
+        },
+        {
+          "option": "它可以提前降低功率以允许滑行，从而节省能源",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在高速公路上使用預測巡航控制的主要好處是什麼？",
+      "options": [
+        {
+          "option": "透過優化地形速度提高燃油效率",
+          "is_answer": true
+        },
+        {
+          "option": "增加允許的乘客數量"
+        },
+        {
+          "option": "自動更改廣播電台"
+        },
+        {
+          "option": "讓汽車在無人監管的情況下自動駕駛"
+        }
+      ]
+    },
+    {
+      "question": "當預測系統預測上坡時，動力總成會發生什麼情況？",
+      "options": [
+        {
+          "option": "它改變了前往不同城市的路線"
+        },
+        {
+          "option": "它可以降檔至較低檔位以保持扭力和效率",
+          "is_answer": true
+        },
+        {
+          "option": "它會關閉車頭燈"
+        },
+        {
+          "option": "它增加了車輛的重量"
+        }
+      ]
+    },
+    {
+      "question": "主動前分離器的主要用途是什麼？",
+      "options": [
+        {
+          "option": "為了減輕車輛重量"
+        },
+        {
+          "option": "僅改善引擎冷卻"
+        },
+        {
+          "option": "增加高速下壓力",
+          "is_answer": true
+        },
+        {
+          "option": "增加離地間隙"
+        }
+      ]
+    },
+    {
+      "question": "主動輪百葉窗如何提升空氣動力效率？",
+      "options": [
+        {
+          "option": "透過減少車輪周圍的湍流",
+          "is_answer": true
+        },
+        {
+          "option": "透過增加引擎功率"
+        },
+        {
+          "option": "透過改變輪胎氣壓"
+        },
+        {
+          "option": "透過增加輪胎的重量"
+        }
+      ]
+    },
+    {
+      "question": "為什麼車輛在高速公路上行駛時會降低行駛高度？",
+      "options": [
+        {
+          "option": "為了讓車子看起來更高"
+        },
+        {
+          "option": "減少空氣動力阻力",
+          "is_answer": true
+        },
+        {
+          "option": "提升越野能力"
+        },
+        {
+          "option": "增加油耗"
+        }
+      ]
+    },
+    {
+      "question": "電動後擾流板的主要優點是什麼？",
+      "options": [
+        {
+          "option": "增加車長"
+        },
+        {
+          "option": "優化下壓力和穩定性",
+          "is_answer": true
+        },
+        {
+          "option": "降低汽車的最高速度"
+        },
+        {
+          "option": "改善車內噪音"
+        }
+      ]
+    },
+    {
+      "question": "當引擎需要更多冷卻時，主動式格柵百葉窗會發生什麼？",
+      "options": [
+        {
+          "option": "它們打開以允許更多氣流",
+          "is_answer": true
+        },
+        {
+          "option": "它們縮回保險桿內"
+        },
+        {
+          "option": "它們靠近以減少阻力"
+        },
+        {
+          "option": "它們透過振動來冷卻發動機"
+        }
+      ]
+    },
+    {
+      "question": "哪個空氣動力學組件有助於管理車輛下方的氣流？",
+      "options": [
+        {
+          "option": "擋風玻璃雨刷"
+        },
+        {
+          "option": "側後視鏡"
+        },
+        {
+          "option": "無線電天線"
+        },
+        {
+          "option": "車身底部面板和擴散器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "可變幾何空氣動力學的主要目標是什麼？",
+      "options": [
+        {
+          "option": "適應不同的駕駛條件",
+          "is_answer": true
+        },
+        {
+          "option": "讓汽車更重"
+        },
+        {
+          "option": "更改引擎類型"
+        },
+        {
+          "option": "增加門的數量"
+        }
+      ]
+    },
+    {
+      "question": "主動尾翼在煞車過程中如何影響汽車？",
+      "options": [
+        {
+          "option": "它使汽車加速得更快"
+        },
+        {
+          "option": "它關掉燈"
+        },
+        {
+          "option": "它完全縮回以減輕重量"
+        },
+        {
+          "option": "它充當空氣煞車以增加阻力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "降低汽車懸吊的主要空氣動力學優勢是什麼？",
+      "options": [
+        {
+          "option": "輪胎對路面的抓地力較小"
+        },
+        {
+          "option": "引擎運轉更安靜"
+        },
+        {
+          "option": "車底空氣流動較少",
+          "is_answer": true
+        },
+        {
+          "option": "車子變寬了"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是主動空氣動力部件中常用的材料？",
+      "options": [
+        {
+          "option": "碳纖維",
+          "is_answer": true
+        },
+        {
+          "option": "厚橡膠"
+        },
+        {
+          "option": "實心鉛"
+        },
+        {
+          "option": "重混凝土"
+        }
+      ]
+    },
+    {
+      "question": "主動擴散器的功能是什麼？",
+      "options": [
+        {
+          "option": "儲存額外的燃料"
+        },
+        {
+          "option": "改變汽車的顏色"
+        },
+        {
+          "option": "改善音響系統"
+        },
+        {
+          "option": "管理下壓力的空氣出口速度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "大多數主動空氣動力系統通常以什麼速度展開？",
+      "options": [
+        {
+          "option": "高速公路速度",
+          "is_answer": true
+        },
+        {
+          "option": "僅倒檔"
+        },
+        {
+          "option": "停車速度"
+        },
+        {
+          "option": "零速"
+        }
+      ]
+    },
+    {
+      "question": "在電動車中使用主動空氣動力學的主要原因是什麼？",
+      "options": [
+        {
+          "option": "為了讓車子聲音更大"
+        },
+        {
+          "option": "延長行駛里程",
+          "is_answer": true
+        },
+        {
+          "option": "增加更多座位"
+        },
+        {
+          "option": "增加充電時間"
+        }
+      ]
+    },
+    {
+      "question": "主動前分離器如何影響汽車的平衡？",
+      "options": [
+        {
+          "option": "它平衡前端抓地力",
+          "is_answer": true
+        },
+        {
+          "option": "它使汽車翻倒"
+        },
+        {
+          "option": "它會禁用煞車"
+        },
+        {
+          "option": "它增加了轉向力"
+        }
+      ]
+    },
+    {
+      "question": "主動氣壩的主要目的是什麼？",
+      "options": [
+        {
+          "option": "增加離地間隙"
+        },
+        {
+          "option": "保護引擎免受雨淋"
+        },
+        {
+          "option": "阻止前保險桿下方的氣流",
+          "is_answer": true
+        },
+        {
+          "option": "清潔擋風玻璃"
+        }
+      ]
+    },
+    {
+      "question": "哪種空氣動力學特徵有助於透過平滑身體上的氣流來減少阻力？",
+      "options": [
+        {
+          "option": "車頂行李架"
+        },
+        {
+          "option": "主動車身面板",
+          "is_answer": true
+        },
+        {
+          "option": "重型擋泥板"
+        },
+        {
+          "option": "更大的後視鏡"
+        }
+      ]
+    },
+    {
+      "question": "用於觸發主動空氣動力學的常見感測器是什麼？",
+      "options": [
+        {
+          "option": "車廂溫度感測器"
+        },
+        {
+          "option": "車速感知器",
+          "is_answer": true
+        },
+        {
+          "option": "安全帶感應器"
+        },
+        {
+          "option": "收音機音量感測器"
+        }
+      ]
+    },
+    {
+      "question": "當主動空氣動力學運作時，汽車的阻力係數會發生什麼變化？",
+      "options": [
+        {
+          "option": "它保持不變"
+        },
+        {
+          "option": "它減少了",
+          "is_answer": true
+        },
+        {
+          "option": "就變成了無限"
+        },
+        {
+          "option": "它增加了"
+        }
+      ]
+    },
+    {
+      "question": "為什麼減重對於主動空氣動力系統很重要？",
+      "options": [
+        {
+          "option": "讓汽車更難駕駛"
+        },
+        {
+          "option": "維持車輛性能",
+          "is_answer": true
+        },
+        {
+          "option": "為了讓汽車浮起來"
+        },
+        {
+          "option": "增加燃料成本"
+        }
+      ]
+    },
+    {
+      "question": "主動行駛高度調整的主要目標是什麼？",
+      "options": [
+        {
+          "option": "增加轉彎半徑"
+        },
+        {
+          "option": "優化空氣動力學和操控性",
+          "is_answer": true
+        },
+        {
+          "option": "讓汽車看起來像卡車"
+        },
+        {
+          "option": "減少齒輪數量"
+        }
+      ]
+    },
+    {
+      "question": "根據 ISO 26262，哪個 ASIL 等級代表汽車安全嚴格程度的最高程度？",
+      "options": [
+        {
+          "option": "ASIL D",
+          "is_answer": true
+        },
+        {
+          "option": "ASIL C"
+        },
+        {
+          "option": "ASIL B級"
+        },
+        {
+          "option": "亞洲安全協會"
+        }
+      ]
+    },
+    {
+      "question": "HARA 在 ISO 26262 中代表什麼？",
+      "options": [
+        {
+          "option": "硬體分析和可靠性評估"
+        },
+        {
+          "option": "危害評估和風險分配"
+        },
+        {
+          "option": "高層分析與風險審計"
+        },
+        {
+          "option": "危害分析與風險評估",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪個指標來評估安全機制針對單點故障的有效性？",
+      "options": [
+        {
+          "option": "診斷覆蓋率 (DC)"
+        },
+        {
+          "option": "硬體故障機率度量 (PMHF)"
+        },
+        {
+          "option": "單點故障度量 (SPFM)",
+          "is_answer": true
+        },
+        {
+          "option": "失效模式與影響分析（FMEA）"
+        }
+      ]
+    },
+    {
+      "question": "ISO 26262 中故障樹分析 (FTA) 的主要目的是什麼？",
+      "options": [
+        {
+          "option": "確定車輛的營銷策略"
+        },
+        {
+          "option": "確定潛在系統故障的根本原因",
+          "is_answer": true
+        },
+        {
+          "option": "計算硬體組件的成本"
+        },
+        {
+          "option": "設計儀表板的美觀佈局"
+        }
+      ]
+    },
+    {
+      "question": "通常使用哪種架構透過提供容錯來實現高 ASIL 等級？",
+      "options": [
+        {
+          "option": "單核心架構"
+        },
+        {
+          "option": "開環控制架構"
+        },
+        {
+          "option": "非安全關鍵架構"
+        },
+        {
+          "option": "冗餘硬體架構",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ASIL 中的「S」代表什麼？",
+      "options": [
+        {
+          "option": "標準型"
+        },
+        {
+          "option": "系統"
+        },
+        {
+          "option": "安全",
+          "is_answer": true
+        },
+        {
+          "option": "規格"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項不是 HARA 期間考慮的因素？",
+      "options": [
+        {
+          "option": "暴露於危險"
+        },
+        {
+          "option": "危險的嚴重性"
+        },
+        {
+          "option": "車輛的市場價格",
+          "is_answer": true
+        },
+        {
+          "option": "危險的可控性"
+        }
+      ]
+    },
+    {
+      "question": "ISO 26262 中「安全概念」的主要目標是什麼？",
+      "options": [
+        {
+          "option": "為了提高車輛的速度"
+        },
+        {
+          "option": "改善資訊娛樂系統"
+        },
+        {
+          "option": "定義如何實施安全要求",
+          "is_answer": true
+        },
+        {
+          "option": "為了減輕車輛的重量"
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了系統即使發生故障也能保持安全的能力？",
+      "options": [
+        {
+          "option": "容錯能力",
+          "is_answer": true
+        },
+        {
+          "option": "故障排除"
+        },
+        {
+          "option": "故障檢測"
+        },
+        {
+          "option": "故障避免"
+        }
+      ]
+    },
+    {
+      "question": "ISO 26262 中「安全目標」的目的為何？",
+      "options": [
+        {
+          "option": "提高駕駛員舒適度"
+        },
+        {
+          "option": "降低製造成本"
+        },
+        {
+          "option": "防止車輛層面的危險事件",
+          "is_answer": true
+        },
+        {
+          "option": "提高引擎效率"
+        }
+      ]
+    },
+    {
+      "question": "哪個文件定義了特定汽車系統的安全要求？",
+      "options": [
+        {
+          "option": "保固政策"
+        },
+        {
+          "option": "行銷手冊"
+        },
+        {
+          "option": "使用者手冊"
+        },
+        {
+          "option": "功能安全概念",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 ASIL 分類中，「QM」代表什麼？",
+      "options": [
+        {
+          "option": "數量測量"
+        },
+        {
+          "option": "快速維護"
+        },
+        {
+          "option": "合格機制"
+        },
+        {
+          "option": "品質管理",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是硬體故障率估算的常用方法？",
+      "options": [
+        {
+          "option": "社群媒體民調"
+        },
+        {
+          "option": "客戶回饋"
+        },
+        {
+          "option": "FIDES 或 SN 29500",
+          "is_answer": true
+        },
+        {
+          "option": "市場趨勢分析"
+        }
+      ]
+    },
+    {
+      "question": "ISO 26262 中「安全生命週期」的主要關注點是什麼？",
+      "options": [
+        {
+          "option": "行銷車輛"
+        },
+        {
+          "option": "產品全生命週期的安全管理",
+          "is_answer": true
+        },
+        {
+          "option": "設計車輛外觀"
+        },
+        {
+          "option": "管理供應鏈"
+        }
+      ]
+    },
+    {
+      "question": "哪個 ASIL 等級被認為是最不嚴格的？",
+      "options": [
+        {
+          "option": "亞洲安全協會",
+          "is_answer": true
+        },
+        {
+          "option": "ASIL B級"
+        },
+        {
+          "option": "ASIL D"
+        },
+        {
+          "option": "ASIL C"
+        }
+      ]
+    },
+    {
+      "question": "「診斷保險」(DC) 的目的為何？",
+      "options": [
+        {
+          "option": "測量電池壽命"
+        },
+        {
+          "option": "衡量故障檢測的有效性",
+          "is_answer": true
+        },
+        {
+          "option": "測量燃油效率"
+        },
+        {
+          "option": "測量處理器的速度"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是車輛中的安全關鍵系統？",
+      "options": [
+        {
+          "option": "座椅調整電機"
+        },
+        {
+          "option": "空調系統"
+        },
+        {
+          "option": "無線電系統"
+        },
+        {
+          "option": "煞車系統",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「安全經理」在 ISO 26262 專案中的作用是什麼？",
+      "options": [
+        {
+          "option": "管理行銷預算"
+        },
+        {
+          "option": "處理客戶投訴"
+        },
+        {
+          "option": "監督安全流程的實施",
+          "is_answer": true
+        },
+        {
+          "option": "設計車身"
+        }
+      ]
+    },
+    {
+      "question": "在 ISO 26262 指標中，「LFM」代表什麼？",
+      "options": [
+        {
+          "option": "低頻測量"
+        },
+        {
+          "option": "液位故障監測"
+        },
+        {
+          "option": "邏輯故障管理"
+        },
+        {
+          "option": "潛在故障指標",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 ISO 26262 標準的關鍵組成？",
+      "options": [
+        {
+          "option": "功能安全要求",
+          "is_answer": true
+        },
+        {
+          "option": "整車美學設計"
+        },
+        {
+          "option": "內裝材質品質"
+        },
+        {
+          "option": "引擎性能調整"
+        }
+      ]
+    },
+    {
+      "question": "汽車開發中硬體在環 (HIL) 測試的主要目的是什麼？",
+      "options": [
+        {
+          "option": "透過模擬真實世界的感測器和執行器來測試 ECU",
+          "is_answer": true
+        },
+        {
+          "option": "測試引擎機油的耐久性"
+        },
+        {
+          "option": "對原型進行物理碰撞測試"
+        },
+        {
+          "option": "測量車輛的空氣動力阻力"
+        }
+      ]
+    },
+    {
+      "question": "哪個組織主要負責美國的「小重疊」碰撞測試？",
+      "options": [
+        {
+          "option": "歐洲新車評估協會"
+        },
+        {
+          "option": "國際標準化組織"
+        },
+        {
+          "option": "國家公路交通安全管理局"
+        },
+        {
+          "option": "公路安全保險協會",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 HIL 模擬中，「工廠模型」代表什麼？",
+      "options": [
+        {
+          "option": "碰撞測試假人"
+        },
+        {
+          "option": "被控制的物理系統（例如引擎或底盤）",
+          "is_answer": true
+        },
+        {
+          "option": "ECU的軟體程式碼"
+        },
+        {
+          "option": "測試駕駛員的輸入"
+        }
+      ]
+    },
+    {
+      "question": "Euro NCAP 行人碰撞評級的主要目標是什麼？",
+      "options": [
+        {
+          "option": "測試車輛的煞車距離"
+        },
+        {
+          "option": "評估碰撞中行人受傷的風險",
+          "is_answer": true
+        },
+        {
+          "option": "檢查機艙內部噪音水平"
+        },
+        {
+          "option": "測量汽車的燃油效率"
+        }
+      ]
+    },
+    {
+      "question": "HIL 中使用哪個元件來模擬真實感測器的電訊號？",
+      "options": [
+        {
+          "option": "實體安全氣囊"
+        },
+        {
+          "option": "鋼護欄"
+        },
+        {
+          "option": "碰撞假人"
+        },
+        {
+          "option": "訊號產生器或I/O板",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「正面偏移」碰撞測試具體評估什麼？",
+      "options": [
+        {
+          "option": "車輛最高時速"
+        },
+        {
+          "option": "車輛漆面品質"
+        },
+        {
+          "option": "部分正面碰撞期間的結構完整性和乘員保護",
+          "is_answer": true
+        },
+        {
+          "option": "車輛的資訊娛樂系統"
+        }
+      ]
+    },
+    {
+      "question": "為什麼在早期開發階段 HIL 測試優於物理測試？",
+      "options": [
+        {
+          "option": "法律要求所有原型都必須這樣做"
+        },
+        {
+          "option": "它消除了最終生產測試的需要"
+        },
+        {
+          "option": "更安全、更快捷、更經濟",
+          "is_answer": true
+        },
+        {
+          "option": "它提供更準確的真實世界碰撞數據"
+        }
+      ]
+    },
+    {
+      "question": "側邊護欄碰撞測試的目的是什麼？",
+      "options": [
+        {
+          "option": "測試車輛的車頂強度"
+        },
+        {
+          "option": "測量車輛的轉彎半徑"
+        },
+        {
+          "option": "檢查引擎的冷卻系統"
+        },
+        {
+          "option": "模擬與另一輛車或物體的側面碰撞",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HIL 模擬中的「即時」要求是什麼？",
+      "options": [
+        {
+          "option": "模擬必須以與真實系統相同的速度處理輸入和輸出",
+          "is_answer": true
+        },
+        {
+          "option": "模擬必須比真實系統運作得更快"
+        },
+        {
+          "option": "模擬必須使用實體車"
+        },
+        {
+          "option": "模擬必須在實驗室中進行"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是碰撞測試期間評估的常見安全功能？",
+      "options": [
+        {
+          "option": "座椅內裝材料"
+        },
+        {
+          "option": "安全氣囊展開時機",
+          "is_answer": true
+        },
+        {
+          "option": "窗戶色調百分比"
+        },
+        {
+          "option": "無線電訊號強度"
+        }
+      ]
+    },
+    {
+      "question": "碰撞測試假人的作用是什麼？",
+      "options": [
+        {
+          "option": "測試車輛的內部舒適度"
+        },
+        {
+          "option": "錄製崩潰的視頻"
+        },
+        {
+          "option": "擔任測試車輛的駕駛員"
+        },
+        {
+          "option": "測量人體所經歷的力量和加速度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 HIL 中，什麼是「執行器」？",
+      "options": [
+        {
+          "option": "計算燃料使用量的軟體程式"
+        },
+        {
+          "option": "將電訊號轉換為物理運動的裝置",
+          "is_answer": true
+        },
+        {
+          "option": "儲存電能的組件"
+        },
+        {
+          "option": "測量速度的感測器"
+        }
+      ]
+    },
+    {
+      "question": "「小重疊」測試對車輛有何特別挑戰？",
+      "options": [
+        {
+          "option": "車輛在狹窄空間內停車的能力"
+        },
+        {
+          "option": "車輛快速加速的能力"
+        },
+        {
+          "option": "當只有一小部分前部撞擊物體時，車輛管理能量的能力",
+          "is_answer": true
+        },
+        {
+          "option": "車輛在崎嶇道路上行駛的能力"
+        }
+      ]
+    },
+    {
+      "question": "Euro NCAP 評級為消費者帶來的主要好處有哪些？",
+      "options": [
+        {
+          "option": "它們顯示汽車的轉售價值"
+        },
+        {
+          "option": "他們保證汽車永遠不會發生事故"
+        },
+        {
+          "option": "它們提供不同車型之間的標準化安全比較",
+          "is_answer": true
+        },
+        {
+          "option": "它們顯示了汽車的最高速度"
+        }
+      ]
+    },
+    {
+      "question": "HIL 中「故障注入」測試的目的是什麼？",
+      "options": [
+        {
+          "option": "增加引擎的馬力"
+        },
+        {
+          "option": "清潔車輛的感應器"
+        },
+        {
+          "option": "測試汽車音響系統"
+        },
+        {
+          "option": "查看 ECU 對模擬感測器或硬體故障的反應",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種碰撞測試涉及車輛以一定角度撞擊可變形障礙物？",
+      "options": [
+        {
+          "option": "屋頂壓碎試驗"
+        },
+        {
+          "option": "正面偏置碰撞測試",
+          "is_answer": true
+        },
+        {
+          "option": "側翻測試"
+        },
+        {
+          "option": "靜態座椅測試"
+        }
+      ]
+    },
+    {
+      "question": "車輛中 ECU 的主要功能是什麼？",
+      "options": [
+        {
+          "option": "提供GPS導航"
+        },
+        {
+          "option": "儲存車輛的服務歷史記錄"
+        },
+        {
+          "option": "為乘客提供娛樂"
+        },
+        {
+          "option": "控制各種電子系統和引擎功能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼碰撞測試結果經常由獨立組織發布？",
+      "options": [
+        {
+          "option": "提高車輛價格"
+        },
+        {
+          "option": "幫助汽車製造商銷售更多汽車"
+        },
+        {
+          "option": "向公眾提供公正的安全訊息",
+          "is_answer": true
+        },
+        {
+          "option": "推廣特定汽車品牌"
+        }
+      ]
+    },
+    {
+      "question": "在 HIL 中，什麼是「模型在環」(MIL) 測試？",
+      "options": [
+        {
+          "option": "在賽道上測試實體車"
+        },
+        {
+          "option": "測試汽車的最終組裝"
+        },
+        {
+          "option": "測試汽車油漆的耐久性"
+        },
+        {
+          "option": "在涉及硬體之前測試控制演算法模型",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「行人影響」測試的主要焦點是什麼？",
+      "options": [
+        {
+          "option": "車輛對環境的影響"
+        },
+        {
+          "option": "車輛對路標的影響"
+        },
+        {
+          "option": "車輛對其他車輛的影響"
+        },
+        {
+          "option": "車輛前部結構對行人頭部和腿部的影響",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "現代車輛中 ECU 的主要功能是什麼？",
+      "options": [
+        {
+          "option": "管理車輛的懸吊高度"
+        },
+        {
+          "option": "為乘客提供娛樂"
+        },
+        {
+          "option": "控制引擎性能和電子系統",
+          "is_answer": true
+        },
+        {
+          "option": "碰撞時使安全氣囊充氣"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "SLAM 中「循環閉合」過程的主要目的是什麼？",
+      "options": [
+        {
+          "option": "壓縮點雲數據"
+        },
+        {
+          "option": "提高相機的幀速率"
+        },
+        {
+          "option": "校準 IMU 感測器"
+        },
+        {
+          "option": "透過識別先前訪問過的位置來糾正累積的漂移",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Visual SLAM常用哪一種特徵提取演算法來辨識關鍵點？",
+      "options": [
+        {
+          "option": "HTML5"
+        },
+        {
+          "option": "MPEG-4"
+        },
+        {
+          "option": "ORB（定向FAST和旋轉BRIEF）",
+          "is_answer": true
+        },
+        {
+          "option": "JPEG"
+        }
+      ]
+    },
+    {
+      "question": "SLAM 中的「點雲」是什麼？",
+      "options": [
+        {
+          "option": "天氣狀況的一種"
+        },
+        {
+          "option": "一種無線通訊方法"
+        },
+        {
+          "option": "基於雲端的儲存服務"
+        },
+        {
+          "option": "空間中代表環境 3D 結構的一組資料點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM 系統的「前端」主要處理什麼？",
+      "options": [
+        {
+          "option": "全球地圖優化"
+        },
+        {
+          "option": "閉環檢測"
+        },
+        {
+          "option": "感測器數據處理和特徵跟踪",
+          "is_answer": true
+        },
+        {
+          "option": "導航路徑規劃"
+        }
+      ]
+    },
+    {
+      "question": "「視覺里程計」的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "電池使用率高"
+        },
+        {
+          "option": "缺乏顏色支持"
+        },
+        {
+          "option": "網路連線速度慢"
+        },
+        {
+          "option": "隨著時間的推移累積誤差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器對於在 VIO（視覺慣性里程計）中提供方向資料至關重要？",
+      "options": [
+        {
+          "option": "麥克風"
+        },
+        {
+          "option": "溫度計"
+        },
+        {
+          "option": "晴雨表"
+        },
+        {
+          "option": "陀螺儀",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM中「捆綁調整」的目的是什麼？",
+      "options": [
+        {
+          "option": "刪除舊地圖數據"
+        },
+        {
+          "option": "增加影像的亮度"
+        },
+        {
+          "option": "同時細化 3D 結構和相機姿勢",
+          "is_answer": true
+        },
+        {
+          "option": "連接到 Wi-Fi 網路"
+        }
+      ]
+    },
+    {
+      "question": "SLAM 中的「關鍵影格」是什麼？",
+      "options": [
+        {
+          "option": "影片的第一幀"
+        },
+        {
+          "option": "損壞的資料幀"
+        },
+        {
+          "option": "用於表示地圖中特定位置的選定框架",
+          "is_answer": true
+        },
+        {
+          "option": "不包含任何功能的框架"
+        }
+      ]
+    },
+    {
+      "question": "在 SLAM 中，「後端」優化通常涉及什麼？",
+      "options": [
+        {
+          "option": "基於圖形的最佳化以最大限度地減少錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "預處理原始感測器數據"
+        },
+        {
+          "option": "從相機捕捉影像"
+        },
+        {
+          "option": "向使用者顯示地圖"
+        }
+      ]
+    },
+    {
+      "question": "在 SLAM 中使用 IMU 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它取代了對相機的需求"
+        },
+        {
+          "option": "它增加了儲存容量"
+        },
+        {
+          "option": "即使視覺追蹤失敗，它也能提供高頻運動數據",
+          "is_answer": true
+        },
+        {
+          "option": "它使相機防水"
+        }
+      ]
+    },
+    {
+      "question": "什麼是視覺 SLAM 中的「特徵匹配」？",
+      "options": [
+        {
+          "option": "調整相機焦距"
+        },
+        {
+          "option": "刪除重複影像"
+        },
+        {
+          "option": "更改地圖的顏色"
+        },
+        {
+          "option": "尋找不同影格中特徵之間的對應關係",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪些是 SLAM 的常見問題？",
+      "options": [
+        {
+          "option": "無線連線"
+        },
+        {
+          "option": "快速處理"
+        },
+        {
+          "option": "高解析度"
+        },
+        {
+          "option": "漂移",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "加速度計在 SLAM 系統中的作用是什麼？",
+      "options": [
+        {
+          "option": "測量濕度"
+        },
+        {
+          "option": "測量溫度"
+        },
+        {
+          "option": "測量線性加速度",
+          "is_answer": true
+        },
+        {
+          "option": "測量光強度"
+        }
+      ]
+    },
+    {
+      "question": "SLAM 中的「姿勢」是什麼？",
+      "options": [
+        {
+          "option": "物體的顏色"
+        },
+        {
+          "option": "圖像檔案的大小"
+        },
+        {
+          "option": "處理器的速度"
+        },
+        {
+          "option": "感測器在 3D 空間中的位置和方向",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM中的「密集建圖」指的是什麼？",
+      "options": [
+        {
+          "option": "創建整個環境的詳細 3D 重建",
+          "is_answer": true
+        },
+        {
+          "option": "僅繪製幾個點"
+        },
+        {
+          "option": "僅映射天花板"
+        },
+        {
+          "option": "僅映射地板"
+        }
+      ]
+    },
+    {
+      "question": "SLAM 演算法的主要輸出是什麼？",
+      "options": [
+        {
+          "option": "硬體規格列表"
+        },
+        {
+          "option": "環境地圖和感測器軌跡",
+          "is_answer": true
+        },
+        {
+          "option": "壓縮視訊檔案"
+        },
+        {
+          "option": "軟體錯誤列表"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「視覺慣性里程計」(VIO)？",
+      "options": [
+        {
+          "option": "相機鏡頭的一種"
+        },
+        {
+          "option": "提高網路速度的方法"
+        },
+        {
+          "option": "一種清潔相機感測器的方法"
+        },
+        {
+          "option": "視覺數據和慣性測量的融合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼「循環閉合」對於長期 SLAM 至關重要？",
+      "options": [
+        {
+          "option": "為了讓地圖看起來更好"
+        },
+        {
+          "option": "提高幀速率"
+        },
+        {
+          "option": "防止地圖無限漂移",
+          "is_answer": true
+        },
+        {
+          "option": "為了節省電池壽命"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 SLAM 系統的常見輸入？",
+      "options": [
+        {
+          "option": "印表機狀態"
+        },
+        {
+          "option": "滑鼠點擊"
+        },
+        {
+          "option": "鍵盤輸入"
+        },
+        {
+          "option": "相機影像",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "誰在 1994 年提出了「現實-虛擬連續體」？",
+      "options": [
+        {
+          "option": "保羅·米爾格倫",
+          "is_answer": true
+        },
+        {
+          "option": "史蒂夫‧賈伯斯"
+        },
+        {
+          "option": "馬克‧祖克柏"
+        },
+        {
+          "option": "伊凡·薩瑟蘭"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以提供完全沉浸式的數位環境？",
+      "options": [
+        {
+          "option": "虛擬實境",
+          "is_answer": true
+        },
+        {
+          "option": "混合現實"
+        },
+        {
+          "option": "擴充現實"
+        },
+        {
+          "option": "擴增實境"
+        }
+      ]
+    },
+    {
+      "question": "擴增實境（AR）的主要特點是什麼？",
+      "options": [
+        {
+          "option": "數位覆蓋現實世界",
+          "is_answer": true
+        },
+        {
+          "option": "僅全息投影"
+        },
+        {
+          "option": "與數位物件的實體交互"
+        },
+        {
+          "option": "與現實完全隔離"
+        }
+      ]
+    },
+    {
+      "question": "在混合實境（MR）中，關鍵的互動功能是什麼？",
+      "options": [
+        {
+          "option": "只有數字物件存在"
+        },
+        {
+          "option": "這是嚴格意義上的 2D 體驗"
+        },
+        {
+          "option": "使用者對現實世界完全視而不見"
+        },
+        {
+          "option": "數位和實體物件即時交互",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種設備是虛擬實境耳機的典型範例？",
+      "options": [
+        {
+          "option": "谷歌眼鏡"
+        },
+        {
+          "option": "魔法跳躍"
+        },
+        {
+          "option": "元任務",
+          "is_answer": true
+        },
+        {
+          "option": "微軟全息鏡頭"
+        }
+      ]
+    },
+    {
+      "question": "擴增實境在現實-虛擬連續體中處於什麼位置？",
+      "options": [
+        {
+          "option": "正好在中間"
+        },
+        {
+          "option": "更接近真實環境",
+          "is_answer": true
+        },
+        {
+          "option": "更接近虛擬環境"
+        },
+        {
+          "option": "連續體之外"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術要求使用者配戴與實體世界隔絕的耳機？",
+      "options": [
+        {
+          "option": "擴增實境"
+        },
+        {
+          "option": "網頁瀏覽"
+        },
+        {
+          "option": "虛擬實境",
+          "is_answer": true
+        },
+        {
+          "option": "混合現實"
+        }
+      ]
+    },
+    {
+      "question": "AR和MR的主要差異是什麼？",
+      "options": [
+        {
+          "option": "沒有什麼區別"
+        },
+        {
+          "option": "AR比MR貴"
+        },
+        {
+          "option": "AR 總是 3D，而 MR 是 2D"
+        },
+        {
+          "option": "MR 允許數位和實體物件之間的交互",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是擴增實境的常見用例？",
+      "options": [
+        {
+          "option": "全尺寸飛行模擬"
+        },
+        {
+          "option": "VR遠距手術"
+        },
+        {
+          "option": "家具放置應用程式",
+          "is_answer": true
+        },
+        {
+          "option": "完全虛擬的遊戲"
+        }
+      ]
+    },
+    {
+      "question": "VR 中的「沉浸」一詞指的是什麼？",
+      "options": [
+        {
+          "option": "螢幕亮度"
+        },
+        {
+          "option": "網路連線速度"
+        },
+        {
+          "option": "身臨其境的虛擬世界的感覺",
+          "is_answer": true
+        },
+        {
+          "option": "耳機重量"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術經常用於在安全環境中培訓外科醫生？",
+      "options": [
+        {
+          "option": "虛擬實境",
+          "is_answer": true
+        },
+        {
+          "option": "擴增實境"
+        },
+        {
+          "option": "標準影片"
+        },
+        {
+          "option": "靜態影像"
+        }
+      ]
+    },
+    {
+      "question": "混合實境背景下的「全息圖」是什麼？",
+      "options": [
+        {
+          "option": "VR耳機的一種"
+        },
+        {
+          "option": "看似存在於實體空間中的 3D 數位對象",
+          "is_answer": true
+        },
+        {
+          "option": "實體機器人"
+        },
+        {
+          "option": "牆上的 2D 照片"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 VR 系統的關鍵組成？",
+      "options": [
+        {
+          "option": "頭戴式顯示器",
+          "is_answer": true
+        },
+        {
+          "option": "紙質地圖"
+        },
+        {
+          "option": "投影機螢幕"
+        },
+        {
+          "option": "實體鍵盤"
+        }
+      ]
+    },
+    {
+      "question": "現實-虛擬連續體的主要目標是什麼？",
+      "options": [
+        {
+          "option": "對不同等級的數位整合進行分類",
+          "is_answer": true
+        },
+        {
+          "option": "銷售更多 VR 耳機"
+        },
+        {
+          "option": "定義網際網路速度"
+        },
+        {
+          "option": "測量螢幕分辨率"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以讓使用者在數位內容疊加的同時看到現實世界？",
+      "options": [
+        {
+          "option": "虛擬實境"
+        },
+        {
+          "option": "完全沉浸式體驗"
+        },
+        {
+          "option": "擴增實境",
+          "is_answer": true
+        },
+        {
+          "option": "閉環虛擬現實"
+        }
+      ]
+    },
+    {
+      "question": "VR 採用的常見挑戰是什麼？",
+      "options": [
+        {
+          "option": "缺電"
+        },
+        {
+          "option": "陽光太多"
+        },
+        {
+          "option": "暈車",
+          "is_answer": true
+        },
+        {
+          "option": "軟體重量"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是 AR 應用程式的範例？",
+      "options": [
+        {
+          "option": "Oculus 首頁"
+        },
+        {
+          "option": "SteamVR"
+        },
+        {
+          "option": "虛擬桌面"
+        },
+        {
+          "option": "精靈寶可夢GO",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「擴充現實」（XR）包含什麼？",
+      "options": [
+        {
+          "option": "僅限虛擬實境"
+        },
+        {
+          "option": "AR、VR 和 MR",
+          "is_answer": true
+        },
+        {
+          "option": "僅限擴增實境"
+        },
+        {
+          "option": "僅限 2D 遊戲"
+        }
+      ]
+    },
+    {
+      "question": "VR/AR 中常用哪一種感測器來追蹤頭部運動？",
+      "options": [
+        {
+          "option": "陀螺儀",
+          "is_answer": true
+        },
+        {
+          "option": "揚聲器"
+        },
+        {
+          "option": "麥克風"
+        },
+        {
+          "option": "觸控板"
+        }
+      ]
+    },
+    {
+      "question": "在連續體的背景下，最右端是什麼？",
+      "options": [
+        {
+          "option": "擴增實境"
+        },
+        {
+          "option": "虛擬實境",
+          "is_answer": true
+        },
+        {
+          "option": "真實環境"
+        },
+        {
+          "option": "混合現實"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 AR 中使用的基準標記的主要範例？",
+      "options": [
+        {
+          "option": "加速度計數據"
+        },
+        {
+          "option": "GPS座標"
+        },
+        {
+          "option": "環境光感測器"
+        },
+        {
+          "option": "阿魯科標記",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "與基於標記的 AR 相比，無標記 AR 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "更快的渲染速度"
+        },
+        {
+          "option": "更高的追蹤精度"
+        },
+        {
+          "option": "無需物理目標",
+          "is_answer": true
+        },
+        {
+          "option": "更低的電池消耗"
+        }
+      ]
+    },
+    {
+      "question": "無標記 AR 中的表面平面檢測通常使用哪種技術？",
+      "options": [
+        {
+          "option": "條碼識別"
+        },
+        {
+          "option": "QR 圖碼掃描"
+        },
+        {
+          "option": "SLAM（同步定位與建圖）",
+          "is_answer": true
+        },
+        {
+          "option": "影像目標追蹤"
+        }
+      ]
+    },
+    {
+      "question": "基於標記的 AR 的常見限制是什麼？",
+      "options": [
+        {
+          "option": "僅適用於黑暗環境"
+        },
+        {
+          "option": "無法追蹤 3D 物體"
+        },
+        {
+          "option": "需要高速網路"
+        },
+        {
+          "option": "需要預先列印的圖像或圖案",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "對於無標記 AR 追蹤設備在空間中的移動來說，哪個感測器最關鍵？",
+      "options": [
+        {
+          "option": "溫度感測器"
+        },
+        {
+          "option": "IMU（慣性測量單元）",
+          "is_answer": true
+        },
+        {
+          "option": "晴雨表"
+        },
+        {
+          "option": "麥克風"
+        }
+      ]
+    },
+    {
+      "question": "QR 碼在基於標記的 AR 中的主要功能是什麼？",
+      "options": [
+        {
+          "option": "延長電池壽命"
+        },
+        {
+          "option": "充當跟蹤錨",
+          "is_answer": true
+        },
+        {
+          "option": "壓縮 3D 模型"
+        },
+        {
+          "option": "增加螢幕亮度"
+        }
+      ]
+    },
+    {
+      "question": "哪種環境對無標記 AR 最具挑戰性？",
+      "options": [
+        {
+          "option": "有樹的公園"
+        },
+        {
+          "option": "毫無特色的純白色牆壁",
+          "is_answer": true
+        },
+        {
+          "option": "有家具的辦公室"
+        },
+        {
+          "option": "一個有很多物品的房間"
+        }
+      ]
+    },
+    {
+      "question": "AR 背景下的「基準」指的是什麼？",
+      "options": [
+        {
+          "option": "雲端伺服器"
+        },
+        {
+          "option": "相機鏡頭的一種"
+        },
+        {
+          "option": "軟體更新"
+        },
+        {
+          "option": "參考點或物體",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是無標記 AR 開發的流行框架？",
+      "options": [
+        {
+          "option": "HTML5"
+        },
+        {
+          "option": "CSS3"
+        },
+        {
+          "option": "ARKit",
+          "is_answer": true
+        },
+        {
+          "option": "SQL"
+        }
+      ]
+    },
+    {
+      "question": "在基於標記的 AR 中使用影像目標的主要好處是什麼？",
+      "options": [
+        {
+          "option": "無限追蹤範圍"
+        },
+        {
+          "option": "高穩定性、易識別",
+          "is_answer": true
+        },
+        {
+          "option": "不需要相機"
+        },
+        {
+          "option": "無需燈光即可工作"
+        }
+      ]
+    },
+    {
+      "question": "無標記 AR 如何處理光照變化？",
+      "options": [
+        {
+          "option": "它立即停止工作"
+        },
+        {
+          "option": "它需要一個物理標記"
+        },
+        {
+          "option": "它只能在完全黑暗的情況下工作"
+        },
+        {
+          "option": "它使用環境光估計",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是基於標記的 AR 的要求？",
+      "options": [
+        {
+          "option": "物理控制器"
+        },
+        {
+          "option": "VR耳機"
+        },
+        {
+          "option": "高速 5G 連接"
+        },
+        {
+          "option": "用於捕捉標記的相機",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "特徵點在無標記 AR 中的作用是什麼？",
+      "options": [
+        {
+          "option": "播放背景音樂"
+        },
+        {
+          "option": "提高螢幕解析度"
+        },
+        {
+          "option": "為裝置充電"
+        },
+        {
+          "option": "映射環境幾何圖形",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種 AR 類型更適合室內導航？",
+      "options": [
+        {
+          "option": "無標記擴增實境",
+          "is_answer": true
+        },
+        {
+          "option": "靜態影像AR"
+        },
+        {
+          "option": "純音頻 AR"
+        },
+        {
+          "option": "基於標記的 AR"
+        }
+      ]
+    },
+    {
+      "question": "無標記 AR 中的「自然特徵」是什麼？",
+      "options": [
+        {
+          "option": "場景中獨特的紋理或邊緣",
+          "is_answer": true
+        },
+        {
+          "option": "特定顏色標記"
+        },
+        {
+          "option": "物理塑膠標籤"
+        },
+        {
+          "option": "列印的二維碼"
+        }
+      ]
+    },
+    {
+      "question": "哪種設備組件對於標記 AR 和無標記 AR 都是必不可少的？",
+      "options": [
+        {
+          "option": "心率監測器"
+        },
+        {
+          "option": "相機",
+          "is_answer": true
+        },
+        {
+          "option": "熱感應器"
+        },
+        {
+          "option": "投影儀"
+        }
+      ]
+    },
+    {
+      "question": "ArUco 和 QR 碼之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "ArUco 針對姿態估計進行了最佳化",
+          "is_answer": true
+        },
+        {
+          "option": "QR 碼是 3D 的"
+        },
+        {
+          "option": "QR 圖碼更快"
+        },
+        {
+          "option": "ArUco 僅適用於文本"
+        }
+      ]
+    },
+    {
+      "question": "為什麼無標記 AR 被認為更具沉浸感？",
+      "options": [
+        {
+          "option": "它與現實世界無縫集成",
+          "is_answer": true
+        },
+        {
+          "option": "它使用更高解析度"
+        },
+        {
+          "option": "它需要更少的處理能力"
+        },
+        {
+          "option": "無需螢幕即可運作"
+        }
+      ]
+    },
+    {
+      "question": "無標記 AR 中「遮擋」的目的是什麼？",
+      "options": [
+        {
+          "option": "使物體更亮"
+        },
+        {
+          "option": "為了加快網路速度"
+        },
+        {
+          "option": "偵測用戶語音"
+        },
+        {
+          "option": "將虛擬物件隱藏在真實物件後面",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是基於標記的 AR 的常見用例？",
+      "options": [
+        {
+          "option": "室內測繪"
+        },
+        {
+          "option": "天氣預報"
+        },
+        {
+          "option": "即時導航"
+        },
+        {
+          "option": "產品包裝互動",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 AR 追蹤的背景下，6DoF 代表什麼？",
+      "options": [
+        {
+          "option": "幀的六個數據點"
+        },
+        {
+          "option": "六自由度",
+          "is_answer": true
+        },
+        {
+          "option": "六度保真度"
+        },
+        {
+          "option": "焦點的六個維度"
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器主要用於移動 AR 中基於 SLAM 的追蹤？",
+      "options": [
+        {
+          "option": "晴雨表"
+        },
+        {
+          "option": "溫度計"
+        },
+        {
+          "option": "濕度計"
+        },
+        {
+          "option": "相機",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 中空間錨定的主要目的是什麼？",
+      "options": [
+        {
+          "option": "更改數字疊加的顏色"
+        },
+        {
+          "option": "提高裝置的電池壽命"
+        },
+        {
+          "option": "將虛擬物件固定在現實世界的特定位置",
+          "is_answer": true
+        },
+        {
+          "option": "提高應用程式的幀速率"
+        }
+      ]
+    },
+    {
+      "question": "SLAM在AR技術中代表什麼？",
+      "options": [
+        {
+          "option": "空間位置和運動"
+        },
+        {
+          "option": "同步鏡頭和運動"
+        },
+        {
+          "option": "同步定位和測繪",
+          "is_answer": true
+        },
+        {
+          "option": "系統光和區域映射"
+        }
+      ]
+    },
+    {
+      "question": "哪個組件有助於追蹤設備在 3D 空間中的方向？",
+      "options": [
+        {
+          "option": "IMU（慣性測量單元）",
+          "is_answer": true
+        },
+        {
+          "option": "麥克風"
+        },
+        {
+          "option": "手電筒"
+        },
+        {
+          "option": "揚聲器"
+        }
+      ]
+    },
+    {
+      "question": "在 AR 中實現毫米級精度的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "音訊品質"
+        },
+        {
+          "option": "感測器噪音和漂移",
+          "is_answer": true
+        },
+        {
+          "option": "螢幕亮度"
+        },
+        {
+          "option": "網速低"
+        }
+      ]
+    },
+    {
+      "question": "哪個過程涉及辨識環境中的特徵點？",
+      "options": [
+        {
+          "option": "音訊渲染"
+        },
+        {
+          "option": "資料壓縮"
+        },
+        {
+          "option": "特徵提取",
+          "is_answer": true
+        },
+        {
+          "option": "網路延遲"
+        }
+      ]
+    },
+    {
+      "question": "AR 追蹤中的「漂移」是什麼？",
+      "options": [
+        {
+          "option": "相機移動速度"
+        },
+        {
+          "option": "虛擬物體的亮度"
+        },
+        {
+          "option": "隨著時間的推移累積的位置誤差",
+          "is_answer": true
+        },
+        {
+          "option": "設備的聲音"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以讓 AR 理解現實世界的幾何形狀？",
+      "options": [
+        {
+          "option": "近場通訊"
+        },
+        {
+          "option": "藍牙"
+        },
+        {
+          "option": "無線網路"
+        },
+        {
+          "option": "深度感",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「Pose」在 AR 中的作用是什麼？",
+      "options": [
+        {
+          "option": "定義相機的位置和方向",
+          "is_answer": true
+        },
+        {
+          "option": "設備的電池電量"
+        },
+        {
+          "option": "虛擬物體的顏色"
+        },
+        {
+          "option": "螢幕尺寸"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是空間測繪的常用方法？",
+      "options": [
+        {
+          "option": "像素濾鏡"
+        },
+        {
+          "option": "點雲生成",
+          "is_answer": true
+        },
+        {
+          "option": "音頻採樣"
+        },
+        {
+          "option": "網路封包交換"
+        }
+      ]
+    },
+    {
+      "question": "6DoF 追蹤允許用戶做什麼？",
+      "options": [
+        {
+          "option": "僅放大和縮小"
+        },
+        {
+          "option": "僅旋轉設備"
+        },
+        {
+          "option": "變更背景顏色"
+        },
+        {
+          "option": "在 3D 空間中自由移動，同時 AR 物件保持固定",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是電腦視覺中的「特徵點」？",
+      "options": [
+        {
+          "option": "全黑的像素"
+        },
+        {
+          "option": "聲音頻率"
+        },
+        {
+          "option": "影像中用於追蹤的獨特點",
+          "is_answer": true
+        },
+        {
+          "option": "設備上的一個按鈕"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一項對於維持空間錨點至關重要？",
+      "options": [
+        {
+          "option": "藍牙連接"
+        },
+        {
+          "option": "螢幕解析度"
+        },
+        {
+          "option": "持續追蹤",
+          "is_answer": true
+        },
+        {
+          "option": "高速網路"
+        }
+      ]
+    },
+    {
+      "question": "IMU 在 AR 中的主要功能是什麼？",
+      "options": [
+        {
+          "option": "顯示影像"
+        },
+        {
+          "option": "測量加速度和角速度",
+          "is_answer": true
+        },
+        {
+          "option": "連接到 Wi-Fi"
+        },
+        {
+          "option": "錄音"
+        }
+      ]
+    },
+    {
+      "question": "AR 中的「遮擋」是什麼意思？",
+      "options": [
+        {
+          "option": "AR應用程式的大小"
+        },
+        {
+          "option": "虛擬物體被現實世界物件隱藏",
+          "is_answer": true
+        },
+        {
+          "option": "螢幕亮度"
+        },
+        {
+          "option": "處理器的速度"
+        }
+      ]
+    },
+    {
+      "question": "AR 中通常使用哪一種座標系？",
+      "options": [
+        {
+          "option": "球坐標系"
+        },
+        {
+          "option": "二進位座標系"
+        },
+        {
+          "option": "極座標系"
+        },
+        {
+          "option": "笛卡爾座標系",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 中「重新定位」的目的是什麼？",
+      "options": [
+        {
+          "option": "更新應用程式版本"
+        },
+        {
+          "option": "調整音量"
+        },
+        {
+          "option": "更改使用者設定檔"
+        },
+        {
+          "option": "追蹤遺失後恢復設備的位置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器有助於偵測到表面的距離？",
+      "options": [
+        {
+          "option": "光感應器"
+        },
+        {
+          "option": "接近感測器"
+        },
+        {
+          "option": "磁性感應器"
+        },
+        {
+          "option": "深度感測器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "6DoF 相對於 3DoF 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "允許在 3D 空間中移動，而不僅僅是旋轉",
+          "is_answer": true
+        },
+        {
+          "option": "它需要更少的電池"
+        },
+        {
+          "option": "實施起來更便宜"
+        },
+        {
+          "option": "無需相機即可運作"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術使用透明波導將數位影像疊加到現實世界上？",
+      "options": [
+        {
+          "option": "虛擬實境"
+        },
+        {
+          "option": "光學透視",
+          "is_answer": true
+        },
+        {
+          "option": "全息投影"
+        },
+        {
+          "option": "視訊直通"
+        }
+      ]
+    },
+    {
+      "question": "哪種裝置是視訊直通耳機的典型範例？",
+      "options": [
+        {
+          "option": "魔法飛躍2"
+        },
+        {
+          "option": "蘋果視覺專業版",
+          "is_answer": true
+        },
+        {
+          "option": "Vuzix刀片"
+        },
+        {
+          "option": "微軟HoloLens 2"
+        }
+      ]
+    },
+    {
+      "question": "視訊直通相對於光學透視的主要優點是什麼？",
+      "options": [
+        {
+          "option": "能夠完美融合數位和現實世界的照明",
+          "is_answer": true
+        },
+        {
+          "option": "重量更輕"
+        },
+        {
+          "option": "更低的延遲"
+        },
+        {
+          "option": "不依賴相機"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以讓使用者直接透過玻璃或鏡頭看到現實世界？",
+      "options": [
+        {
+          "option": "光學透視",
+          "is_answer": true
+        },
+        {
+          "option": "投影映射"
+        },
+        {
+          "option": "視訊直通"
+        },
+        {
+          "option": "全虛擬現實"
+        }
+      ]
+    },
+    {
+      "question": "光學透視耳機的常見限制是什麼？",
+      "options": [
+        {
+          "option": "缺乏深度知覺"
+        },
+        {
+          "option": "需要網路連線"
+        },
+        {
+          "option": "視野有限和透明度問題",
+          "is_answer": true
+        },
+        {
+          "option": "高功耗"
+        }
+      ]
+    },
+    {
+      "question": "視訊直通耳機依賴哪個組件來捕捉現實世界？",
+      "options": [
+        {
+          "option": "全像鏡"
+        },
+        {
+          "option": "波導"
+        },
+        {
+          "option": "外接攝影機",
+          "is_answer": true
+        },
+        {
+          "option": "透明玻璃"
+        }
+      ]
+    },
+    {
+      "question": "哪款耳機是光學透視技術的著名範例？",
+      "options": [
+        {
+          "option": "元任務 3"
+        },
+        {
+          "option": "PlayStation VR2"
+        },
+        {
+          "option": "微軟全息鏡頭",
+          "is_answer": true
+        },
+        {
+          "option": "蘋果視覺專業版"
+        }
+      ]
+    },
+    {
+      "question": "視訊直通耳機面臨的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "設備重量"
+        },
+        {
+          "option": "現實世界的移動和顯示之間的延遲",
+          "is_answer": true
+        },
+        {
+          "option": "電池壽命"
+        },
+        {
+          "option": "螢幕解析度"
+        }
+      ]
+    },
+    {
+      "question": "在光學透視中，數位內容如何與現實世界結合？",
+      "options": [
+        {
+          "option": "透過錄製影片和疊加圖形"
+        },
+        {
+          "option": "完全屏蔽現實世界"
+        },
+        {
+          "option": "透過使用鏡子來反射螢幕"
+        },
+        {
+          "option": "透過波導將光投射到使用者的眼睛中",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "從技術上講，哪種類型的耳機可以用作完整的虛擬實境設備？",
+      "options": [
+        {
+          "option": "單眼增強現實"
+        },
+        {
+          "option": "智慧眼鏡"
+        },
+        {
+          "option": "視訊直通",
+          "is_answer": true
+        },
+        {
+          "option": "光學透視"
+        }
+      ]
+    },
+    {
+      "question": "光學透視耳機的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更好的色彩準確度"
+        },
+        {
+          "option": "無需數位處理的現實世界的自然視圖",
+          "is_answer": true
+        },
+        {
+          "option": "成本更低"
+        },
+        {
+          "option": "更高解析度的視頻"
+        }
+      ]
+    },
+    {
+      "question": "為什麼視訊直通耳機對於混合實境通常感覺更加身臨其境？",
+      "options": [
+        {
+          "option": "它們更輕"
+        },
+        {
+          "option": "它們可以完全遮蔽現實世界以混合數位對象",
+          "is_answer": true
+        },
+        {
+          "option": "他們有更好的電池壽命"
+        },
+        {
+          "option": "它們的製造成本更低"
+        }
+      ]
+    },
+    {
+      "question": "光學透視中引導光線的主要部件是什麼？",
+      "options": [
+        {
+          "option": "圖形處理器"
+        },
+        {
+          "option": "OLED顯示器"
+        },
+        {
+          "option": "相機感光元件"
+        },
+        {
+          "option": "波導",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種耳機使用攝影機將外部世界傳送到使用者的眼睛？",
+      "options": [
+        {
+          "option": "谷歌眼鏡"
+        },
+        {
+          "option": "魔法跳躍1"
+        },
+        {
+          "option": "元任務 3",
+          "is_answer": true
+        },
+        {
+          "option": "全像透鏡2"
+        }
+      ]
+    },
+    {
+      "question": "關於數位物件的光學透視的常見問題是什麼？",
+      "options": [
+        {
+          "option": "它們不可能顯得真正不透明",
+          "is_answer": true
+        },
+        {
+          "option": "它們不斷閃爍"
+        },
+        {
+          "option": "它們太小了"
+        },
+        {
+          "option": "它們太亮了"
+        }
+      ]
+    },
+    {
+      "question": "通常認為哪種技術對於行走來說比較安全？",
+      "options": [
+        {
+          "option": "光學透視",
+          "is_answer": true
+        },
+        {
+          "option": "以上都不是"
+        },
+        {
+          "option": "全虛擬現實"
+        },
+        {
+          "option": "視訊直通"
+        }
+      ]
+    },
+    {
+      "question": "視訊直通耳機中相機的主要功能是什麼？",
+      "options": [
+        {
+          "option": "為電池充電"
+        },
+        {
+          "option": "捕捉真實世界並將其顯示在內部螢幕上",
+          "is_answer": true
+        },
+        {
+          "option": "追蹤眼球運動"
+        },
+        {
+          "option": "提供音訊回饋"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是視訊直通的缺點？",
+      "options": [
+        {
+          "option": "不能在室內使用"
+        },
+        {
+          "option": "需要有線連接"
+        },
+        {
+          "option": "無法顯示數字對象"
+        },
+        {
+          "option": "取決於相機品質和處理速度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的應用通常首選光學透視耳機？",
+      "options": [
+        {
+          "option": "沉浸式遊戲"
+        },
+        {
+          "option": "社群媒體濾鏡"
+        },
+        {
+          "option": "完整的 VR 電影"
+        },
+        {
+          "option": "工業和企業AR",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果斷電，視訊直通耳機中的現實世界視圖會發生什麼變化？",
+      "options": [
+        {
+          "option": "用戶看到一條警告訊息"
+        },
+        {
+          "option": "使用者透過玻璃看到現實世界"
+        },
+        {
+          "option": "用戶什麼也看不到（黑屏）",
+          "is_answer": true
+        },
+        {
+          "option": "使用者看到靜態影像"
+        }
+      ]
+    },
+    {
+      "question": "Apple 開發了哪個框架用於在 iOS 上建立擴增實境體驗？",
+      "options": [
+        {
+          "option": "烏福里亞"
+        },
+        {
+          "option": "AR核心"
+        },
+        {
+          "option": "統一擴增實境"
+        },
+        {
+          "option": "ARKit",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 Google 框架為 Android 裝置提供 AR 功能？",
+      "options": [
+        {
+          "option": "場景工具包"
+        },
+        {
+          "option": "ARKit"
+        },
+        {
+          "option": "AR核心",
+          "is_answer": true
+        },
+        {
+          "option": "現實套件"
+        }
+      ]
+    },
+    {
+      "question": "現代 Apple AR 設備中 LiDAR 掃描儀的主要用途是什麼？",
+      "options": [
+        {
+          "option": "電池優化"
+        },
+        {
+          "option": "即時網格生成",
+          "is_answer": true
+        },
+        {
+          "option": "音訊空間化"
+        },
+        {
+          "option": "螢幕亮度控制"
+        }
+      ]
+    },
+    {
+      "question": "哪個 ARCore 功能可讓裝置了解相機視圖中物體的距離？",
+      "options": [
+        {
+          "option": "平面偵測"
+        },
+        {
+          "option": "深度API",
+          "is_answer": true
+        },
+        {
+          "option": "運動追蹤"
+        },
+        {
+          "option": "雲錨"
+        }
+      ]
+    },
+    {
+      "question": "哪個 Apple 框架是專為 AR 開發而設計的高級引擎？",
+      "options": [
+        {
+          "option": "雪碧套件"
+        },
+        {
+          "option": "現實套件",
+          "is_answer": true
+        },
+        {
+          "option": "金屬"
+        },
+        {
+          "option": "場景工具包"
+        }
+      ]
+    },
+    {
+      "question": "ARCore 中的環境 HDR 有助於實現什麼目標？",
+      "options": [
+        {
+          "option": "渲染速度更快"
+        },
+        {
+          "option": "更高解析度"
+        },
+        {
+          "option": "更好的電池壽命"
+        },
+        {
+          "option": "真實的照明估計",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARCore 使用哪種技術來偵測水平和垂直表面？",
+      "options": [
+        {
+          "option": "影像辨識"
+        },
+        {
+          "option": "平面偵測",
+          "is_answer": true
+        },
+        {
+          "option": "光達網格"
+        },
+        {
+          "option": "人臉追蹤"
+        }
+      ]
+    },
+    {
+      "question": "SceneKit在蘋果生態中的主要角色是什麼？",
+      "options": [
+        {
+          "option": "使用者認證"
+        },
+        {
+          "option": "網路通訊"
+        },
+        {
+          "option": "3D場景渲染",
+          "is_answer": true
+        },
+        {
+          "option": "資料庫管理"
+        }
+      ]
+    },
+    {
+      "question": "ARKit 主要使用哪些感測器資料進行運動追蹤？",
+      "options": [
+        {
+          "option": "晴雨表"
+        },
+        {
+          "option": "IMU（加速度計/陀螺儀）",
+          "is_answer": true
+        },
+        {
+          "option": "麥克風"
+        },
+        {
+          "option": "環境光感測器"
+        }
+      ]
+    },
+    {
+      "question": "AR 中「遮擋」的目的是什麼？",
+      "options": [
+        {
+          "option": "旋轉物體"
+        },
+        {
+          "option": "使物件透明"
+        },
+        {
+          "option": "縮放對象"
+        },
+        {
+          "option": "虛擬物體被真實物體隱藏",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在Android上使用ARCore需要哪個框架？",
+      "options": [
+        {
+          "option": "ARKit SDK"
+        },
+        {
+          "option": "場景套件庫"
+        },
+        {
+          "option": "適用於 AR 的 Google Play 服務",
+          "is_answer": true
+        },
+        {
+          "option": "RealityKit框架"
+        }
+      ]
+    },
+    {
+      "question": "ARKit 中的「世界追蹤」指的是什麼？",
+      "options": [
+        {
+          "option": "追蹤電池使用情況"
+        },
+        {
+          "option": "追蹤使用者眼球運動"
+        },
+        {
+          "option": "追蹤設備在現實世界中的位置",
+          "is_answer": true
+        },
+        {
+          "option": "追蹤網路速度"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 ARCore Depth API 的關鍵功能？",
+      "options": [
+        {
+          "option": "基於深度的碰撞偵測",
+          "is_answer": true
+        },
+        {
+          "option": "藍牙配對"
+        },
+        {
+          "option": "語音辨識"
+        },
+        {
+          "option": "雲端儲存"
+        }
+      ]
+    },
+    {
+      "question": "RealityKit 使用哪種檔案格式儲存 3D 資源？",
+      "options": [
+        {
+          "option": "OBJ"
+        },
+        {
+          "option": "美元Z",
+          "is_answer": true
+        },
+        {
+          "option": "FBX"
+        },
+        {
+          "option": "STL"
+        }
+      ]
+    },
+    {
+      "question": "AR 框架中「光估計」的主要功能是什麼？",
+      "options": [
+        {
+          "option": "測量室溫"
+        },
+        {
+          "option": "檢測使用者手勢"
+        },
+        {
+          "option": "計算設備方向"
+        },
+        {
+          "option": "將虛擬光與現實世界光相匹配",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪些平台支援ARKit？",
+      "options": [
+        {
+          "option": "Windows 手機"
+        },
+        {
+          "option": "黑莓作業系統"
+        },
+        {
+          "option": "安卓"
+        },
+        {
+          "option": "iOS系統",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARCore 的「雲錨點」有什麼功能？",
+      "options": [
+        {
+          "option": "離線資料存儲"
+        },
+        {
+          "option": "更快的網路連線"
+        },
+        {
+          "option": "跨裝置共享 AR 體驗",
+          "is_answer": true
+        },
+        {
+          "option": "改進的相機分辨率"
+        }
+      ]
+    },
+    {
+      "question": "RealityKit 中的哪個元件處理虛擬物件的物理特性？",
+      "options": [
+        {
+          "option": "光組件"
+        },
+        {
+          "option": "物理主體元件",
+          "is_answer": true
+        },
+        {
+          "option": "網格組件"
+        },
+        {
+          "option": "變換組件"
+        }
+      ]
+    },
+    {
+      "question": "在 ARKit 中使用 LiDAR 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更好的音頻質量"
+        },
+        {
+          "option": "減小應用程式大小"
+        },
+        {
+          "option": "即時表面放置",
+          "is_answer": true
+        },
+        {
+          "option": "電池壽命更長"
+        }
+      ]
+    },
+    {
+      "question": "ARCore 運作需要滿足哪些條件？",
+      "options": [
+        {
+          "option": "實體鍵盤"
+        },
+        {
+          "option": "外置GPU"
+        },
+        {
+          "option": "高速5G"
+        },
+        {
+          "option": "運動感測器數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "擴增實境中平面檢測的主要目的是什麼？",
+      "options": [
+        {
+          "option": "提高應用程式中的音訊品質"
+        },
+        {
+          "option": "延長設備的電池壽命"
+        },
+        {
+          "option": "識別地板和牆壁等平坦表面",
+          "is_answer": true
+        },
+        {
+          "option": "追蹤使用者的眼球運動"
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器最常用於移動 AR 中的平面檢測？",
+      "options": [
+        {
+          "option": "揚聲器"
+        },
+        {
+          "option": "相機和IMU",
+          "is_answer": true
+        },
+        {
+          "option": "藍牙"
+        },
+        {
+          "option": "麥克風"
+        }
+      ]
+    },
+    {
+      "question": "當使用者的手經過啟用了遮擋的 AR 物件前面時會發生什麼？",
+      "options": [
+        {
+          "option": "手擋住了物體的視線",
+          "is_answer": true
+        },
+        {
+          "option": "手變得透明"
+        },
+        {
+          "option": "物體改變形狀"
+        },
+        {
+          "option": "物體完全消失"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的表面通常被檢測為水平面？",
+      "options": [
+        {
+          "option": "牆"
+        },
+        {
+          "option": "地板或桌子",
+          "is_answer": true
+        },
+        {
+          "option": "天花板轉角"
+        },
+        {
+          "option": "弧形玻璃"
+        }
+      ]
+    },
+    {
+      "question": "準確的環境遮擋的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "音訊延遲"
+        },
+        {
+          "option": "螢幕亮度"
+        },
+        {
+          "option": "深度估計",
+          "is_answer": true
+        },
+        {
+          "option": "網路速度"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是 AR 中的垂直平面？",
+      "options": [
+        {
+          "option": "一個桌面"
+        },
+        {
+          "option": "一層"
+        },
+        {
+          "option": "一堵牆",
+          "is_answer": true
+        },
+        {
+          "option": "一塊地毯"
+        }
+      ]
+    },
+    {
+      "question": "什麼技術可以幫助 AR 設備了解物體的距離？",
+      "options": [
+        {
+          "option": "Wi-Fi 三角測量"
+        },
+        {
+          "option": "觸覺回饋"
+        },
+        {
+          "option": "深度感",
+          "is_answer": true
+        },
+        {
+          "option": "藍牙配對"
+        }
+      ]
+    },
+    {
+      "question": "為什麼平面偵測對於放置虛擬家具很重要？",
+      "options": [
+        {
+          "option": "從家具播放音樂"
+        },
+        {
+          "option": "確保它正確地位於表面上",
+          "is_answer": true
+        },
+        {
+          "option": "使家具移動"
+        },
+        {
+          "option": "改變家具顏色"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「動態遮擋」？",
+      "options": [
+        {
+          "option": "需要綠屏的遮擋"
+        },
+        {
+          "option": "僅適用於牆壁的遮擋"
+        },
+        {
+          "option": "即時更新的遮擋",
+          "is_answer": true
+        },
+        {
+          "option": "靜態遮擋"
+        }
+      ]
+    },
+    {
+      "question": "哪些因素會導致平面偵測變得困難？",
+      "options": [
+        {
+          "option": "低光照條件",
+          "is_answer": true
+        },
+        {
+          "option": "清晰的音訊"
+        },
+        {
+          "option": "高速網路"
+        },
+        {
+          "option": "大螢幕尺寸"
+        }
+      ]
+    },
+    {
+      "question": "AR 背景下的「點雲」是什麼？",
+      "options": [
+        {
+          "option": "一種虛擬實境耳機"
+        },
+        {
+          "option": "雲端儲存服務"
+        },
+        {
+          "option": "一款天氣預報工具"
+        },
+        {
+          "option": "代表表面的一組數據點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "遮擋如何提高 AR 沉浸感？",
+      "options": [
+        {
+          "option": "讓虛擬物體感覺是現實世界的一部分",
+          "is_answer": true
+        },
+        {
+          "option": "透過提高幀速率"
+        },
+        {
+          "option": "透過新增更多虛擬對象"
+        },
+        {
+          "option": "透過改變背景音樂"
+        }
+      ]
+    },
+    {
+      "question": "特徵點在平面檢測中扮演什麼角色？",
+      "options": [
+        {
+          "option": "連接到網路"
+        },
+        {
+          "option": "播放音效"
+        },
+        {
+          "option": "追蹤用戶的位置"
+        },
+        {
+          "option": "幫助識別表面的幾何形狀",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個表面通常最難被 AR 偵測到？",
+      "options": [
+        {
+          "option": "高反射或透明表面",
+          "is_answer": true
+        },
+        {
+          "option": "鋪有地毯的地板"
+        },
+        {
+          "option": "混凝土牆"
+        },
+        {
+          "option": "一塊木地板"
+        }
+      ]
+    },
+    {
+      "question": "「平面估計」指的是什麼？",
+      "options": [
+        {
+          "option": "預測天氣"
+        },
+        {
+          "option": "估算設備的價格"
+        },
+        {
+          "option": "測量使用者的速度"
+        },
+        {
+          "option": "計算表面的方向和位置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼有紋理的表面比普通的白牆更適合平面檢測？",
+      "options": [
+        {
+          "option": "提供更多的追蹤特徵點",
+          "is_answer": true
+        },
+        {
+          "option": "更容易清潔"
+        },
+        {
+          "option": "消耗更少的電池"
+        },
+        {
+          "option": "在相機上看起來更好"
+        }
+      ]
+    },
+    {
+      "question": "垂直平面偵測的主要好處是什麼？",
+      "options": [
+        {
+          "option": "有助於播放音樂"
+        },
+        {
+          "option": "允許將虛擬藝術品放置在牆上",
+          "is_answer": true
+        },
+        {
+          "option": "改善網路連線"
+        },
+        {
+          "option": "提高螢幕解析度"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是支援平面檢測的常見 AR 框架？",
+      "options": [
+        {
+          "option": "HTML5"
+        },
+        {
+          "option": "ARKit 和 ARCore",
+          "is_answer": true
+        },
+        {
+          "option": "蟒蛇"
+        },
+        {
+          "option": "SQL"
+        }
+      ]
+    },
+    {
+      "question": "如果 AR 應用程式失去對飛機的追蹤會發生什麼？",
+      "options": [
+        {
+          "option": "相機停止工作"
+        },
+        {
+          "option": "手機關機"
+        },
+        {
+          "option": "虛擬物體可能會漂移或消失",
+          "is_answer": true
+        },
+        {
+          "option": "應用程式立即崩潰"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 在 AR 設備中代表什麼？",
+      "options": [
+        {
+          "option": "光成像和遠距離記錄"
+        },
+        {
+          "option": "光強度檢測陣列"
+        },
+        {
+          "option": "雷射綜合數據範圍"
+        },
+        {
+          "option": "光探測和測距",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種技術透過測量光線從物體反射所需的時間來確定距離？",
+      "options": [
+        {
+          "option": "攝影測量"
+        },
+        {
+          "option": "飛行時間 (ToF)",
+          "is_answer": true
+        },
+        {
+          "option": "結構光"
+        },
+        {
+          "option": "立體視覺"
+        }
+      ]
+    },
+    {
+      "question": "現代 iPhone 和 iPad 上的 LiDAR 掃描器的主要用途是什麼？",
+      "options": [
+        {
+          "option": "建立環境的即時 3D 幾何網格",
+          "is_answer": true
+        },
+        {
+          "option": "提高相機變焦能力"
+        },
+        {
+          "option": "增加螢幕亮度"
+        },
+        {
+          "option": "延長影片播放期間的電池壽命"
+        }
+      ]
+    },
+    {
+      "question": "哪一種方法將已知的光圖案投射到表面上來計算深度？",
+      "options": [
+        {
+          "option": "雷達"
+        },
+        {
+          "option": "飛行時間"
+        },
+        {
+          "option": "超音波感測"
+        },
+        {
+          "option": "結構光",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 深度感測中的「點雲」是什麼？",
+      "options": [
+        {
+          "option": "表示物件 3D 形狀的資料點的集合",
+          "is_answer": true
+        },
+        {
+          "option": "AR資產的一種雲端存儲"
+        },
+        {
+          "option": "AR資料傳輸的網路協議"
+        },
+        {
+          "option": "AR濾鏡中使用的視覺效果"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 如何改善 AR 體驗？",
+      "options": [
+        {
+          "option": "透過實現更快、更準確的表面偵測與遮擋",
+          "is_answer": true
+        },
+        {
+          "option": "透過提高 AR 應用程式的音訊品質"
+        },
+        {
+          "option": "透過提高顯示器的幀速率"
+        },
+        {
+          "option": "透過減輕設備的重量"
+        }
+      ]
+    },
+    {
+      "question": "AR 中的「遮擋」是什麼？",
+      "options": [
+        {
+          "option": "AR 物體移動的速度"
+        },
+        {
+          "option": "虛擬光源的亮度"
+        },
+        {
+          "option": "當虛擬物件隱藏在現實世界物件後面時",
+          "is_answer": true
+        },
+        {
+          "option": "相機標定過程"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 感測器通常使用哪種光譜進行深度感測？",
+      "options": [
+        {
+          "option": "紫外線（UV）"
+        },
+        {
+          "option": "紅外線（IR）",
+          "is_answer": true
+        },
+        {
+          "option": "可見藍光"
+        },
+        {
+          "option": "微波爐"
+        }
+      ]
+    },
+    {
+      "question": "AR 開發中的「網格」是什麼？",
+      "options": [
+        {
+          "option": "一種視訊檔案壓縮方法"
+        },
+        {
+          "option": "由多邊形組成的表面的 3D 表示",
+          "is_answer": true
+        },
+        {
+          "option": "無線連接的一種"
+        },
+        {
+          "option": "AR 軟體庫"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 ToF 通常是行動 AR 的首選？",
+      "options": [
+        {
+          "option": "它可以透過堅固的牆壁看到"
+        },
+        {
+          "option": "它結構緊湊，在各種照明條件下都能正常運作",
+          "is_answer": true
+        },
+        {
+          "option": "它不需要電源"
+        },
+        {
+          "option": "它比標準相機便宜"
+        }
+      ]
+    },
+    {
+      "question": "泛光照明器在深度感測系統中的作用是什麼？",
+      "options": [
+        {
+          "option": "發射寬光束紅外光照亮場景",
+          "is_answer": true
+        },
+        {
+          "option": "拍攝高解析度照片"
+        },
+        {
+          "option": "穩定相機影像"
+        },
+        {
+          "option": "為 AR 體驗錄製音頻"
+        }
+      ]
+    },
+    {
+      "question": "光達在 AR 領域的限制是什麼？",
+      "options": [
+        {
+          "option": "與遠程工業雷射雷達相比，範圍有限",
+          "is_answer": true
+        },
+        {
+          "option": "它需要持續的互聯網連接"
+        },
+        {
+          "option": "不能很好地偵測透明物體"
+        },
+        {
+          "option": "它只能在完全黑暗的情況下工作"
+        }
+      ]
+    },
+    {
+      "question": "「深度圖」代表什麼？",
+      "options": [
+        {
+          "option": "每個像素值代表與感測器的距離的影像",
+          "is_answer": true
+        },
+        {
+          "option": "影像的顏色強度"
+        },
+        {
+          "option": "已安裝的 AR 應用程式列表"
+        },
+        {
+          "option": "用戶位置的地圖"
+        }
+      ]
+    },
+    {
+      "question": "哪個組件負責處理來自 LiDAR 感測器的原始資料？",
+      "options": [
+        {
+          "option": "揚聲器系統"
+        },
+        {
+          "option": "該設備的影像訊號處理器 (ISP) 和神經引擎",
+          "is_answer": true
+        },
+        {
+          "option": "螢幕顯示驅動程式"
+        },
+        {
+          "option": "電池"
+        }
+      ]
+    },
+    {
+      "question": "與標準的基於相機的深度估計相比，使用 LiDAR 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "在不同的照明條件下具有更高的精度和速度",
+          "is_answer": true
+        },
+        {
+          "option": "製造成本更便宜"
+        },
+        {
+          "option": "它提供更高解析度的彩色影像"
+        },
+        {
+          "option": "它消耗更少的電力"
+        }
+      ]
+    },
+    {
+      "question": "AR 背景下的「SLAM」是什麼？",
+      "options": [
+        {
+          "option": "感測器級增強映射"
+        },
+        {
+          "option": "簡單的光分析方法"
+        },
+        {
+          "option": "系統定位和運動"
+        },
+        {
+          "option": "同步定位和測繪",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 感測器如何處理反射表面？",
+      "options": [
+        {
+          "option": "它將它們變成固體"
+        },
+        {
+          "option": "它完全忽略它們"
+        },
+        {
+          "option": "由於光散射，可能很難獲得準確的讀數",
+          "is_answer": true
+        },
+        {
+          "option": "它適用於所有鏡子"
+        }
+      ]
+    },
+    {
+      "question": "結構光系統中「點投影機」的用途是什麼？",
+      "options": [
+        {
+          "option": "測量房間的溫度"
+        },
+        {
+          "option": "相機鏡頭對焦"
+        },
+        {
+          "option": "追蹤使用者的眼球運動"
+        },
+        {
+          "option": "將紅外線點網格投影到場景上",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪些 AR 功能嚴重依賴深度感測資料？",
+      "options": [
+        {
+          "option": "改變背景顏色"
+        },
+        {
+          "option": "基於實體的互動（例如，虛擬球在真實地板上彈跳）",
+          "is_answer": true
+        },
+        {
+          "option": "播放背景音樂"
+        },
+        {
+          "option": "傳簡訊"
+        }
+      ]
+    },
+    {
+      "question": "AR 中即時幾何網格劃分的主要好處是什麼？",
+      "options": [
+        {
+          "option": "它減少了應用程式的大小"
+        },
+        {
+          "option": "它允許虛擬物件與物理環境進行真實的交互",
+          "is_answer": true
+        },
+        {
+          "option": "它使設備充電速度更快"
+        },
+        {
+          "option": "它提高了互聯網速度"
+        }
+      ]
+    },
+    {
+      "question": "Google Glass 首次提供早期採用者是在哪一年？",
+      "options": [
+        {
+          "option": "2013",
+          "is_answer": true
+        },
+        {
+          "option": "2015"
+        },
+        {
+          "option": "2010"
+        },
+        {
+          "option": "2018"
+        }
+      ]
+    },
+    {
+      "question": "雷朋 Meta 智慧眼鏡明顯缺少哪一項功能？",
+      "options": [
+        {
+          "option": "語音助理"
+        },
+        {
+          "option": "音訊揚聲器"
+        },
+        {
+          "option": "一體化顯示",
+          "is_answer": true
+        },
+        {
+          "option": "內建相機"
+        }
+      ]
+    },
+    {
+      "question": "Snap Spectacles 使用什麼光學技術來投影影像？",
+      "options": [
+        {
+          "option": "電子墨水"
+        },
+        {
+          "option": "顯像管"
+        },
+        {
+          "option": "液晶面板"
+        },
+        {
+          "option": "波導",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪家公司與 Meta 合作打造了他們廣受歡迎的智慧眼鏡？",
+      "options": [
+        {
+          "option": "雷朋",
+          "is_answer": true
+        },
+        {
+          "option": "普拉達"
+        },
+        {
+          "option": "古馳"
+        },
+        {
+          "option": "奧克利"
+        }
+      ]
+    },
+    {
+      "question": "雷朋 Meta 眼鏡上的攝影機的主要用途是什麼？",
+      "options": [
+        {
+          "option": "眼球追蹤"
+        },
+        {
+          "option": "夜視儀"
+        },
+        {
+          "option": "視網膜掃描"
+        },
+        {
+          "option": "拍攝照片和影片",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "智慧眼鏡中常用哪種感測器進行頭部追蹤？",
+      "options": [
+        {
+          "option": "蓋革計數器"
+        },
+        {
+          "option": "溫度計"
+        },
+        {
+          "option": "晴雨表"
+        },
+        {
+          "option": "IMU（慣性測量單元）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 在智慧眼鏡中代表什麼？",
+      "options": [
+        {
+          "option": "擴增實境",
+          "is_answer": true
+        },
+        {
+          "option": "人工現實"
+        },
+        {
+          "option": "先進機器人技術"
+        },
+        {
+          "option": "自動路由"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是智慧眼鏡電池壽命的常見挑戰？",
+      "options": [
+        {
+          "option": "外形尺寸小",
+          "is_answer": true
+        },
+        {
+          "option": "螢幕亮度高"
+        },
+        {
+          "option": "重量級"
+        },
+        {
+          "option": "缺乏無線網路"
+        }
+      ]
+    },
+    {
+      "question": "波導技術在AR眼鏡中的主要優點是什麼？",
+      "options": [
+        {
+          "option": "笨重的設計"
+        },
+        {
+          "option": "高功耗"
+        },
+        {
+          "option": "薄而透明的顯示屏",
+          "is_answer": true
+        },
+        {
+          "option": "低解析度"
+        }
+      ]
+    },
+    {
+      "question": "智慧眼鏡常用哪一種輸入法？",
+      "options": [
+        {
+          "option": "滑鼠"
+        },
+        {
+          "option": "語音指令",
+          "is_answer": true
+        },
+        {
+          "option": "實體鍵盤"
+        },
+        {
+          "option": "搖桿"
+        }
+      ]
+    },
+    {
+      "question": "智慧眼鏡中骨傳導音訊的主要用途是什麼？",
+      "options": [
+        {
+          "option": "私密聆聽，不遮擋耳朵",
+          "is_answer": true
+        },
+        {
+          "option": "降噪"
+        },
+        {
+          "option": "錄音"
+        },
+        {
+          "option": "放大外在聲音"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司開發了「眼鏡」品牌？",
+      "options": [
+        {
+          "option": "快照公司",
+          "is_answer": true
+        },
+        {
+          "option": "元"
+        },
+        {
+          "option": "蘋果"
+        },
+        {
+          "option": "Google"
+        }
+      ]
+    },
+    {
+      "question": "有攝影機的智慧眼鏡常見的隱私問題是什麼？",
+      "options": [
+        {
+          "option": "藍牙範圍"
+        },
+        {
+          "option": "資料儲存大小"
+        },
+        {
+          "option": "電池過熱"
+        },
+        {
+          "option": "未經同意對人進行錄音",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Ray-Ban Meta 眼鏡中的「AI」主要幫助什麼？",
+      "options": [
+        {
+          "option": "上下文資訊和分析",
+          "is_answer": true
+        },
+        {
+          "option": "框架調整"
+        },
+        {
+          "option": "鏡片染色"
+        },
+        {
+          "option": "硬體散熱"
+        }
+      ]
+    },
+    {
+      "question": "智慧眼鏡鏡框通常使用哪種材料來保持輕量化？",
+      "options": [
+        {
+          "option": "鋼"
+        },
+        {
+          "option": "TR90 尼龍",
+          "is_answer": true
+        },
+        {
+          "option": "混凝土"
+        },
+        {
+          "option": "鉛"
+        }
+      ]
+    },
+    {
+      "question": "智慧眼鏡上的LED指示燈有什麼作用？",
+      "options": [
+        {
+          "option": "藍牙配對"
+        },
+        {
+          "option": "Wi-Fi 訊號強度"
+        },
+        {
+          "option": "訊號記錄狀態",
+          "is_answer": true
+        },
+        {
+          "option": "充電狀態"
+        }
+      ]
+    },
+    {
+      "question": "智慧眼鏡與手機同步需要哪種連接標準？",
+      "options": [
+        {
+          "option": "紅外線"
+        },
+        {
+          "option": "藍牙",
+          "is_answer": true
+        },
+        {
+          "option": "乙太網路"
+        },
+        {
+          "option": "衛星"
+        }
+      ]
+    },
+    {
+      "question": "「智慧眼鏡」進軍消費市場的首要目標是什麼？",
+      "options": [
+        {
+          "option": "醫療手術"
+        },
+        {
+          "option": "重工業製造"
+        },
+        {
+          "option": "免持數位交互",
+          "is_answer": true
+        },
+        {
+          "option": "完全取代智慧型手機"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是現代智慧眼鏡的共同特徵？",
+      "options": [
+        {
+          "option": "內建麥克風",
+          "is_answer": true
+        },
+        {
+          "option": "內建印表機"
+        },
+        {
+          "option": "內建投影儀"
+        },
+        {
+          "option": "內建硬碟"
+        }
+      ]
+    },
+    {
+      "question": "智慧眼鏡充電盒的用途是什麼？",
+      "options": [
+        {
+          "option": "清潔鏡片"
+        },
+        {
+          "option": "為了防雨"
+        },
+        {
+          "option": "存放眼鏡並為其充電",
+          "is_answer": true
+        },
+        {
+          "option": "儲存數據"
+        }
+      ]
+    },
+    {
+      "question": "HRTF 在空間音訊中代表什麼？",
+      "options": [
+        {
+          "option": "人體共振追蹤濾波器"
+        },
+        {
+          "option": "頭部相關傳遞函數",
+          "is_answer": true
+        },
+        {
+          "option": "高解析度時間頻率"
+        },
+        {
+          "option": "觸覺響應傳輸領域"
+        }
+      ]
+    },
+    {
+      "question": "哪一種物理現象描述了聲波如何與人耳形狀相互作用以提供方向提示？",
+      "options": [
+        {
+          "option": "折射率"
+        },
+        {
+          "option": "聲學共振",
+          "is_answer": true
+        },
+        {
+          "option": "多普勒效應"
+        },
+        {
+          "option": "繞射極限"
+        }
+      ]
+    },
+    {
+      "question": "在 AR 中，將虛擬聲源錨定到固定的實體座標的主要目的是什麼？",
+      "options": [
+        {
+          "option": "當使用者移動時保持空間一致性",
+          "is_answer": true
+        },
+        {
+          "option": "改變聲音的頻率"
+        },
+        {
+          "option": "增加音訊的音量"
+        },
+        {
+          "option": "減少AR設備的電池消耗"
+        }
+      ]
+    },
+    {
+      "question": "哪一個提示主要負責大腦在水平面上定位聲音的能力？",
+      "options": [
+        {
+          "option": "視覺視差"
+        },
+        {
+          "option": "耳間時差 (ITD)",
+          "is_answer": true
+        },
+        {
+          "option": "觸覺回饋"
+        },
+        {
+          "option": "環境本底噪聲"
+        }
+      ]
+    },
+    {
+      "question": "耳廓在空間音頻感知中的作用是什麼？",
+      "options": [
+        {
+          "option": "將數位訊號轉換為類比訊號"
+        },
+        {
+          "option": "放大低頻聲音"
+        },
+        {
+          "option": "過濾聲音以提供垂直定位提示",
+          "is_answer": true
+        },
+        {
+          "option": "追蹤頭部運動"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術對於在 AR 耳機中創建逼真的 3D 音景至關重要？",
+      "options": [
+        {
+          "option": "立體聲聲像"
+        },
+        {
+          "option": "雙耳音頻渲染",
+          "is_answer": true
+        },
+        {
+          "option": "單聲道輸出"
+        },
+        {
+          "option": "低通濾波"
+        }
+      ]
+    },
+    {
+      "question": "當使用者佩戴耳機時，HRTF 設定檔會發生什麼變化？",
+      "options": [
+        {
+          "option": "應用於音訊訊號模擬3D空間",
+          "is_answer": true
+        },
+        {
+          "option": "它被單聲道訊號取代"
+        },
+        {
+          "option": "禁用它以節省處理能力"
+        },
+        {
+          "option": "AR軟體會忽略它"
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了聲源相對於聽者移動時聲音頻率的變化？",
+      "options": [
+        {
+          "option": "相位取消"
+        },
+        {
+          "option": "多普勒效應",
+          "is_answer": true
+        },
+        {
+          "option": "聲學陰影"
+        },
+        {
+          "option": "共振轉移"
+        }
+      ]
+    },
+    {
+      "question": "AR 中的「聲學遮擋」是什麼？",
+      "options": [
+        {
+          "option": "聲音從虛擬牆壁反射"
+        },
+        {
+          "option": "音訊和視訊的同步"
+        },
+        {
+          "option": "AR環境完全安靜"
+        },
+        {
+          "option": "當虛擬物體位於實體物體後方時聲音消音",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼頭部追蹤對於 AR 中的空間音訊很重要？",
+      "options": [
+        {
+          "option": "校準麥克風靈敏度"
+        },
+        {
+          "option": "提高AR顯示的視覺分辨率"
+        },
+        {
+          "option": "提高網路連線速度"
+        },
+        {
+          "option": "當使用者轉動頭部時更新 HRTF 過濾器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是實現 AR 空間音訊的主要挑戰？",
+      "options": [
+        {
+          "option": "無法使用耳機"
+        },
+        {
+          "option": "處理 HRTF 濾波器的計算延遲",
+          "is_answer": true
+        },
+        {
+          "option": "虛擬環境中沒有聲音"
+        },
+        {
+          "option": "缺乏數位音訊文件"
+        }
+      ]
+    },
+    {
+      "question": "什麼是空間音訊中的「近場效應」？",
+      "options": [
+        {
+          "option": "大房間裡的迴聲"
+        },
+        {
+          "option": "兩個揚聲器之間的距離"
+        },
+        {
+          "option": "麥克風裡的風聲"
+        },
+        {
+          "option": "當聲源非常靠近耳朵時聲音感知的變化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一個頻率範圍受外耳（耳廓）形狀的影響最大？",
+      "options": [
+        {
+          "option": "次聲頻率"
+        },
+        {
+          "option": "低頻"
+        },
+        {
+          "option": "高頻",
+          "is_answer": true
+        },
+        {
+          "option": "次低音頻率"
+        }
+      ]
+    },
+    {
+      "question": "AR 中「聲學混響」的用途是什麼？",
+      "options": [
+        {
+          "option": "模擬物理環境的聲學效果",
+          "is_answer": true
+        },
+        {
+          "option": "壓縮音訊檔案大小"
+        },
+        {
+          "option": "使音訊聲音更大"
+        },
+        {
+          "option": "消除背景噪音"
+        }
+      ]
+    },
+    {
+      "question": "在音訊中「雙耳」是什麼意思？",
+      "options": [
+        {
+          "option": "用兩隻耳朵錄製或再現聲音",
+          "is_answer": true
+        },
+        {
+          "option": "一種數位音訊壓縮"
+        },
+        {
+          "option": "僅使用一個麥克風"
+        },
+        {
+          "option": "僅透過揚聲器播放的聲音"
+        }
+      ]
+    },
+    {
+      "question": "哪個因素通常不用於計算空間音訊定位？",
+      "options": [
+        {
+          "option": "耳間電平差"
+        },
+        {
+          "option": "頭部相關傳遞函數"
+        },
+        {
+          "option": "耳間時差"
+        },
+        {
+          "option": "虛擬物體的顏色",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 遊戲中空間音訊的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "更快的遊戲載入時間"
+        },
+        {
+          "option": "改進的圖形渲染"
+        },
+        {
+          "option": "較低的硬體需求"
+        },
+        {
+          "option": "增強沉浸感與情境意識",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "HRTF 如何幫助垂直聲音定位？",
+      "options": [
+        {
+          "option": "透過改變聲音的音量"
+        },
+        {
+          "option": "透過增加低音響應"
+        },
+        {
+          "option": "透過使用光感測器"
+        },
+        {
+          "option": "透過根據海拔修改頻譜",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是「耳間高度差」(ILD)？",
+      "options": [
+        {
+          "option": "兩耳之間的時間延遲"
+        },
+        {
+          "option": "音調的差異"
+        },
+        {
+          "option": "揚聲器音質的差異"
+        },
+        {
+          "option": "兩耳之間聲音強度的差異",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個設備組件對於行動 AR 中準確的空間音訊至關重要？",
+      "options": [
+        {
+          "option": "相機鏡頭光圈"
+        },
+        {
+          "option": "電池容量"
+        },
+        {
+          "option": "螢幕亮度感應器"
+        },
+        {
+          "option": "IMU（慣性測量單元）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在製造過程中使用 AR 進行免持組裝指南的主要好處是什麼？",
+      "options": [
+        {
+          "option": "紙本說明書的要求"
+        },
+        {
+          "option": "裝配速度較慢"
+        },
+        {
+          "option": "降低技術人員錯誤率",
+          "is_answer": true
+        },
+        {
+          "option": "工具的物理重量增加"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司因使用 AR 進行複雜線束組裝而聞名？",
+      "options": [
+        {
+          "option": "蘋果"
+        },
+        {
+          "option": "麥當勞"
+        },
+        {
+          "option": "Netflix"
+        },
+        {
+          "option": "波音公司",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 疊加在工業維護中的主要用途是什麼？",
+      "options": [
+        {
+          "option": "將數位資訊投射到實體設備上",
+          "is_answer": true
+        },
+        {
+          "option": "自動對機器進行物理修復"
+        },
+        {
+          "option": "錄製音訊用於培訓目的"
+        },
+        {
+          "option": "遮擋技術人員對機器的視線"
+        }
+      ]
+    },
+    {
+      "question": "現場服務中的免持 AR 通常使用哪些硬體？",
+      "options": [
+        {
+          "option": "標準桌上型電腦"
+        },
+        {
+          "option": "傳統固定電話"
+        },
+        {
+          "option": "智慧眼鏡或AR耳機",
+          "is_answer": true
+        },
+        {
+          "option": "紙質藍圖"
+        }
+      ]
+    },
+    {
+      "question": "AR 如何減少現場服務的出差需求？",
+      "options": [
+        {
+          "option": "透過讓機器自我修復"
+        },
+        {
+          "option": "透過啟用遠端故障排除",
+          "is_answer": true
+        },
+        {
+          "option": "透過減少工廠中的機器數量"
+        },
+        {
+          "option": "透過將技術人員傳送到現場"
+        }
+      ]
+    },
+    {
+      "question": "與傳統手動相比，AR 導引組裝的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "缺乏更新"
+        },
+        {
+          "option": "物理雜亂增加"
+        },
+        {
+          "option": "印刷成本較高"
+        },
+        {
+          "option": "即時視覺引導",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以讓專家利用技術人員的視野？",
+      "options": [
+        {
+          "option": "虛擬實境"
+        },
+        {
+          "option": "AR遠端標註",
+          "is_answer": true
+        },
+        {
+          "option": "人工智慧"
+        },
+        {
+          "option": "雲端運算"
+        }
+      ]
+    },
+    {
+      "question": "在工業環境中實施 AR 時常見的挑戰是什麼？",
+      "options": [
+        {
+          "option": "物理空間太大"
+        },
+        {
+          "option": "電池壽命過長"
+        },
+        {
+          "option": "缺乏數字數據"
+        },
+        {
+          "option": "連接和頻寬要求",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 如何改善新技術人員的訓練？",
+      "options": [
+        {
+          "option": "透過限制他們使用設備"
+        },
+        {
+          "option": "強迫他們閱讀長篇教科書"
+        },
+        {
+          "option": "刪除所有安全協議"
+        },
+        {
+          "option": "透過提供互動式、沉浸式學習",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR工業應用中的「免持」意味著什麼？",
+      "options": [
+        {
+          "option": "無電運行"
+        },
+        {
+          "option": "無需軟體即可操作"
+        },
+        {
+          "option": "無人操作"
+        },
+        {
+          "option": "無需手持設備即可操作",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 AR 在現場服務中改進的關鍵指標？",
+      "options": [
+        {
+          "option": "首次修復率",
+          "is_answer": true
+        },
+        {
+          "option": "茶歇次數"
+        },
+        {
+          "option": "紙張消耗"
+        },
+        {
+          "option": "辦公室租金成本"
+        }
+      ]
+    },
+    {
+      "question": "「數位孿生」在 AR 輔助維護中的作用是什麼？",
+      "options": [
+        {
+          "option": "清潔機器"
+        },
+        {
+          "option": "完全替換物理機"
+        },
+        {
+          "option": "提供用於模擬的虛擬副本",
+          "is_answer": true
+        },
+        {
+          "option": "儲存實體備件"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 AR 對於複雜的佈線任務非常有效？",
+      "options": [
+        {
+          "option": "它會阻止機器啟動"
+        },
+        {
+          "option": "它消除了對電力的需求"
+        },
+        {
+          "option": "它使電線看不見"
+        },
+        {
+          "option": "它突出顯示了精確的連接點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在工業環境中使用 AR 的常見安全優勢是什麼？",
+      "options": [
+        {
+          "option": "忽略機器警報"
+        },
+        {
+          "option": "拆除所有安全裝備"
+        },
+        {
+          "option": "增加人身危險"
+        },
+        {
+          "option": "危險視覺警告",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR如何在現場服務期間協助庫存管理？",
+      "options": [
+        {
+          "option": "對技術人員隱藏庫存"
+        },
+        {
+          "option": "透過視覺識別來識別零件",
+          "is_answer": true
+        },
+        {
+          "option": "透過刪除庫存資料庫"
+        },
+        {
+          "option": "透過手動計算每個項目"
+        }
+      ]
+    },
+    {
+      "question": "遠距專家協助的主要目標是什麼？",
+      "options": [
+        {
+          "option": "讓專家來做體力勞動"
+        },
+        {
+          "option": "增加現場技術人員數量"
+        },
+        {
+          "option": "無需出差即可更快解決問題",
+          "is_answer": true
+        },
+        {
+          "option": "降低維修品質"
+        }
+      ]
+    },
+    {
+      "question": "AR 的哪個功能對於逐步組裝最有用？",
+      "options": [
+        {
+          "option": "實體部件上的數位覆蓋",
+          "is_answer": true
+        },
+        {
+          "option": "自動發送電子郵件"
+        },
+        {
+          "option": "背景音樂播放"
+        },
+        {
+          "option": "社群媒體整合"
+        }
+      ]
+    },
+    {
+      "question": "AR 背景下的「平視」顯示器是什麼？",
+      "options": [
+        {
+          "option": "需要滑鼠的顯示器"
+        },
+        {
+          "option": "顯示在使用者視線範圍內的信息",
+          "is_answer": true
+        },
+        {
+          "option": "隱藏在視圖之外的顯示器"
+        },
+        {
+          "option": "僅在黑暗中工作的顯示器"
+        }
+      ]
+    },
+    {
+      "question": "AR 對技術人員訓練時間有何影響？",
+      "options": [
+        {
+          "option": "這使得訓練變得不可能"
+        },
+        {
+          "option": "對訓練時間沒有影響"
+        },
+        {
+          "option": "它增加了訓練時間"
+        },
+        {
+          "option": "它顯著減少了訓練時間",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在手術期間將 3D CT 掃描直接投影到患者解剖結構的主要好處是什麼？",
+      "options": [
+        {
+          "option": "增強外科醫師的空間意識",
+          "is_answer": true
+        },
+        {
+          "option": "提升手術速度"
+        },
+        {
+          "option": "無需手術工具"
+        },
+        {
+          "option": "減少麻醉需求"
+        }
+      ]
+    },
+    {
+      "question": "AccuVein 等靜脈查找器通常使用哪種技術來視覺化皮下靜脈？",
+      "options": [
+        {
+          "option": "磁振造影"
+        },
+        {
+          "option": "X射線輻射"
+        },
+        {
+          "option": "近紅外光",
+          "is_answer": true
+        },
+        {
+          "option": "超音波"
+        }
+      ]
+    },
+    {
+      "question": "AR手術模擬器如何改善醫學生的訓練？",
+      "options": [
+        {
+          "option": "透過降低醫院電力成本"
+        },
+        {
+          "option": "完全取代醫學教科書"
+        },
+        {
+          "option": "透過提供無風險的練習環境",
+          "is_answer": true
+        },
+        {
+          "option": "透過自動執行手術"
+        }
+      ]
+    },
+    {
+      "question": "「手術導航」系統的主要用途是什麼？",
+      "options": [
+        {
+          "option": "引導與病患解剖結構相關的器械",
+          "is_answer": true
+        },
+        {
+          "option": "手術室消毒"
+        },
+        {
+          "option": "管理醫院病患記錄"
+        },
+        {
+          "option": "監測患者心率"
+        }
+      ]
+    },
+    {
+      "question": "哪種設備經常用於透過突出靜脈來輔助放血？",
+      "options": [
+        {
+          "option": "精確靜脈",
+          "is_answer": true
+        },
+        {
+          "option": "脈搏血氧儀"
+        },
+        {
+          "option": "核磁共振掃描儀"
+        },
+        {
+          "option": "心電圖"
+        }
+      ]
+    },
+    {
+      "question": "實施 AR 進行即時手術指導的關鍵挑戰是什麼？",
+      "options": [
+        {
+          "option": "缺乏網路存取"
+        },
+        {
+          "option": "病患隱私法"
+        },
+        {
+          "option": "手術衣成本高"
+        },
+        {
+          "option": "影像配準延遲",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR手術中的「影像配準」指的是什麼？",
+      "options": [
+        {
+          "option": "將圖像儲存到資料庫"
+        },
+        {
+          "option": "在醫院登記患者"
+        },
+        {
+          "option": "列印 3D 模型"
+        },
+        {
+          "option": "將虛擬影像與物理解剖結構對齊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 AR 在外科手術訓練的優勢？",
+      "options": [
+        {
+          "option": "減少對外科醫師的需求"
+        },
+        {
+          "option": "可重複的複雜場景",
+          "is_answer": true
+        },
+        {
+          "option": "消除人為錯誤"
+        },
+        {
+          "option": "增加手術時間"
+        }
+      ]
+    },
+    {
+      "question": "AR 手術耳機中常用哪種類型的顯示器？",
+      "options": [
+        {
+          "option": "光學透視顯示",
+          "is_answer": true
+        },
+        {
+          "option": "不透明VR顯示器"
+        },
+        {
+          "option": "標準電腦顯示器"
+        },
+        {
+          "option": "投影機螢幕"
+        }
+      ]
+    },
+    {
+      "question": "AR如何輔助微創手術？",
+      "options": [
+        {
+          "option": "用機器人取代外科醫生"
+        },
+        {
+          "option": "透過冷卻手術部位"
+        },
+        {
+          "option": "透過提供內部結構的“X 射線視覺”",
+          "is_answer": true
+        },
+        {
+          "option": "透過為患者提供音樂"
+        }
+      ]
+    },
+    {
+      "question": "標記在 AR 手術導航中的作用是什麼？",
+      "options": [
+        {
+          "option": "為外科醫生提供照明"
+        },
+        {
+          "option": "給手術器械貼上標籤"
+        },
+        {
+          "option": "追蹤工具和解剖結構的位置",
+          "is_answer": true
+        },
+        {
+          "option": "為合法目的記錄手術"
+        }
+      ]
+    },
+    {
+      "question": "哪個醫學領域從基於 AR 的手術導航中獲益最多？",
+      "options": [
+        {
+          "option": "神經外科",
+          "is_answer": true
+        },
+        {
+          "option": "一般牙科"
+        },
+        {
+          "option": "驗光"
+        },
+        {
+          "option": "皮膚科"
+        }
+      ]
+    },
+    {
+      "question": "將 AR 與 CT 掃描整合的主要目標是什麼？",
+      "options": [
+        {
+          "option": "將診斷數據疊加到患者身上",
+          "is_answer": true
+        },
+        {
+          "option": "刪除 CT 掃描文件"
+        },
+        {
+          "option": "將 CT 掃描列印在紙上"
+        },
+        {
+          "option": "將掃描件透過電子郵件發送給患者"
+        }
+      ]
+    },
+    {
+      "question": "為什麼延遲是 AR 手術系統中的關鍵問題？",
+      "options": [
+        {
+          "option": "它可能會導致虛擬物體與真實物體之間的錯位",
+          "is_answer": true
+        },
+        {
+          "option": "它使耳機太重"
+        },
+        {
+          "option": "它會增加電池消耗"
+        },
+        {
+          "option": "它阻止外科醫生說話"
+        }
+      ]
+    },
+    {
+      "question": "手術模擬器中的「觸覺回饋」提供什麼？",
+      "options": [
+        {
+          "option": "觸覺和阻力感",
+          "is_answer": true
+        },
+        {
+          "option": "視覺警報"
+        },
+        {
+          "option": "患者體溫數據"
+        },
+        {
+          "option": "聽覺警告"
+        }
+      ]
+    },
+    {
+      "question": "AR 在醫學教育的常見應用有哪些？",
+      "options": [
+        {
+          "option": "解剖可視化",
+          "is_answer": true
+        },
+        {
+          "option": "保險處理"
+        },
+        {
+          "option": "醫院計費"
+        },
+        {
+          "option": "病人安排"
+        }
+      ]
+    },
+    {
+      "question": "使用 AR 進行靜脈可視化的主要優點是什麼？",
+      "options": [
+        {
+          "option": "降低針頭成本"
+        },
+        {
+          "option": "更快的血液凝固"
+        },
+        {
+          "option": "提高靜脈穿刺的成功率",
+          "is_answer": true
+        },
+        {
+          "option": "減少血液檢查的需要"
+        }
+      ]
+    },
+    {
+      "question": "AR如何提升手術精度？",
+      "options": [
+        {
+          "option": "透過讓外科醫生更快"
+        },
+        {
+          "option": "透過減少照明需求"
+        },
+        {
+          "option": "透過提供即時指導覆蓋",
+          "is_answer": true
+        },
+        {
+          "option": "透過自動清潔傷口"
+        }
+      ]
+    },
+    {
+      "question": "AR 手術中的「數位孿生」是什麼？",
+      "options": [
+        {
+          "option": "第二手術室"
+        },
+        {
+          "option": "一套重複的手術工具"
+        },
+        {
+          "option": "患者解剖結構的虛擬複製品",
+          "is_answer": true
+        },
+        {
+          "option": "後備外科醫生"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以讓外科醫師透過皮膚定位靜脈？",
+      "options": [
+        {
+          "option": "紅外線靜脈照明",
+          "is_answer": true
+        },
+        {
+          "option": "X射線影像"
+        },
+        {
+          "option": "雷射手術"
+        },
+        {
+          "option": "熱掃描"
+        }
+      ]
+    },
+    {
+      "question": "與原生 AR 應用程式相比，WebAR 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "無需互聯網即可運作"
+        },
+        {
+          "option": "更高的圖形保真度"
+        },
+        {
+          "option": "使用更少的電池"
+        },
+        {
+          "option": "無需安裝應用程式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebAR 中的 3D 模型通常使用哪一種文件格式？",
+      "options": [
+        {
+          "option": "DOCX"
+        },
+        {
+          "option": "GLTF",
+          "is_answer": true
+        },
+        {
+          "option": "執行檔"
+        },
+        {
+          "option": "MP3"
+        }
+      ]
+    },
+    {
+      "question": "哪個平台因無需應用程式即可提供 WebAR 解決方案而廣為人知？",
+      "options": [
+        {
+          "option": "Adobe Photoshop"
+        },
+        {
+          "option": "Spotify"
+        },
+        {
+          "option": "第八堵牆",
+          "is_answer": true
+        },
+        {
+          "option": "微軟Excel"
+        }
+      ]
+    },
+    {
+      "question": "哪個 API 是在網路上實現 AR 和 VR 體驗的標準？",
+      "options": [
+        {
+          "option": "直接X"
+        },
+        {
+          "option": "伏爾甘"
+        },
+        {
+          "option": "WebXR 裝置 API",
+          "is_answer": true
+        },
+        {
+          "option": "OpenGL"
+        }
+      ]
+    },
+    {
+      "question": "iOS 裝置上的 AR Quick Look 主要使用哪種檔案格式？",
+      "options": [
+        {
+          "option": "巴布亞紐幾內亞"
+        },
+        {
+          "option": "美元Z",
+          "is_answer": true
+        },
+        {
+          "option": "郵遞區號"
+        },
+        {
+          "option": "PDF"
+        }
+      ]
+    },
+    {
+      "question": "使用者存取 WebAR 內容的關鍵要求是什麼？",
+      "options": [
+        {
+          "option": "VR耳機"
+        },
+        {
+          "option": "高階遊戲電腦"
+        },
+        {
+          "option": "網路瀏覽器",
+          "is_answer": true
+        },
+        {
+          "option": "特定的應用程式商店帳戶"
+        }
+      ]
+    },
+    {
+      "question": "WebAR 通常使用哪種感測器來追蹤裝置的位置？",
+      "options": [
+        {
+          "option": "相機和陀螺儀",
+          "is_answer": true
+        },
+        {
+          "option": "無線網路"
+        },
+        {
+          "option": "麥克風"
+        },
+        {
+          "option": "藍牙"
+        }
+      ]
+    },
+    {
+      "question": "在 WebAR 上下文中「AR」代表什麼？",
+      "options": [
+        {
+          "option": "進階渲染"
+        },
+        {
+          "option": "擴增實境",
+          "is_answer": true
+        },
+        {
+          "option": "人工機器人"
+        },
+        {
+          "option": "自動回應"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 WebAR 被認為比原生 AR 更容易存取？",
+      "options": [
+        {
+          "option": "無需互聯網"
+        },
+        {
+          "option": "離線能力"
+        },
+        {
+          "option": "更好的性能"
+        },
+        {
+          "option": "降低用戶摩擦",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 WebAR 面臨的常見挑戰？",
+      "options": [
+        {
+          "option": "應用程式太多"
+        },
+        {
+          "option": "缺乏網路"
+        },
+        {
+          "option": "硬體重量"
+        },
+        {
+          "option": "瀏覽器相容性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WebXR 設備 API 的主要作用是什麼？",
+      "options": [
+        {
+          "option": "編輯 3D 模型"
+        },
+        {
+          "option": "壓縮影像"
+        },
+        {
+          "option": "將網頁內容連接到 AR/VR 硬體",
+          "is_answer": true
+        },
+        {
+          "option": "管理用戶密碼"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術允許 WebAR 將數位物件疊加到現實世界上？",
+      "options": [
+        {
+          "option": "區塊鏈"
+        },
+        {
+          "option": "人工智慧"
+        },
+        {
+          "option": "電腦視覺",
+          "is_answer": true
+        },
+        {
+          "option": "雲端運算"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「無標記」WebAR 體驗？",
+      "options": [
+        {
+          "option": "使用二維碼"
+        },
+        {
+          "option": "需要列印目標"
+        },
+        {
+          "option": "使用 GPS 追蹤器"
+        },
+        {
+          "option": "在沒有實體影像的情況下追蹤表面",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个浏览器功能对于 WebAR 的运行至关重要？",
+      "options": [
+        {
+          "option": "列印能力"
+        },
+        {
+          "option": "相機訪問",
+          "is_answer": true
+        },
+        {
+          "option": "文件下載歷史記錄"
+        },
+        {
+          "option": "書籤同步"
+        }
+      ]
+    },
+    {
+      "question": "将 glTF 用于 WebAR 的主要好处是什么？",
+      "options": [
+        {
+          "option": "高效率的載入和渲染",
+          "is_answer": true
+        },
+        {
+          "option": "專有加密"
+        },
+        {
+          "option": "文件大小高"
+        },
+        {
+          "option": "僅適用於桌面"
+        }
+      ]
+    },
+    {
+      "question": "使用者通常如何觸發 WebAR 體驗？",
+      "options": [
+        {
+          "option": "點擊連結或掃描二維碼",
+          "is_answer": true
+        },
+        {
+          "option": "安裝軟體更新"
+        },
+        {
+          "option": "建立新帳戶"
+        },
+        {
+          "option": "重啟手機"
+        }
+      ]
+    },
+    {
+      "question": "SLAM在WebAR中的主要功能是什麼？",
+      "options": [
+        {
+          "option": "簡單的語言和數學"
+        },
+        {
+          "option": "同步定位和測繪",
+          "is_answer": true
+        },
+        {
+          "option": "安全性連結驗證方法"
+        },
+        {
+          "option": "系統級存取管理"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 WebAR 的常見用例？",
+      "options": [
+        {
+          "option": "編寫長文檔"
+        },
+        {
+          "option": "傳送電子郵件"
+        },
+        {
+          "option": "管理電子表格"
+        },
+        {
+          "option": "虛擬產品試穿",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "當使用者在 WebAR 會話中關閉瀏覽器時會發生什麼？",
+      "options": [
+        {
+          "option": "模型保存到雲端"
+        },
+        {
+          "option": "AR體驗結束",
+          "is_answer": true
+        },
+        {
+          "option": "該應用程式在背景繼續運行"
+        },
+        {
+          "option": "手機重啟"
+        }
+      ]
+    },
+    {
+      "question": "WebAR 主要設計用於在哪種類型的裝置上運行？",
+      "options": [
+        {
+          "option": "類比手錶"
+        },
+        {
+          "option": "桌上型印表機"
+        },
+        {
+          "option": "行動裝置",
+          "is_answer": true
+        },
+        {
+          "option": "智慧冰箱"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 在汽車領域的主要用途是什麼？",
+      "options": [
+        {
+          "option": "用數位顯示器代替汽車發動機"
+        },
+        {
+          "option": "開車時為駕駛播放電影"
+        },
+        {
+          "option": "自動駕駛車輛"
+        },
+        {
+          "option": "將導航提示直接投射到擋風玻璃上",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種技術允許 Google 地圖即時視圖在現實世界上疊加方向？",
+      "options": [
+        {
+          "option": "視覺定位系統（VPS）",
+          "is_answer": true
+        },
+        {
+          "option": "衛星無線電訊號"
+        },
+        {
+          "option": "紅外線熱成像"
+        },
+        {
+          "option": "藍牙接近感測器"
+        }
+      ]
+    },
+    {
+      "question": "使用 AR HUD 取代智慧型手機螢幕的主要安全優勢是什麼？",
+      "options": [
+        {
+          "option": "它減輕了車輛的重量"
+        },
+        {
+          "option": "它消除了對方向盤的需要"
+        },
+        {
+          "option": "司機的眼睛始終注視著路面",
+          "is_answer": true
+        },
+        {
+          "option": "它增加了汽車的最高速度"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 需要什麼感測器才能將導航箭頭與道路對齊？",
+      "options": [
+        {
+          "option": "相機和 IMU（慣性測量單元）",
+          "is_answer": true
+        },
+        {
+          "option": "麥克風"
+        },
+        {
+          "option": "輪胎壓力感知器"
+        },
+        {
+          "option": "車廂溫度感測器"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 技術中的「視野」(FOV) 指的是什麼？",
+      "options": [
+        {
+          "option": "導航箭頭的亮度"
+        },
+        {
+          "option": "網路連線速度"
+        },
+        {
+          "option": "透過顯示器看到的可觀察世界的範圍",
+          "is_answer": true
+        },
+        {
+          "option": "本車與前車之間的距離"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 AR HUD 在明亮陽光下面臨的常見挑戰？",
+      "options": [
+        {
+          "option": "引擎過熱"
+        },
+        {
+          "option": "保持高對比度和可見度",
+          "is_answer": true
+        },
+        {
+          "option": "油耗增加"
+        },
+        {
+          "option": "GPS 訊號遺失"
+        }
+      ]
+    },
+    {
+      "question": "Google 地圖中「即時視圖」的主要功能是什麼？",
+      "options": [
+        {
+          "option": "即時傳輸交通新聞"
+        },
+        {
+          "option": "錄製周圍環境的視頻"
+        },
+        {
+          "option": "使用 AR 實時提供步行路線",
+          "is_answer": true
+        },
+        {
+          "option": "顯示全世界的 3D 衛星影像"
+        }
+      ]
+    },
+    {
+      "question": "為什麼低延遲對於 AR 導航系統至關重要？",
+      "options": [
+        {
+          "option": "縮小 HUD 單元的尺寸"
+        },
+        {
+          "option": "確保虛擬物件與現實世界保持鎖定",
+          "is_answer": true
+        },
+        {
+          "option": "提升語音提示的音質"
+        },
+        {
+          "option": "為了節省電池壽命"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 中的「虛擬影像距離」是什麼？",
+      "options": [
+        {
+          "option": "駕駛者與擋風玻璃之間的物理距離"
+        },
+        {
+          "option": "汽車一秒鐘行駛的距離"
+        },
+        {
+          "option": "藍牙連線範圍"
+        },
+        {
+          "option": "AR 投影看起來漂浮的視距",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個元件負責產生 AR HUD 投影的光線？",
+      "options": [
+        {
+          "option": "圖片生成單元 (PGU)",
+          "is_answer": true
+        },
+        {
+          "option": "擋風玻璃"
+        },
+        {
+          "option": "引擎控制模組"
+        },
+        {
+          "option": "方向盤感應器"
+        }
+      ]
+    },
+    {
+      "question": "使用 AR 進行行人導航的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "它允許用戶邊走路邊玩遊戲"
+        },
+        {
+          "option": "它讓手機變得更輕"
+        },
+        {
+          "option": "它幫助用戶在複雜的城市環境中定位自己",
+          "is_answer": true
+        },
+        {
+          "option": "它取代了指南針的需要"
+        }
+      ]
+    },
+    {
+      "question": "某些 AR HUD 系統中「組合器」的功能是什麼？",
+      "options": [
+        {
+          "option": "將影像反射到駕駛者眼睛的透明表面",
+          "is_answer": true
+        },
+        {
+          "option": "結合 GPS 和 Wi-Fi 訊號的設備"
+        },
+        {
+          "option": "HUD投影機的冷卻系統"
+        },
+        {
+          "option": "合併兩個不同地圖的軟體"
+        }
+      ]
+    },
+    {
+      "question": "AR導航如何改善車道導引？",
+      "options": [
+        {
+          "option": "透過直接在駕駛者應走的車道上繪製箭頭",
+          "is_answer": true
+        },
+        {
+          "option": "透過改變汽車油漆的顏色"
+        },
+        {
+          "option": "錯過轉彎時播放大聲的音樂"
+        },
+        {
+          "option": "透過自動煞車汽車"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 校準的常見要求是什麼？",
+      "options": [
+        {
+          "option": "每小時更新汽車軟體"
+        },
+        {
+          "option": "每天清潔汽車外部"
+        },
+        {
+          "option": "將投影與駕駛者眼睛位置對齊",
+          "is_answer": true
+        },
+        {
+          "option": "連接至 5G 網路"
+        }
+      ]
+    },
+    {
+      "question": "現代 AR HUD 中經常使用哪種類型的顯示技術？",
+      "options": [
+        {
+          "option": "DLP（數位光處理）或 LCoS",
+          "is_answer": true
+        },
+        {
+          "option": "CRT（陰極射線管）"
+        },
+        {
+          "option": "等離子顯示器"
+        },
+        {
+          "option": "電子墨水顯示器"
+        }
+      ]
+    },
+    {
+      "question": "AR HUD 中「資訊過載」的主要風險是什麼？",
+      "options": [
+        {
+          "option": "導致車子突然停下來"
+        },
+        {
+          "option": "增加儀表板重量"
+        },
+        {
+          "option": "分散駕駛員對道路的注意力",
+          "is_answer": true
+        },
+        {
+          "option": "降低顯示器的亮度"
+        }
+      ]
+    },
+    {
+      "question": "在 AR 導航中，「SLAM」代表什麼？",
+      "options": [
+        {
+          "option": "系統級分析模組"
+        },
+        {
+          "option": "同步定位和測繪",
+          "is_answer": true
+        },
+        {
+          "option": "感測器位置和映射"
+        },
+        {
+          "option": "限速及自動監控"
+        }
+      ]
+    },
+    {
+      "question": "為什麼配備 AR HUD 的汽車的擋風玻璃經常經過特殊塗層？",
+      "options": [
+        {
+          "option": "為了讓玻璃防彈"
+        },
+        {
+          "option": "改善投影影像的反射",
+          "is_answer": true
+        },
+        {
+          "option": "為了防止車髒"
+        },
+        {
+          "option": "改變天空的顏色"
+        }
+      ]
+    },
+    {
+      "question": "使用AR進行隧道導航有什麼好處？",
+      "options": [
+        {
+          "option": "即使 GPS 訊號較弱也能提供指導",
+          "is_answer": true
+        },
+        {
+          "option": "它會自動提高車速"
+        },
+        {
+          "option": "它會播放音樂讓駕駛保持清醒"
+        },
+        {
+          "option": "它使隧道燈更亮"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 AR 導航的關鍵功能？",
+      "options": [
+        {
+          "option": "純音頻導航，沒有視覺提示"
+        },
+        {
+          "option": "簡單的 2D 地圖滾動"
+        },
+        {
+          "option": "疊加在真實環境上的上下文感知方向",
+          "is_answer": true
+        },
+        {
+          "option": "純文字說明"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術允許宜家商場將家具按照真實比例放置在用戶家中？",
+      "options": [
+        {
+          "option": "QR 圖碼掃描"
+        },
+        {
+          "option": "GPS追蹤"
+        },
+        {
+          "option": "ARKit/ARCore平面偵測",
+          "is_answer": true
+        },
+        {
+          "option": "雲端運算"
+        }
+      ]
+    },
+    {
+      "question": "對於歐萊雅等品牌來說，虛擬試妝的主要好處是什麼？",
+      "options": [
+        {
+          "option": "增強客戶信心並減少退貨",
+          "is_answer": true
+        },
+        {
+          "option": "完全取代實體店面"
+        },
+        {
+          "option": "降低網路速度"
+        },
+        {
+          "option": "消除對相機的需求"
+        }
+      ]
+    },
+    {
+      "question": "哪一個感測器對於 AR 應用繪製實體環境地圖最為關鍵？",
+      "options": [
+        {
+          "option": "麥克風"
+        },
+        {
+          "option": "相機和深度感測器",
+          "is_answer": true
+        },
+        {
+          "option": "藍牙"
+        },
+        {
+          "option": "揚聲器"
+        }
+      ]
+    },
+    {
+      "question": "「虛擬試穿」（VTO）主要依靠什麼來將數位物品疊加到使用者身上？",
+      "options": [
+        {
+          "option": "電腦視覺和臉部跟踪",
+          "is_answer": true
+        },
+        {
+          "option": "磁振造影"
+        },
+        {
+          "option": "熱成像"
+        },
+        {
+          "option": "無線電波"
+        }
+      ]
+    },
+    {
+      "question": "在虛擬鞋碼測量中，使用 AR 的主要目標是什麼？",
+      "options": [
+        {
+          "option": "準確的足部測量，減少尺寸誤差",
+          "is_answer": true
+        },
+        {
+          "option": "增加鞋子的重量"
+        },
+        {
+          "option": "改變鞋子顏色"
+        },
+        {
+          "option": "追蹤用戶的位置"
+        }
+      ]
+    },
+    {
+      "question": "AR 中實體物件的數位表示形式是什麼？",
+      "options": [
+        {
+          "option": "音訊檔案"
+        },
+        {
+          "option": "試算表"
+        },
+        {
+          "option": "二維文字"
+        },
+        {
+          "option": "3D模型",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 AR 零售應用面臨的常見挑戰？",
+      "options": [
+        {
+          "option": "光照條件和表面紋理",
+          "is_answer": true
+        },
+        {
+          "option": "螢幕亮度"
+        },
+        {
+          "option": "缺乏網路"
+        },
+        {
+          "option": "電池使用情況"
+        }
+      ]
+    },
+    {
+      "question": "在 AR 零售背景下，「遮擋」意味著什麼？",
+      "options": [
+        {
+          "option": "螢幕關閉"
+        },
+        {
+          "option": "應用程式崩潰"
+        },
+        {
+          "option": "物體消失"
+        },
+        {
+          "option": "數位物件隱藏在現實世界物件後面",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼零售商要使用 AR 進行家具視覺化？",
+      "options": [
+        {
+          "option": "隱藏產品缺陷"
+        },
+        {
+          "option": "幫助客戶在自己的空間中視覺化產品",
+          "is_answer": true
+        },
+        {
+          "option": "提高物品價格"
+        },
+        {
+          "option": "追蹤用戶的銀行詳細信息"
+        }
+      ]
+    },
+    {
+      "question": "哪些行動平台為開發者提供ARKit？",
+      "options": [
+        {
+          "option": "iOS（蘋果）",
+          "is_answer": true
+        },
+        {
+          "option": "作業系統"
+        },
+        {
+          "option": "Linux"
+        },
+        {
+          "option": "窗戶"
+        }
+      ]
+    },
+    {
+      "question": "「SLAM」在 AR 中的主要作用是什麼？",
+      "options": [
+        {
+          "option": "同步定位和測繪",
+          "is_answer": true
+        },
+        {
+          "option": "簡單的定位和移動"
+        },
+        {
+          "option": "系統光與運動"
+        },
+        {
+          "option": "標準佈局和測量"
+        }
+      ]
+    },
+    {
+      "question": "虛擬試穿對環境有哪些好處？",
+      "options": [
+        {
+          "option": "耗電量較高"
+        },
+        {
+          "option": "塑膠用量增加"
+        },
+        {
+          "option": "更多紙張浪費"
+        },
+        {
+          "option": "透過減少產品退貨減少碳足跡",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 應用程式要在智慧型手機上運行需要什麼？",
+      "options": [
+        {
+          "option": "相機和運動感應器",
+          "is_answer": true
+        },
+        {
+          "option": "印表機一台"
+        },
+        {
+          "option": "固定電話連接"
+        },
+        {
+          "option": "實體鍵盤"
+        }
+      ]
+    },
+    {
+      "question": "AR如何增強網上購物體驗？",
+      "options": [
+        {
+          "option": "透過讓網站變慢"
+        },
+        {
+          "option": "透過刪除所有影像"
+        },
+        {
+          "option": "透過彌合線上和線下購物之間的差距",
+          "is_answer": true
+        },
+        {
+          "option": "透過強迫使用者造訪商店"
+        }
+      ]
+    },
+    {
+      "question": "「無標記 AR」的目的是什麼？",
+      "options": [
+        {
+          "option": "停用相機"
+        },
+        {
+          "option": "無需特定影像目標即可追蹤物體",
+          "is_answer": true
+        },
+        {
+          "option": "要求在地板上有物理標記"
+        },
+        {
+          "option": "僅使用 QR 碼"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司以其基於 AR 的家具放置應用程式而聞名？",
+      "options": [
+        {
+          "option": "Netflix"
+        },
+        {
+          "option": "IKEA",
+          "is_answer": true
+        },
+        {
+          "option": "推特"
+        },
+        {
+          "option": "Spotify"
+        }
+      ]
+    },
+    {
+      "question": "使用 AR 進行虛擬鞋碼測量的主要優點是什麼？",
+      "options": [
+        {
+          "option": "讓鞋子看起來很貴"
+        },
+        {
+          "option": "增加運輸成本"
+        },
+        {
+          "option": "減少購買前是否適當的不確定性",
+          "is_answer": true
+        },
+        {
+          "option": "改變鞋子設計"
+        }
+      ]
+    },
+    {
+      "question": "AR 零售背景下的「數位孿生」是什麼？",
+      "options": [
+        {
+          "option": "輔助相機"
+        },
+        {
+          "option": "應用程式的備份"
+        },
+        {
+          "option": "用戶電話的副本"
+        },
+        {
+          "option": "實體產品的虛擬複製品",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是常見的 AR 零售功能？",
+      "options": [
+        {
+          "option": "虛擬試戴眼鏡",
+          "is_answer": true
+        },
+        {
+          "option": "播放離線音樂"
+        },
+        {
+          "option": "計算稅金"
+        },
+        {
+          "option": "傳送電子郵件"
+        }
+      ]
+    },
+    {
+      "question": "AR 中的「視野」(FOV) 指的是什麼？",
+      "options": [
+        {
+          "option": "透過設備看到的可觀察世界的範圍",
+          "is_answer": true
+        },
+        {
+          "option": "網路的速度"
+        },
+        {
+          "option": "螢幕亮度"
+        },
+        {
+          "option": "音訊的音量"
+        }
+      ]
+    },
+    {
+      "question": "Niantic Lightship ARDK 是哪家公司開發的？",
+      "options": [
+        {
+          "option": "Google"
+        },
+        {
+          "option": "任天堂"
+        },
+        {
+          "option": "尼安提克",
+          "is_answer": true
+        },
+        {
+          "option": "團結"
+        }
+      ]
+    },
+    {
+      "question": "《Pokémon GO》於哪一年在全球發行，成為文化現象？",
+      "options": [
+        {
+          "option": "2018"
+        },
+        {
+          "option": "2016",
+          "is_answer": true
+        },
+        {
+          "option": "2020"
+        },
+        {
+          "option": "2014"
+        }
+      ]
+    },
+    {
+      "question": "Pokémon GO 使用什麼主要技術將虛擬物件放置在現實世界的位置？",
+      "options": [
+        {
+          "option": "近場通訊"
+        },
+        {
+          "option": "紅外線"
+        },
+        {
+          "option": "全球定位系統",
+          "is_answer": true
+        },
+        {
+          "option": "藍牙"
+        }
+      ]
+    },
+    {
+      "question": "AR 中將數位內容固定到特定實體位置的過程的術語是什麼？",
+      "options": [
+        {
+          "option": "地理空間錨定",
+          "is_answer": true
+        },
+        {
+          "option": "物體追蹤"
+        },
+        {
+          "option": "雲測繪"
+        },
+        {
+          "option": "影像辨識"
+        }
+      ]
+    },
+    {
+      "question": "Lightship 引擎的哪些功能讓 AR 物件被現實世界的物件遮蔽？",
+      "options": [
+        {
+          "option": "語意分割"
+        },
+        {
+          "option": "表面檢測"
+        },
+        {
+          "option": "光估計"
+        },
+        {
+          "option": "深度感",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "遊戲中「PokéStops」的主要目的是什麼？",
+      "options": [
+        {
+          "option": "交易神奇寶貝"
+        },
+        {
+          "option": "去健身房戰鬥"
+        },
+        {
+          "option": "收集物品",
+          "is_answer": true
+        },
+        {
+          "option": "更改頭像"
+        }
+      ]
+    },
+    {
+      "question": "哪個感測器對於 Pokémon GO 中的基於位置的追蹤最關鍵？",
+      "options": [
+        {
+          "option": "全球定位系統",
+          "is_answer": true
+        },
+        {
+          "option": "陀螺儀"
+        },
+        {
+          "option": "加速度計"
+        },
+        {
+          "option": "磁力計"
+        }
+      ]
+    },
+    {
+      "question": "AR 在行動遊戲領域代表什麼？",
+      "options": [
+        {
+          "option": "擴增實境",
+          "is_answer": true
+        },
+        {
+          "option": "進階渲染"
+        },
+        {
+          "option": "人工現實"
+        },
+        {
+          "option": "自動回應"
+        }
+      ]
+    },
+    {
+      "question": "哪個 Niantic 平台允許開發者建立自己的基於位置的 AR 遊戲？",
+      "options": [
+        {
+          "option": "ARKit"
+        },
+        {
+          "option": "燈船",
+          "is_answer": true
+        },
+        {
+          "option": "AR核心"
+        },
+        {
+          "option": "統一擴增實境"
+        }
+      ]
+    },
+    {
+      "question": "Pokémon GO 中多個玩家看到相同 AR 元素的「共享」方面的術語是什麼？",
+      "options": [
+        {
+          "option": "離線擴增實境"
+        },
+        {
+          "option": "單人模式"
+        },
+        {
+          "option": "多人擴增實境",
+          "is_answer": true
+        },
+        {
+          "option": "靜態擴增實境"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個是 Niantic Lightship 引擎的核心組件？",
+      "options": [
+        {
+          "option": "雲端儲存"
+        },
+        {
+          "option": "觸覺回饋"
+        },
+        {
+          "option": "語音辨識"
+        },
+        {
+          "option": "網格劃分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "玩家在野外與神奇寶貝互動的主要方式是什麼？",
+      "options": [
+        {
+          "option": "掃描二維碼"
+        },
+        {
+          "option": "投擲精靈球",
+          "is_answer": true
+        },
+        {
+          "option": "語音指令"
+        },
+        {
+          "option": "繪製形狀"
+        }
+      ]
+    },
+    {
+      "question": "AR 遊戲中的「地理空間」指的是什麼？",
+      "options": [
+        {
+          "option": "平面設計質量"
+        },
+        {
+          "option": "音效"
+        },
+        {
+          "option": "與物理位置相關的數據",
+          "is_answer": true
+        },
+        {
+          "option": "玩家得分"
+        }
+      ]
+    },
+    {
+      "question": "哪個功能可以幫助 AR 物件看起來像是坐在桌子或地板上？",
+      "options": [
+        {
+          "option": "色彩校正"
+        },
+        {
+          "option": "人臉追蹤"
+        },
+        {
+          "option": "表面檢測",
+          "is_answer": true
+        },
+        {
+          "option": "音訊空間化"
+        }
+      ]
+    },
+    {
+      "question": "《Pokémon GO》中的「道館」有什麼作用？",
+      "options": [
+        {
+          "option": "交易項目"
+        },
+        {
+          "option": "購買物品"
+        },
+        {
+          "option": "治療寶可夢"
+        },
+        {
+          "option": "團隊戰鬥",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以讓 AR 了解環境的照明條件？",
+      "options": [
+        {
+          "option": "運動追蹤"
+        },
+        {
+          "option": "物體偵測"
+        },
+        {
+          "option": "深度映射"
+        },
+        {
+          "option": "光估計",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "戶外AR遊戲的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "電池壽命"
+        },
+        {
+          "option": "不同的光照和天氣",
+          "is_answer": true
+        },
+        {
+          "option": "網速"
+        },
+        {
+          "option": "設備重量"
+        }
+      ]
+    },
+    {
+      "question": "使用 Lightship 進行 AR 開發的主要好處是什麼？",
+      "options": [
+        {
+          "option": "有限的設備支援"
+        },
+        {
+          "option": "低解析度圖形"
+        },
+        {
+          "option": "僅限離線遊戲"
+        },
+        {
+          "option": "真實世界比例尺測繪",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 中「語意分割」的目的是什麼？",
+      "options": [
+        {
+          "option": "識別場景中物件的類型",
+          "is_answer": true
+        },
+        {
+          "option": "追蹤玩家移動"
+        },
+        {
+          "option": "顯示選單"
+        },
+        {
+          "option": "錄音"
+        }
+      ]
+    },
+    {
+      "question": "哪個設備組件對於 Pokémon GO 中的「相機視圖」至關重要？",
+      "options": [
+        {
+          "option": "震動馬達"
+        },
+        {
+          "option": "揚聲器"
+        },
+        {
+          "option": "麥克風"
+        },
+        {
+          "option": "相機感光元件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 中空間錨點的主要用途是什麼？",
+      "options": [
+        {
+          "option": "將虛擬內容固定在特定的現實位置",
+          "is_answer": true
+        },
+        {
+          "option": "延長設備的電池壽命"
+        },
+        {
+          "option": "更改應用程式的背景顏色"
+        },
+        {
+          "option": "提高相機解析度"
+        }
+      ]
+    },
+    {
+      "question": "哪個功能允許多個使用者同時看到同一個 AR 物件？",
+      "options": [
+        {
+          "option": "本地儲存"
+        },
+        {
+          "option": "離線渲染"
+        },
+        {
+          "option": "藍牙配對"
+        },
+        {
+          "option": "雲錨",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "舉辦雲端錨點會話需要什麼？",
+      "options": [
+        {
+          "option": "網路連線",
+          "is_answer": true
+        },
+        {
+          "option": "特定的 GPS 座標"
+        },
+        {
+          "option": "高階 VR 耳機"
+        },
+        {
+          "option": "地板上的物理標記"
+        }
+      ]
+    },
+    {
+      "question": "為什麼雲錨被認為是「持久的」？",
+      "options": [
+        {
+          "option": "它們需要不斷的用戶輸入"
+        },
+        {
+          "option": "他們在不同的會話中保持在同一位置",
+          "is_answer": true
+        },
+        {
+          "option": "他們會自動更新應用程式版本"
+        },
+        {
+          "option": "它們儲存在使用者的本機 RAM 中"
+        }
+      ]
+    },
+    {
+      "question": "如果使用者在雲端錨點會話期間失去網路連線會發生什麼事？",
+      "options": [
+        {
+          "option": "設備將自動關閉"
+        },
+        {
+          "option": "AR 物件將變得不可見"
+        },
+        {
+          "option": "錨點可能無法解析或更新",
+          "is_answer": true
+        },
+        {
+          "option": "該應用程式將刪除所有用戶數據"
+        }
+      ]
+    },
+    {
+      "question": "通常使用哪種技術來繪製空間錨點的環境？",
+      "options": [
+        {
+          "option": "磁性感應器"
+        },
+        {
+          "option": "紅外線雷射器"
+        },
+        {
+          "option": "視覺特徵點",
+          "is_answer": true
+        },
+        {
+          "option": "音訊波"
+        }
+      ]
+    },
+    {
+      "question": "檢索先前保存的雲端錨點的過程是什麼？",
+      "options": [
+        {
+          "option": "錨定"
+        },
+        {
+          "option": "託管"
+        },
+        {
+          "option": "測繪"
+        },
+        {
+          "option": "解決",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在零售業中使用雲端錨點的主要好處是什麼？",
+      "options": [
+        {
+          "option": "增加設備電池容量"
+        },
+        {
+          "option": "提高網路速度"
+        },
+        {
+          "option": "降低產品價格"
+        },
+        {
+          "option": "共享 AR 購物體驗",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 錨點中的「特徵點」是什麼？",
+      "options": [
+        {
+          "option": "相機鏡頭的亮度"
+        },
+        {
+          "option": "用於追蹤的環境中的明顯視覺點",
+          "is_answer": true
+        },
+        {
+          "option": "螢幕上的一個按鈕"
+        },
+        {
+          "option": "虛擬物體的特定顏色"
+        }
+      ]
+    },
+    {
+      "question": "雲端錨點可以跨不同作業系統（例如 Android 和 iOS）運作嗎？",
+      "options": [
+        {
+          "option": "是的，它們是跨平台的",
+          "is_answer": true
+        },
+        {
+          "option": "僅當設備是同一品牌時"
+        },
+        {
+          "option": "不，它們僅適用於 iOS"
+        },
+        {
+          "option": "不，它們僅適用於 Android"
+        }
+      ]
+    },
+    {
+      "question": "ARCore/ARKit 雲端服務在此背景下的主要角色是什麼？",
+      "options": [
+        {
+          "option": "管理用戶密碼"
+        },
+        {
+          "option": "處理音訊輸入"
+        },
+        {
+          "option": "儲存和共享錨點數據",
+          "is_answer": true
+        },
+        {
+          "option": "渲染 3D 圖形"
+        }
+      ]
+    },
+    {
+      "question": "哪個因素對空間錨點的準確度影響最大？",
+      "options": [
+        {
+          "option": "地板的顏色"
+        },
+        {
+          "option": "高速網路"
+        },
+        {
+          "option": "房間面積大"
+        },
+        {
+          "option": "光照條件差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雲端錨點中的「託管」階段是什麼？",
+      "options": [
+        {
+          "option": "開啟裝置"
+        },
+        {
+          "option": "將錨點資料上傳至雲端",
+          "is_answer": true
+        },
+        {
+          "option": "拍攝用戶照片"
+        },
+        {
+          "option": "下載應用程式"
+        }
+      ]
+    },
+    {
+      "question": "為什麼在創建錨點時移動設備很重要？",
+      "options": [
+        {
+          "option": "從不同角度捕捉更多特徵點",
+          "is_answer": true
+        },
+        {
+          "option": "校準螢幕亮度"
+        },
+        {
+          "option": "連接到更快的 Wi-Fi"
+        },
+        {
+          "option": "更快為電池充電"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「共享 AR」體驗？",
+      "options": [
+        {
+          "option": "在手機上觀看 2D 視頻"
+        },
+        {
+          "option": "多個用戶與相同的虛擬內容交互",
+          "is_answer": true
+        },
+        {
+          "option": "一名用戶正在玩單人遊戲"
+        },
+        {
+          "option": "瀏覽互聯網的用戶"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是雲端錨點的常見用例？",
+      "options": [
+        {
+          "option": "檢查天氣更新"
+        },
+        {
+          "option": "協作室內設計",
+          "is_answer": true
+        },
+        {
+          "option": "傳送電子郵件"
+        },
+        {
+          "option": "播放離線音樂"
+        }
+      ]
+    },
+    {
+      "question": "「解析」錨是什麼意思？",
+      "options": [
+        {
+          "option": "透過電子郵件共享錨點"
+        },
+        {
+          "option": "重新命名錨點"
+        },
+        {
+          "option": "從雲端刪除錨點"
+        },
+        {
+          "option": "尋找錨點在目前環境中的位置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雲錨點如何因應環境變化？",
+      "options": [
+        {
+          "option": "他們利用特徵點重新辨識空間",
+          "is_answer": true
+        },
+        {
+          "option": "他們自動刪除自己"
+        },
+        {
+          "option": "他們完全忽視環境"
+        },
+        {
+          "option": "他們需要每小時手動重置一次"
+        }
+      ]
+    },
+    {
+      "question": "與本地錨點相比，使用雲端錨點的主要好處是什麼？",
+      "options": [
+        {
+          "option": "跨裝置持久性",
+          "is_answer": true
+        },
+        {
+          "option": "沒有網路需求"
+        },
+        {
+          "option": "更快的處理速度"
+        },
+        {
+          "option": "降低數據使用量"
+        }
+      ]
+    },
+    {
+      "question": "哪個感測器對於 AR 錨點的初始放置至關重要？",
+      "options": [
+        {
+          "option": "相機",
+          "is_answer": true
+        },
+        {
+          "option": "揚聲器"
+        },
+        {
+          "option": "藍牙"
+        },
+        {
+          "option": "麥克風"
+        }
+      ]
+    },
+    {
+      "question": "AR 耳機中 Micro-OLED 顯示器的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "無需電力即可發光的能力"
+        },
+        {
+          "option": "比 LCD 功耗更低"
+        },
+        {
+          "option": "更大的實體螢幕尺寸"
+        },
+        {
+          "option": "高像素密度和緊湊的尺寸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "VR頭顯常用哪一種光學元件來折疊光路以減少厚度？",
+      "options": [
+        {
+          "option": "煎餅鏡片",
+          "is_answer": true
+        },
+        {
+          "option": "凸面鏡"
+        },
+        {
+          "option": "繞射光柵"
+        },
+        {
+          "option": "凹棱鏡"
+        }
+      ]
+    },
+    {
+      "question": "高階 Micro-OLED 顯示器的典型像素密度閾值是多少？",
+      "options": [
+        {
+          "option": "100-200 ppi 之間"
+        },
+        {
+          "option": "低於 500 ppi"
+        },
+        {
+          "option": "高於 3,000 ppi",
+          "is_answer": true
+        },
+        {
+          "option": "正好 1,000 ppi"
+        }
+      ]
+    },
+    {
+      "question": "衍射波導在 AR 眼鏡中如何發揮作用？",
+      "options": [
+        {
+          "option": "透過曲面鏡反射光"
+        },
+        {
+          "option": "透過使用液晶快門"
+        },
+        {
+          "option": "透過使用奈米結構將光線衍射到眼睛中",
+          "is_answer": true
+        },
+        {
+          "option": "透過將影像直接投影到視網膜上"
+        }
+      ]
+    },
+    {
+      "question": "為什麼高亮度對於戶外AR顯示性能至關重要？",
+      "options": [
+        {
+          "option": "減輕耳機重量"
+        },
+        {
+          "option": "克服環境陽光幹擾",
+          "is_answer": true
+        },
+        {
+          "option": "延長電池壽命"
+        },
+        {
+          "option": "提高音訊品質"
+        }
+      ]
+    },
+    {
+      "question": "Micro-OLED顯示器的基板主要使用什麼材質？",
+      "options": [
+        {
+          "option": "玻璃"
+        },
+        {
+          "option": "鋁"
+        },
+        {
+          "option": "矽（Si-OLED）",
+          "is_answer": true
+        },
+        {
+          "option": "塑膠"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的波導使用部分反射表面來引導光線？",
+      "options": [
+        {
+          "option": "衍射波導"
+        },
+        {
+          "option": "反射波導",
+          "is_answer": true
+        },
+        {
+          "option": "偏振波導"
+        },
+        {
+          "option": "全像波導"
+        }
+      ]
+    },
+    {
+      "question": "煎餅鏡頭在 VR 中的主要優點是什麼？",
+      "options": [
+        {
+          "option": "體重增加"
+        },
+        {
+          "option": "功耗較高"
+        },
+        {
+          "option": "分辨率較低"
+        },
+        {
+          "option": "縮短焦距和更薄的外形",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "顯示技術中的「ppi」代表什麼？",
+      "options": [
+        {
+          "option": "每個照明的像素數"
+        },
+        {
+          "option": "每英吋像素數",
+          "is_answer": true
+        },
+        {
+          "option": "每個介面的功率"
+        },
+        {
+          "option": "每張影像的處理"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以讓Micro-OLED實現高亮度？",
+      "options": [
+        {
+          "option": "單層OLED"
+        },
+        {
+          "option": "串聯式OLED結構",
+          "is_answer": true
+        },
+        {
+          "option": "低電壓LED"
+        },
+        {
+          "option": "被動矩陣驅動"
+        }
+      ]
+    },
+    {
+      "question": "「出射光瞳」在波導顯示器中的作用是什麼？",
+      "options": [
+        {
+          "option": "電池連接器"
+        },
+        {
+          "option": "冷卻機制"
+        },
+        {
+          "option": "光源強度"
+        },
+        {
+          "option": "眼睛必須定位才能看到影像的區域",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個對繞射波導來說是個挑戰？",
+      "options": [
+        {
+          "option": "玻璃重量"
+        },
+        {
+          "option": "缺乏透明度"
+        },
+        {
+          "option": "顏色均勻性和效率",
+          "is_answer": true
+        },
+        {
+          "option": "無法顯示顏色"
+        }
+      ]
+    },
+    {
+      "question": "Micro-OLED 等自發光顯示器的主要優點是什麼？",
+      "options": [
+        {
+          "option": "無需背光",
+          "is_answer": true
+        },
+        {
+          "option": "使用液晶"
+        },
+        {
+          "option": "僅適用於黑暗房間"
+        },
+        {
+          "option": "需要強背光"
+        }
+      ]
+    },
+    {
+      "question": "波導中「耦合光柵」的用途是什麼？",
+      "options": [
+        {
+          "option": "阻擋環境光"
+        },
+        {
+          "option": "耗盡電池電量"
+        },
+        {
+          "option": "將光注入波導",
+          "is_answer": true
+        },
+        {
+          "option": "為了增加重量"
+        }
+      ]
+    },
+    {
+      "question": "反射波導利用了哪一種光學現象？",
+      "options": [
+        {
+          "option": "全內反射 (TIR)",
+          "is_answer": true
+        },
+        {
+          "option": "僅衍射"
+        },
+        {
+          "option": "僅折射"
+        },
+        {
+          "option": "吸收"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 AR 領域 Micro-OLED 比 LCD 更受青睞？",
+      "options": [
+        {
+          "option": "LCD 的製造成本更低"
+        },
+        {
+          "option": "LCD具有更好的像素密度"
+        },
+        {
+          "option": "LCD 始終更亮"
+        },
+        {
+          "option": "更高的对比度和更快的响应",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR光学中“眼盒”的主要功能是什么？",
+      "options": [
+        {
+          "option": "供電單元"
+        },
+        {
+          "option": "冷卻風扇"
+        },
+        {
+          "option": "用户可以看到虚像的空间区域",
+          "is_answer": true
+        },
+        {
+          "option": "眼鏡收納盒"
+        }
+      ]
+    },
+    {
+      "question": "Micro-OLED 技术中的“Tandem”指的是什么？",
+      "options": [
+        {
+          "option": "雙處理器"
+        },
+        {
+          "option": "使用兩顆電池"
+        },
+        {
+          "option": "堆疊多個發光層",
+          "is_answer": true
+        },
+        {
+          "option": "兩個獨立的鏡頭"
+        }
+      ]
+    },
+    {
+      "question": "哪个因素最能限制波导显示器的视场 (FOV)？",
+      "options": [
+        {
+          "option": "框架的顏色"
+        },
+        {
+          "option": "設備重量"
+        },
+        {
+          "option": "電池尺寸"
+        },
+        {
+          "option": "全内反射角度限制",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“外耦合”光栅的主要用途是什么？",
+      "options": [
+        {
+          "option": "將光從波導直接射入眼睛",
+          "is_answer": true
+        },
+        {
+          "option": "為裝置充電"
+        },
+        {
+          "option": "濾除藍光"
+        },
+        {
+          "option": "錄製影片"
+        }
+      ]
+    },
+    {
+      "question": "Apple Vision Pro 主要使用哪種互動方式來選擇 UI 元素？",
+      "options": [
+        {
+          "option": "凝視與捏",
+          "is_answer": true
+        },
+        {
+          "option": "僅語音指令"
+        },
+        {
+          "option": "實體滑鼠點擊"
+        },
+        {
+          "option": "外接搖桿"
+        }
+      ]
+    },
+    {
+      "question": "Leap Motion 用於手部追蹤的主要技術是什麼？",
+      "options": [
+        {
+          "option": "超音波聲波"
+        },
+        {
+          "option": "壓力墊"
+        },
+        {
+          "option": "磁振造影"
+        },
+        {
+          "option": "紅外線感測器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NUI 在 AR 互動的背景下代表什麼？",
+      "options": [
+        {
+          "option": "網路使用者介面"
+        },
+        {
+          "option": "神經使用者交互"
+        },
+        {
+          "option": "自然的使用者介面",
+          "is_answer": true
+        },
+        {
+          "option": "非線性使用者輸入"
+        }
+      ]
+    },
+    {
+      "question": "在眼動追蹤中，「注視點渲染」技術的用途是什麼？",
+      "options": [
+        {
+          "option": "校準顏色精度"
+        },
+        {
+          "option": "透過僅在使用者註視的地方渲染高細節來優化效能",
+          "is_answer": true
+        },
+        {
+          "option": "調整螢幕亮度"
+        },
+        {
+          "option": "追蹤眼球運動速度"
+        }
+      ]
+    },
+    {
+      "question": "在 AR 中使用環形控制器的主要優點是什麼？",
+      "options": [
+        {
+          "option": "精確的手指追蹤和觸覺回饋",
+          "is_answer": true
+        },
+        {
+          "option": "延長電池壽命"
+        },
+        {
+          "option": "更大的視野"
+        },
+        {
+          "option": "耳機重量減輕"
+        }
+      ]
+    },
+    {
+      "question": "在 AR 中，哪種感測器類型通常用於檢測使用者手部的深度？",
+      "options": [
+        {
+          "option": "環境光感測器"
+        },
+        {
+          "option": "麥克風"
+        },
+        {
+          "option": "飛行時間 (ToF) 感測器",
+          "is_answer": true
+        },
+        {
+          "option": "氣壓感知器"
+        }
+      ]
+    },
+    {
+      "question": "眼球追蹤介面中的「點石成金」問題是什麼？",
+      "options": [
+        {
+          "option": "長時間使用時眼睛疲勞"
+        },
+        {
+          "option": "難以追蹤快速眼球運動"
+        },
+        {
+          "option": "與眼鏡不相容"
+        },
+        {
+          "option": "僅僅透過查看物體就意外觸發動作",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "以下哪一項是 AR 中用於「滾動」的常見手勢？",
+      "options": [
+        {
+          "option": "掌聲"
+        },
+        {
+          "option": "閃爍"
+        },
+        {
+          "option": "捏並拖曳",
+          "is_answer": true
+        },
+        {
+          "option": "凝視"
+        }
+      ]
+    },
+    {
+      "question": "眼球追蹤系統校準的目的是什麼？",
+      "options": [
+        {
+          "option": "調整耳機帶"
+        },
+        {
+          "option": "將使用者的視線映射到特定的螢幕座標",
+          "is_answer": true
+        },
+        {
+          "option": "更新軟體韌體"
+        },
+        {
+          "option": "清潔相機鏡頭"
+        }
+      ]
+    },
+    {
+      "question": "哪種設備普及了「注視捏合」互動模式？",
+      "options": [
+        {
+          "option": "蘋果視覺專業版",
+          "is_answer": true
+        },
+        {
+          "option": "任天堂動力手套"
+        },
+        {
+          "option": "谷歌眼鏡"
+        },
+        {
+          "option": "眼裂"
+        }
+      ]
+    },
+    {
+      "question": "與實體控制器相比，使用手部追蹤的主要好處是什麼？",
+      "options": [
+        {
+          "option": "更高的處理速度"
+        },
+        {
+          "option": "增加自然度與沈浸感",
+          "is_answer": true
+        },
+        {
+          "option": "更好的音頻質量"
+        },
+        {
+          "option": "更低的功耗"
+        }
+      ]
+    },
+    {
+      "question": "「觸覺回饋」在基於手勢的 AR 中提供什麼？",
+      "options": [
+        {
+          "option": "動作的視覺確認"
+        },
+        {
+          "option": "觸覺模擬觸摸",
+          "is_answer": true
+        },
+        {
+          "option": "錯誤的聽覺提示"
+        },
+        {
+          "option": "電池狀態更新"
+        }
+      ]
+    },
+    {
+      "question": "對於基於攝影機的手部追蹤來說，哪些是一個挑戰？",
+      "options": [
+        {
+          "option": "遮擋（雙手互相阻擋）",
+          "is_answer": true
+        },
+        {
+          "option": "高螢幕分辨率"
+        },
+        {
+          "option": "無線連線"
+        },
+        {
+          "option": "耳機重量"
+        }
+      ]
+    },
+    {
+      "question": "IMU（慣性測量單元）在環形控制器中的作用是什麼？",
+      "options": [
+        {
+          "option": "冷卻設備"
+        },
+        {
+          "option": "拍攝高解析度照片"
+        },
+        {
+          "option": "追蹤方向和運動",
+          "is_answer": true
+        },
+        {
+          "option": "投影全像影像"
+        }
+      ]
+    },
+    {
+      "question": "在 AR 中，手勢互動中的「延遲」指的是什麼？",
+      "options": [
+        {
+          "option": "手勢和系統反應之間的延遲",
+          "is_answer": true
+        },
+        {
+          "option": "顯示器的亮度"
+        },
+        {
+          "option": "手的重量"
+        },
+        {
+          "option": "網路連線速度"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以讓 AR 耳機繪製環境圖以進行手勢互動？",
+      "options": [
+        {
+          "option": "雲端運算"
+        },
+        {
+          "option": "SLAM（同步定位與建圖）",
+          "is_answer": true
+        },
+        {
+          "option": "5G 連接"
+        },
+        {
+          "option": "藍牙5.0"
+        }
+      ]
+    },
+    {
+      "question": "為什麼「紅外線」光常用於眼球追蹤？",
+      "options": [
+        {
+          "option": "人眼看不見，不會分散使用者的注意力",
+          "is_answer": true
+        },
+        {
+          "option": "它消耗更少的電力"
+        },
+        {
+          "option": "透過牆壁可以看到"
+        },
+        {
+          "option": "它比可見光更亮"
+        }
+      ]
+    },
+    {
+      "question": "現代 AR 中「捏合」手勢的主要功能是什麼？",
+      "options": [
+        {
+          "option": "改變背景"
+        },
+        {
+          "option": "調整音量"
+        },
+        {
+          "option": "刪除對象"
+        },
+        {
+          "option": "選擇或點選對象",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一项是有效手势交互的关键要求？",
+      "options": [
+        {
+          "option": "複雜的菜單結構"
+        },
+        {
+          "option": "持續的互聯網訪問"
+        },
+        {
+          "option": "低延遲、高精度",
+          "is_answer": true
+        },
+        {
+          "option": "設備重量大"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「注視相關」顯示？",
+      "options": [
+        {
+          "option": "僅在黑暗中工作的顯示器"
+        },
+        {
+          "option": "始終關閉的顯示屏"
+        },
+        {
+          "option": "需要實體鍵盤的顯示器"
+        },
+        {
+          "option": "显示根据用户正在查看的位置而变化的内容",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "标准 MediaPipe Face Mesh 模型跟踪多少个 3D 面部标志点？",
+      "options": [
+        {
+          "option": "1000"
+        },
+        {
+          "option": "100"
+        },
+        {
+          "option": "256"
+        },
+        {
+          "option": "468",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个软件平台主要用于为 Instagram 和 Facebook 创建 AR 效果？",
+      "options": [
+        {
+          "option": "攪拌機"
+        },
+        {
+          "option": "統一3D"
+        },
+        {
+          "option": "元火花工作室",
+          "is_answer": true
+        },
+        {
+          "option": "Adobe 首映"
+        }
+      ]
+    },
+    {
+      "question": "AR 濾鏡中「美顏著色器」的主要用途是什麼？",
+      "options": [
+        {
+          "option": "改變使用者的聲音"
+        },
+        {
+          "option": "追蹤手勢"
+        },
+        {
+          "option": "將 3D 物件新增至背景"
+        },
+        {
+          "option": "平滑皮膚紋理並調整照明",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以讓 AR 濾鏡將數位面具即時映射到使用者的臉上？",
+      "options": [
+        {
+          "option": "雲端運算"
+        },
+        {
+          "option": "區塊鏈"
+        },
+        {
+          "option": "臉部標誌追蹤",
+          "is_answer": true
+        },
+        {
+          "option": "GPS地理定位"
+        }
+      ]
+    },
+    {
+      "question": "Snapchat 上的互動式 AR 體驗的術語是什麼？",
+      "options": [
+        {
+          "option": "鏡框"
+        },
+        {
+          "option": "鏡片",
+          "is_answer": true
+        },
+        {
+          "option": "層數"
+        },
+        {
+          "option": "過濾器"
+        }
+      ]
+    },
+    {
+      "question": "智慧型手機的哪個組件對於即時 AR 臉部追蹤至關重要？",
+      "options": [
+        {
+          "option": "陀螺儀"
+        },
+        {
+          "option": "指紋感應器"
+        },
+        {
+          "option": "前置鏡頭",
+          "is_answer": true
+        },
+        {
+          "option": "NFC晶片"
+        }
+      ]
+    },
+    {
+      "question": "AR 背景下的「遮擋」意味著什麼？",
+      "options": [
+        {
+          "option": "相機無法對焦"
+        },
+        {
+          "option": "螢幕亮度"
+        },
+        {
+          "option": "數位物件隱藏在現實世界物件後面",
+          "is_answer": true
+        },
+        {
+          "option": "過濾器滯後"
+        }
+      ]
+    },
+    {
+      "question": "Meta Spark Studio 中通常使用哪種程式語言來編寫邏輯腳本？",
+      "options": [
+        {
+          "option": "蟒蛇"
+        },
+        {
+          "option": "C++"
+        },
+        {
+          "option": "史威夫特"
+        },
+        {
+          "option": "JavaScript",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 開發中「臉部追蹤器」的主要功能是什麼？",
+      "options": [
+        {
+          "option": "將音樂加入剪輯"
+        },
+        {
+          "option": "錄製影片"
+        },
+        {
+          "option": "偵測並追蹤臉部運動",
+          "is_answer": true
+        },
+        {
+          "option": "編輯照片"
+        }
+      ]
+    },
+    {
+      "question": "在建立 AR 臉部濾鏡時，下列哪些是常見的挑戰？",
+      "options": [
+        {
+          "option": "螢幕解析度"
+        },
+        {
+          "option": "電池壽命"
+        },
+        {
+          "option": "無線網路速度"
+        },
+        {
+          "option": "不同的照明條件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Meta Spark Studio 中「補丁編輯器」的用途是什麼？",
+      "options": [
+        {
+          "option": "匯出最終文件"
+        },
+        {
+          "option": "編輯 3D 模型幾何形狀"
+        },
+        {
+          "option": "調整音訊電平"
+        },
+        {
+          "option": "無需編寫程式碼即可創建視覺邏輯",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 濾鏡中的 3D 資源通常使用哪種檔案格式？",
+      "options": [
+        {
+          "option": "MP3"
+        },
+        {
+          "option": "DOCX"
+        },
+        {
+          "option": "PDF"
+        },
+        {
+          "option": "FBX 或 GLB",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 濾鏡中的「即時」代表什麼？",
+      "options": [
+        {
+          "option": "當使用者移動時處理立即發生",
+          "is_answer": true
+        },
+        {
+          "option": "此濾鏡僅適用於錄製的視頻"
+        },
+        {
+          "option": "過濾器是預先渲染的"
+        },
+        {
+          "option": "此過濾器需要網路連接"
+        }
+      ]
+    },
+    {
+      "question": "AR 中的「分段」遮罩有何用途？",
+      "options": [
+        {
+          "option": "加妝"
+        },
+        {
+          "option": "追蹤嘴部運動"
+        },
+        {
+          "option": "改變眼睛顏色"
+        },
+        {
+          "option": "將人物與背景分開",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個感測器可以幫助 AR 濾鏡了解手機的方向？",
+      "options": [
+        {
+          "option": "藍牙"
+        },
+        {
+          "option": "麥克風"
+        },
+        {
+          "option": "揚聲器"
+        },
+        {
+          "option": "加速度計",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 AR 濾鏡中使用壓縮紋理的主要好處是什麼？",
+      "options": [
+        {
+          "option": "提高影像品質"
+        },
+        {
+          "option": "減小檔案大小以加快載入速度",
+          "is_answer": true
+        },
+        {
+          "option": "增加更多顏色"
+        },
+        {
+          "option": "提高幀率"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 AR 效果的常見觸發因素？",
+      "options": [
+        {
+          "option": "為手機充電"
+        },
+        {
+          "option": "打字"
+        },
+        {
+          "option": "行人徒步區"
+        },
+        {
+          "option": "張開嘴",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「空物件」在 AR 場景層次結構中的作用是什麼？",
+      "options": [
+        {
+          "option": "損壞的 3D 模型"
+        },
+        {
+          "option": "用於分組和變換其他物件的容器",
+          "is_answer": true
+        },
+        {
+          "option": "隱藏的相機"
+        },
+        {
+          "option": "背景聲音文件"
+        }
+      ]
+    },
+    {
+      "question": "AR 濾鏡中的「幀速率」(FPS) 衡量什麼？",
+      "options": [
+        {
+          "option": "動畫的流暢度",
+          "is_answer": true
+        },
+        {
+          "option": "文件大小"
+        },
+        {
+          "option": "網速"
+        },
+        {
+          "option": "濾鏡亮度"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司開發了「Effect House」平台？",
+      "options": [
+        {
+          "option": "微軟"
+        },
+        {
+          "option": "Google"
+        },
+        {
+          "option": "蘋果"
+        },
+        {
+          "option": "抖音",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在工廠環境中將 IoT 感測器資料與 AR 整合的主要目的是什麼？",
+      "options": [
+        {
+          "option": "斷開工廠與互聯網的連接"
+        },
+        {
+          "option": "增加AR耳機的物理重量"
+        },
+        {
+          "option": "可視化覆蓋物理設備的即時機器性能數據",
+          "is_answer": true
+        },
+        {
+          "option": "用自動化機器人取代所有人類工人"
+        }
+      ]
+    },
+    {
+      "question": "在這種整合中，哪種技術充當實體機器的虛擬表示？",
+      "options": [
+        {
+          "option": "數位孿生",
+          "is_answer": true
+        },
+        {
+          "option": "區塊鏈"
+        },
+        {
+          "option": "雲端儲存"
+        },
+        {
+          "option": "量子計算"
+        }
+      ]
+    },
+    {
+      "question": "維護技術人員使用 AR 耳機的主要好處是什麼？",
+      "options": [
+        {
+          "option": "免持存取診斷數據和維修說明",
+          "is_answer": true
+        },
+        {
+          "option": "減少工廠的電力需求"
+        },
+        {
+          "option": "增加機器的物理尺寸"
+        },
+        {
+          "option": "消除對網路連線的需求"
+        }
+      ]
+    },
+    {
+      "question": "通常使用哪種協定將物聯網感測器資料傳輸到數位孿生平台？",
+      "options": [
+        {
+          "option": "MQTT",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP/2"
+        },
+        {
+          "option": "文件傳輸協定"
+        },
+        {
+          "option": "郵件傳輸協定"
+        }
+      ]
+    },
+    {
+      "question": "在即時 AR 遙測中，「延遲」指的是什麼？",
+      "options": [
+        {
+          "option": "AR顯示器的亮度"
+        },
+        {
+          "option": "物聯網感測器的電池壽命"
+        },
+        {
+          "option": "平板設備的重量"
+        },
+        {
+          "option": "感測器數據捕獲和 AR 可視化之間的延遲",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼邊緣運算對於基於 AR 的工廠監控很重要？",
+      "options": [
+        {
+          "option": "它透過處理更靠近來源的資料來減少延遲",
+          "is_answer": true
+        },
+        {
+          "option": "它讓AR耳機變得更重"
+        },
+        {
+          "option": "它會阻止機器工作"
+        },
+        {
+          "option": "增加了硬體成本"
+        }
+      ]
+    },
+    {
+      "question": "AR 標記或空間錨點在工廠整合中的作用是什麼？",
+      "options": [
+        {
+          "option": "將虛擬資料覆蓋與實體機器對齊",
+          "is_answer": true
+        },
+        {
+          "option": "儲存感測器數據"
+        },
+        {
+          "option": "連接到 Wi-Fi 網路"
+        },
+        {
+          "option": "為機器供電"
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器類型最有可能為數位孿生提供振動數據？",
+      "options": [
+        {
+          "option": "加速度計",
+          "is_answer": true
+        },
+        {
+          "option": "光感應器"
+        },
+        {
+          "option": "麥克風"
+        },
+        {
+          "option": "晴雨表"
+        }
+      ]
+    },
+    {
+      "question": "數位孿生實現的「預測性維護」的主要好處是什麼？",
+      "options": [
+        {
+          "option": "改變機器的顏色"
+        },
+        {
+          "option": "減少員工數量"
+        },
+        {
+          "option": "增加機器的物理尺寸"
+        },
+        {
+          "option": "在潛在故障發生之前識別它們",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種 AR 功能可以讓使用者無需拆卸就能看到內部機器組件？",
+      "options": [
+        {
+          "option": "X射線視覺/透明模式",
+          "is_answer": true
+        },
+        {
+          "option": "語音控制"
+        },
+        {
+          "option": "觸覺回饋"
+        },
+        {
+          "option": "手勢識別"
+        }
+      ]
+    },
+    {
+      "question": "即時更新的實體系統的數位副本是什麼術語？",
+      "options": [
+        {
+          "option": "人工智慧"
+        },
+        {
+          "option": "虛擬實境"
+        },
+        {
+          "option": "數位孿生",
+          "is_answer": true
+        },
+        {
+          "option": "擴增實境"
+        }
+      ]
+    },
+    {
+      "question": "高速、低延遲的 AR 工廠應用首選哪種網路技術？",
+      "options": [
+        {
+          "option": "撥接上網"
+        },
+        {
+          "option": "2G"
+        },
+        {
+          "option": "衛星"
+        },
+        {
+          "option": "5G",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "將傳統機器與現代物聯網感測器整合的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "機器太新了"
+        },
+        {
+          "option": "機器不使用電力"
+        },
+        {
+          "option": "機器太小"
+        },
+        {
+          "option": "舊機器缺乏本機數位連接",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 如何提高工廠環境的安全性？",
+      "options": [
+        {
+          "option": "透過使地板變得濕滑"
+        },
+        {
+          "option": "拆除所有安全防護裝置"
+        },
+        {
+          "option": "透過突出顯示危險區域並提供即時警告",
+          "is_answer": true
+        },
+        {
+          "option": "關掉所有燈"
+        }
+      ]
+    },
+    {
+      "question": "AR 維護中的「觸覺回饋」是什麼？",
+      "options": [
+        {
+          "option": "機器的聲音"
+        },
+        {
+          "option": "在互動過程中提供給使用者的觸覺",
+          "is_answer": true
+        },
+        {
+          "option": "網路的速度"
+        },
+        {
+          "option": "AR顯示器的顏色"
+        }
+      ]
+    },
+    {
+      "question": "AR 常用哪一種數據視覺化技術來顯示溫度？",
+      "options": [
+        {
+          "option": "熱圖",
+          "is_answer": true
+        },
+        {
+          "option": "圓餅圖"
+        },
+        {
+          "option": "長條圖"
+        },
+        {
+          "option": "文字日誌"
+        }
+      ]
+    },
+    {
+      "question": "「網關」在 IoT-AR 工廠設定中的作用是什麼？",
+      "options": [
+        {
+          "option": "清潔工廠地面"
+        },
+        {
+          "option": "為AR耳機供電"
+        },
+        {
+          "option": "物理移動機器"
+        },
+        {
+          "option": "聚合數據並將其從感測器傳輸到雲端",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是工業環境中常用的 AR 設備？",
+      "options": [
+        {
+          "option": "智慧手錶"
+        },
+        {
+          "option": "標準智慧型手機"
+        },
+        {
+          "option": "微軟全息鏡頭",
+          "is_answer": true
+        },
+        {
+          "option": "桌面顯示器"
+        }
+      ]
+    },
+    {
+      "question": "「數位孿生」同步的主要目標是什麼？",
+      "options": [
+        {
+          "option": "確保虛擬模型與實體狀態相符",
+          "is_answer": true
+        },
+        {
+          "option": "增加感測器數量"
+        },
+        {
+          "option": "減輕機器重量"
+        },
+        {
+          "option": "讓機器看起來更好"
+        }
+      ]
+    },
+    {
+      "question": "通常使用哪種軟體架構來管理數位孿生資料？",
+      "options": [
+        {
+          "option": "單層"
+        },
+        {
+          "option": "僅限離線"
+        },
+        {
+          "option": "微服務",
+          "is_answer": true
+        },
+        {
+          "option": "整體式"
+        }
+      ]
+    },
+    {
+      "question": "對於醫學生來說，在 AR 中使用 3D 解剖模型的主要好處是什麼？",
+      "options": [
+        {
+          "option": "降低硬體成本"
+        },
+        {
+          "option": "減少對教科書的需求"
+        },
+        {
+          "option": "增強對複雜結構的空間理解",
+          "is_answer": true
+        },
+        {
+          "option": "更快的網路連線"
+        }
+      ]
+    },
+    {
+      "question": "AR 如何增強課堂中太陽系的可視化？",
+      "options": [
+        {
+          "option": "透過自動列印實體模型"
+        },
+        {
+          "option": "讓學生與 3D 軌道力學互動",
+          "is_answer": true
+        },
+        {
+          "option": "透過提高教室溫度"
+        },
+        {
+          "option": "用機器人取代老師"
+        }
+      ]
+    },
+    {
+      "question": "使用 AR 進行歷史遺址重建的主要優點是什麼？",
+      "options": [
+        {
+          "option": "實體重建紀念碑"
+        },
+        {
+          "option": "消除對導遊的需求"
+        },
+        {
+          "option": "將古代建築疊加在當前廢墟上",
+          "is_answer": true
+        },
+        {
+          "option": "將學生帶回過去"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以讓互動教科書觸發AR內容？",
+      "options": [
+        {
+          "option": "影像辨識或二維碼",
+          "is_answer": true
+        },
+        {
+          "option": "藍牙音箱"
+        },
+        {
+          "option": "錄音"
+        },
+        {
+          "option": "實體摺紙"
+        }
+      ]
+    },
+    {
+      "question": "「基於標記的 AR」需要什麼來顯示教育內容？",
+      "options": [
+        {
+          "option": "實體 VR 耳機"
+        },
+        {
+          "option": "特定的視覺目標或圖像",
+          "is_answer": true
+        },
+        {
+          "option": "GPS 訊號"
+        },
+        {
+          "option": "高速網路連線"
+        }
+      ]
+    },
+    {
+      "question": "AR 如何提高學生對科學課程的參與度？",
+      "options": [
+        {
+          "option": "透過消除實驗室實驗的需要"
+        },
+        {
+          "option": "僅用影片代替教科書"
+        },
+        {
+          "option": "透過使抽象概念變得具體和互動",
+          "is_answer": true
+        },
+        {
+          "option": "透過提供更長的家庭作業"
+        }
+      ]
+    },
+    {
+      "question": "在課堂上實施 AR 的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "學生缺乏興趣"
+        },
+        {
+          "option": "技術太簡單"
+        },
+        {
+          "option": "不需要教師培訓"
+        },
+        {
+          "option": "硬體成本和設備可訪問性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "學校中最常使用哪種設備存取 AR？",
+      "options": [
+        {
+          "option": "限桌上型電腦"
+        },
+        {
+          "option": "紙質地圖"
+        },
+        {
+          "option": "僅投影儀"
+        },
+        {
+          "option": "智慧型手機和平板電腦",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 如何支持「邊做邊學」？",
+      "options": [
+        {
+          "option": "透過允許學生操縱虛擬物體",
+          "is_answer": true
+        },
+        {
+          "option": "透過觀看被動講座"
+        },
+        {
+          "option": "透過閱讀長段落"
+        },
+        {
+          "option": "通過多項選擇測試"
+        }
+      ]
+    },
+    {
+      "question": "AR 標記在互動式教科書中的作用是什麼？",
+      "options": [
+        {
+          "option": "這是一個用於定價的條碼"
+        },
+        {
+          "option": "這是該頁面的書籤"
+        },
+        {
+          "option": "它充當數位內容的觸發器",
+          "is_answer": true
+        },
+        {
+          "option": "這是一個裝飾圖像"
+        }
+      ]
+    },
+    {
+      "question": "哪個科目從 AR 解剖模型中受益最多？",
+      "options": [
+        {
+          "option": "生物學和醫學",
+          "is_answer": true
+        },
+        {
+          "option": "文學"
+        },
+        {
+          "option": "音樂理論"
+        },
+        {
+          "option": "體育"
+        }
+      ]
+    },
+    {
+      "question": "AR 為靜態教科書頁面添加了什麼？",
+      "options": [
+        {
+          "option": "更多文字"
+        },
+        {
+          "option": "實體玩具"
+        },
+        {
+          "option": "一個空格"
+        },
+        {
+          "option": "互動式 3D 動畫和數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼 AR 對天文學教學有效？",
+      "options": [
+        {
+          "option": "它取代了對星星的需求"
+        },
+        {
+          "option": "它可視化行星的規模和運動",
+          "is_answer": true
+        },
+        {
+          "option": "它需要望遠鏡"
+        },
+        {
+          "option": "讓教室變得昏暗"
+        }
+      ]
+    },
+    {
+      "question": "AR 背景下的「空間計算」是什麼？",
+      "options": [
+        {
+          "option": "列印 3D 物體"
+        },
+        {
+          "option": "將資料儲存在雲端"
+        },
+        {
+          "option": "計算數學問題"
+        },
+        {
+          "option": "了解放置數位物件的實體環境",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 如何幫助參觀古蹟？",
+      "options": [
+        {
+          "option": "透過展示他們在巔峰時期的樣子",
+          "is_answer": true
+        },
+        {
+          "option": "透過收取更高的入場費"
+        },
+        {
+          "option": "透過物理移動紀念碑"
+        },
+        {
+          "option": "擋住了廢墟的視線"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是互動式教科書的關鍵特徵？",
+      "options": [
+        {
+          "option": "高價標籤"
+        },
+        {
+          "option": "嵌入式 AR 體驗",
+          "is_answer": true
+        },
+        {
+          "option": "重磅紙品質"
+        },
+        {
+          "option": "缺乏影像"
+        }
+      ]
+    },
+    {
+      "question": "在教育中使用 AR 的主要目標是什麼？",
+      "options": [
+        {
+          "option": "讓學生對電子產品產生依賴"
+        },
+        {
+          "option": "減少教師數量"
+        },
+        {
+          "option": "整天玩遊戲"
+        },
+        {
+          "option": "透過沉浸式學習提高學習成果",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪些領域使用AR來模擬複雜的手術過程？",
+      "options": [
+        {
+          "option": "藝術史"
+        },
+        {
+          "option": "地理"
+        },
+        {
+          "option": "歷史"
+        },
+        {
+          "option": "醫療訓練",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR在地理課上有什麼好處？",
+      "options": [
+        {
+          "option": "記住首都城市"
+        },
+        {
+          "option": "觀看天氣預報"
+        },
+        {
+          "option": "可視化 3D 地形和地形",
+          "is_answer": true
+        },
+        {
+          "option": "手繪地圖"
+        }
+      ]
+    },
+    {
+      "question": "在公共場所配備始終開啟攝影機的 AR 眼鏡的主要隱私問題是什麼？",
+      "options": [
+        {
+          "option": "電池消耗增加"
+        },
+        {
+          "option": "未經同意無意中記錄旁觀者",
+          "is_answer": true
+        },
+        {
+          "option": "影像解析度差"
+        },
+        {
+          "option": "硬體成本高"
+        }
+      ]
+    },
+    {
+      "question": "為什麼私人住宅的空間測繪被視為重大安全風險？",
+      "options": [
+        {
+          "option": "它需要太多的儲存空間"
+        },
+        {
+          "option": "它會減慢網路連線速度"
+        },
+        {
+          "option": "它使 AR 設備變得更重"
+        },
+        {
+          "option": "它可以洩露有關用戶私生活和佈局的敏感細節",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 錄音背景下的「同意悖論」是什麼？",
+      "options": [
+        {
+          "option": "用戶不知道如何關閉相機"
+        },
+        {
+          "option": "僅音訊需要同意，視訊不需要"
+        },
+        {
+          "option": "在擁擠的公共場所很難獲得所有人的同意",
+          "is_answer": true
+        },
+        {
+          "option": "AR 設備太小，無法顯示同意書"
+        }
+      ]
+    },
+    {
+      "question": "當 AR 設備掃描私人房間時，哪種資料類型最容易受到攻擊？",
+      "options": [
+        {
+          "option": "使用者的首選語言"
+        },
+        {
+          "option": "空間和環境數據",
+          "is_answer": true
+        },
+        {
+          "option": "設備序號"
+        },
+        {
+          "option": "螢幕亮度設定"
+        }
+      ]
+    },
+    {
+      "question": "AR 隱私中的「視覺足跡」是什麼？",
+      "options": [
+        {
+          "option": "AR耳機的重量"
+        },
+        {
+          "option": "設備的電池壽命"
+        },
+        {
+          "option": "AR眼鏡留下的物理痕跡"
+        },
+        {
+          "option": "透過 AR 感測器收集有關用戶周圍環境的數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR公司如何降低空間測繪過程中的隱私風險？",
+      "options": [
+        {
+          "option": "透過使相機隱形"
+        },
+        {
+          "option": "預設記錄所有交互"
+        },
+        {
+          "option": "透過在裝置本地而不是雲端處理數據",
+          "is_answer": true
+        },
+        {
+          "option": "透過將地圖資料出售給廣告商"
+        }
+      ]
+    },
+    {
+      "question": "對於旁觀者來說，「永遠在線」的 AR 攝影機的主要風險是什麼？",
+      "options": [
+        {
+          "option": "無意中捕獲私人對話或活動",
+          "is_answer": true
+        },
+        {
+          "option": "AR 顯示器可能會閃爍"
+        },
+        {
+          "option": "設備可能記憶體不足"
+        },
+        {
+          "option": "相機可能會過熱"
+        }
+      ]
+    },
+    {
+      "question": "為什麼與 AR 錄音相關的元資料會成為隱私問題？",
+      "options": [
+        {
+          "option": "它使視頻品質變差"
+        },
+        {
+          "option": "它會阻止裝置連接到 Wi-Fi"
+        },
+        {
+          "option": "它會增加檔案大小"
+        },
+        {
+          "option": "它可以揭示私人活動的位置和時間戳",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "用於指示 AR 設備正在錄製的常見特徵是什麼？",
+      "options": [
+        {
+          "option": "使用者口袋中的振動"
+        },
+        {
+          "option": "響亮的警笛聲"
+        },
+        {
+          "option": "物理LED指示燈",
+          "is_answer": true
+        },
+        {
+          "option": "用戶手機上的彈出通知"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項對 AR 資料安全構成潛在威脅？",
+      "options": [
+        {
+          "option": "螢幕刮痕"
+        },
+        {
+          "option": "網速慢"
+        },
+        {
+          "option": "電池電量低"
+        },
+        {
+          "option": "未經授權存取雲端儲存的空間地圖",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 隱私背景下的「推斷資料」是什麼？",
+      "options": [
+        {
+          "option": "來自感測器數據的訊息，揭示用戶習慣或偏好",
+          "is_answer": true
+        },
+        {
+          "option": "立即刪除的數據"
+        },
+        {
+          "option": "預設加密的數據"
+        },
+        {
+          "option": "僅用於系統更新的數據"
+        }
+      ]
+    },
+    {
+      "question": "AR用戶如何在公共場合保護自己的隱私？",
+      "options": [
+        {
+          "option": "透過增加螢幕亮度"
+        },
+        {
+          "option": "透過在 AR 眼鏡上配戴太陽眼鏡"
+        },
+        {
+          "option": "透過在不需要時停用錄音功能",
+          "is_answer": true
+        },
+        {
+          "option": "透過關閉裝置的 Wi-Fi"
+        }
+      ]
+    },
+    {
+      "question": "什麼是 AR 的「隱私設計」方法？",
+      "options": [
+        {
+          "option": "要求使用者簽署一份很長的法律文件"
+        },
+        {
+          "option": "限制設備的電池壽命"
+        },
+        {
+          "option": "產品發布後加入隱私功能"
+        },
+        {
+          "option": "在開發階段將隱私保護整合到設備中",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼 AR 中的臉部辨識是一個重大的隱私問題？",
+      "options": [
+        {
+          "option": "它可以在個人不知情或同意的情況下識別他們的身份",
+          "is_answer": true
+        },
+        {
+          "option": "讓 AR 眼鏡顯得笨重"
+        },
+        {
+          "option": "它消耗太多的網路數據"
+        },
+        {
+          "option": "它不相容於所有 AR 應用程式"
+        }
+      ]
+    },
+    {
+      "question": "AR 中的「資料持久性」有什麼風險？",
+      "options": [
+        {
+          "option": "隨著時間的推移，AR 顯示變得模糊"
+        },
+        {
+          "option": "裝置失去網路連接"
+        },
+        {
+          "option": "設備電池電量耗盡過快"
+        },
+        {
+          "option": "會話結束後很長時間內敏感空間資料仍保留在伺服器上",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "關於 AR 中的個人資料保護，經常引用哪項法規？",
+      "options": [
+        {
+          "option": "GDPR（一般資料保護規範）",
+          "is_answer": true
+        },
+        {
+          "option": "公共攝影機法"
+        },
+        {
+          "option": "空間映射協議"
+        },
+        {
+          "option": "AR硬體法案"
+        }
+      ]
+    },
+    {
+      "question": "「邊緣運算」如何幫助保護 AR 隱私？",
+      "options": [
+        {
+          "option": "它允許設備記錄更長時間"
+        },
+        {
+          "option": "它提高了互聯網的速度"
+        },
+        {
+          "option": "它使得 AR 眼鏡的製造成本更低"
+        },
+        {
+          "option": "它允許在設備上處理數據，減少將其發送到雲端的需要",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 應用程式中的「隱私權政策」是什麼？",
+      "options": [
+        {
+          "option": "AR電池充電指南"
+        },
+        {
+          "option": "AR功能使用手冊"
+        },
+        {
+          "option": "解釋應用程式如何收集、使用和保護使用者資料的文檔",
+          "is_answer": true
+        },
+        {
+          "option": "所有相容於 AR 設備的列表"
+        }
+      ]
+    },
+    {
+      "question": "AR 資料「匿名化」的主要目的是什麼？",
+      "options": [
+        {
+          "option": "防止設備過熱"
+        },
+        {
+          "option": "增加資料檔案大小"
+        },
+        {
+          "option": "從收集的資料中刪除個人識別資訊",
+          "is_answer": true
+        },
+        {
+          "option": "讓數據看起來更有吸引力"
+        }
+      ]
+    },
+    {
+      "question": "AR眼鏡有被駭客攻擊的風險有哪些？",
+      "options": [
+        {
+          "option": "未經授權方遠端存取攝影機和麥克風",
+          "is_answer": true
+        },
+        {
+          "option": "裝置失去藍牙連接"
+        },
+        {
+          "option": "設備變得太重而無法佩戴"
+        },
+        {
+          "option": "裝置螢幕變黑"
+        }
+      ]
+    },
+    {
+      "question": "與傳統攝影測量相比，3D 高斯濺射即時渲染的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "自動紋理 UV 展開"
+        },
+        {
+          "option": "與 CAD 軟體更好的兼容性"
+        },
+        {
+          "option": "高保真即時渲染效能",
+          "is_answer": true
+        },
+        {
+          "option": "降低原始資料的記憶體使用量"
+        }
+      ]
+    },
+    {
+      "question": "在攝影測量中，「運動結構」(SfM) 主要計算什麼？",
+      "options": [
+        {
+          "option": "即時照明強度"
+        },
+        {
+          "option": "相機位置和稀疏點雲",
+          "is_answer": true
+        },
+        {
+          "option": "高斯協方差矩陣"
+        },
+        {
+          "option": "最終網格紋理分辨率"
+        }
+      ]
+    },
+    {
+      "question": "3D 高斯分佈中的單一高斯代表什麼？",
+      "options": [
+        {
+          "option": "場景中的光源"
+        },
+        {
+          "option": "具有位置、旋轉、比例和不透明度的 3D 橢球體",
+          "is_answer": true
+        },
+        {
+          "option": "多邊形網格中的頂點"
+        },
+        {
+          "option": "二維影像中的單一像素"
+        }
+      ]
+    },
+    {
+      "question": "哪種檔案格式通常用於匯出 AR 引擎的攝影測量網格？",
+      "options": [
+        {
+          "option": "TXT 或 CSV"
+        },
+        {
+          "option": "MP3 或 WAV"
+        },
+        {
+          "option": "DOCX 或 PDF"
+        },
+        {
+          "option": "OBJ 或 FBX",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「不透明度」在 3D 高斯潑濺中的作用是什麼？",
+      "options": [
+        {
+          "option": "確定有多少光穿過高斯",
+          "is_answer": true
+        },
+        {
+          "option": "控制渲染速度"
+        },
+        {
+          "option": "定義高斯的顏色"
+        },
+        {
+          "option": "設定相機焦距"
+        }
+      ]
+    },
+    {
+      "question": "為什麼「影像重疊」在攝影測量中至關重要？",
+      "options": [
+        {
+          "option": "讓軟體找到匹配的特徵點",
+          "is_answer": true
+        },
+        {
+          "option": "增加檔案大小"
+        },
+        {
+          "option": "讓圖像看起來更有藝術感"
+        },
+        {
+          "option": "減少相機電池的使用"
+        }
+      ]
+    },
+    {
+      "question": "3D 高斯分佈所需的主要輸入資料是什麼？",
+      "options": [
+        {
+          "option": "手繪草圖"
+        },
+        {
+          "option": "一組具有相機姿勢的校準影像",
+          "is_answer": true
+        },
+        {
+          "option": "一張二維照片"
+        },
+        {
+          "option": "預先建構的 3D CAD 模型"
+        }
+      ]
+    },
+    {
+      "question": "以下哪一项是摄影测量中的常见伪影？",
+      "options": [
+        {
+          "option": "由於遮擋而導致網格中出現孔洞",
+          "is_answer": true
+        },
+        {
+          "option": "即時即時更新"
+        },
+        {
+          "option": "完美光滑的表面"
+        },
+        {
+          "option": "無限解析度"
+        }
+      ]
+    },
+    {
+      "question": "摄影测量中“束平差”的目的是什么？",
+      "options": [
+        {
+          "option": "壓縮最終的 3D 模型"
+        },
+        {
+          "option": "細化相機參數和 3D 點位置",
+          "is_answer": true
+        },
+        {
+          "option": "將圖像轉換為視頻"
+        },
+        {
+          "option": "為場景添加燈光效果"
+        }
+      ]
+    },
+    {
+      "question": "高斯泼溅如何处理依赖于视图的效果（例如反射）？",
+      "options": [
+        {
+          "option": "完全忽略反射"
+        },
+        {
+          "option": "透過使用球諧函數來儲存顏色變化",
+          "is_answer": true
+        },
+        {
+          "option": "透過將場景渲染為視頻"
+        },
+        {
+          "option": "透過使用靜態紋理貼圖"
+        }
+      ]
+    },
+    {
+      "question": "什麼是攝影測量中的「密集點雲」？",
+      "options": [
+        {
+          "option": "代表場景幾何形狀的點的集合",
+          "is_answer": true
+        },
+        {
+          "option": "輕量級 3D 網格"
+        },
+        {
+          "option": "低解析度影像"
+        },
+        {
+          "option": "相機鏡頭的一種"
+        }
+      ]
+    },
+    {
+      "question": "訓練高斯潑濺模型通常需要哪些硬體？",
+      "options": [
+        {
+          "option": "基本的智慧型手機處理器"
+        },
+        {
+          "option": "標準辦公室印表機"
+        },
+        {
+          "option": "高速網路路由器"
+        },
+        {
+          "option": "支援 CUDA 的強大 GPU",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "網格和高斯分佈之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "網格是二維的； Splats 是一維的"
+        },
+        {
+          "option": "沒有什麼區別"
+        },
+        {
+          "option": "網格使用多邊形； Splats 使用基於點的高斯函數",
+          "is_answer": true
+        },
+        {
+          "option": "網格始終是即時的；潑濺不是"
+        }
+      ]
+    },
+    {
+      "question": "攝影測量中的「相機校準」涉及什麼？",
+      "options": [
+        {
+          "option": "清潔相機鏡頭"
+        },
+        {
+          "option": "確定焦距、主點和鏡頭畸變",
+          "is_answer": true
+        },
+        {
+          "option": "設定相機的 ISO"
+        },
+        {
+          "option": "選擇合適的相機品牌"
+        }
+      ]
+    },
+    {
+      "question": "為什麼高斯潑濺被認為是「依賴視圖」？",
+      "options": [
+        {
+          "option": "因為它只適用於特定的顯示器"
+        },
+        {
+          "option": "因為它可以根據視角呈現不同的顏色",
+          "is_answer": true
+        },
+        {
+          "option": "因為它需要VR耳機"
+        },
+        {
+          "option": "因為從後面看不出來"
+        }
+      ]
+    },
+    {
+      "question": "攝影測量中「紋理映射」的目的是什麼？",
+      "options": [
+        {
+          "option": "將 2D 影像投影到 3D 網格表面",
+          "is_answer": true
+        },
+        {
+          "option": "增加多邊形數量"
+        },
+        {
+          "option": "刪除不需要的背景對象"
+        },
+        {
+          "option": "計算物體的重量"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是高斯分佈的限制？",
+      "options": [
+        {
+          "option": "渲染速度慢"
+        },
+        {
+          "option": "需要手動頂點繪製"
+        },
+        {
+          "option": "大場景的 VRAM 使用率較高",
+          "is_answer": true
+        },
+        {
+          "option": "無法渲染真實的紋理"
+        }
+      ]
+    },
+    {
+      "question": "3D 掃描中的「點雲」是什麼？",
+      "options": [
+        {
+          "option": "天氣現象的一種"
+        },
+        {
+          "option": "二維向量線的集合"
+        },
+        {
+          "option": "基於雲端的儲存服務"
+        },
+        {
+          "option": "代表物件的空間中的一組資料點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用 AR 視覺化攝影測量資產的主要好處是什麼？",
+      "options": [
+        {
+          "option": "使 3D 模型的檔案大小更小"
+        },
+        {
+          "option": "自動修復網格錯誤"
+        },
+        {
+          "option": "允許使用者在現實環境中看到 3D 對象",
+          "is_answer": true
+        },
+        {
+          "option": "減少對網路連線的需求"
+        }
+      ]
+    },
+    {
+      "question": "3D 高斯中的「協方差」代表什麼？",
+      "options": [
+        {
+          "option": "距相機的距離"
+        },
+        {
+          "option": "高斯分佈的形狀和方向",
+          "is_answer": true
+        },
+        {
+          "option": "高斯亮度"
+        },
+        {
+          "option": "物體的透明度"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司因開發功能性 AR 智慧隱形眼鏡原型而受到廣泛關注？",
+      "options": [
+        {
+          "option": "魔力願景",
+          "is_answer": true
+        },
+        {
+          "option": "元現實實驗室"
+        },
+        {
+          "option": "神經連結"
+        },
+        {
+          "option": "魔法跳躍"
+        }
+      ]
+    },
+    {
+      "question": "將神經介面與空間運算整合的主要目的是什麼？",
+      "options": [
+        {
+          "option": "大腦對設備的直接控制",
+          "is_answer": true
+        },
+        {
+          "option": "增強鏡片透明度"
+        },
+        {
+          "option": "延長電池壽命"
+        },
+        {
+          "option": "降低製造成本"
+        }
+      ]
+    },
+    {
+      "question": "為 AR 隱形眼鏡提供動力的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "使用者眼睛舒適度"
+        },
+        {
+          "option": "鏡片材質靈活性"
+        },
+        {
+          "option": "無線資料傳輸"
+        },
+        {
+          "option": "小型化儲能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "空間運算的目的是將數位資訊疊加到哪個環境上？",
+      "options": [
+        {
+          "option": "雲端伺服器"
+        },
+        {
+          "option": "智慧型手機螢幕"
+        },
+        {
+          "option": "虛擬實境耳機"
+        },
+        {
+          "option": "物質世界",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AR 鏡頭準確追蹤眼球運動需要哪些技術？",
+      "options": [
+        {
+          "option": "眼球追蹤感應器",
+          "is_answer": true
+        },
+        {
+          "option": "生物指紋識別"
+        },
+        {
+          "option": "GPS導航"
+        },
+        {
+          "option": "人臉辨識"
+        }
+      ]
+    },
+    {
+      "question": "在智慧鏡頭的背景下，「普適運算」意味著什麼？",
+      "options": [
+        {
+          "option": "僅用於遊戲的計算"
+        },
+        {
+          "option": "運算融入日常生活",
+          "is_answer": true
+        },
+        {
+          "option": "需要重型硬體的計算"
+        },
+        {
+          "option": "計算僅限於實驗室"
+        }
+      ]
+    },
+    {
+      "question": "在智慧隱形眼鏡中通常使用哪種組件來顯示影像？",
+      "options": [
+        {
+          "option": "微型LED顯示器",
+          "is_answer": true
+        },
+        {
+          "option": "OLED螢幕"
+        },
+        {
+          "option": "電子墨水顯示器"
+        },
+        {
+          "option": "液晶面板"
+        }
+      ]
+    },
+    {
+      "question": "與 AR 眼鏡相比，AR 隱形眼鏡的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更高的處理能力"
+        },
+        {
+          "option": "降低生產成本"
+        },
+        {
+          "option": "外形尺寸和隱形性",
+          "is_answer": true
+        },
+        {
+          "option": "更輕鬆的軟體更新"
+        }
+      ]
+    },
+    {
+      "question": "智慧隱形眼鏡通常如何與外部設備通訊？",
+      "options": [
+        {
+          "option": "無線連線（藍牙/Wi-Fi）",
+          "is_answer": true
+        },
+        {
+          "option": "有線連接"
+        },
+        {
+          "option": "超音波"
+        },
+        {
+          "option": "紅外線脈衝"
+        }
+      ]
+    },
+    {
+      "question": "電子隱形眼鏡的關鍵安全要求是什麼？",
+      "options": [
+        {
+          "option": "高解析度圖形"
+        },
+        {
+          "option": "防水殼"
+        },
+        {
+          "option": "生物相容性和散熱",
+          "is_answer": true
+        },
+        {
+          "option": "網路快"
+        }
+      ]
+    },
+    {
+      "question": "哪個研究領域與神經介面控制最相關？",
+      "options": [
+        {
+          "option": "腦機介面（BCI）",
+          "is_answer": true
+        },
+        {
+          "option": "機械工程"
+        },
+        {
+          "option": "土木工程"
+        },
+        {
+          "option": "農業科學"
+        }
+      ]
+    },
+    {
+      "question": "「延遲」在空間運算中的作用是什麼？",
+      "options": [
+        {
+          "option": "電池充電速度"
+        },
+        {
+          "option": "鏡片重量"
+        },
+        {
+          "option": "顯示器的亮度"
+        },
+        {
+          "option": "行動和數位回應之間的延遲",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "隱形眼鏡中的柔性電子裝置經常研究哪一種材料？",
+      "options": [
+        {
+          "option": "混凝土"
+        },
+        {
+          "option": "石棉"
+        },
+        {
+          "option": "石墨烯",
+          "is_answer": true
+        },
+        {
+          "option": "鉛"
+        }
+      ]
+    },
+    {
+      "question": "「無縫」計算的主要目標是什麼？",
+      "options": [
+        {
+          "option": "增加設備數量"
+        },
+        {
+          "option": "讓硬體可見"
+        },
+        {
+          "option": "消除使用者和技術之間的摩擦",
+          "is_answer": true
+        },
+        {
+          "option": "限制用戶訪問"
+        }
+      ]
+    },
+    {
+      "question": "哪個監管機構可能會監督智慧隱形眼鏡的安全性？",
+      "options": [
+        {
+          "option": "聯合國"
+        },
+        {
+          "option": "美國太空總署"
+        },
+        {
+          "option": "FDA（食品藥物管理局）",
+          "is_answer": true
+        },
+        {
+          "option": "FCC（聯邦通訊委員會）"
+        }
+      ]
+    },
+    {
+      "question": "智慧隱形眼鏡的潛在醫療應用是什麼？",
+      "options": [
+        {
+          "option": "透過皮膚測量血壓"
+        },
+        {
+          "option": "治療蛀牙"
+        },
+        {
+          "option": "監測血糖水平",
+          "is_answer": true
+        },
+        {
+          "option": "檢測骨折"
+        }
+      ]
+    },
+    {
+      "question": "AR 中「疊加層」的作用是什麼？",
+      "options": [
+        {
+          "option": "遮擋用戶視線"
+        },
+        {
+          "option": "將數位數據疊加到現實世界",
+          "is_answer": true
+        },
+        {
+          "option": "儲存實體文件"
+        },
+        {
+          "option": "錄音"
+        }
+      ]
+    },
+    {
+      "question": "哪種電源最適合智慧鏡片長期配戴？",
+      "options": [
+        {
+          "option": "可更換 AA 電池"
+        },
+        {
+          "option": "太陽能板"
+        },
+        {
+          "option": "無線感應充電",
+          "is_answer": true
+        },
+        {
+          "option": "手動手搖"
+        }
+      ]
+    },
+    {
+      "question": "空間計算「小型化」的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "減少電池壽命"
+        },
+        {
+          "option": "將複雜的電路安裝到狹小的空間中",
+          "is_answer": true
+        },
+        {
+          "option": "使設備更加昂貴"
+        },
+        {
+          "option": "增加設備的重量"
+        }
+      ]
+    },
+    {
+      "question": "「空間感知」對 AR 設備意味著什麼？",
+      "options": [
+        {
+          "option": "追蹤網路速度"
+        },
+        {
+          "option": "了解用戶的心情"
+        },
+        {
+          "option": "了解物理環境",
+          "is_answer": true
+        },
+        {
+          "option": "管理雲端儲存"
+        }
+      ]
+    },
+    {
+      "question": "擴增實境 (AR) 的主要目標是什麼？",
+      "options": [
+        {
+          "option": "用虛擬世界取代實體世界"
+        },
+        {
+          "option": "將數位資訊疊加到現實世界",
+          "is_answer": true
+        },
+        {
+          "option": "為遠端手術提供觸覺回饋"
+        },
+        {
+          "option": "創造完全身臨其境的 3D 環境"
+        }
+      ]
+    },
+    {
+      "question": "AR 中常用哪些技術來追蹤使用者的位置？",
+      "options": [
+        {
+          "option": "SLAM（同步定位與建圖）",
+          "is_answer": true
+        },
+        {
+          "option": "區塊鏈"
+        },
+        {
+          "option": "量子計算"
+        },
+        {
+          "option": "雲端儲存"
+        }
+      ]
+    },
+    {
+      "question": "AR 和虛擬實境 (VR) 有什麼區別？",
+      "options": [
+        {
+          "option": "AR只適合遊戲，VR適合工作"
+        },
+        {
+          "option": "AR需要耳機，而VR則不需要"
+        },
+        {
+          "option": "AR 增強了現實世界，而 VR 則取代了現實世界",
+          "is_answer": true
+        },
+        {
+          "option": "它們之間沒有區別"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是用於 AR 體驗的常見硬體設備？",
+      "options": [
+        {
+          "option": "類比手錶"
+        },
+        {
+          "option": "智慧型手機",
+          "is_answer": true
+        },
+        {
+          "option": "機械式鍵盤"
+        },
+        {
+          "option": "標準投影儀"
+        }
+      ]
+    }
+  ]
+}

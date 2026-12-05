@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "哪種攻擊利用 TCP 三向握手過程來耗盡伺服器資源？",
+      "options": [
+        {
+          "option": "ARP中毒"
+        },
+        {
+          "option": "UDP洪水"
+        },
+        {
+          "option": "DNS欺騙"
+        },
+        {
+          "option": "同步洪水",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DoS 攻擊的主要目標是什麼？",
+      "options": [
+        {
+          "option": "修改 DNS 記錄"
+        },
+        {
+          "option": "攔截加密流量"
+        },
+        {
+          "option": "使合法用戶無法使用網路或服務",
+          "is_answer": true
+        },
+        {
+          "option": "竊取敏感的用戶憑證"
+        }
+      ]
+    },
+    {
+      "question": "UDP Flood 攻擊主要使用哪種協定？",
+      "options": [
+        {
+          "option": "傳輸控制協定"
+        },
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "ICMP"
+        },
+        {
+          "option": "UDP協定",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARP中毒使用什麼技術來攔截資料？",
+      "options": [
+        {
+          "option": "用 ICMP 封包淹沒網絡"
+        },
+        {
+          "option": "DNS 快取超載"
+        },
+        {
+          "option": "發送偽造的 ARP 訊息將攻擊者的 MAC 位址與 IP 關聯起來",
+          "is_answer": true
+        },
+        {
+          "option": "修改ISP的路由表"
+        }
+      ]
+    },
+    {
+      "question": "哪種機制有助於減輕 SYN Flood 攻擊？",
+      "options": [
+        {
+          "option": "防火牆過濾"
+        },
+        {
+          "option": "禁用UDP"
+        },
+        {
+          "option": "增加記憶體"
+        },
+        {
+          "option": "同步 Cookie",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "中間人 (MitM) 攻擊的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "攻擊者使目標伺服器崩潰"
+        },
+        {
+          "option": "攻擊者欺騙來源IP位址"
+        },
+        {
+          "option": "攻擊者用流量淹沒網絡"
+        },
+        {
+          "option": "攻擊者秘密中繼並可能改變兩方之間的通信",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DNS 欺騙涉及：",
+      "options": [
+        {
+          "option": "攔截物理電纜"
+        },
+        {
+          "option": "向 DNS 伺服器發送大量請求"
+        },
+        {
+          "option": "透過破壞 DNS 資料將流量重定向到惡意網站",
+          "is_answer": true
+        },
+        {
+          "option": "更改路由器的MAC位址"
+        }
+      ]
+    },
+    {
+      "question": "什麼是 IP 欺騙？",
+      "options": [
+        {
+          "option": "加密IP資料包"
+        },
+        {
+          "option": "變更本機電腦的 IP 位址"
+        },
+        {
+          "option": "建立具有修改後的來源位址的 IP 封包以隱藏身分或冒充",
+          "is_answer": true
+        },
+        {
+          "option": "阻止所有傳入 IP 流量"
+        }
+      ]
+    },
+    {
+      "question": "哪一種工具通常用於執行 ARP 中毒等網路攻擊？",
+      "options": [
+        {
+          "option": "埃特卡普",
+          "is_answer": true
+        },
+        {
+          "option": "地圖"
+        },
+        {
+          "option": "Wireshark"
+        },
+        {
+          "option": "平"
+        }
+      ]
+    },
+    {
+      "question": "分散式阻斷服務 (DDoS) 攻擊與 DoS 攻擊有何不同？",
+      "options": [
+        {
+          "option": "DDoS 是合法的"
+        },
+        {
+          "option": "DDoS 不使用 IP 位址"
+        },
+        {
+          "option": "DDoS 使用多個受感染的系統發動攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "DDoS 僅針對網站使用"
+        }
+      ]
+    },
+    {
+      "question": "哪一種防禦措施可以有效抵禦 IP 欺騙？",
+      "options": [
+        {
+          "option": "停用 DNS"
+        },
+        {
+          "option": "使用簡單的集線器"
+        },
+        {
+          "option": "僅使用靜態 IP 位址"
+        },
+        {
+          "option": "入口和出口過濾",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SYN Flood 的主要目的是什麼？",
+      "options": [
+        {
+          "option": "加密伺服器的資料庫"
+        },
+        {
+          "option": "繞過防火牆規則"
+        },
+        {
+          "option": "竊取使用者密碼"
+        },
+        {
+          "option": "耗盡目標伺服器的連線佇列",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種協議由於缺乏身份驗證而容易受到 ARP 中毒？",
+      "options": [
+        {
+          "option": "傳輸層安全協定"
+        },
+        {
+          "option": "HTTPS"
+        },
+        {
+          "option": "ARP",
+          "is_answer": true
+        },
+        {
+          "option": "SSH"
+        }
+      ]
+    },
+    {
+      "question": "MitM 攻擊的常見緩解策略是什麼？",
+      "options": [
+        {
+          "option": "禁用防毒軟體"
+        },
+        {
+          "option": "使用 HTTP 代替 HTTPS"
+        },
+        {
+          "option": "使用公共 Wi-Fi"
+        },
+        {
+          "option": "使用 HTTPS/TLS 等加密協定",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在UDP Flood中，為什麼攻擊者的IP經常被欺騙？",
+      "options": [
+        {
+          "option": "防止受害者封鎖攻擊者真實IP",
+          "is_answer": true
+        },
+        {
+          "option": "為了提高攻擊速度"
+        },
+        {
+          "option": "繞過 ISP 的身份驗證"
+        },
+        {
+          "option": "加密 UDP 封包"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項屬於 DoS 攻擊類型？",
+      "options": [
+        {
+          "option": "網路釣魚"
+        },
+        {
+          "option": "死亡之平",
+          "is_answer": true
+        },
+        {
+          "option": "跨站腳本"
+        },
+        {
+          "option": "SQL注入"
+        }
+      ]
+    },
+    {
+      "question": "DNSSEC 旨在防止什麼？",
+      "options": [
+        {
+          "option": "網路壅塞"
+        },
+        {
+          "option": "未經授權的實體訪問"
+        },
+        {
+          "option": "硬體故障"
+        },
+        {
+          "option": "DNS 欺騙和緩存中毒",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ARP 中毒的主要風險是什麼？",
+      "options": [
+        {
+          "option": "伺服器過熱"
+        },
+        {
+          "option": "失去網路連線"
+        },
+        {
+          "option": "流量攔截和資料竊取",
+          "is_answer": true
+        },
+        {
+          "option": "延遲增加"
+        }
+      ]
+    },
+    {
+      "question": "哪一種網路設備最常成為 ARP 中毒的目標？",
+      "options": [
+        {
+          "option": "負載平衡器"
+        },
+        {
+          "option": "防火牆"
+        },
+        {
+          "option": "路由器"
+        },
+        {
+          "option": "開關",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "DDoS 攻擊中的「殭屍網路」是什麼？",
+      "options": [
+        {
+          "option": "由攻擊者控制的受感染電腦組成的網絡",
+          "is_answer": true
+        },
+        {
+          "option": "一款網路安全軟體"
+        },
+        {
+          "option": "防火牆的一種"
+        },
+        {
+          "option": "安全通訊協定"
+        }
+      ]
+    },
+    {
+      "question": "中央情報局三合會的哪一項原則確保敏感資料只能由授權人員存取？",
+      "options": [
+        {
+          "option": "保密性",
+          "is_answer": true
+        },
+        {
+          "option": "可用性"
+        },
+        {
+          "option": "不可否認性"
+        },
+        {
+          "option": "誠信"
+        }
+      ]
+    },
+    {
+      "question": "哪一種安全原則可以防止未經授權的資料修改？",
+      "options": [
+        {
+          "option": "誠信",
+          "is_answer": true
+        },
+        {
+          "option": "真實性"
+        },
+        {
+          "option": "可用性"
+        },
+        {
+          "option": "保密性"
+        }
+      ]
+    },
+    {
+      "question": "中央情報局三合會中的「可用性」原則主要關注什麼？",
+      "options": [
+        {
+          "option": "對未經授權的用戶保密數據"
+        },
+        {
+          "option": "驗證使用者身份"
+        },
+        {
+          "option": "確保數據不會被竄改"
+        },
+        {
+          "option": "確保系統和數據在需要時可訪問",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一項原則可以確保發送者不能否認發送過訊息？",
+      "options": [
+        {
+          "option": "誠信"
+        },
+        {
+          "option": "授權"
+        },
+        {
+          "option": "不可否認性",
+          "is_answer": true
+        },
+        {
+          "option": "保密性"
+        }
+      ]
+    },
+    {
+      "question": "哪個程序驗證使用者、裝置或系統的身份？",
+      "options": [
+        {
+          "option": "加密"
+        },
+        {
+          "option": "認證",
+          "is_answer": true
+        },
+        {
+          "option": "授權"
+        },
+        {
+          "option": "散列"
+        }
+      ]
+    },
+    {
+      "question": "資訊安全中「授權」的主要目的是什麼？",
+      "options": [
+        {
+          "option": "驗證用戶是誰"
+        },
+        {
+          "option": "防止系統停機"
+        },
+        {
+          "option": "確定經過身份驗證的使用者可以執行哪些操作",
+          "is_answer": true
+        },
+        {
+          "option": "確保資料保密"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是「誠信」的常見威脅？",
+      "options": [
+        {
+          "option": "社會工程"
+        },
+        {
+          "option": "竊聽"
+        },
+        {
+          "option": "拒絕服務攻擊"
+        },
+        {
+          "option": "未經授權的資料修改",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪一種機制來確保傳輸中資料的機密性？",
+      "options": [
+        {
+          "option": "數位簽名"
+        },
+        {
+          "option": "防火牆"
+        },
+        {
+          "option": "加密",
+          "is_answer": true
+        },
+        {
+          "option": "散列"
+        }
+      ]
+    },
+    {
+      "question": "安全原則中的「真實性」指的是什麼？",
+      "options": [
+        {
+          "option": "授予權限"
+        },
+        {
+          "option": "隱藏數據"
+        },
+        {
+          "option": "確認資料或身分的來源和真實性",
+          "is_answer": true
+        },
+        {
+          "option": "確保系統正常運作時間"
+        }
+      ]
+    },
+    {
+      "question": "哪種攻擊主要針對系統的「可用性」？",
+      "options": [
+        {
+          "option": "DDoS 攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "網路釣魚"
+        },
+        {
+          "option": "中間人攻擊"
+        },
+        {
+          "option": "SQL注入"
+        }
+      ]
+    },
+    {
+      "question": "使用數位簽章的主要目標是什麼？",
+      "options": [
+        {
+          "option": "提高系統速度"
+        },
+        {
+          "option": "確保不可否認性和完整性",
+          "is_answer": true
+        },
+        {
+          "option": "管理用戶密碼"
+        },
+        {
+          "option": "確保機密性"
+        }
+      ]
+    },
+    {
+      "question": "如果未經授權的使用者讀取私人文件，違反了哪項安全原則？",
+      "options": [
+        {
+          "option": "保密性",
+          "is_answer": true
+        },
+        {
+          "option": "不可否認性"
+        },
+        {
+          "option": "可用性"
+        },
+        {
+          "option": "誠信"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是身份驗證因素的範例？",
+      "options": [
+        {
+          "option": "密碼",
+          "is_answer": true
+        },
+        {
+          "option": "存取控制列表"
+        },
+        {
+          "option": "加密金鑰"
+        },
+        {
+          "option": "防火牆規則"
+        }
+      ]
+    },
+    {
+      "question": "散列資料完整性的目的是什麼？",
+      "options": [
+        {
+          "option": "加密數據"
+        },
+        {
+          "option": "加快數據存取速度"
+        },
+        {
+          "option": "檢測未經授權的資料更改",
+          "is_answer": true
+        },
+        {
+          "option": "隱藏使用者身分"
+        }
+      ]
+    },
+    {
+      "question": "哪一項原則確保只有授權使用者才能修改資料？",
+      "options": [
+        {
+          "option": "認證"
+        },
+        {
+          "option": "保密性"
+        },
+        {
+          "option": "授權",
+          "is_answer": true
+        },
+        {
+          "option": "可用性"
+        }
+      ]
+    },
+    {
+      "question": "防火牆在 CIA 三合會中的作用是什麼？",
+      "options": [
+        {
+          "option": "確保不可否認性"
+        },
+        {
+          "option": "驗證使用者身份"
+        },
+        {
+          "option": "加密所有儲存的數據"
+        },
+        {
+          "option": "保護可用性和機密性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "其中哪一項違反了「可用性」原則？",
+      "options": [
+        {
+          "option": "未經授權的資料訪問"
+        },
+        {
+          "option": "由於電源故障導致系統崩潰",
+          "is_answer": true
+        },
+        {
+          "option": "攻擊者修改數據"
+        },
+        {
+          "option": "身分盜竊"
+        }
+      ]
+    },
+    {
+      "question": "哪個概念可以確保一個實體就是他們所聲稱的那個人？",
+      "options": [
+        {
+          "option": "認證",
+          "is_answer": true
+        },
+        {
+          "option": "保密性"
+        },
+        {
+          "option": "授權"
+        },
+        {
+          "option": "誠信"
+        }
+      ]
+    },
+    {
+      "question": "「不可否認性」的主要目的是什麼？",
+      "options": [
+        {
+          "option": "防止未經授權的訪問"
+        },
+        {
+          "option": "提供資料來源和完整性證明",
+          "is_answer": true
+        },
+        {
+          "option": "加密網路流量"
+        },
+        {
+          "option": "確保系統速度"
+        }
+      ]
+    },
+    {
+      "question": "哪項安全原則與存取控制清單 (ACL) 的使用最直接相關？",
+      "options": [
+        {
+          "option": "不可否認性"
+        },
+        {
+          "option": "保密性"
+        },
+        {
+          "option": "可用性"
+        },
+        {
+          "option": "授權",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的網路釣魚專門針對執行長或財務長等知名高階主管？",
+      "options": [
+        {
+          "option": "語音釣魚"
+        },
+        {
+          "option": "魚叉式網路釣魚"
+        },
+        {
+          "option": "捕鯨",
+          "is_answer": true
+        },
+        {
+          "option": "詐騙"
+        }
+      ]
+    },
+    {
+      "question": "使用簡訊欺騙用戶的社會工程攻擊是什麼術語？",
+      "options": [
+        {
+          "option": "誘餌"
+        },
+        {
+          "option": "網路釣魚"
+        },
+        {
+          "option": "詐騙",
+          "is_answer": true
+        },
+        {
+          "option": "尾隨"
+        }
+      ]
+    },
+    {
+      "question": "哪一種攻擊涉及未授權人員尾隨授權人員進入禁區？",
+      "options": [
+        {
+          "option": "捕鯨"
+        },
+        {
+          "option": "藉口"
+        },
+        {
+          "option": "誘餌"
+        },
+        {
+          "option": "尾隨",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "誘餌攻擊的主要目標是什麼？",
+      "options": [
+        {
+          "option": "向隨機用戶發送大量電子郵件"
+        },
+        {
+          "option": "透過實體或數位激勵誘使受害者下載惡意軟體",
+          "is_answer": true
+        },
+        {
+          "option": "透過跟隨員工獲得實體存取權限"
+        },
+        {
+          "option": "透過語音通話竊取憑證"
+        }
+      ]
+    },
+    {
+      "question": "針對特定個人或組織的網路釣魚攻擊的術語是什麼？",
+      "options": [
+        {
+          "option": "捕鯨"
+        },
+        {
+          "option": "魚叉式網路釣魚",
+          "is_answer": true
+        },
+        {
+          "option": "語音釣魚"
+        },
+        {
+          "option": "詐騙"
+        }
+      ]
+    },
+    {
+      "question": "哪種攻擊涉及創建捏造的場景來操縱受害者洩露資訊？",
+      "options": [
+        {
+          "option": "誘餌"
+        },
+        {
+          "option": "藉口",
+          "is_answer": true
+        },
+        {
+          "option": "詐騙"
+        },
+        {
+          "option": "尾隨"
+        }
+      ]
+    },
+    {
+      "question": "語音釣魚是一種社會工程形式，主要使用哪一種媒介？",
+      "options": [
+        {
+          "option": "實體媒體"
+        },
+        {
+          "option": "簡訊"
+        },
+        {
+          "option": "電子郵件"
+        },
+        {
+          "option": "語音通話",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "網路釣魚電子郵件的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "銀行的合法溝通"
+        },
+        {
+          "option": "軟體更新請求"
+        },
+        {
+          "option": "旨在竊取敏感資料的欺騙性連結或附件",
+          "is_answer": true
+        },
+        {
+          "option": "登入成功的通知"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是常用的誘餌技術？",
+      "options": [
+        {
+          "option": "追蹤某人進入安全建築物"
+        },
+        {
+          "option": "將受感染的 USB 隨身碟留在公共場所",
+          "is_answer": true
+        },
+        {
+          "option": "透過電子郵件發送虛假發票"
+        },
+        {
+          "option": "給冒充 IT 支援的員工打電話"
+        }
+      ]
+    },
+    {
+      "question": "防止尾隨的主要防禦措施是什麼？",
+      "options": [
+        {
+          "option": "安裝防毒軟體"
+        },
+        {
+          "option": "使用強密碼"
+        },
+        {
+          "option": "加密所有數據"
+        },
+        {
+          "option": "安全意識培訓和門禁系統",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種社會工程攻擊依賴攻擊者冒充其他人來獲取信任？",
+      "options": [
+        {
+          "option": "誘餌"
+        },
+        {
+          "option": "尾隨"
+        },
+        {
+          "option": "詐騙"
+        },
+        {
+          "option": "藉口",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用語音通訊的網路釣魚攻擊的術語是什麼？",
+      "options": [
+        {
+          "option": "詐騙"
+        },
+        {
+          "option": "藉口"
+        },
+        {
+          "option": "捕鯨"
+        },
+        {
+          "option": "語音釣魚",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是網路釣魚嘗試的常見指標？",
+      "options": [
+        {
+          "option": "緊急或威脅性語言",
+          "is_answer": true
+        },
+        {
+          "option": "使用您的名字的個人化問候語"
+        },
+        {
+          "option": "公司官方網站鏈接"
+        },
+        {
+          "option": "專業的品牌和正確的語法"
+        }
+      ]
+    },
+    {
+      "question": "網路釣魚和魚叉式網路釣魚的主要區別是什麼？",
+      "options": [
+        {
+          "option": "魚叉式網路釣魚針對特定個人或群體",
+          "is_answer": true
+        },
+        {
+          "option": "魚叉式網路釣魚僅針對高階主管"
+        },
+        {
+          "option": "網路釣魚是非法的，魚叉式網路釣魚不是"
+        },
+        {
+          "option": "網路釣魚透過電話完成，魚叉式網路釣魚透過電子郵件完成"
+        }
+      ]
+    },
+    {
+      "question": "哪種攻擊涉及攻擊者將受惡意軟體感染的裝置留在受害者可能發現的位置？",
+      "options": [
+        {
+          "option": "語音釣魚"
+        },
+        {
+          "option": "誘餌",
+          "is_answer": true
+        },
+        {
+          "option": "藉口"
+        },
+        {
+          "option": "尾隨"
+        }
+      ]
+    },
+    {
+      "question": "藉口攻擊的主要目的是什麼？",
+      "options": [
+        {
+          "option": "操縱受害者提供敏感訊息",
+          "is_answer": true
+        },
+        {
+          "option": "向一大群人發送垃圾郵件"
+        },
+        {
+          "option": "獲得對建築物的實體存取權限"
+        },
+        {
+          "option": "在電腦上安裝惡意軟體"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是語音釣魚常用的方法？",
+      "options": [
+        {
+          "option": "使用 VoIP 欺騙來電顯示",
+          "is_answer": true
+        },
+        {
+          "option": "發送惡意簡訊連結"
+        },
+        {
+          "option": "將 USB 隨身碟留在停車場"
+        },
+        {
+          "option": "追蹤員工進入辦公室"
+        }
+      ]
+    },
+    {
+      "question": "防止簡訊詐騙的最佳方法是什麼？",
+      "options": [
+        {
+          "option": "始終回覆以確認寄件人"
+        },
+        {
+          "option": "與大家分享您的電話號碼"
+        },
+        {
+          "option": "下載透過簡訊傳送的所有附件"
+        },
+        {
+          "option": "不要点击未知号码的链接",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種攻擊通常被稱為「搭載」？",
+      "options": [
+        {
+          "option": "藉口"
+        },
+        {
+          "option": "捕鯨"
+        },
+        {
+          "option": "誘餌"
+        },
+        {
+          "option": "尾隨",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么捕鲸被视为一种危险的网络钓鱼形式？",
+      "options": [
+        {
+          "option": "它不需要任何技術技能"
+        },
+        {
+          "option": "它针对能够访问关键数据的高价值个人",
+          "is_answer": true
+        },
+        {
+          "option": "它僅針對家庭用戶"
+        },
+        {
+          "option": "比常規網路釣魚更容易執行"
+        }
+      ]
+    },
+    {
+      "question": "哪种对称加密算法使用 64 位块大小和高达 448 位的密钥长度？",
+      "options": [
+        {
+          "option": "AES"
+        },
+        {
+          "option": "DES"
+        },
+        {
+          "option": "RC4"
+        },
+        {
+          "option": "河豚",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "与 RC4 流密码相关的主要漏洞是什么？",
+      "options": [
+        {
+          "option": "缺乏鑰匙輪換"
+        },
+        {
+          "option": "高計算開銷"
+        },
+        {
+          "option": "偏差的密鑰流輸出",
+          "is_answer": true
+        },
+        {
+          "option": "小塊尺寸"
+        }
+      ]
+    },
+    {
+      "question": "哪一種分組密碼操作模式可同時提供機密性和真實性？",
+      "options": [
+        {
+          "option": "加拿大廣播公司"
+        },
+        {
+          "option": "點擊率"
+        },
+        {
+          "option": "氣相層析法",
+          "is_answer": true
+        },
+        {
+          "option": "歐洲央行"
+        }
+      ]
+    },
+    {
+      "question": "AES-128 在加密過程中執行了多少輪？",
+      "options": [
+        {
+          "option": "10",
+          "is_answer": true
+        },
+        {
+          "option": "12"
+        },
+        {
+          "option": "16"
+        },
+        {
+          "option": "14"
+        }
+      ]
+    },
+    {
+      "question": "當使用三個不同的金鑰時，3DES（三重 DES）的有效金鑰長度是多少？",
+      "options": [
+        {
+          "option": "128位"
+        },
+        {
+          "option": "112位",
+          "is_answer": true
+        },
+        {
+          "option": "168位"
+        },
+        {
+          "option": "56位"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 CBC（密碼塊連結）模式的特徵？",
+      "options": [
+        {
+          "option": "它不需要初始化向量"
+        },
+        {
+          "option": "它是可並行的"
+        },
+        {
+          "option": "每個區塊都依賴前一個密文區塊",
+          "is_answer": true
+        },
+        {
+          "option": "這是一種流密碼模式"
+        }
+      ]
+    },
+    {
+      "question": "AES 演算法使用的區塊大小是多少？",
+      "options": [
+        {
+          "option": "64位"
+        },
+        {
+          "option": "192位"
+        },
+        {
+          "option": "128位",
+          "is_answer": true
+        },
+        {
+          "option": "256位"
+        }
+      ]
+    },
+    {
+      "question": "由於金鑰長度較短，哪種攻擊針對原始 DES 演算法最有效？",
+      "options": [
+        {
+          "option": "字典攻擊"
+        },
+        {
+          "option": "中間人攻擊"
+        },
+        {
+          "option": "重播攻擊"
+        },
+        {
+          "option": "暴力攻擊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AES-256 執行多少輪？",
+      "options": [
+        {
+          "option": "14",
+          "is_answer": true
+        },
+        {
+          "option": "16"
+        },
+        {
+          "option": "10"
+        },
+        {
+          "option": "12"
+        }
+      ]
+    },
+    {
+      "question": "CBC 模式下初始化向量 (IV) 的主要用途是什麼？",
+      "options": [
+        {
+          "option": "增加密鑰長度"
+        },
+        {
+          "option": "確保相同的明文產生不同的密文",
+          "is_answer": true
+        },
+        {
+          "option": "驗證寄件者身份"
+        },
+        {
+          "option": "壓縮數據"
+        }
+      ]
+    },
+    {
+      "question": "哪種對稱演算法因軟體實現速度非常快而聞名？",
+      "options": [
+        {
+          "option": "3DES"
+        },
+        {
+          "option": "DES"
+        },
+        {
+          "option": "AES-256"
+        },
+        {
+          "option": "河豚",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AES-192 的金鑰長度是多少？",
+      "options": [
+        {
+          "option": "128位"
+        },
+        {
+          "option": "64位"
+        },
+        {
+          "option": "192位",
+          "is_answer": true
+        },
+        {
+          "option": "256位"
+        }
+      ]
+    },
+    {
+      "question": "哪種操作模式將分組密碼轉變為流密碼？",
+      "options": [
+        {
+          "option": "歐洲央行"
+        },
+        {
+          "option": "氣相層析法"
+        },
+        {
+          "option": "點擊率（計數器）",
+          "is_answer": true
+        },
+        {
+          "option": "加拿大廣播公司"
+        }
+      ]
+    },
+    {
+      "question": "ECB（電子密碼本）模式的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "它需要太多的內存"
+        },
+        {
+          "option": "它揭示了明文中的模式",
+          "is_answer": true
+        },
+        {
+          "option": "這不是對稱模式"
+        },
+        {
+          "option": "太慢了"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個是流密碼？",
+      "options": [
+        {
+          "option": "3DES"
+        },
+        {
+          "option": "RC4",
+          "is_answer": true
+        },
+        {
+          "option": "AES"
+        },
+        {
+          "option": "DES"
+        }
+      ]
+    },
+    {
+      "question": "帶有“EDE”（加密-解密-加密）選項的 3DES 中使用了多少個金鑰？",
+      "options": [
+        {
+          "option": "四"
+        },
+        {
+          "option": "五"
+        },
+        {
+          "option": "只有一個"
+        },
+        {
+          "option": "兩三個",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種演算法是 AES 的前身？",
+      "options": [
+        {
+          "option": "河豚"
+        },
+        {
+          "option": "RSA"
+        },
+        {
+          "option": "RC4"
+        },
+        {
+          "option": "DES",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GCM 中的「G」代表什麼？",
+      "options": [
+        {
+          "option": "全球"
+        },
+        {
+          "option": "一般"
+        },
+        {
+          "option": "集團"
+        },
+        {
+          "option": "伽羅瓦",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在對稱加密中，發送方和接收方的首要要求是什麼？",
+      "options": [
+        {
+          "option": "他們必須共享相同的金鑰",
+          "is_answer": true
+        },
+        {
+          "option": "他們必須使用公鑰基礎設施"
+        },
+        {
+          "option": "他們必須使用不同的密鑰"
+        },
+        {
+          "option": "他們必須使用哈希函數"
+        }
+      ]
+    },
+    {
+      "question": "由於缺乏擴散，哪種操作模式對於大多數應用來說被認為是不安全的？",
+      "options": [
+        {
+          "option": "氣相層析法"
+        },
+        {
+          "option": "歐洲央行",
+          "is_answer": true
+        },
+        {
+          "option": "點擊率"
+        },
+        {
+          "option": "加拿大廣播公司"
+        }
+      ]
+    },
+    {
+      "question": "哪個 OWASP Top 10 類別涉及作業系統指令中使用的特殊元素的不正確中和？",
+      "options": [
+        {
+          "option": "加密失敗"
+        },
+        {
+          "option": "注射",
+          "is_answer": true
+        },
+        {
+          "option": "安全配置錯誤"
+        },
+        {
+          "option": "門禁損壞"
+        }
+      ]
+    },
+    {
+      "question": "SQL 盲注攻擊的主要目標是什麼？",
+      "options": [
+        {
+          "option": "透過觀察資料庫響應來推斷數據",
+          "is_answer": true
+        },
+        {
+          "option": "刪除整個資料庫"
+        },
+        {
+          "option": "完全繞過身份驗證"
+        },
+        {
+          "option": "取得管理 shell 存取權限"
+        }
+      ]
+    },
+    {
+      "question": "哪一種機制最有效地抵禦跨站請求偽造 (CSRF)？",
+      "options": [
+        {
+          "option": "反 CSRF 令牌",
+          "is_answer": true
+        },
+        {
+          "option": "強密碼策略"
+        },
+        {
+          "option": "HTTPS加密"
+        },
+        {
+          "option": "輸入驗證"
+        }
+      ]
+    },
+    {
+      "question": "儲存型 XSS 攻擊涉及什麼？",
+      "options": [
+        {
+          "option": "從 Web 伺服器反射腳本"
+        },
+        {
+          "option": "利用瀏覽器漏洞"
+        },
+        {
+          "option": "注入永久儲存在目標伺服器上的惡意腳本",
+          "is_answer": true
+        },
+        {
+          "option": "透過電子郵件發送惡意連結"
+        }
+      ]
+    },
+    {
+      "question": "與伺服器端請求偽造 (SSRF) 相關的主要風險是什麼？",
+      "options": [
+        {
+          "option": "Web伺服器因記憶體溢位而崩潰"
+        },
+        {
+          "option": "資料庫直接drop"
+        },
+        {
+          "option": "伺服器被迫向非預期位置發出請求",
+          "is_answer": true
+        },
+        {
+          "option": "使用者的會話cookie被盜"
+        }
+      ]
+    },
+    {
+      "question": "哪個 HTTP 標頭可以透過限制腳本載入位置來幫助防止反射型 XSS？",
+      "options": [
+        {
+          "option": "X 框架選項"
+        },
+        {
+          "option": "存取控制允許來源"
+        },
+        {
+          "option": "內容安全策略",
+          "is_answer": true
+        },
+        {
+          "option": "嚴格的運輸安全"
+        }
+      ]
+    },
+    {
+      "question": "參數化查詢防止 SQL 注入的主要目的是什麼？",
+      "options": [
+        {
+          "option": "加密資料庫連接"
+        },
+        {
+          "option": "將使用者輸入視為數據，而不是可執行程式碼",
+          "is_answer": true
+        },
+        {
+          "option": "限制資料庫查詢的數量"
+        },
+        {
+          "option": "驗證用戶的 IP 位址"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是緩解 CSRF 的常用技術？",
+      "options": [
+        {
+          "option": "禁用 JavaScript"
+        },
+        {
+          "option": "增加伺服器記憶體"
+        },
+        {
+          "option": "使用 HTTP 基本驗證"
+        },
+        {
+          "option": "使用 SameSite cookie 屬性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "儲存型 XSS 和反射型 XSS 之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "反射型XSS需要資料庫"
+        },
+        {
+          "option": "存儲型 XSS 僅影響管理員"
+        },
+        {
+          "option": "儲存型XSS保存在伺服器上，而反射型XSS則不保存",
+          "is_answer": true
+        },
+        {
+          "option": "反射型 XSS 比儲存型 XSS 更危險"
+        }
+      ]
+    },
+    {
+      "question": "當應用程式在新網頁中包含未經適當驗證的不受信任的資料時，會出現哪種漏洞？",
+      "options": [
+        {
+          "option": "門禁損壞"
+        },
+        {
+          "option": "跨站腳本 (XSS)",
+          "is_answer": true
+        },
+        {
+          "option": "SSRF"
+        },
+        {
+          "option": "SQL注入"
+        }
+      ]
+    },
+    {
+      "question": "存取控制失效的主要風險是什麼？",
+      "options": [
+        {
+          "option": "瀏覽器不相容"
+        },
+        {
+          "option": "未經授權的資訊揭露或修改",
+          "is_answer": true
+        },
+        {
+          "option": "網路延遲增加"
+        },
+        {
+          "option": "伺服器效能下降"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是測試 SQL 注入的常用方法？",
+      "options": [
+        {
+          "option": "分析原始碼中的註釋"
+        },
+        {
+          "option": "掃描開放埠"
+        },
+        {
+          "option": "檢查伺服器CPU使用率"
+        },
+        {
+          "option": "在輸入欄位中輸入單引號 (')",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Cookie 中的「SameSite」屬性有助於防止什麼？",
+      "options": [
+        {
+          "option": "暴力攻擊"
+        },
+        {
+          "option": "SQL注入"
+        },
+        {
+          "option": "CSRF 攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "XSS攻擊"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 SSRF 攻擊目標的範例？",
+      "options": [
+        {
+          "option": "內部雲端元資料服務",
+          "is_answer": true
+        },
+        {
+          "option": "用戶個人資料圖片"
+        },
+        {
+          "option": "靜態 CSS 文件"
+        },
+        {
+          "option": "可公開存取的圖像"
+        }
+      ]
+    },
+    {
+      "question": "輸入淨化的目的是什麼？",
+      "options": [
+        {
+          "option": "從使用者輸入中刪除或編碼危險字符",
+          "is_answer": true
+        },
+        {
+          "option": "將用戶的密碼加密"
+        },
+        {
+          "option": "在儲存之前壓縮數據"
+        },
+        {
+          "option": "加快資料庫查詢速度"
+        }
+      ]
+    },
+    {
+      "question": "哪個 OWASP 類別涵蓋漏洞（例如使用已知漏洞的元件）？",
+      "options": [
+        {
+          "option": "門禁損壞"
+        },
+        {
+          "option": "易受攻擊和過時的組件",
+          "is_answer": true
+        },
+        {
+          "option": "注射"
+        },
+        {
+          "option": "安全配置錯誤"
+        }
+      ]
+    },
+    {
+      "question": "針對 XSS 的主要防禦措施是什麼？",
+      "options": [
+        {
+          "option": "禁用cookie"
+        },
+        {
+          "option": "限制伺服器 RAM"
+        },
+        {
+          "option": "使用複雜的密碼"
+        },
+        {
+          "option": "上下文感知輸出編碼",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 SSRF 攻擊中，攻擊者試圖存取什麼？",
+      "options": [
+        {
+          "option": "用戶本機瀏覽器快取"
+        },
+        {
+          "option": "使用者的個人電子郵件帳戶"
+        },
+        {
+          "option": "公共網站的主頁"
+        },
+        {
+          "option": "內部資源不對外公開",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是成功 SQL 注入的常見後果？",
+      "options": [
+        {
+          "option": "減少記憶體使用"
+        },
+        {
+          "option": "提高伺服器速度"
+        },
+        {
+          "option": "未經授權的資料擷取",
+          "is_answer": true
+        },
+        {
+          "option": "提高資料庫安全性"
+        }
+      ]
+    },
+    {
+      "question": "Web 應用程式防火牆 (WAF) 的主要用途是什麼？",
+      "options": [
+        {
+          "option": "管理用戶資料庫密碼"
+        },
+        {
+          "option": "提高CPU處理能力"
+        },
+        {
+          "option": "加密硬碟"
+        },
+        {
+          "option": "過濾和監控進出 Web 應用程式的 HTTP 流量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的惡意軟體需要主機檔案來複製和傳播？",
+      "options": [
+        {
+          "option": "Rootkit"
+        },
+        {
+          "option": "蠕蟲"
+        },
+        {
+          "option": "病毒",
+          "is_answer": true
+        },
+        {
+          "option": "木馬"
+        }
+      ]
+    },
+    {
+      "question": "電腦蠕蟲的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "需要使用者互動才能執行"
+        },
+        {
+          "option": "無需主機的自我複製",
+          "is_answer": true
+        },
+        {
+          "option": "顯示不需要的廣告"
+        },
+        {
+          "option": "加密用戶檔案以進行付款"
+        }
+      ]
+    },
+    {
+      "question": "哪些惡意軟體會偽裝成合法軟體來欺騙使用者？",
+      "options": [
+        {
+          "option": "間諜軟體"
+        },
+        {
+          "option": "木馬",
+          "is_answer": true
+        },
+        {
+          "option": "邏輯炸彈"
+        },
+        {
+          "option": "廣告軟體"
+        }
+      ]
+    },
+    {
+      "question": "勒索軟體的主要目標是什麼？",
+      "options": [
+        {
+          "option": "顯示彈出廣告"
+        },
+        {
+          "option": "透過加密資料勒索錢財",
+          "is_answer": true
+        },
+        {
+          "option": "獲得管理存取權限"
+        },
+        {
+          "option": "竊取登入憑證"
+        }
+      ]
+    },
+    {
+      "question": "哪種惡意軟體旨在秘密監視使用者活動？",
+      "options": [
+        {
+          "option": "Rootkit"
+        },
+        {
+          "option": "蠕蟲"
+        },
+        {
+          "option": "病毒"
+        },
+        {
+          "option": "間諜軟體",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "廣告軟體的主要功能是什麼？",
+      "options": [
+        {
+          "option": "刪除系統日誌"
+        },
+        {
+          "option": "顯示不需要的廣告",
+          "is_answer": true
+        },
+        {
+          "option": "加密系統檔案"
+        },
+        {
+          "option": "竊取密碼"
+        }
+      ]
+    },
+    {
+      "question": "哪種惡意軟體提供對系統的未經授權的管理訪問，同時隱藏其存在？",
+      "options": [
+        {
+          "option": "病毒"
+        },
+        {
+          "option": "木馬"
+        },
+        {
+          "option": "Rootkit",
+          "is_answer": true
+        },
+        {
+          "option": "蠕蟲"
+        }
+      ]
+    },
+    {
+      "question": "鍵盤記錄器會記錄什麼？",
+      "options": [
+        {
+          "option": "網路流量"
+        },
+        {
+          "option": "鍵盤上的按鍵",
+          "is_answer": true
+        },
+        {
+          "option": "滑鼠動作"
+        },
+        {
+          "option": "系統溫度"
+        }
+      ]
+    },
+    {
+      "question": "什麼是邏輯炸彈？",
+      "options": [
+        {
+          "option": "顯示廣告的軟體"
+        },
+        {
+          "option": "一個可以自我複製的程序"
+        },
+        {
+          "option": "竊取瀏覽器cookie的工具"
+        },
+        {
+          "option": "在特定條件下觸發的惡意程式碼",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是惡意軟體傳播的常見方法？",
+      "options": [
+        {
+          "option": "系統更新"
+        },
+        {
+          "option": "BIOS 設定"
+        },
+        {
+          "option": "Email attachments",
+          "is_answer": true
+        },
+        {
+          "option": "硬體升級"
+        }
+      ]
+    },
+    {
+      "question": "病毒和蠕蟲之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "蠕蟲無法複製"
+        },
+        {
+          "option": "蠕蟲總是更危險"
+        },
+        {
+          "option": "病毒需要宿主，蠕蟲不需要",
+          "is_answer": true
+        },
+        {
+          "option": "病毒總是惡意的"
+        }
+      ]
+    },
+    {
+      "question": "哪種惡意軟體類型專門用於加密檔案並要求付款？",
+      "options": [
+        {
+          "option": "勒索軟體",
+          "is_answer": true
+        },
+        {
+          "option": "Rootkit"
+        },
+        {
+          "option": "廣告軟體"
+        },
+        {
+          "option": "間諜軟體"
+        }
+      ]
+    },
+    {
+      "question": "惡意軟體後門的目的是什麼？",
+      "options": [
+        {
+          "option": "為了加快計算機的運轉速度"
+        },
+        {
+          "option": "繞過遠端存取身份驗證",
+          "is_answer": true
+        },
+        {
+          "option": "提高系統安全性"
+        },
+        {
+          "option": "刪除臨時文件"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是惡意軟體感染的常見症狀？",
+      "options": [
+        {
+          "option": "提高電池壽命"
+        },
+        {
+          "option": "更快的網路速度"
+        },
+        {
+          "option": "顯示更清晰"
+        },
+        {
+          "option": "系統速度變慢和崩潰",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "惡意軟體中的「植入程式」是什麼？",
+      "options": [
+        {
+          "option": "防火牆的一種"
+        },
+        {
+          "option": "安全的加密演算法"
+        },
+        {
+          "option": "清除病毒的工具"
+        },
+        {
+          "option": "安裝其他惡意軟體的程式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪些惡意軟體常被用來創造殭屍網路？",
+      "options": [
+        {
+          "option": "廣告軟體"
+        },
+        {
+          "option": "鍵盤記錄器"
+        },
+        {
+          "option": "蠕蟲",
+          "is_answer": true
+        },
+        {
+          "option": "邏輯炸彈"
+        }
+      ]
+    },
+    {
+      "question": "使用盜版軟體的主要風險是什麼？",
+      "options": [
+        {
+          "option": "法律保護"
+        },
+        {
+          "option": "惡意軟體感染機率高",
+          "is_answer": true
+        },
+        {
+          "option": "更好的性能"
+        },
+        {
+          "option": "免費技術支援"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是用來傳播惡意軟體的社會工程形式？",
+      "options": [
+        {
+          "option": "加密"
+        },
+        {
+          "option": "偵錯"
+        },
+        {
+          "option": "網路釣魚",
+          "is_answer": true
+        },
+        {
+          "option": "壓縮"
+        }
+      ]
+    },
+    {
+      "question": "防毒程式主要做什麼？",
+      "options": [
+        {
+          "option": "管理網路頻寬"
+        },
+        {
+          "option": "加密硬碟"
+        },
+        {
+          "option": "提高CPU速度"
+        },
+        {
+          "option": "檢測並移除惡意軟體",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "惡意軟體分析中沙箱的用途是什麼？",
+      "options": [
+        {
+          "option": "阻止所有網路流量"
+        },
+        {
+          "option": "加速作業系統"
+        },
+        {
+          "option": "安全地執行和觀察惡意軟體",
+          "is_answer": true
+        },
+        {
+          "option": "永久刪除文件"
+        }
+      ]
+    },
+    {
+      "question": "哪個數學問題構成了 RSA 演算法安全性的基礎？",
+      "options": [
+        {
+          "option": "橢圓曲線離散對數"
+        },
+        {
+          "option": "整數因式分解",
+          "is_answer": true
+        },
+        {
+          "option": "子集和問題"
+        },
+        {
+          "option": "離散對數問題"
+        }
+      ]
+    },
+    {
+      "question": "Diffie-Hellman 金鑰交換協定的主要目的是什麼？",
+      "options": [
+        {
+          "option": "透過不安全的通道建立共享秘密",
+          "is_answer": true
+        },
+        {
+          "option": "驗證使用者的身份"
+        },
+        {
+          "option": "提供數位簽名"
+        },
+        {
+          "option": "加密大量數據"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 ECC 相對於 RSA 的優勢？",
+      "options": [
+        {
+          "option": "大數據加密速度更快"
+        },
+        {
+          "option": "較小的金鑰大小可實現同等的安全性",
+          "is_answer": true
+        },
+        {
+          "option": "更簡單的數學實現"
+        },
+        {
+          "option": "對量子計算的抵抗"
+        }
+      ]
+    },
+    {
+      "question": "在非對稱加密系統中，公鑰有什麼用？",
+      "options": [
+        {
+          "option": "解密和數位簽名"
+        },
+        {
+          "option": "儲存私鑰"
+        },
+        {
+          "option": "加密和簽署驗證",
+          "is_answer": true
+        },
+        {
+          "option": "僅產生金鑰"
+        }
+      ]
+    },
+    {
+      "question": "哪種演算法主要用於數位簽章而不是加密？",
+      "options": [
+        {
+          "option": "埃爾加馬爾"
+        },
+        {
+          "option": "RSA"
+        },
+        {
+          "option": "DSA",
+          "is_answer": true
+        },
+        {
+          "option": "ECC"
+        }
+      ]
+    },
+    {
+      "question": "如果私鑰在非對稱系統中洩漏會發生什麼事？",
+      "options": [
+        {
+          "option": "演算法失效"
+        },
+        {
+          "option": "資料保持加密狀態"
+        },
+        {
+          "option": "整個通訊的安全性喪失",
+          "is_answer": true
+        },
+        {
+          "option": "只需要更改公鑰"
+        }
+      ]
+    },
+    {
+      "question": "ECC 的基礎是哪個數學概念？",
+      "options": [
+        {
+          "option": "乘法群中的離散對數"
+        },
+        {
+          "option": "有限域上橢圓曲線的代數結構",
+          "is_answer": true
+        },
+        {
+          "option": "質數分解"
+        },
+        {
+          "option": "模冪"
+        }
+      ]
+    },
+    {
+      "question": "憑證授權單位 (CA) 在公鑰基礎設施中的作用是什麼？",
+      "options": [
+        {
+          "option": "用於儲存用戶的密碼"
+        },
+        {
+          "option": "加密資料傳輸"
+        },
+        {
+          "option": "驗證公鑰並將其綁定到身份",
+          "is_answer": true
+        },
+        {
+          "option": "為用戶產生私鑰"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是經常與非對稱加密一起使用的對稱加密演算法？",
+      "options": [
+        {
+          "option": "AES",
+          "is_answer": true
+        },
+        {
+          "option": "ECC"
+        },
+        {
+          "option": "RSA"
+        },
+        {
+          "option": "迪菲-赫爾曼"
+        }
+      ]
+    },
+    {
+      "question": "未經身份驗證的 Diffie-Hellman 金鑰交換的主要漏洞是什麼？",
+      "options": [
+        {
+          "option": "SQL注入"
+        },
+        {
+          "option": "字典攻擊"
+        },
+        {
+          "option": "暴力攻擊"
+        },
+        {
+          "option": "中間人攻擊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在RSA中，公鑰和私鑰之間是什麼關係？",
+      "options": [
+        {
+          "option": "它們在數學上是相關的",
+          "is_answer": true
+        },
+        {
+          "option": "它們是相同的"
+        },
+        {
+          "option": "他們是完全獨立的"
+        },
+        {
+          "option": "一個是另一個的倒數"
+        }
+      ]
+    },
+    {
+      "question": "數位簽章的主要目的是什麼？",
+      "options": [
+        {
+          "option": "提高傳輸速度"
+        },
+        {
+          "option": "隱藏訊息內容"
+        },
+        {
+          "option": "壓縮數據"
+        },
+        {
+          "option": "確保真實性和完整性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個參數在 Diffie-Hellman 交換中公開分享？",
+      "options": [
+        {
+          "option": "質數模數和生成元",
+          "is_answer": true
+        },
+        {
+          "option": "會話金鑰"
+        },
+        {
+          "option": "最後的共同秘密"
+        },
+        {
+          "option": "雙方私鑰"
+        }
+      ]
+    },
+    {
+      "question": "使用混合密碼系統的主要優點是什麼？",
+      "options": [
+        {
+          "option": "無需鑰匙"
+        },
+        {
+          "option": "減少密文的大小"
+        },
+        {
+          "option": "增加密鑰長度"
+        },
+        {
+          "option": "結合對稱的速度和非對稱的安全性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是數位簽章的標準？",
+      "options": [
+        {
+          "option": "DSA",
+          "is_answer": true
+        },
+        {
+          "option": "AES"
+        },
+        {
+          "option": "迪菲-赫爾曼"
+        },
+        {
+          "option": "DES"
+        }
+      ]
+    },
+    {
+      "question": "數位簽章中雜湊函數的主要作用是什麼？",
+      "options": [
+        {
+          "option": "加密訊息"
+        },
+        {
+          "option": "建立訊息的固定大小摘要",
+          "is_answer": true
+        },
+        {
+          "option": "產生私鑰"
+        },
+        {
+          "option": "壓縮訊息以進行存儲"
+        }
+      ]
+    },
+    {
+      "question": "為什麼對於行動裝置來說 ECC 被認為比 RSA 更有效率？",
+      "options": [
+        {
+          "option": "更高的記憶體使用率"
+        },
+        {
+          "option": "降低計算開銷",
+          "is_answer": true
+        },
+        {
+          "option": "更大的鑰匙尺寸"
+        },
+        {
+          "option": "需要更多電力"
+        }
+      ]
+    },
+    {
+      "question": "RSA 中「模數」的用途是什麼？",
+      "options": [
+        {
+          "option": "這是私鑰"
+        },
+        {
+          "option": "它用於直接加密訊息"
+        },
+        {
+          "option": "它定義了密鑰空間的大小",
+          "is_answer": true
+        },
+        {
+          "option": "它充當密碼"
+        }
+      ]
+    },
+    {
+      "question": "使用哪個金鑰來解密使用公鑰加密的訊息？",
+      "options": [
+        {
+          "option": "相同的公鑰"
+        },
+        {
+          "option": "發送者的公鑰"
+        },
+        {
+          "option": "對稱會話金鑰"
+        },
+        {
+          "option": "對應的私鑰",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "加密雜湊函數的主要安全屬性是什麼？",
+      "options": [
+        {
+          "option": "公鑰可訪問性"
+        },
+        {
+          "option": "耐碰撞",
+          "is_answer": true
+        },
+        {
+          "option": "可逆性"
+        },
+        {
+          "option": "基於密鑰的加密"
+        }
+      ]
+    },
+    {
+      "question": "加密雜湊函數的哪個屬性確保在計算上無法找到產生相同雜湊輸出的兩個不同輸入？",
+      "options": [
+        {
+          "option": "耐碰撞",
+          "is_answer": true
+        },
+        {
+          "option": "抗原像性"
+        },
+        {
+          "option": "雪崩效應"
+        },
+        {
+          "option": "第二原像抗性"
+        }
+      ]
+    },
+    {
+      "question": "在對密碼進行雜湊處理之前添加“鹽”的主要目的是什麼？",
+      "options": [
+        {
+          "option": "確保資料完整性"
+        },
+        {
+          "option": "增加哈希長度"
+        },
+        {
+          "option": "加快哈希過程"
+        },
+        {
+          "option": "防止彩虹表攻擊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個雜湊函數因衝突漏洞而被視為在密碼學上被破壞？",
+      "options": [
+        {
+          "option": "MD5",
+          "is_answer": true
+        },
+        {
+          "option": "SHA-256"
+        },
+        {
+          "option": "布萊克2"
+        },
+        {
+          "option": "SHA-3"
+        }
+      ]
+    },
+    {
+      "question": "在加密安全的背景下，HMAC 代表什麼？",
+      "options": [
+        {
+          "option": "基於哈希的消息驗證碼",
+          "is_answer": true
+        },
+        {
+          "option": "基於哈希的消息演算法程式碼"
+        },
+        {
+          "option": "基於哈希的消息存取控制"
+        },
+        {
+          "option": "基於哈希的記憶體驗證碼"
+        }
+      ]
+    },
+    {
+      "question": "哪個雜湊函數是 SHA-2 系列的成員？",
+      "options": [
+        {
+          "option": "MD5"
+        },
+        {
+          "option": "RIPEMD-160"
+        },
+        {
+          "option": "SHA-256",
+          "is_answer": true
+        },
+        {
+          "option": "SHA-1"
+        }
+      ]
+    },
+    {
+      "question": "彩虹桌主要用途是什麼？",
+      "options": [
+        {
+          "option": "儲存加密數據"
+        },
+        {
+          "option": "反轉加密哈希值",
+          "is_answer": true
+        },
+        {
+          "option": "產生隨機數"
+        },
+        {
+          "option": "壓縮大檔案"
+        }
+      ]
+    },
+    {
+      "question": "哪個屬性可以確保輸入的微小變化會產生顯著不同的雜湊輸出？",
+      "options": [
+        {
+          "option": "固定輸出長度"
+        },
+        {
+          "option": "雪崩效應",
+          "is_answer": true
+        },
+        {
+          "option": "耐碰撞"
+        },
+        {
+          "option": "抗原像性"
+        }
+      ]
+    },
+    {
+      "question": "SHA-3 是基於哪種構造？",
+      "options": [
+        {
+          "option": "替換-排列網絡"
+        },
+        {
+          "option": "海綿結構",
+          "is_answer": true
+        },
+        {
+          "option": "Merkle-Damgard 構造"
+        },
+        {
+          "option": "菲斯特網絡"
+        }
+      ]
+    },
+    {
+      "question": "使用具有雜湊函數的鹽的主要安全優勢是什麼？",
+      "options": [
+        {
+          "option": "它使得彩虹表等預計算攻擊無效",
+          "is_answer": true
+        },
+        {
+          "option": "它提高了散列的速度"
+        },
+        {
+          "option": "它使哈希輸出更短"
+        },
+        {
+          "option": "它允許更容易解密"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是安全加密雜湊函數的特徵？",
+      "options": [
+        {
+          "option": "確定性",
+          "is_answer": true
+        },
+        {
+          "option": "可變輸出長度"
+        },
+        {
+          "option": "可逆"
+        },
+        {
+          "option": "按鍵相關輸出"
+        }
+      ]
+    },
+    {
+      "question": "SHA-256 的輸出長度是多少？",
+      "options": [
+        {
+          "option": "256位",
+          "is_answer": true
+        },
+        {
+          "option": "160位"
+        },
+        {
+          "option": "512位"
+        },
+        {
+          "option": "128位"
+        }
+      ]
+    },
+    {
+      "question": "哪一種攻擊涉及嘗試每種可能的組合來查找雜湊的原始輸入？",
+      "options": [
+        {
+          "option": "碰撞攻擊"
+        },
+        {
+          "option": "暴力攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "彩虹桌攻擊"
+        },
+        {
+          "option": "字典攻擊"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 SHA-1 被認為對於數位簽章不安全？",
+      "options": [
+        {
+          "option": "容易受到碰撞攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "太慢了"
+        },
+        {
+          "option": "它需要一個秘密密鑰"
+        },
+        {
+          "option": "它產生太大的輸出"
+        }
+      ]
+    },
+    {
+      "question": "訊息驗證碼 (MAC) 的主要用途是什麼？",
+      "options": [
+        {
+          "option": "壓縮數據"
+        },
+        {
+          "option": "加密訊息"
+        },
+        {
+          "option": "產生公鑰"
+        },
+        {
+          "option": "驗證完整性和真實性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是加密雜湊函數的常見用例？",
+      "options": [
+        {
+          "option": "影像渲染"
+        },
+        {
+          "option": "網路路由"
+        },
+        {
+          "option": "密碼儲存",
+          "is_answer": true
+        },
+        {
+          "option": "資料壓縮"
+        }
+      ]
+    },
+    {
+      "question": "如果兩個不同的輸入產生相同的雜湊輸出會發生什麼？",
+      "options": [
+        {
+          "option": "哈希值無效"
+        },
+        {
+          "option": "系統崩潰"
+        },
+        {
+          "option": "加密失敗"
+        },
+        {
+          "option": "發生碰撞",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個哈希函數以抵抗長度擴展攻擊而聞名？",
+      "options": [
+        {
+          "option": "SHA-256"
+        },
+        {
+          "option": "SHA-3",
+          "is_answer": true
+        },
+        {
+          "option": "SHA-1"
+        },
+        {
+          "option": "MD5"
+        }
+      ]
+    },
+    {
+      "question": "雜湊函數中「雪崩效應」的主要作用是什麼？",
+      "options": [
+        {
+          "option": "減少哈希值的大小"
+        },
+        {
+          "option": "確保小的輸入變化引起大的輸出變化",
+          "is_answer": true
+        },
+        {
+          "option": "使哈希函數更快"
+        },
+        {
+          "option": "允許輕鬆逆轉哈希值"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是安全雜湊函數的要求？",
+      "options": [
+        {
+          "option": "抗原像性",
+          "is_answer": true
+        },
+        {
+          "option": "可變輸出尺寸"
+        },
+        {
+          "option": "輕鬆反轉"
+        },
+        {
+          "option": "計算複雜度低"
+        }
+      ]
+    },
+    {
+      "question": "哈希函數和加密演算法之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "哈希函數使用鍵"
+        },
+        {
+          "option": "加密更安全"
+        },
+        {
+          "option": "哈希函數是單向的，而加密是雙向的",
+          "is_answer": true
+        },
+        {
+          "option": "哈希函數更快"
+        }
+      ]
+    },
+    {
+      "question": "X.509 憑證中的哪個欄位標識了向其頒發憑證的實體？",
+      "options": [
+        {
+          "option": "有效性"
+        },
+        {
+          "option": "簽名演算法"
+        },
+        {
+          "option": "發行人"
+        },
+        {
+          "option": "主題",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PKI 中憑證授權單位 (CA) 的主要功能是什麼？",
+      "options": [
+        {
+          "option": "頒發和簽署數位證書",
+          "is_answer": true
+        },
+        {
+          "option": "為使用者產生對稱金鑰"
+        },
+        {
+          "option": "管理硬體防火牆"
+        },
+        {
+          "option": "加密用戶密碼"
+        }
+      ]
+    },
+    {
+      "question": "CRL 在 PKI 中代表什麼？",
+      "options": [
+        {
+          "option": "證書註冊日誌"
+        },
+        {
+          "option": "集中撤銷層"
+        },
+        {
+          "option": "加密恢復連結"
+        },
+        {
+          "option": "憑證吊銷列表",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪種協定來即時檢查憑證的吊銷狀態？",
+      "options": [
+        {
+          "option": "簡單網路管理協議"
+        },
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "LDAP"
+        },
+        {
+          "option": "OCSP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 TLS 握手期間，「Client Hello」訊息的用途是什麼？",
+      "options": [
+        {
+          "option": "發起握手並提出密碼套件",
+          "is_answer": true
+        },
+        {
+          "option": "驗證伺服器的身份"
+        },
+        {
+          "option": "終止連線"
+        },
+        {
+          "option": "傳送加密數據"
+        }
+      ]
+    },
+    {
+      "question": "X.509 憑證中「頒發者」欄位的用途為何？",
+      "options": [
+        {
+          "option": "識別簽署憑證的 CA",
+          "is_answer": true
+        },
+        {
+          "option": "識別證書的所有者"
+        },
+        {
+          "option": "指定到期日期"
+        },
+        {
+          "option": "定義公鑰演算法"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種加密原語來簽署數位憑證？",
+      "options": [
+        {
+          "option": "僅散列"
+        },
+        {
+          "option": "對稱加密"
+        },
+        {
+          "option": "數位簽名",
+          "is_answer": true
+        },
+        {
+          "option": "隱寫術"
+        }
+      ]
+    },
+    {
+      "question": "與 CRL 相比，使用 OCSP 的主要好處是什麼？",
+      "options": [
+        {
+          "option": "更好的加密強度"
+        },
+        {
+          "option": "即時狀態檢查",
+          "is_answer": true
+        },
+        {
+          "option": "較小的證書尺寸"
+        },
+        {
+          "option": "不需要CA"
+        }
+      ]
+    },
+    {
+      "question": "在TLS握手中，伺服器向客戶端發送什麼來證明其身分？",
+      "options": [
+        {
+          "option": "數位憑證",
+          "is_answer": true
+        },
+        {
+          "option": "私鑰"
+        },
+        {
+          "option": "根密碼"
+        },
+        {
+          "option": "會話令牌"
+        }
+      ]
+    },
+    {
+      "question": "根 CA 的作用是什麼？",
+      "options": [
+        {
+          "option": "簽署自己的證書和信任錨",
+          "is_answer": true
+        },
+        {
+          "option": "加密資料庫文件"
+        },
+        {
+          "option": "提供網路存取"
+        },
+        {
+          "option": "管理用戶密碼"
+        }
+      ]
+    },
+    {
+      "question": "憑證中的數位簽章常用哪一種演算法？",
+      "options": [
+        {
+          "option": "河豚"
+        },
+        {
+          "option": "AES"
+        },
+        {
+          "option": "DES"
+        },
+        {
+          "option": "RSA",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果憑證被吊銷會發生什麼事？",
+      "options": [
+        {
+          "option": "它被添加到 CRL 中",
+          "is_answer": true
+        },
+        {
+          "option": "已從伺服器刪除"
+        },
+        {
+          "option": "它成為根證書"
+        },
+        {
+          "option": "它會自動更新"
+        }
+      ]
+    },
+    {
+      "question": "證書中「有效期限」的目的是什麼？",
+      "options": [
+        {
+          "option": "指定加密強度"
+        },
+        {
+          "option": "定義信任的開始和結束日期",
+          "is_answer": true
+        },
+        {
+          "option": "識別伺服器IP"
+        },
+        {
+          "option": "列出授權用戶"
+        }
+      ]
+    },
+    {
+      "question": "TLS 握手的哪一部分涉及客戶端和伺服器就加密金鑰達成協議？",
+      "options": [
+        {
+          "option": "終止"
+        },
+        {
+          "option": "你好交易所"
+        },
+        {
+          "option": "密鑰交換",
+          "is_answer": true
+        },
+        {
+          "option": "憑證交換"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「自簽名憑證」？",
+      "options": [
+        {
+          "option": "由公共 CA 簽署的憑證"
+        },
+        {
+          "option": "實體本身簽署的證書",
+          "is_answer": true
+        },
+        {
+          "option": "沒有簽署的證書"
+        },
+        {
+          "option": "僅用於測試的證書"
+        }
+      ]
+    },
+    {
+      "question": "TLS 協議的主要目標是什麼？",
+      "options": [
+        {
+          "option": "管理用戶帳戶"
+        },
+        {
+          "option": "壓縮資料包"
+        },
+        {
+          "option": "透過網路進行安全通訊",
+          "is_answer": true
+        },
+        {
+          "option": "提高網路速度"
+        }
+      ]
+    },
+    {
+      "question": "PKI 中的「信任錨」是什麼？",
+      "options": [
+        {
+          "option": "受信任的根憑證",
+          "is_answer": true
+        },
+        {
+          "option": "暫時會話密鑰"
+        },
+        {
+          "option": "被吊銷的憑證"
+        },
+        {
+          "option": "客戶端防火牆"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是數位憑證的常見格式？",
+      "options": [
+        {
+          "option": "執行檔"
+        },
+        {
+          "option": "DLL"
+        },
+        {
+          "option": "質子交換膜",
+          "is_answer": true
+        },
+        {
+          "option": "國際標準化組織"
+        }
+      ]
+    },
+    {
+      "question": "證書中的「公鑰」允許其他人做什麼？",
+      "options": [
+        {
+          "option": "訪問伺服器根目錄"
+        },
+        {
+          "option": "驗證數位簽名",
+          "is_answer": true
+        },
+        {
+          "option": "解密私鑰"
+        },
+        {
+          "option": "修改證書內容"
+        }
+      ]
+    },
+    {
+      "question": "X.509 憑證中「簽署」欄位的用途是什麼？",
+      "options": [
+        {
+          "option": "用於儲存用戶的密碼"
+        },
+        {
+          "option": "確保證書的完整性和真實性",
+          "is_answer": true
+        },
+        {
+          "option": "加密用戶的數據"
+        },
+        {
+          "option": "識別硬體供應商"
+        }
+      ]
+    },
+    {
+      "question": "哪種存取控制模型根據組織內使用者的角色分配權限？",
+      "options": [
+        {
+          "option": "基於角色的存取控制 (RBAC)",
+          "is_answer": true
+        },
+        {
+          "option": "基於屬性的存取控制 (ABAC)"
+        },
+        {
+          "option": "自主存取控制 (DAC)"
+        },
+        {
+          "option": "強制存取控制 (MAC)"
+        }
+      ]
+    },
+    {
+      "question": "在強制存取控制（MAC）中，誰決定存取權限？",
+      "options": [
+        {
+          "option": "數據擁有者"
+        },
+        {
+          "option": "系統策略/管理員",
+          "is_answer": true
+        },
+        {
+          "option": "最終用戶"
+        },
+        {
+          "option": "應用程式開發商"
+        }
+      ]
+    },
+    {
+      "question": "哪個身分驗證因素被視為「你的身分」？",
+      "options": [
+        {
+          "option": "安全令牌"
+        },
+        {
+          "option": "密碼"
+        },
+        {
+          "option": "生物辨識技術",
+          "is_answer": true
+        },
+        {
+          "option": "密碼"
+        }
+      ]
+    },
+    {
+      "question": "單一登入 (SSO) 的主要目的是什麼？",
+      "options": [
+        {
+          "option": "限制對單一應用程式的訪問"
+        },
+        {
+          "option": "允許使用者使用一組憑證存取多個系統",
+          "is_answer": true
+        },
+        {
+          "option": "增加密碼的複雜性"
+        },
+        {
+          "option": "加密靜態數據"
+        }
+      ]
+    },
+    {
+      "question": "哪種存取控制模型使用環境條件和使用者屬性來授予存取權限？",
+      "options": [
+        {
+          "option": "基於屬性的存取控制 (ABAC)",
+          "is_answer": true
+        },
+        {
+          "option": "自主存取控制 (DAC)"
+        },
+        {
+          "option": "基於角色的存取控制 (RBAC)"
+        },
+        {
+          "option": "強制存取控制 (MAC)"
+        }
+      ]
+    },
+    {
+      "question": "在自主存取控制 (DAC) 中，誰有權授予對資源的存取權限？",
+      "options": [
+        {
+          "option": "保全員"
+        },
+        {
+          "option": "資源的所有者",
+          "is_answer": true
+        },
+        {
+          "option": "網路管理員"
+        },
+        {
+          "option": "系統管理員"
+        }
+      ]
+    },
+    {
+      "question": "多重身份驗證 (MFA) 的主要好處是什麼？",
+      "options": [
+        {
+          "option": "消除對密碼的需要"
+        },
+        {
+          "option": "減少伺服器負載"
+        },
+        {
+          "option": "使登入速度更快"
+        },
+        {
+          "option": "除了密碼之外還添加了安全層",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是常見的生物辨識認證方法？",
+      "options": [
+        {
+          "option": "一次性密碼 (OTP)"
+        },
+        {
+          "option": "密碼複雜度"
+        },
+        {
+          "option": "安全問題"
+        },
+        {
+          "option": "指紋掃描",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "存取控制中的「最小權限」原則意味著什麼？",
+      "options": [
+        {
+          "option": "應根據資歷授予存取權限"
+        },
+        {
+          "option": "使用者應僅擁有執行其工作所需的最低存取權限",
+          "is_answer": true
+        },
+        {
+          "option": "密碼應每週更改一次"
+        },
+        {
+          "option": "使用者應該有權存取所有系統文件"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是「您擁有的東西」身份驗證的範例？",
+      "options": [
+        {
+          "option": "視網膜掃描"
+        },
+        {
+          "option": "密碼"
+        },
+        {
+          "option": "語音辨識"
+        },
+        {
+          "option": "智慧卡",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "密碼儲存中的「鹽」是什麼？",
+      "options": [
+        {
+          "option": "密碼長度的安全性原則"
+        },
+        {
+          "option": "一種加密演算法"
+        },
+        {
+          "option": "在散列之前添加到密碼的隨機數據",
+          "is_answer": true
+        },
+        {
+          "option": "一種重置密碼的方法"
+        }
+      ]
+    },
+    {
+      "question": "哪一種身份驗證方法使用實體令牌產生臨時代碼？",
+      "options": [
+        {
+          "option": "硬體令牌",
+          "is_answer": true
+        },
+        {
+          "option": "單一登入"
+        },
+        {
+          "option": "生物辨識技術"
+        },
+        {
+          "option": "基於知識的認證"
+        }
+      ]
+    },
+    {
+      "question": "使用預設密碼的主要風險是什麼？",
+      "options": [
+        {
+          "option": "它們很容易被攻擊者猜到或知道",
+          "is_answer": true
+        },
+        {
+          "option": "它們與 MFA 不相容"
+        },
+        {
+          "option": "它們太長以至於記不住"
+        },
+        {
+          "option": "他們需要頻繁更新"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是「您知道的事」的驗證因素？",
+      "options": [
+        {
+          "option": "智慧卡"
+        },
+        {
+          "option": "人臉辨識"
+        },
+        {
+          "option": "指紋"
+        },
+        {
+          "option": "密碼",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "身份驗證中「重播攻擊」的目的是什麼？",
+      "options": [
+        {
+          "option": "竊取生物辨識數據"
+        },
+        {
+          "option": "繞過防火牆"
+        },
+        {
+          "option": "使用暴力破解密碼"
+        },
+        {
+          "option": "攔截並重新發送有效的認證數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種存取控制模型通常被描述為“需要知道”？",
+      "options": [
+        {
+          "option": "自主存取控制 (DAC)"
+        },
+        {
+          "option": "基於屬性的存取控制 (ABAC)"
+        },
+        {
+          "option": "基於角色的存取控制 (RBAC)"
+        },
+        {
+          "option": "強制存取控制 (MAC)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SSO 中身分提供者 (IdP) 的主要功能是什麼？",
+      "options": [
+        {
+          "option": "以純文字儲存使用者密碼"
+        },
+        {
+          "option": "管理網路流量"
+        },
+        {
+          "option": "加密硬碟"
+        },
+        {
+          "option": "驗證使用者身分並頒發令牌",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是生物特徵認證的缺點？",
+      "options": [
+        {
+          "option": "使用起來太慢"
+        },
+        {
+          "option": "根本不安全"
+        },
+        {
+          "option": "每次登入都需要密碼"
+        },
+        {
+          "option": "生物辨識資料一旦外洩就無法輕易更改",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「帳戶鎖定」政策的目的是什麼？",
+      "options": [
+        {
+          "option": "刪除不活動的使用者帳戶"
+        },
+        {
+          "option": "限制對特定 IP 位址的訪問"
+        },
+        {
+          "option": "透過在嘗試失敗後鎖定帳戶來防止暴力攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "強制使用者更改密碼"
+        }
+      ]
+    },
+    {
+      "question": "哪一種協定通常用於 SSO 實作？",
+      "options": [
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "郵件傳輸協定"
+        },
+        {
+          "option": "文件傳輸協定"
+        },
+        {
+          "option": "SAML（安全斷言標記語言）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的防火牆會檢查活動連線的狀態以做出過濾決策？",
+      "options": [
+        {
+          "option": "狀態偵測防火牆",
+          "is_answer": true
+        },
+        {
+          "option": "包過濾防火牆"
+        },
+        {
+          "option": "應用層防火牆"
+        },
+        {
+          "option": "代理防火牆"
+        }
+      ]
+    },
+    {
+      "question": "IDS 和 IPS 之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "IDS基於硬體，IPS基於軟體"
+        },
+        {
+          "option": "沒有功能上的區別"
+        },
+        {
+          "option": "IPS可以主動攔截攻擊，而IDS只能偵測攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "IPS僅用於內部網絡，IDS用於外部網絡"
+        }
+      ]
+    },
+    {
+      "question": "DMZ（非軍事區）的主要目的是什麼？",
+      "options": [
+        {
+          "option": "充當主防火牆"
+        },
+        {
+          "option": "將面向公眾的服務與內部網路隔離",
+          "is_answer": true
+        },
+        {
+          "option": "儲存加密備份"
+        },
+        {
+          "option": "提高網路速度"
+        }
+      ]
+    },
+    {
+      "question": "哪種設備是專門設計用於暴露在互聯網上以吸引和研究攻擊者的？",
+      "options": [
+        {
+          "option": "開關"
+        },
+        {
+          "option": "路由器"
+        },
+        {
+          "option": "堡壘主機"
+        },
+        {
+          "option": "蜜罐",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是堡壘主機？",
+      "options": [
+        {
+          "option": "惡意軟體的一種"
+        },
+        {
+          "option": "暴露於不受信任網路的強化伺服器",
+          "is_answer": true
+        },
+        {
+          "option": "無線存取點"
+        },
+        {
+          "option": "A 網路線類型"
+        }
+      ]
+    },
+    {
+      "question": "哪一種防火牆類型主要在應用層（第 7 層）運作？",
+      "options": [
+        {
+          "option": "包過濾防火牆"
+        },
+        {
+          "option": "電路級網關"
+        },
+        {
+          "option": "狀態偵測防火牆"
+        },
+        {
+          "option": "WAF（Web 應用程式防火牆）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "基本包過濾防火牆的主要限制是什麼？",
+      "options": [
+        {
+          "option": "它需要太多內存"
+        },
+        {
+          "option": "太慢了"
+        },
+        {
+          "option": "它無法阻止 IP 位址"
+        },
+        {
+          "option": "它不檢查有效負載或連線狀態",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種安全措施最適合防範 SQL 注入攻擊？",
+      "options": [
+        {
+          "option": "包過濾"
+        },
+        {
+          "option": "蜜罐"
+        },
+        {
+          "option": "入侵偵測系統"
+        },
+        {
+          "option": "WAF",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IDS（入侵偵測系統）的主要功能是什麼？",
+      "options": [
+        {
+          "option": "監控網路流量是否有可疑活動",
+          "is_answer": true
+        },
+        {
+          "option": "阻止所有傳入流量"
+        },
+        {
+          "option": "加密所有資料包"
+        },
+        {
+          "option": "更換防火牆"
+        }
+      ]
+    },
+    {
+      "question": "堡壘主機通常位於網路架構中的什麼位置？",
+      "options": [
+        {
+          "option": "在內部防火牆後面"
+        },
+        {
+          "option": "內部資料庫伺服器內部"
+        },
+        {
+          "option": "在非軍事區",
+          "is_answer": true
+        },
+        {
+          "option": "在使用者的本機電腦上"
+        }
+      ]
+    },
+    {
+      "question": "IDS 中的「誤報」是什麼？",
+      "options": [
+        {
+          "option": "一次成功的駭客攻擊"
+        },
+        {
+          "option": "系統崩潰"
+        },
+        {
+          "option": "系統忽略的惡意流量"
+        },
+        {
+          "option": "合法流量被標記為惡意",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項屬於被動安全防禦？",
+      "options": [
+        {
+          "option": "防火牆"
+        },
+        {
+          "option": "WAF"
+        },
+        {
+          "option": "IPS"
+        },
+        {
+          "option": "入侵偵測系統",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「高交互」蜜罐的目的是什麼？",
+      "options": [
+        {
+          "option": "簡單地阻塞交通"
+        },
+        {
+          "option": "提供真實的環境來捕捉複雜的攻擊者行為",
+          "is_answer": true
+        },
+        {
+          "option": "充當路由器"
+        },
+        {
+          "option": "用於儲存用戶密碼"
+        }
+      ]
+    },
+    {
+      "question": "哪種防火牆功能允許基於 IP 和連接埠等預定義規則的流量？",
+      "options": [
+        {
+          "option": "加密"
+        },
+        {
+          "option": "深度包檢測"
+        },
+        {
+          "option": "包過濾",
+          "is_answer": true
+        },
+        {
+          "option": "負載平衡"
+        }
+      ]
+    },
+    {
+      "question": "DMZ 配置錯誤的主要風險是什麼？",
+      "options": [
+        {
+          "option": "內網暴露",
+          "is_answer": true
+        },
+        {
+          "option": "網速慢"
+        },
+        {
+          "option": "延遲增加"
+        },
+        {
+          "option": "資料備份遺失"
+        }
+      ]
+    },
+    {
+      "question": "哪種協定通常用於安全地管理堡壘主機？",
+      "options": [
+        {
+          "option": "遠端登入"
+        },
+        {
+          "option": "SSH",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "文件傳輸協定"
+        }
+      ]
+    },
+    {
+      "question": "WAF 專門防禦什麼？",
+      "options": [
+        {
+          "option": "停電"
+        },
+        {
+          "option": "網路線損壞"
+        },
+        {
+          "option": "實體硬體竊盜"
+        },
+        {
+          "option": "XSS 和 SQLi 等 Web 應用程式漏洞",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在狀態防火牆中，「狀態表」有什麼用？",
+      "options": [
+        {
+          "option": "追蹤活動連接",
+          "is_answer": true
+        },
+        {
+          "option": "記錄系統錯誤"
+        },
+        {
+          "option": "快取網頁"
+        },
+        {
+          "option": "儲存用戶密碼"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是堡壘主機的特徵？",
+      "options": [
+        {
+          "option": "運行所有可能的應用程式"
+        },
+        {
+          "option": "最大開放埠數"
+        },
+        {
+          "option": "安裝最少的服務以減少攻擊面",
+          "is_answer": true
+        },
+        {
+          "option": "無防火牆保護"
+        }
+      ]
+    },
+    {
+      "question": "基於網路的 IDS 和基於主機的 IDS 之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "沒有什麼區別"
+        },
+        {
+          "option": "基於網路更快"
+        },
+        {
+          "option": "網路為基礎的監控流量，基於主機的監控系統日誌/文件",
+          "is_answer": true
+        },
+        {
+          "option": "基於主機的更便宜"
+        }
+      ]
+    },
+    {
+      "question": "哪種 VPN 協定以其高效能和使用雜訊協定框架的現代程式碼庫而聞名？",
+      "options": [
+        {
+          "option": "線衛",
+          "is_answer": true
+        },
+        {
+          "option": "網路安全協定"
+        },
+        {
+          "option": "PPTP"
+        },
+        {
+          "option": "開放VPN"
+        }
+      ]
+    },
+    {
+      "question": "哪種協定使用 TLS/SSL 來保護 Web 伺服器和瀏覽器之間的資料傳輸？",
+      "options": [
+        {
+          "option": "HTTPS",
+          "is_answer": true
+        },
+        {
+          "option": "FTPS"
+        },
+        {
+          "option": "SFTP"
+        },
+        {
+          "option": "SSH"
+        }
+      ]
+    },
+    {
+      "question": "SSH（安全外殼）的主要目的是什麼？",
+      "options": [
+        {
+          "option": "透過 FTP 傳輸文件"
+        },
+        {
+          "option": "VPN 隧道創建"
+        },
+        {
+          "option": "網頁加密"
+        },
+        {
+          "option": "安全的遠端登入和命令執行",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種協定透過 SSH 連線提供檔案傳輸功能？",
+      "options": [
+        {
+          "option": "HTTPS"
+        },
+        {
+          "option": "FTPS"
+        },
+        {
+          "option": "SCP"
+        },
+        {
+          "option": "SFTP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IPsec 主要在 OSI 模型的哪一層運作？",
+      "options": [
+        {
+          "option": "應用層"
+        },
+        {
+          "option": "網路層",
+          "is_answer": true
+        },
+        {
+          "option": "傳輸層"
+        },
+        {
+          "option": "資料鏈路層"
+        }
+      ]
+    },
+    {
+      "question": "哪種協定使用 TLS/SSL 加密來保護 FTP 流量？",
+      "options": [
+        {
+          "option": "FTPS",
+          "is_answer": true
+        },
+        {
+          "option": "SFTP"
+        },
+        {
+          "option": "HTTPS"
+        },
+        {
+          "option": "SSH"
+        }
+      ]
+    },
+    {
+      "question": "OpenVPN 通常使用哪個函式庫來實現其加密功能？",
+      "options": [
+        {
+          "option": "自由SSL"
+        },
+        {
+          "option": "無聊的SSL"
+        },
+        {
+          "option": "開放式SSL",
+          "is_answer": true
+        },
+        {
+          "option": "GnuTLS"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 WireGuard 相對於 OpenVPN 的主要優勢？",
+      "options": [
+        {
+          "option": "使用更多的CPU資源"
+        },
+        {
+          "option": "支援更多遺留協議"
+        },
+        {
+          "option": "更小的程式碼庫和更快的效能",
+          "is_answer": true
+        },
+        {
+          "option": "配置複雜度較高"
+        }
+      ]
+    },
+    {
+      "question": "HTTPS 中的「S」代表什麼？",
+      "options": [
+        {
+          "option": "安全",
+          "is_answer": true
+        },
+        {
+          "option": "插座"
+        },
+        {
+          "option": "標準型"
+        },
+        {
+          "option": "系統"
+        }
+      ]
+    },
+    {
+      "question": "哪種協定因其強大的身份驗證機製而常用於站點到站點 VPN？",
+      "options": [
+        {
+          "option": "網路安全協定",
+          "is_answer": true
+        },
+        {
+          "option": "線衛"
+        },
+        {
+          "option": "PPTP"
+        },
+        {
+          "option": "L2TP"
+        }
+      ]
+    },
+    {
+      "question": "哪種加密協定是 SSL 的後繼者？",
+      "options": [
+        {
+          "option": "傳輸層安全協定",
+          "is_answer": true
+        },
+        {
+          "option": "SSH"
+        },
+        {
+          "option": "網路安全協定"
+        },
+        {
+          "option": "IKEv2"
+        }
+      ]
+    },
+    {
+      "question": "在SSH中，用什麼來驗證伺服器的身份？",
+      "options": [
+        {
+          "option": "主機金鑰",
+          "is_answer": true
+        },
+        {
+          "option": "使用者密碼"
+        },
+        {
+          "option": "IP位址"
+        },
+        {
+          "option": "數位憑證"
+        }
+      ]
+    },
+    {
+      "question": "哪種協定被認為不安全並且應避免用於 VPN 連線？",
+      "options": [
+        {
+          "option": "PPTP",
+          "is_answer": true
+        },
+        {
+          "option": "網路安全協定"
+        },
+        {
+          "option": "線衛"
+        },
+        {
+          "option": "開放VPN"
+        }
+      ]
+    },
+    {
+      "question": "SFTP 的預設連接埠是什麼？",
+      "options": [
+        {
+          "option": "80"
+        },
+        {
+          "option": "443"
+        },
+        {
+          "option": "22",
+          "is_answer": true
+        },
+        {
+          "option": "21"
+        }
+      ]
+    },
+    {
+      "question": "哪種 VPN 協定同時支援 UDP 和 TCP 傳輸模式？",
+      "options": [
+        {
+          "option": "線衛"
+        },
+        {
+          "option": "PPTP"
+        },
+        {
+          "option": "開放VPN",
+          "is_answer": true
+        },
+        {
+          "option": "網路安全協定"
+        }
+      ]
+    },
+    {
+      "question": "IKEv2協定在IPsec中的主要功能是什麼？",
+      "options": [
+        {
+          "option": "資料包路由"
+        },
+        {
+          "option": "使用者認證"
+        },
+        {
+          "option": "金鑰交換和安全關聯管理",
+          "is_answer": true
+        },
+        {
+          "option": "資料加密"
+        }
+      ]
+    },
+    {
+      "question": "哪種協定用於保護 Web 流量並需要來自憑證授權單位的憑證？",
+      "options": [
+        {
+          "option": "HTTPS",
+          "is_answer": true
+        },
+        {
+          "option": "SFTP"
+        },
+        {
+          "option": "FTPS"
+        },
+        {
+          "option": "SSH"
+        }
+      ]
+    },
+    {
+      "question": "「完美前向保密」(PFS) 在安全協議中提供什麼？",
+      "options": [
+        {
+          "option": "減少 CPU 使用率"
+        },
+        {
+          "option": "更快的資料傳輸"
+        },
+        {
+          "option": "簡化的金鑰管理"
+        },
+        {
+          "option": "確保私鑰被盜時會話金鑰不會受到損害",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種協定是專門設計來整合到 Linux 核心中的？",
+      "options": [
+        {
+          "option": "網路安全協定"
+        },
+        {
+          "option": "線衛",
+          "is_answer": true
+        },
+        {
+          "option": "PPTP"
+        },
+        {
+          "option": "開放VPN"
+        }
+      ]
+    },
+    {
+      "question": "SFTP 和 FTPS 之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "SFTP 比 FTPS 更快"
+        },
+        {
+          "option": "SFTP需要開放更多端口"
+        },
+        {
+          "option": "SFTP 使用 SSH，而 FTPS 使用 SSL/TLS",
+          "is_answer": true
+        },
+        {
+          "option": "FTPS 比 SFTP 更安全"
+        }
+      ]
+    },
+    {
+      "question": "事件回應生命週期的哪個階段涉及建立基準並確保工具準備就緒？",
+      "options": [
+        {
+          "option": "偵測"
+        },
+        {
+          "option": "恢復"
+        },
+        {
+          "option": "準備工作",
+          "is_answer": true
+        },
+        {
+          "option": "遏制"
+        }
+      ]
+    },
+    {
+      "question": "維持數位鑑識監管鏈的主要目的是什麼？",
+      "options": [
+        {
+          "option": "加速恢復過程"
+        },
+        {
+          "option": "確保證據的完整性和法庭的可採性",
+          "is_answer": true
+        },
+        {
+          "option": "對收集的資料進行加密"
+        },
+        {
+          "option": "識別攻擊者的IP位址"
+        }
+      ]
+    },
+    {
+      "question": "內存取證分析什麼類型的資料？",
+      "options": [
+        {
+          "option": "硬碟數據"
+        },
+        {
+          "option": "網路流量日誌"
+        },
+        {
+          "option": "易失性資料（RAM）",
+          "is_answer": true
+        },
+        {
+          "option": "備份磁帶"
+        }
+      ]
+    },
+    {
+      "question": "哪種遏制策略涉及將受影響的系統與網路隔離以防止進一步傳播？",
+      "options": [
+        {
+          "option": "網路隔離",
+          "is_answer": true
+        },
+        {
+          "option": "資料清除"
+        },
+        {
+          "option": "系統關閉"
+        },
+        {
+          "option": "打補丁"
+        }
+      ]
+    },
+    {
+      "question": "根據 NIST 的規定，事件回應流程的第一步是什麼？",
+      "options": [
+        {
+          "option": "遏制"
+        },
+        {
+          "option": "準備工作",
+          "is_answer": true
+        },
+        {
+          "option": "鑑定"
+        },
+        {
+          "option": "根除"
+        }
+      ]
+    },
+    {
+      "question": "取證中通常會使用哪一種工具來取得記憶體？",
+      "options": [
+        {
+          "option": "統合分析軟體"
+        },
+        {
+          "option": "地圖"
+        },
+        {
+          "option": "Wireshark"
+        },
+        {
+          "option": "FTK成像儀",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "根除階段的主要目標是什麼？",
+      "options": [
+        {
+          "option": "記錄事件"
+        },
+        {
+          "option": "從備份還原系統"
+        },
+        {
+          "option": "通知當局"
+        },
+        {
+          "option": "消除事件的根本原因",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是易失性資料來源？",
+      "options": [
+        {
+          "option": "硬碟"
+        },
+        {
+          "option": "光碟"
+        },
+        {
+          "option": "記憶體",
+          "is_answer": true
+        },
+        {
+          "option": "USB隨身碟"
+        }
+      ]
+    },
+    {
+      "question": "事件回應流程中的「經驗教訓」指的是什麼？",
+      "options": [
+        {
+          "option": "案發後刪除所有證據"
+        },
+        {
+          "option": "建立新的防火牆規則"
+        },
+        {
+          "option": "事件後審查以改善未來的回應",
+          "is_answer": true
+        },
+        {
+          "option": "為員工進行新軟體培訓"
+        }
+      ]
+    },
+    {
+      "question": "哪一個指令常用於查看內存取證中的活動網路連線？",
+      "options": [
+        {
+          "option": "ip配置"
+        },
+        {
+          "option": "平"
+        },
+        {
+          "option": "追蹤"
+        },
+        {
+          "option": "網路統計",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "數位取證中雜湊值的用途是什麼？",
+      "options": [
+        {
+          "option": "加密數據"
+        },
+        {
+          "option": "驗證資料完整性",
+          "is_answer": true
+        },
+        {
+          "option": "壓縮數據"
+        },
+        {
+          "option": "識別使用者身份"
+        }
+      ]
+    },
+    {
+      "question": "哪個階段涉及將系統恢復到正常運作？",
+      "options": [
+        {
+          "option": "恢復",
+          "is_answer": true
+        },
+        {
+          "option": "遏制"
+        },
+        {
+          "option": "偵測"
+        },
+        {
+          "option": "準備工作"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「死箱」取證方法？",
+      "options": [
+        {
+          "option": "分析斷電系統的存儲",
+          "is_answer": true
+        },
+        {
+          "option": "分析即時記憶體"
+        },
+        {
+          "option": "分析雲日誌"
+        },
+        {
+          "option": "分析網路流量"
+        }
+      ]
+    },
+    {
+      "question": "在開始內存取證之前，哪一個是關鍵步驟？",
+      "options": [
+        {
+          "option": "刪除臨時文件"
+        },
+        {
+          "option": "確保系統未重新啟動",
+          "is_answer": true
+        },
+        {
+          "option": "更改系統密碼"
+        },
+        {
+          "option": "更新作業系統"
+        }
+      ]
+    },
+    {
+      "question": "檢測階段的主要目標是什麼？",
+      "options": [
+        {
+          "option": "移除惡意軟體"
+        },
+        {
+          "option": "恢復數據"
+        },
+        {
+          "option": "防止未來的攻擊"
+        },
+        {
+          "option": "確定事件是否發生",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個文件追蹤證據的移動和處理？",
+      "options": [
+        {
+          "option": "事故報告"
+        },
+        {
+          "option": "監管鍊表格",
+          "is_answer": true
+        },
+        {
+          "option": "系統日誌"
+        },
+        {
+          "option": "政策手冊"
+        }
+      ]
+    },
+    {
+      "question": "進行現場取證的主要風險是什麼？",
+      "options": [
+        {
+          "option": "加密磁碟"
+        },
+        {
+          "option": "提高網路速度"
+        },
+        {
+          "option": "改變系統狀態",
+          "is_answer": true
+        },
+        {
+          "option": "遺失數據"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是遏制行動的範例？",
+      "options": [
+        {
+          "option": "安裝防毒軟體"
+        },
+        {
+          "option": "備份數據"
+        },
+        {
+          "option": "撰寫事件報告"
+        },
+        {
+          "option": "斷開受感染伺服器的網路連接",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "取證中寫阻止程序的目的是什麼？",
+      "options": [
+        {
+          "option": "防止資料寫入證據驅動器",
+          "is_answer": true
+        },
+        {
+          "option": "對證據進行加密"
+        },
+        {
+          "option": "加快資料傳輸速度"
+        },
+        {
+          "option": "刪除惡意文件"
+        }
+      ]
+    },
+    {
+      "question": "根除階段之後是哪個階段？",
+      "options": [
+        {
+          "option": "準備工作"
+        },
+        {
+          "option": "遏制"
+        },
+        {
+          "option": "恢復",
+          "is_answer": true
+        },
+        {
+          "option": "偵測"
+        }
+      ]
+    },
+    {
+      "question": "滲透測試的哪個階段涉及收集有關目標系統的資訊？",
+      "options": [
+        {
+          "option": "偵察",
+          "is_answer": true
+        },
+        {
+          "option": "剝削"
+        },
+        {
+          "option": "報告"
+        },
+        {
+          "option": "後利用"
+        }
+      ]
+    },
+    {
+      "question": "哪個 Nmap 標誌用於 TCP SYN 掃描？",
+      "options": [
+        {
+          "option": "-英石"
+        },
+        {
+          "option": "-sU"
+        },
+        {
+          "option": "-sS",
+          "is_answer": true
+        },
+        {
+          "option": "-sA"
+        }
+      ]
+    },
+    {
+      "question": "在安全評估中使用 Nessus 的主要目的是什麼？",
+      "options": [
+        {
+          "option": "開發利用"
+        },
+        {
+          "option": "漏洞掃描",
+          "is_answer": true
+        },
+        {
+          "option": "密碼破解"
+        },
+        {
+          "option": "網路嗅探"
+        }
+      ]
+    },
+    {
+      "question": "哪種框架廣泛用於針對遠端目標開發和執行漏洞利用程式碼？",
+      "options": [
+        {
+          "option": "Wireshark"
+        },
+        {
+          "option": "打嗝套件"
+        },
+        {
+          "option": "統合分析軟體",
+          "is_answer": true
+        },
+        {
+          "option": "開膛手約翰"
+        }
+      ]
+    },
+    {
+      "question": "VAPT 在網路安全中代表什麼？",
+      "options": [
+        {
+          "option": "虛擬應用程式滲透測試"
+        },
+        {
+          "option": "漏洞評估和滲透測試",
+          "is_answer": true
+        },
+        {
+          "option": "漏洞審計和策略測試"
+        },
+        {
+          "option": "病毒分析和防護測試"
+        }
+      ]
+    },
+    {
+      "question": "哪一種 Nmap 掃描類型稱為「半開放」掃描？",
+      "options": [
+        {
+          "option": "TCP連線掃描"
+        },
+        {
+          "option": "UDP掃描"
+        },
+        {
+          "option": "FIN掃描"
+        },
+        {
+          "option": "同步掃描",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 Metasploit 中，什麼是「有效負載」？",
+      "options": [
+        {
+          "option": "利用後在目標系統上運行的程式碼",
+          "is_answer": true
+        },
+        {
+          "option": "漏洞利用模組本身"
+        },
+        {
+          "option": "一款網路掃描工具"
+        },
+        {
+          "option": "漏洞資料庫"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是被動偵察技術？",
+      "options": [
+        {
+          "option": "漏洞掃描"
+        },
+        {
+          "option": "連接埠掃描"
+        },
+        {
+          "option": "WHOIS查詢",
+          "is_answer": true
+        },
+        {
+          "option": "搶橫幅"
+        }
+      ]
+    },
+    {
+      "question": "「後利用」階段的目的是什麼？",
+      "options": [
+        {
+          "option": "維持訪問並收集敏感數據",
+          "is_answer": true
+        },
+        {
+          "option": "識別開放端口"
+        },
+        {
+          "option": "撰寫最終報告"
+        },
+        {
+          "option": "掃描漏洞"
+        }
+      ]
+    },
+    {
+      "question": "Nmap中哪個指令用來偵測目標的作業系統？",
+      "options": [
+        {
+          "option": "-O",
+          "is_answer": true
+        },
+        {
+          "option": "-sV"
+        },
+        {
+          "option": "-p"
+        },
+        {
+          "option": "-A"
+        }
+      ]
+    },
+    {
+      "question": "什麼是漏洞掃描中的「誤報」？",
+      "options": [
+        {
+          "option": "錯過的漏洞"
+        },
+        {
+          "option": "一次成功的利用"
+        },
+        {
+          "option": "報告的漏洞實際上並不存在",
+          "is_answer": true
+        },
+        {
+          "option": "網路連線錯誤"
+        }
+      ]
+    },
+    {
+      "question": "哪種工具主要用於Web應用程式漏洞掃描？",
+      "options": [
+        {
+          "option": "打嗝套件",
+          "is_answer": true
+        },
+        {
+          "option": "地圖"
+        },
+        {
+          "option": "統合分析軟體"
+        },
+        {
+          "option": "Wireshark"
+        }
+      ]
+    },
+    {
+      "question": "滲透測試的主要目標是什麼？",
+      "options": [
+        {
+          "option": "立即修復所有錯誤"
+        },
+        {
+          "option": "監控網路流量"
+        },
+        {
+          "option": "識別並證明安全弱點",
+          "is_answer": true
+        },
+        {
+          "option": "安裝防毒軟體"
+        }
+      ]
+    },
+    {
+      "question": "Nmap 標誌「-sV」執行什麼操作？",
+      "options": [
+        {
+          "option": "TCP SYN 掃描"
+        },
+        {
+          "option": "服務版本檢測",
+          "is_answer": true
+        },
+        {
+          "option": "積極掃描"
+        },
+        {
+          "option": "作業系統偵測"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是 VAPT 流程中常見的階段？",
+      "options": [
+        {
+          "option": "硬體安裝"
+        },
+        {
+          "option": "報告",
+          "is_answer": true
+        },
+        {
+          "option": "行銷"
+        },
+        {
+          "option": "軟體開發"
+        }
+      ]
+    },
+    {
+      "question": "Metasploit 中的「Meterpreter」是什麼？",
+      "options": [
+        {
+          "option": "提供互動式 shell 存取的進階負載",
+          "is_answer": true
+        },
+        {
+          "option": "漏洞資料庫"
+        },
+        {
+          "option": "防火牆繞過工具"
+        },
+        {
+          "option": "網路掃描儀"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是主動偵察活動的範例？",
+      "options": [
+        {
+          "option": "社群媒體研究"
+        },
+        {
+          "option": "搜尋公共記錄"
+        },
+        {
+          "option": "連接埠掃描",
+          "is_answer": true
+        },
+        {
+          "option": "分析 DNS 日誌"
+        }
+      ]
+    },
+    {
+      "question": "「抓取橫幅」技術的目的是什麼？",
+      "options": [
+        {
+          "option": "刪除系統日誌"
+        },
+        {
+          "option": "破解密碼"
+        },
+        {
+          "option": "識別連接埠上執行的服務和版本",
+          "is_answer": true
+        },
+        {
+          "option": "加密數據"
+        }
+      ]
+    },
+    {
+      "question": "VAPT 專案中「漏洞評估」之後是哪個階段？",
+      "options": [
+        {
+          "option": "滲透測試",
+          "is_answer": true
+        },
+        {
+          "option": "規劃"
+        },
+        {
+          "option": "報告"
+        },
+        {
+          "option": "偵察"
+        }
+      ]
+    },
+    {
+      "question": "像 Nessus 這樣的漏洞掃描器的主要功能是什麼？",
+      "options": [
+        {
+          "option": "執行暴力攻擊"
+        },
+        {
+          "option": "識別系統中已知的安全缺陷",
+          "is_answer": true
+        },
+        {
+          "option": "隱藏網路流量"
+        },
+        {
+          "option": "建立惡意軟體"
+        }
+      ]
+    },
+    {
+      "question": "EDR 解決方案的主要目的是什麼？",
+      "options": [
+        {
+          "option": "持續監控和回應進階威脅",
+          "is_answer": true
+        },
+        {
+          "option": "加密硬碟數據"
+        },
+        {
+          "option": "管理用戶密碼策略"
+        },
+        {
+          "option": "阻止所有傳入網路流量"
+        }
+      ]
+    },
+    {
+      "question": "防毒軟體使用哪種技術透過分析程式碼行為而不是簽章來偵測惡意軟體？",
+      "options": [
+        {
+          "option": "啟發式分析",
+          "is_answer": true
+        },
+        {
+          "option": "靜態分析"
+        },
+        {
+          "option": "基於簽名的檢測"
+        },
+        {
+          "option": "網路分段"
+        }
+      ]
+    },
+    {
+      "question": "使用沙箱進行惡意軟體分析的主要好處是什麼？",
+      "options": [
+        {
+          "option": "自動刪除系統日誌"
+        },
+        {
+          "option": "繞過防火牆規則"
+        },
+        {
+          "option": "提高CPU效能"
+        },
+        {
+          "option": "在隔離環境中執行可疑文件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是主機強化的關鍵組成？",
+      "options": [
+        {
+          "option": "禁用不必要的服務和端口",
+          "is_answer": true
+        },
+        {
+          "option": "共享管理憑證"
+        },
+        {
+          "option": "增加內存容量"
+        },
+        {
+          "option": "安裝更多瀏覽器擴充功能"
+        }
+      ]
+    },
+    {
+      "question": "基於主機的防火牆的主要目標是什麼？",
+      "options": [
+        {
+          "option": "掃描磁碟上的病毒"
+        },
+        {
+          "option": "管理使用者存取權限"
+        },
+        {
+          "option": "監控網路頻寬使用情況"
+        },
+        {
+          "option": "控制進入和離開特定設備的流量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼補丁管理對於端點安全至關重要？",
+      "options": [
+        {
+          "option": "它提高了網路連線速度"
+        },
+        {
+          "option": "它修復了攻擊者利用的已知漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "它提高了作業系統的美感"
+        },
+        {
+          "option": "它可以防止硬體故障"
+        }
+      ]
+    },
+    {
+      "question": "在防毒檢測中，「誤報」意味著什麼？",
+      "options": [
+        {
+          "option": "合法軟體被錯誤地識別為惡意軟體",
+          "is_answer": true
+        },
+        {
+          "option": "掃描期間系統崩潰"
+        },
+        {
+          "option": "防毒軟體未能偵測到真正的病毒"
+        },
+        {
+          "option": "病毒被成功攔截"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是設備加固的常用方法？",
+      "options": [
+        {
+          "option": "應用最小特權原則",
+          "is_answer": true
+        },
+        {
+          "option": "安裝多個防毒程式"
+        },
+        {
+          "option": "停用所有安全性更新"
+        },
+        {
+          "option": "使用預設管理員密碼"
+        }
+      ]
+    },
+    {
+      "question": "EDR 的「回滾」功能的目的是什麼？",
+      "options": [
+        {
+          "option": "更新防毒資料庫"
+        },
+        {
+          "option": "從出廠映像恢復作業系統"
+        },
+        {
+          "option": "清除瀏覽器快取"
+        },
+        {
+          "option": "恢復惡意軟體對系統所做的更改",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是不修補端點的風險？",
+      "options": [
+        {
+          "option": "零日漏洞的可能性增加",
+          "is_answer": true
+        },
+        {
+          "option": "改進的網路連接"
+        },
+        {
+          "option": "更低的功耗"
+        },
+        {
+          "option": "更快的系統啟動時間"
+        }
+      ]
+    },
+    {
+      "question": "端點代理程式的主要功能是什麼？",
+      "options": [
+        {
+          "option": "增加設備的實體 RAM"
+        },
+        {
+          "option": "管理本地 Wi-Fi 路由器"
+        },
+        {
+          "option": "收集遙測數據並將其報告給中央伺服器",
+          "is_answer": true
+        },
+        {
+          "option": "加密使用者的電子郵件"
+        }
+      ]
+    },
+    {
+      "question": "在沙盒的背景下，什麼是「爆炸」？",
+      "options": [
+        {
+          "option": "掃描文件中的已知簽名"
+        },
+        {
+          "option": "執行可疑文件以觀察其行為",
+          "is_answer": true
+        },
+        {
+          "option": "加密檔案以確保安全存儲"
+        },
+        {
+          "option": "從硬碟中刪除文件"
+        }
+      ]
+    },
+    {
+      "question": "哪種安全措施涉及限制可以在端點上運行的軟體？",
+      "options": [
+        {
+          "option": "網路監控"
+        },
+        {
+          "option": "應用程式白名單",
+          "is_answer": true
+        },
+        {
+          "option": "密碼輪換"
+        },
+        {
+          "option": "磁碟加密"
+        }
+      ]
+    },
+    {
+      "question": "基於主機的入侵偵測系統 (HIDS) 的主要用途是什麼？",
+      "options": [
+        {
+          "option": "阻止外部網路流量"
+        },
+        {
+          "option": "加密硬碟上的文件"
+        },
+        {
+          "option": "監控內部系統活動是否有妥協跡象",
+          "is_answer": true
+        },
+        {
+          "option": "管理使用者登入會話"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是端點強化的最佳實務？",
+      "options": [
+        {
+          "option": "分享root密碼"
+        },
+        {
+          "option": "停用防火牆"
+        },
+        {
+          "option": "安裝所有可用的軟體"
+        },
+        {
+          "option": "停用未使用的硬體連接埠（例如 USB）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "基於簽名的防毒軟體的主要功能是什麼？",
+      "options": [
+        {
+          "option": "將檔案雜湊值與已知惡意軟體的資料庫進行比較",
+          "is_answer": true
+        },
+        {
+          "option": "監控系統記憶體異常"
+        },
+        {
+          "option": "阻止網路連接埠"
+        },
+        {
+          "option": "分析程式碼執行流程"
+        }
+      ]
+    },
+    {
+      "question": "什麼是企業網路中的「端點」？",
+      "options": [
+        {
+          "option": "任何連接到網路的設備，例如筆記型電腦或伺服器",
+          "is_answer": true
+        },
+        {
+          "option": "實體網路線"
+        },
+        {
+          "option": "主伺服器機房"
+        },
+        {
+          "option": "網際網路服務供應商"
+        }
+      ]
+    },
+    {
+      "question": "為什麼禁用主機上不必要的服務很重要？",
+      "options": [
+        {
+          "option": "提高滑鼠的電池壽命"
+        },
+        {
+          "option": "提高螢幕解析度"
+        },
+        {
+          "option": "減少攻擊面",
+          "is_answer": true
+        },
+        {
+          "option": "更改桌面壁紙"
+        }
+      ]
+    },
+    {
+      "question": "當主機防火牆遇到不符合規則的流量時會做什麼？",
+      "options": [
+        {
+          "option": "它請求用戶許可"
+        },
+        {
+          "option": "它通常會預設丟棄流量",
+          "is_answer": true
+        },
+        {
+          "option": "它記錄流量並轉送它"
+        },
+        {
+          "option": "它允許交通"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是現代 EDR 的關鍵特徵？",
+      "options": [
+        {
+          "option": "實體硬體維修"
+        },
+        {
+          "option": "管理印表機佇列"
+        },
+        {
+          "option": "自動事件調查和補救",
+          "is_answer": true
+        },
+        {
+          "option": "手動磁碟格式化"
+        }
+      ]
+    },
+    {
+      "question": "哪一個 SOC 層主要負責初始警報分類和基本事件調查？",
+      "options": [
+        {
+          "option": "1 級",
+          "is_answer": true
+        },
+        {
+          "option": "3 級"
+        },
+        {
+          "option": "2 級"
+        },
+        {
+          "option": "首席資訊安全官辦公室"
+        }
+      ]
+    },
+    {
+      "question": "SIEM 系統在 SOC 環境中的主要功能是什麼？",
+      "options": [
+        {
+          "option": "軟體開發"
+        },
+        {
+          "option": "實體存取控制"
+        },
+        {
+          "option": "硬體防火牆管理"
+        },
+        {
+          "option": "日誌聚合和關聯",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種協定通常用於將事件訊息傳送到集中式日誌伺服器？",
+      "options": [
+        {
+          "option": "文件傳輸協定"
+        },
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "系統日誌",
+          "is_answer": true
+        },
+        {
+          "option": "郵件傳輸協定"
+        }
+      ]
+    },
+    {
+      "question": "在 Splunk 中，用於搜尋和分析資料的主要語言是什麼？",
+      "options": [
+        {
+          "option": "聲壓級",
+          "is_answer": true
+        },
+        {
+          "option": "蟒蛇"
+        },
+        {
+          "option": "SQL"
+        },
+        {
+          "option": "爪哇"
+        }
+      ]
+    },
+    {
+      "question": "「警報關聯」在 SIEM 中實現什麼？",
+      "options": [
+        {
+          "option": "連結相關事件以識別模式",
+          "is_answer": true
+        },
+        {
+          "option": "壓縮日誌文件"
+        },
+        {
+          "option": "刪除重複日誌"
+        },
+        {
+          "option": "加密網路流量"
+        }
+      ]
+    },
+    {
+      "question": "Elastic Security 中的哪個元件負責從端點收集資料？",
+      "options": [
+        {
+          "option": "彈性搜尋"
+        },
+        {
+          "option": "彈性劑",
+          "is_answer": true
+        },
+        {
+          "option": "日誌儲存"
+        },
+        {
+          "option": "木花"
+        }
+      ]
+    },
+    {
+      "question": "第 3 層 SOC 分析師的角色是什麼？",
+      "options": [
+        {
+          "option": "密碼重設"
+        },
+        {
+          "option": "初始警報監控"
+        },
+        {
+          "option": "深度取證分析與威脅搜尋",
+          "is_answer": true
+        },
+        {
+          "option": "基本票務路線"
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了將不同來源的日誌規範化為通用格式的過程？",
+      "options": [
+        {
+          "option": "壓縮"
+        },
+        {
+          "option": "散列"
+        },
+        {
+          "option": "加密"
+        },
+        {
+          "option": "標準化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是 SOC 操作中的「誤報」？",
+      "options": [
+        {
+          "option": "系統崩潰"
+        },
+        {
+          "option": "將良性活動錯誤識別為惡意活動的警報",
+          "is_answer": true
+        },
+        {
+          "option": "錯過的惡意事件"
+        },
+        {
+          "option": "一次成功的網路攻擊"
+        }
+      ]
+    },
+    {
+      "question": "Elastic Stack 中常用哪一種工具進行資料視覺化？",
+      "options": [
+        {
+          "option": "日誌儲存"
+        },
+        {
+          "option": "節拍"
+        },
+        {
+          "option": "木花",
+          "is_answer": true
+        },
+        {
+          "option": "彈性搜尋"
+        }
+      ]
+    },
+    {
+      "question": "SOC 的主要目的是什麼？",
+      "options": [
+        {
+          "option": "維護辦公室網路硬體"
+        },
+        {
+          "option": "開發新的軟體應用程式"
+        },
+        {
+          "option": "偵測、分析和回應網路安全事件",
+          "is_answer": true
+        },
+        {
+          "option": "管理員工薪資單"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 SIEM 的常見日誌來源？",
+      "options": [
+        {
+          "option": "建築藍圖"
+        },
+        {
+          "option": "辦公家具"
+        },
+        {
+          "option": "咖啡機日誌"
+        },
+        {
+          "option": "防火牆日誌",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「威脅狩獵」涉及什麼？",
+      "options": [
+        {
+          "option": "等待警報觸發"
+        },
+        {
+          "option": "備份數據"
+        },
+        {
+          "option": "更新防毒軟體"
+        },
+        {
+          "option": "主動搜尋未偵測到的威脅",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SIEM「解析器」的功能是什麼？",
+      "options": [
+        {
+          "option": "刪除舊日誌"
+        },
+        {
+          "option": "從原始日誌字串中提取有意義的數據",
+          "is_answer": true
+        },
+        {
+          "option": "加密資料存儲"
+        },
+        {
+          "option": "向管理員發送電子郵件"
+        }
+      ]
+    },
+    {
+      "question": "Elastic Stack 的哪個元件儲存索引資料？",
+      "options": [
+        {
+          "option": "節拍"
+        },
+        {
+          "option": "日誌儲存"
+        },
+        {
+          "option": "木花"
+        },
+        {
+          "option": "彈性搜尋",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是 SOC 運營中的“劇本”？",
+      "options": [
+        {
+          "option": "處理特定事件的一套程序",
+          "is_answer": true
+        },
+        {
+          "option": "員工姓名列表"
+        },
+        {
+          "option": "網路圖"
+        },
+        {
+          "option": "軟體安裝指南"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是常見的 SIEM 部署模型？",
+      "options": [
+        {
+          "option": "僅硬體"
+        },
+        {
+          "option": "基於手動"
+        },
+        {
+          "option": "紙本"
+        },
+        {
+          "option": "基於雲端",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "日誌保留策略的目的是什麼？",
+      "options": [
+        {
+          "option": "定義日誌的儲存時間以供合規性和分析之用",
+          "is_answer": true
+        },
+        {
+          "option": "提高CPU速度"
+        },
+        {
+          "option": "改進使用者介面"
+        },
+        {
+          "option": "減少網路延遲"
+        }
+      ]
+    },
+    {
+      "question": "什麼是 SOC 操作中的「漏報」？",
+      "options": [
+        {
+          "option": "虛驚一場"
+        },
+        {
+          "option": "登入成功"
+        },
+        {
+          "option": "系統更新"
+        },
+        {
+          "option": "未被偵測到的惡意事件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪種協定來安全傳輸系統日誌訊息？",
+      "options": [
+        {
+          "option": "通過 TLS 的系統日誌",
+          "is_answer": true
+        },
+        {
+          "option": "文件傳輸協定"
+        },
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "明文系統日誌"
+        }
+      ]
+    },
+    {
+      "question": "在共享責任模型中，誰負責保護 IaaS 環境中的來賓作業系統？",
+      "options": [
+        {
+          "option": "網路管理員"
+        },
+        {
+          "option": "客戶",
+          "is_answer": true
+        },
+        {
+          "option": "共同責任審計員"
+        },
+        {
+          "option": "雲端服務供應商"
+        }
+      ]
+    },
+    {
+      "question": "哪種安全工具可作為雲端服務使用者和雲端應用程式之間的看門人來執行安全性策略？",
+      "options": [
+        {
+          "option": "防火牆"
+        },
+        {
+          "option": "入侵偵測系統"
+        },
+        {
+          "option": "CASB",
+          "is_answer": true
+        },
+        {
+          "option": "防毒軟體"
+        }
+      ]
+    },
+    {
+      "question": "零信任架構的主要目標是什麼？",
+      "options": [
+        {
+          "option": "信任內部網絡，驗證外部網絡"
+        },
+        {
+          "option": "信任但驗證"
+        },
+        {
+          "option": "永遠不要相信，永遠要驗證",
+          "is_answer": true
+        },
+        {
+          "option": "僅在周邊進行驗證"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是雲端配置錯誤的常見原因？",
+      "options": [
+        {
+          "option": "多重身份驗證"
+        },
+        {
+          "option": "強而有力的 IAM 政策"
+        },
+        {
+          "option": "靜態加密數據"
+        },
+        {
+          "option": "可公開存取的儲存桶",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 SaaS 模式中，客戶主要負責保護哪一層？",
+      "options": [
+        {
+          "option": "網路基礎設施"
+        },
+        {
+          "option": "實體伺服器"
+        },
+        {
+          "option": "應用程式運行時"
+        },
+        {
+          "option": "數據和用戶訪問",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "IAM 策略中的「最小權限」原則意味著什麼？",
+      "options": [
+        {
+          "option": "根據資歷授予存取權限"
+        },
+        {
+          "option": "僅授予必要的最低存取權限",
+          "is_answer": true
+        },
+        {
+          "option": "授予完全管理存取權限"
+        },
+        {
+          "option": "授予所有使用者存取權限"
+        }
+      ]
+    },
+    {
+      "question": "哪種安全控制對於防止未經授權存取雲端管理控制台最有效？",
+      "options": [
+        {
+          "option": "多重身份驗證 (MFA)",
+          "is_answer": true
+        },
+        {
+          "option": "VPN"
+        },
+        {
+          "option": "IP白名單"
+        },
+        {
+          "option": "強密碼"
+        }
+      ]
+    },
+    {
+      "question": "IAM 策略的主要功能是什麼？",
+      "options": [
+        {
+          "option": "備份雲端資料庫"
+        },
+        {
+          "option": "監控網路流量"
+        },
+        {
+          "option": "定義使用者和資源的權限",
+          "is_answer": true
+        },
+        {
+          "option": "加密靜態數據"
+        }
+      ]
+    },
+    {
+      "question": "在PaaS中，誰負責為底層作業系統打補丁？",
+      "options": [
+        {
+          "option": "最終用戶"
+        },
+        {
+          "option": "客戶"
+        },
+        {
+          "option": "安全審計員"
+        },
+        {
+          "option": "雲端服務供應商",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種雲端安全風險涉及攻擊者因憑證薄弱而取得雲端環境的存取權限？",
+      "options": [
+        {
+          "option": "SQL注入"
+        },
+        {
+          "option": "帳號接管",
+          "is_answer": true
+        },
+        {
+          "option": "跨站腳本"
+        },
+        {
+          "option": "DDoS 攻擊"
+        }
+      ]
+    },
+    {
+      "question": "什麼是雲端運算中的「影子 IT」風險？",
+      "options": [
+        {
+          "option": "員工使用未經授權的雲端服務",
+          "is_answer": true
+        },
+        {
+          "option": "未加密的資料傳輸"
+        },
+        {
+          "option": "缺乏防火牆規則"
+        },
+        {
+          "option": "雲端儲存中隱藏的惡意軟體"
+        }
+      ]
+    },
+    {
+      "question": "零信任的哪個元件專注於驗證使用者和裝置的身份？",
+      "options": [
+        {
+          "option": "資料加密"
+        },
+        {
+          "option": "身分和存取管理 (IAM)",
+          "is_answer": true
+        },
+        {
+          "option": "網路分段"
+        },
+        {
+          "option": "實體安全"
+        }
+      ]
+    },
+    {
+      "question": "雲端加密的主要目的是什麼？",
+      "options": [
+        {
+          "option": "降低儲存成本"
+        },
+        {
+          "option": "保護資料機密性",
+          "is_answer": true
+        },
+        {
+          "option": "提高網路速度"
+        },
+        {
+          "option": "提高應用程式效能"
+        }
+      ]
+    },
+    {
+      "question": "實施 CASB 的好處有哪些？",
+      "options": [
+        {
+          "option": "網路存取受限"
+        },
+        {
+          "option": "網路連線速度較慢"
+        },
+        {
+          "option": "硬體成本增加"
+        },
+        {
+          "option": "云使用情况的可见性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雲端安全中的「靜態資料」指什麼？",
+      "options": [
+        {
+          "option": "資料儲存在實體或虛擬磁碟上",
+          "is_answer": true
+        },
+        {
+          "option": "透過網路傳輸的數據"
+        },
+        {
+          "option": "傳輸中的數據"
+        },
+        {
+          "option": "CPU目前正在處理的數據"
+        }
+      ]
+    },
+    {
+      "question": "哪種安全實踐涉及將網路劃分為更小的部分以遏制漏洞？",
+      "options": [
+        {
+          "option": "網路分段",
+          "is_answer": true
+        },
+        {
+          "option": "雲爆裂"
+        },
+        {
+          "option": "數據脫敏"
+        },
+        {
+          "option": "負載平衡"
+        }
+      ]
+    },
+    {
+      "question": "使用默认云配置的主要风险是什么？",
+      "options": [
+        {
+          "option": "增加了遭受攻擊的脆弱性",
+          "is_answer": true
+        },
+        {
+          "option": "更好的可擴展性"
+        },
+        {
+          "option": "降低維修成本"
+        },
+        {
+          "option": "更高的性能"
+        }
+      ]
+    },
+    {
+      "question": "哪些 IAM 功能允許臨時存取資源？",
+      "options": [
+        {
+          "option": "共享密碼"
+        },
+        {
+          "option": "永久root存取權限"
+        },
+        {
+          "option": "公共IP分配"
+        },
+        {
+          "option": "基於角色的過期訪問",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雲端安全態勢管理 (CSPM) 工具的作用是什麼？",
+      "options": [
+        {
+          "option": "識別並修復雲端錯誤配置",
+          "is_answer": true
+        },
+        {
+          "option": "管理員工薪資單"
+        },
+        {
+          "option": "設計網站使用者介面"
+        },
+        {
+          "option": "最佳化CPU使用率"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是零信任策略的關鍵組成部分？",
+      "options": [
+        {
+          "option": "停用防火牆"
+        },
+        {
+          "option": "信任所有內部流量"
+        },
+        {
+          "option": "持續監控和驗證",
+          "is_answer": true
+        },
+        {
+          "option": "所有服務使用同一個密碼"
+        }
+      ]
+    },
+    {
+      "question": "哪一條原則規定使用者應該只擁有執行其工作職能所需的最低等級的存取權限？",
+      "options": [
+        {
+          "option": "縱深防禦"
+        },
+        {
+          "option": "透過默默無聞實現安全"
+        },
+        {
+          "option": "最小特權原則",
+          "is_answer": true
+        },
+        {
+          "option": "職責分離"
+        }
+      ]
+    },
+    {
+      "question": "哪個 Linux 安全模組使用設定檔將程式限制為一組有限的資源？",
+      "options": [
+        {
+          "option": "iptables"
+        },
+        {
+          "option": "應用裝甲",
+          "is_answer": true
+        },
+        {
+          "option": "SELinux"
+        },
+        {
+          "option": "聚丙烯醯胺"
+        }
+      ]
+    },
+    {
+      "question": "Linux 系統中 SELinux 的主要用途是什麼？",
+      "options": [
+        {
+          "option": "自主存取控制"
+        },
+        {
+          "option": "使用者認證"
+        },
+        {
+          "option": "強制存取控制",
+          "is_answer": true
+        },
+        {
+          "option": "網路封包過濾"
+        }
+      ]
+    },
+    {
+      "question": "哪個 Windows 功能提供全磁碟區加密來保護遺失或被盜的磁碟機上的資料？",
+      "options": [
+        {
+          "option": "EFS"
+        },
+        {
+          "option": "位元鎖",
+          "is_answer": true
+        },
+        {
+          "option": "應用鎖"
+        },
+        {
+          "option": "視窗衛士"
+        }
+      ]
+    },
+    {
+      "question": "Linux檔案權限中，「x」權限代表什麼？",
+      "options": [
+        {
+          "option": "閱讀"
+        },
+        {
+          "option": "刪除"
+        },
+        {
+          "option": "寫"
+        },
+        {
+          "option": "執行",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 Windows Defender 元件旨在防止惡意軟體在系統上運作？",
+      "options": [
+        {
+          "option": "Windows Defender 應用程式防護"
+        },
+        {
+          "option": "Windows Defender 防毒軟體",
+          "is_answer": true
+        },
+        {
+          "option": "Windows Defender 防火牆"
+        },
+        {
+          "option": "Windows Defender 智慧螢幕"
+        }
+      ]
+    },
+    {
+      "question": "DAC 和 MAC 在系統安全性方面的主要差異是什麼？",
+      "options": [
+        {
+          "option": "基於使用者與基於群組的控制"
+        },
+        {
+          "option": "基於所有者與基於策略的控制",
+          "is_answer": true
+        },
+        {
+          "option": "硬體與軟體控制"
+        },
+        {
+          "option": "網路控制與本地控制"
+        }
+      ]
+    },
+    {
+      "question": "Linux 中使用哪個命令來更改檔案權限？",
+      "options": [
+        {
+          "option": "密碼"
+        },
+        {
+          "option": "chgrp"
+        },
+        {
+          "option": "喬恩"
+        },
+        {
+          "option": "chmod",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“chmod 755”命令授予檔案所有者什麼？",
+      "options": [
+        {
+          "option": "只讀和只寫"
+        },
+        {
+          "option": "只讀和執行"
+        },
+        {
+          "option": "讀、寫和執行",
+          "is_answer": true
+        },
+        {
+          "option": "僅執行"
+        }
+      ]
+    },
+    {
+      "question": "哪種安全機制透過檢查身分來防止未經授權的使用者存取檔案？",
+      "options": [
+        {
+          "option": "認證",
+          "is_answer": true
+        },
+        {
+          "option": "審計"
+        },
+        {
+          "option": "硬化"
+        },
+        {
+          "option": "加密"
+        }
+      ]
+    },
+    {
+      "question": "系統強化中「chroot」監獄的目的是什麼？",
+      "options": [
+        {
+          "option": "管理用戶密碼"
+        },
+        {
+          "option": "加密根目錄"
+        },
+        {
+          "option": "將進程與系統的其餘部分隔離",
+          "is_answer": true
+        },
+        {
+          "option": "限製網路存取"
+        }
+      ]
+    },
+    {
+      "question": "哪個 Windows 工具用於管理本機安全性原則和使用者權限？",
+      "options": [
+        {
+          "option": "secpol.msc",
+          "is_answer": true
+        },
+        {
+          "option": "登錄編輯器"
+        },
+        {
+          "option": "工作管理員"
+        },
+        {
+          "option": "系統配置"
+        }
+      ]
+    },
+    {
+      "question": "系統加固的首要目標是什麼？",
+      "options": [
+        {
+          "option": "改進使用者介面"
+        },
+        {
+          "option": "自動軟體更新"
+        },
+        {
+          "option": "提高系統效能"
+        },
+        {
+          "option": "減少攻擊面",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Linux 中的哪個檔案儲存使用者帳戶資訊和密碼（雜湊）？",
+      "options": [
+        {
+          "option": "/etc/組"
+        },
+        {
+          "option": "/etc/主機"
+        },
+        {
+          "option": "/etc/影子",
+          "is_answer": true
+        },
+        {
+          "option": "/etc/密碼"
+        }
+      ]
+    },
+    {
+      "question": "「黏滯位元」權限在 Linux 目錄上有什麼作用？",
+      "options": [
+        {
+          "option": "加密目錄內容"
+        },
+        {
+          "option": "使目錄只讀"
+        },
+        {
+          "option": "防止用戶刪除不屬於他們的文件",
+          "is_answer": true
+        },
+        {
+          "option": "僅允許 root 執行文件"
+        }
+      ]
+    },
+    {
+      "question": "哪個 Windows Defender 功能使用虛擬化來隔離不受信任的網站？",
+      "options": [
+        {
+          "option": "漏洞防護"
+        },
+        {
+          "option": "減少攻擊面"
+        },
+        {
+          "option": "憑證衛士"
+        },
+        {
+          "option": "應用衛士",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Linux 中「sudo」指令的用途是什麼？",
+      "options": [
+        {
+          "option": "以超級使用者權限執行指令",
+          "is_answer": true
+        },
+        {
+          "option": "切換到另一個用戶"
+        },
+        {
+          "option": "更改使用者密碼"
+        },
+        {
+          "option": "列出目錄內容"
+        }
+      ]
+    },
+    {
+      "question": "BitLocker 主要防禦哪種類型的攻擊？",
+      "options": [
+        {
+          "option": "實體資料竊盜",
+          "is_answer": true
+        },
+        {
+          "option": "網路嗅探"
+        },
+        {
+          "option": "網路釣魚"
+        },
+        {
+          "option": "SQL注入"
+        }
+      ]
+    },
+    {
+      "question": "防火牆在系統安全中的作用是什麼？",
+      "options": [
+        {
+          "option": "加密硬碟"
+        },
+        {
+          "option": "掃描病毒"
+        },
+        {
+          "option": "管理使用者權限"
+        },
+        {
+          "option": "根據規則過濾網路流量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 Linux 檔案控制哪些使用者可以使用「sudo」指令？",
+      "options": [
+        {
+          "option": "/etc/影子"
+        },
+        {
+          "option": "/etc/密碼"
+        },
+        {
+          "option": "/etc/sudoers",
+          "is_answer": true
+        },
+        {
+          "option": "/etc/組"
+        }
+      ]
+    },
+    {
+      "question": "WEP 中的哪個漏洞允許攻擊者透過捕獲足夠的初始化向量 (IV) 來恢復加密金鑰？",
+      "options": [
+        {
+          "option": "缺少 SSID 廣播"
+        },
+        {
+          "option": "IV 空間小，密鑰使用靜態",
+          "is_answer": true
+        },
+        {
+          "option": "弱密碼哈希"
+        },
+        {
+          "option": "缺乏 AES 加密"
+        }
+      ]
+    },
+    {
+      "question": "WPA3 同步身份驗證 (SAE) 握手的主要目的是什麼？",
+      "options": [
+        {
+          "option": "提供針對離線字典攻擊的保護",
+          "is_answer": true
+        },
+        {
+          "option": "提高資料傳輸速度"
+        },
+        {
+          "option": "取代 SSID 的需要"
+        },
+        {
+          "option": "允許開放網路繞過加密"
+        }
+      ]
+    },
+    {
+      "question": "什麼是無線網路中的「邪惡雙胞胎」攻擊？",
+      "options": [
+        {
+          "option": "用於負載平衡的輔助路由器"
+        },
+        {
+          "option": "感染無線網卡的惡意軟體"
+        },
+        {
+          "option": "看似合法的詐騙 Wi-Fi 存取點",
+          "is_answer": true
+        },
+        {
+          "option": "一種增強惡意 AP 訊號強度的技術"
+        }
+      ]
+    },
+    {
+      "question": "WPA2-Enterprise 使用哪種協定來提供集中身份驗證？",
+      "options": [
+        {
+          "option": "TKIP"
+        },
+        {
+          "option": "WPS"
+        },
+        {
+          "option": "韋普"
+        },
+        {
+          "option": "802.1X/EAP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "解除身分驗證攻擊的主要目標是什麼？",
+      "options": [
+        {
+          "option": "竊取路由器的硬體"
+        },
+        {
+          "option": "增加網路頻寬"
+        },
+        {
+          "option": "中斷客戶端與存取點的連接",
+          "is_answer": true
+        },
+        {
+          "option": "繞過防火牆設置"
+        }
+      ]
+    },
+    {
+      "question": "Rogue AP 與 Evil Twin 有何不同？",
+      "options": [
+        {
+          "option": "它們之間沒有區別"
+        },
+        {
+          "option": "恶意 AP 是连接到网络的未经授权的设备，而邪恶双胞胎则模仿合法设备",
+          "is_answer": true
+        },
+        {
+          "option": "Rogue AP 使用 WPA3，而 Evil Twin 使用 WEP"
+        },
+        {
+          "option": "盜賊 AP 總是比邪惡雙胞胎快"
+        }
+      ]
+    },
+    {
+      "question": "WPA2 主要使用哪種加密演算法？",
+      "options": [
+        {
+          "option": "AES-CCMP",
+          "is_answer": true
+        },
+        {
+          "option": "TKIP"
+        },
+        {
+          "option": "RC4"
+        },
+        {
+          "option": "DES"
+        }
+      ]
+    },
+    {
+      "question": "WPA2 中四次握手的目的是什麼？",
+      "options": [
+        {
+          "option": "將 SSID 廣播到所有設備"
+        },
+        {
+          "option": "匯出資料傳輸的加密金鑰",
+          "is_answer": true
+        },
+        {
+          "option": "將路由器重設為原廠設定"
+        },
+        {
+          "option": "更新接入點的韌體"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 WPA-TKIP 的已知弱點？",
+      "options": [
+        {
+          "option": "它需要太多內存"
+        },
+        {
+          "option": "它很容易受到邁克爾攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "與 5GHz 頻段不相容"
+        },
+        {
+          "option": "不支援WPA2"
+        }
+      ]
+    },
+    {
+      "question": "WPA3 的「受保護的管理訊框」(PMF) 功能可以防止什麼？",
+      "options": [
+        {
+          "option": "解除身份驗證和解除關聯攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "未經授權的韌體更新"
+        },
+        {
+          "option": "SSID欺騙"
+        },
+        {
+          "option": "MAC位址克隆"
+        }
+      ]
+    },
+    {
+      "question": "在WPA2-Enterprise中，RADIUS伺服器的作用是什麼？",
+      "options": [
+        {
+          "option": "充當客戶端的 DHCP 伺服器"
+        },
+        {
+          "option": "儲存使用者的瀏覽器歷史記錄"
+        },
+        {
+          "option": "處理來自存取點的身份驗證請求",
+          "is_answer": true
+        },
+        {
+          "option": "加密無線訊號"
+        }
+      ]
+    },
+    {
+      "question": "與 WPA2 相比，WPA3 的主要安全優勢是什麼？",
+      "options": [
+        {
+          "option": "更強的加密和針對暴力攻擊的防護",
+          "is_answer": true
+        },
+        {
+          "option": "更低的功耗"
+        },
+        {
+          "option": "與舊設備更好的兼容性"
+        },
+        {
+          "option": "更快的網路速度"
+        }
+      ]
+    },
+    {
+      "question": "哪種攻擊涉及攻擊者發送欺騙性管理幀來斷開用戶連接？",
+      "options": [
+        {
+          "option": "SQL注入"
+        },
+        {
+          "option": "取消認證攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "網路釣魚"
+        },
+        {
+          "option": "中間人攻擊"
+        }
+      ]
+    },
+    {
+      "question": "WPS（Wi-Fi 保護設定）的主要漏洞是什麼？",
+      "options": [
+        {
+          "option": "基於 PIN 的暴力攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏加密"
+        },
+        {
+          "option": "與 WPA2 不相容"
+        },
+        {
+          "option": "連接速度慢"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 WPA3-Enterprise 的特性？",
+      "options": [
+        {
+          "option": "僅適用於 2.4GHz 網路"
+        },
+        {
+          "option": "每個用戶都需要一個實體密鑰"
+        },
+        {
+          "option": "使用 WEP 提供傳統支持"
+        },
+        {
+          "option": "可選的 192 位元安全套件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "企業環境中「惡意 AP」的目的是什麼？",
+      "options": [
+        {
+          "option": "充當備援路由器"
+        },
+        {
+          "option": "監控網路流量"
+        },
+        {
+          "option": "提供未經授權的網路訪問",
+          "is_answer": true
+        },
+        {
+          "option": "提高訊號覆蓋範圍"
+        }
+      ]
+    },
+    {
+      "question": "由於存在嚴重的安全缺陷，哪種協議取代了 WEP？",
+      "options": [
+        {
+          "option": "WPA3"
+        },
+        {
+          "option": "802.11i"
+        },
+        {
+          "option": "WPA2"
+        },
+        {
+          "option": "無線PA",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WEP 中初始化向量 (IV) 的主要功能是什麼？",
+      "options": [
+        {
+          "option": "提高資料傳輸速率"
+        },
+        {
+          "option": "識別路由器型號"
+        },
+        {
+          "option": "管理使用者權限"
+        },
+        {
+          "option": "確保每個資料包都有唯一的加密金鑰",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "WPA3 中的「前向保密」可確保什麼？",
+      "options": [
+        {
+          "option": "防止實體硬體篡改"
+        },
+        {
+          "option": "SSID 加密"
+        },
+        {
+          "option": "受損的會話密鑰不會洩漏過去的流量",
+          "is_answer": true
+        },
+        {
+          "option": "更快的身份驗證"
+        }
+      ]
+    },
+    {
+      "question": "哪一種工具通常用於執行解除身份驗證攻擊？",
+      "options": [
+        {
+          "option": "Wireshark"
+        },
+        {
+          "option": "統合分析軟體"
+        },
+        {
+          "option": "地圖"
+        },
+        {
+          "option": "空氣裂解",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在軟體開發生命週期中實施 DevSecOps 的主要目標是什麼？",
+      "options": [
+        {
+          "option": "減少所需的開發人員數量"
+        },
+        {
+          "option": "提高硬體製造速度"
+        },
+        {
+          "option": "將安全實踐整合到整個開發過程中",
+          "is_answer": true
+        },
+        {
+          "option": "自動化部署伺服器"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是輸入驗證以防止 SQL 注入的最佳實務？",
+      "options": [
+        {
+          "option": "將使用者輸入直接連接到 SQL 字串中"
+        },
+        {
+          "option": "使用參數化查詢或準備好的語句",
+          "is_answer": true
+        },
+        {
+          "option": "允許所有特殊字符"
+        },
+        {
+          "option": "僅使用客戶端驗證"
+        }
+      ]
+    },
+    {
+      "question": "SAST 和 DAST 之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "SAST 測試正在運行的應用程序，而 DAST 分析原始程式碼"
+        },
+        {
+          "option": "SAST 和 DAST 沒有區別"
+        },
+        {
+          "option": "SAST 分析原始程式碼而不執行，而 DAST 測試正在運行的應用程式",
+          "is_answer": true
+        },
+        {
+          "option": "SAST僅適用於雲，而DAST適用於本地機器"
+        }
+      ]
+    },
+    {
+      "question": "軟體成分分析 (SCA) 在依賴性掃描中的目的是什麼？",
+      "options": [
+        {
+          "option": "為應用程式編寫新程式碼"
+        },
+        {
+          "option": "加密原始碼文件"
+        },
+        {
+          "option": "識別開源庫中的已知漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "測試資料庫的效能"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是輸入驗證不當的常見後果？",
+      "options": [
+        {
+          "option": "提高CPU速度"
+        },
+        {
+          "option": "改進的記憶體管理"
+        },
+        {
+          "option": "更快的網路連接"
+        },
+        {
+          "option": "跨站腳本 (XSS)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 DevSecOps 背景下「左移」意味著什麼？",
+      "options": [
+        {
+          "option": "僅關注部署後安全"
+        },
+        {
+          "option": "將安全性測試移至項目末尾"
+        },
+        {
+          "option": "將安全測試移至開發生命週期的早期",
+          "is_answer": true
+        },
+        {
+          "option": "完全刪除安全測試"
+        }
+      ]
+    },
+    {
+      "question": "SAST 通常會使用哪種工具？",
+      "options": [
+        {
+          "option": "打嗝套件"
+        },
+        {
+          "option": "OWASP ZAP"
+        },
+        {
+          "option": "碳粉匣"
+        },
+        {
+          "option": "聲納Qube",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用自動依賴性掃描的主要好處是什麼？",
+      "options": [
+        {
+          "option": "減少單元測試的需要"
+        },
+        {
+          "option": "更快地編寫程式碼"
+        },
+        {
+          "option": "增加應用程式的大小"
+        },
+        {
+          "option": "偵測過時或易受攻擊的第三方元件",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是 DAST 工具？",
+      "options": [
+        {
+          "option": "檢查馬克思"
+        },
+        {
+          "option": "聲納Qube"
+        },
+        {
+          "option": "強化"
+        },
+        {
+          "option": "OWASP ZAP",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼「最小特權原則」在安全編碼中很重要？",
+      "options": [
+        {
+          "option": "如果組件受到損害，它可以限制損壞",
+          "is_answer": true
+        },
+        {
+          "option": "它簡化了資料庫架構"
+        },
+        {
+          "option": "它使程式碼運行得更快"
+        },
+        {
+          "option": "它減少了記憶體使用量"
+        }
+      ]
+    },
+    {
+      "question": "SAST 中的誤報是什麼？",
+      "options": [
+        {
+          "option": "掃描期間工具崩潰"
+        },
+        {
+          "option": "尋找文檔中錯誤的工具"
+        },
+        {
+          "option": "無法找到真正漏洞的工具"
+        },
+        {
+          "option": "報告實際不存在的漏洞的工具",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種做法有助於防止存取控制損壞？",
+      "options": [
+        {
+          "option": "允許所有使用者存取管理面板"
+        },
+        {
+          "option": "對所有頁面使用簡單的 URL"
+        },
+        {
+          "option": "停用所有安全日誌"
+        },
+        {
+          "option": "對每個請求執行嚴格的授權檢查",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用 Web 應用程式防火牆 (WAF) 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "提高CPU時脈速度"
+        },
+        {
+          "option": "過濾和監控 Web 應用程式的 HTTP 流量",
+          "is_answer": true
+        },
+        {
+          "option": "壓縮資料庫文件"
+        },
+        {
+          "option": "管理 RAM 中的使用者密碼"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是處理敏感資料的安全編碼實務？",
+      "options": [
+        {
+          "option": "記錄所有使用者輸入而不進行清理"
+        },
+        {
+          "option": "在原始碼中硬編碼 API 金鑰"
+        },
+        {
+          "option": "以純文字形式儲存密碼"
+        },
+        {
+          "option": "加密靜態和傳輸中的數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "CI/CD 管道中「秘密掃描器」的用途是什麼？",
+      "options": [
+        {
+          "option": "掃描 RAM 中的病毒"
+        },
+        {
+          "option": "偵測意外提交的 API 金鑰或密碼",
+          "is_answer": true
+        },
+        {
+          "option": "優化建置伺服器的CPU使用率"
+        },
+        {
+          "option": "檢查文件中是否存在損壞的鏈接"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是輸入驗證可解決的常見漏洞？",
+      "options": [
+        {
+          "option": "SQL注入",
+          "is_answer": true
+        },
+        {
+          "option": "CPU 緩衝區溢位"
+        },
+        {
+          "option": "記憶體碎片"
+        },
+        {
+          "option": "硬碟故障"
+        }
+      ]
+    },
+    {
+      "question": "「安全冠軍」在開發團隊中的角色是什麼？",
+      "options": [
+        {
+          "option": "管理硬體基礎設施"
+        },
+        {
+          "option": "編寫專案的所有程式碼"
+        },
+        {
+          "option": "更換專案經理"
+        },
+        {
+          "option": "充當安全和開發團隊之間的橋樑",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼應該避免在原始程式碼中使用硬編碼憑證？",
+      "options": [
+        {
+          "option": "它們會提高 CPU 溫度"
+        },
+        {
+          "option": "他們消耗太多內存"
+        },
+        {
+          "option": "如果程式碼洩露，它們很容易暴露",
+          "is_answer": true
+        },
+        {
+          "option": "它們使應用程式運行速度變慢"
+        }
+      ]
+    },
+    {
+      "question": "「威脅建模」的主要目標是什麼？",
+      "options": [
+        {
+          "option": "儘早識別並減輕潛在的安全威脅",
+          "is_answer": true
+        },
+        {
+          "option": "增加應用程式中的執行緒數"
+        },
+        {
+          "option": "改進 UI/UX 設計"
+        },
+        {
+          "option": "減少編譯的二進位檔案的大小"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 DevSecOps 文化的關鍵組成部分？",
+      "options": [
+        {
+          "option": "共同承擔安全責任",
+          "is_answer": true
+        },
+        {
+          "option": "安全僅由安全團隊負責"
+        },
+        {
+          "option": "為了按時完成任務而忽略安全性"
+        },
+        {
+          "option": "避免自動化測試"
+        }
+      ]
+    },
+    {
+      "question": "殭屍網路中命令與控制 (C2) 伺服器的主要功能是什麼？",
+      "options": [
+        {
+          "option": "向受感染的機器人發送指令",
+          "is_answer": true
+        },
+        {
+          "option": "加密受害者的硬碟"
+        },
+        {
+          "option": "掃描 Internet 上的開放埠"
+        },
+        {
+          "option": "向用戶提供防毒更新"
+        }
+      ]
+    },
+    {
+      "question": "哪種惡意軟體因針對 IoT 裝置創建大規模 DDoS 殭屍網路而聞名？",
+      "options": [
+        {
+          "option": "想哭"
+        },
+        {
+          "option": "康菲克"
+        },
+        {
+          "option": "震網病毒"
+        },
+        {
+          "option": "未來",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NTP放大攻擊如何實現高流量？",
+      "options": [
+        {
+          "option": "透過利用“monlist”命令發送大量回應",
+          "is_answer": true
+        },
+        {
+          "option": "透過使用大量受感染的手機"
+        },
+        {
+          "option": "透過加密 NTP 伺服器的資料庫"
+        },
+        {
+          "option": "透過使用 SYN 封包淹沒伺服器"
+        }
+      ]
+    },
+    {
+      "question": "網路安全中的「機器人」是什麼？",
+      "options": [
+        {
+          "option": "由攻擊者遠端控制的受感染計算機",
+          "is_answer": true
+        },
+        {
+          "option": "用於提高網際網路速度的硬體設備"
+        },
+        {
+          "option": "一種防火牆保護軟體"
+        },
+        {
+          "option": "用於網路監控的合法軟體"
+        }
+      ]
+    },
+    {
+      "question": "DNS 放大攻擊中經常濫用哪一種協定？",
+      "options": [
+        {
+          "option": "UDP協定",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "傳輸控制協定"
+        },
+        {
+          "option": "文件傳輸協定"
+        }
+      ]
+    },
+    {
+      "question": "DDoS 攻擊的主要目標是什麼？",
+      "options": [
+        {
+          "option": "修改網站內容"
+        },
+        {
+          "option": "安裝後門以供將來訪問"
+        },
+        {
+          "option": "竊取敏感用戶密碼"
+        },
+        {
+          "option": "耗盡目標系統的資源",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "是什麼讓 Mirai 殭屍網路對物聯網設備特別危險？",
+      "options": [
+        {
+          "option": "它使用預設的工廠憑證來取得存取權限",
+          "is_answer": true
+        },
+        {
+          "option": "它需要對設備進行物理訪問"
+        },
+        {
+          "option": "它僅限於基於 Windows 的設備"
+        },
+        {
+          "option": "它只針對高階伺服器"
+        }
+      ]
+    },
+    {
+      "question": "在放大攻擊中，請求大小和回應大小之間有什麼關係？",
+      "options": [
+        {
+          "option": "兩者之間沒有關係"
+        },
+        {
+          "option": "回應大小等於請求大小"
+        },
+        {
+          "option": "回應大小明顯大於請求大小",
+          "is_answer": true
+        },
+        {
+          "option": "回應大小小於請求大小"
+        }
+      ]
+    },
+    {
+      "question": "殭屍網路中的「殭屍」電腦是什麼？",
+      "options": [
+        {
+          "option": "已永久禁用的計算機"
+        },
+        {
+          "option": "用於安全研究的計算機"
+        },
+        {
+          "option": "因維護而離線的計算機"
+        },
+        {
+          "option": "由殭屍主機控制的受感染計算機",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 C2 伺服器用來隱藏其位置的常用技術？",
+      "options": [
+        {
+          "option": "靜態IP尋址"
+        },
+        {
+          "option": "公共領域註冊"
+        },
+        {
+          "option": "直接IP連接"
+        },
+        {
+          "option": "快速通量 DNS",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「殭屍網路」的目的是什麼？",
+      "options": [
+        {
+          "option": "分發合法的軟體更新"
+        },
+        {
+          "option": "管理 ISP 的網路流量"
+        },
+        {
+          "option": "執行協調的惡意活動",
+          "is_answer": true
+        },
+        {
+          "option": "提供雲端儲存服務"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的攻擊涉及向伺服器發送小請求，從而導致針對受害者的大量回應？",
+      "options": [
+        {
+          "option": "SYN洪水攻擊"
+        },
+        {
+          "option": "放大攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "SQL注入"
+        },
+        {
+          "option": "死亡之平"
+        }
+      ]
+    },
+    {
+      "question": "「機器人大師」的角色是什麼？",
+      "options": [
+        {
+          "option": "控制和管理殭屍網絡",
+          "is_answer": true
+        },
+        {
+          "option": "開發防毒軟體"
+        },
+        {
+          "option": "為受害者提供技術支持"
+        },
+        {
+          "option": "監控 ISP 的網路流量"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 DNS 放大攻擊有效？",
+      "options": [
+        {
+          "option": "因為它們針對的是伺服器的實體硬體"
+        },
+        {
+          "option": "因為他們要求受害者點擊鏈接"
+        },
+        {
+          "option": "因為 DNS 伺服器的回應大小非常小"
+        },
+        {
+          "option": "因為 DNS 伺服器廣泛可用並回應 UDP 查詢",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "與 DoS 攻擊相比，DDoS 攻擊的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "它由一台計算機執行"
+        },
+        {
+          "option": "不影響網路頻寬"
+        },
+        {
+          "option": "它使用多個來源來發動攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "它總是合法的"
+        }
+      ]
+    },
+    {
+      "question": "殭屍網路的常用傳播方式有哪些？",
+      "options": [
+        {
+          "option": "利用軟體漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "更新作業系統"
+        },
+        {
+          "option": "使用安全 VPN 隧道"
+        },
+        {
+          "option": "發送實體郵件"
+        }
+      ]
+    },
+    {
+      "question": "NTP 上下文中的「monlist」指令是什麼？",
+      "options": [
+        {
+          "option": "更新系統時鐘的指令"
+        },
+        {
+          "option": "加密 NTP 流量的命令"
+        },
+        {
+          "option": "傳回最後連接到伺服器的客戶端清單的命令",
+          "is_answer": true
+        },
+        {
+          "option": "關閉 NTP 伺服器的命令"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是殭屍網路架構的關鍵組成部分？",
+      "options": [
+        {
+          "option": "路由器"
+        },
+        {
+          "option": "防火牆"
+        },
+        {
+          "option": "C2伺服器",
+          "is_answer": true
+        },
+        {
+          "option": "防毒軟體"
+        }
+      ]
+    },
+    {
+      "question": "殭屍網路對網路基礎設施的主要風險是什麼？",
+      "options": [
+        {
+          "option": "改進的資料加密標準"
+        },
+        {
+          "option": "大規模交通壅塞導致服務中斷",
+          "is_answer": true
+        },
+        {
+          "option": "減少垃圾郵件"
+        },
+        {
+          "option": "提高網路速度"
+        }
+      ]
+    },
+    {
+      "question": "組織如何保護自己不成為殭屍網路的一部分？",
+      "options": [
+        {
+          "option": "停用所有網路連線"
+        },
+        {
+          "option": "使用更快的CPU"
+        },
+        {
+          "option": "保持軟體更新並使用強密碼",
+          "is_answer": true
+        },
+        {
+          "option": "在電腦中安裝更多 RAM"
+        }
+      ]
+    },
+    {
+      "question": "哪一種實體安全控制措施旨在透過一次只允許一個人進入來防止尾隨？",
+      "options": [
+        {
+          "option": "捕人陷阱",
+          "is_answer": true
+        },
+        {
+          "option": "中央電視台"
+        },
+        {
+          "option": "保全員"
+        },
+        {
+          "option": "生物辨識掃描儀"
+        }
+      ]
+    },
+    {
+      "question": "清潔辦公桌政策的主要目的是什麼？",
+      "options": [
+        {
+          "option": "減少電力消耗"
+        },
+        {
+          "option": "防止未經授權存取留在辦公桌上的敏感訊息",
+          "is_answer": true
+        },
+        {
+          "option": "提升辦公室美觀度"
+        },
+        {
+          "option": "提高員工生產力"
+        }
+      ]
+    },
+    {
+      "question": "哪種環境控制對於防止靜電損壞硬體最有效？",
+      "options": [
+        {
+          "option": "暖通空調系統"
+        },
+        {
+          "option": "電湧保護器"
+        },
+        {
+          "option": "濕度控制",
+          "is_answer": true
+        },
+        {
+          "option": "滅火"
+        }
+      ]
+    },
+    {
+      "question": "處理包含敏感資料的紙本文件最安全的方法是什麼？",
+      "options": [
+        {
+          "option": "用手撕開"
+        },
+        {
+          "option": "回收箱"
+        },
+        {
+          "option": "標準垃圾桶"
+        },
+        {
+          "option": "橫切撕碎",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的閉路電視攝影機最適合監控大面積區域並能夠放大特定細節？",
+      "options": [
+        {
+          "option": "固定相機"
+        },
+        {
+          "option": "子彈相機"
+        },
+        {
+          "option": "半球攝影機"
+        },
+        {
+          "option": "雲台攝影機",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "門禁卡在實體安全系統中的主要功能是什麼？",
+      "options": [
+        {
+          "option": "認證與授權",
+          "is_answer": true
+        },
+        {
+          "option": "網路監控"
+        },
+        {
+          "option": "資料加密"
+        },
+        {
+          "option": "火災偵測"
+        }
+      ]
+    },
+    {
+      "question": "哪個環境控制系統負責維持伺服器機房的溫度？",
+      "options": [
+        {
+          "option": "中央電視台"
+        },
+        {
+          "option": "不間斷電源"
+        },
+        {
+          "option": "暖通空調",
+          "is_answer": true
+        },
+        {
+          "option": "滅火"
+        }
+      ]
+    },
+    {
+      "question": "實體安全中與「尾隨」相關的主要風險是什麼？",
+      "options": [
+        {
+          "option": "人員未經授權進入限制區域",
+          "is_answer": true
+        },
+        {
+          "option": "硬體竊盜"
+        },
+        {
+          "option": "停電"
+        },
+        {
+          "option": "透過網路的資料外洩"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是伺服器機架的常見實體安全控制？",
+      "options": [
+        {
+          "option": "運動感應器"
+        },
+        {
+          "option": "滅火器"
+        },
+        {
+          "option": "安全照明"
+        },
+        {
+          "option": "帶鎖櫃子",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "資料中心「熱通道」的用途是什麼？",
+      "options": [
+        {
+          "option": "以便技術人員輕鬆訪問"
+        },
+        {
+          "option": "將熱空氣排出設備",
+          "is_answer": true
+        },
+        {
+          "option": "存放備份磁帶"
+        },
+        {
+          "option": "為設備提供冷卻"
+        }
+      ]
+    },
+    {
+      "question": "停電時使用哪種設備提供臨時電力？",
+      "options": [
+        {
+          "option": "開關"
+        },
+        {
+          "option": "防火牆"
+        },
+        {
+          "option": "暖通空調"
+        },
+        {
+          "option": "不間斷電源",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "與磁條卡相比，使用感應徽章的主要好處是什麼？",
+      "options": [
+        {
+          "option": "減少磨損",
+          "is_answer": true
+        },
+        {
+          "option": "更快的資料傳輸"
+        },
+        {
+          "option": "更高的儲存容量"
+        },
+        {
+          "option": "成本更低"
+        }
+      ]
+    },
+    {
+      "question": "哪種實體安全措施對於防止未經授權進入建築物最有效？",
+      "options": [
+        {
+          "option": "標示牌"
+        },
+        {
+          "option": "保全人員",
+          "is_answer": true
+        },
+        {
+          "option": "中央電視台"
+        },
+        {
+          "option": "照明"
+        }
+      ]
+    },
+    {
+      "question": "伺服器機房滅火系統的主要目標是什麼？",
+      "options": [
+        {
+          "option": "冷卻伺服器"
+        },
+        {
+          "option": "疏散大樓"
+        },
+        {
+          "option": "向消防局發出警報"
+        },
+        {
+          "option": "在不損壞設備的情況下撲滅火災",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是使用物理屏障來防止車輛進入的實體安全控制？",
+      "options": [
+        {
+          "option": "清潔辦公桌政策"
+        },
+        {
+          "option": "訪問徽章"
+        },
+        {
+          "option": "中央電視台"
+        },
+        {
+          "option": "護柱",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在高度安全的設施中設置「陷阱」的目的是什麼？",
+      "options": [
+        {
+          "option": "儲存敏感數據"
+        },
+        {
+          "option": "監控網路流量"
+        },
+        {
+          "option": "控制和驗證進入/退出",
+          "is_answer": true
+        },
+        {
+          "option": "提供應急電源"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 CCTV 放置的最佳做法？",
+      "options": [
+        {
+          "option": "指向太陽"
+        },
+        {
+          "option": "覆蓋所有出入口",
+          "is_answer": true
+        },
+        {
+          "option": "僅放置在隱藏區域"
+        },
+        {
+          "option": "只關注天花板"
+        }
+      ]
+    },
+    {
+      "question": "「粉碎」政策的主要目的是什麼？",
+      "options": [
+        {
+          "option": "回收紙張"
+        },
+        {
+          "option": "為了節省辦公室空間"
+        },
+        {
+          "option": "遵守消防安全規範"
+        },
+        {
+          "option": "確保敏感資訊不可恢復",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪種環境控制來防止漏水造成的損壞？",
+      "options": [
+        {
+          "option": "暖通空調"
+        },
+        {
+          "option": "中央電視台"
+        },
+        {
+          "option": "水感測器",
+          "is_answer": true
+        },
+        {
+          "option": "滅火"
+        }
+      ]
+    },
+    {
+      "question": "關於密碼的「乾淨桌面政策」的主要功能是什麼？",
+      "options": [
+        {
+          "option": "將密碼存放在保險箱中"
+        },
+        {
+          "option": "防止密碼寫在便利貼上",
+          "is_answer": true
+        },
+        {
+          "option": "確保每天更改密碼"
+        },
+        {
+          "option": "將電腦上的密碼加密"
+        }
+      ]
+    },
+    {
+      "question": "哪項 GDPR 原則要求以確保適當安全的方式處理個人資料？",
+      "options": [
+        {
+          "option": "儲存限制"
+        },
+        {
+          "option": "數據最小化"
+        },
+        {
+          "option": "目的限制"
+        },
+        {
+          "option": "誠信和保密",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "根據 HIPAA，「安全規則」的主要目的是什麼？",
+      "options": [
+        {
+          "option": "管理醫院員工薪資"
+        },
+        {
+          "option": "公共衛生報告"
+        },
+        {
+          "option": "保護電子受保護健康資訊 (ePHI)",
+          "is_answer": true
+        },
+        {
+          "option": "規範保險費"
+        }
+      ]
+    },
+    {
+      "question": "哪項 PCI-DSS 要求著重於維護漏洞管理計畫？",
+      "options": [
+        {
+          "option": "要求11",
+          "is_answer": true
+        },
+        {
+          "option": "要求7"
+        },
+        {
+          "option": "要求3"
+        },
+        {
+          "option": "要求1"
+        }
+      ]
+    },
+    {
+      "question": "ISO/IEC 27001 的主要關注點是什麼？",
+      "options": [
+        {
+          "option": "環境管理"
+        },
+        {
+          "option": "職業健康與安全"
+        },
+        {
+          "option": "品質管理體系"
+        },
+        {
+          "option": "資訊安全管理系統（ISMS）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個功能不屬於 NIST 網路安全框架 (CSF) 核心的一部分？",
+      "options": [
+        {
+          "option": "保護"
+        },
+        {
+          "option": "識別"
+        },
+        {
+          "option": "審計",
+          "is_answer": true
+        },
+        {
+          "option": "恢復"
+        }
+      ]
+    },
+    {
+      "question": "2000 年 IT 法案的哪一部分涉及對網路恐怖主義的懲罰？",
+      "options": [
+        {
+          "option": "第72條"
+        },
+        {
+          "option": "第 43 條"
+        },
+        {
+          "option": "第 66A 條"
+        },
+        {
+          "option": "第 66F 條",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種 SOC 2 報告類型著重於特定時間點控制設計的適用性？",
+      "options": [
+        {
+          "option": "Ⅰ型",
+          "is_answer": true
+        },
+        {
+          "option": "II型"
+        },
+        {
+          "option": "Ⅲ型"
+        },
+        {
+          "option": "四型"
+        }
+      ]
+    },
+    {
+      "question": "GDPR 下的「被遺忘權」允許個人做什麼？",
+      "options": [
+        {
+          "option": "刪除他們的網路歷史記錄"
+        },
+        {
+          "option": "更改他們的密碼"
+        },
+        {
+          "option": "要求刪除他們的個人數據",
+          "is_answer": true
+        },
+        {
+          "option": "存取政府記錄"
+        }
+      ]
+    },
+    {
+      "question": "哪個實體負責執行 PCI-DSS 合規性？",
+      "options": [
+        {
+          "option": "警察"
+        },
+        {
+          "option": "網際網路服務供應商"
+        },
+        {
+          "option": "政府"
+        },
+        {
+          "option": "支付卡產業安全標準委員會",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 ISO 27001 中，適用性宣告 (SoA) 的目的為何？",
+      "options": [
+        {
+          "option": "列出選定的控制項並證明其包含或排除的合理性",
+          "is_answer": true
+        },
+        {
+          "option": "定義公司預算"
+        },
+        {
+          "option": "列出所有員工"
+        },
+        {
+          "option": "說明硬體規格"
+        }
+      ]
+    },
+    {
+      "question": "NIST CSF 的哪些職能涉及製定和實施適當的活動以維持關鍵基礎設施的彈性？",
+      "options": [
+        {
+          "option": "保護"
+        },
+        {
+          "option": "偵測"
+        },
+        {
+          "option": "識別"
+        },
+        {
+          "option": "恢復",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "根據 2000 年 IT 法案，電子記錄的法律地位如何？",
+      "options": [
+        {
+          "option": "與紙本記錄具有同等法律效力",
+          "is_answer": true
+        },
+        {
+          "option": "它們僅供個人使用"
+        },
+        {
+          "option": "他們需要實體公證"
+        },
+        {
+          "option": "它們不具有法律約束力"
+        }
+      ]
+    },
+    {
+      "question": "SOC 2 Type II 審核的主要目標是什麼？",
+      "options": [
+        {
+          "option": "測試實體建築安全"
+        },
+        {
+          "option": "核實員工薪資"
+        },
+        {
+          "option": "檢查硬體速度"
+        },
+        {
+          "option": "評估一段時間內控制措施的運作有效性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 HIPAA 隱私規則的核心原則？",
+      "options": [
+        {
+          "option": "無限制訪問"
+        },
+        {
+          "option": "最大數據收集"
+        },
+        {
+          "option": "最低必要標準",
+          "is_answer": true
+        },
+        {
+          "option": "公開揭露"
+        }
+      ]
+    },
+    {
+      "question": "GDPR 中的「資料控制者」是什麼意思？",
+      "options": [
+        {
+          "option": "監控網路的政府機構"
+        },
+        {
+          "option": "用於儲存資料的軟體"
+        },
+        {
+          "option": "確定處理個人資料的目的和方式的實體",
+          "is_answer": true
+        },
+        {
+          "option": "竊取資料的人"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 PCI-DSS 合規性要求？",
+      "options": [
+        {
+          "option": "安裝和維護防火牆配置",
+          "is_answer": true
+        },
+        {
+          "option": "以純文字儲存信用卡號碼"
+        },
+        {
+          "option": "與所有員工共享密碼"
+        },
+        {
+          "option": "僅使用開源軟體"
+        }
+      ]
+    },
+    {
+      "question": "印度 2000 年 IT 法案的主要目標是什麼？",
+      "options": [
+        {
+          "option": "取代印度刑法"
+        },
+        {
+          "option": "增加對IT公司的稅收"
+        },
+        {
+          "option": "為電子交易提供法律認可",
+          "is_answer": true
+        },
+        {
+          "option": "禁止所有網路使用"
+        }
+      ]
+    },
+    {
+      "question": "哪些 SOC 2 信任服務標準與資訊收集、使用和保留期間的保護相關？",
+      "options": [
+        {
+          "option": "加工完整性"
+        },
+        {
+          "option": "隱私",
+          "is_answer": true
+        },
+        {
+          "option": "保密性"
+        },
+        {
+          "option": "可用性"
+        }
+      ]
+    },
+    {
+      "question": "NIST CSF「偵測」功能的主要目的是什麼？",
+      "options": [
+        {
+          "option": "撰寫公司政策"
+        },
+        {
+          "option": "識別網路安全事件的發生",
+          "is_answer": true
+        },
+        {
+          "option": "僱用更多保安人員"
+        },
+        {
+          "option": "修復損壞的硬體"
+        }
+      ]
+    },
+    {
+      "question": "根據 GDPR，最嚴重的侵權行為的最高罰款是多少？",
+      "options": [
+        {
+          "option": "年利潤的10%"
+        },
+        {
+          "option": "100萬歐元"
+        },
+        {
+          "option": "50,000 歐元"
+        },
+        {
+          "option": "2 千萬歐元或全球年營業額的 4%",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "洛克希德馬丁網路殺傷鏈的哪個階段涉及向目標交付武器化有效載荷？",
+      "options": [
+        {
+          "option": "送貨",
+          "is_answer": true
+        },
+        {
+          "option": "偵察"
+        },
+        {
+          "option": "剝削"
+        },
+        {
+          "option": "安裝"
+        }
+      ]
+    },
+    {
+      "question": "MITRE ATT&CK 框架的主要目的是什麼？",
+      "options": [
+        {
+          "option": "記錄對手的戰術和技術",
+          "is_answer": true
+        },
+        {
+          "option": "自動化防火牆配置"
+        },
+        {
+          "option": "管理網路頻寬"
+        },
+        {
+          "option": "加密敏感資料庫文件"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項被視為技術妥協指標 (IOC)？",
+      "options": [
+        {
+          "option": "員工培訓計劃"
+        },
+        {
+          "option": "惡意IP位址",
+          "is_answer": true
+        },
+        {
+          "option": "辦公室平面圖"
+        },
+        {
+          "option": "公司收入報告"
+        }
+      ]
+    },
+    {
+      "question": "在網路殺傷鏈中，「安裝」指的是什麼？",
+      "options": [
+        {
+          "option": "在受害者的系統上安裝惡意軟體",
+          "is_answer": true
+        },
+        {
+          "option": "安裝安全性補丁"
+        },
+        {
+          "option": "設定新伺服器"
+        },
+        {
+          "option": "設定網路路由器"
+        }
+      ]
+    },
+    {
+      "question": "進階持續性威脅 (APT) 有何特徵？",
+      "options": [
+        {
+          "option": "短期、噪音和隨機攻擊"
+        },
+        {
+          "option": "長期、隱密、有針對性的攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "公開宣布的安全測試"
+        },
+        {
+          "option": "自動腳本小子攻擊"
+        }
+      ]
+    },
+    {
+      "question": "哪種 MITRE ATT&CK 策略涉及獲得對系統的未經授權的存取？",
+      "options": [
+        {
+          "option": "堅持"
+        },
+        {
+          "option": "初步訪問",
+          "is_answer": true
+        },
+        {
+          "option": "影響"
+        },
+        {
+          "option": "滲漏"
+        }
+      ]
+    },
+    {
+      "question": "網路攻擊中「滲透」的主要目標是什麼？",
+      "options": [
+        {
+          "option": "從目標網路竊取數據",
+          "is_answer": true
+        },
+        {
+          "option": "掃描漏洞"
+        },
+        {
+          "option": "破壞硬體"
+        },
+        {
+          "option": "安裝後門"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個是行為 IOC？",
+      "options": [
+        {
+          "option": "已知惡意域"
+        },
+        {
+          "option": "特定文件哈希"
+        },
+        {
+          "option": "修改註冊表鍵值"
+        },
+        {
+          "option": "異常用戶登入次數",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 APT 上下文中，「持久性」是什麼意思？",
+      "options": [
+        {
+          "option": "刪除所有日誌"
+        },
+        {
+          "option": "導致系統崩潰"
+        },
+        {
+          "option": "隨著時間的推移保持對系統的訪問",
+          "is_answer": true
+        },
+        {
+          "option": "加密文件以勒索贖金"
+        }
+      ]
+    },
+    {
+      "question": "網路殺傷鏈的哪個階段著重於收集有關目標的資訊？",
+      "options": [
+        {
+          "option": "出貨"
+        },
+        {
+          "option": "偵察",
+          "is_answer": true
+        },
+        {
+          "option": "武器化"
+        },
+        {
+          "option": "剝削"
+        }
+      ]
+    },
+    {
+      "question": "APT 攻擊中的「C2」伺服器是什麼？",
+      "options": [
+        {
+          "option": "雲端運算伺服器"
+        },
+        {
+          "option": "命令和控制伺服器",
+          "is_answer": true
+        },
+        {
+          "option": "集中式快取伺服器"
+        },
+        {
+          "option": "網路犯罪伺服器"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是「橫向移動」的常用技術？",
+      "options": [
+        {
+          "option": "傳遞哈希值",
+          "is_answer": true
+        },
+        {
+          "option": "網路釣魚"
+        },
+        {
+          "option": "分散式阻斷服務"
+        },
+        {
+          "option": "SQL注入"
+        }
+      ]
+    },
+    {
+      "question": "威脅情報的主要功能是什麼？",
+      "options": [
+        {
+          "option": "產生隨機密碼"
+        },
+        {
+          "option": "管理硬體庫存"
+        },
+        {
+          "option": "為有關威脅的決策提供信息",
+          "is_answer": true
+        },
+        {
+          "option": "更換防毒軟體"
+        }
+      ]
+    },
+    {
+      "question": "哪一種 MITRE ATT&CK 矩陣用於行動裝置？",
+      "options": [
+        {
+          "option": "ICS矩陣"
+        },
+        {
+          "option": "雲矩陣"
+        },
+        {
+          "option": "企業矩陣"
+        },
+        {
+          "option": "移動矩陣",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "網路殺傷鏈中的「武器化」涉及什麼？",
+      "options": [
+        {
+          "option": "安裝防火牆"
+        },
+        {
+          "option": "培訓駭客"
+        },
+        {
+          "option": "建立惡意負載",
+          "is_answer": true
+        },
+        {
+          "option": "購買武器"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個是戰略層級的威脅情報？",
+      "options": [
+        {
+          "option": "惡意軟體簽章分析"
+        },
+        {
+          "option": "執行層報告",
+          "is_answer": true
+        },
+        {
+          "option": "IP位址黑名單"
+        },
+        {
+          "option": "網路流量監控"
+        }
+      ]
+    },
+    {
+      "question": "网络杀伤链中“针对目标的行动”的目的是什么？",
+      "options": [
+        {
+          "option": "實現攻擊者的最終目標",
+          "is_answer": true
+        },
+        {
+          "option": "獲得初始存取權限"
+        },
+        {
+          "option": "初步偵察"
+        },
+        {
+          "option": "傳送網路釣魚電子郵件"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是威脅情報的常見來源？",
+      "options": [
+        {
+          "option": "開源情報 (OSINT)",
+          "is_answer": true
+        },
+        {
+          "option": "社群媒體個人貼文"
+        },
+        {
+          "option": "當地天氣預報"
+        },
+        {
+          "option": "雜貨店收據"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「零日」漏洞？",
+      "options": [
+        {
+          "option": "網路診斷工具"
+        },
+        {
+          "option": "一種會自我刪除的病毒"
+        },
+        {
+          "option": "一個密碼破解工具"
+        },
+        {
+          "option": "針對先前未知的漏洞的利用",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種 MITRE ATT&CK 策略涉及隱藏攻擊者的存在？",
+      "options": [
+        {
+          "option": "收藏"
+        },
+        {
+          "option": "命令與控制"
+        },
+        {
+          "option": "發現"
+        },
+        {
+          "option": "防禦規避",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "零日漏洞的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "軟體供應商不知道",
+          "is_answer": true
+        },
+        {
+          "option": "這是一個有據可查的錯誤"
+        },
+        {
+          "option": "已經被商家打補丁了"
+        },
+        {
+          "option": "它只影響舊硬體"
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了買賣零日漏洞的實體？",
+      "options": [
+        {
+          "option": "系統管理員"
+        },
+        {
+          "option": "剝削經紀人",
+          "is_answer": true
+        },
+        {
+          "option": "雲端架構師"
+        },
+        {
+          "option": "白帽駭客"
+        }
+      ]
+    },
+    {
+      "question": "SolarWinds 攻擊是哪種網路威脅的典型範例？",
+      "options": [
+        {
+          "option": "供應鏈攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "网络钓鱼攻击"
+        },
+        {
+          "option": "暴力攻擊"
+        },
+        {
+          "option": "DDoS 攻擊"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧如何增強網路攻擊？",
+      "options": [
+        {
+          "option": "透過提高CPU時脈速度"
+        },
+        {
+          "option": "透過自動刪除系統日誌"
+        },
+        {
+          "option": "透過自動化漏洞掃描和網路釣魚",
+          "is_answer": true
+        },
+        {
+          "option": "透過阻止軟體更新"
+        }
+      ]
+    },
+    {
+      "question": "供應鏈攻擊的主要目標是什麼？",
+      "options": [
+        {
+          "option": "危害受信任的第三方軟體",
+          "is_answer": true
+        },
+        {
+          "option": "直接讓伺服器崩潰"
+        },
+        {
+          "option": "增加網路頻寬"
+        },
+        {
+          "option": "窃取物理硬件"
+        }
+      ]
+    },
+    {
+      "question": "零日漏洞中的「補丁」是什麼？",
+      "options": [
+        {
+          "option": "軟體中新增了一項新功能"
+        },
+        {
+          "option": "硬件升级"
+        },
+        {
+          "option": "供應商發布修復程序以修復該漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "惡意軟體的一種"
+        }
+      ]
+    },
+    {
+      "question": "哪種人工智慧技術經常用於創建深度偽造的網路釣魚內容？",
+      "options": [
+        {
+          "option": "生成對抗網路（GAN）",
+          "is_answer": true
+        },
+        {
+          "option": "線性迴歸"
+        },
+        {
+          "option": "決策樹"
+        },
+        {
+          "option": "K-均值聚類"
+        }
+      ]
+    },
+    {
+      "question": "為什麼零日漏洞在黑市上受到高度重視？",
+      "options": [
+        {
+          "option": "因為它們是合法交易的"
+        },
+        {
+          "option": "因為它們可以免費使用"
+        },
+        {
+          "option": "因為它們很容易創建"
+        },
+        {
+          "option": "因為沒有針對他們的現有防禦措施",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "漏洞利用經紀人的角色是什麼？",
+      "options": [
+        {
+          "option": "提供防毒軟體"
+        },
+        {
+          "option": "管理雲端資料庫"
+        },
+        {
+          "option": "充當研究人員和買家之間的中介",
+          "is_answer": true
+        },
+        {
+          "option": "設計安全軟體"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是與人工智慧驅動的網路攻擊相關的風險？",
+      "options": [
+        {
+          "option": "攻擊執行速度較慢"
+        },
+        {
+          "option": "網路釣魚的準確性降低"
+        },
+        {
+          "option": "快速適應安全措施",
+          "is_answer": true
+        },
+        {
+          "option": "違規成功率較低"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「漏洞披露」？",
+      "options": [
+        {
+          "option": "安裝後門"
+        },
+        {
+          "option": "在暗網上出售數據"
+        },
+        {
+          "option": "向供應商回報安全漏洞",
+          "is_answer": true
+        },
+        {
+          "option": "公開洩漏用戶密碼"
+        }
+      ]
+    },
+    {
+      "question": "組織如何防禦供應鏈攻擊？",
+      "options": [
+        {
+          "option": "忽略軟體更新"
+        },
+        {
+          "option": "僅使用開源軟體"
+        },
+        {
+          "option": "透過審核第三方軟體和供應商",
+          "is_answer": true
+        },
+        {
+          "option": "透過停用所有防火牆"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧在網路戰中的主要危險是什麼？",
+      "options": [
+        {
+          "option": "耗電量增加"
+        },
+        {
+          "option": "攻擊中的自主決策",
+          "is_answer": true
+        },
+        {
+          "option": "與舊系統不相容"
+        },
+        {
+          "option": "資料處理速度較慢"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是供應鏈攻擊的常見目標？",
+      "options": [
+        {
+          "option": "使用者的本機印表機"
+        },
+        {
+          "option": "電腦顯示器"
+        },
+        {
+          "option": "軟體更新伺服器",
+          "is_answer": true
+        },
+        {
+          "option": "鍵盤韌體"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「人工智慧中毒」？",
+      "options": [
+        {
+          "option": "一種提高CPU速度的方法"
+        },
+        {
+          "option": "操縱訓練資料來破壞人工智慧模型",
+          "is_answer": true
+        },
+        {
+          "option": "電腦病毒的一種"
+        },
+        {
+          "option": "利用人工智慧毒害供水系統"
+        }
+      ]
+    },
+    {
+      "question": "為什麼駭客更喜歡零日漏洞？",
+      "options": [
+        {
+          "option": "因為他們有政府的支持"
+        },
+        {
+          "option": "因為它們很容易找到"
+        },
+        {
+          "option": "因為它們繞過了傳統的安全措施",
+          "is_answer": true
+        },
+        {
+          "option": "因為他們不需要任何技能"
+        }
+      ]
+    },
+    {
+      "question": "基於人工智慧的威脅偵測系統的主要功能是什麼？",
+      "options": [
+        {
+          "option": "在系統上玩遊戲"
+        },
+        {
+          "option": "識別網路流量中的異常狀況",
+          "is_answer": true
+        },
+        {
+          "option": "刪除所有文件"
+        },
+        {
+          "option": "增加 RAM 使用量"
+        }
+      ]
+    },
+    {
+      "question": "「負責任的揭露」有何意義？",
+      "options": [
+        {
+          "option": "在公開披露之前給供應商時間修復錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "立即發布漏洞利用"
+        },
+        {
+          "option": "將 bug 賣給出價最高者"
+        },
+        {
+          "option": "忽視安全漏洞"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是常見的人工智慧驅動的網路攻擊媒介？",
+      "options": [
+        {
+          "option": "手動猜測密碼"
+        },
+        {
+          "option": "物理電纜切割"
+        },
+        {
+          "option": "自動化社會工程",
+          "is_answer": true
+        },
+        {
+          "option": "硬體組件交換"
+        }
+      ]
+    },
+    {
+      "question": "哪種加密攻擊涉及找到產生相同雜湊輸出的兩個不同輸入？",
+      "options": [
+        {
+          "option": "彩虹桌攻擊"
+        },
+        {
+          "option": "碰撞攻擊",
+          "is_answer": true
+        },
+        {
+          "option": "暴力攻擊"
+        },
+        {
+          "option": "字典攻擊"
+        }
+      ]
+    }
+  ]
+}

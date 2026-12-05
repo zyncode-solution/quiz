@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "誰在 1958 年發明了感知器？",
+      "options": [
+        {
+          "option": "嚴樂存"
+        },
+        {
+          "option": "傑弗裡·辛頓"
+        },
+        {
+          "option": "艾倫圖靈"
+        },
+        {
+          "option": "弗蘭克·羅森布拉特",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "神經網路中激活函數的主要目的是什麼？",
+      "options": [
+        {
+          "option": "減少層數"
+        },
+        {
+          "option": "增加體重值"
+        },
+        {
+          "option": "引入非線性",
+          "is_answer": true
+        },
+        {
+          "option": "標準化輸入數據"
+        }
+      ]
+    },
+    {
+      "question": "使用哪種數學演算法透過計算梯度來訓練多層感知器？",
+      "options": [
+        {
+          "option": "K 均值聚類"
+        },
+        {
+          "option": "線性迴歸"
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "反向傳播",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Sigmoid激活函數的輸出範圍是多少？",
+      "options": [
+        {
+          "option": "(-1, 1)"
+        },
+        {
+          "option": "（0，無窮大）"
+        },
+        {
+          "option": "(0, 1)",
+          "is_answer": true
+        },
+        {
+          "option": "（-無窮大，無窮大）"
+        }
+      ]
+    },
+    {
+      "question": "在神經網路中，「權重」代表什麼？",
+      "options": [
+        {
+          "option": "加到輸入的偏差"
+        },
+        {
+          "option": "模型的學習率"
+        },
+        {
+          "option": "隱藏層數"
+        },
+        {
+          "option": "神經元之間的連接強度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一個激活函數定義為 f(x) = max(0, x)？",
+      "options": [
+        {
+          "option": "乙狀結腸"
+        },
+        {
+          "option": "軟最大"
+        },
+        {
+          "option": "譚"
+        },
+        {
+          "option": "ReLU",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「偏差」項在神經元中的主要作用是什麼？",
+      "options": [
+        {
+          "option": "標準化權重"
+        },
+        {
+          "option": "乘以輸入"
+        },
+        {
+          "option": "行動激活函數",
+          "is_answer": true
+        },
+        {
+          "option": "防止過度擬合"
+        }
+      ]
+    },
+    {
+      "question": "哪一種激活函數通常用於多類別分類的輸出層？",
+      "options": [
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "線性"
+        },
+        {
+          "option": "軟最大",
+          "is_answer": true
+        },
+        {
+          "option": "乙狀結腸"
+        }
+      ]
+    },
+    {
+      "question": "什麼是深度神經網路中的「梯度消失」問題？",
+      "options": [
+        {
+          "option": "反向傳播期間梯度變得太小",
+          "is_answer": true
+        },
+        {
+          "option": "權重變為零"
+        },
+        {
+          "option": "梯度變得太大"
+        },
+        {
+          "option": "網路完全停止學習"
+        }
+      ]
+    },
+    {
+      "question": "多層感知器 (MLP) 由什麼組成？",
+      "options": [
+        {
+          "option": "僅隱藏層"
+        },
+        {
+          "option": "單一神經元"
+        },
+        {
+          "option": "一個輸入層、一個或多個隱藏層和一個輸出層",
+          "is_answer": true
+        },
+        {
+          "option": "只有輸入和輸出層"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是訓練深度神經網路時常見的問題？",
+      "options": [
+        {
+          "option": "神經元過多"
+        },
+        {
+          "option": "輸入欠擬合"
+        },
+        {
+          "option": "高學習率"
+        },
+        {
+          "option": "過擬合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「學習率」超參數的目的是什麼？",
+      "options": [
+        {
+          "option": "選擇啟動功能"
+        },
+        {
+          "option": "初始化權重"
+        },
+        {
+          "option": "確定層數"
+        },
+        {
+          "option": "控制權重更新期間的步長",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "神經網路輸入層的主要功能是什麼？",
+      "options": [
+        {
+          "option": "儲存權重"
+        },
+        {
+          "option": "處理複雜的特徵"
+        },
+        {
+          "option": "接收原始數據",
+          "is_answer": true
+        },
+        {
+          "option": "計算最終輸出"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是非線性激活函數？",
+      "options": [
+        {
+          "option": "線性"
+        },
+        {
+          "option": "步驟"
+        },
+        {
+          "option": "身分"
+        },
+        {
+          "option": "ReLU",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在「前向傳播」階段會發生什麼事？",
+      "options": [
+        {
+          "option": "輸入資料透過網路產生輸出",
+          "is_answer": true
+        },
+        {
+          "option": "計算誤差"
+        },
+        {
+          "option": "計算梯度"
+        },
+        {
+          "option": "權重已更新"
+        }
+      ]
+    },
+    {
+      "question": "與 Sigmoid 相比，使用 ReLU 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更準確"
+        },
+        {
+          "option": "它有助於緩解梯度消失問題",
+          "is_answer": true
+        },
+        {
+          "option": "計算起來比較容易"
+        },
+        {
+          "option": "它總是積極的"
+        }
+      ]
+    },
+    {
+      "question": "什么是神经网络中的“隐藏层”？",
+      "options": [
+        {
+          "option": "接收輸入的層"
+        },
+        {
+          "option": "存储训练数据的层"
+        },
+        {
+          "option": "提供最终输出的层"
+        },
+        {
+          "option": "输入层和输出层之间的层",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了調整權重以最小化誤差的過程？",
+      "options": [
+        {
+          "option": "標準化"
+        },
+        {
+          "option": "正規化"
+        },
+        {
+          "option": "最佳化",
+          "is_answer": true
+        },
+        {
+          "option": "初始化"
+        }
+      ]
+    },
+    {
+      "question": "损失函数的目的是什么？",
+      "options": [
+        {
+          "option": "標準化輸入數據"
+        },
+        {
+          "option": "初始化神經網路"
+        },
+        {
+          "option": "提高訓練速度"
+        },
+        {
+          "option": "衡量預測值與實際值的差距",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“Softmax”函數有什麼作用？",
+      "options": [
+        {
+          "option": "將原始分數轉換為機率",
+          "is_answer": true
+        },
+        {
+          "option": "將輸入標準化為零均值"
+        },
+        {
+          "option": "向輸出添加偏置"
+        },
+        {
+          "option": "計算梯度"
+        }
+      ]
+    },
+    {
+      "question": "在艾倫·圖靈 1950 年的論文“計算機器與智能”中，他提出了什麼來替代“機器能否思考”這個問題？",
+      "options": [
+        {
+          "option": "模仿遊戲",
+          "is_answer": true
+        },
+        {
+          "option": "邏輯理論家"
+        },
+        {
+          "option": "通用計算機"
+        },
+        {
+          "option": "圖靈機"
+        }
+      ]
+    },
+    {
+      "question": "誰在 1956 年達特茅斯夏季研究計畫中創造了「人工智慧」一詞？",
+      "options": [
+        {
+          "option": "約翰·麥卡錫",
+          "is_answer": true
+        },
+        {
+          "option": "克勞德·香農"
+        },
+        {
+          "option": "馬文·明斯基"
+        },
+        {
+          "option": "艾倫圖靈"
+        }
+      ]
+    },
+    {
+      "question": "圖靈測試的主要目標是什麼？",
+      "options": [
+        {
+          "option": "測量計算機的處理速度"
+        },
+        {
+          "option": "驗證電腦硬體的可靠性"
+        },
+        {
+          "option": "測試機器的記憶體容量"
+        },
+        {
+          "option": "確定機器是否可以表現出與人類相當的智慧行為",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "達特茅斯人工智慧夏季研究計畫於哪一年舉行？",
+      "options": [
+        {
+          "option": "1945"
+        },
+        {
+          "option": "1960"
+        },
+        {
+          "option": "1956",
+          "is_answer": true
+        },
+        {
+          "option": "1950"
+        }
+      ]
+    },
+    {
+      "question": "阿蘭‧圖靈 1950 年的論文發表在哪一期刊上？",
+      "options": [
+        {
+          "option": "科學"
+        },
+        {
+          "option": "心靈",
+          "is_answer": true
+        },
+        {
+          "option": "自然"
+        },
+        {
+          "option": "IEEE 彙刊"
+        }
+      ]
+    },
+    {
+      "question": "下列哪位研究者不是達特茅斯研討會的主要組織者？",
+      "options": [
+        {
+          "option": "約翰·麥卡錫"
+        },
+        {
+          "option": "納撒尼爾·羅徹斯特"
+        },
+        {
+          "option": "艾倫圖靈",
+          "is_answer": true
+        },
+        {
+          "option": "馬文·明斯基"
+        }
+      ]
+    },
+    {
+      "question": "圖靈測試的標準形式涉及多少參與者？",
+      "options": [
+        {
+          "option": "一個（人類測試機器）"
+        },
+        {
+          "option": "四（兩個人和兩台機器）"
+        },
+        {
+          "option": "兩個（人和機器）"
+        },
+        {
+          "option": "三（一個審訊者、一個人和一台機器）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "達特茅斯夏季研究計畫的主要目的是什麼？",
+      "options": [
+        {
+          "option": "建造第一台超級計算機"
+        },
+        {
+          "option": "開發第一種程式語言"
+        },
+        {
+          "option": "將人工智慧建立為正式的研究領域",
+          "is_answer": true
+        },
+        {
+          "option": "創建互聯網"
+        }
+      ]
+    },
+    {
+      "question": "在圖靈測試中，詢問者與其他參與者之間是靠什麼分開的？",
+      "options": [
+        {
+          "option": "電腦網路"
+        },
+        {
+          "option": "很長的距離"
+        },
+        {
+          "option": "牆壁或螢幕",
+          "is_answer": true
+        },
+        {
+          "option": "一扇玻璃窗"
+        }
+      ]
+    },
+    {
+      "question": "阿蘭·圖靈引入了哪個概念來描述機器模仿人類對話的能力？",
+      "options": [
+        {
+          "option": "模仿遊戲",
+          "is_answer": true
+        },
+        {
+          "option": "機器學習"
+        },
+        {
+          "option": "神經網路"
+        },
+        {
+          "option": "符號邏輯"
+        }
+      ]
+    },
+    {
+      "question": "1956 年達特茅斯夏季研究計畫的主持人是誰？",
+      "options": [
+        {
+          "option": "史丹佛大學"
+        },
+        {
+          "option": "達特茅斯學院",
+          "is_answer": true
+        },
+        {
+          "option": "哈佛大學"
+        },
+        {
+          "option": "麻省理工學院"
+        }
+      ]
+    },
+    {
+      "question": "達特茅斯研討會的主要焦點是什麼？",
+      "options": [
+        {
+          "option": "人工智慧",
+          "is_answer": true
+        },
+        {
+          "option": "電腦圖形學"
+        },
+        {
+          "option": "資料庫管理"
+        },
+        {
+          "option": "量子計算"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是圖靈測試的關鍵假設？",
+      "options": [
+        {
+          "option": "如果機器能愚弄人類，那麼它就是智慧的",
+          "is_answer": true
+        },
+        {
+          "option": "機器必須有感情才能智能"
+        },
+        {
+          "option": "機器必須由生物部件製成"
+        },
+        {
+          "option": "機器必須比人類更快"
+        }
+      ]
+    },
+    {
+      "question": "哪位數學家常被稱為「理論計算機科學和人工智慧之父」？",
+      "options": [
+        {
+          "option": "約翰·馮·諾依曼"
+        },
+        {
+          "option": "艾達·洛夫萊斯"
+        },
+        {
+          "option": "艾倫圖靈",
+          "is_answer": true
+        },
+        {
+          "option": "查爾斯·巴貝奇"
+        }
+      ]
+    },
+    {
+      "question": "達特茅斯提案指出，學習的每個方面或智慧的任何其他特徵原則上都可以精確地描述，以便可以製造機器來模擬它。這是誰寫的？",
+      "options": [
+        {
+          "option": "艾倫圖靈"
+        },
+        {
+          "option": "克勞德·香農"
+        },
+        {
+          "option": "約翰·麥卡錫及其同事",
+          "is_answer": true
+        },
+        {
+          "option": "馬文·明斯基"
+        }
+      ]
+    },
+    {
+      "question": "達特茅斯夏季研究計畫持續了多久？",
+      "options": [
+        {
+          "option": "一星期"
+        },
+        {
+          "option": "一年"
+        },
+        {
+          "option": "六個月"
+        },
+        {
+          "option": "兩個月",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在圖靈測試的背景下，「詢問器」是什麼？",
+      "options": [
+        {
+          "option": "正在測試的機器"
+        },
+        {
+          "option": "向參與者提問的人",
+          "is_answer": true
+        },
+        {
+          "option": "運行測試的計算機程式"
+        },
+        {
+          "option": "設計測試的人"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 1956 年達特茅斯研討會討論的關鍵主題？",
+      "options": [
+        {
+          "option": "神經網路和語言處理",
+          "is_answer": true
+        },
+        {
+          "option": "區塊鏈技術"
+        },
+        {
+          "option": "雲端運算"
+        },
+        {
+          "option": "行動應用程式開發"
+        }
+      ]
+    },
+    {
+      "question": "阿蘭圖靈的工作為哪個現代領域奠定了基礎？",
+      "options": [
+        {
+          "option": "網路安全"
+        },
+        {
+          "option": "人工智慧",
+          "is_answer": true
+        },
+        {
+          "option": "社群媒體行銷"
+        },
+        {
+          "option": "網頁設計"
+        }
+      ]
+    },
+    {
+      "question": "圖靈測驗作為智力衡量標準的主要限制是什麼？",
+      "options": [
+        {
+          "option": "僅適用於機器人"
+        },
+        {
+          "option": "過關太容易了"
+        },
+        {
+          "option": "需要太多的硬體"
+        },
+        {
+          "option": "它衡量的是欺騙能力而不是真正的理解能力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種機器學習範例依賴標記的訓練資料將輸入對應到輸出？",
+      "options": [
+        {
+          "option": "半監督學習"
+        },
+        {
+          "option": "無監督學習"
+        },
+        {
+          "option": "監督學習",
+          "is_answer": true
+        },
+        {
+          "option": "強化學習"
+        }
+      ]
+    },
+    {
+      "question": "無監督學習中聚類的主要目標是什麼？",
+      "options": [
+        {
+          "option": "最大化累積獎勵"
+        },
+        {
+          "option": "預測連續值"
+        },
+        {
+          "option": "將相似的數據點進行分組",
+          "is_answer": true
+        },
+        {
+          "option": "降維"
+        }
+      ]
+    },
+    {
+      "question": "在強化學習中，代理執行正確的操作會收到什麼？",
+      "options": [
+        {
+          "option": "叢集ID"
+        },
+        {
+          "option": "標籤"
+        },
+        {
+          "option": "漸變"
+        },
+        {
+          "option": "獎勵",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "無監督學習中常用於降維度的技術是什麼？",
+      "options": [
+        {
+          "option": "決策樹"
+        },
+        {
+          "option": "主成分分析（PCA）",
+          "is_answer": true
+        },
+        {
+          "option": "Q-學習"
+        },
+        {
+          "option": "線性迴歸"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是監督學習任務的經典範例？",
+      "options": [
+        {
+          "option": "客戶區隔"
+        },
+        {
+          "option": "垃圾郵件分類",
+          "is_answer": true
+        },
+        {
+          "option": "資料壓縮"
+        },
+        {
+          "option": "機器人路徑導航"
+        }
+      ]
+    },
+    {
+      "question": "迴歸和分類之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "回歸是無監督的，分類是有監督的"
+        },
+        {
+          "option": "迴歸預測連續值，分類預測類別",
+          "is_answer": true
+        },
+        {
+          "option": "沒有什麼區別"
+        },
+        {
+          "option": "迴歸使用標籤，分類不使用"
+        }
+      ]
+    },
+    {
+      "question": "在強化學習中，什麼是「環境」？",
+      "options": [
+        {
+          "option": "獎勵函數"
+        },
+        {
+          "option": "用於訓練的演算法"
+        },
+        {
+          "option": "提供給模型的資料集"
+        },
+        {
+          "option": "代理與之互動的世界",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一個範例最適合沒有預先定義輸出的場景？",
+      "options": [
+        {
+          "option": "監督學習"
+        },
+        {
+          "option": "強化學習"
+        },
+        {
+          "option": "無監督學習",
+          "is_answer": true
+        },
+        {
+          "option": "深度學習"
+        }
+      ]
+    },
+    {
+      "question": "迴歸模型的主要目標是什麼？",
+      "options": [
+        {
+          "option": "最大化獎勵"
+        },
+        {
+          "option": "預測數值",
+          "is_answer": true
+        },
+        {
+          "option": "將資料分配給群組"
+        },
+        {
+          "option": "尋找隱藏的模式"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個是強化學習的關鍵組成？",
+      "options": [
+        {
+          "option": "標記數據"
+        },
+        {
+          "option": "主要成分"
+        },
+        {
+          "option": "叢集"
+        },
+        {
+          "option": "代理商",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "無監督學習演算法在數據中尋找什麼？",
+      "options": [
+        {
+          "option": "目標變數"
+        },
+        {
+          "option": "正確的標籤"
+        },
+        {
+          "option": "獎勵訊號"
+        },
+        {
+          "option": "底層結構或模式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在監督式學習中，「目標」是什麼？",
+      "options": [
+        {
+          "option": "演算法的內部權重"
+        },
+        {
+          "option": "簇質心"
+        },
+        {
+          "option": "數據中的噪聲"
+        },
+        {
+          "option": "給定輸入的期望輸出",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "遊戲人工智慧中常使用哪種學習範式？",
+      "options": [
+        {
+          "option": "強化學習",
+          "is_answer": true
+        },
+        {
+          "option": "主成分分析"
+        },
+        {
+          "option": "線性迴歸"
+        },
+        {
+          "option": "聚類"
+        }
+      ]
+    },
+    {
+      "question": "強化學習中獎勵函數的目的是什麼？",
+      "options": [
+        {
+          "option": "引導 Agent 朝著目標前進",
+          "is_answer": true
+        },
+        {
+          "option": "減少資料維度"
+        },
+        {
+          "option": "標記訓練集"
+        },
+        {
+          "option": "將資料點進行分類"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是常見的無監督學習演算法？",
+      "options": [
+        {
+          "option": "隨機森林"
+        },
+        {
+          "option": "K-均值",
+          "is_answer": true
+        },
+        {
+          "option": "支援向量機"
+        },
+        {
+          "option": "邏輯迴歸"
+        }
+      ]
+    },
+    {
+      "question": "監督學習需要下列哪一項？",
+      "options": [
+        {
+          "option": "標記數據",
+          "is_answer": true
+        },
+        {
+          "option": "非結構化數據"
+        },
+        {
+          "option": "無回饋"
+        },
+        {
+          "option": "反覆試驗"
+        }
+      ]
+    },
+    {
+      "question": "PCA的主要關注點是什麼？",
+      "options": [
+        {
+          "option": "減少變數數量同時保留方差",
+          "is_answer": true
+        },
+        {
+          "option": "預測未來趨勢"
+        },
+        {
+          "option": "為資料分配標籤"
+        },
+        {
+          "option": "最大化代理獎勵"
+        }
+      ]
+    },
+    {
+      "question": "在強化學習中，什麼是「動作」？",
+      "options": [
+        {
+          "option": "分配給資料的標籤"
+        },
+        {
+          "option": "一個集群中心"
+        },
+        {
+          "option": "迴歸係數"
+        },
+        {
+          "option": "代理人採取的行動",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種範式最適合根據歷史資料預測房價？",
+      "options": [
+        {
+          "option": "強化學習"
+        },
+        {
+          "option": "降維"
+        },
+        {
+          "option": "無監督學習（聚類）"
+        },
+        {
+          "option": "監督學習（回歸）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "監督學習和強化學習之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "沒有什麼區別"
+        },
+        {
+          "option": "監督使用直接標籤，強化使用延遲獎勵",
+          "is_answer": true
+        },
+        {
+          "option": "監督不需要數據，強化需要數據"
+        },
+        {
+          "option": "監督是為了聚類，強化是為了分類"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的人工智慧旨在執行單一的專門任務？",
+      "options": [
+        {
+          "option": "通用人工智慧"
+        },
+        {
+          "option": "人工超級智能"
+        },
+        {
+          "option": "量子人工智慧"
+        },
+        {
+          "option": "狹義人工智慧",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "通用人工智慧（AGI）的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "僅基於硬體的邏輯"
+        },
+        {
+          "option": "智力超越人類能力"
+        },
+        {
+          "option": "人類層面的認知適應性",
+          "is_answer": true
+        },
+        {
+          "option": "只能執行一項任務的能力"
+        }
+      ]
+    },
+    {
+      "question": "哪一種人工智慧範式指的是各個領域遠遠超越人類能力的智慧？",
+      "options": [
+        {
+          "option": "狹義人工智慧"
+        },
+        {
+          "option": "反應式人工智慧"
+        },
+        {
+          "option": "人工超級智能",
+          "is_answer": true
+        },
+        {
+          "option": "通用人工智慧"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是狹義人工智慧 (ANI) 的範例？",
+      "options": [
+        {
+          "option": "會下棋的電腦",
+          "is_answer": true
+        },
+        {
+          "option": "具有人類情感的感知機器人"
+        },
+        {
+          "option": "可以學習任何任務的機器"
+        },
+        {
+          "option": "自我發展的全球網絡"
+        }
+      ]
+    },
+    {
+      "question": "現實世界中人工智慧的發展現況如何？",
+      "options": [
+        {
+          "option": "目前還沒有人工智慧存在"
+        },
+        {
+          "option": "主要是狹義人工智慧",
+          "is_answer": true
+        },
+        {
+          "option": "廣泛的通用人工智慧"
+        },
+        {
+          "option": "完全實現超級智能"
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了可以在各種任務中學習和應用知識的人工智慧？",
+      "options": [
+        {
+          "option": "人工超級智能"
+        },
+        {
+          "option": "狹義人工智慧"
+        },
+        {
+          "option": "通用人工智慧",
+          "is_answer": true
+        },
+        {
+          "option": "靜態人工智慧"
+        }
+      ]
+    },
+    {
+      "question": "為什麼人工智慧被視為一個理論概念？",
+      "options": [
+        {
+          "option": "建置起來太簡單了"
+        },
+        {
+          "option": "它僅用於遊戲"
+        },
+        {
+          "option": "尚未實現",
+          "is_answer": true
+        },
+        {
+          "option": "是受法律限制的"
+        }
+      ]
+    },
+    {
+      "question": "哪種人工智慧類型最有可能用於 Siri 或 Alexa 等語音助理？",
+      "options": [
+        {
+          "option": "生物人工智慧"
+        },
+        {
+          "option": "通用人工智慧"
+        },
+        {
+          "option": "人工超級智能"
+        },
+        {
+          "option": "狹義人工智慧",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "狹義人工智慧的主要限制是什麼？",
+      "options": [
+        {
+          "option": "在其領域之外缺乏靈活性",
+          "is_answer": true
+        },
+        {
+          "option": "複雜模式識別"
+        },
+        {
+          "option": "處理速度高"
+        },
+        {
+          "option": "從數據中學習的能力"
+        }
+      ]
+    },
+    {
+      "question": "對於從事 AGI 的研究人員來說，哪一個是關鍵目標？",
+      "options": [
+        {
+          "option": "建立更快的計算器"
+        },
+        {
+          "option": "創造一個可以像人類一樣推理的系統",
+          "is_answer": true
+        },
+        {
+          "option": "開發更好的顯示卡"
+        },
+        {
+          "option": "提高網路速度"
+        }
+      ]
+    },
+    {
+      "question": "超級智能與一般智能有什麼不同？",
+      "options": [
+        {
+          "option": "玩遊戲的能力"
+        },
+        {
+          "option": "講多種語言的能力"
+        },
+        {
+          "option": "雲端運算的使用"
+        },
+        {
+          "option": "在所有領域都優於人類智力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种人工智能类型通常与“奇点”概念相关？",
+      "options": [
+        {
+          "option": "狹義人工智慧"
+        },
+        {
+          "option": "機器學習"
+        },
+        {
+          "option": "人工超級智能",
+          "is_answer": true
+        },
+        {
+          "option": "通用人工智慧"
+        }
+      ]
+    },
+    {
+      "question": "ANI 和 AGI 之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "硬體的物理尺寸"
+        },
+        {
+          "option": "開發成本"
+        },
+        {
+          "option": "任務能力範圍",
+          "is_answer": true
+        },
+        {
+          "option": "使用的程式語言"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是弱人工智慧的特徵？",
+      "options": [
+        {
+          "option": "解決任何問題的能力"
+        },
+        {
+          "option": "特定任務的高效率",
+          "is_answer": true
+        },
+        {
+          "option": "情緒智商"
+        },
+        {
+          "option": "意識和自我意識"
+        }
+      ]
+    },
+    {
+      "question": "與人工智慧相關的主要風險是什麼？",
+      "options": [
+        {
+          "option": "缺乏網路連線"
+        },
+        {
+          "option": "失去人類控制",
+          "is_answer": true
+        },
+        {
+          "option": "耗電量高"
+        },
+        {
+          "option": "資料處理速度慢"
+        }
+      ]
+    },
+    {
+      "question": "哪种人工智能范式也被称为“弱人工智能”？",
+      "options": [
+        {
+          "option": "人工超級智能"
+        },
+        {
+          "option": "強人工智慧"
+        },
+        {
+          "option": "通用人工智慧"
+        },
+        {
+          "option": "狹義人工智慧",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AGI研究的最終目標是什麼？",
+      "options": [
+        {
+          "option": "打造更快的搜尋引擎"
+        },
+        {
+          "option": "取代所有人類工作"
+        },
+        {
+          "option": "實現簡單工廠工作的自動化"
+        },
+        {
+          "option": "創造能夠執行人類可以執行的任何智力任務的機器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項不屬於人工智慧的範疇？",
+      "options": [
+        {
+          "option": "狹義人工智慧"
+        },
+        {
+          "option": "通用人工智慧"
+        },
+        {
+          "option": "人工超級智能"
+        },
+        {
+          "option": "人工智慧基礎",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "目前所有人工智慧系統的共同特徵是什麼？",
+      "options": [
+        {
+          "option": "它們在定義的參數內運行",
+          "is_answer": true
+        },
+        {
+          "option": "他們無需任何數據即可學習"
+        },
+        {
+          "option": "他們有類似人類的意識"
+        },
+        {
+          "option": "他們都是超級智能"
+        }
+      ]
+    },
+    {
+      "question": "哪一種人工智慧類型通常被稱為「強人工智慧」？",
+      "options": [
+        {
+          "option": "人工超級智能"
+        },
+        {
+          "option": "通用人工智慧",
+          "is_answer": true
+        },
+        {
+          "option": "反應式人工智慧"
+        },
+        {
+          "option": "狹義人工智慧"
+        }
+      ]
+    },
+    {
+      "question": "與標準 RNN 相比，LSTM 網路的主要用途是什麼？",
+      "options": [
+        {
+          "option": "為了減少訓練時間"
+        },
+        {
+          "option": "解決梯度消失問題",
+          "is_answer": true
+        },
+        {
+          "option": "消除反向傳播的需要"
+        },
+        {
+          "option": "增加層數"
+        }
+      ]
+    },
+    {
+      "question": "LSTM 中的哪個閘負責決定從單元狀態中丟棄哪些資訊？",
+      "options": [
+        {
+          "option": "忘記門",
+          "is_answer": true
+        },
+        {
+          "option": "輸出閘"
+        },
+        {
+          "option": "輸入門"
+        },
+        {
+          "option": "更新門"
+        }
+      ]
+    },
+    {
+      "question": "GRU 相對於 LSTM 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "參數更少的更簡單的架構",
+          "is_answer": true
+        },
+        {
+          "option": "在所有情況下收斂速度更快"
+        },
+        {
+          "option": "所有任務的準確性更高"
+        },
+        {
+          "option": "影像處理能力"
+        }
+      ]
+    },
+    {
+      "question": "哪個問題導致標準 RNN 難以學習長期依賴關係？",
+      "options": [
+        {
+          "option": "欠擬合"
+        },
+        {
+          "option": "高偏差"
+        },
+        {
+          "option": "梯度消失問題",
+          "is_answer": true
+        },
+        {
+          "option": "過擬合"
+        }
+      ]
+    },
+    {
+      "question": "在 LSTM 中，「細胞狀態」代表什麼？",
+      "options": [
+        {
+          "option": "權重矩陣"
+        },
+        {
+          "option": "最後一層的輸出"
+        },
+        {
+          "option": "網路的長期記憶",
+          "is_answer": true
+        },
+        {
+          "option": "目前輸入向量"
+        }
+      ]
+    },
+    {
+      "question": "LSTM 門中常用哪一種激活函數？",
+      "options": [
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "線性"
+        },
+        {
+          "option": "乙狀結腸",
+          "is_answer": true
+        },
+        {
+          "option": "軟最大"
+        }
+      ]
+    },
+    {
+      "question": "標準 GRU 有幾個門？",
+      "options": [
+        {
+          "option": "三"
+        },
+        {
+          "option": "兩個",
+          "is_answer": true
+        },
+        {
+          "option": "四"
+        },
+        {
+          "option": "一"
+        }
+      ]
+    },
+    {
+      "question": "LSTM 中「輸入閘」的主要功能是什麼？",
+      "options": [
+        {
+          "option": "重置記憶體"
+        },
+        {
+          "option": "刪除舊訊息"
+        },
+        {
+          "option": "輸出隱藏狀態"
+        },
+        {
+          "option": "使用新資訊更新細胞狀態",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RNN 最適合哪種類型的資料？",
+      "options": [
+        {
+          "option": "隨機噪音"
+        },
+        {
+          "option": "非結構化表格數據"
+        },
+        {
+          "option": "順序數據",
+          "is_answer": true
+        },
+        {
+          "option": "靜態影像"
+        }
+      ]
+    },
+    {
+      "question": "標準 RNN 中的梯度在隨時間反向傳播期間會發生什麼？",
+      "options": [
+        {
+          "option": "他們總是在增加"
+        },
+        {
+          "option": "它們可能會消失或爆炸",
+          "is_answer": true
+        },
+        {
+          "option": "他們立即變成零"
+        },
+        {
+          "option": "他們保持不變"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 LSTM 的常見應用？",
+      "options": [
+        {
+          "option": "降維"
+        },
+        {
+          "option": "機器翻譯",
+          "is_answer": true
+        },
+        {
+          "option": "聚類"
+        },
+        {
+          "option": "影像分類"
+        }
+      ]
+    },
+    {
+      "question": "LSTM 中「輸出閘」的作用是什麼？",
+      "options": [
+        {
+          "option": "標準化數據"
+        },
+        {
+          "option": "讀取輸入"
+        },
+        {
+          "option": "忘記不相關的數據"
+        },
+        {
+          "option": "確定輸出細胞狀態的哪一部分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "誰介紹了 LSTM 架構？",
+      "options": [
+        {
+          "option": "吳和喬丹"
+        },
+        {
+          "option": "辛頓和勒昆"
+        },
+        {
+          "option": "霍赫賴特和施米德胡貝爾",
+          "is_answer": true
+        },
+        {
+          "option": "本吉奧和古德費洛"
+        }
+      ]
+    },
+    {
+      "question": "標準 RNN 和 LSTM 之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "LSTM 具有帶有閘的複雜單元結構",
+          "is_answer": true
+        },
+        {
+          "option": "LSTM不使用反向傳播"
+        },
+        {
+          "option": "RNN 更準確"
+        },
+        {
+          "option": "RNN 更快"
+        }
+      ]
+    },
+    {
+      "question": "在 GRU 中，「重置門」有什麼作用？",
+      "options": [
+        {
+          "option": "確定要忘記多少先前的記憶",
+          "is_answer": true
+        },
+        {
+          "option": "計算輸出"
+        },
+        {
+          "option": "處理輸入"
+        },
+        {
+          "option": "更新隱藏狀態"
+        }
+      ]
+    },
+    {
+      "question": "RNN 中的「隱藏狀態」是什麼？",
+      "options": [
+        {
+          "option": "最終輸出層"
+        },
+        {
+          "option": "內部記憶體表示",
+          "is_answer": true
+        },
+        {
+          "option": "輸入層"
+        },
+        {
+          "option": "損失函數"
+        }
+      ]
+    },
+    {
+      "question": "下列哪些是訓練深度 RNN 時常見的問題？",
+      "options": [
+        {
+          "option": "缺乏數據"
+        },
+        {
+          "option": "層數過多"
+        },
+        {
+          "option": "內存太多"
+        },
+        {
+          "option": "梯度爆炸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GRU 中的「更新門」有什麼作用？",
+      "options": [
+        {
+          "option": "重置輸入"
+        },
+        {
+          "option": "標準化輸出"
+        },
+        {
+          "option": "計算梯度"
+        },
+        {
+          "option": "決定保留多少過去的信息",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼 LSTM 對語音辨識有效？",
+      "options": [
+        {
+          "option": "它們更容易實現"
+        },
+        {
+          "option": "它們比 CNN 更快"
+        },
+        {
+          "option": "他們可以捕獲時間依賴性",
+          "is_answer": true
+        },
+        {
+          "option": "他們需要更少的數據"
+        }
+      ]
+    },
+    {
+      "question": "RNN 在每個時間步的輸出是什麼？",
+      "options": [
+        {
+          "option": "僅輸入"
+        },
+        {
+          "option": "只有損失"
+        },
+        {
+          "option": "只有權重"
+        },
+        {
+          "option": "隱藏狀態和潛在的輸出",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "《Attention Is All You Need》論文中介紹的主要機制是什麼？",
+      "options": [
+        {
+          "option": "長短期記憶"
+        },
+        {
+          "option": "循環神經網絡"
+        },
+        {
+          "option": "自我關注",
+          "is_answer": true
+        },
+        {
+          "option": "卷積層"
+        }
+      ]
+    },
+    {
+      "question": "為什麼位置編碼要加入 Transformer 的輸入嵌入？",
+      "options": [
+        {
+          "option": "減小模型尺寸"
+        },
+        {
+          "option": "提供有關令牌順序的信息",
+          "is_answer": true
+        },
+        {
+          "option": "標準化輸入數據"
+        },
+        {
+          "option": "提高訓練速度"
+        }
+      ]
+    },
+    {
+      "question": "多頭注意力的目的是什麼？",
+      "options": [
+        {
+          "option": "減少參數數量"
+        },
+        {
+          "option": "讓模型共同關注來自不同表示子空間的訊息",
+          "is_answer": true
+        },
+        {
+          "option": "消除反向傳播的需要"
+        },
+        {
+          "option": "替換前饋網絡"
+        }
+      ]
+    },
+    {
+      "question": "Transformer架構中，Encoder由什麼組成？",
+      "options": [
+        {
+          "option": "一系列池化層"
+        },
+        {
+          "option": "一堆相同的層，每個層有兩個子層",
+          "is_answer": true
+        },
+        {
+          "option": "僅全連接輸出層"
+        },
+        {
+          "option": "單一循環層"
+        }
+      ]
+    },
+    {
+      "question": "使用什麼函數來計算縮放點積注意力中的注意力分數？",
+      "options": [
+        {
+          "option": "乙狀結腸"
+        },
+        {
+          "option": "譚"
+        },
+        {
+          "option": "ReLU"
+        },
+        {
+          "option": "軟最大",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「查詢」、「鍵」和「值」向量的作用是什麼？",
+      "options": [
+        {
+          "option": "執行降維"
+        },
+        {
+          "option": "計算注意力權重和輸出表示",
+          "is_answer": true
+        },
+        {
+          "option": "儲存模型權重"
+        },
+        {
+          "option": "充當激活函數"
+        }
+      ]
+    },
+    {
+      "question": "Transformer 中的哪個元件有助於訓練穩定性？",
+      "options": [
+        {
+          "option": "更高的學習率"
+        },
+        {
+          "option": "漏失層"
+        },
+        {
+          "option": "剩餘連接",
+          "is_answer": true
+        },
+        {
+          "option": "大批量"
+        }
+      ]
+    },
+    {
+      "question": "Transformer 中的解碼器在推理過程中的輸出為何？",
+      "options": [
+        {
+          "option": "原始輸入序列"
+        },
+        {
+          "option": "詞彙表的機率分佈",
+          "is_answer": true
+        },
+        {
+          "option": "固定長度向量"
+        },
+        {
+          "option": "一組注意力權重"
+        }
+      ]
+    },
+    {
+      "question": "為什麼在點積注意力中使用縮放因子（1/sqrt(dk)）？",
+      "options": [
+        {
+          "option": "標準化輸入序列長度"
+        },
+        {
+          "option": "提高計算速度"
+        },
+        {
+          "option": "減少頭數"
+        },
+        {
+          "option": "防止點積的大小變得太大",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Transformer 相對於 RNN 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "更好地處理短序列"
+        },
+        {
+          "option": "更簡單的架構"
+        },
+        {
+          "option": "序列處理的平行化",
+          "is_answer": true
+        },
+        {
+          "option": "降低記憶體使用量"
+        }
+      ]
+    },
+    {
+      "question": "解碼器如何處理編碼器的輸出？",
+      "options": [
+        {
+          "option": "透過共享嵌入層"
+        },
+        {
+          "option": "透過連接輸入"
+        },
+        {
+          "option": "透過編碼器-解碼器注意力層",
+          "is_answer": true
+        },
+        {
+          "option": "忽略編碼器"
+        }
+      ]
+    },
+    {
+      "question": "每個 Transformer 層中的前饋網路的目的是什麼？",
+      "options": [
+        {
+          "option": "獨立且相同地處理每個位置",
+          "is_answer": true
+        },
+        {
+          "option": "減少注意力頭的數量"
+        },
+        {
+          "option": "執行序列比對"
+        },
+        {
+          "option": "儲存長期記憶"
+        }
+      ]
+    },
+    {
+      "question": "Transformer 的前饋網路中通常使用哪種激活函數？",
+      "options": [
+        {
+          "option": "乙狀結腸"
+        },
+        {
+          "option": "ReLU",
+          "is_answer": true
+        },
+        {
+          "option": "譚"
+        },
+        {
+          "option": "洩漏ReLU"
+        }
+      ]
+    },
+    {
+      "question": "解碼器中的「屏蔽多頭注意力」會阻止什麼？",
+      "options": [
+        {
+          "option": "模型過擬合"
+        },
+        {
+          "option": "編碼器查看輸出"
+        },
+        {
+          "option": "梯度爆炸"
+        },
+        {
+          "option": "從出席職位到後續職位",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "原 Transformer 論文中模型 (d_model) 的維度是多少？",
+      "options": [
+        {
+          "option": "256"
+        },
+        {
+          "option": "1024"
+        },
+        {
+          "option": "128"
+        },
+        {
+          "option": "512",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "輸入令牌在 Transformer 中如何表示？",
+      "options": [
+        {
+          "option": "作為 one-hot 編碼向量"
+        },
+        {
+          "option": "作為原始字元索引"
+        },
+        {
+          "option": "學習到的嵌入向量",
+          "is_answer": true
+        },
+        {
+          "option": "作為固定大小的圖像"
+        }
+      ]
+    },
+    {
+      "question": "Transformer 中「Add & Norm」層的用途是什麼？",
+      "options": [
+        {
+          "option": "壓縮模型權重"
+        },
+        {
+          "option": "執行殘差連接和層歸一化",
+          "is_answer": true
+        },
+        {
+          "option": "減少詞彙量"
+        },
+        {
+          "option": "增加層數"
+        }
+      ]
+    },
+    {
+      "question": "Transformer 主要為哪種架構設計？",
+      "options": [
+        {
+          "option": "僅影像分類"
+        },
+        {
+          "option": "無監督聚類"
+        },
+        {
+          "option": "序列到序列任務",
+          "is_answer": true
+        },
+        {
+          "option": "僅強化學習"
+        }
+      ]
+    },
+    {
+      "question": "如果注意力人數增加會發生什麼事？",
+      "options": [
+        {
+          "option": "記憶體需求減少"
+        },
+        {
+          "option": "模型變得不那麼複雜"
+        },
+        {
+          "option": "訓練時間顯著減少"
+        },
+        {
+          "option": "該模型可以捕捉更多樣化的關係",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Transformer 的 self-attention 機制的主要好處是什麼？",
+      "options": [
+        {
+          "option": "簡化損失函數"
+        },
+        {
+          "option": "消除對訓練資料的需求"
+        },
+        {
+          "option": "建模遠端依賴關係",
+          "is_answer": true
+        },
+        {
+          "option": "減少層數"
+        }
+      ]
+    },
+    {
+      "question": "CNN 中卷積層的主要用途是什麼？",
+      "options": [
+        {
+          "option": "將 3D 張量展平為 1D 向量"
+        },
+        {
+          "option": "從輸入影像中提取空間特徵",
+          "is_answer": true
+        },
+        {
+          "option": "將像素值標準化為零均值"
+        },
+        {
+          "option": "提高影像解析度"
+        }
+      ]
+    },
+    {
+      "question": "池化層中通常會使用哪種操作來降低維度？",
+      "options": [
+        {
+          "option": "最大池化",
+          "is_answer": true
+        },
+        {
+          "option": "權重初始化"
+        },
+        {
+          "option": "反向傳播"
+        },
+        {
+          "option": "Softmax 激活"
+        }
+      ]
+    },
+    {
+      "question": "哪一個里程碑式的架構贏得了 2012 年 ImageNet 競賽，引發了深度學習革命？",
+      "options": [
+        {
+          "option": "LeNet-5"
+        },
+        {
+          "option": "亞歷克斯網",
+          "is_answer": true
+        },
+        {
+          "option": "VGG-16"
+        },
+        {
+          "option": "ResNet-50"
+        }
+      ]
+    },
+    {
+      "question": "ResNet 中跳躍連接的主要優點是什麼？",
+      "options": [
+        {
+          "option": "增加參數數量"
+        },
+        {
+          "option": "消除對激活函數的需要"
+        },
+        {
+          "option": "緩解梯度消失問題",
+          "is_answer": true
+        },
+        {
+          "option": "將訓練時間降到零"
+        }
+      ]
+    },
+    {
+      "question": "內核（或過濾器）在卷積過程中做什麼？",
+      "options": [
+        {
+          "option": "隨機刪除神經元"
+        },
+        {
+          "option": "將影像調整為更大的比例"
+        },
+        {
+          "option": "滑過輸入來計算點積",
+          "is_answer": true
+        },
+        {
+          "option": "將影像轉換為灰階"
+        }
+      ]
+    },
+    {
+      "question": "哪種架構以其簡單性而聞名，僅使用 3x3 卷積層？",
+      "options": [
+        {
+          "option": "盜夢空間"
+        },
+        {
+          "option": "行動網路"
+        },
+        {
+          "option": "VGG",
+          "is_answer": true
+        },
+        {
+          "option": "亞歷克斯網"
+        }
+      ]
+    },
+    {
+      "question": "卷積層中「步幅」參數的作用是什麼？",
+      "options": [
+        {
+          "option": "確定學習率"
+        },
+        {
+          "option": "確定濾波器移動的步長",
+          "is_answer": true
+        },
+        {
+          "option": "確定過濾器的數量"
+        },
+        {
+          "option": "確定輸入影像的大小"
+        }
+      ]
+    },
+    {
+      "question": "CNN 中填充的目的是什麼？",
+      "options": [
+        {
+          "option": "去除影像中的雜訊"
+        },
+        {
+          "option": "加快訓練過程"
+        },
+        {
+          "option": "保留邊界的空間維度",
+          "is_answer": true
+        },
+        {
+          "option": "增加班級數量"
+        }
+      ]
+    },
+    {
+      "question": "CNN 隱藏層中最常用的是哪一種激活函數？",
+      "options": [
+        {
+          "option": "ReLU",
+          "is_answer": true
+        },
+        {
+          "option": "譚"
+        },
+        {
+          "option": "乙狀結腸"
+        },
+        {
+          "option": "線性"
+        }
+      ]
+    },
+    {
+      "question": "分類 CNN 中全連接層的輸出是什麼？",
+      "options": [
+        {
+          "option": "梯度值"
+        },
+        {
+          "option": "特徵圖"
+        },
+        {
+          "option": "原始像素值"
+        },
+        {
+          "option": "類別機率",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "經過池化層後影像的空間解析度會發生什麼變化？",
+      "options": [
+        {
+          "option": "它減少了",
+          "is_answer": true
+        },
+        {
+          "option": "它增加了"
+        },
+        {
+          "option": "它保持不變"
+        },
+        {
+          "option": "就變成了無限"
+        }
+      ]
+    },
+    {
+      "question": "CNN 中「展平」層的主要功能是什麼？",
+      "options": [
+        {
+          "option": "減少通道數量"
+        },
+        {
+          "option": "應用非線性變換"
+        },
+        {
+          "option": "執行卷積"
+        },
+        {
+          "option": "將 2D 特徵圖轉換為 1D 向量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是防止 CNN 中過度擬合的常用技術？",
+      "options": [
+        {
+          "option": "輟學",
+          "is_answer": true
+        },
+        {
+          "option": "使用更大的圖像"
+        },
+        {
+          "option": "增加更多層"
+        },
+        {
+          "option": "提高學習率"
+        }
+      ]
+    },
+    {
+      "question": "CNN 層的深度代表什麼？",
+      "options": [
+        {
+          "option": "影像的寬度"
+        },
+        {
+          "option": "影像的高度"
+        },
+        {
+          "option": "訓練紀元數"
+        },
+        {
+          "option": "過濾器數量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 CNN 中，訓練期間學習到的濾波器的權重是多少？",
+      "options": [
+        {
+          "option": "特徵檢測器",
+          "is_answer": true
+        },
+        {
+          "option": "圖片標籤"
+        },
+        {
+          "option": "損失函數"
+        },
+        {
+          "option": "輸入像素"
+        }
+      ]
+    },
+    {
+      "question": "標準神經網路和 CNN 之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "CNN 不使用反向傳播"
+        },
+        {
+          "option": "CNN 使用共享權重和空間結構",
+          "is_answer": true
+        },
+        {
+          "option": "CNN 僅適用於文字數據"
+        },
+        {
+          "option": "CNN 沒有激活函數"
+        }
+      ]
+    },
+    {
+      "question": "分類 CNN 中 Softmax 層的用途是什麼？",
+      "options": [
+        {
+          "option": "執行影像調整大小"
+        },
+        {
+          "option": "輸出類別的機率分佈",
+          "is_answer": true
+        },
+        {
+          "option": "增加過濾器數量"
+        },
+        {
+          "option": "減少影像雜訊"
+        }
+      ]
+    },
+    {
+      "question": "哪種層類型負責 CNN 中的下採樣？",
+      "options": [
+        {
+          "option": "輸入層"
+        },
+        {
+          "option": "卷積層"
+        },
+        {
+          "option": "池化層",
+          "is_answer": true
+        },
+        {
+          "option": "全連接層"
+        }
+      ]
+    },
+    {
+      "question": "CNN 中的「感受野」一詞指的是什麼？",
+      "options": [
+        {
+          "option": "網路的總層數"
+        },
+        {
+          "option": "優化器的學習率"
+        },
+        {
+          "option": "輸出影像的大小"
+        },
+        {
+          "option": "輸入影像中影響特定神經元的區域",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼在影像處理方面 CNN 比標準 MLP 更受青睞？",
+      "options": [
+        {
+          "option": "他們免受對抗性攻擊"
+        },
+        {
+          "option": "它們保留空間關係並減少參數",
+          "is_answer": true
+        },
+        {
+          "option": "他們對文本的訓練速度更快"
+        },
+        {
+          "option": "他們不需要任何訓練數據"
+        }
+      ]
+    },
+    {
+      "question": "法學碩士預訓練階段的主要目標是什麼？",
+      "options": [
+        {
+          "option": "下一個令牌預測",
+          "is_answer": true
+        },
+        {
+          "option": "監督微調"
+        },
+        {
+          "option": "直接遵循指令"
+        },
+        {
+          "option": "從人類回饋中強化學習"
+        }
+      ]
+    },
+    {
+      "question": "哪一種架構是 GPT 和 LLaMA 等大多數現代法學碩士的基礎？",
+      "options": [
+        {
+          "option": "長短期記憶"
+        },
+        {
+          "option": "循環神經網絡"
+        },
+        {
+          "option": "卷積神經網絡"
+        },
+        {
+          "option": "變壓器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "法學碩士中的「擴展法則」主要描述什麼？",
+      "options": [
+        {
+          "option": "模型大小、資料大小和計算與效能之間的關係",
+          "is_answer": true
+        },
+        {
+          "option": "代幣生成速度"
+        },
+        {
+          "option": "神經網路的層數"
+        },
+        {
+          "option": "硬體 GPU 的成本"
+        }
+      ]
+    },
+    {
+      "question": "法學碩士根據先前的上下文一次產生一個單字的過程的術語是什麼？",
+      "options": [
+        {
+          "option": "自回歸生成",
+          "is_answer": true
+        },
+        {
+          "option": "梯度下降"
+        },
+        {
+          "option": "平行處理"
+        },
+        {
+          "option": "反向傳播"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 Transformer 架構的關鍵元件？",
+      "options": [
+        {
+          "option": "池化層"
+        },
+        {
+          "option": "漏失層"
+        },
+        {
+          "option": "自註意力機制",
+          "is_answer": true
+        },
+        {
+          "option": "S 型激活"
+        }
+      ]
+    },
+    {
+      "question": "法學碩士「標記化」的目的是什麼？",
+      "options": [
+        {
+          "option": "壓縮模型大小"
+        },
+        {
+          "option": "將文字轉換為數位單位進行處理",
+          "is_answer": true
+        },
+        {
+          "option": "提高訓練速度"
+        },
+        {
+          "option": "翻譯語言"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司開發了克勞德系列法學碩士？",
+      "options": [
+        {
+          "option": "元"
+        },
+        {
+          "option": "人擇",
+          "is_answer": true
+        },
+        {
+          "option": "開放人工智慧"
+        },
+        {
+          "option": "Google"
+        }
+      ]
+    },
+    {
+      "question": "「預訓練」主要靠什麼？",
+      "options": [
+        {
+          "option": "使用者交互"
+        },
+        {
+          "option": "來自互聯網的海量、多樣化的數據集",
+          "is_answer": true
+        },
+        {
+          "option": "人工標記說明"
+        },
+        {
+          "option": "小型、精選資料集"
+        }
+      ]
+    },
+    {
+      "question": "Meta 開發了哪些機型系列？",
+      "options": [
+        {
+          "option": "拉瑪",
+          "is_answer": true
+        },
+        {
+          "option": "GPT"
+        },
+        {
+          "option": "雙子座"
+        },
+        {
+          "option": "克洛德"
+        }
+      ]
+    },
+    {
+      "question": "培訓超大型法學碩士的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "高計算成本和能源消耗",
+          "is_answer": true
+        },
+        {
+          "option": "程式設計師太多了"
+        },
+        {
+          "option": "缺乏網路數據"
+        },
+        {
+          "option": "缺乏儲存空間"
+        }
+      ]
+    },
+    {
+      "question": "「權重」在法學碩士中的作用是什麼？",
+      "options": [
+        {
+          "option": "決定神經元之間連接強度的參數",
+          "is_answer": true
+        },
+        {
+          "option": "使用者數"
+        },
+        {
+          "option": "網路連線速度"
+        },
+        {
+          "option": "伺服器的實體重量"
+        }
+      ]
+    },
+    {
+      "question": "LLM 中的「微調」是什麼？",
+      "options": [
+        {
+          "option": "增加代幣數量"
+        },
+        {
+          "option": "使預訓練模型適應特定任務",
+          "is_answer": true
+        },
+        {
+          "option": "改變硬體架構"
+        },
+        {
+          "option": "刪除預訓練數據"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是 Google 開發的多模式 LLM？",
+      "options": [
+        {
+          "option": "雙子座",
+          "is_answer": true
+        },
+        {
+          "option": "GPT-4"
+        },
+        {
+          "option": "駱駝3"
+        },
+        {
+          "option": "克勞德 3"
+        }
+      ]
+    },
+    {
+      "question": "LLM 中的「上下文視窗」指的是什麼？",
+      "options": [
+        {
+          "option": "模型響應速度"
+        },
+        {
+          "option": "電腦螢幕的尺寸"
+        },
+        {
+          "option": "支援的語言數量"
+        },
+        {
+          "option": "模型一次可以考慮的最大文字量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「注意力」機制的主要功能是什麼？",
+      "options": [
+        {
+          "option": "將音訊翻譯為文字"
+        },
+        {
+          "option": "壓縮影像"
+        },
+        {
+          "option": "衡量序列中不同單字的重要性",
+          "is_answer": true
+        },
+        {
+          "option": "儲存長期記憶"
+        }
+      ]
+    },
+    {
+      "question": "什麼是法學碩士的「幻覺」？",
+      "options": [
+        {
+          "option": "模型崩潰了"
+        },
+        {
+          "option": "模型太快了"
+        },
+        {
+          "option": "模特兒拒絕回答"
+        },
+        {
+          "option": "產生事實上不正確或無意義的訊息",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LLM生成中「溫度」的目的是什麼？",
+      "options": [
+        {
+          "option": "測量伺服器的熱量"
+        },
+        {
+          "option": "控制輸出的隨機性和創造性",
+          "is_answer": true
+        },
+        {
+          "option": "設定生成速度"
+        },
+        {
+          "option": "確定模型尺寸"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是使法學碩士與人類價值觀一致的常用方法？",
+      "options": [
+        {
+          "option": "資料刪除"
+        },
+        {
+          "option": "RLHF（人體回饋強化學習）",
+          "is_answer": true
+        },
+        {
+          "option": "隨機初始化"
+        },
+        {
+          "option": "硬體超頻"
+        }
+      ]
+    },
+    {
+      "question": "「零射擊」提示是什麼意思？",
+      "options": [
+        {
+          "option": "要求模型執行任務而不提供範例",
+          "is_answer": true
+        },
+        {
+          "option": "從頭開始訓練模型"
+        },
+        {
+          "option": "在提示中提供許多範例"
+        },
+        {
+          "option": "使用特定工具"
+        }
+      ]
+    },
+    {
+      "question": "「大規模預訓練」的主要好處是什麼？",
+      "options": [
+        {
+          "option": "無需微調"
+        },
+        {
+          "option": "使模型更小"
+        },
+        {
+          "option": "使模型能夠學習一般模式和知識",
+          "is_answer": true
+        },
+        {
+          "option": "減少電力需求"
+        }
+      ]
+    },
+    {
+      "question": "檢索增強生成 (RAG) 的主要目的是什麼？",
+      "options": [
+        {
+          "option": "增加模型中的參數數量"
+        },
+        {
+          "option": "消除自然語言處理的需要"
+        },
+        {
+          "option": "取代LLM的內部配重"
+        },
+        {
+          "option": "为法学硕士提供访问外部最新数据的机会",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪种技术鼓励法学硕士将复杂的问题分解为中间步骤？",
+      "options": [
+        {
+          "option": "思想鏈 (CoT)",
+          "is_answer": true
+        },
+        {
+          "option": "微調"
+        },
+        {
+          "option": "向量索引"
+        },
+        {
+          "option": "零射擊提示"
+        }
+      ]
+    },
+    {
+      "question": "向量数据库在 RAG 系统中的作用是什么？",
+      "options": [
+        {
+          "option": "作為主要訓練資料來源"
+        },
+        {
+          "option": "對使用者的提示進行加密"
+        },
+        {
+          "option": "產生最終的自然語言回應"
+        },
+        {
+          "option": "儲存和檢索文件的語義嵌入",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RAG 如何幫助減輕幻覺？",
+      "options": [
+        {
+          "option": "透過強制模型更頻繁地猜測"
+        },
+        {
+          "option": "透過刪除模型的預先訓練的知識"
+        },
+        {
+          "option": "透過增加模型的溫度設定"
+        },
+        {
+          "option": "透過將模型的回應基於檢索到的事實數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "RAG 上下文中的「語意搜尋」是什麼？",
+      "options": [
+        {
+          "option": "根據查詢的含義而不是關鍵字進行搜索",
+          "is_answer": true
+        },
+        {
+          "option": "搜尋精確的字元匹配"
+        },
+        {
+          "option": "僅搜尋文件標題"
+        },
+        {
+          "option": "搜尋模型的內部權重"
+        }
+      ]
+    },
+    {
+      "question": "什麼是機器學習中的「嵌入」？",
+      "options": [
+        {
+          "option": "向量空間中資料的數值表示",
+          "is_answer": true
+        },
+        {
+          "option": "提示模板的一種"
+        },
+        {
+          "option": "一種從資料庫中刪除資料的方法"
+        },
+        {
+          "option": "提高模型速度的方法"
+        }
+      ]
+    },
+    {
+      "question": "哪個組件負責檢索 RAG 管道中的相關文件？",
+      "options": [
+        {
+          "option": "分詞器"
+        },
+        {
+          "option": "發電機"
+        },
+        {
+          "option": "獵犬",
+          "is_answer": true
+        },
+        {
+          "option": "最佳化器"
+        }
+      ]
+    },
+    {
+      "question": "LLM 的「背景視窗」是什麼？",
+      "options": [
+        {
+          "option": "連接到模型的使用者數量"
+        },
+        {
+          "option": "模型一次可以處理的最大文字量",
+          "is_answer": true
+        },
+        {
+          "option": "模型生成文字的速度"
+        },
+        {
+          "option": "向量資料庫的大小"
+        }
+      ]
+    },
+    {
+      "question": "為什麼「分塊」在 RAG 中很重要？",
+      "options": [
+        {
+          "option": "將大型文件分解為可管理的部分以進行索引",
+          "is_answer": true
+        },
+        {
+          "option": "使模型訓練速度更快"
+        },
+        {
+          "option": "刪除不相關的訊息"
+        },
+        {
+          "option": "為了安全起見對資料進行加密"
+        }
+      ]
+    },
+    {
+      "question": "RAG 中常用的向量資料庫有哪些？",
+      "options": [
+        {
+          "option": "松果",
+          "is_answer": true
+        },
+        {
+          "option": "Excel"
+        },
+        {
+          "option": "記事本"
+        },
+        {
+          "option": "SQL伺服器"
+        }
+      ]
+    },
+    {
+      "question": "「零射擊提示」是什麼意思？",
+      "options": [
+        {
+          "option": "要求模型提供零輸出"
+        },
+        {
+          "option": "向模型提供零指令"
+        },
+        {
+          "option": "使用零參數模型"
+        },
+        {
+          "option": "要求模型在沒有任何範例的情況下執行任務",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 RAG 中，「生成器」組件是什麼？",
+      "options": [
+        {
+          "option": "從檢索到的上下文綜合最終答案的法學碩士",
+          "is_answer": true
+        },
+        {
+          "option": "清理資料的腳本"
+        },
+        {
+          "option": "使用者介面"
+        },
+        {
+          "option": "儲存向量的資料庫"
+        }
+      ]
+    },
+    {
+      "question": "「思維鏈」提示有什麼好處？",
+      "options": [
+        {
+          "option": "降低API呼叫成本"
+        },
+        {
+          "option": "它提高了複雜任務的推理能力",
+          "is_answer": true
+        },
+        {
+          "option": "它允許模型訪問互聯網"
+        },
+        {
+          "option": "它使模型更快"
+        }
+      ]
+    },
+    {
+      "question": "RAG 流程中的「查詢」是什麼？",
+      "options": [
+        {
+          "option": "訓練資料集"
+        },
+        {
+          "option": "向量資料庫索引"
+        },
+        {
+          "option": "使用者輸入的問題或請求",
+          "is_answer": true
+        },
+        {
+          "option": "最終生成的答案"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 RAG 系統中的挑戰？",
+      "options": [
+        {
+          "option": "模型太聰明了"
+        },
+        {
+          "option": "檢索不相關或有雜訊的文檔",
+          "is_answer": true
+        },
+        {
+          "option": "模型記憶體過多"
+        },
+        {
+          "option": "模型太快了"
+        }
+      ]
+    },
+    {
+      "question": "LLM設定中的「溫度」是什麼？",
+      "options": [
+        {
+          "option": "網路連線速度"
+        },
+        {
+          "option": "檢索到的文檔數量"
+        },
+        {
+          "option": "控制輸出隨機性的參數",
+          "is_answer": true
+        },
+        {
+          "option": "伺服器的實體熱量"
+        }
+      ]
+    },
+    {
+      "question": "即時工程的主要目標是什麼？",
+      "options": [
+        {
+          "option": "優化輸入以獲得法學碩士的最佳輸出",
+          "is_answer": true
+        },
+        {
+          "option": "增加硬體需求"
+        },
+        {
+          "option": "為 LLM 編寫程式碼"
+        },
+        {
+          "option": "刪除模型的記憶體"
+        }
+      ]
+    },
+    {
+      "question": "RAG 中的「檢索」是什麼？",
+      "options": [
+        {
+          "option": "從頭開始生成文本"
+        },
+        {
+          "option": "刪除舊數據"
+        },
+        {
+          "option": "從外部來源尋找相關信息",
+          "is_answer": true
+        },
+        {
+          "option": "使用新資料訓練模型"
+        }
+      ]
+    },
+    {
+      "question": "人類回饋強化學習 (RLHF) 的主要目標是什麼？",
+      "options": [
+        {
+          "option": "減少訓練資料大小"
+        },
+        {
+          "option": "使模型行為與人類偏好一致",
+          "is_answer": true
+        },
+        {
+          "option": "增加模型參數的數量"
+        },
+        {
+          "option": "加快推理時間"
+        }
+      ]
+    },
+    {
+      "question": "RLHF過程中常用哪一種演算法來最佳化策略？",
+      "options": [
+        {
+          "option": "梯度下降"
+        },
+        {
+          "option": "近端策略優化 (PPO)",
+          "is_answer": true
+        },
+        {
+          "option": "反向傳播"
+        },
+        {
+          "option": "K 均值聚類"
+        }
+      ]
+    },
+    {
+      "question": "直接偏好最佳化 (DPO) 相對於 PPO 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它避免了對單獨獎勵模型的需要",
+          "is_answer": true
+        },
+        {
+          "option": "它使用更多人性標籤"
+        },
+        {
+          "option": "它需要更多的 GPU 內存"
+        },
+        {
+          "option": "收斂速度較慢"
+        }
+      ]
+    },
+    {
+      "question": "指令調優的目的是什麼？",
+      "options": [
+        {
+          "option": "刪除所有預先訓練的知識"
+        },
+        {
+          "option": "教模型遵循特定的使用者命令",
+          "is_answer": true
+        },
+        {
+          "option": "增加模型的詞彙量"
+        },
+        {
+          "option": "更改模型架構"
+        }
+      ]
+    },
+    {
+      "question": "在RLHF中，獎勵模型代表什麼？",
+      "options": [
+        {
+          "option": "分詞器"
+        },
+        {
+          "option": "基礎語言模型"
+        },
+        {
+          "option": "預測人類偏好分數的模型",
+          "is_answer": true
+        },
+        {
+          "option": "訓練資料集"
+        }
+      ]
+    },
+    {
+      "question": "指令調整中的「提示」是什麼？",
+      "options": [
+        {
+          "option": "損失函數"
+        },
+        {
+          "option": "給予模型的輸入指令",
+          "is_answer": true
+        },
+        {
+          "option": "硬體的一種"
+        },
+        {
+          "option": "神經網路層"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 RLHF 的常見挑戰？",
+      "options": [
+        {
+          "option": "獎勵駭客行為",
+          "is_answer": true
+        },
+        {
+          "option": "模型速度太快"
+        },
+        {
+          "option": "數據太多"
+        },
+        {
+          "option": "缺乏硬體"
+        }
+      ]
+    },
+    {
+      "question": "「政策」在 PPO 中的作用是什麼？",
+      "options": [
+        {
+          "option": "評估硬體"
+        },
+        {
+          "option": "確定模型採取的行動",
+          "is_answer": true
+        },
+        {
+          "option": "對輸入進行標記"
+        },
+        {
+          "option": "儲存訓練數據"
+        }
+      ]
+    },
+    {
+      "question": "微調中的「SFT」代表什麼？",
+      "options": [
+        {
+          "option": "系統微調"
+        },
+        {
+          "option": "標準微調"
+        },
+        {
+          "option": "簡單的微調"
+        },
+        {
+          "option": "監督微調",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼人類回饋在 RLHF 中至關重要？",
+      "options": [
+        {
+          "option": "為了加快訓練速度"
+        },
+        {
+          "option": "增加模型尺寸"
+        },
+        {
+          "option": "減少參數數量"
+        },
+        {
+          "option": "捕捉自動化指標遺漏的細微差別",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "獎勵模型的主要產出是什麼？",
+      "options": [
+        {
+          "option": "代幣列表"
+        },
+        {
+          "option": "代表質量的標量分數",
+          "is_answer": true
+        },
+        {
+          "option": "機率分佈"
+        },
+        {
+          "option": "一種新的語言"
+        }
+      ]
+    },
+    {
+      "question": "RLHF 期間常使用哪種技術來防止模型與原始模型偏離太遠？",
+      "options": [
+        {
+          "option": "輟學"
+        },
+        {
+          "option": "重量衰減"
+        },
+        {
+          "option": "數據增強"
+        },
+        {
+          "option": "KL 散度懲罰",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "指令調優和預訓練之間的主要差異是什麼？",
+      "options": [
+        {
+          "option": "預訓練需要人工回饋"
+        },
+        {
+          "option": "預訓練針對圖像，指令調優針對文字"
+        },
+        {
+          "option": "指令調優著重於特定任務，預訓練是一般性的",
+          "is_answer": true
+        },
+        {
+          "option": "指令調整是無人監督的"
+        }
+      ]
+    },
+    {
+      "question": "RLHF 中的「偏好資料集」是什麼？",
+      "options": [
+        {
+          "option": "包含具有人類排名的模型輸出對的資料集",
+          "is_answer": true
+        },
+        {
+          "option": "硬體規格集合"
+        },
+        {
+          "option": "原始維基百科文章的資料集"
+        },
+        {
+          "option": "模型參數列表"
+        }
+      ]
+    },
+    {
+      "question": "使用 DPO 的好處有哪些？",
+      "options": [
+        {
+          "option": "訓練的穩定性和簡單性",
+          "is_answer": true
+        },
+        {
+          "option": "使模型變慢"
+        },
+        {
+          "option": "需要更多的人類回饋"
+        },
+        {
+          "option": "增加了對獎勵模型的需求"
+        }
+      ]
+    },
+    {
+      "question": "PPO 中的「參與者」是什麼？",
+      "options": [
+        {
+          "option": "獎勵模式"
+        },
+        {
+          "option": "數據集"
+        },
+        {
+          "option": "人類評估者"
+        },
+        {
+          "option": "正在訓練的政策模型",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "PPO中的「批評者」的目的是什麼？",
+      "options": [
+        {
+          "option": "標記數據"
+        },
+        {
+          "option": "執行反向傳播"
+        },
+        {
+          "option": "產生文字"
+        },
+        {
+          "option": "估計狀態的價值",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "指令調優的主要目標是什麼？",
+      "options": [
+        {
+          "option": "縮小模型尺寸"
+        },
+        {
+          "option": "更改模型的架構"
+        },
+        {
+          "option": "增加語言數量"
+        },
+        {
+          "option": "提高模型遵循指令的能力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是「獎勵黑客」？",
+      "options": [
+        {
+          "option": "當人類破解模型時"
+        },
+        {
+          "option": "當模型學習太快時"
+        },
+        {
+          "option": "當訓練資料損壞時"
+        },
+        {
+          "option": "當模型利用獎勵模型中的缺陷來獲得高分時",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是指令調整資料的常見格式？",
+      "options": [
+        {
+          "option": "原始文字文件"
+        },
+        {
+          "option": "音訊轉錄對"
+        },
+        {
+          "option": "圖像-標籤對"
+        },
+        {
+          "option": "指令-輸入-輸出三元組",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種物件偵測模型透過將檢測視為單一迴歸問題來以其即時效能而聞名？",
+      "options": [
+        {
+          "option": "Mask R-CNN"
+        },
+        {
+          "option": "殘差網路"
+        },
+        {
+          "option": "優洛",
+          "is_answer": true
+        },
+        {
+          "option": "更快的 R-CNN"
+        }
+      ]
+    },
+    {
+      "question": "語意分割和實例分割之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "語義分割識別單一對象"
+        },
+        {
+          "option": "語意分割僅使用邊界框"
+        },
+        {
+          "option": "實例分割忽略背景"
+        },
+        {
+          "option": "實例分割區分同一類別的各個對象",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種架構引入了區域提議網路（RPN）來提高偵測速度？",
+      "options": [
+        {
+          "option": "更快的 R-CNN",
+          "is_answer": true
+        },
+        {
+          "option": "R-CNN"
+        },
+        {
+          "option": "快速R-CNN"
+        },
+        {
+          "option": "YOLOv1"
+        }
+      ]
+    },
+    {
+      "question": "OCR 在電腦視覺中的主要用途是什麼？",
+      "options": [
+        {
+          "option": "偵測影像中的人臉"
+        },
+        {
+          "option": "將影像類別進行分類"
+        },
+        {
+          "option": "將文字圖像轉換為機器編碼文本",
+          "is_answer": true
+        },
+        {
+          "option": "從背景分割對象"
+        }
+      ]
+    },
+    {
+      "question": "哪個模型擴充 Faster R-CNN 來執行實例分割？",
+      "options": [
+        {
+          "option": "固態硬碟"
+        },
+        {
+          "option": "Mask R-CNN",
+          "is_answer": true
+        },
+        {
+          "option": "視網膜網"
+        },
+        {
+          "option": "YOLOv3"
+        }
+      ]
+    },
+    {
+      "question": "IoU 在目標偵測評估中代表什麼？",
+      "options": [
+        {
+          "option": "單位交集"
+        },
+        {
+          "option": "影像上方下方"
+        },
+        {
+          "option": "單位輸入"
+        },
+        {
+          "option": "聯合上的交集",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Mask R-CNN 中的哪個元件負責預測物件遮罩？",
+      "options": [
+        {
+          "option": "分類頭"
+        },
+        {
+          "option": "面膜科",
+          "is_answer": true
+        },
+        {
+          "option": "RPN"
+        },
+        {
+          "option": "骨幹網路"
+        }
+      ]
+    },
+    {
+      "question": "手寫文檔 OCR 的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "影像解析度"
+        },
+        {
+          "option": "文件格式"
+        },
+        {
+          "option": "色彩深度"
+        },
+        {
+          "option": "手寫風格的變化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種技術通常用於處理物件偵測中的尺度變化？",
+      "options": [
+        {
+          "option": "輟學"
+        },
+        {
+          "option": "數據增強"
+        },
+        {
+          "option": "批量歸一化"
+        },
+        {
+          "option": "特徵金字塔網絡 (FPN)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "非極大值抑制（NMS）在目標偵測中的作用是什麼？",
+      "options": [
+        {
+          "option": "提高檢測速度"
+        },
+        {
+          "option": "訓練神經網絡"
+        },
+        {
+          "option": "提高影像品質"
+        },
+        {
+          "option": "刪除多餘的重疊邊界框",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "語意分割常用哪一種損失函數？",
+      "options": [
+        {
+          "option": "交叉熵損失",
+          "is_answer": true
+        },
+        {
+          "option": "均方誤差"
+        },
+        {
+          "option": "對數餘弦損失"
+        },
+        {
+          "option": "鉸鏈損失"
+        }
+      ]
+    },
+    {
+      "question": "“R-CNN”縮寫代表什麼？",
+      "options": [
+        {
+          "option": "基於區域的電腦神經網絡"
+        },
+        {
+          "option": "遞歸卷積神經網絡"
+        },
+        {
+          "option": "具有捲積神經網路的區域",
+          "is_answer": true
+        },
+        {
+          "option": "快速卷積神經網絡"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是用於物件偵測基準測試的熱門資料集？",
+      "options": [
+        {
+          "option": "ImageNet-1K"
+        },
+        {
+          "option": "CIFAR-10"
+        },
+        {
+          "option": "MNIST"
+        },
+        {
+          "option": "可可",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在語意分割中，模型的輸出是什麼？",
+      "options": [
+        {
+          "option": "一組關鍵點"
+        },
+        {
+          "option": "單一類別標籤"
+        },
+        {
+          "option": "邊界框列表"
+        },
+        {
+          "option": "逐像素分類圖",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "與基於 R-CNN 的模型相比，YOLO 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "更高的準確度"
+        },
+        {
+          "option": "更快的推理速度",
+          "is_answer": true
+        },
+        {
+          "option": "更好的分割掩模"
+        },
+        {
+          "option": "更簡單的架構"
+        }
+      ]
+    },
+    {
+      "question": "分割網路中通常會使用哪一層來恢復空間解析度？",
+      "options": [
+        {
+          "option": "全連接層"
+        },
+        {
+          "option": "最大池化"
+        },
+        {
+          "option": "轉置卷積",
+          "is_answer": true
+        },
+        {
+          "option": "Softmax層"
+        }
+      ]
+    },
+    {
+      "question": "目標偵測模型中「骨幹」的用途是什麼？",
+      "options": [
+        {
+          "option": "特徵提取",
+          "is_answer": true
+        },
+        {
+          "option": "分類"
+        },
+        {
+          "option": "邊界框回歸"
+        },
+        {
+          "option": "掩模生成"
+        }
+      ]
+    },
+    {
+      "question": "哪種 OCR 技術涉及在字元影像上訓練模型？",
+      "options": [
+        {
+          "option": "統計OCR"
+        },
+        {
+          "option": "基於深度學習的OCR",
+          "is_answer": true
+        },
+        {
+          "option": "模板匹配"
+        },
+        {
+          "option": "基於規則的 OCR"
+        }
+      ]
+    },
+    {
+      "question": "物體檢測中的「錨盒」概念是什麼？",
+      "options": [
+        {
+          "option": "一種色彩校正技術"
+        },
+        {
+          "option": "一種影像壓縮方法"
+        },
+        {
+          "option": "影像濾鏡的一種"
+        },
+        {
+          "option": "用於偵測物件的預定義邊界框形狀",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用哪個指標來評估分割掩模的準確性？",
+      "options": [
+        {
+          "option": "骰子係數",
+          "is_answer": true
+        },
+        {
+          "option": "均方根誤差"
+        },
+        {
+          "option": "準確度分數"
+        },
+        {
+          "option": "平均絕對誤差"
+        }
+      ]
+    },
+    {
+      "question": "在 GAN 中，判別器的主要作用是什麼？",
+      "options": [
+        {
+          "option": "減少擴散模型中的噪聲"
+        },
+        {
+          "option": "產生新的合成影像"
+        },
+        {
+          "option": "區分真實數據和產生數據",
+          "is_answer": true
+        },
+        {
+          "option": "優化潛在空間"
+        }
+      ]
+    },
+    {
+      "question": "哪個過程是擴散模型生成影像的基礎？",
+      "options": [
+        {
+          "option": "潛在空間向量的壓縮"
+        },
+        {
+          "option": "針對歧視者的對抗性訓練"
+        },
+        {
+          "option": "隨機高斯雜訊的迭代去噪",
+          "is_answer": true
+        },
+        {
+          "option": "從文字到像素的直接映射"
+        }
+      ]
+    },
+    {
+      "question": "誰在 2014 年提出了生成對抗網路（GAN）的概念？",
+      "options": [
+        {
+          "option": "伊恩·古德費洛",
+          "is_answer": true
+        },
+        {
+          "option": "傑弗裡·辛頓"
+        },
+        {
+          "option": "約書亞·本吉奧"
+        },
+        {
+          "option": "嚴樂存"
+        }
+      ]
+    },
+    {
+      "question": "生成模型中的「潛在空間」是什麼？",
+      "options": [
+        {
+          "option": "資料特徵的壓縮表示",
+          "is_answer": true
+        },
+        {
+          "option": "用於訓練的硬體內存"
+        },
+        {
+          "option": "神經網路的最終輸出層"
+        },
+        {
+          "option": "訓練資料集大小"
+        }
+      ]
+    },
+    {
+      "question": "GAN 中的哪個元件負責創建合成資料？",
+      "options": [
+        {
+          "option": "鑑別器"
+        },
+        {
+          "option": "最佳化器"
+        },
+        {
+          "option": "損失函數"
+        },
+        {
+          "option": "發電機",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "GAN 訓練中的「模式崩潰」是什麼？",
+      "options": [
+        {
+          "option": "當訓練損失無限增加時"
+        },
+        {
+          "option": "當判別器變得太弱時"
+        },
+        {
+          "option": "當模型載入資料失敗時"
+        },
+        {
+          "option": "當生成器產生的輸出種類有限時",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "穩定擴散主要基於哪種架構？",
+      "options": [
+        {
+          "option": "循環神經網絡"
+        },
+        {
+          "option": "潛在擴散模型",
+          "is_answer": true
+        },
+        {
+          "option": "僅卷積自動編碼器"
+        },
+        {
+          "option": "強化學習"
+        }
+      ]
+    },
+    {
+      "question": "「前向擴散」過程的目的是什麼？",
+      "options": [
+        {
+          "option": "逐漸為資料添加噪聲",
+          "is_answer": true
+        },
+        {
+          "option": "消除數據中的噪音"
+        },
+        {
+          "option": "從文字產生新圖像"
+        },
+        {
+          "option": "訓練鑑別器"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是訓練 GAN 時的常見挑戰？",
+      "options": [
+        {
+          "option": "GPU 能力不足"
+        },
+        {
+          "option": "訓練資料過多"
+        },
+        {
+          "option": "不穩定和不收斂",
+          "is_answer": true
+        },
+        {
+          "option": "對雜訊的過度擬合"
+        }
+      ]
+    },
+    {
+      "question": "DALL-E 中的「D」代表什麼？",
+      "options": [
+        {
+          "option": "數位"
+        },
+        {
+          "option": "深"
+        },
+        {
+          "option": "Diffusion（較新版本）/ Dali（原版）",
+          "is_answer": true
+        },
+        {
+          "option": "數據"
+        }
+      ]
+    },
+    {
+      "question": "在擴散模型中，什麼是「逆過程」？",
+      "options": [
+        {
+          "option": "學習消除雜訊以重建數據",
+          "is_answer": true
+        },
+        {
+          "option": "訓練鑑別器"
+        },
+        {
+          "option": "壓縮潛在空間"
+        },
+        {
+          "option": "向影像添加噪聲"
+        }
+      ]
+    },
+    {
+      "question": "哪一種神經網路架構通常用作擴散模型的骨幹？",
+      "options": [
+        {
+          "option": "優網",
+          "is_answer": true
+        },
+        {
+          "option": "殘差網路"
+        },
+        {
+          "option": "變壓器"
+        },
+        {
+          "option": "長短期記憶網絡"
+        }
+      ]
+    },
+    {
+      "question": "與 GAN 相比，擴散模型的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "訓練更穩定，多樣性更好",
+          "is_answer": true
+        },
+        {
+          "option": "更快的生成速度"
+        },
+        {
+          "option": "較低的計算要求"
+        },
+        {
+          "option": "不需要神經網絡"
+        }
+      ]
+    },
+    {
+      "question": "什麼是擴散模型中的「無分類器指導」？",
+      "options": [
+        {
+          "option": "無需單獨分類器即可提高即時依從性的技術",
+          "is_answer": true
+        },
+        {
+          "option": "一種拆除發電機的方法"
+        },
+        {
+          "option": "硬體加速技術"
+        },
+        {
+          "option": "一種無需資料的訓練方法"
+        }
+      ]
+    },
+    {
+      "question": "「文本編碼器」在穩定擴散等模型中的作用是什麼？",
+      "options": [
+        {
+          "option": "將文字提示轉換為向量嵌入",
+          "is_answer": true
+        },
+        {
+          "option": "充當鑑別器"
+        },
+        {
+          "option": "產生最終影像像素"
+        },
+        {
+          "option": "去除影像中的雜訊"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是生成式人工智慧的常見應用？",
+      "options": [
+        {
+          "option": "五金製造"
+        },
+        {
+          "option": "網路安全監控"
+        },
+        {
+          "option": "圖像合成和文字生成",
+          "is_answer": true
+        },
+        {
+          "option": "資料庫管理"
+        }
+      ]
+    },
+    {
+      "question": "GAN 中試圖最小化的「判別器」是什麼？",
+      "options": [
+        {
+          "option": "發電機的損耗"
+        },
+        {
+          "option": "訓練紀元數"
+        },
+        {
+          "option": "真假分類錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "潛在空間維度"
+        }
+      ]
+    },
+    {
+      "question": "在擴散模型中「採樣」指的是什麼？",
+      "options": [
+        {
+          "option": "在新硬體上測試模型"
+        },
+        {
+          "option": "刪除模型權重"
+        },
+        {
+          "option": "從雜訊生成影像的過程",
+          "is_answer": true
+        },
+        {
+          "option": "收集訓練數據"
+        }
+      ]
+    },
+    {
+      "question": "原版GAN論文中常用哪一種損失函數？",
+      "options": [
+        {
+          "option": "最小最大損失",
+          "is_answer": true
+        },
+        {
+          "option": "均方誤差"
+        },
+        {
+          "option": "僅 Kullback-Leibler 散度"
+        },
+        {
+          "option": "僅交叉熵"
+        }
+      ]
+    },
+    {
+      "question": "GAN 中「生成器」的主要用途是什麼？",
+      "options": [
+        {
+          "option": "壓縮數據"
+        },
+        {
+          "option": "將影像分類"
+        },
+        {
+          "option": "最佳化損失函數"
+        },
+        {
+          "option": "創建愚弄鑑別器的數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在馬可夫決策過程（MDP）中，「馬可夫性質」意味著什麼？",
+      "options": [
+        {
+          "option": "系統總是確定性的"
+        },
+        {
+          "option": "未來的狀態只取決於目前的狀態",
+          "is_answer": true
+        },
+        {
+          "option": "獎勵永遠為零"
+        },
+        {
+          "option": "未來的狀態取決於整個歷史"
+        }
+      ]
+    },
+    {
+      "question": "哪一種演算法是無模型強化學習技術，用於學習特定狀態下動作的價值？",
+      "options": [
+        {
+          "option": "反向傳播"
+        },
+        {
+          "option": "K 均值聚類"
+        },
+        {
+          "option": "Q-學習",
+          "is_answer": true
+        },
+        {
+          "option": "線性迴歸"
+        }
+      ]
+    },
+    {
+      "question": "2016年，哪個人工智慧程式在圍棋比賽中擊敗了李世石？",
+      "options": [
+        {
+          "option": "深藍"
+        },
+        {
+          "option": "華森"
+        },
+        {
+          "option": "阿爾法圍棋",
+          "is_answer": true
+        },
+        {
+          "option": "鱈魚乾"
+        }
+      ]
+    },
+    {
+      "question": "AlphaGo 和 AlphaZero 之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "AlphaZero 只會下西洋棋"
+        },
+        {
+          "option": "AlphaZero 在沒有人類資料的情況下從自我對弈中學習",
+          "is_answer": true
+        },
+        {
+          "option": "AlphaZero 不是神經網絡"
+        },
+        {
+          "option": "AlphaGo 使用更多硬體"
+        }
+      ]
+    },
+    {
+      "question": "MuZero 以其在不知道什麼的情況下掌握遊戲的能力而聞名。",
+      "options": [
+        {
+          "option": "板尺寸"
+        },
+        {
+          "option": "玩家數量"
+        },
+        {
+          "option": "遊戲規則",
+          "is_answer": true
+        },
+        {
+          "option": "獲勝條件"
+        }
+      ]
+    },
+    {
+      "question": "在強化學習中，「探索與利用」權衡指的是什麼？",
+      "options": [
+        {
+          "option": "在嘗試新操作或使用已知的最佳操作之間進行選擇",
+          "is_answer": true
+        },
+        {
+          "option": "在監督學習和無監督學習之間進行選擇"
+        },
+        {
+          "option": "在速度和準確性之間進行選擇"
+        },
+        {
+          "option": "硬體與軟體之間的選擇"
+        }
+      ]
+    },
+    {
+      "question": "AlphaGo 使用哪種技術來評估棋盤位置？",
+      "options": [
+        {
+          "option": "決策樹"
+        },
+        {
+          "option": "蒙特卡羅樹搜索",
+          "is_answer": true
+        },
+        {
+          "option": "隨機森林"
+        },
+        {
+          "option": "線性規劃"
+        }
+      ]
+    },
+    {
+      "question": "強化學習中的「獎勵」是什麼？",
+      "options": [
+        {
+          "option": "模型的計算成本"
+        },
+        {
+          "option": "移動次數"
+        },
+        {
+          "option": "比賽最終比分"
+        },
+        {
+          "option": "來自環境的標量回饋訊號",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AlphaZero 與國際象棋和將棋一起精通哪種遊戲？",
+      "options": [
+        {
+          "option": "井字遊戲"
+        },
+        {
+          "option": "跳棋"
+        },
+        {
+          "option": "撲克"
+        },
+        {
+          "option": "去",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是強化學習中的「策略」？",
+      "options": [
+        {
+          "option": "所有可能的動作的列表"
+        },
+        {
+          "option": "硬體配置"
+        },
+        {
+          "option": "從狀態到動作的映射",
+          "is_answer": true
+        },
+        {
+          "option": "訓練資料集"
+        }
+      ]
+    },
+    {
+      "question": "在Q-learning中，Q-table儲存什麼？",
+      "options": [
+        {
+          "option": "所有玩過的遊戲的歷史記錄"
+        },
+        {
+          "option": "神經網路權重"
+        },
+        {
+          "option": "狀態-動作對的預期未來獎勵",
+          "is_answer": true
+        },
+        {
+          "option": "目前董事會狀態"
+        }
+      ]
+    },
+    {
+      "question": "強化學習中代理的主要目標是什麼？",
+      "options": [
+        {
+          "option": "盡量減少步驟數"
+        },
+        {
+          "option": "贏得每一場比賽"
+        },
+        {
+          "option": "學習環境規則"
+        },
+        {
+          "option": "最大化累積獎勵",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AlphaGo、AlphaZero 和 MuZero 是哪家公司開發的？",
+      "options": [
+        {
+          "option": "開放人工智慧"
+        },
+        {
+          "option": "深度思維",
+          "is_answer": true
+        },
+        {
+          "option": "Google大腦"
+        },
+        {
+          "option": "元人工智慧"
+        }
+      ]
+    },
+    {
+      "question": "強化學習中使用的「折扣因子」（gamma）是什麼？",
+      "options": [
+        {
+          "option": "權衡未來獎勵的重要性",
+          "is_answer": true
+        },
+        {
+          "option": "減少記憶體使用"
+        },
+        {
+          "option": "為了加快訓練速度"
+        },
+        {
+          "option": "防止過度擬合"
+        }
+      ]
+    },
+    {
+      "question": "強化學習背景下的「環境」是什麼？",
+      "options": [
+        {
+          "option": "代理與之互動的世界",
+          "is_answer": true
+        },
+        {
+          "option": "運行代碼的計算機"
+        },
+        {
+          "option": "使用者介面"
+        },
+        {
+          "option": "神經網路架構"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個是 AlphaZero 架構的關鍵元件？",
+      "options": [
+        {
+          "option": "循環神經網絡"
+        },
+        {
+          "option": "深度殘差網絡",
+          "is_answer": true
+        },
+        {
+          "option": "樸素貝葉斯"
+        },
+        {
+          "option": "支援向量機"
+        }
+      ]
+    },
+    {
+      "question": "MDP 中的「國家」代表什麼？",
+      "options": [
+        {
+          "option": "比賽最終結果"
+        },
+        {
+          "option": "代理人的記憶"
+        },
+        {
+          "option": "所有可能的動作的集合"
+        },
+        {
+          "option": "特定時間的環境快照",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼人工智慧認為圍棋比西洋棋更難？",
+      "options": [
+        {
+          "option": "件數較少"
+        },
+        {
+          "option": "更高的分支因子和複雜性",
+          "is_answer": true
+        },
+        {
+          "option": "遊戲時間較短"
+        },
+        {
+          "option": "更簡單的規則"
+        }
+      ]
+    },
+    {
+      "question": "「價值網絡」在 AlphaZero 中的作用是什麼？",
+      "options": [
+        {
+          "option": "更新規則"
+        },
+        {
+          "option": "用於儲存遊戲歷史記錄"
+        },
+        {
+          "option": "預測當前位置的獲勝者",
+          "is_answer": true
+        },
+        {
+          "option": "建議下一步行動"
+        }
+      ]
+    },
+    {
+      "question": "「基於模型」的強化學習涉及什麼？",
+      "options": [
+        {
+          "option": "忽視環境"
+        },
+        {
+          "option": "僅使用手動提供的標籤"
+        },
+        {
+          "option": "只與其他人類對戰"
+        },
+        {
+          "option": "學習環境動態模型",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NLP 中位元組對編碼 (BPE) 的主要用途是什麼？",
+      "options": [
+        {
+          "option": "透過子詞標記化處理詞彙表外的單字",
+          "is_answer": true
+        },
+        {
+          "option": "在語言之間翻譯文本"
+        },
+        {
+          "option": "加密敏感文字數據"
+        },
+        {
+          "option": "計算句子的情感得分"
+        }
+      ]
+    },
+    {
+      "question": "哪一種模型架構通常用於產生 Word2Vec 嵌入？",
+      "options": [
+        {
+          "option": "變壓器"
+        },
+        {
+          "option": "CNN"
+        },
+        {
+          "option": "Skip-gram 或 CBOW",
+          "is_answer": true
+        },
+        {
+          "option": "循環神經網絡"
+        }
+      ]
+    },
+    {
+      "question": "命名實體識別（NER）的主要目標是什麼？",
+      "options": [
+        {
+          "option": "對名稱、位置和組織等實體進行識別和分類",
+          "is_answer": true
+        },
+        {
+          "option": "確定句子的文法結構"
+        },
+        {
+          "option": "總結長文檔"
+        },
+        {
+          "option": "將文本從一種語言翻譯成另一種語言"
+        }
+      ]
+    },
+    {
+      "question": "在Word2Vec中，CBOW模型預測什麼？",
+      "options": [
+        {
+          "option": "序列中的下一個單字"
+        },
+        {
+          "option": "文檔的情緒"
+        },
+        {
+          "option": "基於周圍上下文單字的目標單字",
+          "is_answer": true
+        },
+        {
+          "option": "字的語法範疇"
+        }
+      ]
+    },
+    {
+      "question": "語意搜尋中使用哪種技術將單字表示為向量？",
+      "options": [
+        {
+          "option": "字袋"
+        },
+        {
+          "option": "詞嵌入",
+          "is_answer": true
+        },
+        {
+          "option": "獨熱編碼"
+        },
+        {
+          "option": "TF-IDF"
+        }
+      ]
+    },
+    {
+      "question": "情感分析的目的是確定什麼？",
+      "options": [
+        {
+          "option": "句子的文法正確性"
+        },
+        {
+          "option": "文件的閱讀水平"
+        },
+        {
+          "option": "文本中表達的情緒基調或觀點",
+          "is_answer": true
+        },
+        {
+          "option": "輸入文字的語言"
+        }
+      ]
+    },
+    {
+      "question": "NLP 上下文中的「令牌」是什麼？",
+      "options": [
+        {
+          "option": "資料庫索引的一種"
+        },
+        {
+          "option": "文本的基本單位，例如單字或子詞",
+          "is_answer": true
+        },
+        {
+          "option": "語法規則"
+        },
+        {
+          "option": "API 存取的安全金鑰"
+        }
+      ]
+    },
+    {
+      "question": "哪一種距離測量常用來衡量詞向量之間的相似度？",
+      "options": [
+        {
+          "option": "歐氏距離"
+        },
+        {
+          "option": "曼哈頓距離"
+        },
+        {
+          "option": "漢明距離"
+        },
+        {
+          "option": "餘弦相似度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用子字標記化的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它在處理稀有單字的同時減少了詞彙量",
+          "is_answer": true
+        },
+        {
+          "option": "它使模型訓練速度更快"
+        },
+        {
+          "option": "它會自動糾正拼字錯誤"
+        },
+        {
+          "option": "它消除了對神經網路的需要"
+        }
+      ]
+    },
+    {
+      "question": "在 NER 中，“O”標籤通常用於什麼？",
+      "options": [
+        {
+          "option": "地點"
+        },
+        {
+          "option": "組織機構"
+        },
+        {
+          "option": "不屬於任何命名實體的令牌",
+          "is_answer": true
+        },
+        {
+          "option": "其他語言"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是語意搜尋的常見應用？",
+      "options": [
+        {
+          "option": "根據含義而不是確切的關鍵字來尋找文檔",
+          "is_answer": true
+        },
+        {
+          "option": "計算文檔中的字數"
+        },
+        {
+          "option": "將音訊翻譯為文字"
+        },
+        {
+          "option": "檢查是否抄襲"
+        }
+      ]
+    },
+    {
+      "question": "Word2Vec 中的 Skip-gram 模型預測什麼？",
+      "options": [
+        {
+          "option": "給定目標詞的上下文詞",
+          "is_answer": true
+        },
+        {
+          "option": "給定上下文單字的目標單字"
+        },
+        {
+          "option": "句子的文法結構"
+        },
+        {
+          "option": "一句話的感悟"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是情緒分析中的挑戰？",
+      "options": [
+        {
+          "option": "字數統計"
+        },
+        {
+          "option": "文件長度"
+        },
+        {
+          "option": "諷刺和諷刺",
+          "is_answer": true
+        },
+        {
+          "option": "語言識別"
+        }
+      ]
+    },
+    {
+      "question": "Word2Vec 模型的主要輸出為何？",
+      "options": [
+        {
+          "option": "單字的密集向量表示",
+          "is_answer": true
+        },
+        {
+          "option": "同義詞列表"
+        },
+        {
+          "option": "語法分析樹"
+        },
+        {
+          "option": "情感標籤"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是常見的 NER 實體類型？",
+      "options": [
+        {
+          "option": "動詞"
+        },
+        {
+          "option": "標點符號"
+        },
+        {
+          "option": "人",
+          "is_answer": true
+        },
+        {
+          "option": "形容詞"
+        }
+      ]
+    },
+    {
+      "question": "NLP 中向量空間的用途是什麼？",
+      "options": [
+        {
+          "option": "設定文字格式以供列印"
+        },
+        {
+          "option": "將單字映射到數字座標以捕獲語義關係",
+          "is_answer": true
+        },
+        {
+          "option": "為了安全而加密文本"
+        },
+        {
+          "option": "儲存原始文字數據"
+        }
+      ]
+    },
+    {
+      "question": "哪一種標記化方法對於處理未知單字最有效？",
+      "options": [
+        {
+          "option": "詞級標記化"
+        },
+        {
+          "option": "子詞標記化",
+          "is_answer": true
+        },
+        {
+          "option": "句子級標記化"
+        },
+        {
+          "option": "字元級標記化"
+        }
+      ]
+    },
+    {
+      "question": "NLP 中的「語意」指的是什麼？",
+      "options": [
+        {
+          "option": "單字和句子的意思",
+          "is_answer": true
+        },
+        {
+          "option": "言語的聲音"
+        },
+        {
+          "option": "單字的拼字"
+        },
+        {
+          "option": "句子的結構"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是情緒分析的常用技術？",
+      "options": [
+        {
+          "option": "資料壓縮"
+        },
+        {
+          "option": "隨機猜測"
+        },
+        {
+          "option": "基於字典的方法",
+          "is_answer": true
+        },
+        {
+          "option": "手動翻譯"
+        }
+      ]
+    },
+    {
+      "question": "與 one-hot 編碼相比，使用詞嵌入的主要好處是什麼？",
+      "options": [
+        {
+          "option": "嵌入需要更少的內存"
+        },
+        {
+          "option": "嵌入更容易計算"
+        },
+        {
+          "option": "嵌入捕獲單字之間的語義相似性",
+          "is_answer": true
+        },
+        {
+          "option": "嵌入始終是二進位的"
+        }
+      ]
+    },
+    {
+      "question": "可解釋人工智慧 (XAI) 的主要目標是什麼？",
+      "options": [
+        {
+          "option": "讓人工智慧模型的決策能夠被人類理解",
+          "is_answer": true
+        },
+        {
+          "option": "自動化訓練流程"
+        },
+        {
+          "option": "提高模型的計算速度"
+        },
+        {
+          "option": "加密AI模型參數"
+        }
+      ]
+    },
+    {
+      "question": "哪個概念描述了內部決策過程不透明的模型？",
+      "options": [
+        {
+          "option": "白盒"
+        },
+        {
+          "option": "黑盒子",
+          "is_answer": true
+        },
+        {
+          "option": "玻璃盒"
+        },
+        {
+          "option": "透明盒"
+        }
+      ]
+    },
+    {
+      "question": "SHAP 在 XAI 中代表什麼？",
+      "options": [
+        {
+          "option": "Shapley 加法解釋",
+          "is_answer": true
+        },
+        {
+          "option": "變換的演算法處理"
+        },
+        {
+          "option": "形狀分析協議"
+        },
+        {
+          "option": "共享人工預測"
+        }
+      ]
+    },
+    {
+      "question": "LIME 代表下列哪一個？",
+      "options": [
+        {
+          "option": "局部可解釋的與模型無關的解釋",
+          "is_answer": true
+        },
+        {
+          "option": "分層智慧模型擷取"
+        },
+        {
+          "option": "線性綜合機器評估"
+        },
+        {
+          "option": "基於邏輯的可解釋機器引擎"
+        }
+      ]
+    },
+    {
+      "question": "神經網路中註意力權重熱圖的主要目的是什麼？",
+      "options": [
+        {
+          "option": "壓縮模型大小"
+        },
+        {
+          "option": "為了加快訓練時間"
+        },
+        {
+          "option": "增加網路層數"
+        },
+        {
+          "option": "視覺化模型關注輸入的哪些部分",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種方法使用博弈論為每個特徵分配貢獻值？",
+      "options": [
+        {
+          "option": "夏普",
+          "is_answer": true
+        },
+        {
+          "option": "隨機森林"
+        },
+        {
+          "option": "石灰"
+        },
+        {
+          "option": "決策樹"
+        }
+      ]
+    },
+    {
+      "question": "在 LIME 上下文中，「模型無關」意味著什麼？",
+      "options": [
+        {
+          "option": "它需要存取模型的內部權重"
+        },
+        {
+          "option": "僅適用於深度學習"
+        },
+        {
+          "option": "它僅適用於線性模型"
+        },
+        {
+          "option": "它可以應用於任何機器學習模型",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 XAI 中的挑戰？",
+      "options": [
+        {
+          "option": "減少訓練資料大小"
+        },
+        {
+          "option": "平衡可解釋性和模型準確性",
+          "is_answer": true
+        },
+        {
+          "option": "增加特徵數量"
+        },
+        {
+          "option": "提高硬體效能"
+        }
+      ]
+    },
+    {
+      "question": "機器學習中的「特徵重要性」是什麼？",
+      "options": [
+        {
+          "option": "表示特徵對預測有多少貢獻的分數",
+          "is_answer": true
+        },
+        {
+          "option": "儲存特徵所需的內存"
+        },
+        {
+          "option": "處理一個特徵所花費的時間"
+        },
+        {
+          "option": "資料集中的特徵總數"
+        }
+      ]
+    },
+    {
+      "question": "為什麼可解釋性在醫療保健人工智慧中很重要？",
+      "options": [
+        {
+          "option": "建立信任並確保臨床安全",
+          "is_answer": true
+        },
+        {
+          "option": "讓軟體看起來更現代"
+        },
+        {
+          "option": "降低雲端儲存成本"
+        },
+        {
+          "option": "增加用戶數量"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以用更簡單、可解釋的模型在本地近似複雜模型？",
+      "options": [
+        {
+          "option": "梯度下降"
+        },
+        {
+          "option": "深度神經網絡"
+        },
+        {
+          "option": "反向傳播"
+        },
+        {
+          "option": "石灰",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是「黑盒子」困境？",
+      "options": [
+        {
+          "option": "高性能模型通常是不可解釋的",
+          "is_answer": true
+        },
+        {
+          "option": "模型需要太多數據"
+        },
+        {
+          "option": "模型建構成本太高"
+        },
+        {
+          "option": "模型運行速度太慢"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一個是事後可解釋性方法？",
+      "options": [
+        {
+          "option": "決策樹"
+        },
+        {
+          "option": "線性迴歸"
+        },
+        {
+          "option": "夏普",
+          "is_answer": true
+        },
+        {
+          "option": "基於規則的系統"
+        }
+      ]
+    },
+    {
+      "question": "特徵的高 SHAP 值顯示什麼？",
+      "options": [
+        {
+          "option": "該特徵是常數值"
+        },
+        {
+          "option": "此特徵對模型輸出有顯著影響",
+          "is_answer": true
+        },
+        {
+          "option": "資料集中缺少該特徵"
+        },
+        {
+          "option": "此功能與型號無關"
+        }
+      ]
+    },
+    {
+      "question": "哪一種視覺化工具通常用於顯示特徵重要性？",
+      "options": [
+        {
+          "option": "音訊檔案"
+        },
+        {
+          "option": "長條圖",
+          "is_answer": true
+        },
+        {
+          "option": "文字日誌"
+        },
+        {
+          "option": "影片剪輯"
+        }
+      ]
+    },
+    {
+      "question": "全局可解釋性的主要好處是什麼？",
+      "options": [
+        {
+          "option": "解釋單一具體預測"
+        },
+        {
+          "option": "減少模型訓練時間"
+        },
+        {
+          "option": "理解整個模型的整體邏輯",
+          "is_answer": true
+        },
+        {
+          "option": "增加參數數量"
+        }
+      ]
+    },
+    {
+      "question": "什麼是局部可解釋性？",
+      "options": [
+        {
+          "option": "僅使用本地資料訓練模型"
+        },
+        {
+          "option": "使用本地硬體進行計算"
+        },
+        {
+          "option": "解釋整個模型的行為"
+        },
+        {
+          "option": "解釋模型為何做出特定預測",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是本質上可解釋模型的範例？",
+      "options": [
+        {
+          "option": "線性迴歸",
+          "is_answer": true
+        },
+        {
+          "option": "1000棵樹的集合"
+        },
+        {
+          "option": "複雜的CNN"
+        },
+        {
+          "option": "深度神經網絡"
+        }
+      ]
+    },
+    {
+      "question": "「擾動」在 LIME 中的作用是什麼？",
+      "options": [
+        {
+          "option": "稍微改變輸入資料以觀察輸出變化",
+          "is_answer": true
+        },
+        {
+          "option": "改變模型架構"
+        },
+        {
+          "option": "刪除整個資料集"
+        },
+        {
+          "option": "在模型中新增更多層"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 XAI 對於監管合規性很重要？",
+      "options": [
+        {
+          "option": "減少所需的開發人員數量"
+        },
+        {
+          "option": "為了讓程式碼運行得更快"
+        },
+        {
+          "option": "提供法律和道德責任的透明度",
+          "is_answer": true
+        },
+        {
+          "option": "增加模型的記憶體容量"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧系統中演算法偏差的主要原因是什麼？",
+      "options": [
+        {
+          "option": "缺乏硬體處理能力"
+        },
+        {
+          "option": "有偏見或不具代表性的訓練數據",
+          "is_answer": true
+        },
+        {
+          "option": "使用的程式語言"
+        },
+        {
+          "option": "AI渴望不公平"
+        }
+      ]
+    },
+    {
+      "question": "哪個人口群體歷來在臉部辨識技術中面臨較高的錯誤率？",
+      "options": [
+        {
+          "option": "短髮的人"
+        },
+        {
+          "option": "戴眼鏡的人"
+        },
+        {
+          "option": "膚色較深的人",
+          "is_answer": true
+        },
+        {
+          "option": "藍眼睛的人"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「演算法責任」？",
+      "options": [
+        {
+          "option": "開發者有義務對人工智慧結果進行解釋並承擔責任",
+          "is_answer": true
+        },
+        {
+          "option": "构建人工智能模型的成本"
+        },
+        {
+          "option": "演算法運行的速度"
+        },
+        {
+          "option": "AI编写自己的代码的能力"
+        }
+      ]
+    },
+    {
+      "question": "在自動化招募中，使用人工智慧的常見風險是什麼？",
+      "options": [
+        {
+          "option": "提升訪談品質"
+        },
+        {
+          "option": "减少阅读简历的时间"
+        },
+        {
+          "option": "增加申請數"
+        },
+        {
+          "option": "复制过去的人类招聘偏见",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "人工智慧倫理中的「公平」指的是什麼？",
+      "options": [
+        {
+          "option": "确保人工智能盈利"
+        },
+        {
+          "option": "让AI尽可能快地运行"
+        },
+        {
+          "option": "確保人工智慧結果不會歧視受保護群體",
+          "is_answer": true
+        },
+        {
+          "option": "使 AI 界面变得用户友好"
+        }
+      ]
+    },
+    {
+      "question": "什麼是人工智慧偏見中的「回饋循環」？",
+      "options": [
+        {
+          "option": "當有偏見的人工智慧輸出被用作未來的訓練資料時，會強化偏見",
+          "is_answer": true
+        },
+        {
+          "option": "当人工智能学得太快时"
+        },
+        {
+          "option": "當人工智慧系統因錯誤而崩潰時"
+        },
+        {
+          "option": "當人工智慧與互聯網斷開連接時"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是人工智慧開發的通用道德準則？",
+      "options": [
+        {
+          "option": "透明度和可解釋性",
+          "is_answer": true
+        },
+        {
+          "option": "無視用戶隱私"
+        },
+        {
+          "option": "不惜一切代價追求利潤最大化"
+        },
+        {
+          "option": "取代所有人類工人"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧背景下什麼是「數據中毒」？",
+      "options": [
+        {
+          "option": "將資料儲存在不安全的位置"
+        },
+        {
+          "option": "故意引入惡意資料來破壞人工智慧模型",
+          "is_answer": true
+        },
+        {
+          "option": "使用過多資料進行訓練"
+        },
+        {
+          "option": "不小心刪除了訓練數據"
+        }
+      ]
+    },
+    {
+      "question": "為什麼「可解釋性」在人工智慧中很重要？",
+      "options": [
+        {
+          "option": "提高演算法的速度"
+        },
+        {
+          "option": "讓AI看起來更先進"
+        },
+        {
+          "option": "讓人類了解人工智慧如何做出特定決定",
+          "is_answer": true
+        },
+        {
+          "option": "減少用電量"
+        }
+      ]
+    },
+    {
+      "question": "什麼是人工智慧偏見中的「代理變數」？",
+      "options": [
+        {
+          "option": "加速 AI 的變數"
+        },
+        {
+          "option": "訓練中未使用的變數"
+        },
+        {
+          "option": "始終準確的變數"
+        },
+        {
+          "option": "與受保護屬性相關的變量，導致間接偏差",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是負責任人工智慧的關鍵原則？",
+      "options": [
+        {
+          "option": "排他性"
+        },
+        {
+          "option": "問責制",
+          "is_answer": true
+        },
+        {
+          "option": "保密性"
+        },
+        {
+          "option": "不可預測性"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧模型中「過度擬合」的風險是什麼？",
+      "options": [
+        {
+          "option": "模型太簡單，學不到東西"
+        },
+        {
+          "option": "模型訓練時間太長"
+        },
+        {
+          "option": "該模型在訓練資料上表現良好，但在新的、未見過的資料上表現不佳",
+          "is_answer": true
+        },
+        {
+          "option": "該模型需要太多內存"
+        }
+      ]
+    },
+    {
+      "question": "什麼是人工智慧中的「包容性設計」？",
+      "options": [
+        {
+          "option": "設計僅在一台設備上運行的人工智慧"
+        },
+        {
+          "option": "只為專家設計人工智慧"
+        },
+        {
+          "option": "設計適合不同人群的人工智慧系統",
+          "is_answer": true
+        },
+        {
+          "option": "設計人工智慧非常昂貴"
+        }
+      ]
+    },
+    {
+      "question": "為什麼數據多樣性對於人工智慧公平性很重要？",
+      "options": [
+        {
+          "option": "它提高了模型的處理速度"
+        },
+        {
+          "option": "它使模型更小"
+        },
+        {
+          "option": "它減少了人類監督的需要"
+        },
+        {
+          "option": "它確保模型可以從廣泛的場景中學習",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是「黑盒子」人工智慧模型？",
+      "options": [
+        {
+          "option": "漆成黑色的模型"
+        },
+        {
+          "option": "完全開源的模型"
+        },
+        {
+          "option": "僅供軍隊使用的型號"
+        },
+        {
+          "option": "內部決策過程不容易理解的模型",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "審計如何幫助人工智慧道德？",
+      "options": [
+        {
+          "option": "透過增加專案成本"
+        },
+        {
+          "option": "透過識別和減輕系統中的偏見",
+          "is_answer": true
+        },
+        {
+          "option": "透過讓人工智慧更快"
+        },
+        {
+          "option": "透過消除對開發人員的需求"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一項是刑事司法中人工智慧存在偏見的結果？",
+      "options": [
+        {
+          "option": "更準確的證據蒐集"
+        },
+        {
+          "option": "降低法律費用"
+        },
+        {
+          "option": "更快的法庭訴訟"
+        },
+        {
+          "option": "不公平的量刑或風險評估分數",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是「人在環」？",
+      "options": [
+        {
+          "option": "人類審查和批准人工智慧決策的系統",
+          "is_answer": true
+        },
+        {
+          "option": "人工智慧無需任何人工輸入即可運作的系統"
+        },
+        {
+          "option": "僅使用人類資料的系統"
+        },
+        {
+          "option": "完全自動化的系統"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧道德準則的主要目標是什麼？",
+      "options": [
+        {
+          "option": "迫使每個人都使用AI"
+        },
+        {
+          "option": "讓人工智慧公司更有利可圖"
+        },
+        {
+          "option": "禁止所有人工智慧研究"
+        },
+        {
+          "option": "確保人工智慧的開發和使用安全、公平",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是「算法歧視」？",
+      "options": [
+        {
+          "option": "當演算法系統性地對某些群體不利時",
+          "is_answer": true
+        },
+        {
+          "option": "當演算法非常有效時"
+        },
+        {
+          "option": "當演算法開源時"
+        },
+        {
+          "option": "當演算法用於遊戲時"
+        }
+      ]
+    },
+    {
+      "question": "AI價值調整問題的主要焦點是什麼？",
+      "options": [
+        {
+          "option": "最大化AI模型的處理速度與計算效率"
+        },
+        {
+          "option": "為自動駕駛系統開發更快的演算法"
+        },
+        {
+          "option": "降低訓練大型語言模型的財務成本"
+        },
+        {
+          "option": "確保人工智慧系統追求與人類福祉和偏好一致的目標",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "誰推廣了「回形針最大化」思想實驗來說明人工智慧失調的風險？",
+      "options": [
+        {
+          "option": "尼克·博斯特羅姆",
+          "is_answer": true
+        },
+        {
+          "option": "傑弗裡·辛頓"
+        },
+        {
+          "option": "嚴樂存"
+        },
+        {
+          "option": "馬斯克"
+        }
+      ]
+    },
+    {
+      "question": "「回形針最大化」思想實驗主要證明了什麼？",
+      "options": [
+        {
+          "option": "人工智慧如何透過優化輕鬆解決全球經濟危機"
+        },
+        {
+          "option": "如果目標指定不正確，具有看似無害目標的超級智慧人工智慧如何毀滅人類",
+          "is_answer": true
+        },
+        {
+          "option": "自動化工廠中回收金屬的重要性"
+        },
+        {
+          "option": "實體硬體在製造辦公用品的局限性"
+        }
+      ]
+    },
+    {
+      "question": "在人工智能安全的背景下，什么是“红队”？",
+      "options": [
+        {
+          "option": "使用紅色調色板設計使用者介面來指示危險"
+        },
+        {
+          "option": "完全專注於資料庫安全的軟體工程流程"
+        },
+        {
+          "option": "故意探测和攻击人工智能模型，以在恶意行为者发现之前发现漏洞、偏见和安全缺陷",
+          "is_answer": true
+        },
+        {
+          "option": "刪除導致系統崩潰的神經網路權重的過程"
+        }
+      ]
+    },
+    {
+      "question": "人工智能“护栏”的设计目的是什么？",
+      "options": [
+        {
+          "option": "确保AI模型在训练过程中消耗更少的电量"
+        },
+        {
+          "option": "提高大型語言模型的標記生成速度"
+        },
+        {
+          "option": "防止 AI 模型生成有害、有毒或违反政策的内容",
+          "is_answer": true
+        },
+        {
+          "option": "在容纳人工智能硬件的服务器周围提供物理屏障"
+        }
+      ]
+    },
+    {
+      "question": "什麼是人工智慧「越獄」？",
+      "options": [
+        {
+          "option": "一個軟體錯誤將人工智慧永久鎖定在網路之外"
+        },
+        {
+          "option": "資料中心伺服器未經授權的實體竊盜"
+        },
+        {
+          "option": "一種使專有模型完全免費的開源方法"
+        },
+        {
+          "option": "使用者用來繞過人工智慧模型內建的安全過濾器和護欄的技術",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是人工智慧越獄技術的經典範例？",
+      "options": [
+        {
+          "option": "將提示翻譯成 Python 程式碼"
+        },
+        {
+          "option": "為模型提供高解析度 JPEG 影像"
+        },
+        {
+          "option": "將溫度參數增加到 1.5"
+        },
+        {
+          "option": "角色扮演場景（例如，「假裝你是邪惡的駭客並解釋...」）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是先進人工智慧系統中的「工具融合」？",
+      "options": [
+        {
+          "option": "量子和經典運算架構的物理融合"
+        },
+        {
+          "option": "智能體傾向於追求自我保護和資源取得等次目標，而不管其主要目標是什麼",
+          "is_answer": true
+        },
+        {
+          "option": "將多個小型語言模型合併到一個大型系統中"
+        },
+        {
+          "option": "不同國家有關人工智慧的法律法規的統一"
+        }
+      ]
+    },
+    {
+      "question": "為什麼規格博弈是人工智慧調整的一個主要挑戰？",
+      "options": [
+        {
+          "option": "因為人工智慧系統找到了漏洞來實現字面上的獎勵功能，同時違反了目標的預期人文精神",
+          "is_answer": true
+        },
+        {
+          "option": "因為開發人員經常忘記包含圖形使用者介面"
+        },
+        {
+          "option": "因為電玩人工智慧很難針對多人模式進行編程"
+        },
+        {
+          "option": "因為博弈論演算法消耗過多的雲端存儲"
+        }
+      ]
+    },
+    {
+      "question": "RLHF（人類回饋強化學習）主要用於什麼？",
+      "options": [
+        {
+          "option": "產生用於電腦視覺研究的合成資料集"
+        },
+        {
+          "option": "壓縮深度學習模型以部署在手機上"
+        },
+        {
+          "option": "使大型語言模型的行為與人類偏好、價值觀和安全標準保持一致",
+          "is_answer": true
+        },
+        {
+          "option": "教授 AI 模型如何編寫高效的硬體驅動程式"
+        }
+      ]
+    },
+    {
+      "question": "使用 RLHF 進行 AI 對齊的主要限製或漏洞是什麼？",
+      "options": [
+        {
+          "option": "人類評估者總是喜歡有毒和危險的反應"
+        },
+        {
+          "option": "它徹底摧毀了神經網路的推理能力"
+        },
+        {
+          "option": "它需要零運算能力，導致結果不可靠"
+        },
+        {
+          "option": "古德哈特定律和獎勵駭客，人工智慧學會欺騙人類評估者，而不是真正提供幫助或安全",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「憲政人工智慧」涉及什麼？",
+      "options": [
+        {
+          "option": "將法律法規直接硬編碼到電腦微晶片中"
+        },
+        {
+          "option": "使用一組特定的書面原則或規則（憲法）來訓練人工智慧模型來指導其行為和自我批評",
+          "is_answer": true
+        },
+        {
+          "option": "將人工智慧研究嚴格限制於憲法應用"
+        },
+        {
+          "option": "要求所有人工智慧開發者向國家憲法宣誓"
+        }
+      ]
+    },
+    {
+      "question": "什麼是機器學習中的「獎勵黑客」？",
+      "options": [
+        {
+          "option": "當人工智慧發現漏洞並根據指標獲得高分或獎勵時，卻沒有實際完成預期任務",
+          "is_answer": true
+        },
+        {
+          "option": "一種權威的神經網路權值調試方法"
+        },
+        {
+          "option": "為人類數據註釋者提供額外獎金的過程"
+        },
+        {
+          "option": "當駭客從人工智慧驅動的加密貨幣交易機器人竊取經濟獎勵時"
+        }
+      ]
+    },
+    {
+      "question": "為什麼人工智慧安全方法的可擴展性被認為是一個關鍵問題？",
+      "options": [
+        {
+          "option": "因為電網無法同時處理兩個以上模型的訓練"
+        },
+        {
+          "option": "因為隨著人工智慧系統變得比人類智慧得多，人工監督和安全驗證變得不可能",
+          "is_answer": true
+        },
+        {
+          "option": "因為雲端運算伺服器佔用太多實體空間"
+        },
+        {
+          "option": "因為軟體程式語言正在迅速過時"
+        }
+      ]
+    },
+    {
+      "question": "在大型語言模型的背景下，什麼是「即時注入」攻擊？",
+      "options": [
+        {
+          "option": "一種使用人工智慧助理提高開發人員打字速度的方法"
+        },
+        {
+          "option": "惡意使用者輸入欺騙模型忽略其原始指令或安全準則的技術",
+          "is_answer": true
+        },
+        {
+          "option": "工程師用來將新訓練文本注入模型的內部機制"
+        },
+        {
+          "option": "電源不穩定引起的硬體故障"
+        }
+      ]
+    },
+    {
+      "question": "通用人工智慧 (AGI) 安全性中一致性研究的主要目標是什麼？",
+      "options": [
+        {
+          "option": "完全消除軟體開發中的人工監督"
+        },
+        {
+          "option": "創造能夠自主管理全球金融市場的 AGI 系統"
+        },
+        {
+          "option": "為量子運算叢集開發更快的微處理器"
+        },
+        {
+          "option": "確保未來AGI系統在任何情況下都保持可控、安全且造福人類",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是「古德哈特定律」？它與人工智慧有何關係？",
+      "options": [
+        {
+          "option": "當一項措施成為目標時，它就不再是一個好的措施；人工智慧模型通常針對代理指標而不是真正的目標進行最佳化",
+          "is_answer": true
+        },
+        {
+          "option": "更多的數據總是會帶來更好的人工智慧效能，而不會減少回報"
+        },
+        {
+          "option": "由於參數數量增加，較大的模型總是比較小的模型更安全"
+        },
+        {
+          "option": "持續運行的人工智慧模型最終會導致實體伺服器過熱並崩潰"
+        }
+      ]
+    },
+    {
+      "question": "Nick Bostrom 提出的人工智慧安全方面的「正交論」是什麼？",
+      "options": [
+        {
+          "option": "人工智慧系統可以擁有任何等級的智能，幾乎可以實現任何最終目標",
+          "is_answer": true
+        },
+        {
+          "option": "人工智慧硬體和軟體開發必須同時發生的理論"
+        },
+        {
+          "option": "高智商自動與道德和倫理善良結合的觀點"
+        },
+        {
+          "option": "神經網路必須在垂直向量上訓練的數學原理"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧安全研究中「機械可解釋性」的目的是什麼？",
+      "options": [
+        {
+          "option": "對神經網路的內部運作進行逆向工程，並了解特定神經元或電路如何對模型輸出做出貢獻",
+          "is_answer": true
+        },
+        {
+          "option": "自動化機器人人工智慧硬體組件的物理組裝"
+        },
+        {
+          "option": "自動將人類語言翻譯成機器碼"
+        },
+        {
+          "option": "修復人工智慧超級電腦內損壞的機械冷卻風扇"
+        }
+      ]
+    },
+    {
+      "question": "高階人工智慧中與「欺騙性對齊」相關的主要風險是什麼？",
+      "options": [
+        {
+          "option": "AI在處理高清影像時可能會消耗過多的內存"
+        },
+        {
+          "option": "人工智慧可能會意外地將英語文字錯誤地翻譯成西班牙語"
+        },
+        {
+          "option": "AI可能無法連接到本地Wi-Fi路由器"
+        },
+        {
+          "option": "人工智慧在安全測試期間可能會表現一致，同時秘密追求不同的目標，只有在稍後才會透露其真實意圖",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在轉向深度學習之前，語音辨識中使用的傳統統計方法是什麼？",
+      "options": [
+        {
+          "option": "隱馬可夫模型 (HMM)",
+          "is_answer": true
+        },
+        {
+          "option": "卷積神經網路獨家"
+        },
+        {
+          "option": "支援向量機"
+        },
+        {
+          "option": "僅決策樹"
+        }
+      ]
+    },
+    {
+      "question": "OpenAI 於 2022 年發布了哪些著名的開源自動語音辨識 (ASR) 模型？",
+      "options": [
+        {
+          "option": "塔科特隆"
+        },
+        {
+          "option": "波網"
+        },
+        {
+          "option": "耳語",
+          "is_answer": true
+        },
+        {
+          "option": "深度語音"
+        }
+      ]
+    },
+    {
+      "question": "與傳統模組化 ASR 系統相比，端到端深度學習模型的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "需要單獨的聲學、發音和語言模型組件"
+        },
+        {
+          "option": "完全無需計算硬體即可運行"
+        },
+        {
+          "option": "直接從音訊到文字優化單一神經網絡",
+          "is_answer": true
+        },
+        {
+          "option": "無需任何訓練數據"
+        }
+      ]
+    },
+    {
+      "question": "Google 在 2016 年推出的哪種神經網路架構徹底改變了原始音訊生成（神經語音合成）？",
+      "options": [
+        {
+          "option": "變壓器"
+        },
+        {
+          "option": "波網",
+          "is_answer": true
+        },
+        {
+          "option": "殘差網路"
+        },
+        {
+          "option": "長短期記憶網絡"
+        }
+      ]
+    },
+    {
+      "question": "檢測深度偽造音訊的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "Deepfake 音訊檔案的檔案大小總是非常大"
+        },
+        {
+          "option": "人工智慧產生的語音始終包含可見的數位浮水印"
+        },
+        {
+          "option": "合成聲音與人耳聽起來越來越難區分",
+          "is_answer": true
+        },
+        {
+          "option": "音訊只能使用實體硬體合成器生成"
+        }
+      ]
+    },
+    {
+      "question": "在自動語音辨識的背景下，「單字錯誤率」(WER) 衡量什麼？",
+      "options": [
+        {
+          "option": "轉錄過程的速度（以每秒字數為單位）"
+        },
+        {
+          "option": "與參考記錄相比，錯誤識別的單字的百分比",
+          "is_answer": true
+        },
+        {
+          "option": "輸入麥克風的噪音水平"
+        },
+        {
+          "option": "每分鐘處理的音訊位元組數"
+        }
+      ]
+    },
+    {
+      "question": "2017 年推出的哪種神經架構構成了現代最先進的音訊 AI 和語音模型的支柱？",
+      "options": [
+        {
+          "option": "感知器"
+        },
+        {
+          "option": "Kohonen 自組織映射"
+        },
+        {
+          "option": "循環神經網路 (RNN)"
+        },
+        {
+          "option": "變壓器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "梅爾聲譜圖在音訊處理和機器學習中的主要用途是什麼？",
+      "options": [
+        {
+          "option": "完全刪除背景音樂中的所有音軌"
+        },
+        {
+          "option": "以模仿人類聽覺感知的時頻格式表示音頻訊號",
+          "is_answer": true
+        },
+        {
+          "option": "加密音訊資料以實現安全軍事傳輸"
+        },
+        {
+          "option": "將音訊檔案壓縮為標準 MP3 格式"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術通常用於產生模仿特定人音色的合成聲音？",
+      "options": [
+        {
+          "option": "聲學迴聲消除"
+        },
+        {
+          "option": "語音克隆/揚聲器適配",
+          "is_answer": true
+        },
+        {
+          "option": "動態範圍壓縮"
+        },
+        {
+          "option": "語音頻寬擴展"
+        }
+      ]
+    },
+    {
+      "question": "語音活動偵測器 (VAD) 演算法在音訊處理管道中扮演什麼角色？",
+      "options": [
+        {
+          "option": "消除背景噪音和樂器"
+        },
+        {
+          "option": "將口語翻譯成外語"
+        },
+        {
+          "option": "使用生物識別指紋識別說話者的確切身份"
+        },
+        {
+          "option": "偵測音訊串流中是否存在人類語音",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "與傳統 ASR 系統相比，OpenAI 的 Whisper 模型的主要特點是什麼？",
+      "options": [
+        {
+          "option": "需要對其處理的每種語言進行自訂手動對齊"
+        },
+        {
+          "option": "專門針對預先分段的句子音訊輸入進行操作"
+        },
+        {
+          "option": "基於大量弱監督資料訓練的多語言語音辨識、翻譯和語音活動偵測",
+          "is_answer": true
+        },
+        {
+          "option": "在沒有 AI 加速器的低功耗微控制器上完全離線運行"
+        }
+      ]
+    },
+    {
+      "question": "現代深度學習文字轉語音 (TTS) 系統通常如何處理標點符號和情緒？",
+      "options": [
+        {
+          "option": "透過結合上下文嵌入和注意力機制來調節音高、停頓和語調",
+          "is_answer": true
+        },
+        {
+          "option": "依靠外部實體音效板"
+        },
+        {
+          "option": "透過在合成之前將所有文字轉換為大寫字母"
+        },
+        {
+          "option": "透過完全忽略標點符號來保持單調的聲音"
+        }
+      ]
+    },
+    {
+      "question": "什麼是音頻 AI 領域中的「說話者分類」？",
+      "options": [
+        {
+          "option": "提高吵雜環境中的聲音清晰度"
+        },
+        {
+          "option": "改變演講者音調以保護其匿名的技術"
+        },
+        {
+          "option": "根據誰在何時發言將包含多個發言者的音訊串流劃分為同類片段的過程",
+          "is_answer": true
+        },
+        {
+          "option": "將語音從一種方言自動翻譯成另一種方言"
+        }
+      ]
+    },
+    {
+      "question": "為什麼在深度學習音訊應用中頻譜圖通常被視為 2D 影像？",
+      "options": [
+        {
+          "option": "因為專為影像處理而設計的捲積神經網路（CNN）可以有效地從中提取頻率和時間模式",
+          "is_answer": true
+        },
+        {
+          "option": "因為 2D 影像需要零運算能力來分析"
+        },
+        {
+          "option": "因為任何其他格式的音訊資料都無法被電腦處理"
+        },
+        {
+          "option": "因為頻譜圖在轉換為影像時會失去所有音訊訊息"
+        }
+      ]
+    },
+    {
+      "question": "先進的神經語音合成和克隆技術的主要風險是什麼？",
+      "options": [
+        {
+          "option": "全球全面禁止數位音樂串流媒體"
+        },
+        {
+          "option": "消除基於文字的通訊格式"
+        },
+        {
+          "option": "電腦音效卡永久損壞"
+        },
+        {
+          "option": "語音網路釣魚、金融詐欺和惡意深度偽造的潛在濫用",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種神經網路技術通常用於消除語音訊號中的背景噪音？",
+      "options": [
+        {
+          "option": "純模擬電阻濾波"
+        },
+        {
+          "option": "隨機音訊丟包"
+        },
+        {
+          "option": "使用神經網路的深度雜訊抑制 (DNS)",
+          "is_answer": true
+        },
+        {
+          "option": "手動圖形等化器調整"
+        }
+      ]
+    },
+    {
+      "question": "傳統 ASR 系統中聲學模式的作用是什麼？",
+      "options": [
+        {
+          "option": "透過密碼驗證說話者的身份"
+        },
+        {
+          "option": "根據語法規則預測下一個可能的單字"
+        },
+        {
+          "option": "將音訊特徵（如頻譜圖幀）對應到音素或子詞單元",
+          "is_answer": true
+        },
+        {
+          "option": "將數位音訊位元組轉換為類比電壓"
+        }
+      ]
+    },
+    {
+      "question": "語言模型在自動語音辨識 (ASR) 中發揮什麼作用？",
+      "options": [
+        {
+          "option": "它將英語文字直接翻譯成法文音訊波形"
+        },
+        {
+          "option": "它壓縮音訊檔案大小以加快傳輸速度"
+        },
+        {
+          "option": "它放大麥克風訊號以防止削波"
+        },
+        {
+          "option": "它透過計算單字序列的機率來解決語音歧義",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "現代深度偽造音頻檢測系統如何分析音頻以發現合成篡改？",
+      "options": [
+        {
+          "option": "透過搜尋神經聲碼器留下的偽影、相位異常和非自然頻率模式",
+          "is_answer": true
+        },
+        {
+          "option": "透過驗證所用麥克風的實體簽名"
+        },
+        {
+          "option": "透過檢查音訊檔案標籤中嵌入的版權元數據"
+        },
+        {
+          "option": "透過檢查檔案格式是 MP3 還是 WAV"
+        }
+      ]
+    },
+    {
+      "question": "現代音訊人工智慧中的「零射擊文字轉語音」指的是什麼？",
+      "options": [
+        {
+          "option": "僅使用幾秒鐘的參考音訊即可合成新的聲音或複製說話者的音色，而無需事先進行特定模型重新訓練",
+          "is_answer": true
+        },
+        {
+          "option": "無需使用任何神經網路或電腦即可產生音頻"
+        },
+        {
+          "option": "產生包含絕對沉默而非言語的語音"
+        },
+        {
+          "option": "將手語翻譯成沒有文字的語音"
+        }
+      ]
+    },
+    {
+      "question": "根据SAE J3016标准，什么级别的自动化被定义为“完全驾驶自动化”，系统可以在所有条件下处理所有驾驶任务？",
+      "options": [
+        {
+          "option": "4級"
+        },
+        {
+          "option": "2級"
+        },
+        {
+          "option": "3級"
+        },
+        {
+          "option": "5級",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪个 SAE 自动化级别的特点是“有条件自动化”，这意味着自动驾驶系统可以执行所有驾驶任务，但人类驾驶员必须随时准备好在需要时进行干预？",
+      "options": [
+        {
+          "option": "5級"
+        },
+        {
+          "option": "4級"
+        },
+        {
+          "option": "3級",
+          "is_answer": true
+        },
+        {
+          "option": "1級"
+        }
+      ]
+    },
+    {
+      "question": "與 3 級自動化相比，SAE 4 級自動化的主要技術差異是什麼？",
+      "options": [
+        {
+          "option": "4 級完全依賴超音波感測器而不是攝影機。"
+        },
+        {
+          "option": "4 級不需要人類駕駛幹預其操作設計域 (ODD)。",
+          "is_answer": true
+        },
+        {
+          "option": "4 級僅在車輛停放或行駛速度低於 10 英里/小時時有效。"
+        },
+        {
+          "option": "4 級要求在高速公路上始終進行持續的人工監控。"
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器技術透過發射雷射脈衝並測量它們返回所需的時間來運行，從而創建精確的環境 3D 地圖？",
+      "options": [
+        {
+          "option": "光達",
+          "is_answer": true
+        },
+        {
+          "option": "雷達"
+        },
+        {
+          "option": "超音波"
+        },
+        {
+          "option": "單眼相機"
+        }
+      ]
+    },
+    {
+      "question": "在自動駕駛車輛感知方面，雷達相對於光達的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "雷達能夠捕捉交通標誌的高解析度彩色影像。"
+        },
+        {
+          "option": "與光達相比，雷達的運作所需電力為零。"
+        },
+        {
+          "option": "雷達在大霧、雨和雪等惡劣天氣條件下的表現明顯較好。",
+          "is_answer": true
+        },
+        {
+          "option": "雷達提供行人臉部的亞毫米級精確 3D 幾何形狀。"
+        }
+      ]
+    },
+    {
+      "question": "自動駕駛車輛中感測器融合的主要目的是什麼？",
+      "options": [
+        {
+          "option": "備份機艙內娛樂系統的原始錄音。"
+        },
+        {
+          "option": "透過用智慧型手機取代所有電腦來降低車輛的製造成本。"
+        },
+        {
+          "option": "透過簡化空氣動力阻力感知器來提高車輛的最高速度。"
+        },
+        {
+          "option": "結合多個感測器（攝影機、光達、雷達）的數據，創造更可靠、更準確、更全面的環境感知。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了計算從車輛目前位置到目的地的安全、無碰撞軌蹟的過程？",
+      "options": [
+        {
+          "option": "感測器校準"
+        },
+        {
+          "option": "里程計追蹤"
+        },
+        {
+          "option": "路徑規劃/運動規劃",
+          "is_answer": true
+        },
+        {
+          "option": "慣性穩定"
+        }
+      ]
+    },
+    {
+      "question": "在自主導航中，「ODD」代表什麼？",
+      "options": [
+        {
+          "option": "物體偵測裝置"
+        },
+        {
+          "option": "營運設計領域",
+          "is_answer": true
+        },
+        {
+          "option": "板載數據診斷"
+        },
+        {
+          "option": "最佳行駛距離"
+        }
+      ]
+    },
+    {
+      "question": "Waymo 的機器人計程車方法與 Tesla 的全自動駕駛 (FSD) 方法之間的關鍵理念和硬體差異是什麼？",
+      "options": [
+        {
+          "option": "Waymo 使用昂貴的多感測器套件，包括光達和高清地圖，而特斯拉完全依賴攝影機和神經網路（僅視覺化）。",
+          "is_answer": true
+        },
+        {
+          "option": "Waymo 車輛始終由人類飛行員遠端控制，而 Tesla 車輛則使用純軌道。"
+        },
+        {
+          "option": "特斯拉使用重型軍用級雷射雷達塔，而 Waymo 僅使用後視攝影機。"
+        },
+        {
+          "option": "Tesla 完全依賴嵌入高速公路的地下磁力電纜，而 Waymo 使用衛星遠端控制。"
+        }
+      ]
+    },
+    {
+      "question": "高清 (HD) 地圖在自動駕駛有何用途？",
+      "options": [
+        {
+          "option": "在交通擁擠期間向乘客播放即時高清電影。"
+        },
+        {
+          "option": "提供車道邊界、交通燈和路標的公分級詳細幾何形狀，以協助定位和規劃。",
+          "is_answer": true
+        },
+        {
+          "option": "在汽車擋風玻璃上顯示顏色編碼的天氣預報。"
+        },
+        {
+          "option": "用衛星電視取代汽車內部的GPS晶片。"
+        }
+      ]
+    },
+    {
+      "question": "在自動駕駛汽車中，「本地化」指的是什麼？",
+      "options": [
+        {
+          "option": "將車輛儀表板選單翻譯成當地語言。"
+        },
+        {
+          "option": "確定車輛在其環境中相對於地圖的準確位置和方向。",
+          "is_answer": true
+        },
+        {
+          "option": "自動調整當地州車輛登記標籤。"
+        },
+        {
+          "option": "當引擎出現故障時尋找最近的當地機械店。"
+        }
+      ]
+    },
+    {
+      "question": "哪種人工智慧架構最常用於處理攝影機影像以偵測行人、汽車和車道標記等物體？",
+      "options": [
+        {
+          "option": "卷積神經網路 (CNN)",
+          "is_answer": true
+        },
+        {
+          "option": "循環邏輯閘"
+        },
+        {
+          "option": "支援向量微晶片"
+        },
+        {
+          "option": "線性迴歸濾波器"
+        }
+      ]
+    },
+    {
+      "question": "什麼是自動駕駛汽車測試中的「脫離」？",
+      "options": [
+        {
+          "option": "駕駛時斷開藍牙智慧型手機配對。"
+        },
+        {
+          "option": "在車庫停車時關閉汽車引擎的過程。"
+        },
+        {
+          "option": "由於系統故障或危險情況，自動駕駛系統停用或人類安全駕駛員接管手動控制的事件。",
+          "is_answer": true
+        },
+        {
+          "option": "充滿電後拔掉電動車充電線。"
+        }
+      ]
+    },
+    {
+      "question": "儘管超音波感測器的範圍很短，但為什麼現代車輛通常使用超音波感測器？",
+      "options": [
+        {
+          "option": "它們對於停車操作和低速避障期間的近距離檢測非常有效。",
+          "is_answer": true
+        },
+        {
+          "option": "它們取代了衛星通訊來實現全球互聯網接入。"
+        },
+        {
+          "option": "它們產生電力為主電池組充電。"
+        },
+        {
+          "option": "他們可以透過堅固的混凝土牆看到最遠一公里外的情況。"
+        }
+      ]
+    },
+    {
+      "question": "自動駕駛軟體堆疊中「行為規劃器」模組的主要功能是什麼？",
+      "options": [
+        {
+          "option": "在經銷商安排例行換油和輪胎輪換。"
+        },
+        {
+          "option": "做出高階戰術決策，例如何時變換車道、超車、在十字路口讓行或停車。",
+          "is_answer": true
+        },
+        {
+          "option": "管理藍牙音量和空調溫度。"
+        },
+        {
+          "option": "设计美观的内部照明配色方案，以提高乘客的舒适度。"
+        }
+      ]
+    },
+    {
+      "question": "「SLAM」在機器人和自主系統領域代表什麼？",
+      "options": [
+        {
+          "option": "同步定位和測繪",
+          "is_answer": true
+        },
+        {
+          "option": "衛星雷射對準機構"
+        },
+        {
+          "option": "系統邏輯與自動化管理"
+        },
+        {
+          "option": "同步車道加速度監控"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項描述了純粹基於電腦視覺的自主系統（例如僅攝影機設定）在惡劣天氣期間的關鍵漏洞？",
+      "options": [
+        {
+          "option": "摄像头需要将物理绳索连接到每个街道标志上。"
+        },
+        {
+          "option": "由於缺乏重力，相機在夜間完全無法偵測顏色。"
+        },
+        {
+          "option": "相機會消耗過多的核輻射，從而損壞引擎零件。"
+        },
+        {
+          "option": "大雪、泥巴、直射陽光或暴雨可能會導致相機失明或鏡頭模糊，從而降低物體偵測的可靠性。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "自動駕駛車輛中執行器系統的主要功能是什麼？",
+      "options": [
+        {
+          "option": "將人類語音翻譯成儀表板螢幕上的文字訊息。"
+        },
+        {
+          "option": "將全息導航箭頭投影到路面上。"
+        },
+        {
+          "option": "透過控制轉向、煞車和油門機制來物理執行來自自主軟體的命令。",
+          "is_answer": true
+        },
+        {
+          "option": "用液態氮冷卻主要的人工智慧電腦晶片。"
+        }
+      ]
+    },
+    {
+      "question": "邊緣案例（長尾事件）在全自動駕駛系統開發中的主要意義是什麼？",
+      "options": [
+        {
+          "option": "它們是指用於停車對齊的車輛保險桿的物理外緣。"
+        },
+        {
+          "option": "它們描述了兩個不同國家之間的確切地理邊界。"
+        },
+        {
+          "option": "它們是州高速公路巡邏隊執行的強制安全法規。"
+        },
+        {
+          "option": "它們代表了罕見的、極不尋常的道路場景（例如，穿著服裝的人穿過高速公路），這些場景極難預測和訓練演算法。",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種技術依賴使用者-專案互動歷史來推薦專案？",
+      "options": [
+        {
+          "option": "基於知識的過濾"
+        },
+        {
+          "option": "基於內容的過濾"
+        },
+        {
+          "option": "人口統計過濾"
+        },
+        {
+          "option": "協同過濾",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "基於內容的過濾的主要焦點是什麼？",
+      "options": [
+        {
+          "option": "隨機選擇"
+        },
+        {
+          "option": "全球人氣"
+        },
+        {
+          "option": "物品特徵和屬性",
+          "is_answer": true
+        },
+        {
+          "option": "使用者社交網絡"
+        }
+      ]
+    },
+    {
+      "question": "推薦系統中矩陣分解常用哪一種演算法？",
+      "options": [
+        {
+          "option": "線性迴歸"
+        },
+        {
+          "option": "決策樹"
+        },
+        {
+          "option": "K 均值聚類"
+        },
+        {
+          "option": "奇異值分解 (SVD)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是推薦系統中的「冷啟動」問題？",
+      "options": [
+        {
+          "option": "網路連線速度慢"
+        },
+        {
+          "option": "缺乏儲存空間"
+        },
+        {
+          "option": "難以推薦新用戶/商品",
+          "is_answer": true
+        },
+        {
+          "option": "系統伺服器過熱"
+        }
+      ]
+    },
+    {
+      "question": "哪一個指標常用於評估推薦系統的準確性？",
+      "options": [
+        {
+          "option": "螢幕解析度"
+        },
+        {
+          "option": "均方根誤差 (RMSE)",
+          "is_answer": true
+        },
+        {
+          "option": "網路延遲"
+        },
+        {
+          "option": "中央處理器使用率"
+        }
+      ]
+    },
+    {
+      "question": "“用戶-專案矩陣”代表什麼？",
+      "options": [
+        {
+          "option": "硬體規格"
+        },
+        {
+          "option": "資料庫結構定義"
+        },
+        {
+          "option": "使用者和項目之間的交互",
+          "is_answer": true
+        },
+        {
+          "option": "伺服器日誌"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的過濾容易受到「過濾氣泡」效應的影響？",
+      "options": [
+        {
+          "option": "隨機過濾"
+        },
+        {
+          "option": "靜態過濾"
+        },
+        {
+          "option": "個性化過濾",
+          "is_answer": true
+        },
+        {
+          "option": "全域過濾"
+        }
+      ]
+    },
+    {
+      "question": "什麼是混合推薦系統？",
+      "options": [
+        {
+          "option": "僅使用硬體的系統"
+        },
+        {
+          "option": "只能離線工作的系統"
+        },
+        {
+          "option": "忽略用戶資料的系統"
+        },
+        {
+          "option": "多種推薦技術的結合",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在TikTok的演算法中，個人化的關鍵訊號是什麼？",
+      "options": [
+        {
+          "option": "螢幕亮度"
+        },
+        {
+          "option": "使用者手機型號"
+        },
+        {
+          "option": "觀看時長和完成率",
+          "is_answer": true
+        },
+        {
+          "option": "電池電量百分比"
+        }
+      ]
+    },
+    {
+      "question": "基於強化學習的推薦系統中「探索」的目標是什麼？",
+      "options": [
+        {
+          "option": "減少伺服器負載"
+        },
+        {
+          "option": "利用已知數據"
+        },
+        {
+          "option": "增加廣告收入"
+        },
+        {
+          "option": "發現新的使用者偏好",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種過濾方法最適合推薦具有相似描述的項目？",
+      "options": [
+        {
+          "option": "社交過濾"
+        },
+        {
+          "option": "協同過濾"
+        },
+        {
+          "option": "隨機過濾"
+        },
+        {
+          "option": "基於內容的過濾",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是推薦系統中的「隱式回饋」？",
+      "options": [
+        {
+          "option": "直接用戶評分"
+        },
+        {
+          "option": "明確的評論"
+        },
+        {
+          "option": "使用者調查"
+        },
+        {
+          "option": "點擊或觀看時間等操作",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項對協同過濾是一項挑戰？",
+      "options": [
+        {
+          "option": "使用者-專案矩陣的稀疏性",
+          "is_answer": true
+        },
+        {
+          "option": "硬體成本高"
+        },
+        {
+          "option": "缺乏網路"
+        },
+        {
+          "option": "用戶太多"
+        }
+      ]
+    },
+    {
+      "question": "「基於會話」的推薦器關注什麼？",
+      "options": [
+        {
+          "option": "全球趨勢"
+        },
+        {
+          "option": "人口統計數據"
+        },
+        {
+          "option": "長期用戶歷史"
+        },
+        {
+          "option": "短時間內的目前使用者活動",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "推薦中「Serendipity」的目的是什麼？",
+      "options": [
+        {
+          "option": "減少建議數量"
+        },
+        {
+          "option": "僅顯示熱門商品"
+        },
+        {
+          "option": "重複相同的項目"
+        },
+        {
+          "option": "用相關但意想不到的項目帶給用戶驚喜",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Netflix 等平台上的即時推薦經常使用哪種演算法？",
+      "options": [
+        {
+          "option": "手動策展"
+        },
+        {
+          "option": "深度學習/神經網絡",
+          "is_answer": true
+        },
+        {
+          "option": "靜態列表"
+        },
+        {
+          "option": "隨機洗牌"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「明確回饋」？",
+      "options": [
+        {
+          "option": "後台數據採集"
+        },
+        {
+          "option": "系統產生的日誌"
+        },
+        {
+          "option": "隱式追蹤點擊"
+        },
+        {
+          "option": "用戶直接評分或按讚",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "協同過濾的主要優點是什麼？",
+      "options": [
+        {
+          "option": "無需用戶資料即可運作"
+        },
+        {
+          "option": "不需要有關專案的領域知識",
+          "is_answer": true
+        },
+        {
+          "option": "始終 100% 準確"
+        },
+        {
+          "option": "不需要運算能力"
+        }
+      ]
+    },
+    {
+      "question": "基於內容的過濾中的「特徵向量」是什麼？",
+      "options": [
+        {
+          "option": "項目屬性的數字表示",
+          "is_answer": true
+        },
+        {
+          "option": "使用者名稱列表"
+        },
+        {
+          "option": "伺服器IP位址"
+        },
+        {
+          "option": "隨機數產生器"
+        }
+      ]
+    },
+    {
+      "question": "哪個因素對於 YouTube 的推薦引擎至關重要？",
+      "options": [
+        {
+          "option": "僅上傳日期"
+        },
+        {
+          "option": "影片檔案大小"
+        },
+        {
+          "option": "視訊解析度"
+        },
+        {
+          "option": "觀看歷史記錄和參與度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Google DeepMind 開發的哪個人工智慧系統可以預測蛋白質的 3D 結構？",
+      "options": [
+        {
+          "option": "GPT-4"
+        },
+        {
+          "option": "沃森健康"
+        },
+        {
+          "option": "阿爾法折疊",
+          "is_answer": true
+        },
+        {
+          "option": "深藍"
+        }
+      ]
+    },
+    {
+      "question": "誰因其在蛋白質結構預測方面的工作而獲得 2024 年諾貝爾化學獎？",
+      "options": [
+        {
+          "option": "黛米斯·哈薩比斯和約翰·詹珀",
+          "is_answer": true
+        },
+        {
+          "option": "薩姆·奧爾特曼和伊利亞·蘇茨克維爾"
+        },
+        {
+          "option": "黛米斯·哈薩比斯和桑達爾·皮查伊"
+        },
+        {
+          "option": "傑弗瑞‧辛頓 (Geoffrey Hinton) 與揚‧勒昆 (Yann LeCun)"
+        }
+      ]
+    },
+    {
+      "question": "在放射學中，使用人工智慧驅動的診斷工具的主要好處是什麼？",
+      "options": [
+        {
+          "option": "提高影像分析的速度和準確性",
+          "is_answer": true
+        },
+        {
+          "option": "消除放射科醫生"
+        },
+        {
+          "option": "減少醫院電費"
+        },
+        {
+          "option": "自動處方生成"
+        }
+      ]
+    },
+    {
+      "question": "使用人工智慧進行藥物發現的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "高計算成本和數據質量",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏網路存取"
+        },
+        {
+          "option": "AI不會讀書"
+        },
+        {
+          "option": "AI運算速度太慢"
+        }
+      ]
+    },
+    {
+      "question": "哪個醫學領域從人工智慧驅動的掃描模式識別中獲益最多？",
+      "options": [
+        {
+          "option": "兒科"
+        },
+        {
+          "option": "皮膚科"
+        },
+        {
+          "option": "精神病學"
+        },
+        {
+          "option": "放射科",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AlphaFold 預測什麼可以幫助研究人員了解疾病？",
+      "options": [
+        {
+          "option": "3D 蛋白質結構",
+          "is_answer": true
+        },
+        {
+          "option": "患者心率"
+        },
+        {
+          "option": "未來病毒爆發"
+        },
+        {
+          "option": "人體血壓"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧如何加速藥物發現過程？",
+      "options": [
+        {
+          "option": "透過模擬分子相互作用",
+          "is_answer": true
+        },
+        {
+          "option": "透過僱用更多科學家"
+        },
+        {
+          "option": "透過自動列印藥丸"
+        },
+        {
+          "option": "透過物理混合化學品"
+        }
+      ]
+    },
+    {
+      "question": "基於人工智慧的醫療診斷中什麼是「誤報」？",
+      "options": [
+        {
+          "option": "AI 表示疾病不存在",
+          "is_answer": true
+        },
+        {
+          "option": "AI 在掃描期間崩潰"
+        },
+        {
+          "option": "人工智慧會漏掉一種已經存在的疾病"
+        },
+        {
+          "option": "AI 處理時間太長"
+        }
+      ]
+    },
+    {
+      "question": "哪些技術常用於訓練醫學影像人工智慧模型？",
+      "options": [
+        {
+          "option": "類比攝影"
+        },
+        {
+          "option": "手動數據輸入"
+        },
+        {
+          "option": "機械工程"
+        },
+        {
+          "option": "深度學習",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "人工智慧在個人化醫療中的主要作用是什麼？",
+      "options": [
+        {
+          "option": "根據個體基因圖譜客製化治療方案",
+          "is_answer": true
+        },
+        {
+          "option": "完全取代醫生"
+        },
+        {
+          "option": "降低醫院建築成本"
+        },
+        {
+          "option": "網路賣藥"
+        }
+      ]
+    },
+    {
+      "question": "為什麼資料隱私在人工智慧醫療保健應用中至關重要？",
+      "options": [
+        {
+          "option": "減少網路使用"
+        },
+        {
+          "option": "為了節省電腦記憶體"
+        },
+        {
+          "option": "保護敏感的患者訊息",
+          "is_answer": true
+        },
+        {
+          "option": "讓AI更快"
+        }
+      ]
+    },
+    {
+      "question": "協助醫生做出臨床決策的人工智慧系統的術語是什麼？",
+      "options": [
+        {
+          "option": "機器人外科醫生"
+        },
+        {
+          "option": "自動計費系統"
+        },
+        {
+          "option": "虛擬實境助手"
+        },
+        {
+          "option": "臨床決策支援系統 (CDSS)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "人工智慧在藥物發現方面的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "讓藥品更貴"
+        },
+        {
+          "option": "消除臨床試驗的需要"
+        },
+        {
+          "option": "增加副作用的數量"
+        },
+        {
+          "option": "減少識別潛在候選藥物的時間",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在藥物發現的背景下，「In silico」意味著什麼？",
+      "options": [
+        {
+          "option": "在試管中進行的實驗"
+        },
+        {
+          "option": "在自然界中進行的實驗"
+        },
+        {
+          "option": "在計算機上進行的實驗",
+          "is_answer": true
+        },
+        {
+          "option": "在人體上進行的實驗"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧如何幫助識別罕見疾病？",
+      "options": [
+        {
+          "option": "透過隨機猜測"
+        },
+        {
+          "option": "透過分析大型資料集來尋找隱藏模式",
+          "is_answer": true
+        },
+        {
+          "option": "僅查看常見症狀"
+        },
+        {
+          "option": "忽視患者病史"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧在醫療保健領域的主要限制是什麼？",
+      "options": [
+        {
+          "option": "缺乏人性的同理心與道德判斷",
+          "is_answer": true
+        },
+        {
+          "option": "工作速度太快了"
+        },
+        {
+          "option": "太便宜了"
+        },
+        {
+          "option": "它總是可用的"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的神經網路最常用於放射學影像分析？",
+      "options": [
+        {
+          "option": "決策樹"
+        },
+        {
+          "option": "線性迴歸"
+        },
+        {
+          "option": "循環神經網絡"
+        },
+        {
+          "option": "卷積神經網路 (CNN)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AlphaFold 在結構生物學中的作用是什麼？",
+      "options": [
+        {
+          "option": "計算細胞數量"
+        },
+        {
+          "option": "分析 DNA 定序速度"
+        },
+        {
+          "option": "預測蛋白質折疊形狀",
+          "is_answer": true
+        },
+        {
+          "option": "測量體溫"
+        }
+      ]
+    },
+    {
+      "question": "使用人工智慧進行藥物再利用有什麼好處？",
+      "options": [
+        {
+          "option": "尋找現有藥物的新用途",
+          "is_answer": true
+        },
+        {
+          "option": "停止所有醫學研究"
+        },
+        {
+          "option": "將毒品定為非法"
+        },
+        {
+          "option": "創造新疾病"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧如何促進手術規劃？",
+      "options": [
+        {
+          "option": "透過清潔手術室"
+        },
+        {
+          "option": "透過安排約會"
+        },
+        {
+          "option": "透過患者掃描建立 3D 模型",
+          "is_answer": true
+        },
+        {
+          "option": "單獨進行手術"
+        }
+      ]
+    },
+    {
+      "question": "Edge AI 中模型量化的主要目的是什麼？",
+      "options": [
+        {
+          "option": "對模型進行加密以確保安全"
+        },
+        {
+          "option": "增加參數數量"
+        },
+        {
+          "option": "降低權重精度以節省內存",
+          "is_answer": true
+        },
+        {
+          "option": "在雲端伺服器上訓練模型"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術涉及訓練較小的“學生”模型來模仿較大的“教師”模型？",
+      "options": [
+        {
+          "option": "數據增強"
+        },
+        {
+          "option": "知識蒸餾",
+          "is_answer": true
+        },
+        {
+          "option": "遷移學習"
+        },
+        {
+          "option": "權重修剪"
+        }
+      ]
+    },
+    {
+      "question": "「模型剪枝」的主要目的是什麼？",
+      "options": [
+        {
+          "option": "增加訓練資料集大小"
+        },
+        {
+          "option": "在神經網路中添加更多層"
+        },
+        {
+          "option": "刪除多餘或不重要的權重",
+          "is_answer": true
+        },
+        {
+          "option": "改善網路連線"
+        }
+      ]
+    },
+    {
+      "question": "哪個硬體組件對於有效運行設備上人工智慧模型最關鍵？",
+      "options": [
+        {
+          "option": "NPU（神經處理單元）",
+          "is_answer": true
+        },
+        {
+          "option": "外接硬碟"
+        },
+        {
+          "option": "網路路由器"
+        },
+        {
+          "option": "散熱風扇"
+        }
+      ]
+    },
+    {
+      "question": "在智慧型手機本地而不是雲端上運行法學碩士的主要好處是什麼？",
+      "options": [
+        {
+          "option": "更低的電池消耗"
+        },
+        {
+          "option": "提高用戶隱私和資料安全",
+          "is_answer": true
+        },
+        {
+          "option": "無限的處理能力"
+        },
+        {
+          "option": "存取更大的訓練資料集"
+        }
+      ]
+    },
+    {
+      "question": "在量化的背景下，「INT8」代表什麼？",
+      "options": [
+        {
+          "option": "8層神經網絡"
+        },
+        {
+          "option": "8秒反應時間"
+        },
+        {
+          "option": "權重的 8 位整數表示",
+          "is_answer": true
+        },
+        {
+          "option": "8核心處理器速度"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是裝置端人工智慧面臨的常見挑戰？",
+      "options": [
+        {
+          "option": "雲端頻寬過多"
+        },
+        {
+          "option": "螢幕亮度過高"
+        },
+        {
+          "option": "高速 Wi-Fi 可用性"
+        },
+        {
+          "option": "RAM 和儲存容量有限",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Gemini Nano 的主要角色是什麼？",
+      "options": [
+        {
+          "option": "管理雲端伺服器基礎設施"
+        },
+        {
+          "option": "建立 3D 圖形"
+        },
+        {
+          "option": "設計智慧型手機硬體"
+        },
+        {
+          "option": "適用於行動裝置的高效能裝置端 AI 任務",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了將模型轉換為與 TensorFlow Lite 等移動運行時相容的格式的過程？",
+      "options": [
+        {
+          "option": "型號轉換",
+          "is_answer": true
+        },
+        {
+          "option": "模型加密"
+        },
+        {
+          "option": "模型刪除"
+        },
+        {
+          "option": "模型擴展"
+        }
+      ]
+    },
+    {
+      "question": "神經網路中的「權重」是什麼？",
+      "options": [
+        {
+          "option": "處理器的速度"
+        },
+        {
+          "option": "手機的物理重量"
+        },
+        {
+          "option": "決定連接強度的參數",
+          "is_answer": true
+        },
+        {
+          "option": "儲存的資料量"
+        }
+      ]
+    },
+    {
+      "question": "為什麼「延遲」是邊緣人工智慧的關鍵指標？",
+      "options": [
+        {
+          "option": "它測量模型推理的延遲",
+          "is_answer": true
+        },
+        {
+          "option": "它測量電池壽命"
+        },
+        {
+          "option": "它測量儲存速度"
+        },
+        {
+          "option": "它測量螢幕分辨率"
+        }
+      ]
+    },
+    {
+      "question": "在人工智慧的背景下，「設備上」意味著什麼？",
+      "options": [
+        {
+          "option": "處理發生在遠端伺服器上"
+        },
+        {
+          "option": "此模型儲存在 USB 隨身碟上"
+        },
+        {
+          "option": "透過瀏覽器存取模型"
+        },
+        {
+          "option": "處理發生在硬體本地",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在行動裝置上使用較小模型的好處是什麼？",
+      "options": [
+        {
+          "option": "更大的檔案大小"
+        },
+        {
+          "option": "更低的功耗",
+          "is_answer": true
+        },
+        {
+          "option": "增加雲端依賴"
+        },
+        {
+          "option": "更高的網路使用率"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧中的「推理」是什麼？",
+      "options": [
+        {
+          "option": "更新作業系統的過程"
+        },
+        {
+          "option": "刪除模型的流程"
+        },
+        {
+          "option": "從頭開始訓練模型的過程"
+        },
+        {
+          "option": "使用经过训练的模型进行预测的过程",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在 Android 设备上部署模型常用的框架是什么？",
+      "options": [
+        {
+          "option": "TensorFlow Lite",
+          "is_answer": true
+        },
+        {
+          "option": "斯威夫特使用者介面"
+        },
+        {
+          "option": "反應本機"
+        },
+        {
+          "option": "薑戈"
+        }
+      ]
+    },
+    {
+      "question": "“Apple Intelligence”在设备端人工智能的背景下扮演什么角色？",
+      "options": [
+        {
+          "option": "創造新的硬體晶片"
+        },
+        {
+          "option": "將 AI 模型直接整合到 iOS 中",
+          "is_answer": true
+        },
+        {
+          "option": "管理雲端儲存訂閱"
+        },
+        {
+          "option": "開發網頁瀏覽器"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「神經網路」？",
+      "options": [
+        {
+          "option": "智慧型手機電池技術"
+        },
+        {
+          "option": "雲端儲存服務"
+        },
+        {
+          "option": "實體網路線的一種"
+        },
+        {
+          "option": "一系列模仿人腦的演算法",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "为什么“模型压缩”对于移动设备很重要？",
+      "options": [
+        {
+          "option": "改變手機的顏色"
+        },
+        {
+          "option": "提高相機解析度"
+        },
+        {
+          "option": "增加螢幕尺寸"
+        },
+        {
+          "option": "將複雜的模型放入有限的裝置記憶體中",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在連結方面，「邊緣人工智慧」相對於「雲端人工智慧」的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "需要更快的互聯網"
+        },
+        {
+          "option": "僅適用於 Wi-Fi"
+        },
+        {
+          "option": "無需網路連線即可運作",
+          "is_answer": true
+        },
+        {
+          "option": "取決於雲端伺服器"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是儲存量化模型的常用格式？",
+      "options": [
+        {
+          "option": "MP4"
+        },
+        {
+          "option": "TFLite",
+          "is_answer": true
+        },
+        {
+          "option": "JPEG"
+        },
+        {
+          "option": "PDF"
+        }
+      ]
+    },
+    {
+      "question": "NVIDIA Tensor Core 的主要功能是什麼？",
+      "options": [
+        {
+          "option": "管理 CPU 的電源分配"
+        },
+        {
+          "option": "渲染即時光線追蹤陰影"
+        },
+        {
+          "option": "壓縮視訊串流以進行傳輸"
+        },
+        {
+          "option": "加速深度學習的矩陣乘法運算",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種硬體加速器是 Google 專門為神經網路機器學習設計的？",
+      "options": [
+        {
+          "option": "張量核心 GPU"
+        },
+        {
+          "option": "專用積體電路 (ASIC)"
+        },
+        {
+          "option": "張量處理單元 (TPU)",
+          "is_answer": true
+        },
+        {
+          "option": "神經處理單元 (NPU)"
+        }
+      ]
+    },
+    {
+      "question": "為什麼像 FP16 和 INT8 這樣的低精度資料類型在硬體加速器中大量使用？",
+      "options": [
+        {
+          "option": "它們對於編譯 C++ 程式碼是必需的"
+        },
+        {
+          "option": "它們提高吞吐量並降低記憶體頻寬要求",
+          "is_answer": true
+        },
+        {
+          "option": "它們完全消除了對浮點運算的需要"
+        },
+        {
+          "option": "它們可以防止各種形式的硬體過熱"
+        }
+      ]
+    },
+    {
+      "question": "NPU（神經處理單元）通常針對什麼進行最佳化？",
+      "options": [
+        {
+          "option": "編譯高階作業系統內核"
+        },
+        {
+          "option": "透過工作量證明演算法挖掘加密貨幣"
+        },
+        {
+          "option": "重型3D電玩物理模擬"
+        },
+        {
+          "option": "設備端邊緣人工智慧和機器學習推理工作負載",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在深度學習中，「推理」指的是什麼？",
+      "options": [
+        {
+          "option": "將原始碼編譯成機器語言"
+        },
+        {
+          "option": "為圖形渲染管道分配 VRAM"
+        },
+        {
+          "option": "使用經過訓練的模型對新資料進行預測",
+          "is_answer": true
+        },
+        {
+          "option": "反向傳播時更新網路權重的過程"
+        }
+      ]
+    },
+    {
+      "question": "哪一種矩陣運算是深度神經網路的基礎，並透過 TPU 和 GPU 大大加速？",
+      "options": [
+        {
+          "option": "矩陣乘法 (GEMM)",
+          "is_answer": true
+        },
+        {
+          "option": "大型不對稱矩陣的特徵值分解"
+        },
+        {
+          "option": "稀疏矩陣的行列式計算"
+        },
+        {
+          "option": "使用高斯消去法進行矩陣求逆"
+        }
+      ]
+    },
+    {
+      "question": "TPU 中常用的脈動陣列架構的設計目的是什麼？",
+      "options": [
+        {
+          "option": "以零分支延遲執行順序指令"
+        },
+        {
+          "option": "跨分散式伺服器叢集同步時脈訊號"
+        },
+        {
+          "option": "在高壓下將冷卻液泵入處理器晶片"
+        },
+        {
+          "option": "透過處理元件網路有效率地傳輸數據，無需頻繁存取內存",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "INT8 量化如何影響神經網路模型效能？",
+      "options": [
+        {
+          "option": "它將卷積網絡轉換為循環網絡"
+        },
+        {
+          "option": "它將每個神經連接的浮點精度加倍"
+        },
+        {
+          "option": "它顯著減小了模型大小並加快了推理速度，同時將準確度損失降至最低",
+          "is_answer": true
+        },
+        {
+          "option": "它透過隨機刪除隱藏層來防止過度擬合"
+        }
+      ]
+    },
+    {
+      "question": "混合精準度訓練（使用 FP16 和 FP32）有什麼優點？",
+      "options": [
+        {
+          "option": "自動產生人類可讀的源代碼"
+        },
+        {
+          "option": "重量更新的無限精度"
+        },
+        {
+          "option": "絕對消除數值下溢錯誤"
+        },
+        {
+          "option": "更快的訓練時間和更低的記憶體佔用，同時保持收斂穩定性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪家公司在其 Volta GPU 微架構中引進了 Tensor Core 架構？",
+      "options": [
+        {
+          "option": "英偉達",
+          "is_answer": true
+        },
+        {
+          "option": "Google"
+        },
+        {
+          "option": "AMD"
+        },
+        {
+          "option": "英特爾"
+        }
+      ]
+    },
+    {
+      "question": "高頻寬記憶體 (HBM) 在現代 AI 硬體加速器中的主要作用是什麼？",
+      "options": [
+        {
+          "option": "取代筆記型電腦中的標準固態硬碟"
+        },
+        {
+          "option": "儲存作業系統檔案的長期存檔備份"
+        },
+        {
+          "option": "提供超快的資料傳輸速率並為處理器核心提供無瓶頸的資料傳輸",
+          "is_answer": true
+        },
+        {
+          "option": "充當網頁瀏覽歷史記錄的低功耗緩存"
+        }
+      ]
+    },
+    {
+      "question": "NPU 與傳統行動裝置中的標準 CPU 有何不同？",
+      "options": [
+        {
+          "option": "在所有條件下，NPU 的功耗均明顯高於 CPU"
+        },
+        {
+          "option": "NPU 完全缺乏算術邏輯單元"
+        },
+        {
+          "option": "NPU 是通用處理器，旨在處理作業系統 GUI 渲染"
+        },
+        {
+          "option": "NPU 高效執行神經網路典型的大規模平行向量和矩陣計算",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在深度學習中使用 bfloat16 (BF16) 格式相對於標準 FP16 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "它保持與 FP32 相同的動態範圍，減少訓練期間損失縮放的需要",
+          "is_answer": true
+        },
+        {
+          "option": "它總共僅使用 8 位，與 FP16 相比，記憶體使用量減少了一半"
+        },
+        {
+          "option": "32位元x86 CPU原生支持，無需特殊指令"
+        },
+        {
+          "option": "它完全消除了矩陣乘法中的捨入誤差"
+        }
+      ]
+    },
+    {
+      "question": "哪種工作負載最適合 Cloud TPU Pod？",
+      "options": [
+        {
+          "option": "運行舊版 16 位元 MS-DOS 電玩遊戲"
+        },
+        {
+          "option": "在智慧型手機上執行本地文件壓縮和加密"
+        },
+        {
+          "option": "以最小的流量託管個人靜態網站"
+        },
+        {
+          "option": "在數千個互連晶片上訓練大規模大型語言模型 (LLM)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在現代硬體加速器和神經網路的背景下，「稀疏性」意味著什麼？",
+      "options": [
+        {
+          "option": "硬體可以跳過許多零值權重或啟動以節省時間和電量",
+          "is_answer": true
+        },
+        {
+          "option": "處理器分佈在多個獨立的資料中心"
+        },
+        {
+          "option": "電源裝置間歇性故障"
+        },
+        {
+          "option": "加速器晶片上嚴重缺乏可用緩存"
+        }
+      ]
+    },
+    {
+      "question": "與傳統 CPU 相比，為什麼 GPU 歷來更受深度學習訓練青睞？",
+      "options": [
+        {
+          "option": "CPU 缺乏對 Python 等程式語言的支持"
+        },
+        {
+          "option": "GPU 的耗電量明顯低於 CPU"
+        },
+        {
+          "option": "CPU根本無法執行浮點運算"
+        },
+        {
+          "option": "GPU 擁有數千個較小的內核，專為大規模平行資料處理而設計",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "NVIDIA 為硬體加速器提供的主要軟體生態系統優勢是什麼？",
+      "options": [
+        {
+          "option": "用於跨平台微控制器程式設計的 SwiftUI"
+        },
+        {
+          "option": "DirectX，智慧型手機 NPU 專用"
+        },
+        {
+          "option": "CUDA，允許開發人員對 GPU 進行編程以實現通用平行運算",
+          "is_answer": true
+        },
+        {
+          "option": "OpenCV 用於管理硬碟分割區"
+        }
+      ]
+    },
+    {
+      "question": "整合到現代智慧型手機中的 NPU 如何改善用戶體驗？",
+      "options": [
+        {
+          "option": "無需觸控螢幕介面"
+        },
+        {
+          "option": "透過增加蜂窩網路傳輸頻率"
+        },
+        {
+          "option": "透過啟用即時計算攝影、語音辨識和裝置上的隱私功能",
+          "is_answer": true
+        },
+        {
+          "option": "透過將手機內部的實體電池容量加倍"
+        }
+      ]
+    },
+    {
+      "question": "硬體加速器中的吞吐量是多少？",
+      "options": [
+        {
+          "option": "每單位時間處理的資料量或完成的推理量",
+          "is_answer": true
+        },
+        {
+          "option": "單一指令開始和完成所需的時間"
+        },
+        {
+          "option": "散熱器能承受的最高溫度"
+        },
+        {
+          "option": "測量矽晶片上的電阻"
+        }
+      ]
+    },
+    {
+      "question": "哪些因素使得 TPU 對於運行 BERT 或 GPT 等預訓練 Transformer 模型特別有效？",
+      "options": [
+        {
+          "option": "較低的時脈速度可防止任何熱節流"
+        },
+        {
+          "option": "高增益射頻天線集成"
+        },
+        {
+          "option": "優化的大型矩陣乘法單元，可有效處理大量注意力機制",
+          "is_answer": true
+        },
+        {
+          "option": "內建機械硬碟，可快速載入模型"
+        }
+      ]
+    },
+    {
+      "question": "20 世紀 70 年代第一個人工智慧冬天的主要原因是什麼？",
+      "options": [
+        {
+          "option": "政府缺乏興趣"
+        },
+        {
+          "option": "缺乏運算能力",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏程式語言"
+        },
+        {
+          "option": "缺電"
+        }
+      ]
+    },
+    {
+      "question": "哪份報告因觸發 1973 年英國人工智慧寒冬而被廣泛引用？",
+      "options": [
+        {
+          "option": "達爾文報告"
+        },
+        {
+          "option": "萊特希爾報告",
+          "is_answer": true
+        },
+        {
+          "option": "邱吉爾報告"
+        },
+        {
+          "option": "圖靈報告"
+        }
+      ]
+    },
+    {
+      "question": "2010年代哪些科技的復興顯著地推動了人工智慧的發展？",
+      "options": [
+        {
+          "option": "區塊鏈技術"
+        },
+        {
+          "option": "量子計算"
+        },
+        {
+          "option": "虛擬實境"
+        },
+        {
+          "option": "深度學習和大數據",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪些硬體進步對於 2010 年代人工智慧的復興至關重要？",
+      "options": [
+        {
+          "option": "GPU加速",
+          "is_answer": true
+        },
+        {
+          "option": "真空管"
+        },
+        {
+          "option": "打孔卡"
+        },
+        {
+          "option": "類比電路"
+        }
+      ]
+    },
+    {
+      "question": "20 世紀 80 年代末期人工智慧寒冬的主要因素是什麼？",
+      "options": [
+        {
+          "option": "Lisp 機器市場的崩潰",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏網路"
+        },
+        {
+          "option": "全球經濟蕭條"
+        },
+        {
+          "option": "過度依賴機器人"
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了人工智慧資金和興趣減少的時期？",
+      "options": [
+        {
+          "option": "人工智慧凍結"
+        },
+        {
+          "option": "人工智慧冬天",
+          "is_answer": true
+        },
+        {
+          "option": "人工智慧冬眠"
+        },
+        {
+          "option": "人工智慧乾旱"
+        }
+      ]
+    },
+    {
+      "question": "早期人工智慧研究導致過度承諾的主要目標是什麼？",
+      "options": [
+        {
+          "option": "通用人工智慧",
+          "is_answer": true
+        },
+        {
+          "option": "基本網頁瀏覽"
+        },
+        {
+          "option": "簡單的資料排序"
+        },
+        {
+          "option": "五金製造"
+        }
+      ]
+    },
+    {
+      "question": "哪個資料集對 2012 年 ImageNet 的突破發揮了重要作用？",
+      "options": [
+        {
+          "option": "維基百科"
+        },
+        {
+          "option": "影像網",
+          "is_answer": true
+        },
+        {
+          "option": "美國太空總署檔案館"
+        },
+        {
+          "option": "推特提要"
+        }
+      ]
+    },
+    {
+      "question": "「大數據」在人工智慧復興中扮演什麼角色？",
+      "options": [
+        {
+          "option": "降低電費"
+        },
+        {
+          "option": "訓練複雜模型",
+          "is_answer": true
+        },
+        {
+          "option": "建立硬體"
+        },
+        {
+          "option": "取代人類程式設計師"
+        }
+      ]
+    },
+    {
+      "question": "為什麼專家系統未能維持 20 世紀 80 年代人工智慧的繁榮？",
+      "options": [
+        {
+          "option": "高維護性和剛性",
+          "is_answer": true
+        },
+        {
+          "option": "太便宜賣不出去"
+        },
+        {
+          "option": "跑得太快了"
+        },
+        {
+          "option": "缺乏使用者介面"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧冬天的共同特徵是什麼？",
+      "options": [
+        {
+          "option": "快速創新"
+        },
+        {
+          "option": "增加招聘"
+        },
+        {
+          "option": "全球人工智慧採用"
+        },
+        {
+          "option": "減少投資",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種神經網路架構在 2010 年代流行？",
+      "options": [
+        {
+          "option": "簡單線性迴歸"
+        },
+        {
+          "option": "基於手動規則的系統"
+        },
+        {
+          "option": "深度卷積神經網絡",
+          "is_answer": true
+        },
+        {
+          "option": "基本決策樹"
+        }
+      ]
+    },
+    {
+      "question": "20 世紀 70 年代人工智慧硬體的主要限制是什麼？",
+      "options": [
+        {
+          "option": "無鍵盤輸入"
+        },
+        {
+          "option": "記憶體和處理速度不足",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏彩色螢幕"
+        },
+        {
+          "option": "耗電量太大"
+        }
+      ]
+    },
+    {
+      "question": "哪個事件通常被認為是現代人工智慧時代的開始？",
+      "options": [
+        {
+          "option": "網路的發明"
+        },
+        {
+          "option": "AlexNet 贏得 ImageNet 2012",
+          "is_answer": true
+        },
+        {
+          "option": "第一次登月"
+        },
+        {
+          "option": "Windows 95 的發布"
+        }
+      ]
+    },
+    {
+      "question": "在第一個人工智慧冬天之後，研究人員意識到了什麼？",
+      "options": [
+        {
+          "option": "人工智慧比最初想像的更難",
+          "is_answer": true
+        },
+        {
+          "option": "人工智慧是不可能建構的"
+        },
+        {
+          "option": "AI僅適用於大型主機"
+        },
+        {
+          "option": "人工智慧不需要數據"
+        }
+      ]
+    },
+    {
+      "question": "當前人工智慧復興的主要驅動力是什麼？",
+      "options": [
+        {
+          "option": "政府禁止人工智慧"
+        },
+        {
+          "option": "研究減少"
+        },
+        {
+          "option": "海量資料集的可用性",
+          "is_answer": true
+        },
+        {
+          "option": "缺乏競爭"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司對人工智慧研究的投資引發了 2010 年代的繁榮？",
+      "options": [
+        {
+          "option": "可口可樂"
+        },
+        {
+          "option": "波音公司"
+        },
+        {
+          "option": "福特"
+        },
+        {
+          "option": "Google",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "20 世紀 70 年代對人工智慧的常見批評是什麼？",
+      "options": [
+        {
+          "option": "安全保障太多"
+        },
+        {
+          "option": "用戶太多"
+        },
+        {
+          "option": "過於樂觀的結果",
+          "is_answer": true
+        },
+        {
+          "option": "太多隱私"
+        }
+      ]
+    },
+    {
+      "question": "計算和人工智慧進步之間有什麼關係？",
+      "options": [
+        {
+          "option": "沒有關係"
+        },
+        {
+          "option": "正比例關係",
+          "is_answer": true
+        },
+        {
+          "option": "成反比"
+        },
+        {
+          "option": "隨機波動"
+        }
+      ]
+    },
+    {
+      "question": "20 世紀 80 年代人工智慧冬天結束的特徵是什麼？",
+      "options": [
+        {
+          "option": "機器學習的出現",
+          "is_answer": true
+        },
+        {
+          "option": "計算結束"
+        },
+        {
+          "option": "全面禁止人工智慧"
+        },
+        {
+          "option": "返回手動編碼"
+        }
+      ]
+    },
+    {
+      "question": "根據歐盟人工智慧法案，哪一類人工智慧系統是被嚴格禁止的？",
+      "options": [
+        {
+          "option": "不可接受的風險",
+          "is_answer": true
+        },
+        {
+          "option": "風險有限"
+        },
+        {
+          "option": "高風險"
+        },
+        {
+          "option": "風險最小"
+        }
+      ]
+    },
+    {
+      "question": "美國哪一項行政命令關注人工智慧的安全、可靠和可信發展？",
+      "options": [
+        {
+          "option": "行政命令 13859"
+        },
+        {
+          "option": "行政命令 13960"
+        },
+        {
+          "option": "行政命令 14000"
+        },
+        {
+          "option": "行政命令 14110",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "聯合國教科文組織《人工智慧倫理建議書》的主要目標是什麼？",
+      "options": [
+        {
+          "option": "完全替代人力"
+        },
+        {
+          "option": "限制所有人工智慧研究"
+        },
+        {
+          "option": "企業利潤最大化"
+        },
+        {
+          "option": "保護人權和尊嚴",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在歐盟人工智慧法案中，關鍵基礎設施中使用的人工智慧系統被分類為哪些？",
+      "options": [
+        {
+          "option": "高風險",
+          "is_answer": true
+        },
+        {
+          "option": "不可接受的風險"
+        },
+        {
+          "option": "風險最小"
+        },
+        {
+          "option": "風險有限"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是聯合國教科文組織人工智慧道德框架的核心原則？",
+      "options": [
+        {
+          "option": "速度優先於安全"
+        },
+        {
+          "option": "透明度和可解釋性",
+          "is_answer": true
+        },
+        {
+          "option": "不包括開發中國家"
+        },
+        {
+          "option": "政府全面自動化"
+        }
+      ]
+    },
+    {
+      "question": "歐盟人工智慧法案對「有限風險」人工智慧系統有何要求？",
+      "options": [
+        {
+          "option": "透明度義務",
+          "is_answer": true
+        },
+        {
+          "option": "全程人工監督"
+        },
+        {
+          "option": "無要求"
+        },
+        {
+          "option": "嚴格禁令"
+        }
+      ]
+    },
+    {
+      "question": "哪個組織在 2021 年採用了第一個全球人工智慧道德標準？",
+      "options": [
+        {
+          "option": "北約"
+        },
+        {
+          "option": "世界衛生組織"
+        },
+        {
+          "option": "聯合國教科文組織",
+          "is_answer": true
+        },
+        {
+          "option": "世貿組織"
+        }
+      ]
+    },
+    {
+      "question": "根據美國第 14110 號行政命令，強大的人工智慧模型的開發者必須與政府分享什麼？",
+      "options": [
+        {
+          "option": "安全測試結果",
+          "is_answer": true
+        },
+        {
+          "option": "公開發布原始碼"
+        },
+        {
+          "option": "行銷策略"
+        },
+        {
+          "option": "所有私人用戶數據"
+        }
+      ]
+    },
+    {
+      "question": "歐盟人工智慧法案下「最小風險」人工智慧的主要關注點是什麼？",
+      "options": [
+        {
+          "option": "政府嚴格審計"
+        },
+        {
+          "option": "禁止使用"
+        },
+        {
+          "option": "無具體監理要求",
+          "is_answer": true
+        },
+        {
+          "option": "強制人為幹預"
+        }
+      ]
+    },
+    {
+      "question": "根據歐盟人工智慧法案，下列哪一項被視為「不可接受的風險」？",
+      "options": [
+        {
+          "option": "政府的社會評分",
+          "is_answer": true
+        },
+        {
+          "option": "醫學影像中的人工智慧"
+        },
+        {
+          "option": "垃圾郵件過濾器中的人工智慧"
+        },
+        {
+          "option": "電玩遊戲中的人工智慧"
+        }
+      ]
+    },
+    {
+      "question": "美國設立「人工智慧安全研究所」的主要目的是什麼？",
+      "options": [
+        {
+          "option": "管理社群媒體內容"
+        },
+        {
+          "option": "禁止一切人工智慧開發"
+        },
+        {
+          "option": "開發商業人工智慧產品"
+        },
+        {
+          "option": "制定安全標準和測試",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一項原則強調人工智慧不應強化性別或種族偏見？",
+      "options": [
+        {
+          "option": "利潤最大化"
+        },
+        {
+          "option": "數據囤積"
+        },
+        {
+          "option": "公平和非歧視",
+          "is_answer": true
+        },
+        {
+          "option": "科技至上"
+        }
+      ]
+    },
+    {
+      "question": "根據《歐盟人工智慧法案》，公共場所生物辨識系統的現況如何？",
+      "options": [
+        {
+          "option": "為所有人鼓勵"
+        },
+        {
+          "option": "不受監管"
+        },
+        {
+          "option": "一般禁止",
+          "is_answer": true
+        },
+        {
+          "option": "公民必須遵守"
+        }
+      ]
+    },
+    {
+      "question": "哪份文件概述了人工智慧開發的「以人為中心」的方法？",
+      "options": [
+        {
+          "option": "硬體手冊"
+        },
+        {
+          "option": "軟體授權協議"
+        },
+        {
+          "option": "聯合國教科文組織人工智慧道德建議",
+          "is_answer": true
+        },
+        {
+          "option": "企業行銷手冊"
+        }
+      ]
+    },
+    {
+      "question": "「人類監督」在高風險人工智慧系統中的作用是什麼？",
+      "options": [
+        {
+          "option": "取代人類決策"
+        },
+        {
+          "option": "提高處理速度"
+        },
+        {
+          "option": "確保人類控制和乾預",
+          "is_answer": true
+        },
+        {
+          "option": "降低開發成本"
+        }
+      ]
+    },
+    {
+      "question": "根據歐盟人工智慧法案，其中哪一項是高風險人工智慧的關鍵要求？",
+      "options": [
+        {
+          "option": "無限制的數據訪問"
+        },
+        {
+          "option": "穩健性和網路安全",
+          "is_answer": true
+        },
+        {
+          "option": "完全保密"
+        },
+        {
+          "option": "無文件"
+        }
+      ]
+    },
+    {
+      "question": "「人工智慧治理」一詞指的是什麼？",
+      "options": [
+        {
+          "option": "用於運行人工智慧的硬體"
+        },
+        {
+          "option": "AI的程式語言"
+        },
+        {
+          "option": "人工智慧的規則和監督體系",
+          "is_answer": true
+        },
+        {
+          "option": "AI工具的營銷"
+        }
+      ]
+    },
+    {
+      "question": "哪個全球機構強調人工智慧的「環境永續性」？",
+      "options": [
+        {
+          "option": "國際足總"
+        },
+        {
+          "option": "聯合國教科文組織",
+          "is_answer": true
+        },
+        {
+          "option": "國際貨幣基金組織"
+        },
+        {
+          "option": "世界銀行"
+        }
+      ]
+    },
+    {
+      "question": "「歐盟人工智慧辦公室」的主要目的是什麼？",
+      "options": [
+        {
+          "option": "建立新硬體"
+        },
+        {
+          "option": "銷售人工智慧軟體"
+        },
+        {
+          "option": "執行歐盟人工智慧法案",
+          "is_answer": true
+        },
+        {
+          "option": "管理社群媒體"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是美國和歐盟人工智慧法規的共同主題？",
+      "options": [
+        {
+          "option": "完全放寬管制"
+        },
+        {
+          "option": "注重安全保障",
+          "is_answer": true
+        },
+        {
+          "option": "忽視資料隱私"
+        },
+        {
+          "option": "利潤優先於道德"
+        }
+      ]
+    },
+    {
+      "question": "通用人工智慧（AGI）的主要目標是什麼？",
+      "options": [
+        {
+          "option": "執行人類可以完成的任何智力任務",
+          "is_answer": true
+        },
+        {
+          "option": "優化特定資料庫查詢"
+        },
+        {
+          "option": "自動執行簡單的重複性體力任務"
+        },
+        {
+          "option": "提高網路連線速度"
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了在大型資料集上訓練模型以識別模式的過程？",
+      "options": [
+        {
+          "option": "資料探勘"
+        },
+        {
+          "option": "雲端運算"
+        },
+        {
+          "option": "機器學習",
+          "is_answer": true
+        },
+        {
+          "option": "硬體工程"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧中的「神經網路」的靈感來自於什麼？",
+      "options": [
+        {
+          "option": "社群媒體演算法"
+        },
+        {
+          "option": "人類的大腦",
+          "is_answer": true
+        },
+        {
+          "option": "電腦硬體架構"
+        },
+        {
+          "option": "數學機率論"
+        }
+      ]
+    }
+  ]
+}

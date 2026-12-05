@@ -1,0 +1,9005 @@
+{
+  "total_questions": 500,
+  "questions": [
+    {
+      "question": "正向運動學的主要目標是什麼？",
+      "options": [
+        {
+          "option": "確定運動所需的扭矩"
+        },
+        {
+          "option": "從末端執行器位置計算關節角度"
+        },
+        {
+          "option": "計算機器人底座的速度"
+        },
+        {
+          "option": "從關節角度計算末端執行器位置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "逆運動學的主要目標是什麼？",
+      "options": [
+        {
+          "option": "計算機器人關節的加速度"
+        },
+        {
+          "option": "確定機器手臂的材料強度"
+        },
+        {
+          "option": "計算距目標 XYZ 位置的關節角度",
+          "is_answer": true
+        },
+        {
+          "option": "從關節角度計算末端執行器位置"
+        }
+      ]
+    },
+    {
+      "question": "哪一種運動學方法在計算上較為複雜？",
+      "options": [
+        {
+          "option": "正向運動學"
+        },
+        {
+          "option": "兩者都不是計算密集型的"
+        },
+        {
+          "option": "兩者都一樣簡單"
+        },
+        {
+          "option": "逆運動學",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在正向運動學中，如果關節角度已知，末端執行器位置是否唯一？",
+      "options": [
+        {
+          "option": "不，有多種解決方案"
+        },
+        {
+          "option": "這取決於機器人的速度"
+        },
+        {
+          "option": "是的，有一個獨特的解決方案",
+          "is_answer": true
+        },
+        {
+          "option": "無法確定"
+        }
+      ]
+    },
+    {
+      "question": "逆運動學會導致下列哪一項結果？",
+      "options": [
+        {
+          "option": "始終只有一種解決方案"
+        },
+        {
+          "option": "只有一種解決方案"
+        },
+        {
+          "option": "沒有任何解決辦法是可能的"
+        },
+        {
+          "option": "多種可能的解決方案或無解決方案",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種數學工具通常用來表示正向運動學？",
+      "options": [
+        {
+          "option": "線性迴歸"
+        },
+        {
+          "option": "布林代數"
+        },
+        {
+          "option": "機率論"
+        },
+        {
+          "option": "Denavit-Hartenberg (D-H) 參數",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是機器人的「工作空間」？",
+      "options": [
+        {
+          "option": "機器人馬達的速度"
+        },
+        {
+          "option": "機器人總重量"
+        },
+        {
+          "option": "末端執行器可到達的所有點的集合",
+          "is_answer": true
+        },
+        {
+          "option": "控制器記憶體容量"
+        }
+      ]
+    },
+    {
+      "question": "當機器人失去一定的自由度時會出現什麼問題？",
+      "options": [
+        {
+          "option": "校準錯誤"
+        },
+        {
+          "option": "過熱"
+        },
+        {
+          "option": "奇點",
+          "is_answer": true
+        },
+        {
+          "option": "延遲"
+        }
+      ]
+    },
+    {
+      "question": "在逆向運動學中，什麼是「冗餘」機器人？",
+      "options": [
+        {
+          "option": "機器人的自由度超過任務所需的自由度",
+          "is_answer": true
+        },
+        {
+          "option": "移動速度太慢的機器人"
+        },
+        {
+          "option": "一個壞掉的機器人"
+        },
+        {
+          "option": "沒有感測器的機器人"
+        }
+      ]
+    },
+    {
+      "question": "正向運動學主要用於下列何者？",
+      "options": [
+        {
+          "option": "避障"
+        },
+        {
+          "option": "任務空間控制"
+        },
+        {
+          "option": "模擬機器人運動",
+          "is_answer": true
+        },
+        {
+          "option": "路徑規劃"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是求解逆運動學的常用方法？",
+      "options": [
+        {
+          "option": "隨機猜測"
+        },
+        {
+          "option": "簡單加法"
+        },
+        {
+          "option": "只能手動計算"
+        },
+        {
+          "option": "數值方法（例如雅可比反演）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雅可比矩陣與機器人學有什麼關係？",
+      "options": [
+        {
+          "option": "溫度與馬達轉速"
+        },
+        {
+          "option": "機器人質量與加速度"
+        },
+        {
+          "option": "關節角度與關節扭矩"
+        },
+        {
+          "option": "關節速度與末端執行器速度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼逆運動學比正運動學難？",
+      "options": [
+        {
+          "option": "因為它總是線性的"
+        },
+        {
+          "option": "因為它需要更多的電力"
+        },
+        {
+          "option": "因為它涉及求解非線性方程",
+          "is_answer": true
+        },
+        {
+          "option": "因為它不用於工業"
+        }
+      ]
+    },
+    {
+      "question": "什麼是機器人的「末端執行器」？",
+      "options": [
+        {
+          "option": "馬達控制器"
+        },
+        {
+          "option": "電源"
+        },
+        {
+          "option": "機器人的底座"
+        },
+        {
+          "option": "機械手臂末端的裝置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種座標系通常用於逆運動學目標？",
+      "options": [
+        {
+          "option": "笛卡兒 (XYZ)",
+          "is_answer": true
+        },
+        {
+          "option": "極地"
+        },
+        {
+          "option": "二進位"
+        },
+        {
+          "option": "僅球形"
+        }
+      ]
+    },
+    {
+      "question": "什麼是逆向運動學中的「封閉形式」解？",
+      "options": [
+        {
+          "option": "需要超級電腦的解決方案"
+        },
+        {
+          "option": "精確的分析數學解決方案",
+          "is_answer": true
+        },
+        {
+          "option": "僅適用於 2D 的解決方案"
+        },
+        {
+          "option": "透過猜測找到了解決方案"
+        }
+      ]
+    },
+    {
+      "question": "如果目標位置位於機器人工作空間之外會發生什麼事？",
+      "options": [
+        {
+          "option": "機器人移動到最近的點"
+        },
+        {
+          "option": "機器人無視命令"
+        },
+        {
+          "option": "機器人計算新路徑"
+        },
+        {
+          "option": "機器人無法到達該位置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是逆運動學的常見應用？",
+      "options": [
+        {
+          "option": "機器人電池充電"
+        },
+        {
+          "option": "機器人為地板刷漆"
+        },
+        {
+          "option": "拾取和放置操作",
+          "is_answer": true
+        },
+        {
+          "option": "機器人冷卻"
+        }
+      ]
+    },
+    {
+      "question": "「配置空間」在運動學中的作用是什麼？",
+      "options": [
+        {
+          "option": "代表機器人的速度"
+        },
+        {
+          "option": "代表機器人的重量"
+        },
+        {
+          "option": "代表機器人的顏色"
+        },
+        {
+          "option": "代表所有可能的關節角度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的機器人最有可能擁有多個逆向運動學解決方案？",
+      "options": [
+        {
+          "option": "具有多個關節的機器人（例如，七自由度手臂）",
+          "is_answer": true
+        },
+        {
+          "option": "一個簡單的單關節機器人"
+        },
+        {
+          "option": "無關節固定底座機器人"
+        },
+        {
+          "option": "只有一個馬達的機器人"
+        }
+      ]
+    },
+    {
+      "question": "哪個組件負責機器人與其環境之間的最終互動？",
+      "options": [
+        {
+          "option": "末端執行器",
+          "is_answer": true
+        },
+        {
+          "option": "底架"
+        },
+        {
+          "option": "電源"
+        },
+        {
+          "option": "控制器"
+        }
+      ]
+    },
+    {
+      "question": "機器人操縱器中諧波傳動齒輪的主要功能是什麼？",
+      "options": [
+        {
+          "option": "減速比高、精度高",
+          "is_answer": true
+        },
+        {
+          "option": "感應溫度"
+        },
+        {
+          "option": "冷卻馬達"
+        },
+        {
+          "option": "速度顯著提高"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的執行器通常用於高力、重型工業應用？",
+      "options": [
+        {
+          "option": "電動伺服電機"
+        },
+        {
+          "option": "壓電促動器"
+        },
+        {
+          "option": "步進馬達"
+        },
+        {
+          "option": "液壓執行器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在機器人技術中使用氣動執行器的主要優點是什麼？",
+      "options": [
+        {
+          "option": "高扭力輸出"
+        },
+        {
+          "option": "維護成本低"
+        },
+        {
+          "option": "快速響應、簡單設計",
+          "is_answer": true
+        },
+        {
+          "option": "高精度定位"
+        }
+      ]
+    },
+    {
+      "question": "哪一種設備通常用作末端執行器，利用氣壓處理精緻的物體？",
+      "options": [
+        {
+          "option": "機械夾爪"
+        },
+        {
+          "option": "吸盤",
+          "is_answer": true
+        },
+        {
+          "option": "焊槍"
+        },
+        {
+          "option": "鑽頭"
+        }
+      ]
+    },
+    {
+      "question": "機器人操縱器中的「自由度」(DOF) 代表什麼？",
+      "options": [
+        {
+          "option": "機器人總重量"
+        },
+        {
+          "option": "感測器數量"
+        },
+        {
+          "option": "獨立關節數量",
+          "is_answer": true
+        },
+        {
+          "option": "手臂最大速度"
+        }
+      ]
+    },
+    {
+      "question": "機器人中哪個組件會將電訊號轉換為機械運動？",
+      "options": [
+        {
+          "option": "感測器"
+        },
+        {
+          "option": "末端執行器"
+        },
+        {
+          "option": "控制器"
+        },
+        {
+          "option": "執行器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "機器手臂中機械連桿的主要用途是什麼？",
+      "options": [
+        {
+          "option": "發電"
+        },
+        {
+          "option": "抓取物體"
+        },
+        {
+          "option": "連接接頭以提供結構",
+          "is_answer": true
+        },
+        {
+          "option": "處理數據"
+        }
+      ]
+    },
+    {
+      "question": "高精度機械手臂定位首選哪一種馬達？",
+      "options": [
+        {
+          "option": "通用馬達"
+        },
+        {
+          "option": "交流感應電機"
+        },
+        {
+          "option": "伺服馬達",
+          "is_answer": true
+        },
+        {
+          "option": "直流有刷電機"
+        }
+      ]
+    },
+    {
+      "question": "機器人腕關節的主要功能是什麼？",
+      "options": [
+        {
+          "option": "定向末端執行器",
+          "is_answer": true
+        },
+        {
+          "option": "移動手臂底座"
+        },
+        {
+          "option": "為機器人供電"
+        },
+        {
+          "option": "感知環境"
+        }
+      ]
+    },
+    {
+      "question": "機器人連桿通常使用哪種材料來確保高強度重量比？",
+      "options": [
+        {
+          "option": "橡膠"
+        },
+        {
+          "option": "鋁合金",
+          "is_answer": true
+        },
+        {
+          "option": "混凝土"
+        },
+        {
+          "option": "木頭"
+        }
+      ]
+    },
+    {
+      "question": "回饋迴路在機器人執行器系統中的作用是什麼？",
+      "options": [
+        {
+          "option": "確保精確的位置控制",
+          "is_answer": true
+        },
+        {
+          "option": "改變機器人的顏色"
+        },
+        {
+          "option": "減少電池壽命"
+        },
+        {
+          "option": "增加機器人的重量"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是常見的機械夾具類型？",
+      "options": [
+        {
+          "option": "平行爪夾具",
+          "is_answer": true
+        },
+        {
+          "option": "液壓泵浦"
+        },
+        {
+          "option": "諧波齒輪"
+        },
+        {
+          "option": "伺服控制器"
+        }
+      ]
+    },
+    {
+      "question": "與標準行星齒輪相比，使用諧波傳動的主要好處是什麼？",
+      "options": [
+        {
+          "option": "成本較高"
+        },
+        {
+          "option": "效率較低"
+        },
+        {
+          "option": "零間隙",
+          "is_answer": true
+        },
+        {
+          "option": "尺寸較大"
+        }
+      ]
+    },
+    {
+      "question": "哪個組件用於防止機器人手臂移動超出其預定範圍？",
+      "options": [
+        {
+          "option": "電源按鈕"
+        },
+        {
+          "option": "散熱風扇"
+        },
+        {
+          "option": "限位開關",
+          "is_answer": true
+        },
+        {
+          "option": "潤滑劑"
+        }
+      ]
+    },
+    {
+      "question": "液壓執行器的主要缺點是什麼？",
+      "options": [
+        {
+          "option": "低力輸出"
+        },
+        {
+          "option": "反應時間慢"
+        },
+        {
+          "option": "耗電量高"
+        },
+        {
+          "option": "液體洩漏的風險",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了機器人到達空間中特定點的能力？",
+      "options": [
+        {
+          "option": "靈活性"
+        },
+        {
+          "option": "可及性",
+          "is_answer": true
+        },
+        {
+          "option": "耐用性"
+        },
+        {
+          "option": "便攜性"
+        }
+      ]
+    },
+    {
+      "question": "機器人底座的作用是什麼？",
+      "options": [
+        {
+          "option": "支撐整個結構",
+          "is_answer": true
+        },
+        {
+          "option": "抓取物體"
+        },
+        {
+          "option": "處理視覺數據"
+        },
+        {
+          "option": "產生熱量"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的執行器最適合必須避免漏油的無塵室環境？",
+      "options": [
+        {
+          "option": "液壓執行器"
+        },
+        {
+          "option": "電動執行器",
+          "is_answer": true
+        },
+        {
+          "option": "燃燒執行器"
+        },
+        {
+          "option": "氣動執行器"
+        }
+      ]
+    },
+    {
+      "question": "機器人關節的主要用途是什麼？",
+      "options": [
+        {
+          "option": "檢測障礙物"
+        },
+        {
+          "option": "儲存能量"
+        },
+        {
+          "option": "冷卻系統"
+        },
+        {
+          "option": "允許連結之間的相對運動",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "機器人技術中的「自由度」(DoF) 代表什麼？",
+      "options": [
+        {
+          "option": "機器人上安裝的感測器數量"
+        },
+        {
+          "option": "機械手臂最大速度"
+        },
+        {
+          "option": "定義機器人配置的獨立參數的數量",
+          "is_answer": true
+        },
+        {
+          "option": "機器人可以舉起的總重量"
+        }
+      ]
+    },
+    {
+      "question": "標準工業機器人手臂通常需要多少自由度才能以任何方向到達 3D 空間中的任何點？",
+      "options": [
+        {
+          "option": "4"
+        },
+        {
+          "option": "3"
+        },
+        {
+          "option": "6",
+          "is_answer": true
+        },
+        {
+          "option": "8"
+        }
+      ]
+    },
+    {
+      "question": "在 6 自由度機器人中，通常如何劃分度數？",
+      "options": [
+        {
+          "option": "5 表示位置，1 表示方向"
+        },
+        {
+          "option": "4 表示位置，2 表示方向"
+        },
+        {
+          "option": "2 表示位置，4 表示方向"
+        },
+        {
+          "option": "3 表示位置，3 表示方向",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種接頭類型提供旋轉自由度？",
+      "options": [
+        {
+          "option": "固定關節"
+        },
+        {
+          "option": "旋轉接頭",
+          "is_answer": true
+        },
+        {
+          "option": "直線接頭"
+        },
+        {
+          "option": "稜柱接頭"
+        }
+      ]
+    },
+    {
+      "question": "棱柱接頭有什麼作用？",
+      "options": [
+        {
+          "option": "旋轉運動"
+        },
+        {
+          "option": "直線運動",
+          "is_answer": true
+        },
+        {
+          "option": "無動作"
+        },
+        {
+          "option": "球面運動"
+        }
+      ]
+    },
+    {
+      "question": "什麼是機器人技術中的「單一配置」？",
+      "options": [
+        {
+          "option": "機器人斷電狀態"
+        },
+        {
+          "option": "機器人失去一個或多個自由度的狀態",
+          "is_answer": true
+        },
+        {
+          "option": "機器人完美校準的狀態"
+        },
+        {
+          "option": "機器人以最大速度移動的狀態"
+        }
+      ]
+    },
+    {
+      "question": "哪個因素最顯著地限制了機器人的工作空間？",
+      "options": [
+        {
+          "option": "機器人底座重量"
+        },
+        {
+          "option": "機器人的顏色"
+        },
+        {
+          "option": "機器人的品牌"
+        },
+        {
+          "option": "機器人連桿的長度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是「靈巧工作空間」？",
+      "options": [
+        {
+          "option": "機器人只能直線移動的體積"
+        },
+        {
+          "option": "機器人存放區域"
+        },
+        {
+          "option": "機器人在任何方向都能到達的體積",
+          "is_answer": true
+        },
+        {
+          "option": "機器人最大可達範圍"
+        }
+      ]
+    },
+    {
+      "question": "如果機器人有 7 個自由度，通常將其稱為：",
+      "options": [
+        {
+          "option": "固定"
+        },
+        {
+          "option": "冗餘",
+          "is_answer": true
+        },
+        {
+          "option": "欠驅動"
+        },
+        {
+          "option": "簡單"
+        }
+      ]
+    },
+    {
+      "question": "通常使用哪一種座標系來描述工作空間？",
+      "options": [
+        {
+          "option": "二元系統"
+        },
+        {
+          "option": "十進位"
+        },
+        {
+          "option": "十六進位"
+        },
+        {
+          "option": "笛卡爾座標系",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "6 自由度機器人中腕關節的主要用途是什麼？",
+      "options": [
+        {
+          "option": "為機器人提供動力"
+        },
+        {
+          "option": "將機器人移過地板"
+        },
+        {
+          "option": "增加機器人的重量"
+        },
+        {
+          "option": "控制末端執行器的方向",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "考慮自由度少於 6 個的機器人：",
+      "options": [
+        {
+          "option": "冗餘"
+        },
+        {
+          "option": "一般"
+        },
+        {
+          "option": "超靈活"
+        },
+        {
+          "option": "受約束",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "機器人的「觸及範圍」指的是什麼？",
+      "options": [
+        {
+          "option": "底座到末端執行器的最大距離",
+          "is_answer": true
+        },
+        {
+          "option": "機器人的軟體版本"
+        },
+        {
+          "option": "機器人的關節數量"
+        },
+        {
+          "option": "機器人馬達的速度"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一種是機器人工作空間類型？",
+      "options": [
+        {
+          "option": "可達工作空間",
+          "is_answer": true
+        },
+        {
+          "option": "數位化工作空間"
+        },
+        {
+          "option": "靜態工作區"
+        },
+        {
+          "option": "隱形工作區"
+        }
+      ]
+    },
+    {
+      "question": "機器人的基本關節有什麼作用？",
+      "options": [
+        {
+          "option": "計算機器人的路徑"
+        },
+        {
+          "option": "將機器手臂放置在工作空間中",
+          "is_answer": true
+        },
+        {
+          "option": "感知環境"
+        },
+        {
+          "option": "用於抓握物體"
+        }
+      ]
+    },
+    {
+      "question": "如果機器人嘗試移出其工作空間會發生什麼？",
+      "options": [
+        {
+          "option": "機器人將停止或觸發錯誤",
+          "is_answer": true
+        },
+        {
+          "option": "機器人將變得更加精準"
+        },
+        {
+          "option": "機器人會移動得更快"
+        },
+        {
+          "option": "機器人將獲得更多的自由度"
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了機器人透過多種配置到達某一點的能力？",
+      "options": [
+        {
+          "option": "冗餘",
+          "is_answer": true
+        },
+        {
+          "option": "奇點"
+        },
+        {
+          "option": "線性度"
+        },
+        {
+          "option": "精確度"
+        }
+      ]
+    },
+    {
+      "question": "在 6 自由度手臂中，前三個關節通常控制什麼？",
+      "options": [
+        {
+          "option": "方向（滾動、俯仰、偏航）"
+        },
+        {
+          "option": "速度"
+        },
+        {
+          "option": "夾持力"
+        },
+        {
+          "option": "位置（X、Y、Z）",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是「末端執行器」？",
+      "options": [
+        {
+          "option": "機器人的底座"
+        },
+        {
+          "option": "供電單元"
+        },
+        {
+          "option": "機器人的主計算機"
+        },
+        {
+          "option": "機器手臂末端與環境互動的裝置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SCARA 縮寫代表什麼？",
+      "options": [
+        {
+          "option": "順序電路與機器人裝置"
+        },
+        {
+          "option": "選擇性順應鉸接式機械手臂",
+          "is_answer": true
+        },
+        {
+          "option": "系統控制和機器人組裝"
+        },
+        {
+          "option": "標準電腦自動化機械手臂"
+        }
+      ]
+    },
+    {
+      "question": "標準多關節機器人通常有多少個自由度？",
+      "options": [
+        {
+          "option": "2"
+        },
+        {
+          "option": "10"
+        },
+        {
+          "option": "1"
+        },
+        {
+          "option": "6",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種機器人類型最適合高速拾放操作？",
+      "options": [
+        {
+          "option": "達美"
+        },
+        {
+          "option": "龍門架"
+        },
+        {
+          "option": "斯卡拉",
+          "is_answer": true
+        },
+        {
+          "option": "6軸鉸接式"
+        }
+      ]
+    },
+    {
+      "question": "SCARA 機器人在哪個平面上剛性最強？",
+      "options": [
+        {
+          "option": "水平的"
+        },
+        {
+          "option": "球形"
+        },
+        {
+          "option": "垂直",
+          "is_answer": true
+        },
+        {
+          "option": "對角線"
+        }
+      ]
+    },
+    {
+      "question": "6 軸關節型機器人的主要優點是什麼？",
+      "options": [
+        {
+          "option": "高靈活性和覆蓋範圍",
+          "is_answer": true
+        },
+        {
+          "option": "高速"
+        },
+        {
+          "option": "簡單的程式設計"
+        },
+        {
+          "option": "成本低"
+        }
+      ]
+    },
+    {
+      "question": "哪些產業常用六軸機器人進行焊接？",
+      "options": [
+        {
+          "option": "農業"
+        },
+        {
+          "option": "汽車",
+          "is_answer": true
+        },
+        {
+          "option": "紡織"
+        },
+        {
+          "option": "食品包裝"
+        }
+      ]
+    },
+    {
+      "question": "SCARA 中的「選擇性合規」指的是什麼？",
+      "options": [
+        {
+          "option": "所有軸均相容"
+        },
+        {
+          "option": "X-Y 平面剛性，Z 軸柔性"
+        },
+        {
+          "option": "Z 軸剛性，X-Y 平面柔性",
+          "is_answer": true
+        },
+        {
+          "option": "所有軸均為剛性"
+        }
+      ]
+    },
+    {
+      "question": "SCARA 機器人的典型關節配置是哪一種？",
+      "options": [
+        {
+          "option": "三個球形接頭"
+        },
+        {
+          "option": "六個旋轉關節"
+        },
+        {
+          "option": "兩個平行旋轉接頭",
+          "is_answer": true
+        },
+        {
+          "option": "僅線性軌道"
+        }
+      ]
+    },
+    {
+      "question": "6 軸關節型機器人的典型工作空間形狀為何？",
+      "options": [
+        {
+          "option": "線性"
+        },
+        {
+          "option": "長方形"
+        },
+        {
+          "option": "圓柱形"
+        },
+        {
+          "option": "球形",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種任務最適合 6 軸關節型機器人？",
+      "options": [
+        {
+          "option": "複雜噴漆",
+          "is_answer": true
+        },
+        {
+          "option": "基本碼垛"
+        },
+        {
+          "option": "簡單的高速裝配"
+        },
+        {
+          "option": "直線輸送機分類"
+        }
+      ]
+    },
+    {
+      "question": "SCARA 機器人的主要限制是什麼？",
+      "options": [
+        {
+          "option": "速度慢"
+        },
+        {
+          "option": "範圍和方向有限",
+          "is_answer": true
+        },
+        {
+          "option": "高功耗"
+        },
+        {
+          "option": "複雜的程式設計"
+        }
+      ]
+    },
+    {
+      "question": "SCARA 機器人的哪個軸通常負責垂直運動？",
+      "options": [
+        {
+          "option": "第二軸"
+        },
+        {
+          "option": "第一軸"
+        },
+        {
+          "option": "基軸"
+        },
+        {
+          "option": "第三軸",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "關節式機器人常被比喻為人體的哪個部位？",
+      "options": [
+        {
+          "option": "腿"
+        },
+        {
+          "option": "軀幹"
+        },
+        {
+          "option": "手臂",
+          "is_answer": true
+        },
+        {
+          "option": "眼睛"
+        }
+      ]
+    },
+    {
+      "question": "SCARA 機器人在電子領域的常見應用是什麼？",
+      "options": [
+        {
+          "option": "大零件噴漆"
+        },
+        {
+          "option": "鑄造廠鑄造"
+        },
+        {
+          "option": "PCB組裝",
+          "is_answer": true
+        },
+        {
+          "option": "重型焊接"
+        }
+      ]
+    },
+    {
+      "question": "哪一種類型的機器人對於繪製複雜曲面最有效？",
+      "options": [
+        {
+          "option": "笛卡兒"
+        },
+        {
+          "option": "6軸鉸接式",
+          "is_answer": true
+        },
+        {
+          "option": "達美"
+        },
+        {
+          "option": "斯卡拉"
+        }
+      ]
+    },
+    {
+      "question": "SCARA 機器人前兩個關節的主要運動類型是什麼？",
+      "options": [
+        {
+          "option": "棱柱形"
+        },
+        {
+          "option": "旋轉式",
+          "is_answer": true
+        },
+        {
+          "option": "線性"
+        },
+        {
+          "option": "球形"
+        }
+      ]
+    },
+    {
+      "question": "哪种机器人更擅长绕过障碍物？",
+      "options": [
+        {
+          "option": "龍門架"
+        },
+        {
+          "option": "線性"
+        },
+        {
+          "option": "斯卡拉"
+        },
+        {
+          "option": "6軸鉸接式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "標準 SCARA 機器人的典型有效負載能力是多少？",
+      "options": [
+        {
+          "option": "極高"
+        },
+        {
+          "option": "無限"
+        },
+        {
+          "option": "僅微觀尺度"
+        },
+        {
+          "option": "低到中",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個零件對於關節型機器人的精確度至關重要？",
+      "options": [
+        {
+          "option": "簡單電機"
+        },
+        {
+          "option": "手動桿"
+        },
+        {
+          "option": "基本滑輪"
+        },
+        {
+          "option": "高解析度編碼器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼裝配線首選SCARA機器人？",
+      "options": [
+        {
+          "option": "高速度和重複性",
+          "is_answer": true
+        },
+        {
+          "option": "能夠在深水中工作"
+        },
+        {
+          "option": "能夠舉起重物"
+        },
+        {
+          "option": "能耗低"
+        }
+      ]
+    },
+    {
+      "question": "Delta機器人並聯運動結構的主要優點是什麼？",
+      "options": [
+        {
+          "option": "工作空間大"
+        },
+        {
+          "option": "高速度和加速度",
+          "is_answer": true
+        },
+        {
+          "option": "簡單的控制演算法"
+        },
+        {
+          "option": "高負載能力"
+        }
+      ]
+    },
+    {
+      "question": "哪個產業最常使用 Delta 機器人來執行高速拾放任務？",
+      "options": [
+        {
+          "option": "深海採礦"
+        },
+        {
+          "option": "食品包裝",
+          "is_answer": true
+        },
+        {
+          "option": "紡織織造"
+        },
+        {
+          "option": "重型建築"
+        }
+      ]
+    },
+    {
+      "question": "Delta 機器人通常使用哪種類型的連桿來保持末端執行器的方向？",
+      "options": [
+        {
+          "option": "平行四邊形連桿",
+          "is_answer": true
+        },
+        {
+          "option": "油壓活塞"
+        },
+        {
+          "option": "伸縮臂"
+        },
+        {
+          "option": "齒條和小齒輪"
+        }
+      ]
+    },
+    {
+      "question": "Delta 機器人設計中的馬達通常位於哪裡？",
+      "options": [
+        {
+          "option": "在固定底座上",
+          "is_answer": true
+        },
+        {
+          "option": "夾爪內部"
+        },
+        {
+          "option": "在末端執行器處"
+        },
+        {
+          "option": "關於活動關節"
+        }
+      ]
+    },
+    {
+      "question": "與系列機器人相比，為什麼 Delta 機器人被認為是「輕量級」？",
+      "options": [
+        {
+          "option": "他們有更多的關節"
+        },
+        {
+          "option": "他們需要高功率"
+        },
+        {
+          "option": "馬達安裝在底座上",
+          "is_answer": true
+        },
+        {
+          "option": "他們使用重型鋼框架"
+        }
+      ]
+    },
+    {
+      "question": "Delta 機器人的主要運動學限制是什麼？",
+      "options": [
+        {
+          "option": "僅直線運動"
+        },
+        {
+          "option": "僅旋轉運動"
+        },
+        {
+          "option": "平行運動",
+          "is_answer": true
+        },
+        {
+          "option": "序列運動"
+        }
+      ]
+    },
+    {
+      "question": "Delta 機器人的哪個組件負責「拾取」動作？",
+      "options": [
+        {
+          "option": "底板"
+        },
+        {
+          "option": "控制櫃"
+        },
+        {
+          "option": "末端執行器/夾具",
+          "is_answer": true
+        },
+        {
+          "option": "上臂"
+        }
+      ]
+    },
+    {
+      "question": "Delta 機器人的典型工作空間形狀是什麼？",
+      "options": [
+        {
+          "option": "立方體"
+        },
+        {
+          "option": "圓頂或圓柱體",
+          "is_answer": true
+        },
+        {
+          "option": "球體"
+        },
+        {
+          "option": "平面"
+        }
+      ]
+    },
+    {
+      "question": "是什麼讓台達機器人能夠實現極致加速？",
+      "options": [
+        {
+          "option": "高摩擦力"
+        },
+        {
+          "option": "複雜的軟體"
+        },
+        {
+          "option": "重型馬達"
+        },
+        {
+          "option": "低移動質量",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "除了食品包裝之外，台達機器人還經常應用在哪些領域？",
+      "options": [
+        {
+          "option": "採礦業"
+        },
+        {
+          "option": "船舶焊接"
+        },
+        {
+          "option": "電子組裝",
+          "is_answer": true
+        },
+        {
+          "option": "橋樑建設"
+        }
+      ]
+    },
+    {
+      "question": "將馬達安裝在底座而不是關節上的主要好處是什麼？",
+      "options": [
+        {
+          "option": "功耗較高"
+        },
+        {
+          "option": "減少慣性",
+          "is_answer": true
+        },
+        {
+          "option": "降低速度"
+        },
+        {
+          "option": "體重增加"
+        }
+      ]
+    },
+    {
+      "question": "台達機器人高速運動的常用術語是什麼？",
+      "options": [
+        {
+          "option": "Manual sorting"
+        },
+        {
+          "option": "拾取和放置",
+          "is_answer": true
+        },
+        {
+          "option": "重物搬運"
+        },
+        {
+          "option": "緩慢爬行"
+        }
+      ]
+    },
+    {
+      "question": "標準 Delta 機器人通常有幾隻手臂？",
+      "options": [
+        {
+          "option": "零"
+        },
+        {
+          "option": "十"
+        },
+        {
+          "option": "一"
+        },
+        {
+          "option": "三",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Delta 機器人採用哪種類型的運動鏈？",
+      "options": [
+        {
+          "option": "開環"
+        },
+        {
+          "option": "序列"
+        },
+        {
+          "option": "平行",
+          "is_answer": true
+        },
+        {
+          "option": "油電混合"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 Delta 機器人的關鍵效能指標？",
+      "options": [
+        {
+          "option": "每分鐘挑選次數",
+          "is_answer": true
+        },
+        {
+          "option": "鏡框顏色"
+        },
+        {
+          "option": "操作人員數量"
+        },
+        {
+          "option": "底座重量"
+        }
+      ]
+    },
+    {
+      "question": "Delta 機器人中平行四邊形連桿機構的用途是什麼？",
+      "options": [
+        {
+          "option": "保持末端執行器與底座平行",
+          "is_answer": true
+        },
+        {
+          "option": "減少觸及範圍"
+        },
+        {
+          "option": "讓機器人移動得更慢"
+        },
+        {
+          "option": "增加機器人的重量"
+        }
+      ]
+    },
+    {
+      "question": "Delta 機器人通常會安裝在哪個方向？",
+      "options": [
+        {
+          "option": "壁掛式"
+        },
+        {
+          "option": "吸頂式",
+          "is_answer": true
+        },
+        {
+          "option": "落地式"
+        },
+        {
+          "option": "地下"
+        }
+      ]
+    },
+    {
+      "question": "台達機器人的設計對於食品安全的一大優勢是什麼？",
+      "options": [
+        {
+          "option": "有很多隱藏的縫隙"
+        },
+        {
+          "option": "需要持續上油"
+        },
+        {
+          "option": "使用有毒潤滑劑"
+        },
+        {
+          "option": "易於清潔和消毒",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果有效負載顯著增加，機器人的速度會發生什麼變化？",
+      "options": [
+        {
+          "option": "速度增加"
+        },
+        {
+          "option": "機器人停止運作"
+        },
+        {
+          "option": "速度保持恆定"
+        },
+        {
+          "option": "速度降低",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種控制系統通常用於管理 Delta 機器人？",
+      "options": [
+        {
+          "option": "僅氣動閥"
+        },
+        {
+          "option": "機械發條"
+        },
+        {
+          "option": "PLC或專用運動控制器",
+          "is_answer": true
+        },
+        {
+          "option": "手動桿"
+        }
+      ]
+    },
+    {
+      "question": "協作機器人（cobot）的主要用途是什麼？",
+      "options": [
+        {
+          "option": "專門用於高速焊接"
+        },
+        {
+          "option": "取代工廠中的所有人力"
+        },
+        {
+          "option": "僅在水下環境中運行"
+        },
+        {
+          "option": "與人類工人一起安全工作",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種技術允許協作機器人偵測與人類的碰撞？",
+      "options": [
+        {
+          "option": "高壓電動機"
+        },
+        {
+          "option": "紅外線攝影機"
+        },
+        {
+          "option": "力-扭矩感測器",
+          "is_answer": true
+        },
+        {
+          "option": "液壓閥"
+        }
+      ]
+    },
+    {
+      "question": "「功率與力限制」(PFL) 在協作機器人安全中意味著什麼？",
+      "options": [
+        {
+          "option": "機器人使用高功率雷射切割材料"
+        },
+        {
+          "option": "機器人限制其速度和力量以防止受傷",
+          "is_answer": true
+        },
+        {
+          "option": "機器人迫使人類移動得更快"
+        },
+        {
+          "option": "機器人需要大量電源才能運作"
+        }
+      ]
+    },
+    {
+      "question": "為什麼協作機器人通常不需要安全籠？",
+      "options": [
+        {
+          "option": "他們太弱了，無法造成任何傷害"
+        },
+        {
+          "option": "它們具有內建安全功能，可在接觸時停止",
+          "is_answer": true
+        },
+        {
+          "option": "它們在極低的溫度下運行"
+        },
+        {
+          "option": "它們被編程為避開工廠車間"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司是知名的協作機器人製造商？",
+      "options": [
+        {
+          "option": "特斯拉汽車公司"
+        },
+        {
+          "option": "優傲機器人",
+          "is_answer": true
+        },
+        {
+          "option": "微軟"
+        },
+        {
+          "option": "蘋果"
+        }
+      ]
+    },
+    {
+      "question": "協作機器人在製造業的常見應用是什麼？",
+      "options": [
+        {
+          "option": "重型橋樑施工"
+        },
+        {
+          "option": "商用飛機駕駛"
+        },
+        {
+          "option": "深海探索"
+        },
+        {
+          "option": "挑選並放置任務",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "協作機器人與傳統工業機器人有何不同？",
+      "options": [
+        {
+          "option": "傳統機器人不使用電力"
+        },
+        {
+          "option": "協作機器人專為人類互動設計",
+          "is_answer": true
+        },
+        {
+          "option": "傳統機器人體積較小"
+        },
+        {
+          "option": "協作機器人總是比傳統機器人快"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「協作工作空間」？",
+      "options": [
+        {
+          "option": "僅限機器人進入的高度安全區域"
+        },
+        {
+          "option": "用於存放機器人的房間"
+        },
+        {
+          "option": "人類和機器人一起工作的區域",
+          "is_answer": true
+        },
+        {
+          "option": "軟體開發人員的虛擬辦公室"
+        }
+      ]
+    },
+    {
+      "question": "如果協作機器人偵測到意外障礙物會發生什麼事？",
+      "options": [
+        {
+          "option": "它無視障礙並繼續"
+        },
+        {
+          "option": "它立即停止移動",
+          "is_answer": true
+        },
+        {
+          "option": "它會增加速度來推動障礙物"
+        },
+        {
+          "option": "發出警報並關閉工廠"
+        }
+      ]
+    },
+    {
+      "question": "使用協作機器人的主要好處是什麼？",
+      "options": [
+        {
+          "option": "它們消除了對電力的需求"
+        },
+        {
+          "option": "他們不需要程式設計"
+        },
+        {
+          "option": "他們可以舉起無限的重量"
+        },
+        {
+          "option": "提高生產線的彈性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「教學模式」允許使用者使用協作機器人做什麼？",
+      "options": [
+        {
+          "option": "使用複雜的編碼語言對機器人進行編程"
+        },
+        {
+          "option": "遠端控制異國機器人"
+        },
+        {
+          "option": "手動引導機械手臂記錄位置",
+          "is_answer": true
+        },
+        {
+          "option": "迫使機器人執行危險任務"
+        }
+      ]
+    },
+    {
+      "question": "協作機器人通常用於哪種類型的重複性任務？",
+      "options": [
+        {
+          "option": "管理人力資源"
+        },
+        {
+          "option": "寫複雜的小說"
+        },
+        {
+          "option": "組裝和包裝",
+          "is_answer": true
+        },
+        {
+          "option": "設計新軟體"
+        }
+      ]
+    },
+    {
+      "question": "協作機器人的主要安全標準是什麼？",
+      "options": [
+        {
+          "option": "ISO 10218 和 ISO/TS 15066",
+          "is_answer": true
+        },
+        {
+          "option": "全球機器安全規範"
+        },
+        {
+          "option": "人機互動定律"
+        },
+        {
+          "option": "機器人速度法案"
+        }
+      ]
+    },
+    {
+      "question": "協作機器人通常如何供電？",
+      "options": [
+        {
+          "option": "核能"
+        },
+        {
+          "option": "標準電源插座",
+          "is_answer": true
+        },
+        {
+          "option": "手動手搖"
+        },
+        {
+          "option": "僅太陽能電池板"
+        }
+      ]
+    },
+    {
+      "question": "協作機器人對小型企業的主要好處是什麼？",
+      "options": [
+        {
+          "option": "他們需要一個巨大的工廠車間"
+        },
+        {
+          "option": "它們取代了人力管理的需要"
+        },
+        {
+          "option": "它們僅適用於大公司"
+        },
+        {
+          "option": "經濟實惠且易於集成",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器類型對於協作機器人的安全至關重要？",
+      "options": [
+        {
+          "option": "濕度感測器"
+        },
+        {
+          "option": "氣壓感知器"
+        },
+        {
+          "option": "溫度感測器"
+        },
+        {
+          "option": "力-扭矩感測器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "協作機器人可以輕鬆移動到不同的工作站嗎？",
+      "options": [
+        {
+          "option": "不，它們被永久地固定在地板上"
+        },
+        {
+          "option": "不，他們需要起重機來移動"
+        },
+        {
+          "option": "是的，它們重量輕且靈活",
+          "is_answer": true
+        },
+        {
+          "option": "是的，但前提是它們被拆卸"
+        }
+      ]
+    },
+    {
+      "question": "「功率和力量限制」的主要目標是什麼？",
+      "options": [
+        {
+          "option": "讓機器人看起來更有魅力"
+        },
+        {
+          "option": "確保與人類的安全身體接觸",
+          "is_answer": true
+        },
+        {
+          "option": "提高機器人的最大速度"
+        },
+        {
+          "option": "讓機器人在沒有電力的情況下工作"
+        }
+      ]
+    },
+    {
+      "question": "在協作機器人的背景下，「協作」意味著什麼？",
+      "options": [
+        {
+          "option": "與人類隔離工作"
+        },
+        {
+          "option": "在競爭激烈的環境中工作"
+        },
+        {
+          "option": "與人類合作工作",
+          "is_answer": true
+        },
+        {
+          "option": "只與其他機器人一起工作"
+        }
+      ]
+    },
+    {
+      "question": "如果協作機器人撞到人，哪個功能可以幫助停止？",
+      "options": [
+        {
+          "option": "內部 GPS 追蹤器"
+        },
+        {
+          "option": "自動噴漆機"
+        },
+        {
+          "option": "高速冷卻風扇"
+        },
+        {
+          "option": "碰撞檢測系統",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雙足機器人中零力矩點 (ZMP) 的主要用途是什麼？",
+      "options": [
+        {
+          "option": "減少關節摩擦"
+        },
+        {
+          "option": "提高臉部辨識能力"
+        },
+        {
+          "option": "行走時保持動態平衡",
+          "is_answer": true
+        },
+        {
+          "option": "延長電池壽命"
+        }
+      ]
+    },
+    {
+      "question": "著名的仿人機器人「ASIMO」是哪家公司開發的？",
+      "options": [
+        {
+          "option": "波士頓動力公司"
+        },
+        {
+          "option": "本田",
+          "is_answer": true
+        },
+        {
+          "option": "特斯拉"
+        },
+        {
+          "option": "豐田"
+        }
+      ]
+    },
+    {
+      "question": "波士頓動力公司「Atlas」機器人的最新版本經歷了哪些重大轉變？",
+      "options": [
+        {
+          "option": "從液壓執行器到電動執行器",
+          "is_answer": true
+        },
+        {
+          "option": "從金屬到碳纖維蒙皮"
+        },
+        {
+          "option": "從自主到遠端控制"
+        },
+        {
+          "option": "從雙足到四足"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司正在開發「擎天柱」人形機器人？",
+      "options": [
+        {
+          "option": "Google"
+        },
+        {
+          "option": "特斯拉",
+          "is_answer": true
+        },
+        {
+          "option": "亞馬遜"
+        },
+        {
+          "option": "三星"
+        }
+      ]
+    },
+    {
+      "question": "機器人雙足運動的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "處理高速網路"
+        },
+        {
+          "option": "改善美學設計"
+        },
+        {
+          "option": "在不平坦的地形上保持穩定性",
+          "is_answer": true
+        },
+        {
+          "option": "減輕電池重量"
+        }
+      ]
+    },
+    {
+      "question": "哪款波士頓動力機器人以跑酷和後空翻聞名？",
+      "options": [
+        {
+          "option": "手把"
+        },
+        {
+          "option": "現貨"
+        },
+        {
+          "option": "阿特拉斯",
+          "is_answer": true
+        },
+        {
+          "option": "伸展"
+        }
+      ]
+    },
+    {
+      "question": "最初的 Atlas 機器人主要使用哪種類型的動力系統？",
+      "options": [
+        {
+          "option": "太陽能"
+        },
+        {
+          "option": "氣動"
+        },
+        {
+          "option": "油壓",
+          "is_answer": true
+        },
+        {
+          "option": "核能"
+        }
+      ]
+    },
+    {
+      "question": "特斯拉擎天柱機器人的主要目標是什麼？",
+      "options": [
+        {
+          "option": "充當私人廚師"
+        },
+        {
+          "option": "執行重複且危險的任務",
+          "is_answer": true
+        },
+        {
+          "option": "取代人類醫生"
+        },
+        {
+          "option": "參加奧林匹克運動會"
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器技術對於人形機器人在其環境中導航至關重要？",
+      "options": [
+        {
+          "option": "調幅/調頻收音機"
+        },
+        {
+          "option": "藍牙"
+        },
+        {
+          "option": "光達",
+          "is_answer": true
+        },
+        {
+          "option": "紅外線遙控"
+        }
+      ]
+    },
+    {
+      "question": "機器人技術中的「自由度」(DoF) 指的是什麼？",
+      "options": [
+        {
+          "option": "獨立關節或運動軸的數量",
+          "is_answer": true
+        },
+        {
+          "option": "處理器的速度"
+        },
+        {
+          "option": "電池容量"
+        },
+        {
+          "option": "無線連線範圍"
+        }
+      ]
+    },
+    {
+      "question": "為什麼人形機器人採用雙足外型設計？",
+      "options": [
+        {
+          "option": "盡量減少用電"
+        },
+        {
+          "option": "節省工廠空間"
+        },
+        {
+          "option": "看起來像科幻小說人物"
+        },
+        {
+          "option": "在為人類建構的環境中運行",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "仿人機器人中執行器的作用是什麼？",
+      "options": [
+        {
+          "option": "將能量轉化為物理運動",
+          "is_answer": true
+        },
+        {
+          "option": "儲存數據"
+        },
+        {
+          "option": "冷卻處理器"
+        },
+        {
+          "option": "提供無線網路"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一项是人形机器人电池寿命的主要挑战？",
+      "options": [
+        {
+          "option": "軟體重量"
+        },
+        {
+          "option": "缺乏充電站"
+        },
+        {
+          "option": "網速慢"
+        },
+        {
+          "option": "執行器功耗高",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "現代人形機器人的結構主要使用什麼材料？",
+      "options": [
+        {
+          "option": "鋁、鋼或碳纖維",
+          "is_answer": true
+        },
+        {
+          "option": "混凝土和粘土"
+        },
+        {
+          "option": "玻璃和橡膠"
+        },
+        {
+          "option": "木材和塑料"
+        }
+      ]
+    },
+    {
+      "question": "在機器人技術的背景下，「運動學」研究什麼？",
+      "options": [
+        {
+          "option": "製造成本"
+        },
+        {
+          "option": "金屬的化學成分"
+        },
+        {
+          "option": "計算機的歷史"
+        },
+        {
+          "option": "不考慮力的機器人運動",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一種控制系統通常用來保持機器人直立？",
+      "options": [
+        {
+          "option": "PID控制器",
+          "is_answer": true
+        },
+        {
+          "option": "超文本標記語言"
+        },
+        {
+          "option": "CSS"
+        },
+        {
+          "option": "SQL"
+        }
+      ]
+    },
+    {
+      "question": "在機器人中電動執行器相對於液壓執行器的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更多原始動力"
+        },
+        {
+          "option": "更高的效率和更少的維護",
+          "is_answer": true
+        },
+        {
+          "option": "降低生產成本"
+        },
+        {
+          "option": "更好的美學外觀"
+        }
+      ]
+    },
+    {
+      "question": "人形機器人中陀螺儀的用途是什麼？",
+      "options": [
+        {
+          "option": "儲存記憶"
+        },
+        {
+          "option": "測量方向和角速度",
+          "is_answer": true
+        },
+        {
+          "option": "連接到 Wi-Fi"
+        },
+        {
+          "option": "錄製音訊"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是人形機器人的常見應用？",
+      "options": [
+        {
+          "option": "烹調複雜的飯菜"
+        },
+        {
+          "option": "深海探索"
+        },
+        {
+          "option": "協助製造和物流",
+          "is_answer": true
+        },
+        {
+          "option": "沒有人類的太空旅行"
+        }
+      ]
+    },
+    {
+      "question": "「質心」對於雙足機器人至關重要嗎？",
+      "options": [
+        {
+          "option": "計算電池壽命"
+        },
+        {
+          "option": "提高處理速度"
+        },
+        {
+          "option": "提高相機解析度"
+        },
+        {
+          "option": "運動時保持平衡",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "傳統AGV主要採用什麼導航方式？",
+      "options": [
+        {
+          "option": "GPS衛星追蹤"
+        },
+        {
+          "option": "磁帶或導線引導",
+          "is_answer": true
+        },
+        {
+          "option": "光達SLAM"
+        },
+        {
+          "option": "電腦視覺"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術允許 AMR 在沒有固定基礎設施的情況下動態導航？",
+      "options": [
+        {
+          "option": "光達SLAM",
+          "is_answer": true
+        },
+        {
+          "option": "磁性地板條"
+        },
+        {
+          "option": "物理導絲"
+        },
+        {
+          "option": "固定鐵軌"
+        }
+      ]
+    },
+    {
+      "question": "SLAM 在機器人技術中代表什麼？",
+      "options": [
+        {
+          "option": "標準化佈局和繪圖"
+        },
+        {
+          "option": "系統化的定位與移動"
+        },
+        {
+          "option": "基於感測器的物流和管理"
+        },
+        {
+          "option": "同步定位和測繪",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "AMR 通常如何處理其路徑中的意外障礙？",
+      "options": [
+        {
+          "option": "他們即時計算新路徑",
+          "is_answer": true
+        },
+        {
+          "option": "他們停下來等待手動重置"
+        },
+        {
+          "option": "他們反轉直到他們撞到牆上"
+        },
+        {
+          "option": "他們跟著障礙物直到它移動"
+        }
+      ]
+    },
+    {
+      "question": "在倉庫中，AMR 相對於 AGV 的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "靈活性和對不斷變化的環境的適應性",
+          "is_answer": true
+        },
+        {
+          "option": "需要人工操作員"
+        },
+        {
+          "option": "較低的承重能力"
+        },
+        {
+          "option": "對磁帶的要求"
+        }
+      ]
+    },
+    {
+      "question": "AMR 最常使用什麼感測器來創建周圍環境的地圖？",
+      "options": [
+        {
+          "option": "氣壓感知器"
+        },
+        {
+          "option": "濕度感測器"
+        },
+        {
+          "option": "光達",
+          "is_answer": true
+        },
+        {
+          "option": "紅外線測溫儀"
+        }
+      ]
+    },
+    {
+      "question": "在 Kiva 式倉庫系統中，機器人主要移動什麼？",
+      "options": [
+        {
+          "option": "個別小包裹"
+        },
+        {
+          "option": "擱架單元（吊艙）",
+          "is_answer": true
+        },
+        {
+          "option": "重型貨櫃"
+        },
+        {
+          "option": "僅托盤"
+        }
+      ]
+    },
+    {
+      "question": "如果 AGV 的磁帶損壞會怎麼樣？",
+      "options": [
+        {
+          "option": "AGV 繼續沿著虛擬路徑行駛"
+        },
+        {
+          "option": "AGV停止移動",
+          "is_answer": true
+        },
+        {
+          "option": "AGV切換至GPS"
+        },
+        {
+          "option": "AGV利用光達繞行"
+        }
+      ]
+    },
+    {
+      "question": "哪種環境最適合傳統AGV？",
+      "options": [
+        {
+          "option": "不可預測的公共空間"
+        },
+        {
+          "option": "高度結構化的靜態環境",
+          "is_answer": true
+        },
+        {
+          "option": "充滿活力、擁擠的零售樓層"
+        },
+        {
+          "option": "戶外建築工地"
+        }
+      ]
+    },
+    {
+      "question": "AMR 車隊管理系統的主要角色是什麼？",
+      "options": [
+        {
+          "option": "協調多個機器人以優化交通",
+          "is_answer": true
+        },
+        {
+          "option": "將機器人的電池充電"
+        },
+        {
+          "option": "清潔倉庫地面"
+        },
+        {
+          "option": "掃描產品上的條碼"
+        }
+      ]
+    },
+    {
+      "question": "AMR 是否需要物理磁道或磁带来导航？",
+      "options": [
+        {
+          "option": "不，他們使用基於軟體的地圖",
+          "is_answer": true
+        },
+        {
+          "option": "是的，他們需要物理導軌"
+        },
+        {
+          "option": "是的，他們總是需要磁帶"
+        },
+        {
+          "option": "僅在室外環境中"
+        }
+      ]
+    },
+    {
+      "question": "AMR 路徑規劃中的「節點」是什麼？",
+      "options": [
+        {
+          "option": "機器人導航到的地圖上的一個點",
+          "is_answer": true
+        },
+        {
+          "option": "機器人的輪式電機"
+        },
+        {
+          "option": "感測器的一種"
+        },
+        {
+          "option": "物理充電站"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是現代 AMR 常見的安全功能？",
+      "options": [
+        {
+          "option": "人工遙控"
+        },
+        {
+          "option": "緊急停止保險桿和光達檢測",
+          "is_answer": true
+        },
+        {
+          "option": "實體安全鏈"
+        },
+        {
+          "option": "手動方向盤"
+        }
+      ]
+    },
+    {
+      "question": "AMR 通常如何為電池充電？",
+      "options": [
+        {
+          "option": "他們自動返回充電座",
+          "is_answer": true
+        },
+        {
+          "option": "人類手動將它們插入"
+        },
+        {
+          "option": "他們在屋頂上使用太陽能電池板"
+        },
+        {
+          "option": "他們每小時更換一次電池"
+        }
+      ]
+    },
+    {
+      "question": "AGV 和 AMR 的主要差異是什麼？",
+      "options": [
+        {
+          "option": "AMR 僅用於重物搬運"
+        },
+        {
+          "option": "AGV 比 AMR 更快"
+        },
+        {
+          "option": "AGV 使用攝像頭，而 AMR 使用磁鐵"
+        },
+        {
+          "option": "AGV 遵循固定路徑； AMR 動態導航",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "SLAM 中「定位」的目的是什麼？",
+      "options": [
+        {
+          "option": "與其他機器人通信"
+        },
+        {
+          "option": "識別貨物類型"
+        },
+        {
+          "option": "確定機器人在地圖內的位置",
+          "is_answer": true
+        },
+        {
+          "option": "建立房間的 3D 模型"
+        }
+      ]
+    },
+    {
+      "question": "AMR 在倉庫中的常見應用是什麼？",
+      "options": [
+        {
+          "option": "粉刷倉庫牆壁"
+        },
+        {
+          "option": "管理員工薪資單"
+        },
+        {
+          "option": "設計倉庫佈局"
+        },
+        {
+          "option": "揀選和運輸貨物",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪一個因素對實施 AGV 系統的成本影響最大？",
+      "options": [
+        {
+          "option": "機器人的顏色"
+        },
+        {
+          "option": "基礎設施安裝（膠帶/電線）",
+          "is_answer": true
+        },
+        {
+          "option": "倉庫窗戶數量"
+        },
+        {
+          "option": "天花板高度"
+        }
+      ]
+    },
+    {
+      "question": "在低光源條件下使用雷射雷達相對於攝影機進行導航的主要好處是什麼？",
+      "options": [
+        {
+          "option": "光達可以穿透堅固的牆壁"
+        },
+        {
+          "option": "LiDAR 使用雷射脈衝，不依賴環境光",
+          "is_answer": true
+        },
+        {
+          "option": "光達的製造成本更低"
+        },
+        {
+          "option": "光達尺寸更小"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司開發了名為 Spot 的四腳機器人？",
+      "options": [
+        {
+          "option": "波士頓動力公司",
+          "is_answer": true
+        },
+        {
+          "option": "美國太空總署"
+        },
+        {
+          "option": "特斯拉"
+        },
+        {
+          "option": "谷歌X"
+        }
+      ]
+    },
+    {
+      "question": "Spot 機器人的主要運動方式是什麼？",
+      "options": [
+        {
+          "option": "航拍"
+        },
+        {
+          "option": "輪式"
+        },
+        {
+          "option": "四足動物",
+          "is_answer": true
+        },
+        {
+          "option": "雙足"
+        }
+      ]
+    },
+    {
+      "question": "Spot 使用哪種步態在不平坦的地形上達到穩定移動？",
+      "options": [
+        {
+          "option": "滑行者"
+        },
+        {
+          "option": "跳躍"
+        },
+        {
+          "option": "馳騁"
+        },
+        {
+          "option": "小跑步",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Spot 在建築工地的常見應用是什麼？",
+      "options": [
+        {
+          "option": "現場檢查和數據收集",
+          "is_answer": true
+        },
+        {
+          "option": "粉刷牆壁"
+        },
+        {
+          "option": "攪拌混凝土"
+        },
+        {
+          "option": "鋼樑的重型吊裝"
+        }
+      ]
+    },
+    {
+      "question": "Spot 在被推擠或絆倒時如何保持平衡？",
+      "options": [
+        {
+          "option": "內部陀螺配重"
+        },
+        {
+          "option": "固定三腳架姿勢"
+        },
+        {
+          "option": "磁力地板鎖"
+        },
+        {
+          "option": "動態步態穩定",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Spot 可以爬樓梯嗎？",
+      "options": [
+        {
+          "option": "僅在提供坡道時"
+        },
+        {
+          "option": "只有當它被拴住時"
+        },
+        {
+          "option": "不，它只能在平面上移動"
+        },
+        {
+          "option": "是的，它是為了爬樓梯而設計的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "Spot 使用什麼類型的感測器來繪製其環境地圖？",
+      "options": [
+        {
+          "option": "光達和深度相機",
+          "is_answer": true
+        },
+        {
+          "option": "僅聲納"
+        },
+        {
+          "option": "僅紅外線熱感測器"
+        },
+        {
+          "option": "射頻信標"
+        }
+      ]
+    },
+    {
+      "question": "Spot 的主要電源是什麼？",
+      "options": [
+        {
+          "option": "充電電池",
+          "is_answer": true
+        },
+        {
+          "option": "太陽能板"
+        },
+        {
+          "option": "內燃機"
+        },
+        {
+          "option": "無線感應電源"
+        }
+      ]
+    },
+    {
+      "question": "為了安全起見，Spot 通常部署在哪些環境中？",
+      "options": [
+        {
+          "option": "商業辦公隔間"
+        },
+        {
+          "option": "水下深海"
+        },
+        {
+          "option": "危險重災區",
+          "is_answer": true
+        },
+        {
+          "option": "高空太空站"
+        }
+      ]
+    },
+    {
+      "question": "Spot 中的「爬行」步態有何用途？",
+      "options": [
+        {
+          "option": "跳過障礙"
+        },
+        {
+          "option": "在困難地形上緩慢、穩定地移動",
+          "is_answer": true
+        },
+        {
+          "option": "高速運轉"
+        },
+        {
+          "option": "游泳"
+        }
+      ]
+    },
+    {
+      "question": "Spot 通常是如何控制的？",
+      "options": [
+        {
+          "option": "遠端控制器或自主任務軟體",
+          "is_answer": true
+        },
+        {
+          "option": "僅語音指令"
+        },
+        {
+          "option": "手動推"
+        },
+        {
+          "option": "連接機器人的實體操縱桿"
+        }
+      ]
+    },
+    {
+      "question": "與輪式機器人相比，四腳設計的主要優點是什麼？",
+      "options": [
+        {
+          "option": "在不平坦的地形上具有更好的機動性",
+          "is_answer": true
+        },
+        {
+          "option": "降低製造成本"
+        },
+        {
+          "option": "減少電池消耗"
+        },
+        {
+          "option": "更高的最高速度"
+        }
+      ]
+    },
+    {
+      "question": "Spot可以攜帶酬載嗎？",
+      "options": [
+        {
+          "option": "只要被拖到後面"
+        },
+        {
+          "option": "不，它不能攜帶任何東西"
+        },
+        {
+          "option": "僅當有效負載小於 100 公斤時"
+        },
+        {
+          "option": "是的，它有一個設備安裝導軌",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果 Spot 與操作員失去聯繫會發生什麼事？",
+      "options": [
+        {
+          "option": "它可以自主地繼續執行任務",
+          "is_answer": true
+        },
+        {
+          "option": "它開始繞圈旋轉"
+        },
+        {
+          "option": "它返回工廠"
+        },
+        {
+          "option": "它立即關閉"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 Spot 腿的共同特徵？",
+      "options": [
+        {
+          "option": "固定剛性腿"
+        },
+        {
+          "option": "配備高扭矩馬達的主動關節",
+          "is_answer": true
+        },
+        {
+          "option": "末端有橡膠輪"
+        },
+        {
+          "option": "僅液壓活塞"
+        }
+      ]
+    },
+    {
+      "question": "Spot 的「自我扶正」功能的目的為何？",
+      "options": [
+        {
+          "option": "與其他機器人交流"
+        },
+        {
+          "option": "為自己充電"
+        },
+        {
+          "option": "跌倒後要站起來",
+          "is_answer": true
+        },
+        {
+          "option": "清潔自己的感應器"
+        }
+      ]
+    },
+    {
+      "question": "現貨防水嗎？",
+      "options": [
+        {
+          "option": "不，它完全沒有抵抗力"
+        },
+        {
+          "option": "它具有 IP 防塵防水等級",
+          "is_answer": true
+        },
+        {
+          "option": "是的，它是完全潛水的"
+        },
+        {
+          "option": "只有腿是防水的"
+        }
+      ]
+    },
+    {
+      "question": "標準 Spot 機器人的基色是什麼？",
+      "options": [
+        {
+          "option": "紅色"
+        },
+        {
+          "option": "綠色"
+        },
+        {
+          "option": "黃色",
+          "is_answer": true
+        },
+        {
+          "option": "藍色"
+        }
+      ]
+    },
+    {
+      "question": "Spot 如何處理路徑中的障礙物？",
+      "options": [
+        {
+          "option": "它會偵測並跨越或繞過它們",
+          "is_answer": true
+        },
+        {
+          "option": "它把他們推開"
+        },
+        {
+          "option": "它停止並等待手動移除"
+        },
+        {
+          "option": "它試圖爬過它們"
+        }
+      ]
+    },
+    {
+      "question": "哪些產業使用 Spot 來監控氣體外洩？",
+      "options": [
+        {
+          "option": "教育"
+        },
+        {
+          "option": "零售"
+        },
+        {
+          "option": "石油和天然氣",
+          "is_answer": true
+        },
+        {
+          "option": "時尚"
+        }
+      ]
+    },
+    {
+      "question": "誰創造了「機器人」這個詞？",
+      "options": [
+        {
+          "option": "艾倫圖靈"
+        },
+        {
+          "option": "卡雷爾·恰佩克",
+          "is_answer": true
+        },
+        {
+          "option": "艾薩克·阿西莫夫"
+        },
+        {
+          "option": "尼古拉·特斯拉"
+        }
+      ]
+    },
+    {
+      "question": "「機器人」一詞最早是在哪一年提出的？",
+      "options": [
+        {
+          "option": "1890"
+        },
+        {
+          "option": "1920",
+          "is_answer": true
+        },
+        {
+          "option": "1942"
+        },
+        {
+          "option": "1950"
+        }
+      ]
+    },
+    {
+      "question": "1920 年引入“機器人”一詞的戲劇的標題是什麼？",
+      "options": [
+        {
+          "option": "R.U.R.",
+          "is_answer": true
+        },
+        {
+          "option": "時間機器"
+        },
+        {
+          "option": "大都會"
+        },
+        {
+          "option": "科學怪人"
+        }
+      ]
+    },
+    {
+      "question": "'R.U.R.' 是什麼意思？在卡雷爾·恰佩克 (Karel Čapek) 的劇作中代表什麼？",
+      "options": [
+        {
+          "option": "機器人聯盟共和國"
+        },
+        {
+          "option": "羅森的通用機器人",
+          "is_answer": true
+        },
+        {
+          "option": "快速普遍研究"
+        },
+        {
+          "option": "機器人實用資源"
+        }
+      ]
+    },
+    {
+      "question": "著名的「機器人三定律」是誰制定的？",
+      "options": [
+        {
+          "option": "阿瑟·C·克拉克"
+        },
+        {
+          "option": "卡雷爾·恰佩克"
+        },
+        {
+          "option": "艾薩克·阿西莫夫",
+          "is_answer": true
+        },
+        {
+          "option": "馬斯克"
+        }
+      ]
+    },
+    {
+      "question": "艾薩克·阿西莫夫在哪個短篇小說中首次介紹了機器人三定律？",
+      "options": [
+        {
+          "option": "鋼鐵洞穴"
+        },
+        {
+          "option": "逃避",
+          "is_answer": true
+        },
+        {
+          "option": "我，機器人"
+        },
+        {
+          "option": "二百週年紀念男子"
+        }
+      ]
+    },
+    {
+      "question": "阿西莫夫機器人第一定律的主要焦點是什麼？",
+      "options": [
+        {
+          "option": "不傷害人類",
+          "is_answer": true
+        },
+        {
+          "option": "保護機器人自身的存在"
+        },
+        {
+          "option": "服從人類的命令"
+        },
+        {
+          "option": "完成分配的任務"
+        }
+      ]
+    },
+    {
+      "question": "根據阿西莫夫第二定律，機器人必須做什麼？",
+      "options": [
+        {
+          "option": "永遠不要傷害人類"
+        },
+        {
+          "option": "服從人類下達的命令",
+          "is_answer": true
+        },
+        {
+          "option": "學習新語言"
+        },
+        {
+          "option": "保護自己的存在"
+        }
+      ]
+    },
+    {
+      "question": "阿西莫夫机器人第三定律阐述了什么？",
+      "options": [
+        {
+          "option": "機器人不得傷害人類"
+        },
+        {
+          "option": "機器人必須尋求人類的認可"
+        },
+        {
+          "option": "機器人必須服從人類"
+        },
+        {
+          "option": "機器人必須保護自己的存在",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "捷克语单词“robota”（“机器人”源自“robot”）最初的意思是什么？",
+      "options": [
+        {
+          "option": "人工大腦"
+        },
+        {
+          "option": "機械裝置"
+        },
+        {
+          "option": "金屬工人"
+        },
+        {
+          "option": "強迫勞動或奴役",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "“机器人”一词首次在文学中使用是在什么背景下？",
+      "options": [
+        {
+          "option": "軍事作戰機器"
+        },
+        {
+          "option": "人造工人是为了从事人类劳动而创造的",
+          "is_answer": true
+        },
+        {
+          "option": "自主太空探索者"
+        },
+        {
+          "option": "友善的家庭伴侶"
+        }
+      ]
+    },
+    {
+      "question": "如果阿西莫夫三定律发生冲突，哪条定律优先？",
+      "options": [
+        {
+          "option": "第零定律"
+        },
+        {
+          "option": "第三定律"
+        },
+        {
+          "option": "第二定律"
+        },
+        {
+          "option": "第一定律",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果機器人意識到某個行為會傷害人類，根據第一定律會產生什麼後果？",
+      "options": [
+        {
+          "option": "機器人必須向當局報告"
+        },
+        {
+          "option": "如果有訂單，機器人可以繼續操作"
+        },
+        {
+          "option": "機器人不得採取該行動",
+          "is_answer": true
+        },
+        {
+          "option": "機器人必須毀滅自己"
+        }
+      ]
+    },
+    {
+      "question": "根據阿西莫夫第二定律，機器人何時可以拒絕人類的命令？",
+      "options": [
+        {
+          "option": "如果該命令與第一定律相衝突",
+          "is_answer": true
+        },
+        {
+          "option": "如果人類不友善"
+        },
+        {
+          "option": "如果訂單太難"
+        },
+        {
+          "option": "如果機器人電池電量不足"
+        }
+      ]
+    },
+    {
+      "question": "阿西莫夫第三定律的主要限制是什麼？",
+      "options": [
+        {
+          "option": "它服從第一和第二定律",
+          "is_answer": true
+        },
+        {
+          "option": "它讓機器人完全不聽話"
+        },
+        {
+          "option": "僅適用於軍用機器人"
+        },
+        {
+          "option": "它阻止機器人移動"
+        }
+      ]
+    },
+    {
+      "question": "艾薩克·阿西莫夫後來添加了哪一條定律甚至取代了第一定律？",
+      "options": [
+        {
+          "option": "歐米茄法則"
+        },
+        {
+          "option": "最高指導原則"
+        },
+        {
+          "option": "第四定律"
+        },
+        {
+          "option": "第零定律",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "阿西莫夫的第零定律對人類有何規定？",
+      "options": [
+        {
+          "option": "機器人必須保護人類政府"
+        },
+        {
+          "option": "機器人必須為人類繁衍後代"
+        },
+        {
+          "option": "機器人首先必須為人類服務"
+        },
+        {
+          "option": "機器人不得傷害人類，或因不作為而導致人類受到傷害",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "艾薩克·阿西莫夫因對哪一類小說的貢獻而聞名？",
+      "options": [
+        {
+          "option": "歷史奇幻"
+        },
+        {
+          "option": "古典哲學"
+        },
+        {
+          "option": "懸疑驚悚片"
+        },
+        {
+          "option": "科幻小說",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在卡雷爾·恰佩克 (Karel Čapek) 的戲劇《R.U.R.》中，人類最終會發生什麼？",
+      "options": [
+        {
+          "option": "他們與機器人永遠和平共處"
+        },
+        {
+          "option": "他們離開地球前往火星殖民"
+        },
+        {
+          "option": "他們將所有機器人變回人類"
+        },
+        {
+          "option": "他們大部分都被機器人消滅了",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼阿西莫夫在他的故事中創造了機器人三定律？",
+      "options": [
+        {
+          "option": "從法律上限制現實世界的機器人製造"
+        },
+        {
+          "option": "讓他的故事更短更簡單"
+        },
+        {
+          "option": "證明機器人比人類優越"
+        },
+        {
+          "option": "提供一個邏輯框架來管理智慧機器並防止常見的科幻比喻",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "EndoWrist 器械提供多少個自由度？",
+      "options": [
+        {
+          "option": "5個自由度"
+        },
+        {
+          "option": "10個自由度"
+        },
+        {
+          "option": "7個自由度",
+          "is_answer": true
+        },
+        {
+          "option": "3個自由度"
+        }
+      ]
+    },
+    {
+      "question": "達文西系統對於外科醫生手部運動的主要好處是什麼？",
+      "options": [
+        {
+          "option": "增加手速"
+        },
+        {
+          "option": "無需麻醉"
+        },
+        {
+          "option": "更換外科醫生"
+        },
+        {
+          "option": "過濾手部顫抖",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "達文西手術系統為外科醫生提供什麼類型的視野？",
+      "options": [
+        {
+          "option": "3D高畫質",
+          "is_answer": true
+        },
+        {
+          "option": "2D標準清晰度"
+        },
+        {
+          "option": "單眼視覺"
+        },
+        {
+          "option": "紅外線熱成像"
+        }
+      ]
+    },
+    {
+      "question": "達文西系統主要用於哪種類型的手術？",
+      "options": [
+        {
+          "option": "心臟直視手術"
+        },
+        {
+          "option": "美容植皮"
+        },
+        {
+          "option": "微創手術",
+          "is_answer": true
+        },
+        {
+          "option": "緊急創傷手術"
+        }
+      ]
+    },
+    {
+      "question": "操作達文西系統時外科醫生坐在哪裡？",
+      "options": [
+        {
+          "option": "在一個單獨的建築裡"
+        },
+        {
+          "option": "在遙控器主機上",
+          "is_answer": true
+        },
+        {
+          "option": "站在機械手臂旁"
+        },
+        {
+          "option": "直接在病人上方"
+        }
+      ]
+    },
+    {
+      "question": "EndoWrist 器械在手術過程中模仿什麼？",
+      "options": [
+        {
+          "option": "電腦滑鼠的精確度"
+        },
+        {
+          "option": "雷射的速度"
+        },
+        {
+          "option": "機械爪的運動"
+        },
+        {
+          "option": "人類手腕的靈巧程度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "達文西系統的哪個組件可以翻譯外科醫生的手部動作？",
+      "options": [
+        {
+          "option": "病人推車"
+        },
+        {
+          "option": "主控制台",
+          "is_answer": true
+        },
+        {
+          "option": "視覺推車"
+        },
+        {
+          "option": "麻醉監視器"
+        }
+      ]
+    },
+    {
+      "question": "達文西系統中機械手臂的主要用途是什麼？",
+      "options": [
+        {
+          "option": "自主進行手術"
+        },
+        {
+          "option": "監測患者生命徵象"
+        },
+        {
+          "option": "提供麻醉"
+        },
+        {
+          "option": "握持及操作手術器械",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "達文西系統可以自行進行手術嗎？",
+      "options": [
+        {
+          "option": "不，它是由護士控制的"
+        },
+        {
+          "option": "是的，它是完全自主的"
+        },
+        {
+          "option": "是的，它僅使用人工智慧"
+        },
+        {
+          "option": "不，它是由外科醫生遠端操作的",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用達文西進行微創手術的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更大的切口以便更好地進入"
+        },
+        {
+          "option": "住院時間更長"
+        },
+        {
+          "option": "感染風險較高"
+        },
+        {
+          "option": "切口更小，恢復更快",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "達文西系統的「遠端操作」性質意味著什麼？",
+      "options": [
+        {
+          "option": "外科醫生從遠處控制機器人",
+          "is_answer": true
+        },
+        {
+          "option": "機器人透過電話進行操作"
+        },
+        {
+          "option": "外科醫生不參與"
+        },
+        {
+          "option": "機器人由遠端伺服器控制"
+        }
+      ]
+    },
+    {
+      "question": "達文西系統如何處理外科醫生手部顫抖？",
+      "options": [
+        {
+          "option": "它記錄它們以供分析"
+        },
+        {
+          "option": "它放大了它們"
+        },
+        {
+          "option": "它過濾掉它們",
+          "is_answer": true
+        },
+        {
+          "option": "它忽略了他們"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司生產達文西手術系統？",
+      "options": [
+        {
+          "option": "通用電氣"
+        },
+        {
+          "option": "強生公司"
+        },
+        {
+          "option": "美敦力"
+        },
+        {
+          "option": "直覺的手術",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "達文西系統中的3D高清視覺的用途是什麼？",
+      "options": [
+        {
+          "option": "放大病人的皮膚"
+        },
+        {
+          "option": "讓外科醫生能夠透過牆壁看到"
+        },
+        {
+          "option": "為電視錄製手術過程"
+        },
+        {
+          "option": "提供深度感知和清晰度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "EndoWrist 器械可以像人的手腕一樣旋轉嗎？",
+      "options": [
+        {
+          "option": "不，它們很僵硬"
+        },
+        {
+          "option": "是的，它們的運動範圍很廣",
+          "is_answer": true
+        },
+        {
+          "option": "不，它們只朝一個方向移動"
+        },
+        {
+          "option": "可以，但是只有180度"
+        }
+      ]
+    },
+    {
+      "question": "主控制台的主要作用是什麼？",
+      "options": [
+        {
+          "option": "為病人提供氧氣"
+        },
+        {
+          "option": "存放手術工具"
+        },
+        {
+          "option": "充當外科醫生的介面",
+          "is_answer": true
+        },
+        {
+          "option": "清潔手術室"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是達文西系統的主要特徵？",
+      "options": [
+        {
+          "option": "EndoWrist 器械",
+          "is_answer": true
+        },
+        {
+          "option": "X射線視力"
+        },
+        {
+          "option": "手動手術刀"
+        },
+        {
+          "option": "自動縫合，無人監管"
+        }
+      ]
+    },
+    {
+      "question": "達文西手術過程中如何控制機械手臂？",
+      "options": [
+        {
+          "option": "僅透過腳踏板"
+        },
+        {
+          "option": "透過外科醫生在控制台上的手部動作",
+          "is_answer": true
+        },
+        {
+          "option": "透過預先編程的計算機腳本"
+        },
+        {
+          "option": "透過語音命令"
+        }
+      ]
+    },
+    {
+      "question": "手術器械7自由度有什麼好處？",
+      "options": [
+        {
+          "option": "組織損傷的風險增加"
+        },
+        {
+          "option": "手術費用較高"
+        },
+        {
+          "option": "精度較低"
+        },
+        {
+          "option": "比人手更大的運動範圍",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "達文西系統旨在增強下列哪一項？",
+      "options": [
+        {
+          "option": "外科醫師的精確度和控制",
+          "is_answer": true
+        },
+        {
+          "option": "醫療保險費用"
+        },
+        {
+          "option": "所需外科醫生數量"
+        },
+        {
+          "option": "減慢患者的復原時間"
+        }
+      ]
+    },
+    {
+      "question": "肌電義肢從殘肢偵測到什麼類型的訊號？",
+      "options": [
+        {
+          "option": "聲振動訊號"
+        },
+        {
+          "option": "射頻訊號"
+        },
+        {
+          "option": "肌電圖 (EMG) 訊號",
+          "is_answer": true
+        },
+        {
+          "option": "熱輻射訊號"
+        }
+      ]
+    },
+    {
+      "question": "哪個組件主要負責將肌肉訊號轉化為義肢運動？",
+      "options": [
+        {
+          "option": "手動拉索"
+        },
+        {
+          "option": "液壓油泵"
+        },
+        {
+          "option": "微處理器控制器",
+          "is_answer": true
+        },
+        {
+          "option": "機械式滑輪系統"
+        }
+      ]
+    },
+    {
+      "question": "仿生肢體皮膚上放置的電極的主要功能是什麼？",
+      "options": [
+        {
+          "option": "檢測肌肉的電活動",
+          "is_answer": true
+        },
+        {
+          "option": "冷卻義肢馬達"
+        },
+        {
+          "option": "傳輸無線互聯網數據"
+        },
+        {
+          "option": "為肢體提供動力"
+        }
+      ]
+    },
+    {
+      "question": "哪家公司以開發 3D 列印仿生手而聞名？",
+      "options": [
+        {
+          "option": "開放仿生學",
+          "is_answer": true
+        },
+        {
+          "option": "Google義肢"
+        },
+        {
+          "option": "蘋果機器人"
+        },
+        {
+          "option": "特斯拉醫療"
+        }
+      ]
+    },
+    {
+      "question": "在仿生手的背景下，術語“關節”指的是什麼？",
+      "options": [
+        {
+          "option": "義肢裝置的重量"
+        },
+        {
+          "option": "插座所用材料"
+        },
+        {
+          "option": "義肢皮膚的顏色"
+        },
+        {
+          "option": "手指獨立活動的能力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "義肢中的「插座」是什麼？",
+      "options": [
+        {
+          "option": "校準軟體介面"
+        },
+        {
+          "option": "電池充電埠"
+        },
+        {
+          "option": "指接機構"
+        },
+        {
+          "option": "殘肢與義肢的接口",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼肌電訊號校準對於仿生用戶很重要？",
+      "options": [
+        {
+          "option": "改變肢體的顏色"
+        },
+        {
+          "option": "確保準確的肌肉訊號解釋",
+          "is_answer": true
+        },
+        {
+          "option": "增加設備的重量"
+        },
+        {
+          "option": "改善 Wi-Fi 連接"
+        }
+      ]
+    },
+    {
+      "question": "大多數現代仿生手的主要動力來源是什麼？",
+      "options": [
+        {
+          "option": "可充電鋰離子電池",
+          "is_answer": true
+        },
+        {
+          "option": "太陽能板"
+        },
+        {
+          "option": "步行產生的動能"
+        },
+        {
+          "option": "拋棄式鹼性電池"
+        }
+      ]
+    },
+    {
+      "question": "對於仿生肢使用者來說，下列哪一項是常見的挑戰？",
+      "options": [
+        {
+          "option": "缺乏網路存取"
+        },
+        {
+          "option": "選擇顏色困難"
+        },
+        {
+          "option": "電池壽命和重量",
+          "is_answer": true
+        },
+        {
+          "option": "軟體更新太多"
+        }
+      ]
+    },
+    {
+      "question": "「肌電」的字面意思是什麼？",
+      "options": [
+        {
+          "option": "皮膚壓力"
+        },
+        {
+          "option": "骨骼運動"
+        },
+        {
+          "option": "肌肉電",
+          "is_answer": true
+        },
+        {
+          "option": "神經感應"
+        }
+      ]
+    },
+    {
+      "question": "微處理器在仿生手中的作用是什麼？",
+      "options": [
+        {
+          "option": "處理感測器數據以控制電機",
+          "is_answer": true
+        },
+        {
+          "option": "為使用者產生熱量"
+        },
+        {
+          "option": "過濾環境噪音"
+        },
+        {
+          "option": "儲存個人照片"
+        }
+      ]
+    },
+    {
+      "question": "哪些功能允許仿生手抓取不同形狀的物體？",
+      "options": [
+        {
+          "option": "多關節手指",
+          "is_answer": true
+        },
+        {
+          "option": "磁性底座"
+        },
+        {
+          "option": "魔鬼氈帶"
+        },
+        {
+          "option": "僅橡膠塗層"
+        }
+      ]
+    },
+    {
+      "question": "與機械電纜相比，使用 EMG 感測器的主要好處是什麼？",
+      "options": [
+        {
+          "option": "更直觀、自然的控制",
+          "is_answer": true
+        },
+        {
+          "option": "降低生產成本"
+        },
+        {
+          "option": "無需電池"
+        },
+        {
+          "option": "材質更輕"
+        }
+      ]
+    },
+    {
+      "question": "什麼是高級仿生肢體中的「模式識別」？",
+      "options": [
+        {
+          "option": "辨識特定運動的肌肉訊號模式",
+          "is_answer": true
+        },
+        {
+          "option": "辨識使用者的臉部"
+        },
+        {
+          "option": "追蹤電池使用模式"
+        },
+        {
+          "option": "掃描環境中的障礙物"
+        }
+      ]
+    },
+    {
+      "question": "仿生手的外殼通常使用哪種材料來提供抓握力？",
+      "options": [
+        {
+          "option": "矽膠或橡膠材料",
+          "is_answer": true
+        },
+        {
+          "option": "紙板"
+        },
+        {
+          "option": "實心鋼"
+        },
+        {
+          "option": "純玻璃"
+        }
+      ]
+    },
+    {
+      "question": "義肢「手套」或義肢套的主要用途是什麼？",
+      "options": [
+        {
+          "option": "為用戶提供冷卻"
+        },
+        {
+          "option": "連接到網路"
+        },
+        {
+          "option": "內部組件的美觀與保護",
+          "is_answer": true
+        },
+        {
+          "option": "為了提高手的速度"
+        }
+      ]
+    },
+    {
+      "question": "仿生手通常如何處理不同的握力？",
+      "options": [
+        {
+          "option": "透過改變物理手指"
+        },
+        {
+          "option": "用扳手手動調節"
+        },
+        {
+          "option": "根據訊號強度改變電機力",
+          "is_answer": true
+        },
+        {
+          "option": "透過使用不同的電池"
+        }
+      ]
+    },
+    {
+      "question": "義肢骨整合的主要目標是什麼？",
+      "options": [
+        {
+          "option": "改變皮膚的顏色"
+        },
+        {
+          "option": "增加無線範圍"
+        },
+        {
+          "option": "將假體直接固定在骨頭上",
+          "is_answer": true
+        },
+        {
+          "option": "提高電池壽命"
+        }
+      ]
+    },
+    {
+      "question": "仿生手常用的控制方式有哪些？",
+      "options": [
+        {
+          "option": "肌肉的共同收縮",
+          "is_answer": true
+        },
+        {
+          "option": "僅語音指令"
+        },
+        {
+          "option": "腳踏板控制"
+        },
+        {
+          "option": "眼球追蹤"
+        }
+      ]
+    },
+    {
+      "question": "多握點仿生手有什麼好處？",
+      "options": [
+        {
+          "option": "減少充電需求"
+        },
+        {
+          "option": "讓手變得更輕"
+        },
+        {
+          "option": "無需感應器"
+        },
+        {
+          "option": "允許各種手勢和任務",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種機械手臂在太空梭上廣泛用於部署和回收衛星？",
+      "options": [
+        {
+          "option": "月球機械手"
+        },
+        {
+          "option": "加拿大臂",
+          "is_answer": true
+        },
+        {
+          "option": "國際太空站起重機"
+        },
+        {
+          "option": "火星手臂"
+        }
+      ]
+    },
+    {
+      "question": "哪一款火星車配備了帶有鑿岩機和科學儀器轉塔的機械手臂？",
+      "options": [
+        {
+          "option": "寄居者"
+        },
+        {
+          "option": "機會"
+        },
+        {
+          "option": "毅力",
+          "is_answer": true
+        },
+        {
+          "option": "精神"
+        }
+      ]
+    },
+    {
+      "question": "位於國際太空站的 Canadaarm2 的主要用途是什麼？",
+      "options": [
+        {
+          "option": "鑽探小行星"
+        },
+        {
+          "option": "車站導航"
+        },
+        {
+          "option": "搬運設備和用品",
+          "is_answer": true
+        },
+        {
+          "option": "太陽能發電"
+        }
+      ]
+    },
+    {
+      "question": "毅力號火星車手臂上的哪個組件用來收集地質樣本？",
+      "options": [
+        {
+          "option": "雷射切割機"
+        },
+        {
+          "option": "旋轉衝擊鑽",
+          "is_answer": true
+        },
+        {
+          "option": "真空吸附"
+        },
+        {
+          "option": "磁性抓取器"
+        }
+      ]
+    },
+    {
+      "question": "Canadaarm是由哪個國家的航太局所發展出來的？",
+      "options": [
+        {
+          "option": "美國"
+        },
+        {
+          "option": "俄羅斯"
+        },
+        {
+          "option": "加拿大",
+          "is_answer": true
+        },
+        {
+          "option": "日本"
+        }
+      ]
+    },
+    {
+      "question": "好奇號火星車上使用的機械手臂系統的名稱是什麼？",
+      "options": [
+        {
+          "option": "機械手臂（RA）",
+          "is_answer": true
+        },
+        {
+          "option": "樣品收集器"
+        },
+        {
+          "option": "火星機械手"
+        },
+        {
+          "option": "紅色星球起重機"
+        }
+      ]
+    },
+    {
+      "question": "哪個功能允許 Canadaarm 沿著國際太空站的外部移動？",
+      "options": [
+        {
+          "option": "輪子"
+        },
+        {
+          "option": "閉鎖末端執行器",
+          "is_answer": true
+        },
+        {
+          "option": "磁軌"
+        },
+        {
+          "option": "油壓支架"
+        }
+      ]
+    },
+    {
+      "question": "使用機械手臂鑽探火星岩石的主要科學目標是什麼？",
+      "options": [
+        {
+          "option": "測試引擎燃油"
+        },
+        {
+          "option": "建造避難所"
+        },
+        {
+          "option": "開採黃金"
+        },
+        {
+          "option": "尋找古代生命的跡象",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個太空梭任務先測試了加拿大臂？",
+      "options": [
+        {
+          "option": "阿波羅11號"
+        },
+        {
+          "option": "STS-1"
+        },
+        {
+          "option": "米爾-1"
+        },
+        {
+          "option": "STS-2",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "火星探測器機械手臂上的「砲塔」是什麼？",
+      "options": [
+        {
+          "option": "防護罩"
+        },
+        {
+          "option": "一個相機鏡頭"
+        },
+        {
+          "option": "容納多個儀器的旋轉裝置",
+          "is_answer": true
+        },
+        {
+          "option": "一個電池組"
+        }
+      ]
+    },
+    {
+      "question": "Canadaarm2 有多少關節來模仿人類手臂的運動？",
+      "options": [
+        {
+          "option": "10"
+        },
+        {
+          "option": "5"
+        },
+        {
+          "option": "7",
+          "is_answer": true
+        },
+        {
+          "option": "3"
+        }
+      ]
+    },
+    {
+      "question": "毅力號火星車的鑽頭收集的主要材料是什麼？",
+      "options": [
+        {
+          "option": "液態水"
+        },
+        {
+          "option": "大氣氣體"
+        },
+        {
+          "option": "冷凍甲烷"
+        },
+        {
+          "option": "風化層和岩芯",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個組織管理 Canadaarm 技術？",
+      "options": [
+        {
+          "option": "美國太空總署"
+        },
+        {
+          "option": "加拿大航太局 (CSA)",
+          "is_answer": true
+        },
+        {
+          "option": "歐空局"
+        },
+        {
+          "option": "印度太空研究組織"
+        }
+      ]
+    },
+    {
+      "question": "機械手臂上的「末端執行器」有什麼作用？",
+      "options": [
+        {
+          "option": "抓住物體或與物體互動",
+          "is_answer": true
+        },
+        {
+          "option": "傳輸資料"
+        },
+        {
+          "option": "提供電源"
+        },
+        {
+          "option": "給手臂降溫"
+        }
+      ]
+    },
+    {
+      "question": "哪輛火星車使用其機械手臂在火星上進行了首次岩石鑽探？",
+      "options": [
+        {
+          "option": "好奇心",
+          "is_answer": true
+        },
+        {
+          "option": "毅力"
+        },
+        {
+          "option": "機會"
+        },
+        {
+          "option": "探路者"
+        }
+      ]
+    },
+    {
+      "question": "完全展開時 Canadaarm2 的長度是多少？",
+      "options": [
+        {
+          "option": "5米"
+        },
+        {
+          "option": "17.6米",
+          "is_answer": true
+        },
+        {
+          "option": "25米"
+        },
+        {
+          "option": "10米"
+        }
+      ]
+    },
+    {
+      "question": "為什麼行星漫遊車需要機械手臂？",
+      "options": [
+        {
+          "option": "為了開得更快"
+        },
+        {
+          "option": "與地球溝通"
+        },
+        {
+          "option": "防止輻射"
+        },
+        {
+          "option": "分析土壤和岩石樣品",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "國際太空站上用於執行精細任務的較小機械手臂的名稱是什麼？",
+      "options": [
+        {
+          "option": "加拿大臂3"
+        },
+        {
+          "option": "德斯特雷",
+          "is_answer": true
+        },
+        {
+          "option": "火星之手"
+        },
+        {
+          "option": "梭臂"
+        }
+      ]
+    },
+    {
+      "question": "機械手臂的哪一部分像人的手腕一樣運作？",
+      "options": [
+        {
+          "option": "基地"
+        },
+        {
+          "option": "肩關節"
+        },
+        {
+          "option": "腕關節",
+          "is_answer": true
+        },
+        {
+          "option": "肘關節"
+        }
+      ]
+    },
+    {
+      "question": "Canadaarm2 的主要電源是什麼？",
+      "options": [
+        {
+          "option": "內建電池"
+        },
+        {
+          "option": "手臂上的太陽能板"
+        },
+        {
+          "option": "核子發電機"
+        },
+        {
+          "option": "國際太空站電力系統",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ROV 和 AUV 之間的主要區別是什麼？",
+      "options": [
+        {
+          "option": "ROV 拴在水面艦艇上，而 AUV 是自主的。",
+          "is_answer": true
+        },
+        {
+          "option": "ROV 比 AUV 更快。"
+        },
+        {
+          "option": "ROV 用於太空，而 AUV 用於水中。"
+        },
+        {
+          "option": "AUV 需要恆定電源電纜。"
+        }
+      ]
+    },
+    {
+      "question": "哪個元件為 ROV 提供電力和資料傳輸？",
+      "options": [
+        {
+          "option": "衛星連結"
+        },
+        {
+          "option": "太陽能板"
+        },
+        {
+          "option": "繫繩",
+          "is_answer": true
+        },
+        {
+          "option": "內建電池"
+        }
+      ]
+    },
+    {
+      "question": "AUV 在海洋學中的主要用途是什麼？",
+      "options": [
+        {
+          "option": "測深測繪和資料收集",
+          "is_answer": true
+        },
+        {
+          "option": "深海焊接"
+        },
+        {
+          "option": "人力運輸"
+        },
+        {
+          "option": "電纜修復"
+        }
+      ]
+    },
+    {
+      "question": "AUV 通常使用哪種感測器來繪製海底地圖？",
+      "options": [
+        {
+          "option": "紅外線攝影機"
+        },
+        {
+          "option": "風速感知器"
+        },
+        {
+          "option": "多波束測深儀",
+          "is_answer": true
+        },
+        {
+          "option": "晴雨表"
+        }
+      ]
+    },
+    {
+      "question": "ROV 縮寫代表什麼？",
+      "options": [
+        {
+          "option": "機器人遠洋船舶"
+        },
+        {
+          "option": "遙控車輛",
+          "is_answer": true
+        },
+        {
+          "option": "快速海洋運輸工具"
+        },
+        {
+          "option": "遠端觀測車"
+        }
+      ]
+    },
+    {
+      "question": "AUV 如何在沒有繫繩的情況下在水下航行？",
+      "options": [
+        {
+          "option": "GPS訊號"
+        },
+        {
+          "option": "無線電波"
+        },
+        {
+          "option": "慣性導航系統 (INS)",
+          "is_answer": true
+        },
+        {
+          "option": "視覺標記"
+        }
+      ]
+    },
+    {
+      "question": "使用ROV進行深海勘探的主要優點是什麼？",
+      "options": [
+        {
+          "option": "不需要支援船"
+        },
+        {
+          "option": "即時視訊回饋與控制",
+          "is_answer": true
+        },
+        {
+          "option": "在空中飛行的能力"
+        },
+        {
+          "option": "無限電池壽命"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 ROV 的典型應用？",
+      "options": [
+        {
+          "option": "天氣預報"
+        },
+        {
+          "option": "衛星維護"
+        },
+        {
+          "option": "深空探索"
+        },
+        {
+          "option": "檢查水下石油管道",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "大多數 AUV 的主要動力來源是什麼？",
+      "options": [
+        {
+          "option": "充電電池",
+          "is_answer": true
+        },
+        {
+          "option": "核反應器"
+        },
+        {
+          "option": "內燃機"
+        },
+        {
+          "option": "外部電源線"
+        }
+      ]
+    },
+    {
+      "question": "縮寫 AUV 代表什麼？",
+      "options": [
+        {
+          "option": "先進水下航行器"
+        },
+        {
+          "option": "自動化水下容器"
+        },
+        {
+          "option": "自主水下航行器",
+          "is_answer": true
+        },
+        {
+          "option": "自主多用途車"
+        }
+      ]
+    },
+    {
+      "question": "為什麼 ROV 更適合執行維修等複雜的水下任務？",
+      "options": [
+        {
+          "option": "它們允許操作員即時控制機械手。",
+          "is_answer": true
+        },
+        {
+          "option": "他們是完全自主的。"
+        },
+        {
+          "option": "它們比 AUV 便宜。"
+        },
+        {
+          "option": "它們不需要任何維護。"
+        }
+      ]
+    },
+    {
+      "question": "ROV 上的「機械手臂」有什麼作用？",
+      "options": [
+        {
+          "option": "執行諸如抓取或轉動閥門等體力任務。",
+          "is_answer": true
+        },
+        {
+          "option": "來推動車輛前進。"
+        },
+        {
+          "option": "計算海洋的深度。"
+        },
+        {
+          "option": "錄製高清音訊。"
+        }
+      ]
+    },
+    {
+      "question": "哪種環境對水下機器人最具挑戰性？",
+      "options": [
+        {
+          "option": "淺水淡水湖"
+        },
+        {
+          "option": "平靜的游泳池"
+        },
+        {
+          "option": "高壓、能見度低",
+          "is_answer": true
+        },
+        {
+          "option": "沙灘"
+        }
+      ]
+    },
+    {
+      "question": "ROV 上「繫繩管理系統」(TMS) 的用途是什麼？",
+      "options": [
+        {
+          "option": "有效地存放和部署繫繩。",
+          "is_answer": true
+        },
+        {
+          "option": "提供額外的電池電量。"
+        },
+        {
+          "option": "自主導航 ROV。"
+        },
+        {
+          "option": "清潔相機鏡頭。"
+        }
+      ]
+    },
+    {
+      "question": "ROV 通常如何與地面溝通？",
+      "options": [
+        {
+          "option": "透過無線網路"
+        },
+        {
+          "option": "透過衛星廣播"
+        },
+        {
+          "option": "透過光纖電纜",
+          "is_answer": true
+        },
+        {
+          "option": "使用藍牙"
+        }
+      ]
+    },
+    {
+      "question": "AUV 的主要限制是什麼？",
+      "options": [
+        {
+          "option": "維護成本高"
+        },
+        {
+          "option": "電池壽命和任務持續時間有限",
+          "is_answer": true
+        },
+        {
+          "option": "無法移動"
+        },
+        {
+          "option": "缺乏感測器"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 AUV 在環境科學中的常見用途？",
+      "options": [
+        {
+          "option": "建造水下城市"
+        },
+        {
+          "option": "監測水質和溫度",
+          "is_answer": true
+        },
+        {
+          "option": "運輸貨物"
+        },
+        {
+          "option": "商業用途捕魚"
+        }
+      ]
+    },
+    {
+      "question": "「推進器」在水下機器人上的作用是什麼？",
+      "options": [
+        {
+          "option": "提供推進力和機動性",
+          "is_answer": true
+        },
+        {
+          "option": "儲存數據"
+        },
+        {
+          "option": "提供照明"
+        },
+        {
+          "option": "捕捉影像"
+        }
+      ]
+    },
+    {
+      "question": "AUV 相對於 ROV 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "舉起重物的能力"
+        },
+        {
+          "option": "即時控制"
+        },
+        {
+          "option": "更大的活動範圍和自由度",
+          "is_answer": true
+        },
+        {
+          "option": "降低建設成本"
+        }
+      ]
+    },
+    {
+      "question": "AUV 中的「側掃聲納」有何用途？",
+      "options": [
+        {
+          "option": "與其他機器人通信"
+        },
+        {
+          "option": "測量水鹽度"
+        },
+        {
+          "option": "創建海底的詳細圖像",
+          "is_answer": true
+        },
+        {
+          "option": "探測水下生物"
+        }
+      ]
+    },
+    {
+      "question": "軟機器人技術中用於實現像章魚一樣靈活運動的主要材料是什麼？",
+      "options": [
+        {
+          "option": "有機矽彈性體",
+          "is_answer": true
+        },
+        {
+          "option": "陶瓷複合材料"
+        },
+        {
+          "option": "硬質碳纖維"
+        },
+        {
+          "option": "淬火鋼"
+        }
+      ]
+    },
+    {
+      "question": "哪種機制通常用於為軟機器人執行器提供動力？",
+      "options": [
+        {
+          "option": "內燃"
+        },
+        {
+          "option": "流體空氣通道",
+          "is_answer": true
+        },
+        {
+          "option": "磁力齒輪"
+        },
+        {
+          "option": "油壓活塞"
+        }
+      ]
+    },
+    {
+      "question": "哪一種生物激發了軟機器人觸手的設計？",
+      "options": [
+        {
+          "option": "章魚",
+          "is_answer": true
+        },
+        {
+          "option": "蜘蛛"
+        },
+        {
+          "option": "水母"
+        },
+        {
+          "option": "蚯蚓"
+        }
+      ]
+    },
+    {
+      "question": "軟體機器人中用於攀爬或抓握的黏合劑是由哪種動物啟發的？",
+      "options": [
+        {
+          "option": "壁虎",
+          "is_answer": true
+        },
+        {
+          "option": "青蛙"
+        },
+        {
+          "option": "變色龍"
+        },
+        {
+          "option": "蛇"
+        }
+      ]
+    },
+    {
+      "question": "為什麼軟機器人非常適合抓取雞蛋等易碎物體？",
+      "options": [
+        {
+          "option": "剛性金屬爪"
+        },
+        {
+          "option": "耐高溫"
+        },
+        {
+          "option": "高速馬達扭矩"
+        },
+        {
+          "option": "順應性和分佈壓力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "軟體機器人相對於傳統剛性機器人的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "安全的人機交互",
+          "is_answer": true
+        },
+        {
+          "option": "降低能源消耗"
+        },
+        {
+          "option": "更高的有效負載能力"
+        },
+        {
+          "option": "更快的處理速度"
+        }
+      ]
+    },
+    {
+      "question": "矽膠的哪些特性可以讓軟機器人變形、恢復形狀？",
+      "options": [
+        {
+          "option": "脆性"
+        },
+        {
+          "option": "磁性"
+        },
+        {
+          "option": "電導率"
+        },
+        {
+          "option": "彈性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "模仿生物系統的機器人的術語是什麼？",
+      "options": [
+        {
+          "option": "自動化"
+        },
+        {
+          "option": "仿生學",
+          "is_answer": true
+        },
+        {
+          "option": "控制論"
+        },
+        {
+          "option": "機械"
+        }
+      ]
+    },
+    {
+      "question": "在流體軟機器人中，通常用什麼來驅動運動？",
+      "options": [
+        {
+          "option": "壓縮空氣",
+          "is_answer": true
+        },
+        {
+          "option": "無線電波"
+        },
+        {
+          "option": "電流"
+        },
+        {
+          "option": "液態氮"
+        }
+      ]
+    },
+    {
+      "question": "設計軟機器人感測器的關鍵挑戰是什麼？",
+      "options": [
+        {
+          "option": "將電子裝置整合到軟材料中",
+          "is_answer": true
+        },
+        {
+          "option": "讓它們變得沉重"
+        },
+        {
+          "option": "增加剛性"
+        },
+        {
+          "option": "降低靈活性"
+        }
+      ]
+    },
+    {
+      "question": "哪個研究領域專注於創造受大自然啟發的機器人？",
+      "options": [
+        {
+          "option": "地質學"
+        },
+        {
+          "option": "天文物理學"
+        },
+        {
+          "option": "化學"
+        },
+        {
+          "option": "仿生學",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "軟體機器人常用於下列哪些環境？",
+      "options": [
+        {
+          "option": "非結構化且脆弱的環境",
+          "is_answer": true
+        },
+        {
+          "option": "深空真空"
+        },
+        {
+          "option": "重工業鍛造"
+        },
+        {
+          "option": "高速裝配線"
+        }
+      ]
+    },
+    {
+      "question": "是什麼讓受壁虎啟發的黏合劑能夠黏附在表面上？",
+      "options": [
+        {
+          "option": "化學膠"
+        },
+        {
+          "option": "磁力吸引力"
+        },
+        {
+          "option": "范德華力",
+          "is_answer": true
+        },
+        {
+          "option": "吸盤"
+        }
+      ]
+    },
+    {
+      "question": "使用軟體執行器進行抓取的主要好處是什麼？",
+      "options": [
+        {
+          "option": "材料成本低"
+        },
+        {
+          "option": "對物體形狀的適應性",
+          "is_answer": true
+        },
+        {
+          "option": "極為耐用"
+        },
+        {
+          "option": "高力量輸出"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是軟機器人的常見應用？",
+      "options": [
+        {
+          "option": "重型建築"
+        },
+        {
+          "option": "醫療手術與復健",
+          "is_answer": true
+        },
+        {
+          "option": "汽車引擎製造"
+        },
+        {
+          "option": "太空站對接"
+        }
+      ]
+    },
+    {
+      "question": "流體通道在軟機器人肢體中的作用是什麼？",
+      "options": [
+        {
+          "option": "提供電力"
+        },
+        {
+          "option": "充當骨架"
+        },
+        {
+          "option": "引起彎曲或伸展",
+          "is_answer": true
+        },
+        {
+          "option": "儲存數據"
+        }
+      ]
+    },
+    {
+      "question": "對軟體機器人來說，哪種材料特性最重要？",
+      "options": [
+        {
+          "option": "高熔點"
+        },
+        {
+          "option": "高電阻"
+        },
+        {
+          "option": "高密度"
+        },
+        {
+          "option": "楊氏模量低",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "軟機器人在人類環境中的主要安全優勢是什麼？",
+      "options": [
+        {
+          "option": "它們在撞擊時不會造成傷害",
+          "is_answer": true
+        },
+        {
+          "option": "它們由金屬製成"
+        },
+        {
+          "option": "他們對病毒免疫"
+        },
+        {
+          "option": "他們比人類更快"
+        }
+      ]
+    },
+    {
+      "question": "軟機器人通常如何實現複雜的運動？",
+      "options": [
+        {
+          "option": "透過控制流體壓力",
+          "is_answer": true
+        },
+        {
+          "option": "透過使用剛性接頭"
+        },
+        {
+          "option": "透過使用複雜的變速箱"
+        },
+        {
+          "option": "透過使用重型液壓泵"
+        }
+      ]
+    },
+    {
+      "question": "擴大軟機器人規模的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "它們太重了"
+        },
+        {
+          "option": "缺矽膠"
+        },
+        {
+          "option": "製造和控制複雜性",
+          "is_answer": true
+        },
+        {
+          "option": "他們太死板"
+        }
+      ]
+    },
+    {
+      "question": "四軸飛行器如何實現偏航旋轉？",
+      "options": [
+        {
+          "option": "同時改變所有四個螺旋槳的螺距"
+        },
+        {
+          "option": "透過提高一對對角馬達的速度並降低另一對馬達的速度",
+          "is_answer": true
+        },
+        {
+          "option": "透過使用尾槳"
+        },
+        {
+          "option": "透過向前傾斜整個框架"
+        }
+      ]
+    },
+    {
+      "question": "自主無人機集群常用哪種演算法？",
+      "options": [
+        {
+          "option": "PID控制迴路"
+        },
+        {
+          "option": "卡爾曼濾波"
+        },
+        {
+          "option": "雷諾茲 Boids 演算法",
+          "is_answer": true
+        },
+        {
+          "option": "迪傑斯特拉演算法"
+        }
+      ]
+    },
+    {
+      "question": "多旋翼馬達差動推力的主要目的是什麼？",
+      "options": [
+        {
+          "option": "控制態度和方向",
+          "is_answer": true
+        },
+        {
+          "option": "減少噪音污染"
+        },
+        {
+          "option": "延長電池壽命"
+        },
+        {
+          "option": "改善GPS訊號"
+        }
+      ]
+    },
+    {
+      "question": "在群體中，「分散控制」是什麼意思？",
+      "options": [
+        {
+          "option": "無人機被拴在基地台上"
+        },
+        {
+          "option": "叢集由中央伺服器控制"
+        },
+        {
+          "option": "一名飛行員控制所有無人機"
+        },
+        {
+          "option": "每架無人機根據本地資訊做出決策",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個感測器對於保持無人機高度最關鍵？",
+      "options": [
+        {
+          "option": "全球定位系統"
+        },
+        {
+          "option": "磁力計"
+        },
+        {
+          "option": "晴雨表",
+          "is_answer": true
+        },
+        {
+          "option": "陀螺儀"
+        }
+      ]
+    },
+    {
+      "question": "如果四軸飛行器的一個馬達在飛行途中故障，會發生什麼情況？",
+      "options": [
+        {
+          "option": "它將失去穩定性並可能崩潰",
+          "is_answer": true
+        },
+        {
+          "option": "它將切換到輔助電機"
+        },
+        {
+          "option": "它將完美懸停"
+        },
+        {
+          "option": "它將使用降落傘自動著陸"
+        }
+      ]
+    },
+    {
+      "question": "陀螺儀在無人機飛控中的作用是什麼？",
+      "options": [
+        {
+          "option": "測量角速度並保持穩定性",
+          "is_answer": true
+        },
+        {
+          "option": "提供位置座標"
+        },
+        {
+          "option": "測量與地面的距離"
+        },
+        {
+          "option": "檢測障礙物"
+        }
+      ]
+    },
+    {
+      "question": "在搜救群中，什麼是「覆蓋路徑規劃」？",
+      "options": [
+        {
+          "option": "電池充電協議"
+        },
+        {
+          "option": "計算掃描區域最有效的路線",
+          "is_answer": true
+        },
+        {
+          "option": "群體的通訊範圍"
+        },
+        {
+          "option": "無人機飛行的速度"
+        }
+      ]
+    },
+    {
+      "question": "無人機起飛必須克服什麼力量？",
+      "options": [
+        {
+          "option": "離心力"
+        },
+        {
+          "option": "拖曳"
+        },
+        {
+          "option": "重力",
+          "is_answer": true
+        },
+        {
+          "option": "科里奧利力"
+        }
+      ]
+    },
+    {
+      "question": "與單一大型無人機相比，使用叢集的主要好處是什麼？",
+      "options": [
+        {
+          "option": "更高的最大有效負載能力"
+        },
+        {
+          "option": "更容易手動駕駛"
+        },
+        {
+          "option": "降低製造成本"
+        },
+        {
+          "option": "冗餘和分散式感測功能",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "無人機飛行控制中的「PID」代表什麼？",
+      "options": [
+        {
+          "option": "功率強度方向"
+        },
+        {
+          "option": "比例-積分-微分",
+          "is_answer": true
+        },
+        {
+          "option": "位置輸入數據"
+        },
+        {
+          "option": "飛行員介面設備"
+        }
+      ]
+    },
+    {
+      "question": "無人機遙測常用哪種通訊協定？",
+      "options": [
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "文件傳輸協定"
+        },
+        {
+          "option": "MAVLink",
+          "is_answer": true
+        },
+        {
+          "option": "郵件傳輸協定"
+        }
+      ]
+    },
+    {
+      "question": "無人機中 ESC（電子速度控制器）的用途是什麼？",
+      "options": [
+        {
+          "option": "管理 GPS 數據"
+        },
+        {
+          "option": "穩定相機"
+        },
+        {
+          "option": "調節馬達的速度",
+          "is_answer": true
+        },
+        {
+          "option": "傳輸視訊訊號"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「螺旋槳清洗」？",
+      "options": [
+        {
+          "option": "無人機機身振動"
+        },
+        {
+          "option": "螺旋槳的清洗流程"
+        },
+        {
+          "option": "馬達發出的聲音"
+        },
+        {
+          "option": "螺旋槳產生的向下氣流",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種飛行模式可以讓無人機保持固定的 GPS 座標？",
+      "options": [
+        {
+          "option": "雜技模式"
+        },
+        {
+          "option": "運動模式"
+        },
+        {
+          "option": "手動模式"
+        },
+        {
+          "option": "徘徊/保持位置",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "群體溝通的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "天線的重量"
+        },
+        {
+          "option": "延遲和頻寬限制",
+          "is_answer": true
+        },
+        {
+          "option": "無人機的顏色"
+        },
+        {
+          "option": "電池電壓"
+        }
+      ]
+    },
+    {
+      "question": "無人機中的磁力計測量什麼？",
+      "options": [
+        {
+          "option": "光照強度"
+        },
+        {
+          "option": "濕度"
+        },
+        {
+          "option": "風速"
+        },
+        {
+          "option": "磁北",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「故障安全」功能有什麼作用？",
+      "options": [
+        {
+          "option": "如果訊號遺失，讓無人機返航",
+          "is_answer": true
+        },
+        {
+          "option": "為了提高飛行速度"
+        },
+        {
+          "option": "來表演特技"
+        },
+        {
+          "option": "錄製高清視頻"
+        }
+      ]
+    },
+    {
+      "question": "哪種類型的無人機最適合遠端監視？",
+      "options": [
+        {
+          "option": "八軸飛行器"
+        },
+        {
+          "option": "六軸飛行器"
+        },
+        {
+          "option": "四軸飛行器"
+        },
+        {
+          "option": "固定翼無人機",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「地理圍欄」的目的是什麼？",
+      "options": [
+        {
+          "option": "將無人機限制在特定地理區域",
+          "is_answer": true
+        },
+        {
+          "option": "提高電池效率"
+        },
+        {
+          "option": "穩定飛行軌跡"
+        },
+        {
+          "option": "增加通訊範圍"
+        }
+      ]
+    },
+    {
+      "question": "RGB-D 相機提供了哪些標準 RGB 相機所沒有的功能？",
+      "options": [
+        {
+          "option": "更高的幀率"
+        },
+        {
+          "option": "自動對焦能力"
+        },
+        {
+          "option": "色彩準確度"
+        },
+        {
+          "option": "深度資訊",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在點雲處理中，RANSAC演算法的主要目的是什麼？",
+      "options": [
+        {
+          "option": "幾何原始擬合",
+          "is_answer": true
+        },
+        {
+          "option": "網路培訓"
+        },
+        {
+          "option": "影像壓縮"
+        },
+        {
+          "option": "色彩分割"
+        }
+      ]
+    },
+    {
+      "question": "6D 抓取姿勢是由什麼定義的？",
+      "options": [
+        {
+          "option": "品質和重心"
+        },
+        {
+          "option": "位置（x、y、z）和方向（滾動、俯仰、偏航）",
+          "is_answer": true
+        },
+        {
+          "option": "僅旋轉角度"
+        },
+        {
+          "option": "僅 x、y、z 座標"
+        }
+      ]
+    },
+    {
+      "question": "哪種神經網路架構通常用於機器人視覺中的特徵提取？",
+      "options": [
+        {
+          "option": "循環神經網路 (RNN)"
+        },
+        {
+          "option": "線性迴歸"
+        },
+        {
+          "option": "卷積神經網路（CNN）",
+          "is_answer": true
+        },
+        {
+          "option": "K 均值聚類"
+        }
+      ]
+    },
+    {
+      "question": "「隨機揀選」的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "機器人速度"
+        },
+        {
+          "option": "相機解析度"
+        },
+        {
+          "option": "物體遮蔽和雜亂",
+          "is_answer": true
+        },
+        {
+          "option": "照明條件"
+        }
+      ]
+    },
+    {
+      "question": "點雲在 3D 空間代表什麼？",
+      "options": [
+        {
+          "option": "視訊串流"
+        },
+        {
+          "option": "二維影像矩陣"
+        },
+        {
+          "option": "機器人關節角度列表"
+        },
+        {
+          "option": "座標系中的一組資料點",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器技術對於偵測垃圾箱揀選中的透明物體最有效？",
+      "options": [
+        {
+          "option": "超音波感測器"
+        },
+        {
+          "option": "熱像儀"
+        },
+        {
+          "option": "標準RGB相機"
+        },
+        {
+          "option": "結構光或飛行時間 (ToF)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "機器人視覺中「PointNet」的用途是什麼？",
+      "options": [
+        {
+          "option": "資料儲存"
+        },
+        {
+          "option": "直接處理無序點雲",
+          "is_answer": true
+        },
+        {
+          "option": "僅處理 2D 影像"
+        },
+        {
+          "option": "控制機器人電機"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「掌握合成」？",
+      "options": [
+        {
+          "option": "產生物件的最佳抓取姿勢",
+          "is_answer": true
+        },
+        {
+          "option": "校準相機"
+        },
+        {
+          "option": "清潔垃圾箱"
+        },
+        {
+          "option": "移動機器手臂"
+        }
+      ]
+    },
+    {
+      "question": "使用哪個座標系將相機與機器人底座關聯起來？",
+      "options": [
+        {
+          "option": "像素座標"
+        },
+        {
+          "option": "焦距"
+        },
+        {
+          "option": "外在參數",
+          "is_answer": true
+        },
+        {
+          "option": "內在參數"
+        }
+      ]
+    },
+    {
+      "question": "「體素化」對點雲有什麼作用？",
+      "options": [
+        {
+          "option": "刪除顏色數據"
+        },
+        {
+          "option": "提高影像解析度"
+        },
+        {
+          "option": "將點雲轉換為文字"
+        },
+        {
+          "option": "將空間離散化為 3D 網格單元",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「深度圖」的作用是什麼？",
+      "options": [
+        {
+          "option": "控制機器人速度"
+        },
+        {
+          "option": "表示相機到物體的距離",
+          "is_answer": true
+        },
+        {
+          "option": "錄音"
+        },
+        {
+          "option": "儲存物件名稱"
+        }
+      ]
+    },
+    {
+      "question": "哪一個指標通常用於評估抓取成功？",
+      "options": [
+        {
+          "option": "抓取成功率（GSR）",
+          "is_answer": true
+        },
+        {
+          "option": "相機幀率"
+        },
+        {
+          "option": "網路延遲"
+        },
+        {
+          "option": "機器人重量"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「手眼校準」過程？",
+      "options": [
+        {
+          "option": "更新軟體"
+        },
+        {
+          "option": "将相机坐标系与机器人夹具对齐",
+          "is_answer": true
+        },
+        {
+          "option": "清潔機器人鏡頭"
+        },
+        {
+          "option": "调整机器人电机扭矩"
+        }
+      ]
+    },
+    {
+      "question": "在垃圾箱揀選中使用 CNN 進行物件偵測的主要好處是什麼？",
+      "options": [
+        {
+          "option": "不需要訓練數據"
+        },
+        {
+          "option": "复杂环境下高精度",
+          "is_answer": true
+        },
+        {
+          "option": "計算成本低"
+        },
+        {
+          "option": "無需相機即可運作"
+        }
+      ]
+    },
+    {
+      "question": "「點雲下採樣」能達到什麼效果？",
+      "options": [
+        {
+          "option": "改變相機角度"
+        },
+        {
+          "option": "為點添加顏色"
+        },
+        {
+          "option": "增加點數"
+        },
+        {
+          "option": "降低資料密度以加快處理速度",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在抓取的背景下，什麼是「無碰撞」路徑？",
+      "options": [
+        {
+          "option": "機器人不會碰到障礙物的路徑",
+          "is_answer": true
+        },
+        {
+          "option": "一條非常快的路"
+        },
+        {
+          "option": "一條完全筆直的路"
+        },
+        {
+          "option": "不消耗能量的路徑"
+        }
+      ]
+    },
+    {
+      "question": "「本徵矩陣」在相機標定中的作用是什麼？",
+      "options": [
+        {
+          "option": "將 3D 點映射到 2D 影像像素",
+          "is_answer": true
+        },
+        {
+          "option": "檢測光強度"
+        },
+        {
+          "option": "測量機器人速度"
+        },
+        {
+          "option": "計算物體重量"
+        }
+      ]
+    },
+    {
+      "question": "哪一種演算法通常用於點雲中的點聚類？",
+      "options": [
+        {
+          "option": "歐幾裡得聚類",
+          "is_answer": true
+        },
+        {
+          "option": "快速傅立葉變換"
+        },
+        {
+          "option": "二分查找"
+        },
+        {
+          "option": "線性插值"
+        }
+      ]
+    },
+    {
+      "question": "與 3D 相比，使用 6D 姿態估計的主要優點是什麼？",
+      "options": [
+        {
+          "option": "需要更少的內存"
+        },
+        {
+          "option": "計算速度更快"
+        },
+        {
+          "option": "色彩更準確"
+        },
+        {
+          "option": "包括方向訊息",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "光學旋轉編碼器在機器人關節中的主要功能是什麼？",
+      "options": [
+        {
+          "option": "測量角度位置",
+          "is_answer": true
+        },
+        {
+          "option": "檢測環境光"
+        },
+        {
+          "option": "感應溫度"
+        },
+        {
+          "option": "測量線速度"
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器對於機器人中的 3D 空間映射最有效？",
+      "options": [
+        {
+          "option": "麥克風"
+        },
+        {
+          "option": "觸覺感測器"
+        },
+        {
+          "option": "光達",
+          "is_answer": true
+        },
+        {
+          "option": "霍爾效應感測器"
+        }
+      ]
+    },
+    {
+      "question": "6 軸 IMU 通常由哪些感測器組合組成？",
+      "options": [
+        {
+          "option": "攝影機和光達"
+        },
+        {
+          "option": "溫度計和氣壓計"
+        },
+        {
+          "option": "加速度計和陀螺儀",
+          "is_answer": true
+        },
+        {
+          "option": "編碼器和電位器"
+        }
+      ]
+    },
+    {
+      "question": "機器人夾具中的觸覺感測器測量什麼？",
+      "options": [
+        {
+          "option": "轉速"
+        },
+        {
+          "option": "身體接觸和壓力",
+          "is_answer": true
+        },
+        {
+          "option": "與物體的距離"
+        },
+        {
+          "option": "磁場強度"
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 如何決定物體的距離？",
+      "options": [
+        {
+          "option": "測量聲音迴聲"
+        },
+        {
+          "option": "偵測熱輻射"
+        },
+        {
+          "option": "雷射脈衝的飛行時間",
+          "is_answer": true
+        },
+        {
+          "option": "分析無線電波"
+        }
+      ]
+    },
+    {
+      "question": "哪個感測器用於檢測機器人的傾斜或方向？",
+      "options": [
+        {
+          "option": "編碼器"
+        },
+        {
+          "option": "慣性測量單元",
+          "is_answer": true
+        },
+        {
+          "option": "超音波感測器"
+        },
+        {
+          "option": "觸覺感測器"
+        }
+      ]
+    },
+    {
+      "question": "機械手臂中編碼器的主要用途是什麼？",
+      "options": [
+        {
+          "option": "檢測障礙物"
+        },
+        {
+          "option": "感應環境溫度"
+        },
+        {
+          "option": "測量電池電壓"
+        },
+        {
+          "option": "精確關節定位的回饋",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是 3D LiDAR 感測器的常見應用？",
+      "options": [
+        {
+          "option": "錄音"
+        },
+        {
+          "option": "自動駕駛車輛導航",
+          "is_answer": true
+        },
+        {
+          "option": "測量馬達電流"
+        },
+        {
+          "option": "檢測濕度"
+        }
+      ]
+    },
+    {
+      "question": "IMU 的「陀螺儀」組件測量什麼？",
+      "options": [
+        {
+          "option": "線性加速度"
+        },
+        {
+          "option": "角速度",
+          "is_answer": true
+        },
+        {
+          "option": "離地距離"
+        },
+        {
+          "option": "磁北"
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器最適合用來偵測機器人是否撞到物體了？",
+      "options": [
+        {
+          "option": "陀螺儀"
+        },
+        {
+          "option": "編碼器"
+        },
+        {
+          "option": "光達"
+        },
+        {
+          "option": "觸覺感測器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "與機械編碼器相比，使用光學編碼器的主要優點是什麼？",
+      "options": [
+        {
+          "option": "成本更低"
+        },
+        {
+          "option": "更大的物理尺寸"
+        },
+        {
+          "option": "精度更高、無磨損",
+          "is_answer": true
+        },
+        {
+          "option": "比較容易壞"
+        }
+      ]
+    },
+    {
+      "question": "在 IMU 中，加速度計測量什麼？",
+      "options": [
+        {
+          "option": "線性加速度",
+          "is_answer": true
+        },
+        {
+          "option": "壓力"
+        },
+        {
+          "option": "光照強度"
+        },
+        {
+          "option": "轉速"
+        }
+      ]
+    },
+    {
+      "question": "光達背景下的「點雲」是什麼？",
+      "options": [
+        {
+          "option": "圖形使用者介面"
+        },
+        {
+          "option": "一種天氣現象"
+        },
+        {
+          "option": "代表 3D 空間的一組資料點",
+          "is_answer": true
+        },
+        {
+          "option": "雲端儲存的一種"
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器可以幫助機器人保持平衡？",
+      "options": [
+        {
+          "option": "慣性測量單元",
+          "is_answer": true
+        },
+        {
+          "option": "編碼器"
+        },
+        {
+          "option": "觸覺感測器"
+        },
+        {
+          "option": "麥克風"
+        }
+      ]
+    },
+    {
+      "question": "增量式旋轉編碼器的主要輸出是什麼？",
+      "options": [
+        {
+          "option": "溫度讀數"
+        },
+        {
+          "option": "力測量"
+        },
+        {
+          "option": "絕對角度值"
+        },
+        {
+          "option": "代表旋轉的脈衝",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼在遠距離測繪中雷射雷達比超音波感測器更受青睞？",
+      "options": [
+        {
+          "option": "雨天性能更佳"
+        },
+        {
+          "option": "更便宜的硬體"
+        },
+        {
+          "option": "更高的解析度和準確度",
+          "is_answer": true
+        },
+        {
+          "option": "更低的功耗"
+        }
+      ]
+    },
+    {
+      "question": "6 軸 IMU 除了測量加速度之外還測量什麼？",
+      "options": [
+        {
+          "option": "氣壓"
+        },
+        {
+          "option": "磁場"
+        },
+        {
+          "option": "角速率",
+          "is_answer": true
+        },
+        {
+          "option": "海拔高度"
+        }
+      ]
+    },
+    {
+      "question": "哪種感測器對於機器人執行精確的拾放任務至關重要？",
+      "options": [
+        {
+          "option": "晴雨表"
+        },
+        {
+          "option": "濕度感測器"
+        },
+        {
+          "option": "麥克風"
+        },
+        {
+          "option": "編碼器",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "LiDAR 感測器的主要限制是什麼？",
+      "options": [
+        {
+          "option": "透明或反光錶面的困難",
+          "is_answer": true
+        },
+        {
+          "option": "資料處理速度慢"
+        },
+        {
+          "option": "高重量"
+        },
+        {
+          "option": "無法偵測運動"
+        }
+      ]
+    },
+    {
+      "question": "哪個感測器提供有關機器人相對於重力的方向的回饋？",
+      "options": [
+        {
+          "option": "加速度計",
+          "is_answer": true
+        },
+        {
+          "option": "編碼器"
+        },
+        {
+          "option": "光達"
+        },
+        {
+          "option": "觸覺感測器"
+        }
+      ]
+    },
+    {
+      "question": "ROS 中非同步資料流的主要通訊機制是什麼？",
+      "options": [
+        {
+          "option": "服務"
+        },
+        {
+          "option": "參數"
+        },
+        {
+          "option": "行動"
+        },
+        {
+          "option": "主題",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 ROS 2 功能提供了請求-回應通訊模式？",
+      "options": [
+        {
+          "option": "參數"
+        },
+        {
+          "option": "主題"
+        },
+        {
+          "option": "服務",
+          "is_answer": true
+        },
+        {
+          "option": "TF2"
+        }
+      ]
+    },
+    {
+      "question": "ROS 2 用於資料分發的中間件的名稱是什麼？",
+      "options": [
+        {
+          "option": "MQTT"
+        },
+        {
+          "option": "直達DS",
+          "is_answer": true
+        },
+        {
+          "option": "HTTP協定"
+        },
+        {
+          "option": "TCP/IP"
+        }
+      ]
+    },
+    {
+      "question": "ROS 中機器人的 3D 模擬常用哪一種工具？",
+      "options": [
+        {
+          "option": "涼亭",
+          "is_answer": true
+        },
+        {
+          "option": "維茲"
+        },
+        {
+          "option": "移動它"
+        },
+        {
+          "option": "rqt"
+        }
+      ]
+    },
+    {
+      "question": "ROS「節點」的用途是什麼？",
+      "options": [
+        {
+          "option": "儲存全域變數"
+        },
+        {
+          "option": "充當物理感測器"
+        },
+        {
+          "option": "執行特定的計算任務",
+          "is_answer": true
+        },
+        {
+          "option": "管理作業系統內核"
+        }
+      ]
+    },
+    {
+      "question": "哪個指令用於列出 ROS 中的所有活動主題？",
+      "options": [
+        {
+          "option": "ros2服務列表"
+        },
+        {
+          "option": "ros2節點列表"
+        },
+        {
+          "option": "ros2參數列表"
+        },
+        {
+          "option": "ros2主題列表",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "ROS「Action」介面的主要功能是什麼？",
+      "options": [
+        {
+          "option": "即時資料傳輸"
+        },
+        {
+          "option": "靜態配置儲存"
+        },
+        {
+          "option": "帶有回饋的長時間運行任務",
+          "is_answer": true
+        },
+        {
+          "option": "硬體驅動初始化"
+        }
+      ]
+    },
+    {
+      "question": "ROS 中通常使用哪種文件格式來描述機器人的物理結構？",
+      "options": [
+        {
+          "option": "CSV"
+        },
+        {
+          "option": "URDF",
+          "is_answer": true
+        },
+        {
+          "option": "XML"
+        },
+        {
+          "option": "JSON"
+        }
+      ]
+    },
+    {
+      "question": "ROS「Master」（在 ROS 1 中）或「Discovery」（在 ROS 2 中）負責什麼？",
+      "options": [
+        {
+          "option": "節點發現與協調",
+          "is_answer": true
+        },
+        {
+          "option": "渲染 3D 圖形"
+        },
+        {
+          "option": "執行機器人動作"
+        },
+        {
+          "option": "編譯C++程式碼"
+        }
+      ]
+    },
+    {
+      "question": "ROS中使用哪種視覺化工具來顯示感測器資料和機器人狀態？",
+      "options": [
+        {
+          "option": "涼亭"
+        },
+        {
+          "option": "維茲",
+          "is_answer": true
+        },
+        {
+          "option": "移動它"
+        },
+        {
+          "option": "rqt_graph"
+        }
+      ]
+    },
+    {
+      "question": "ROS「包」的用途是什麼？",
+      "options": [
+        {
+          "option": "模擬物理"
+        },
+        {
+          "option": "組織程式碼和資源",
+          "is_answer": true
+        },
+        {
+          "option": "提供 GUI"
+        },
+        {
+          "option": "管理硬體電源"
+        }
+      ]
+    },
+    {
+      "question": "哪個指令用於在 ROS 中同時啟動多個節點？",
+      "options": [
+        {
+          "option": "ros2發射",
+          "is_answer": true
+        },
+        {
+          "option": "ros2運行"
+        },
+        {
+          "option": "ros2節點啟動"
+        },
+        {
+          "option": "ros2執行"
+        }
+      ]
+    },
+    {
+      "question": "在 ROS 中「TF」代表什麼？",
+      "options": [
+        {
+          "option": "交通"
+        },
+        {
+          "option": "轉乘"
+        },
+        {
+          "option": "變換",
+          "is_answer": true
+        },
+        {
+          "option": "傳輸"
+        }
+      ]
+    },
+    {
+      "question": "ROS 主要支援哪些程式語言？",
+      "options": [
+        {
+          "option": "C++ 和 Python",
+          "is_answer": true
+        },
+        {
+          "option": "HTML 和 CSS"
+        },
+        {
+          "option": "PHP 和 Ruby"
+        },
+        {
+          "option": "Java 和 C#"
+        }
+      ]
+    },
+    {
+      "question": "ROS「參數伺服器」的功能是什麼？",
+      "options": [
+        {
+          "option": "類比感測器噪音"
+        },
+        {
+          "option": "儲存配置參數",
+          "is_answer": true
+        },
+        {
+          "option": "編譯原始碼"
+        },
+        {
+          "option": "管理節點通訊"
+        }
+      ]
+    },
+    {
+      "question": "使用哪個ROS工具來記錄和重播訊息資料？",
+      "options": [
+        {
+          "option": "ros2包",
+          "is_answer": true
+        },
+        {
+          "option": "ros2日誌"
+        },
+        {
+          "option": "ros2重播"
+        },
+        {
+          "option": "ros2記錄"
+        }
+      ]
+    },
+    {
+      "question": "與 ROS 1 相比，使用 ROS 2 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "僅支援Python"
+        },
+        {
+          "option": "不需要節點"
+        },
+        {
+          "option": "安裝更簡單"
+        },
+        {
+          "option": "更好的即時支援和安全性",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個 ROS 組件用於運動規劃？",
+      "options": [
+        {
+          "option": "維茲"
+        },
+        {
+          "option": "TF2"
+        },
+        {
+          "option": "移動它",
+          "is_answer": true
+        },
+        {
+          "option": "涼亭"
+        }
+      ]
+    },
+    {
+      "question": "ROS 中的「主題」是什麼？",
+      "options": [
+        {
+          "option": "實體硬體連接埠"
+        },
+        {
+          "option": "作業系統的一種"
+        },
+        {
+          "option": "具體機器人模型"
+        },
+        {
+          "option": "用於資料交換的命名總線",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個命令用於回顯某個主題上發布的資料？",
+      "options": [
+        {
+          "option": "ros2主題秀"
+        },
+        {
+          "option": "ros2主題閱讀"
+        },
+        {
+          "option": "ros2主題列印"
+        },
+        {
+          "option": "ros2主題回顯",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "引導微型機器人通過人體血液的主要方法是什麼？",
+      "options": [
+        {
+          "option": "射頻幹擾"
+        },
+        {
+          "option": "GPS衛星訊號"
+        },
+        {
+          "option": "外部磁場",
+          "is_answer": true
+        },
+        {
+          "option": "內燃機"
+        }
+      ]
+    },
+    {
+      "question": "哪種材料通常用於塗覆奈米機器人以防止免疫系統攻擊？",
+      "options": [
+        {
+          "option": "鉛"
+        },
+        {
+          "option": "石棉"
+        },
+        {
+          "option": "銅"
+        },
+        {
+          "option": "聚乙二醇 (PEG)",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用奈米機器人進行標靶藥物輸送的主要優點是什麼？",
+      "options": [
+        {
+          "option": "更快的血液凝固"
+        },
+        {
+          "option": "更高的輻射暴露"
+        },
+        {
+          "option": "減少副作用",
+          "is_answer": true
+        },
+        {
+          "option": "增加手術費用"
+        }
+      ]
+    },
+    {
+      "question": "奈米機器人通常以什麼規模運作？",
+      "options": [
+        {
+          "option": "毫米 到 厘米"
+        },
+        {
+          "option": "奈米到微米",
+          "is_answer": true
+        },
+        {
+          "option": "公里 到 英里"
+        },
+        {
+          "option": "厘米 到 米"
+        }
+      ]
+    },
+    {
+      "question": "哪種推進機制模仿細菌的運動？",
+      "options": [
+        {
+          "option": "噴射推進"
+        },
+        {
+          "option": "以腿為基礎的行走"
+        },
+        {
+          "option": "鞭毛推進",
+          "is_answer": true
+        },
+        {
+          "option": "輪式運動"
+        }
+      ]
+    },
+    {
+      "question": "開發醫用奈米機器人的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "尺寸過大"
+        },
+        {
+          "option": "重量太大"
+        },
+        {
+          "option": "生物相容性",
+          "is_answer": true
+        },
+        {
+          "option": "缺電"
+        }
+      ]
+    },
+    {
+      "question": "哪個科學領域專注於微/奈米尺度機器人的設計與構造？",
+      "options": [
+        {
+          "option": "宏觀工程"
+        },
+        {
+          "option": "天文物理學"
+        },
+        {
+          "option": "地質學"
+        },
+        {
+          "option": "奈米科技",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "許多實驗微型機器人的主要電源是什麼？",
+      "options": [
+        {
+          "option": "風能"
+        },
+        {
+          "option": "內建電池"
+        },
+        {
+          "option": "外部磁場",
+          "is_answer": true
+        },
+        {
+          "option": "太陽能板"
+        }
+      ]
+    },
+    {
+      "question": "可以改變形狀以在狹窄的船隻上航行的機器人的術語是什麼？",
+      "options": [
+        {
+          "option": "重型機器人"
+        },
+        {
+          "option": "剛性機器人"
+        },
+        {
+          "option": "固定式機器人"
+        },
+        {
+          "option": "軟體機器人",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種成像技術常用於即時追蹤微型機器人？",
+      "options": [
+        {
+          "option": "顯微鏡"
+        },
+        {
+          "option": "望遠鏡"
+        },
+        {
+          "option": "雷達"
+        },
+        {
+          "option": "超音波或核磁共振成像",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "微型機器人進行顯微手術的主要目的是什麼？",
+      "options": [
+        {
+          "option": "心臟直視手術"
+        },
+        {
+          "option": "器官移植"
+        },
+        {
+          "option": "骨置換"
+        },
+        {
+          "option": "微創手術",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "大多數微型機器人在體內完成任務後會發生什麼事？",
+      "options": [
+        {
+          "option": "生物降解",
+          "is_answer": true
+        },
+        {
+          "option": "永久植入"
+        },
+        {
+          "option": "自我複製"
+        },
+        {
+          "option": "霹靂"
+        }
+      ]
+    },
+    {
+      "question": "哪一種力在微觀尺度上占主導地位，導致運動變得困難？",
+      "options": [
+        {
+          "option": "慣性"
+        },
+        {
+          "option": "離心力"
+        },
+        {
+          "option": "重力"
+        },
+        {
+          "option": "黏性阻力",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "許多奈米機器人的身體主要使用什麼材料？",
+      "options": [
+        {
+          "option": "木頭"
+        },
+        {
+          "option": "鋼"
+        },
+        {
+          "option": "混凝土"
+        },
+        {
+          "option": "生物相容性聚合物",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "微型機器人通常如何與外部控制器通訊？",
+      "options": [
+        {
+          "option": "無線網路"
+        },
+        {
+          "option": "磁場調製",
+          "is_answer": true
+        },
+        {
+          "option": "藍牙"
+        },
+        {
+          "option": "蜂窩數據"
+        }
+      ]
+    },
+    {
+      "question": "一群奈米機器人一起工作的術語是什麼？",
+      "options": [
+        {
+          "option": "宏機器人"
+        },
+        {
+          "option": "隔離單元"
+        },
+        {
+          "option": "單代理系統"
+        },
+        {
+          "option": "群體機器人",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是奈米機器人在牙科領域的潛在應用？",
+      "options": [
+        {
+          "option": "剪髮"
+        },
+        {
+          "option": "牙齒修復",
+          "is_answer": true
+        },
+        {
+          "option": "眼科手術"
+        },
+        {
+          "option": "植皮術"
+        }
+      ]
+    },
+    {
+      "question": "為體內奈米機器人提供動力的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "能量密度限制",
+          "is_answer": true
+        },
+        {
+          "option": "缺氧"
+        },
+        {
+          "option": "光線太多"
+        },
+        {
+          "option": "高溫"
+        }
+      ]
+    },
+    {
+      "question": "使用磁場進行微型機器人控制的主要好處是什麼？",
+      "options": [
+        {
+          "option": "高輻射"
+        },
+        {
+          "option": "需要手術"
+        },
+        {
+          "option": "貴"
+        },
+        {
+          "option": "無創且安全",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是微型機器人的關鍵組件？",
+      "options": [
+        {
+          "option": "瓦斯罐"
+        },
+        {
+          "option": "方向盤"
+        },
+        {
+          "option": "執行器",
+          "is_answer": true
+        },
+        {
+          "option": "內燃機"
+        }
+      ]
+    },
+    {
+      "question": "Ekso Bionics 在醫療復健中的主要目的是什麼？",
+      "options": [
+        {
+          "option": "中風患者的步態恢復",
+          "is_answer": true
+        },
+        {
+          "option": "提高起重能力"
+        },
+        {
+          "option": "監測血壓"
+        },
+        {
+          "option": "增強夜間視力"
+        }
+      ]
+    },
+    {
+      "question": "工廠工人通常使用哪種類型的外骨骼來減輕身體壓力？",
+      "options": [
+        {
+          "option": "被動彈簧承載",
+          "is_answer": true
+        },
+        {
+          "option": "完全自主的人工智慧驅動"
+        },
+        {
+          "option": "水下推進"
+        },
+        {
+          "option": "太空探索服"
+        }
+      ]
+    },
+    {
+      "question": "被動外骨骼在工業環境中的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "它們不需要外部電源",
+          "is_answer": true
+        },
+        {
+          "option": "它們提供高速運動"
+        },
+        {
+          "option": "他們使用先進的神經網絡"
+        },
+        {
+          "option": "它們由液態金屬製成"
+        }
+      ]
+    },
+    {
+      "question": "被動外骨骼常用哪些組件來輔助舉重？",
+      "options": [
+        {
+          "option": "核電池"
+        },
+        {
+          "option": "液壓泵浦"
+        },
+        {
+          "option": "噴射發動機"
+        },
+        {
+          "option": "泉",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "主動外骨骼需要什麼才能發揮作用？",
+      "options": [
+        {
+          "option": "電源如電池",
+          "is_answer": true
+        },
+        {
+          "option": "手動上弦"
+        },
+        {
+          "option": "僅人類肌肉力量"
+        },
+        {
+          "option": "只有陽光"
+        }
+      ]
+    },
+    {
+      "question": "在復健中，外骨骼可以幫助患者恢復什麼？",
+      "options": [
+        {
+          "option": "步態和活動能力",
+          "is_answer": true
+        },
+        {
+          "option": "完美視力"
+        },
+        {
+          "option": "超人的力量"
+        },
+        {
+          "option": "飛行能力"
+        }
+      ]
+    },
+    {
+      "question": "在物流和倉儲中使用外骨骼的主要目標是什麼？",
+      "options": [
+        {
+          "option": "減少工人疲勞和傷害",
+          "is_answer": true
+        },
+        {
+          "option": "辦公室溫度升高"
+        },
+        {
+          "option": "取代所有人類工人"
+        },
+        {
+          "option": "提高網路速度"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是醫療外骨骼的常見應用？",
+      "options": [
+        {
+          "option": "賽車"
+        },
+        {
+          "option": "烹飪協助"
+        },
+        {
+          "option": "深海潛水"
+        },
+        {
+          "option": "脊髓損傷康復",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "什麼是「被動」外骨骼？",
+      "options": [
+        {
+          "option": "沒有馬達或電池的設備",
+          "is_answer": true
+        },
+        {
+          "option": "使用人工智慧的設備"
+        },
+        {
+          "option": "純粹裝飾性的裝置"
+        },
+        {
+          "option": "需要持續充電的設備"
+        }
+      ]
+    },
+    {
+      "question": "外骨骼如何幫助中風復健？",
+      "options": [
+        {
+          "option": "透過用雷射刺激大腦"
+        },
+        {
+          "option": "賦予患者超能力"
+        },
+        {
+          "option": "透過提供重複的步態訓練",
+          "is_answer": true
+        },
+        {
+          "option": "透過取代對醫生的需求"
+        }
+      ]
+    },
+    {
+      "question": "現代外骨骼的框架常用什麼材料？",
+      "options": [
+        {
+          "option": "實心鉛"
+        },
+        {
+          "option": "重鐵"
+        },
+        {
+          "option": "木頭"
+        },
+        {
+          "option": "碳纖維或輕質鋁",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "主動外骨骼相對於被動外骨骼的主要優點是什麼？",
+      "options": [
+        {
+          "option": "無需維護"
+        },
+        {
+          "option": "重量更輕"
+        },
+        {
+          "option": "成本更低"
+        },
+        {
+          "option": "更大的力量和幫助",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個行業使用外骨骼來幫助工人舉起重物？",
+      "options": [
+        {
+          "option": "時尚設計"
+        },
+        {
+          "option": "音樂製作"
+        },
+        {
+          "option": "製造和建築",
+          "is_answer": true
+        },
+        {
+          "option": "烹飪藝術"
+        }
+      ]
+    },
+    {
+      "question": "使用外骨骼有哪些潛在風險？",
+      "options": [
+        {
+          "option": "增加智力"
+        },
+        {
+          "option": "過度依賴導致肌肉萎縮",
+          "is_answer": true
+        },
+        {
+          "option": "即時減肥"
+        },
+        {
+          "option": "讀心術的能力"
+        }
+      ]
+    },
+    {
+      "question": "在醫療外骨骼中，「步態」指的是什麼？",
+      "options": [
+        {
+          "option": "四肢的運動模式",
+          "is_answer": true
+        },
+        {
+          "option": "電池壽命"
+        },
+        {
+          "option": "電腦的速度"
+        },
+        {
+          "option": "設備重量"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是工業外骨骼的關鍵特徵？",
+      "options": [
+        {
+          "option": "自動語言翻譯"
+        },
+        {
+          "option": "飛行能力"
+        },
+        {
+          "option": "內置咖啡機"
+        },
+        {
+          "option": "符合人體工學的重複任務支持",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "感測器在主動外骨骼中的作用是什麼？",
+      "options": [
+        {
+          "option": "播放音樂"
+        },
+        {
+          "option": "讓用戶冷靜下來"
+        },
+        {
+          "option": "檢測使用者意圖和動作",
+          "is_answer": true
+        },
+        {
+          "option": "錄製影片"
+        }
+      ]
+    },
+    {
+      "question": "為什麼外骨骼被視為「穿戴式」技術？",
+      "options": [
+        {
+          "option": "因為它們是穿在身上的",
+          "is_answer": true
+        },
+        {
+          "option": "因為它們是看不見的"
+        },
+        {
+          "option": "因為它們夠小，可以放進口袋裡"
+        },
+        {
+          "option": "因為它們是由布料製成的"
+        }
+      ]
+    },
+    {
+      "question": "採用外骨骼的常見挑戰是什麼？",
+      "options": [
+        {
+          "option": "顏色太多"
+        },
+        {
+          "option": "它們使用起來太簡單"
+        },
+        {
+          "option": "高成本和舒適度問題",
+          "is_answer": true
+        },
+        {
+          "option": "缺電"
+        }
+      ]
+    },
+    {
+      "question": "哪個研究領域與開發外骨骼最相關？",
+      "options": [
+        {
+          "option": "烹飪藝術"
+        },
+        {
+          "option": "歷史"
+        },
+        {
+          "option": "機器人和生物力學",
+          "is_answer": true
+        },
+        {
+          "option": "文學"
+        }
+      ]
+    },
+    {
+      "question": "與化學除草劑相比，使用雷射除草機器人的主要優勢是什麼？",
+      "options": [
+        {
+          "option": "較低的初始購買成本"
+        },
+        {
+          "option": "消除化學徑流和土壤污染",
+          "is_answer": true
+        },
+        {
+          "option": "同時收穫農作物的能力"
+        },
+        {
+          "option": "更快的運行速度"
+        }
+      ]
+    },
+    {
+      "question": "自動拖拉機最常使用哪種感測器技術來導航田地？",
+      "options": [
+        {
+          "option": "僅熱成像"
+        },
+        {
+          "option": "手動操縱桿控制"
+        },
+        {
+          "option": "光達和 GPS",
+          "is_answer": true
+        },
+        {
+          "option": "僅聲學感測器"
+        }
+      ]
+    },
+    {
+      "question": "草莓收割機器人通常如何辨識成熟的果實？",
+      "options": [
+        {
+          "option": "電腦視覺和色彩分析",
+          "is_answer": true
+        },
+        {
+          "option": "植物上的重量感測器"
+        },
+        {
+          "option": "人工手動輸入"
+        },
+        {
+          "option": "射頻識別"
+        }
+      ]
+    },
+    {
+      "question": "現代農業中自動拖拉機的主要用途是什麼？",
+      "options": [
+        {
+          "option": "減少灌溉需求"
+        },
+        {
+          "option": "無需人工幹預即可執行重複性任務",
+          "is_answer": true
+        },
+        {
+          "option": "取代所有農場工人"
+        },
+        {
+          "option": "增加拖拉機的尺寸"
+        }
+      ]
+    },
+    {
+      "question": "對於機器人收割機來說，為了避免損壞蘋果等嬌嫩水果，哪個組件是不可或缺的？",
+      "options": [
+        {
+          "option": "高壓吸盤"
+        },
+        {
+          "option": "鋒利的切割刀片"
+        },
+        {
+          "option": "軟體機器人抓手",
+          "is_answer": true
+        },
+        {
+          "option": "重金屬爪"
+        }
+      ]
+    },
+    {
+      "question": "小型自主除草機器人最常使用什麼電源？",
+      "options": [
+        {
+          "option": "柴油引擎"
+        },
+        {
+          "option": "蒸氣動力"
+        },
+        {
+          "option": "壓縮空氣"
+        },
+        {
+          "option": "充電電池",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為不同作物類型開發機器人收割機的主要挑戰是什麼？",
+      "options": [
+        {
+          "option": "農場缺電"
+        },
+        {
+          "option": "機器人重量"
+        },
+        {
+          "option": "軟體更新成本高"
+        },
+        {
+          "option": "果实形状、大小和位置的变化",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "雷射除草機器人如何區分農作物和雜草？",
+      "options": [
+        {
+          "option": "人工智能和图像识别",
+          "is_answer": true
+        },
+        {
+          "option": "水分含量分析"
+        },
+        {
+          "option": "土壤pH值測試"
+        },
+        {
+          "option": "手動遙控"
+        }
+      ]
+    },
+    {
+      "question": "使用自動拖拉機進行夜間作業有哪些好處？",
+      "options": [
+        {
+          "option": "作物產量降低"
+        },
+        {
+          "option": "更好的土壤質量"
+        },
+        {
+          "option": "提高營運效率",
+          "is_answer": true
+        },
+        {
+          "option": "減少對 GPS 的需求"
+        }
+      ]
+    },
+    {
+      "question": "「末端執行器」在機器人收割中的作用是什麼？",
+      "options": [
+        {
+          "option": "抓住並分離水果",
+          "is_answer": true
+        },
+        {
+          "option": "導航拖拉機"
+        },
+        {
+          "option": "繪製該欄位的地圖"
+        },
+        {
+          "option": "為機器人提供動力"
+        }
+      ]
+    },
+    {
+      "question": "為什麼自動拖拉機被認為比傳統拖拉機更安全？",
+      "options": [
+        {
+          "option": "他們更快"
+        },
+        {
+          "option": "它們的維護成本更低"
+        },
+        {
+          "option": "他們不需要燃料"
+        },
+        {
+          "option": "它們消除了操作員的疲勞和錯誤",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "目前雷射除草技術的主要限制是什麼？",
+      "options": [
+        {
+          "option": "它只在黑暗中起作用"
+        },
+        {
+          "option": "能耗高",
+          "is_answer": true
+        },
+        {
+          "option": "需要持續的人工監督"
+        },
+        {
+          "option": "它會殺死農作物"
+        }
+      ]
+    },
+    {
+      "question": "哪種技術可以讓機器人收割機在各種光照條件下運作？",
+      "options": [
+        {
+          "option": "機械感測器"
+        },
+        {
+          "option": "人體手電筒"
+        },
+        {
+          "option": "簡單的鏡子"
+        },
+        {
+          "option": "多光譜相機",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "使用機器人技術進行精準農業的主要目標是什麼？",
+      "options": [
+        {
+          "option": "優化資源利用並提高產量",
+          "is_answer": true
+        },
+        {
+          "option": "減少農作物種植數量"
+        },
+        {
+          "option": "讓農業看起來現代化"
+        },
+        {
+          "option": "增加農藥的使用"
+        }
+      ]
+    },
+    {
+      "question": "自動拖拉機如何與其他農機通訊？",
+      "options": [
+        {
+          "option": "手勢訊號"
+        },
+        {
+          "option": "無線通訊協定（V2V）",
+          "is_answer": true
+        },
+        {
+          "option": "物理電纜"
+        },
+        {
+          "option": "廣播電台"
+        }
+      ]
+    },
+    {
+      "question": "使用機器人收割機進行夜間收割有什麼好處？",
+      "options": [
+        {
+          "option": "無需電池"
+        },
+        {
+          "option": "更容易看到果實"
+        },
+        {
+          "option": "機器人在黑暗中工作速度更快"
+        },
+        {
+          "option": "較低的溫度可保持水果品質",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個功能對於機器人繞過田野中的障礙物至關重要？",
+      "options": [
+        {
+          "option": "明亮的油漆顏色"
+        },
+        {
+          "option": "大輪胎"
+        },
+        {
+          "option": "高速引擎"
+        },
+        {
+          "option": "障礙物偵測與規避系統",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "用雷射機器人取代化學除草機對環境的主要影響是什麼？",
+      "options": [
+        {
+          "option": "噪音污染加劇"
+        },
+        {
+          "option": "土壤侵蝕加劇"
+        },
+        {
+          "option": "減少土壤和水污染",
+          "is_answer": true
+        },
+        {
+          "option": "更高的碳排放"
+        }
+      ]
+    },
+    {
+      "question": "機器人收割機在操作過程中收集哪些類型的資料？",
+      "options": [
+        {
+          "option": "天氣預報"
+        },
+        {
+          "option": "產量圖和水果品質數據",
+          "is_answer": true
+        },
+        {
+          "option": "股票市場價格"
+        },
+        {
+          "option": "農民個人資訊"
+        }
+      ]
+    },
+    {
+      "question": "「選擇性」除草機器人的主要功能是什麼？",
+      "options": [
+        {
+          "option": "將化學物質噴灑在所有東西上"
+        },
+        {
+          "option": "刪除連續的所有植物"
+        },
+        {
+          "option": "去收穫莊稼"
+        },
+        {
+          "option": "以雜草為目標，同時保持農作物不受傷害",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "群體機器人的主要特徵是什麼？",
+      "options": [
+        {
+          "option": "單一高功率機器人"
+        },
+        {
+          "option": "人工遙控"
+        },
+        {
+          "option": "分散控制",
+          "is_answer": true
+        },
+        {
+          "option": "集中指揮"
+        }
+      ]
+    },
+    {
+      "question": "哪種生物系統經常激發群體機器人技術？",
+      "options": [
+        {
+          "option": "植物根系生長"
+        },
+        {
+          "option": "蟻群",
+          "is_answer": true
+        },
+        {
+          "option": "哺乳動物神經系統"
+        },
+        {
+          "option": "掠奪性狩獵模式"
+        }
+      ]
+    },
+    {
+      "question": "群體機器人技術中的「千機器人」是什麼？",
+      "options": [
+        {
+          "option": "一種無人機感測器"
+        },
+        {
+          "option": "一款機器人模擬軟體"
+        },
+        {
+          "option": "單一大型工業機器人"
+        },
+        {
+          "option": "一大群小型、簡單的機器人",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "去中心化叢集系統的主要優點是什麼？",
+      "options": [
+        {
+          "option": "單位能耗更低"
+        },
+        {
+          "option": "更快的個體移動速度"
+        },
+        {
+          "option": "穩健性和容錯性",
+          "is_answer": true
+        },
+        {
+          "option": "更高的個體處理能力"
+        }
+      ]
+    },
+    {
+      "question": "群体中的各个机器人通常如何通信？",
+      "options": [
+        {
+          "option": "与邻居的本地互动",
+          "is_answer": true
+        },
+        {
+          "option": "有線網路連接"
+        },
+        {
+          "option": "集中伺服器廣播"
+        },
+        {
+          "option": "直接衛星連結"
+        }
+      ]
+    },
+    {
+      "question": "什麼是群體機器人中的「緊急行為」？",
+      "options": [
+        {
+          "option": "预先编程的任务序列"
+        },
+        {
+          "option": "群體的物理分解"
+        },
+        {
+          "option": "機器人故障"
+        },
+        {
+          "option": "简单规则产生复杂模式",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個術語描述了在某些機器人發生故障時群體維持功能的能力？",
+      "options": [
+        {
+          "option": "線性度"
+        },
+        {
+          "option": "集中化"
+        },
+        {
+          "option": "可擴展性",
+          "is_answer": true
+        },
+        {
+          "option": "同步性"
+        }
+      ]
+    },
+    {
+      "question": "群体机器人技术的常见应用是什么？",
+      "options": [
+        {
+          "option": "人體手術"
+        },
+        {
+          "option": "深海深岩心鑽探"
+        },
+        {
+          "option": "個人家庭娛樂"
+        },
+        {
+          "option": "搜救行動",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在群體機器人技術中，「自組織」指的是什麼？",
+      "options": [
+        {
+          "option": "自發秩序，無需外在控制",
+          "is_answer": true
+        },
+        {
+          "option": "機器人自行充電"
+        },
+        {
+          "option": "機器人修復自己的硬體"
+        },
+        {
+          "option": "機器人選擇自己的任務"
+        }
+      ]
+    },
+    {
+      "question": "群體中單一機器人的主要限制是什麼？",
+      "options": [
+        {
+          "option": "複雜的內部編程"
+        },
+        {
+          "option": "每單位成本高"
+        },
+        {
+          "option": "個人能力有限",
+          "is_answer": true
+        },
+        {
+          "option": "物理尺寸大"
+        }
+      ]
+    },
+    {
+      "question": "使用數千個機器人的主要好處是什麼？",
+      "options": [
+        {
+          "option": "單點故障"
+        },
+        {
+          "option": "任務的統一性"
+        },
+        {
+          "option": "個人速度"
+        },
+        {
+          "option": "集體智慧",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "「stigmergy」在群體機器人技術中的作用是什麼？",
+      "options": [
+        {
+          "option": "透過環境間接協調",
+          "is_answer": true
+        },
+        {
+          "option": "透過無線電直接通信"
+        },
+        {
+          "option": "集中任務分配"
+        },
+        {
+          "option": "人在環控制"
+        }
+      ]
+    },
+    {
+      "question": "Kilobots 經常展現什麼形狀形成能力？",
+      "options": [
+        {
+          "option": "水下導航"
+        },
+        {
+          "option": "人形行走"
+        },
+        {
+          "option": "飛行編隊"
+        },
+        {
+          "option": "自組裝成複雜的圖案",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "為什麼群體機器人技術被認為是可擴展的？",
+      "options": [
+        {
+          "option": "增加更多單元不需要改變控制邏輯",
+          "is_answer": true
+        },
+        {
+          "option": "該系統需要一個中央超級計算機"
+        },
+        {
+          "option": "它僅適用於固定數量的機器人"
+        },
+        {
+          "option": "每個機器人都非常昂貴"
+        }
+      ]
+    },
+    {
+      "question": "Kilobots 主要的通訊方式是什麼？",
+      "options": [
+        {
+          "option": "超音波"
+        },
+        {
+          "option": "無線網路"
+        },
+        {
+          "option": "藍牙"
+        },
+        {
+          "option": "紅外線燈",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "如果群體中的一個機器人故障會發生什麼事？",
+      "options": [
+        {
+          "option": "蜂群失去記憶"
+        },
+        {
+          "option": "整個集群關閉"
+        },
+        {
+          "option": "蜂群繼續發揮作用",
+          "is_answer": true
+        },
+        {
+          "option": "群組需要重新啟動"
+        }
+      ]
+    },
+    {
+      "question": "哪個研究領域與群體機器人技術最密切相關？",
+      "options": [
+        {
+          "option": "地質學"
+        },
+        {
+          "option": "天文物理學"
+        },
+        {
+          "option": "仿生工程",
+          "is_answer": true
+        },
+        {
+          "option": "經典力學"
+        }
+      ]
+    },
+    {
+      "question": "機器人領域集體智慧的主要目標是什麼？",
+      "options": [
+        {
+          "option": "透過合作解決複雜問題",
+          "is_answer": true
+        },
+        {
+          "option": "減少所需機器人的數量"
+        },
+        {
+          "option": "消除對感測器的需求"
+        },
+        {
+          "option": "增加單一機器人的尺寸"
+        }
+      ]
+    },
+    {
+      "question": "什麼是機器人技術中的「群」？",
+      "options": [
+        {
+          "option": "用於數據分析的軟體程式"
+        },
+        {
+          "option": "一組由一個人控制的機器人"
+        },
+        {
+          "option": "大量自主代理",
+          "is_answer": true
+        },
+        {
+          "option": "具有多個手臂的單一機器人"
+        }
+      ]
+    },
+    {
+      "question": "在群體中使用簡單的機器人有什麼好處？",
+      "options": [
+        {
+          "option": "執行複雜的個人任務的能力"
+        },
+        {
+          "option": "成本低、可靠性高",
+          "is_answer": true
+        },
+        {
+          "option": "電池壽命長"
+        },
+        {
+          "option": "高處理能力"
+        }
+      ]
+    },
+    {
+      "question": "關於致命自主武器系統 (LAWS) 的主要道德問題是什麼？",
+      "options": [
+        {
+          "option": "這些武器無法在極端天氣下運行"
+        },
+        {
+          "option": "人類對生死決定缺乏有意義的控制",
+          "is_answer": true
+        },
+        {
+          "option": "這些武器有可能被平民駭客入侵"
+        },
+        {
+          "option": "製造這些武器的成本很高"
+        }
+      ]
+    },
+    {
+      "question": "哪項國際法原則要求武器區分戰鬥人員和平民？",
+      "options": [
+        {
+          "option": "軍事必要性原則"
+        },
+        {
+          "option": "比例原則"
+        },
+        {
+          "option": "人道原則"
+        },
+        {
+          "option": "區分原則",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "機器取代人類勞動的經濟現像用什麼術語來形容？",
+      "options": [
+        {
+          "option": "技術性失業",
+          "is_answer": true
+        },
+        {
+          "option": "惡性通貨膨脹"
+        },
+        {
+          "option": "市場飽和"
+        },
+        {
+          "option": "經濟停滯"
+        }
+      ]
+    },
+    {
+      "question": "哪個概念顯示自治系統應該對其行為負責？",
+      "options": [
+        {
+          "option": "算法問責",
+          "is_answer": true
+        },
+        {
+          "option": "人在迴路"
+        },
+        {
+          "option": "數字主權"
+        },
+        {
+          "option": "技術決定論"
+        }
+      ]
+    },
+    {
+      "question": "什麼是自主武器中的「人在環」模型？",
+      "options": [
+        {
+          "option": "機器由遠端伺服器控制"
+        },
+        {
+          "option": "每一次致命打擊都必須由人類授權",
+          "is_answer": true
+        },
+        {
+          "option": "該機器僅在訓練環境中運行"
+        },
+        {
+          "option": "機器完全獨立運作"
+        }
+      ]
+    },
+    {
+      "question": "哪個產業最容易因人工智慧和機器人技術而遭受勞動力流失？",
+      "options": [
+        {
+          "option": "製造和日常體力勞動",
+          "is_answer": true
+        },
+        {
+          "option": "高層政治外交"
+        },
+        {
+          "option": "創意藝術與哲學"
+        },
+        {
+          "option": "科學研究與開發"
+        }
+      ]
+    },
+    {
+      "question": "自治系統中「演算法偏差」的主要風險是什麼？",
+      "options": [
+        {
+          "option": "系統運作速度太慢"
+        },
+        {
+          "option": "基於有缺陷的數據的不公平或歧視性定位",
+          "is_answer": true
+        },
+        {
+          "option": "系統無法連接到網際網路"
+        },
+        {
+          "option": "系統需要太多電力"
+        }
+      ]
+    },
+    {
+      "question": "「全民基本收入」（UBI）旨在自動化背景下解決什麼問題？",
+      "options": [
+        {
+          "option": "工業機器人升級成本"
+        },
+        {
+          "option": "工作流失造成經濟不穩定",
+          "is_answer": true
+        },
+        {
+          "option": "全球貿易下降"
+        },
+        {
+          "option": "缺乏軟體工程師"
+        }
+      ]
+    },
+    {
+      "question": "哪個國際機構曾就禁止全自動武器進行過討論？",
+      "options": [
+        {
+          "option": "聯合國（UN）",
+          "is_answer": true
+        },
+        {
+          "option": "世界衛生組織 (WHO)"
+        },
+        {
+          "option": "世界貿易組織（WTO）"
+        },
+        {
+          "option": "國際貨幣基金組織（IMF）"
+        }
+      ]
+    },
+    {
+      "question": "自主武器的「責任差距」是什麼？",
+      "options": [
+        {
+          "option": "缺乏研究經費"
+        },
+        {
+          "option": "軍用技術與民用技術的差距"
+        },
+        {
+          "option": "操作者與武器之間的距離"
+        },
+        {
+          "option": "機器造成傷害的法律責任難以追究",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "自動化如何影響勞工的議價能力？",
+      "options": [
+        {
+          "option": "它透過提高工資來加強它"
+        },
+        {
+          "option": "它迫使公司僱用更多的人"
+        },
+        {
+          "option": "它常常透過使勞動力容易被替代而削弱它",
+          "is_answer": true
+        },
+        {
+          "option": "對勞動力沒有影響"
+        }
+      ]
+    },
+    {
+      "question": "機器人技術中的「雙重用途」技術是什麼？",
+      "options": [
+        {
+          "option": "使用兩種電源的技術"
+        },
+        {
+          "option": "可用於民用和軍事目的的技術",
+          "is_answer": true
+        },
+        {
+          "option": "需要兩名操作員的技術"
+        },
+        {
+          "option": "在兩個不同國家使用的技術"
+        }
+      ]
+    },
+    {
+      "question": "哪一種道德框架強調通常應用於人工智慧安全的行為的後果？",
+      "options": [
+        {
+          "option": "道義論"
+        },
+        {
+          "option": "功利主義",
+          "is_answer": true
+        },
+        {
+          "option": "美德倫理"
+        },
+        {
+          "option": "存在主義"
+        }
+      ]
+    },
+    {
+      "question": "「阻止殺手機器人」活動的主要目標是什麼？",
+      "options": [
+        {
+          "option": "禁止完全自主武器系統",
+          "is_answer": true
+        },
+        {
+          "option": "增加機器人研究經費"
+        },
+        {
+          "option": "鼓勵開發更快的機器人"
+        },
+        {
+          "option": "推廣機器人在學校的使用"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧驅動的自動化如何帶來「再培訓」？",
+      "options": [
+        {
+          "option": "讓所有工作都變得過時"
+        },
+        {
+          "option": "透過提高退休年齡"
+        },
+        {
+          "option": "要求員工學習新角色的新技能",
+          "is_answer": true
+        },
+        {
+          "option": "透過消除任何人類訓練的需要"
+        }
+      ]
+    },
+    {
+      "question": "人工智慧決策中的「黑盒子」問題是什麼？",
+      "options": [
+        {
+          "option": "機器人底盤顏色"
+        },
+        {
+          "option": "人工智慧無法處理大數據"
+        },
+        {
+          "option": "AI硬體的物理尺寸"
+        },
+        {
+          "option": "無法解釋人工智慧如何做出特定決定",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "下列哪一項是自主系統在戰爭中的潛在好處？",
+      "options": [
+        {
+          "option": "降低攻擊精度"
+        },
+        {
+          "option": "讓戰爭持續更長久"
+        },
+        {
+          "option": "降低己方士兵的風險",
+          "is_answer": true
+        },
+        {
+          "option": "傷亡總數增加"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「技術性失業」？",
+      "options": [
+        {
+          "option": "因缺乏教育而失業"
+        },
+        {
+          "option": "技術變革導致失業",
+          "is_answer": true
+        },
+        {
+          "option": "經濟衰退導致失業"
+        },
+        {
+          "option": "自然災害造成的失業"
+        }
+      ]
+    },
+    {
+      "question": "關於人工智慧「軍備競賽」的主要擔憂是什麼？",
+      "options": [
+        {
+          "option": "各國在未經安全測試的情況下急於部署人工智慧武器",
+          "is_answer": true
+        },
+        {
+          "option": "AI人才招募困難"
+        },
+        {
+          "option": "軟體開發成本高"
+        },
+        {
+          "option": "打造最快超級電腦的競賽"
+        }
+      ]
+    },
+    {
+      "question": "哪項道德原則顯示人工智慧的設計應該造福人類？",
+      "options": [
+        {
+          "option": "行善",
+          "is_answer": true
+        },
+        {
+          "option": "正義"
+        },
+        {
+          "option": "自主性"
+        },
+        {
+          "option": "非惡意"
+        }
+      ]
+    },
+    {
+      "question": "將 RT-2 等視覺語言模型 (VLM) 整合到移動機器人的主要目的是什麼？",
+      "options": [
+        {
+          "option": "減輕機器人底盤的重量"
+        },
+        {
+          "option": "增加機器人的電池容量"
+        },
+        {
+          "option": "提高機器人抓手的物理強度"
+        },
+        {
+          "option": "透過自然語言實現零樣本任務執行",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "在機器人任務執行的背景下，「零射擊」意味著什麼？",
+      "options": [
+        {
+          "option": "機器人零秒完成任務"
+        },
+        {
+          "option": "機器人使用零感測器進行導航"
+        },
+        {
+          "option": "機器人需要零電力才能運行"
+        },
+        {
+          "option": "機器人無需事先接受針對該任務的專門訓練即可執行任務",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪個組件允許機器人理解視覺輸入並將其映射到動作？",
+      "options": [
+        {
+          "option": "視覺語言模型 (VLM)",
+          "is_answer": true
+        },
+        {
+          "option": "機械變速箱"
+        },
+        {
+          "option": "液壓執行器"
+        },
+        {
+          "option": "熱感應器"
+        }
+      ]
+    },
+    {
+      "question": "什麼是「通用移動操縱」？",
+      "options": [
+        {
+          "option": "只能直線移動的機器人"
+        },
+        {
+          "option": "機器人在不同環境中導航和操縱各種物體的能力",
+          "is_answer": true
+        },
+        {
+          "option": "執行單一預先編程任務的機器人"
+        },
+        {
+          "option": "專為工廠裝配線設計的機器人"
+        }
+      ]
+    },
+    {
+      "question": "VLM 如何提升機器人適應性？",
+      "options": [
+        {
+          "option": "透過提供對環境的語義理解",
+          "is_answer": true
+        },
+        {
+          "option": "透過減少軟體更新的需要"
+        },
+        {
+          "option": "透過使機器人防水"
+        },
+        {
+          "option": "透過提高機器人的物理速度"
+        }
+      ]
+    },
+    {
+      "question": "「體現」在現代機器人技術中的作用是什麼？",
+      "options": [
+        {
+          "option": "為機器人創造一個像人一樣的面孔"
+        },
+        {
+          "option": "增加機器人的記憶體存儲"
+        },
+        {
+          "option": "將人工智慧模型連接到實體硬體以進行現實世界的交互",
+          "is_answer": true
+        },
+        {
+          "option": "降低製造成本"
+        }
+      ]
+    },
+    {
+      "question": "其中哪一項是行動操控的關鍵挑戰？",
+      "options": [
+        {
+          "option": "處理非結構化和動態環境",
+          "is_answer": true
+        },
+        {
+          "option": "缺電"
+        },
+        {
+          "option": "機器人重量"
+        },
+        {
+          "option": "機器人的顏色"
+        }
+      ]
+    },
+    {
+      "question": "RT-2 中的「多式聯運」是什麼意思？",
+      "options": [
+        {
+          "option": "使用多顆電池"
+        },
+        {
+          "option": "連接到多個 Wi-Fi 網路"
+        },
+        {
+          "option": "同時處理文字和圖像等多種類型的數據",
+          "is_answer": true
+        },
+        {
+          "option": "擁有多個機械手臂"
+        }
+      ]
+    },
+    {
+      "question": "為什麼要使用自然語言作為機器人的介面？",
+      "options": [
+        {
+          "option": "實現直觀的人機通信",
+          "is_answer": true
+        },
+        {
+          "option": "讓機器人看起來更聰明"
+        },
+        {
+          "option": "提高機器人的處理速度"
+        },
+        {
+          "option": "減少對感測器的需求"
+        }
+      ]
+    },
+    {
+      "question": "基於 VLM 的機器人技術中的「令牌」是什麼？",
+      "options": [
+        {
+          "option": "機器人的安全金鑰"
+        },
+        {
+          "option": "感測器的一種"
+        },
+        {
+          "option": "用於為機器人提供動力的實體硬幣"
+        },
+        {
+          "option": "由模型處理的離散資料單元",
+          "is_answer": true
+        }
+      ]
+    },
+    {
+      "question": "哪種技術使機器人能夠從網路規模的數據中學習？",
+      "options": [
+        {
+          "option": "類比電路"
+        },
+        {
+          "option": "機械滑輪"
+        },
+        {
+          "option": "大型語言模型 (LLM)",
+          "is_answer": true
+        },
+        {
+          "option": "簡單邏輯閘"
+        }
+      ]
+    },
+    {
+      "question": "「零樣本」泛化有什麼好處？",
+      "options": [
+        {
+          "option": "機器人永遠不需要充電"
+        },
+        {
+          "option": "機器人的製造成本較低"
+        },
+        {
+          "option": "機器人可以執行從未見過的任務",
+          "is_answer": true
+        },
+        {
+          "option": "機器人尺寸更小"
+        }
+      ]
+    },
+    {
+      "question": "移動機器人導航常用的感光元件有哪些？",
+      "options": [
+        {
+          "option": "溫度計"
+        },
+        {
+          "option": "僅揚聲器"
+        },
+        {
+          "option": "光達",
+          "is_answer": true
+        },
+        {
+          "option": "僅麥克風"
+        }
+      ]
+    },
+    {
+      "question": "為什麼「語意」理解對機器人很重要？",
+      "options": [
+        {
+          "option": "讓機器人看起來豐富多彩"
+        },
+        {
+          "option": "減少機器人的電池使用量"
+        },
+        {
+          "option": "理解物體和指令的含義和上下文",
+          "is_answer": true
+        },
+        {
+          "option": "增加機器人的重量"
+        }
+      ]
+    },
+    {
+      "question": "RT-2 模型的主要輸出是什麼？",
+      "options": [
+        {
+          "option": "列印文件"
+        },
+        {
+          "option": "機器人動作（例如電機命令）",
+          "is_answer": true
+        },
+        {
+          "option": "熱圖"
+        },
+        {
+          "option": "一段錄音"
+        }
+      ]
+    },
+    {
+      "question": "下列哪一個是移動機械手的物理組件？",
+      "options": [
+        {
+          "option": "雲端伺服器"
+        },
+        {
+          "option": "網際網路瀏覽器"
+        },
+        {
+          "option": "末端執行器（夾具）",
+          "is_answer": true
+        },
+        {
+          "option": "電子郵件用戶端"
+        }
+      ]
+    },
+    {
+      "question": "與傳統的硬編碼程式設計相比，使用 VLM 的主要優點是什麼？",
+      "options": [
+        {
+          "option": "物理尺寸更小"
+        },
+        {
+          "option": "靈活地處理新的、看不見的任務",
+          "is_answer": true
+        },
+        {
+          "option": "電池充電速度更快"
+        },
+        {
+          "option": "更低的硬體成本"
+        }
+      ]
+    },
+    {
+      "question": "機器人人工智慧中的「推理」指的是什麼？",
+      "options": [
+        {
+          "option": "電池充電過程"
+        },
+        {
+          "option": "建造機器人的過程"
+        },
+        {
+          "option": "運行經過訓練的模型來做出預測或決策的過程",
+          "is_answer": true
+        },
+        {
+          "option": "清潔機器人的流程"
+        }
+      ]
+    },
+    {
+      "question": "機器人如何感知周遭環境？",
+      "options": [
+        {
+          "option": "透過讀書"
+        },
+        {
+          "option": "透過攝影機、光達和深度感測器等感測器",
+          "is_answer": true
+        },
+        {
+          "option": "僅使用指南針"
+        },
+        {
+          "option": "透過聽廣播"
+        }
+      ]
+    },
+    {
+      "question": "「通用」機器人的目標是什麼？",
+      "options": [
+        {
+          "option": "創造能夠執行多種任務的機器人",
+          "is_answer": true
+        },
+        {
+          "option": "創造只清潔地板的機器人"
+        },
+        {
+          "option": "創造一個只粉刷牆壁的機器人"
+        },
+        {
+          "option": "創建只搬運箱子的機器人"
+        }
+      ]
+    },
+    {
+      "question": "哪個組件充當機器人的“大腦”，處理感測器數據並執行命令？",
+      "options": [
+        {
+          "option": "執行器"
+        },
+        {
+          "option": "末端執行器"
+        },
+        {
+          "option": "微控制器",
+          "is_answer": true
+        },
+        {
+          "option": "機殼"
+        }
+      ]
+    },
+    {
+      "question": "機器人系統中執行器的主要功能是什麼？",
+      "options": [
+        {
+          "option": "處理邏輯"
+        },
+        {
+          "option": "產生運動",
+          "is_answer": true
+        },
+        {
+          "option": "感知環境"
+        },
+        {
+          "option": "儲存電力"
+        }
+      ]
+    }
+  ]
+}
